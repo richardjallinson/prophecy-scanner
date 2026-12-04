@@ -645,7 +645,7 @@ body{font-size:16px;line-height:1.5}
 </script>
 
 <script>
-/* Owner-only "Scan now" button. Hidden for everyone; tap the logo 5 times quickly to show or hide it on this device. */
+/* Owner-only "Scan now" button. Hidden for everyone; tap the logo once to show or hide it on this device. */
 (function () {
   var KEY = 'ps-owner-scan', box = document.getElementById('owner-scan'), logo = document.querySelector('.cm-logo');
   if (!box || !logo) return;
@@ -662,7 +662,7 @@ body{font-size:16px;line-height:1.5}
     if (ev.type === 'touchend') { lastTouch = Date.now(); if (ev.cancelable) ev.preventDefault(); }
     else if (Date.now() - lastTouch < 800) return;
     taps++; clearTimeout(timer); timer = setTimeout(function () { taps = 0; }, 3000);
-    if (taps >= 5) { taps = 0; var on = !get(); set(on); box.hidden = !on; if (navigator.vibrate) try { navigator.vibrate(30); } catch (e) {} }
+    if (taps >= 1) { taps = 0; var on = !get(); set(on); box.hidden = !on; if (navigator.vibrate) try { navigator.vibrate(30); } catch (e) {} }
   }
   logo.addEventListener('touchend', tap, { passive: false });
   logo.addEventListener('click', tap);
