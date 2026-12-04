@@ -108,6 +108,7 @@ body{font-size:16px;line-height:1.5}
 .cm-form label{font-size:14px;color:var(--color-fg-muted);margin-top:6px}
 .cm-form input,.cm-search{font:inherit;font-size:16px;padding:10px 12px;border-radius:9px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);width:100%}
 .cm-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#owner-scan[hidden]{display:none}
 .cm-btn{font:inherit;font-size:14px;min-height:42px;padding:6px 14px;border-radius:9px;border:1px solid var(--color-border-line);background:#20242b;color:var(--color-fg);cursor:pointer}
 .cm-btn.on{border-color:var(--color-ok);color:var(--color-ok)}
 .cm-btn.warn{border-color:var(--color-bad);color:var(--color-bad)}
@@ -161,6 +162,10 @@ body{font-size:16px;line-height:1.5}
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
+  <div class="cm-row" id="owner-scan" hidden style="margin:10px 0 4px;align-items:center;gap:10px;flex-wrap:wrap">
+    <a class="cm-btn on" id="owner-scan-btn" href="https://claude.ai/project/01a1e237-d9c5-77f6-ab6f-1a8b0be688bc" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Scan now</a>
+    <span class="cm-muted" id="owner-scan-note" style="font-size:13px">Opens Claude · say “run a scan” (copied for you)</span>
+  </div>
 
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
@@ -637,6 +642,26 @@ body{font-size:16px;line-height:1.5}
     write(db => db.doc(WP + '/' + slug + '-' + Date.now().toString(36)).set({term, on: true}), 'wf-msg').then(ok => { if (ok) f.reset(); });
   }));
 }
+</script>
+
+<script>
+/* Owner-only "Scan now" button. Hidden for everyone; tap the logo 5 times quickly to show or hide it on this device. */
+(function () {
+  var KEY = 'ps-owner-scan', box = document.getElementById('owner-scan'), logo = document.querySelector('.cm-logo');
+  if (!box || !logo) return;
+  function get() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
+  function set(v) { try { if (v) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch (e) {} }
+  box.hidden = !get();
+  var taps = 0, timer;
+  logo.style.cursor = 'default';
+  logo.addEventListener('click', function () {
+    taps++; clearTimeout(timer); timer = setTimeout(function () { taps = 0; }, 2500);
+    if (taps >= 5) { taps = 0; var on = !get(); set(on); box.hidden = !on; }
+  });
+  document.getElementById('owner-scan-btn').addEventListener('click', function () {
+    try { if (navigator.clipboard) navigator.clipboard.writeText('Run a Prophecy Scanner scan'); } catch (e) {}
+  });
+})();
 </script>
 
 </body>
