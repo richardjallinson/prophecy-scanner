@@ -162,7 +162,7 @@ body{font-size:16px;line-height:1.5}
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
-  <div class="cm-row" id="owner-scan" hidden style="margin:10px 0 4px;align-items:center;gap:10px;flex-wrap:wrap">
+  <div class="cm-row" id="owner-scan" style="margin:10px 0 4px;align-items:center;gap:10px;flex-wrap:wrap">
     <a class="cm-btn on" id="owner-scan-btn" href="https://claude.ai/project/01a1e237-d9c5-77f6-ab6f-1a8b0be688bc" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Scan now</a>
     <span class="cm-muted" id="owner-scan-note" style="font-size:13px">Opens Claude · say “run a scan” (copied for you)</span>
   </div>
@@ -645,28 +645,10 @@ body{font-size:16px;line-height:1.5}
 </script>
 
 <script>
-/* Owner-only "Scan now" button. Hidden for everyone; tap the logo once to show or hide it on this device. */
+/* "Scan now" button: opens Richard's Claude project and copies the request text. */
 (function () {
-  var KEY = 'ps-owner-scan', box = document.getElementById('owner-scan'), logo = document.querySelector('.cm-logo');
-  if (!box || !logo) return;
-  function get() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
-  function set(v) { try { if (v) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch (e) {} }
-  box.hidden = !get();
-  var taps = 0, timer;
-  logo.style.cursor = 'pointer';
-  logo.style.touchAction = 'manipulation';
-  logo.style.webkitUserSelect = 'none'; logo.style.userSelect = 'none';
-  logo.style.webkitTapHighlightColor = 'transparent';
-  var lastTouch = 0;
-  function tap(ev) {
-    if (ev.type === 'touchend') { lastTouch = Date.now(); if (ev.cancelable) ev.preventDefault(); }
-    else if (Date.now() - lastTouch < 800) return;
-    taps++; clearTimeout(timer); timer = setTimeout(function () { taps = 0; }, 3000);
-    if (taps >= 1) { taps = 0; var on = !get(); set(on); box.hidden = !on; if (navigator.vibrate) try { navigator.vibrate(30); } catch (e) {} }
-  }
-  logo.addEventListener('touchend', tap, { passive: false });
-  logo.addEventListener('click', tap);
-  document.getElementById('owner-scan-btn').addEventListener('click', function () {
+  var btn = document.getElementById('owner-scan-btn');
+  if (btn) btn.addEventListener('click', function () {
     try { if (navigator.clipboard) navigator.clipboard.writeText('Run a Prophecy Scanner scan'); } catch (e) {}
   });
 })();
