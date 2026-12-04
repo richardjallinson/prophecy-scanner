@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:44:31+00:00",
+ "updated": "2026-12-04T06:05:49+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -84,6 +84,43 @@
    "reason": "Held. Gaza force Rafah timeline (+1 toward 2027) offset by Iran escalation (−1 toward 2028). Eisenkot government not yet sworn in; Monday swearing-in targeted.",
    "run": "Test run",
    "id": "2026-12-03-2326"
+  },
+  {
+   "at": "2026-12-04T06:05:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 1:05 AM EST",
+   "reading": 52,
+   "reason": "Held. Quiet 1.5-hour window: Eisenkot–UTJ deal still awaiting rabbis' approval before Sunday deadline; Iran blockade standoff continues; unconfirmed report of Israeli push for Iran operation.",
+   "run": "On demand",
+   "id": "2026-12-04-0105"
   }
  ],
  "headlines": [
@@ -171,6 +208,66 @@
    "unconfirmed": true,
    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
    "id": "2026-12-03-2326-6"
+  },
+  {
+   "at": "2026-12-04T06:05:00Z",
+   "digest": "2026-12-04-0105",
+   "digestLabel": "Fri Dec 4, 1:05 AM EST · On demand",
+   "headline": "Eisenkot coalition still waiting on two UTJ rabbis",
+   "markers": [],
+   "rank": 1,
+   "source": "AP via WSB-TV",
+   "summary": "Haaretz reports an Eisenkot–UTJ deal pending approval by Rabbis Lando and Hirsch; AP says Eisenkot has until Sunday to present a government or seek a two-week extension.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.wsbtv.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/",
+   "watch": [],
+   "id": "2026-12-04-0105-1"
+  },
+  {
+   "at": "2026-12-04T06:05:00Z",
+   "digest": "2026-12-04-0105",
+   "digestLabel": "Fri Dec 4, 1:05 AM EST · On demand",
+   "headline": "Report: Netanyahu pressing Trump to approve major Iran operation",
+   "markers": [],
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "A Times of Israel liveblog headline cites a report that Netanyahu is pushing Trump to approve an Iran operation that could kill thousands of civilians. Single report.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+   "watch": [],
+   "id": "2026-12-04-0105-2"
+  },
+  {
+   "at": "2026-12-04T06:05:00Z",
+   "digest": "2026-12-04-0105",
+   "digestLabel": "Fri Dec 4, 1:05 AM EST · On demand",
+   "headline": "Iran asks UN to end US naval blockade",
+   "markers": [],
+   "rank": 3,
+   "source": "Iran International",
+   "summary": "Iran urged the UN to end the US blockade; CENTCOM says 163 ships have been turned back.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.iranintl.com/en/liveblog/202612032147",
+   "watch": [],
+   "id": "2026-12-04-0105-3"
+  },
+  {
+   "at": "2026-12-04T06:05:00Z",
+   "digest": "2026-12-04-0105",
+   "digestLabel": "Fri Dec 4, 1:05 AM EST · On demand",
+   "headline": "Gaza stabilization force: up to 500 troops within 60 days",
+   "markers": [],
+   "rank": 4,
+   "source": "Al Arabiya",
+   "summary": "The force's commander reiterated the timeline for its Rafah deployment; already counted in the previous reading.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days-",
+   "watch": [],
+   "id": "2026-12-04-0105-4"
   }
  ],
  "topics": [
