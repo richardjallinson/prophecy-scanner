@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:46:01+00:00",
+ "updated": "2026-12-04T21:45:38+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -195,6 +195,43 @@
    "reason": "Held. Eisenkot reportedly pushing to swear in a government before Sunday even without UTJ, but nothing formed yet; Trump's strike remark and Hormuz mine blasts keep Iran toward 2028.",
    "run": "Morning",
    "id": "2026-12-04-0644"
+  },
+  {
+   "at": "2026-12-04T21:44:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 4:44 PM EST",
+   "reading": 52,
+   "reason": "Held. Eisenkot floated an emergency government and a possible extension, but no government has formed and UTJ won't sign before Saturday night; the Gaza force timeline of 30–60 days reinforces the existing direction.",
+   "run": "Afternoon",
+   "id": "2026-12-04-1644"
   }
  ],
  "headlines": [
@@ -432,6 +469,66 @@
    "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
    "watch": [],
    "id": "2026-12-04-0644-5"
+  },
+  {
+   "at": "2026-12-04T21:44:00Z",
+   "digest": "2026-12-04-1644",
+   "digestLabel": "Fri Dec 4, 4:44 PM EST · Afternoon",
+   "headline": "Eisenkot says he'll go for an emergency government if a broad coalition fails",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Eisenkot says he'll put a minority emergency government to a Knesset vote if needed, and reportedly discussed an extension of up to 14 days with Herzog. Reports say he wants to swear in a government as early as Monday.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+   "watch": [],
+   "id": "2026-12-04-1644-1"
+  },
+  {
+   "at": "2026-12-04T21:44:00Z",
+   "digest": "2026-12-04-1644",
+   "digestLabel": "Fri Dec 4, 4:44 PM EST · Afternoon",
+   "headline": "UTJ deal not before Saturday night; draft framework details emerge",
+   "markers": [],
+   "rank": 2,
+   "source": "Times of Israel (citing Channel 12)",
+   "summary": "UTJ's Yaakov Asher says nothing will be signed before Saturday night at the earliest. Channel 12 reports that Eisenkot told UTJ he'd call an election if Haredi enlistment doesn't rise within a year.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-utj-hell-call-election-if-haredi-enlistment-fails-to-rise-after-inking-deal-report/",
+   "watch": [],
+   "id": "2026-12-04-1644-2"
+  },
+  {
+   "at": "2026-12-04T21:44:00Z",
+   "digest": "2026-12-04-1644",
+   "digestLabel": "Fri Dec 4, 4:44 PM EST · Afternoon",
+   "headline": "Netanyahu reportedly offers an Oct. 7 inquiry and an overhaul freeze for a unity government",
+   "markers": [],
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "Netanyahu reportedly offered a state inquiry led by a mutually agreed judge and a freeze on the judicial overhaul. Six B'Yachad MKs who left Bennett named Eitan Ginzburg interim chairman.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+   "watch": [],
+   "id": "2026-12-04-1644-3"
+  },
+  {
+   "at": "2026-12-04T21:44:00Z",
+   "digest": "2026-12-04-1644",
+   "digestLabel": "Fri Dec 4, 4:44 PM EST · Afternoon",
+   "headline": "Board of Peace head says the international force could enter Gaza within 30–60 days",
+   "markers": [],
+   "rank": 4,
+   "source": "AP via Arab News",
+   "summary": "Nickolay Mladenov told AP that training for Palestinian police in Egypt begins very soon. Maj. Gen. Jasper Jeffers says about 500 troops could deploy within 60 days.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.arabnews.com/middle-east/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap-3015275",
+   "watch": [],
+   "id": "2026-12-04-1644-4"
   }
  ],
  "topics": [
