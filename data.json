@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:31:42+00:00",
+ "updated": "2026-12-04T11:46:01+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -158,6 +158,43 @@
    "reason": "Held. No new reporting in the 25 minutes since the last scan; Eisenkot–UTJ deal still awaiting rabbis' decision before Sunday's mandate deadline.",
    "run": "On demand",
    "id": "2026-12-04-0131"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 6:44 AM EST",
+   "reading": 52,
+   "reason": "Held. Eisenkot reportedly pushing to swear in a government before Sunday even without UTJ, but nothing formed yet; Trump's strike remark and Hormuz mine blasts keep Iran toward 2028.",
+   "run": "Morning",
+   "id": "2026-12-04-0644"
   }
  ],
  "headlines": [
@@ -320,6 +357,81 @@
    "url": "https://www.ynetnews.com/article/sjmjts2k7g",
    "watch": [],
    "id": "2026-12-04-0131-1"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "digest": "2026-12-04-0644",
+   "digestLabel": "Fri Dec 4, 6:44 AM EST · Morning",
+   "headline": "Eisenkot reportedly aims to swear in government before Sunday, even without UTJ",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Times of Israel cites a report that Eisenkot wants his government sworn in before his mandate expires Sunday, with or without UTJ; the Yashar faction is reportedly split over a minority government.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+   "watch": [],
+   "id": "2026-12-04-0644-1"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "digest": "2026-12-04-0644",
+   "digestLabel": "Fri Dec 4, 6:44 AM EST · Morning",
+   "headline": "Trump: new Israeli strikes on Iran after a new government \"would certainly make sense\"",
+   "markers": [],
+   "rank": 2,
+   "source": "Gulf News",
+   "summary": "Quoted in Gulf News's live blog; Eisenkot has said there is \"no immediate need\" for renewed conflict with Iran. Single live-blog report.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "watch": [],
+   "id": "2026-12-04-0644-2"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "digest": "2026-12-04-0644",
+   "digestLabel": "Fri Dec 4, 6:44 AM EST · Morning",
+   "headline": "IRGC says three tankers hit mines in Hormuz",
+   "markers": [],
+   "rank": 3,
+   "source": "Gulf News",
+   "summary": "IRGC Navy reports blasts near Khasab and Musandam; Iran told the UN Security Council the US blockade is unlawful and says Hormuz stays closed until its seven conditions are met.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "watch": [],
+   "id": "2026-12-04-0644-3"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "digest": "2026-12-04-0644",
+   "digestLabel": "Fri Dec 4, 6:44 AM EST · Morning",
+   "headline": "Houthi missile over Riyadh for a second night",
+   "markers": [],
+   "rank": 4,
+   "source": "Gulf News",
+   "summary": "Saudi air defenses intercepted a cruise missile; the UAE condemned the attack. No normalization movement reported.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+   "watch": [],
+   "id": "2026-12-04-0644-4"
+  },
+  {
+   "at": "2026-12-04T11:44:00Z",
+   "digest": "2026-12-04-0644",
+   "digestLabel": "Fri Dec 4, 6:44 AM EST · Morning",
+   "headline": "Board of Peace accuses Hamas of exploiting Gaza flooding",
+   "markers": [],
+   "rank": 5,
+   "source": "Times of Israel",
+   "summary": "The criticism followed a COGAT recording; UN chief Guterres warned of worsening conditions.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+   "watch": [],
+   "id": "2026-12-04-0644-5"
   }
  ],
  "topics": [
