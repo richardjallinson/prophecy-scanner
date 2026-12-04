@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;width:1200px;height:630px;background:#0e1013;font-family:"Helvetica Neue",Arial,"Liberation Sans",sans-serif;color:#f2f2f2;overflow:hidden}
+.w{display:grid;grid-template-columns:640px 1fr;gap:40px;padding:44px;height:630px;align-items:center}
+.bz{position:relative;border-radius:26px;padding:24px;background:linear-gradient(180deg,#8b9097,#4a4f56 55%,#3a3e44)}
+.fr{border-radius:14px;background:#1d1f23;padding:8px}
+.fa{border-radius:8px 8px 0 0;background:radial-gradient(ellipse at 30% 20%,#fbf6e4,#efe4c2 70%,#e6d8ad);aspect-ratio:900/470;position:relative}
+.fa svg{position:absolute;inset:0;width:100%;height:100%}
+.pl{background:#121315;border-radius:0 0 8px 8px;text-align:center;padding:12px;font-weight:700;letter-spacing:.12em;font-size:22px;color:#f3ecd8}
+.k{font-size:22px;color:#9aa1ab;margin:0}
+.big{font-size:120px;font-weight:700;line-height:1;margin:6px 0 4px}
+.sub{font-size:26px;color:#c9ccd1;margin:0 0 26px}
+.row{display:flex;gap:36px}.row b{display:block;font-size:46px}.row span{font-size:20px;color:#c9ccd1}
+.br{margin-top:34px;font-size:22px;color:#f2f2f2;font-weight:700}.br span{display:block;font-weight:400;color:#9aa1ab;margin-top:4px}
+</style></head><body><div class="w">
+<div class="bz"><div class="fr"><div class="fa" id="dial"></div><div class="pl">DANIEL 9:27 COVENANT METER</div></div></div>
+<div><p class="k">PROPHECY SCANNER</p><div class="big" id="pct"></div><p class="sub">lean toward August 2027</p>
+<div class="row"><div><b id="dl"></b><span id="ds"></span></div><div><b id="days"></b><span>days to Aug 14, 2027</span></div></div>
+<p class="br">THE FINAL SEVEN YEARS <span id="up"></span></p></div></div>
+<script src="dial.js"></script>
+<script>
+const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+pct.textContent=D.reading+'%';dl.textContent=D.delta;ds.textContent=D.since;days.textContent=D.days;up.textContent="Update "+D.updated;
+drawDial(document.getElementById('dial'),D.reading);
+</script></body></html>

@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#17191d;font-family:"Helvetica Neue",Arial,"Liberation Sans",sans-serif;color:#f2f2f2}
+.u{width:1080px;padding:40px;display:grid;gap:26px}
+.bz{position:relative;border-radius:30px;padding:34px;background:linear-gradient(180deg,#8b9097,#4a4f56 55%,#3a3e44);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.s{position:absolute;width:18px;height:18px;border-radius:50%;border:3px solid #d9dde2;background:#2b2e33}
+.a{left:12px;top:12px}.b{right:12px;top:12px}.c{left:12px;bottom:12px}.d{right:12px;bottom:12px}
+.fr{border-radius:18px;background:#1d1f23;padding:10px}
+.fa{border-radius:10px 10px 0 0;background:radial-gradient(ellipse at 30% 20%,#fbf6e4,#efe4c2 70%,#e6d8ad);aspect-ratio:900/470;position:relative}
+.fa svg{position:absolute;inset:0;width:100%;height:100%}
+.pl{background:linear-gradient(180deg,#26282c,#101113);border-radius:0 0 10px 10px;text-align:center;padding:16px;font-weight:700;letter-spacing:.14em;font-size:34px;color:#f3ecd8}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.st b{display:block;font-size:66px;line-height:1.05;white-space:nowrap}
+.st span{display:block;color:#c9ccd1;font-size:26px;margin-top:6px}
+.n{color:#9a9ea5;font-style:italic;font-size:26px;margin:-8px 0 0}
+hr{border:0;border-top:1px solid #33363b;margin:0}
+.fh{color:#c9ccd1;font-weight:600;font-size:26px;margin:0 0 8px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+li{display:flex;align-items:center;gap:20px;padding:10px 16px;border-radius:10px;border-left:5px solid transparent}
+li.c{background:#26292e;border-left-color:#e3a72f}
+.dt{width:30px;height:30px;border-radius:50%;border:3px solid #1c1e22;box-shadow:0 0 0 2px #4a4e55;flex:none}
+.y27{background:#4c86f5}.y28{background:#8d939c}.mx{background:#e3a72f}
+.nm{flex:1;font-size:32px}
+.dr{text-align:right;color:#c9ccd1;font-size:26px}
+.dr em{display:block;font-style:normal;color:#e3a72f;font-size:22px}
+.ft{display:flex;justify-content:space-between;font-size:26px;color:#c9ccd1}
+.ft b{color:#f2f2f2}
+</style></head><body>
+<div class="u" id="u">
+ <div class="bz"><span class="s a"></span><span class="s b"></span><span class="s c"></span><span class="s d"></span>
+  <div class="fr"><div class="fa" id="dial"></div><div class="pl">DANIEL 9:27 COVENANT METER</div></div></div>
+ <div class="st">
+  <div><b id="pct"></b><span>lean toward August 2027</span></div>
+  <div><b id="dl"></b><span id="ds"></span></div>
+  <div><b id="days"></b><span>days to Aug 14, 2027</span></div>
+ </div>
+ <p class="n">My reading of the two windows</p>
+ <hr>
+ <div><p class="fh">Factors I'm watching</p><ul id="f"></ul></div>
+ <hr>
+ <div class="ft"><b>THE FINAL SEVEN YEARS</b><span id="up"></span></div>
+</div>
+<script>
+const D = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+document.getElementById('pct').textContent = D.reading + '%';
+document.getElementById('dl').textContent = D.delta;
+document.getElementById('ds').textContent = D.since;
+document.getElementById('days').textContent = D.days;
+document.getElementById('up').textContent = 'Update ' + D.updated;
+const ul = document.getElementById('f');
+D.factors.forEach(f => {
+  const li = document.createElement('li'); if (f.changed) li.className = 'c';
+  const c = /2027/.test(f.direction) ? 'y27' : /2028/.test(f.direction) ? 'y28' : 'mx';
+  li.innerHTML = `<span class="dt ${c}"></span><span class="nm"></span><span class="dr"></span>`;
+  li.querySelector('.nm').textContent = f.name;
+  const d = li.querySelector('.dr'); d.textContent = f.direction;
+  if (f.changed) { const e = document.createElement('em'); e.textContent = 'changed'; d.append(e); }
+  ul.append(li);
+});
+const NS = 'http://www.w3.org/2000/svg', W = 900, H = 470, cx = 450, cy = 470, R = 330, A = 62 * Math.PI / 180;
+const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+document.getElementById('dial').append(svg);
+const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); svg.append(e); return e; };
+const ang = p => -A + (100 - p) / 100 * 2 * A;
+const pt = (a, r) => [cx + r * Math.sin(a), cy - r * Math.cos(a)];
+const arcPath = (a0, a1) => { const [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R); return `M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}`; };
+el('path', {d: arcPath(-A, 0), stroke: '#2148b8', 'stroke-width': 14, fill: 'none'});
+el('path', {d: arcPath(0, A), stroke: '#4f5560', 'stroke-width': 14, fill: 'none'});
+for (let p = 0; p <= 100; p += 5) {
+  const a = ang(p), major = p % 25 === 0, end = p === 0 || p === 100;
+  const [x1, y1] = pt(a, R - 12), [x2, y2] = pt(a, R - (end ? 70 : major ? 58 : 38));
+  el('line', {x1, y1, x2, y2, stroke: '#1b1b1b', 'stroke-width': major ? 5 : 2.5});
+}
+const t = (x, y, s, txt, o = {}) => { const e = el('text', {x, y, 'text-anchor': o.anchor || 'middle', 'font-size': s, 'font-weight': o.w || 500, fill: o.fill || '#1b1b1b', 'font-family': 'Helvetica Neue, Arial, Liberation Sans, sans-serif'}); e.textContent = txt; };
+t(70, 92, 62, '2027', {anchor: 'start', w: 700, fill: '#6b8fd6'});
+t(70, 130, 26, 'Aug 14–30', {anchor: 'start', fill: '#6a6a6a', w: 400});
+t(830, 92, 62, '2028', {anchor: 'end', w: 700, fill: '#3d434d'});
+t(830, 130, 26, 'Sep 2–18', {anchor: 'end', fill: '#3d434d', w: 400});
+t(cx, 120, 32, '50/50');
+t(185, 400, 34, '2027 lean', {w: 400});
+t(715, 400, 34, '2028 lean', {w: 400});
+const a = ang(D.reading), [tx, ty] = pt(a, R - 8), [mx, my] = pt(a, R - 115);
+el('line', {x1: cx, y1: cy, x2: mx, y2: my, stroke: '#121212', 'stroke-width': 5, 'stroke-linecap': 'round'});
+el('line', {x1: mx, y1: my, x2: tx, y2: ty, stroke: '#d42a1e', 'stroke-width': 6, 'stroke-linecap': 'round'});
+</script></body></html>

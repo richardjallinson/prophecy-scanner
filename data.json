@@ -1,0 +1,275 @@
+{
+ "updated": "2026-12-04T05:44:31+00:00",
+ "readings": [
+  {
+   "at": "2026-12-01T12:00:00Z",
+   "change": 0,
+   "day": "Dec 1",
+   "label": "Tue Dec 1, 2026",
+   "reading": 55,
+   "reason": "Earlier reading, taken from the Dec 2 meter (52%, down 3 since Dec 1).",
+   "run": "Earlier reading",
+   "id": "2026-12-01-earlier"
+  },
+  {
+   "at": "2026-12-02T12:00:00Z",
+   "change": -3,
+   "day": "Dec 2",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": true,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Wed Dec 2, 2026",
+   "reading": 52,
+   "reason": "Israeli coalition talks shifted toward 2028.",
+   "run": "Your reading",
+   "id": "2026-12-02-baseline"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "change": 0,
+   "day": "Dec 3",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": true,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Thu Dec 3, 11:26 PM EST",
+   "reading": 52,
+   "reason": "Held. Gaza force Rafah timeline (+1 toward 2027) offset by Iran escalation (−1 toward 2028). Eisenkot government not yet sworn in; Monday swearing-in targeted.",
+   "run": "Test run",
+   "id": "2026-12-03-2326"
+  }
+ ],
+ "headlines": [
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "Eisenkot close to forming Israel's 38th government",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Coalition deals signed with bloc partners; Ra'am says it will vote for the government. Mandate reportedly expires Sunday, Monday swearing-in targeted; UTJ rabbis still reviewing draft framework.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
+   "id": "2026-12-03-2326-1"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "Gaza stabilization force to enter Rafah within 60 days",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "ISF commander Maj. Gen. Jasper Jeffers says up to 500 troops (Kosovo, Morocco, Albania, Egypt, Jordan) will deploy; no Hamas disarmament deadline.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/",
+   "id": "2026-12-03-2326-2"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "Iran threatens Gulf oil exports; Trump \"not looking\" for a deal",
+   "rank": 3,
+   "source": "Al Jazeera",
+   "summary": "Ghalibaf threatened to block Gulf exports if the US blockade continues; IRGC claims three tankers hit mines. Qatar says contacts continue.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+   "id": "2026-12-03-2326-3"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "Houthi missile intercepted over Riyadh",
+   "rank": 4,
+   "source": "Times of Israel / Reuters",
+   "summary": "Saudi-led coalition says it destroyed a cruise missile; debris injured four. No new normalization movement reported.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
+   "id": "2026-12-03-2326-4"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "US hosts UK, French and German advisers on Ukraine",
+   "markers": [
+    "King of the north (Russia)",
+    "Mystery Babylon (EU)"
+   ],
+   "rank": 5,
+   "source": "Malay Mail / AFP",
+   "summary": "Witkoff and Kushner called the talks productive; a meeting with Rubio reportedly follows Friday.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.malaymail.com/news/world/2026/12/04/us-hosts-uk-french-and-german-officials-for-talks-on-ending-ukraine-war/245872",
+   "id": "2026-12-03-2326-5"
+  },
+  {
+   "at": "2026-12-04T04:26:00Z",
+   "digest": "2026-12-03-2326",
+   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
+   "headline": "Jensen Huang questioned by Congress over Megaspeed",
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "rank": 6,
+   "source": "CNBC",
+   "summary": "Headlines say Huang acknowledged chips were likely smuggled into China; lawmakers accused him of \"willful blindness.\" Based on headlines only.",
+   "topic": "China",
+   "unconfirmed": true,
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "id": "2026-12-03-2326-6"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Board of Peace / Gaza",
+   "on": true,
+   "order": 2,
+   "id": "board-of-peace-gaza"
+  },
+  {
+   "name": "China",
+   "on": true,
+   "order": 6,
+   "id": "china"
+  },
+  {
+   "name": "G7 and EU",
+   "on": true,
+   "order": 7,
+   "id": "g7-eu"
+  },
+  {
+   "name": "Iran war",
+   "on": true,
+   "order": 4,
+   "id": "iran-war"
+  },
+  {
+   "name": "Israel's government",
+   "on": true,
+   "order": 1,
+   "id": "israel-government"
+  },
+  {
+   "name": "Russia",
+   "on": true,
+   "order": 5,
+   "id": "russia"
+  },
+  {
+   "name": "Saudi–Israel normalization",
+   "on": true,
+   "order": 3,
+   "id": "saudi-israel"
+  },
+  {
+   "name": "Temple Mount / Third Temple",
+   "on": true,
+   "order": 8,
+   "id": "temple-mount"
+  },
+  {
+   "name": "Trump & Israel security terms",
+   "on": true,
+   "order": 9,
+   "id": "trump-israel-security"
+  }
+ ],
+ "dates": [
+  {
+   "date": "2026-12-06",
+   "kind": "israel",
+   "label": "Eisenkot's mandate reportedly expires",
+   "note": "Times of Israel, reported",
+   "id": "eisenkot-mandate"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "israel",
+   "label": "Targeted swearing-in of Eisenkot government",
+   "note": "reported target",
+   "id": "eisenkot-swearing-in"
+  },
+  {
+   "date": "2028-11-07",
+   "kind": "us",
+   "label": "US presidential election",
+   "id": "us-election-2028"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "g7",
+   "label": "US takes the G7 presidency",
+   "id": "us-g7-presidency"
+  },
+  {
+   "date": "2027-08-14",
+   "end": "2027-08-30",
+   "kind": "window2027",
+   "label": "2027 window",
+   "id": "window-2027"
+  },
+  {
+   "date": "2028-09-02",
+   "end": "2028-09-18",
+   "kind": "window2028",
+   "label": "2028 window",
+   "id": "window-2028"
+  }
+ ],
+ "weekly": []
+}

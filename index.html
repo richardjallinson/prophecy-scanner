@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prophecy Scanner</title>
+<meta name="description" content="The Daniel 9:27 Covenant Meter and prophetic news, scanned every morning and afternoon. THE FINAL SEVEN YEARS.">
+<meta name="theme-color" content="#0e1013">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Prophecy Scanner">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prophecy Scanner">
+<meta property="og:title" content="Prophecy Scanner · Daniel 9:27 Covenant Meter">
+<meta property="og:description" content="Where the Covenant Meter stands today, and the news that moved it. THE FINAL SEVEN YEARS.">
+<meta property="og:url" content="https://richardjallinson.github.io/prophecy-scanner/">
+<meta property="og:image" content="https://richardjallinson.github.io/prophecy-scanner/meter-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="d3.min.js"></script>
+<script src="shim.js"></script>
+</head>
+<body>
+<style>
+/* VOICE instrument panel, everyday
+   IDEA a backlit analog gauge on a dark console
+   PICTURE the Daniel 9:27 dial, needle swings to each new reading
+   COLOUR console #0e1013, panels #171a1f, cream dial, cobalt 2027, slate 2028, amber for change
+   TYPE serif title, sans everywhere else
+   LAYOUT title, tabs, then one section at a time; phone first */
+html,body{margin:0;background:#0e1013;-webkit-text-size-adjust:100%}
+body{font-size:16px;line-height:1.5}
+:root{--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-anthropic-serif:"Iowan Old Style",Georgia,"Times New Roman",serif;--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-gap-xl:28px}
+.cm{padding-top:calc(env(safe-area-inset-top,0px) + clamp(16px,3vw,32px))!important;max-width:1100px;margin:0 auto}
+.cm-tabs{top:env(safe-area-inset-top,0px)!important}
+.cm-pfoot{border-top:1px solid var(--color-border-line);padding-top:16px;font-size:14px}
+.cm-pfoot p{margin:4px 0}
+.cm{--color-fg:#eceef1;--color-fg-muted:#9aa1ab;--color-bg:#0e1013;--color-panel:#171a1f;--color-border-line:#2a2f37;--color-ok:#5fd08a;--color-warn:#e3a72f;--color-bad:#ff6b5e;--cds-chart-grid:#252a31;--cds-chart-axis:#3a404a;--cds-chart-reference:#6b7280;--cds-text-secondary:#9aa1ab;--cds-surface-popover:#20242b;--cds-border:#363c46;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.5);--blue:#4c86f5;--amber:#e3a72f;
+  color-scheme:dark;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg);width:100%;overflow-x:clip;
+  padding:clamp(16px,3vw,32px) max(4vw,16px,env(safe-area-inset-right,0px)) 48px max(4vw,16px,env(safe-area-inset-left,0px));min-height:100%}
+.cm,.cm *{box-sizing:border-box;min-width:0}
+.cm [hidden]{display:none!important}
+.cm a{color:#8fb4ff}
+.cm h2{font-size:20px;font-weight:600;margin:0 0 8px}
+.cm h3{font-size:16px;font-weight:600;margin:0 0 8px}
+.cm-muted{color:var(--color-fg-muted);font-size:14px}
+.cm-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:14px;padding:clamp(14px,3vw,22px)}
+.cm-head{display:flex;align-items:center;gap:14px}
+.cm-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.cm-head p{margin:4px 0 0;overflow-wrap:anywhere}
+.cm-logo{flex:none;width:52px;height:52px;border-radius:13px;background:#17191d;position:relative;overflow:hidden;box-shadow:inset 0 0 0 3px #4a4f56}
+.cm-logo::before{content:"";position:absolute;left:8px;right:8px;top:13px;height:32px;border-radius:32px 32px 0 0;border:4px solid #2148b8;border-bottom:0}
+.cm-logo span{position:absolute;left:24px;bottom:8px;width:3px;height:28px;background:#d42a1e;border-radius:2px;transform-origin:bottom center;transform:rotate(-6deg)}
+.cm-last{margin:0;font-size:14px;color:var(--color-fg-muted)}
+.cm-tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:#1b1f25;border:1px solid var(--color-border-line)}
+.cm-tab{font:inherit;font-size:15px;font-weight:600;min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--color-fg-muted);cursor:pointer}
+.cm-tab[aria-selected=true]{background:#2d333c;color:var(--color-fg)}
+.cm-sec{display:grid;gap:var(--cds-gap-lg)}
+.cm-unit{background:#17191d;border-radius:22px;padding:clamp(12px,3vw,26px);display:grid;gap:18px;border:1px solid #262a30}
+.cm-bezel{position:relative;border-radius:22px;padding:clamp(14px,3vw,26px);background:linear-gradient(180deg,#8b9097,#4a4f56 55%,#3a3e44);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.cm-screw{position:absolute;width:12px;height:12px;border-radius:50%;border:2px solid #d9dde2;background:#2b2e33}
+.cm-screw.a{left:8px;top:8px}.cm-screw.b{right:8px;top:8px}.cm-screw.c{left:8px;bottom:8px}.cm-screw.d{right:8px;bottom:8px}
+.cm-frame{border-radius:14px;background:#1d1f23;padding:8px;box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+.cm-face{border-radius:8px 8px 0 0;background:radial-gradient(ellipse at 30% 20%,#fbf6e4,#efe4c2 70%,#e6d8ad);position:relative;aspect-ratio:900/470}
+.cm-face svg{position:absolute;inset:0;width:100%;height:100%}
+.cm-plate{background:linear-gradient(180deg,#26282c,#101113);border-radius:0 0 8px 8px;text-align:center;padding:10px 6px;font-weight:700;letter-spacing:.12em;font-size:clamp(12px,2.6vw,22px);color:#f3ecd8}
+.cm-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cm-stat b{display:block;font-size:clamp(24px,7vw,46px);line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cm-stat span{display:block;color:#c9ccd1;font-size:15px;margin-top:4px}
+.cm-note{color:#9a9ea5;font-style:italic;font-size:15px;margin:-6px 0 0}
+.cm-rule{border:0;border-top:1px solid #33363b;margin:0}
+.cm-fh{color:#c9ccd1;font-weight:600;font-size:15px;margin:0 0 6px}
+.cm-factors{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.cm-factors li{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:8px;border-left:3px solid transparent}
+.cm-factors li.chg{background:#26292e;border-left-color:var(--amber)}
+.cm-dot{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #1c1e22;box-shadow:0 0 0 1px #4a4e55}
+.cm-dot.y27{background:var(--blue)}.cm-dot.y28{background:#8d939c}.cm-dot.mix{background:var(--amber)}
+.cm-fname{flex:1;font-size:17px}
+.cm-fdir{text-align:right;color:#c9ccd1;font-size:15px;white-space:nowrap}
+.cm-fdir em{display:block;font-style:normal;color:var(--amber);font-size:13px}
+.cm-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:#c9ccd1}
+.cm-foot b{color:#f2f2f2}
+.cm-why{font-size:15px;color:#c9ccd1;margin:0}
+.cm-own{display:inline-block;font-size:12px;font-weight:600;color:#17191d;background:var(--amber);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.cm-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #2f353e;display:grid;gap:14px}
+.cm-tl li{position:relative;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.cm-tl li::before{content:"";position:absolute;left:-25px;top:5px;width:12px;height:12px;border-radius:50%;background:#59606b;border:2px solid var(--color-panel)}
+.cm-tl li.today::before{background:var(--color-ok)}
+.cm-tl li.win27::before{background:var(--blue)}
+.cm-tl li.win28::before{background:#8d939c}
+.cm-tl li.past{opacity:.5}
+.cm-tl b{display:block;font-size:15px}
+.cm-tl span{font-size:13px;color:var(--color-fg-muted)}
+.cm-tl em{font-style:normal;font-size:13px;color:var(--color-fg-muted);white-space:nowrap}
+.cm-fold{border:1px solid var(--color-border-line);border-radius:14px;background:var(--color-panel);padding:0 clamp(14px,3vw,22px)}
+.cm-fold summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;cursor:pointer;font-size:17px;font-weight:600;list-style:none}
+.cm-fold summary::-webkit-details-marker{display:none}
+.cm-fold summary::after{content:"›";font-size:26px;line-height:1;color:var(--color-fg-muted);transform:rotate(90deg)}
+.cm-fold[open] summary::after{transform:rotate(-90deg)}
+.cm-fold[open]{padding-bottom:clamp(14px,3vw,22px)}
+.cm-fold summary .cm-muted{margin-left:auto;font-weight:400}
+.cm-form{display:grid;gap:6px}
+.cm-form label{font-size:14px;color:var(--color-fg-muted);margin-top:6px}
+.cm-form input,.cm-search{font:inherit;font-size:16px;padding:10px 12px;border-radius:9px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);width:100%}
+.cm-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cm-btn{font:inherit;font-size:14px;min-height:42px;padding:6px 14px;border-radius:9px;border:1px solid var(--color-border-line);background:#20242b;color:var(--color-fg);cursor:pointer}
+.cm-btn.on{border-color:var(--color-ok);color:var(--color-ok)}
+.cm-btn.warn{border-color:var(--color-bad);color:var(--color-bad)}
+.cm-primary{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg);font-weight:600}
+.cm-ok{color:var(--color-ok);font-size:14px;margin:4px 0 0}
+.cm-err{color:var(--color-bad);font-size:14px;margin:4px 0 0}
+.cm-share img{display:block;width:100%;max-width:420px;border-radius:12px;border:1px solid var(--color-border-line);-webkit-touch-callout:default}
+.cm-chips{display:flex;flex-wrap:wrap;gap:8px}
+.cm-chip{font:inherit;font-size:14px;min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);cursor:pointer}
+.cm-chip[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.cm-chip.mk{border-style:dashed}
+.cm-news{display:grid;gap:var(--cds-gap-lg)}
+.cm-dig h3{color:var(--color-fg-muted);font-weight:500}
+.cm-dig ol{margin:0;padding-left:1.2em;display:grid;gap:16px}
+.cm-dig li b{display:block}
+.cm-dig p{margin:2px 0}
+.cm-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.cm-tag{display:inline-block;font-size:12px;color:var(--color-fg-muted);border:1px solid var(--color-border-line);border-radius:999px;padding:0 8px}
+.cm-tag.mk{color:#c7b8ff;border-color:#4b3f7a}
+.cm-tag.watch{color:#fff;background:#b3261e;border-color:#b3261e;font-weight:600}
+.cm-tag.unc{color:var(--amber);border-color:var(--amber)}
+.cm-weekly p{margin:6px 0;white-space:pre-line}
+.cm-fig{position:relative;min-height:240px}
+.cm-fig svg{display:block;width:100%;height:240px;overflow:visible}
+.cm-fig text{fill:var(--cds-text-secondary);font-size:12px}
+.cm-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:10px;padding:6px 10px;font-size:13px;max-width:240px;color:var(--color-fg)}
+.cm-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--color-fg-muted);margin-top:6px}
+.cm-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.cm-scroll{overflow-x:auto}
+.cm table{width:100%;border-collapse:collapse;font-size:14px}
+.cm th,.cm td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.cm th{color:var(--color-fg-muted);font-weight:500}
+.cm td.n,.cm th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cm td.t{white-space:nowrap}
+.cm-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cm-trow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px;border:1px solid var(--color-border-line);border-radius:12px;background:var(--color-bg)}
+.cm-trow.off{opacity:.55}
+.cm-tname{flex:1 1 200px}
+.cm-tname b{display:block}
+.cm-tname span{color:var(--color-fg-muted);font-size:13px}
+@media(min-width:900px){.cm-two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--cds-gap-lg);align-items:start}}
+@media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:14px}}
+</style>
+
+<div class="cm">
+  <header class="cm-head" id="title">
+    <div class="cm-logo" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Prophecy Scanner</h1>
+      <p class="cm-muted">Prophetic news scanned every morning and afternoon · THE FINAL SEVEN YEARS</p>
+    </div>
+  </header>
+  <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
+
+  <nav class="cm-tabs" role="tablist" aria-label="Sections">
+    <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="news" aria-selected="false">News</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="history" aria-selected="false">History</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="topics" aria-selected="false">Topics</button>
+  </nav>
+
+  <section class="cm-sec" id="meter" data-panel="meter">
+    <div class="cm-unit" aria-label="Daniel 9:27 Covenant Meter">
+      <div class="cm-bezel">
+        <span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span>
+        <div class="cm-frame">
+          <div class="cm-face" data-draw="dial" data-source="readings"></div>
+          <div class="cm-plate">DANIEL 9:27 COVENANT METER</div>
+        </div>
+      </div>
+      <div class="cm-stats">
+        <div class="cm-stat"><b data-draw="big" data-source="readings" data-field="reading">—</b><span>lean toward August 2027</span></div>
+        <div class="cm-stat"><b data-draw="delta">—</b><span data-draw="delta-since">—</span></div>
+        <div class="cm-stat"><b data-draw="days">—</b><span>days to Aug 14, 2027</span></div>
+      </div>
+      <p class="cm-note">My reading of the two windows</p>
+      <hr class="cm-rule">
+      <div>
+        <p class="cm-fh">Factors I'm watching</p>
+        <ul class="cm-factors" data-draw="factors" data-source="readings"></ul>
+      </div>
+      <p class="cm-why" data-draw="why">—</p>
+      <hr class="cm-rule">
+      <div class="cm-foot"><b>THE FINAL SEVEN YEARS</b><span data-draw="updated">—</span></div>
+    </div>
+
+    <div class="cm-card" id="timeline">
+      <h2>Key dates</h2>
+      <ul class="cm-tl" data-draw="timeline" data-source="dates"></ul>
+    </div>
+
+
+    <details class="cm-fold cm-share" id="share">
+      <summary><span>Meter image for Facebook</span></summary>
+      <p class="cm-muted">The current meter as a picture. Press and hold it to save it to Photos, or use Save image.</p>
+      <div data-draw="share-img" data-source="readings"></div>
+      <div class="cm-row" style="margin-top:10px"><button type="button" class="cm-btn" id="share-save" hidden>Save image</button></div>
+      <p class="cm-err" id="share-err" hidden>Saving isn't available here. Press and hold the image instead.</p>
+    </details>
+  </section>
+
+  <section class="cm-sec" id="news" data-panel="news" hidden>
+    <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
+    <input class="cm-search" id="q" type="search" placeholder="Search headlines, e.g. Ra'am" aria-label="Search headlines" autocomplete="off">
+    <div class="cm-chips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
+    <div class="cm-chips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
+    <div class="cm-news" data-draw="news" data-source="headlines"></div>
+  </section>
+
+  <section class="cm-sec" id="history" data-panel="history" hidden>
+    <div class="cm-card">
+      <h2>Reading over time</h2>
+      <p class="cm-muted">% toward 2027 at each scan. Above 50 leans 2027, below 50 leans 2028.</p>
+      <div class="cm-fig" data-draw="trend" data-source="readings"></div>
+      <div class="cm-legend"><span><i style="background:var(--blue)"></i>Scan</span><span><i style="background:var(--amber)"></i>Your reading</span></div>
+    </div>
+    <div class="cm-card">
+      <h2>Reading history</h2>
+      <div class="cm-scroll">
+        <table data-source="readings" data-row-key="id">
+          <thead><tr><th data-field="label">Checked</th><th data-field="run">Source</th><th class="n" data-field="reading">Reading %</th><th class="n" data-field="change">Change</th><th data-field="reason">Why</th></tr></thead>
+          <tbody data-draw="hist"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-sec" id="topics" data-panel="topics" hidden>
+    <div class="cm-two">
+      <div class="cm-card">
+        <h2>Topics I'm tracking</h2>
+        <p class="cm-muted">The topics each morning and afternoon scan searches. Headlines are summaries; each links to the original reporting.</p>
+        <ul class="cm-list" data-draw="topics" data-source="topics"></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="cm-pfoot">
+    <p>Prophecy Scanner by Richard J. Allinson · <b>THE FINAL SEVEN YEARS</b></p>
+    <p class="cm-muted">Headlines are short summaries of published reporting, with links to the original sources. The Covenant Meter is a personal reading of two windows, not a prediction. <span data-draw="site-updated"></span></p>
+  </footer>
+</div>
+
+<script>
+{
+  const TARGET = Date.UTC(2027, 7, 14);
+  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple'];
+  const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rowsOf = id => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : null; };
+  const list = v => Array.isArray(v) ? v : (typeof v === 'string' && v ? (() => { try { const x = JSON.parse(v); return Array.isArray(x) ? x : [v]; } catch { return [v]; } })() : []);
+  const isOn = t => !(t.on === false || t.on === 'false');
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  window.cm = {
+    rows() {
+      const r = rowsOf('readings'); if (!r) return null;
+      return r.map(x => ({...x, reading: Number(x.reading), change: Number(x.change || 0)})).filter(x => x.at && !isNaN(x.reading)).sort((a, b) => String(a.at).localeCompare(String(b.at)));
+    },
+    last() { const r = cm.rows(); return r && r.length ? r[r.length - 1] : null; },
+    prev() { const r = cm.rows(); return r && r.length > 1 ? r[r.length - 2] : null; },
+    manual(x) { return x && (x.manual === true || x.manual === 'true' || x.run === 'Your reading'); }
+  };
+  const deltaInfo = () => {
+    const r = cm.rows(); if (!r || !r.length) return null;
+    const last = r[r.length - 1], p = [...r].reverse().find(x => x.reading !== last.reading);
+    if (!p) return {big: 'Held', since: 'no change yet'};
+    const d = last.reading - p.reading;
+    return {big: (d > 0 ? '↑ ' : '↓ ') + Math.abs(d) + ' pts', since: 'since ' + (p.day || p.label)};
+  };
+  const daysLeft = () => { const n = new Date(); return Math.max(0, Math.round((TARGET - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5)); };
+
+  dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
+
+  /* ---------- tabs ---------- */
+  const TABS = ['meter', 'news', 'history', 'topics'];
+  function show(name) {
+    if (!TABS.includes(name)) name = 'meter';
+    document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.getAttribute('data-panel') !== name; });
+    document.querySelectorAll('.cm-tab').forEach(b => { b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === name)); });
+    try { dash.setLink(name); } catch {}
+  }
+  document.querySelectorAll('.cm-tab').forEach(b => b.addEventListener('click', () => { show(b.getAttribute('data-tab')); }));
+  show((location.hash || '').slice(1));
+
+  /* ---------- dial ---------- */
+  const DW = 900, DH = 470, CX = 450, CY = 470, R = 330, A = 62 * Math.PI / 180;
+  const ang = p => -A + (100 - Math.max(0, Math.min(100, p))) / 100 * 2 * A;
+  const pt = (a, r) => [CX + r * Math.sin(a), CY - r * Math.cos(a)];
+  function dialSVG(reading, needleDeg) {
+    const arc = (a0, a1, c) => { const [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R); return `<path d="M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}" stroke="${c}" stroke-width="14" fill="none"/>`; };
+    let s = arc(-A, 0, '#2148b8') + arc(0, A, '#4f5560');
+    for (let p = 0; p <= 100; p += 5) {
+      const a = ang(p), major = p % 25 === 0, end = p === 0 || p === 100;
+      const [x1, y1] = pt(a, R - 12), [x2, y2] = pt(a, R - (end ? 70 : major ? 58 : 38));
+      s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1b1b1b" stroke-width="${major ? 5 : 2.5}"/>`;
+    }
+    const F = 'font-family="Helvetica Neue, Arial, sans-serif"';
+    s += `<text x="70" y="92" font-size="62" font-weight="700" fill="#6b8fd6" ${F}>2027</text>
+      <text x="70" y="130" font-size="26" fill="#6a6a6a" ${F}>Aug 14–30</text>
+      <text x="830" y="92" font-size="62" font-weight="700" fill="#3d434d" text-anchor="end" ${F}>2028</text>
+      <text x="830" y="130" font-size="26" fill="#3d434d" text-anchor="end" ${F}>Sep 2–18</text>
+      <text x="${CX}" y="120" font-size="32" font-weight="500" fill="#1b1b1b" text-anchor="middle" ${F}>50/50</text>
+      <text x="185" y="400" font-size="34" fill="#1b1b1b" text-anchor="middle" ${F}>2027 lean</text>
+      <text x="715" y="400" font-size="34" fill="#1b1b1b" text-anchor="middle" ${F}>2028 lean</text>`;
+    if (reading != null) {
+      const deg = needleDeg != null ? needleDeg : ang(reading) * 180 / Math.PI;
+      s += `<g class="cm-needle" transform="rotate(${deg} ${CX} ${CY})"><line x1="${CX}" y1="${CY}" x2="${CX}" y2="${CY - R + 115}" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="${CX}" y1="${CY - R + 115}" x2="${CX}" y2="${CY - R + 8}" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="${CX}" cy="${CY}" r="10" fill="#121212"/></g>`;
+    }
+    return s;
+  }
+  let swung = false;
+  dash.draw('dial', box => {
+    const last = cm.last(), prev = cm.prev();
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', `0 0 ${DW} ${DH}`); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', last ? `Needle at ${last.reading}% toward 2027` : 'Covenant Meter dial');
+    const target = last ? ang(last.reading) * 180 / Math.PI : null;
+    const startDeg = (!swung && last && prev && prev.reading !== last.reading && !reduce()) ? ang(prev.reading) * 180 / Math.PI : target;
+    svg.innerHTML = dialSVG(last ? last.reading : null, startDeg);
+    box.replaceChildren(svg);
+    if (last && startDeg !== target) {
+      swung = true;
+      const g = svg.querySelector('.cm-needle'); const t0 = performance.now(), dur = 1600;
+      const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); g.setAttribute('transform', `rotate(${startDeg + (target - startDeg) * e} ${CX} ${CY})`); if (k < 1) requestAnimationFrame(step); };
+      setTimeout(() => requestAnimationFrame(step), 350);
+    } else if (last) swung = true;
+  });
+
+  dash.draw('big', e => { const l = cm.last(); if (!l) { e.textContent = '—'; return; } e.setAttribute('data-where', 'id=' + encodeURIComponent(l.id)); e.textContent = l.reading + '%'; });
+  dash.draw('delta', e => { const d = deltaInfo(); e.textContent = d ? d.big : '—'; });
+  dash.draw('delta-since', e => { const d = deltaInfo(); e.textContent = d ? d.since : '—'; });
+  dash.draw('days', e => { e.textContent = String(daysLeft()); });
+  dash.draw('factors', box => {
+    box.replaceChildren(); const l = cm.last(); if (!l) return;
+    list(l.factors).forEach(f => {
+      const li = el('li'), dir = String(f.direction || ''), chg = f.changed === true || f.changed === 'true';
+      if (chg) li.className = 'chg';
+      const d = el('span', 'cm-fdir', dir); if (chg) d.append(el('em', '', 'changed'));
+      li.append(el('span', 'cm-dot ' + (/2027/.test(dir) ? 'y27' : /2028/.test(dir) ? 'y28' : 'mix')), el('span', 'cm-fname', f.name || ''), d);
+      box.append(li);
+    });
+  });
+  dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Your reading')); });
+  dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
+  dash.draw('last-scan', e => { const r = cm.rows(); const s = r && [...r].reverse().find(x => !cm.manual(x)); e.textContent = s ? 'Last scan: ' + (s.label || '') : (r ? 'No scans yet.' : '—'); });
+
+  /* ---------- timeline ---------- */
+  const fmtD = iso => { const [y, m, d] = String(iso).split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'}); };
+  const dayNum = iso => { const [y, m, d] = String(iso).split('-').map(Number); return Date.UTC(y, m - 1, d) / 864e5; };
+  dash.draw('timeline', box => {
+    box.replaceChildren();
+    const d = rowsOf('dates');
+    if (!d) { box.append(el('li', '', dash.data('dates').status === 'error' ? 'Dates didn’t load.' : '—')); return; }
+    const n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5;
+    const items = d.filter(x => /^\d{4}-\d{2}-\d{2}$/.test(String(x.date))).map(x => ({...x, n: dayNum(x.date), e: x.end ? dayNum(x.end) : dayNum(x.date)}));
+    items.push({label: 'Today', n: today, e: today, today: true});
+    items.sort((a, b) => a.n - b.n || (a.today ? -1 : 1));
+    items.forEach(x => {
+      const li = el('li', x.today ? 'today' : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
+      const left = el('div'); left.append(el('b', '', x.label || ''));
+      if (!x.today) left.append(el('span', '', fmtD(x.date) + (x.end ? ' – ' + fmtD(x.end) : '') + (x.note ? ' · ' + x.note : '')));
+      const diff = Math.round(x.n - today);
+      const right = el('em', '', x.today ? n.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : x.e < today ? 'passed' : diff <= 0 ? 'now' : 'in ' + diff + ' day' + (diff === 1 ? '' : 's'));
+      if (!x.today) { li.setAttribute('data-source', 'dates'); li.setAttribute('data-field', 'label'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id)); }
+      li.append(left, right); box.append(li);
+    });
+  });
+
+  /* ---------- share image ---------- */
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+  function shareSVG(l) {
+    const W = 1080, d = deltaInfo() || {big: '', since: ''}, f = list(l.factors);
+    const H = 1000 + f.length * 70 + 120;
+    const FF = 'font-family="Helvetica Neue, Arial, sans-serif"';
+    let s = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+      <defs><linearGradient id="bz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b9097"/><stop offset=".55" stop-color="#4a4f56"/><stop offset="1" stop-color="#3a3e44"/></linearGradient>
+      <radialGradient id="fc" cx=".3" cy=".2" r="1"><stop offset="0" stop-color="#fbf6e4"/><stop offset=".7" stop-color="#efe4c2"/><stop offset="1" stop-color="#e6d8ad"/></radialGradient></defs>
+      <rect width="${W}" height="${H}" fill="#17191d"/>
+      <rect x="40" y="40" width="1000" height="640" rx="30" fill="url(#bz)"/>
+      ${[[60, 60], [1020, 60], [60, 660], [1020, 660]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="#2b2e33" stroke="#d9dde2" stroke-width="3"/>`).join('')}
+      <rect x="76" y="76" width="928" height="568" rx="18" fill="#1d1f23"/>
+      <rect x="86" y="86" width="908" height="474" rx="10" fill="url(#fc)"/>
+      <svg x="86" y="86" width="908" height="474" viewBox="0 0 ${DW} ${DH}">${dialSVG(l.reading)}</svg>
+      <rect x="86" y="560" width="908" height="74" fill="#141518"/>
+      <text x="540" y="609" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="5" fill="#f3ecd8" ${FF}>DANIEL 9:27 COVENANT METER</text>
+      <text x="40" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(l.reading)}%</text>
+      <text x="40" y="836" font-size="26" fill="#c9ccd1" ${FF}>lean toward August 2027</text>
+      <text x="400" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(d.big)}</text>
+      <text x="400" y="836" font-size="26" fill="#c9ccd1" ${FF}>${esc(d.since)}</text>
+      <text x="760" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${daysLeft()}</text>
+      <text x="760" y="836" font-size="26" fill="#c9ccd1" ${FF}>days to Aug 14, 2027</text>
+      <text x="40" y="890" font-size="26" font-style="italic" fill="#9a9ea5" ${FF}>My reading of the two windows</text>
+      <line x1="40" x2="1040" y1="925" y2="925" stroke="#33363b" stroke-width="2"/>
+      <text x="40" y="975" font-size="26" font-weight="600" fill="#c9ccd1" ${FF}>Factors I'm watching</text>`;
+    f.forEach((x, i) => {
+      const y = 1000 + i * 70, dir = String(x.direction || ''), chg = x.changed === true || x.changed === 'true';
+      const col = /2027/.test(dir) ? '#4c86f5' : /2028/.test(dir) ? '#8d939c' : '#e3a72f';
+      if (chg) s += `<rect x="40" y="${y}" width="1000" height="62" rx="10" fill="#26292e"/><rect x="40" y="${y}" width="5" height="62" fill="#e3a72f"/>`;
+      s += `<circle cx="78" cy="${y + 31}" r="14" fill="${col}" stroke="#4a4e55" stroke-width="2"/>
+        <text x="110" y="${y + 42}" font-size="32" fill="#f2f2f2" ${FF}>${esc(x.name)}</text>
+        <text x="1024" y="${y + (chg ? 32 : 42)}" font-size="26" fill="#c9ccd1" text-anchor="end" ${FF}>${esc(dir)}</text>
+        ${chg ? `<text x="1024" y="${y + 56}" font-size="20" fill="#e3a72f" text-anchor="end" ${FF}>changed</text>` : ''}`;
+    });
+    const fy = 1000 + f.length * 70 + 30;
+    s += `<line x1="40" x2="1040" y1="${fy}" y2="${fy}" stroke="#33363b" stroke-width="2"/>
+      <text x="40" y="${fy + 55}" font-size="26" font-weight="700" fill="#f2f2f2" ${FF}>THE FINAL SEVEN YEARS</text>
+      <text x="1040" y="${fy + 55}" font-size="26" fill="#c9ccd1" text-anchor="end" ${FF}>Update ${esc(l.day || l.label || '')}</text></svg>`;
+    return {s, W, H};
+  }
+  let shareBlob = null, shareName = 'Covenant Meter.png';
+  dash.draw('share-img', box => {
+    const l = cm.last();
+    if (!l) { box.textContent = '—'; return; }
+    const {s, W, H} = shareSVG(l);
+    const img = new Image(); img.alt = 'Covenant Meter at ' + l.reading + '% toward 2027';
+    const src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
+    shareName = 'Covenant Meter ' + String(l.day || '').replace(/[^A-Za-z0-9 ]/g, '') + '.png';
+    const tmp = new Image();
+    tmp.onload = () => {
+      try {
+        const c = document.createElement('canvas'); c.width = W; c.height = H;
+        c.getContext('2d').drawImage(tmp, 0, 0);
+        img.src = c.toDataURL('image/png');
+        c.toBlob(b => { shareBlob = b; }, 'image/png');
+      } catch { img.src = src; }
+    };
+    tmp.onerror = () => { img.src = src; };
+    tmp.src = src;
+    box.replaceChildren(img);
+  });
+  (async () => {
+    try { const dl = await claude.use('downloads'); if (dl) document.querySelectorAll('#share-save').forEach(b => { b.hidden = false; }); } catch {}
+  })();
+  document.querySelectorAll('#share-save').forEach(b => b.addEventListener('click', async () => {
+    let ok = true;
+    try { const dl = await claude.use('downloads'); if (!dl || !shareBlob) throw 0; await dl.save({filename: shareName, data: shareBlob}); } catch (e) { ok = !!(e && e.code === 'cancelled'); }
+    document.querySelectorAll('#share-err').forEach(p => { p.hidden = ok; });
+  }));
+
+  /* ---------- writes ---------- */
+  async function write(fn, errId, okId) {
+    let ok = true;
+    try { const db = await claude.use('db'); if (!db) throw 0; await fn(db); } catch { ok = false; }
+    document.querySelectorAll('#' + errId).forEach(p => { p.hidden = ok; });
+    if (okId) document.querySelectorAll('#' + okId).forEach(p => { p.hidden = !ok; });
+    return ok;
+  }
+  const field = id => document.getElementById(id);
+
+  /* ---------- own reading ---------- */
+  document.querySelectorAll('#ov-form').forEach(f => f.addEventListener('submit', ev => {
+    ev.preventDefault();
+    const v = Math.round(Number(field('ov-val').value));
+    if (!(v >= 0 && v <= 100)) return;
+    const l = cm.last(), now = new Date();
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', {timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(now).map(p => [p.type, p.value]));
+    const id = `${parts.year}-${parts.month}-${parts.day}-${parts.hour}${parts.minute}-mine`;
+    const label = now.toLocaleString('en-US', {timeZone: 'America/Toronto', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}).replace(/,(?=[^,]*$)/, '');
+    const day = now.toLocaleDateString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric'});
+    const factors = list(l && l.factors).map(x => ({name: x.name, direction: x.direction, changed: false}));
+    const note = field('ov-note').value.trim();
+    write(db => db.doc('data/meter/readings/' + id).set({at: now.toISOString(), label, day, run: 'Your reading', manual: true, reading: v, change: l ? v - l.reading : 0, reason: note || 'Set by Richard.', factors}), 'ov-err', 'ov-ok')
+      .then(ok => { if (ok) { swung = false; f.reset(); } });
+  }));
+
+  /* ---------- news ---------- */
+  let pickT = '', pickM = '';
+  dash.draw('chips', box => {
+    box.replaceChildren(); const t = rowsOf('topics'); if (!t) return;
+    const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
+    mk('All topics', '');
+    [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).filter(isOn).forEach(x => mk(x.name || '', x.name || ''));
+  });
+  dash.draw('mchips', box => {
+    box.replaceChildren();
+    const mk = (label, val) => { const b = el('button', 'cm-chip mk', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickM === val)); b.onclick = () => { pickM = pickM === val ? '' : val; dash.draw('mchips'); dash.draw('news'); }; box.append(b); };
+    MARKERS.forEach(m => mk(m, m));
+  });
+  document.querySelectorAll('#q').forEach(q => q.addEventListener('input', () => dash.draw('news')));
+  dash.draw('news', box => {
+    const d = dash.data('headlines'); box.replaceChildren();
+    if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Headlines didn’t load.' : '—'; return; }
+    const q = ((field('q') || {}).value || '').trim().toLowerCase();
+    let rows = d.data;
+    if (pickT) rows = rows.filter(h => h.topic === pickT);
+    if (pickM) rows = rows.filter(h => list(h.markers).includes(pickM));
+    if (q) rows = rows.filter(h => [h.headline, h.summary, h.source, h.topic].join(' ').toLowerCase().includes(q));
+    if (!rows.length) { box.textContent = (q || pickT || pickM) ? 'No headlines match.' : 'No headlines yet. They appear after the next scan.'; return; }
+    const groups = d3.groups(rows, h => h.digest).map(([k, v]) => ({k, v: v.sort((a, b) => Number(a.rank) - Number(b.rank))}))
+      .sort((a, b) => String(b.v[0].at).localeCompare(String(a.v[0].at))).slice(0, (q || pickT || pickM) ? 60 : 4);
+    groups.forEach(g => {
+      const card = el('div', 'cm-card cm-dig'); card.append(el('h3', '', g.v[0].digestLabel || g.k));
+      const ol = el('ol');
+      g.v.forEach(it => {
+        const li = el('li'); li.setAttribute('data-source', 'headlines'); li.setAttribute('data-field', 'headline'); li.setAttribute('data-where', 'id=' + encodeURIComponent(it.id));
+        const tags = el('div', 'cm-tags');
+        list(it.watch).forEach(w => tags.append(el('span', 'cm-tag watch', 'Watch: ' + w)));
+        if (it.topic) tags.append(el('span', 'cm-tag', it.topic));
+        list(it.markers).forEach(m => tags.append(el('span', 'cm-tag mk', m)));
+        if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
+        const s = el('p', 'cm-muted'), url = String(it.url || '');
+        if (/^https?:\/\//.test(url)) { const a = el('a', '', it.source || 'Source'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; s.append(a); } else s.textContent = it.source || '';
+        li.append(tags, el('b', '', it.headline || ''), el('p', '', it.summary || ''), s); ol.append(li);
+      });
+      card.append(ol); box.append(card);
+    });
+  });
+  dash.draw('weekly', box => {
+    box.replaceChildren();
+    const w = rowsOf('weekly');
+    if (!w) { box.textContent = '—'; return; }
+    if (!w.length) { box.append(el('h2', '', 'Weekly summary'), el('p', 'cm-muted', 'The first weekly summary arrives Sunday morning.')); return; }
+    const x = [...w].sort((a, b) => String(b.at).localeCompare(String(a.at)))[0];
+    box.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
+    box.append(el('h2', '', x.title || 'Weekly summary'), el('p', 'cm-muted', x.weekOf || ''), el('p', '', x.text || ''));
+  });
+
+  /* ---------- history ---------- */
+  dash.draw('trend', box => {
+    const r = cm.rows(); box.replaceChildren();
+    if (!r) { box.textContent = dash.data('readings').status === 'error' ? 'The readings didn’t load.' : '—'; return; }
+    if (!r.length) { box.textContent = 'No readings yet.'; return; }
+    const W = box.clientWidth || 600, H = 240, m = {t: 16, r: 44, b: 28, l: 34};
+    const xs = r.map(d => new Date(d.at));
+    let x0 = d3.min(xs), x1 = d3.max(xs); if (+x0 === +x1) { x0 = new Date(+x0 - 864e5); x1 = new Date(+x1 + 864e5); }
+    const x = d3.scaleTime().domain([x0, x1]).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([Math.min(45, d3.min(r, d => d.reading) - 3), Math.max(58, d3.max(r, d => d.reading) + 3)]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Covenant Meter readings, latest ${r[r.length - 1].reading}% toward 2027`);
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 520 ? 3 : 5).tickSizeOuter(0)).call(g => g.selectAll('.domain,line').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r))).call(g => g.select('.domain').remove()).call(g => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(50)).attr('y2', y(50)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 4');
+    svg.append('text').attr('x', W - m.r + 4).attr('y', y(50) + 4).text('Even');
+    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--blue)').attr('stroke-width', 2.5).attr('d', d3.line().x(d => x(new Date(d.at))).y(d => y(d.reading)));
+    const tip = el('div', 'cm-tip'); tip.hidden = true; box.append(tip);
+    svg.selectAll('circle').data(r).join('circle').attr('cx', d => x(new Date(d.at))).attr('cy', d => y(d.reading)).attr('r', d => cm.manual(d) ? 7 : 5)
+      .style('fill', d => cm.manual(d) ? 'var(--amber)' : 'var(--blue)').style('stroke', 'var(--color-bg)').attr('stroke-width', 2).style('cursor', 'pointer')
+      .on('pointerenter', (ev, d) => {
+        tip.replaceChildren(el('b', '', d.reading + '% · ' + (d.label || '')), el('div', '', (cm.manual(d) ? 'Your reading. ' : '') + (d.reason || '')));
+        tip.hidden = false;
+        const px = x(new Date(d.at)) * box.clientWidth / W;
+        tip.style.left = Math.max(0, Math.min(px + 8, box.clientWidth - 250)) + 'px'; tip.style.top = Math.max(0, y(d.reading) - 60) + 'px';
+      }).on('pointerleave', () => { tip.hidden = true; });
+    const l = r[r.length - 1];
+    svg.append('text').attr('x', x(new Date(l.at)) + 8).attr('y', y(l.reading) - 8).style('fill', 'var(--color-fg)').text(l.reading + '%');
+  });
+  dash.draw('hist', box => {
+    const r = cm.rows(); box.replaceChildren(); if (!r) return;
+    r.slice().reverse().forEach(d => {
+      const tr = el('tr'); tr.setAttribute('data-key', encodeURIComponent(d.id));
+      const ch = d.change === 0 ? 'Held' : (d.change > 0 ? '+' : '−') + Math.abs(d.change);
+      [[d.label, 't'], [d.run, ''], [String(d.reading), 'n'], [ch, 'n'], [d.reason, '']].forEach(([v, c]) => tr.append(el('td', c, v ?? '')));
+      box.append(tr);
+    });
+  });
+
+  /* ---------- topics ---------- */
+  const TP = 'data/scanner/topics';
+  const topicRows = () => { const t = rowsOf('topics'); return t ? [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)) : null; };
+  function resetTopicForm() {
+    const f = field('topic-form'); if (f) f.reset(); if (field('tf-id')) field('tf-id').value = '';
+    document.querySelectorAll('#tf-add').forEach(e => { e.hidden = false; });
+    document.querySelectorAll('#tf-edit,#tf-cancel').forEach(e => { e.hidden = true; });
+  }
+  const twoTap = (btn, label, fn) => {
+    btn.onclick = () => {
+      if (btn.dataset.armed) { fn(); return; }
+      btn.dataset.armed = '1'; btn.textContent = 'Tap again to remove'; btn.className = 'cm-btn warn';
+      setTimeout(() => { delete btn.dataset.armed; btn.textContent = label; btn.className = 'cm-btn'; }, 4000);
+    };
+  };
+  dash.draw('topics', box => {
+    box.replaceChildren(); const t = topicRows();
+    if (!t) { box.append(el('li', '', '—')); return; }
+    if (!t.length) { box.append(el('li', 'cm-muted', 'No topics yet. Add one with the form.')); return; }
+    t.forEach(x => {
+      const on = isOn(x), li = el('li', 'cm-trow' + (on ? '' : ' off'));
+      li.setAttribute('data-source', 'topics'); li.setAttribute('data-field', 'name'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
+      const n = el('div', 'cm-tname'); n.append(el('b', '', x.name || ''), el('span', '', x.keywords || ''));
+      const btns = el('div', 'cm-row');
+      const tog = el('button', 'cm-btn' + (on ? ' on' : ''), on ? 'On' : 'Off'); tog.type = 'button';
+      tog.onclick = () => write(db => db.doc(TP + '/' + x.id).update({on: !on}), 'tf-msg');
+      const ed = el('button', 'cm-btn', 'Edit'); ed.type = 'button';
+      ed.onclick = () => {
+        field('tf-name').value = x.name || ''; field('tf-kw').value = x.keywords || ''; field('tf-id').value = x.id;
+        document.querySelectorAll('#tf-add').forEach(e => { e.hidden = true; });
+        document.querySelectorAll('#tf-edit,#tf-cancel').forEach(e => { e.hidden = false; });
+        field('tf-name').focus();
+      };
+      const rm = el('button', 'cm-btn', 'Remove'); rm.type = 'button';
+      twoTap(rm, 'Remove', () => write(db => db.doc(TP + '/' + x.id).delete(), 'tf-msg'));
+      if (!window.READONLY) btns.append(tog, ed, rm); li.append(n, btns); box.append(li);
+    });
+  });
+  document.querySelectorAll('#topic-form').forEach(f => f.addEventListener('submit', ev => {
+    ev.preventDefault();
+    const name = field('tf-name').value.trim(), kw = field('tf-kw').value.trim(), id = field('tf-id').value;
+    if (!name) return;
+    if (id) { write(db => db.doc(TP + '/' + id).update({name, keywords: kw}), 'tf-msg').then(resetTopicForm); return; }
+    const t = topicRows() || [];
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'topic';
+    const order = t.reduce((mx, x) => Math.max(mx, Number(x.order || 0)), 0) + 1;
+    write(db => db.doc(TP + '/' + slug + '-' + Date.now().toString(36)).set({name, keywords: kw, on: true, order}), 'tf-msg').then(resetTopicForm);
+  }));
+  document.querySelectorAll('#tf-cancel').forEach(b => b.addEventListener('click', resetTopicForm));
+
+  /* ---------- watch words ---------- */
+  const WP = 'data/scanner/watch';
+  dash.draw('watch', box => {
+    box.replaceChildren(); const w = rowsOf('watch');
+    if (!w) { box.append(el('li', '', '—')); return; }
+    if (!w.length) { box.append(el('li', 'cm-muted', 'No watch words yet.')); return; }
+    [...w].sort((a, b) => String(a.term).localeCompare(String(b.term))).forEach(x => {
+      const on = isOn(x), li = el('li', 'cm-trow' + (on ? '' : ' off'));
+      li.setAttribute('data-source', 'watch'); li.setAttribute('data-field', 'term'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
+      const n = el('div', 'cm-tname'); n.append(el('b', '', x.term || ''));
+      const btns = el('div', 'cm-row');
+      const tog = el('button', 'cm-btn' + (on ? ' on' : ''), on ? 'On' : 'Off'); tog.type = 'button';
+      tog.onclick = () => write(db => db.doc(WP + '/' + x.id).update({on: !on}), 'wf-msg');
+      const rm = el('button', 'cm-btn', 'Remove'); rm.type = 'button';
+      twoTap(rm, 'Remove', () => write(db => db.doc(WP + '/' + x.id).delete(), 'wf-msg'));
+      btns.append(tog, rm); li.append(n, btns); box.append(li);
+    });
+  });
+  document.querySelectorAll('#watch-form').forEach(f => f.addEventListener('submit', ev => {
+    ev.preventDefault();
+    const term = field('wf-term').value.trim(); if (!term) return;
+    const slug = term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'watch';
+    write(db => db.doc(WP + '/' + slug + '-' + Date.now().toString(36)).set({term, on: true}), 'wf-msg').then(ok => { if (ok) f.reset(); });
+  }));
+}
+</script>
+
+</body>
+</html>
