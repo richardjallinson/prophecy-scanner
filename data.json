@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:05:49+00:00",
+ "updated": "2026-12-04T06:31:42+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -121,6 +121,43 @@
    "reason": "Held. Quiet 1.5-hour window: Eisenkot–UTJ deal still awaiting rabbis' approval before Sunday deadline; Iran blockade standoff continues; unconfirmed report of Israeli push for Iran operation.",
    "run": "On demand",
    "id": "2026-12-04-0105"
+  },
+  {
+   "at": "2026-12-04T06:31:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 1:31 AM EST",
+   "reading": 52,
+   "reason": "Held. No new reporting in the 25 minutes since the last scan; Eisenkot–UTJ deal still awaiting rabbis' decision before Sunday's mandate deadline.",
+   "run": "On demand",
+   "id": "2026-12-04-0131"
   }
  ],
  "headlines": [
@@ -268,6 +305,21 @@
    "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days-",
    "watch": [],
    "id": "2026-12-04-0105-4"
+  },
+  {
+   "at": "2026-12-04T06:31:00Z",
+   "digest": "2026-12-04-0131",
+   "digestLabel": "Fri Dec 4, 1:31 AM EST · On demand",
+   "headline": "Eisenkot's government plans still on hold awaiting rabbis' decision",
+   "markers": [],
+   "rank": 1,
+   "source": "Ynet",
+   "summary": "No change since the last scan: the Change Bloc is waiting on ultra-Orthodox rabbis to approve the UTJ deal before Eisenkot's mandate reportedly expires Sunday.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.ynetnews.com/article/sjmjts2k7g",
+   "watch": [],
+   "id": "2026-12-04-0131-1"
   }
  ],
  "topics": [
