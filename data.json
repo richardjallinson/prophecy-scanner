@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:34:29+00:00",
+ "updated": "2026-12-05T11:45:57+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -306,6 +306,43 @@
    "reason": "Held. A US F-16 downed near Hormuz (Iran suspected) reinforces the Iran factor's existing direction; Eisenkot is pressing ahead but no government has formed.",
    "run": "On demand",
    "id": "2026-12-04-2333"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "change": 0,
+   "day": "Dec 5",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Sat Dec 5, 6:44 AM EST",
+   "reading": 52,
+   "reason": "Held. Eisenkot readies a minority emergency government and may seek a swearing-in Monday, but nothing has formed; a 30–60 day Gaza force timeline reinforces the existing direction.",
+   "run": "Morning",
+   "id": "2026-12-05-0644"
   }
  ],
  "headlines": [
@@ -696,9 +733,123 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/",
    "watch": [],
    "id": "2026-12-04-2333-3"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Eisenkot promises 'good news in the coming days,' readies minority emergency government",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Eisenkot says he will bring a minority national emergency government to a Knesset vote if a broad coalition fails; he reportedly discussed an extension of up to 14 days with Herzog, and Hebrew reports say he favors a Monday swearing-in. The Washington Post reports he rebuffed Netanyahu's late unity offer.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+   "watch": [],
+   "id": "2026-12-05-0644-1"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Iran claims the downed US F-16 was hit by another US F-16",
+   "markers": [],
+   "rank": 2,
+   "source": "Al Jazeera",
+   "summary": "Iran's joint military command cites air-defence data for a friendly-fire claim; Mehr retracted an earlier report that Iran shot it down. Trump says the cause is unclear.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+   "watch": [],
+   "id": "2026-12-05-0644-2"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Houthis target Riyadh for a third straight night",
+   "markers": [],
+   "rank": 3,
+   "source": "Gulf News",
+   "summary": "The Saudi-led coalition again reports intercepting a missile aimed at the Saudi capital.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+   "watch": [],
+   "id": "2026-12-05-0644-3"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Board of Peace head: international force could enter Gaza in 30–60 days",
+   "markers": [],
+   "rank": 4,
+   "source": "AP via KSAT",
+   "summary": "Nickolay Mladenov told AP the stabilization force should enter within one to two months and Palestinian police training in Egypt will start very soon; a US general cites about 500 troops initially.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://ksat.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap",
+   "watch": [],
+   "id": "2026-12-05-0644-4"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "EU, UK and NATO urge Russia to set a date for peace talks",
+   "markers": [
+    "King of the north (Russia)",
+    "Mystery Babylon (EU)"
+   ],
+   "rank": 5,
+   "source": "SANA (citing European Council)",
+   "summary": "A joint statement published by the European Council followed virtual consultations including US envoys Witkoff and Kushner; November's UAE talks produced no tangible progress.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://sana.sy/en/politics/2364657/",
+   "watch": [],
+   "id": "2026-12-05-0644-5"
+  },
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Nvidia's Huang under continued scrutiny over chips reaching China",
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "rank": 6,
+   "source": "Taipei Times",
+   "summary": "Follow-up to Huang's Senate testimony acknowledging chips were smuggled via supply-chain 'leakages'; he denied Megaspeed diverted chips.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868892",
+   "watch": [],
+   "id": "2026-12-05-0644-6"
   }
  ],
- "signs": [],
+ "signs": [
+  {
+   "at": "2026-12-05T11:44:00Z",
+   "category": "Fire",
+   "digest": "2026-12-05-0644",
+   "digestLabel": "Sat Dec 5, 6:44 AM EST · Morning",
+   "headline": "Fire at Russia's Sarov nuclear research centre kills 5",
+   "kind": "sign",
+   "markers": [],
+   "place": "Sarov, Russia",
+   "rank": 1,
+   "source": "CBC",
+   "summary": "Russian officials say five workers died in a fire at the main nuclear-weapons research centre; the IAEA is seeking more information.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695",
+   "watch": [],
+   "id": "2026-12-05-0644-s1"
+  }
+ ],
  "topics": [
   {
    "name": "Board of Peace / Gaza",
