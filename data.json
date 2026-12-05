@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:45:38+00:00",
+ "updated": "2026-12-05T03:34:24+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -232,6 +232,43 @@
    "reason": "Held. Eisenkot floated an emergency government and a possible extension, but no government has formed and UTJ won't sign before Saturday night; the Gaza force timeline of 30–60 days reinforces the existing direction.",
    "run": "Afternoon",
    "id": "2026-12-04-1644"
+  },
+  {
+   "at": "2026-12-05T03:33:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 10:33 PM EST",
+   "reading": 52,
+   "reason": "Held. Six Bennett MKs now back Eisenkot and a Sunday government announcement is reported, but nothing has formed yet; no other factor moved.",
+   "run": "On demand",
+   "id": "2026-12-04-2233"
   }
  ],
  "headlines": [
@@ -529,6 +566,54 @@
    "url": "https://www.arabnews.com/middle-east/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap-3015275",
    "watch": [],
    "id": "2026-12-04-1644-4"
+  },
+  {
+   "at": "2026-12-05T03:33:00Z",
+   "digest": "2026-12-04-2233",
+   "digestLabel": "Fri Dec 4, 10:33 PM EST · On demand",
+   "headline": "Eisenkot reportedly plans to announce a government on Sunday",
+   "markers": [],
+   "rank": 1,
+   "source": "Tafs (citing Channel 12)",
+   "summary": "Channel 12 says Eisenkot will tell Herzog on Dec 6 that he has formed a government, with a swearing-in by Dec 9; Times of Israel reporting points to Monday. UTJ won't sign before Saturday night.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://tafs.uz/en/2026/12/05/gadi-eisenkot-plans-to-announce-a-formed-israeli-government-on-sunday",
+   "watch": [],
+   "id": "2026-12-04-2233-1"
+  },
+  {
+   "at": "2026-12-05T03:33:00Z",
+   "digest": "2026-12-04-2233",
+   "digestLabel": "Fri Dec 4, 10:33 PM EST · On demand",
+   "headline": "Six of Bennett's MKs break away and back Eisenkot",
+   "markers": [],
+   "rank": 2,
+   "source": "WebIndia (citing Times of Israel)",
+   "summary": "Six B'Yachad MKs split from Bennett after he opposed an Arab-backed minority government and reportedly pledged to back any Eisenkot government. Eisenkot says he will bring an emergency government to a vote if a broad one fails.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://news.webindia123.com/news/Articles/World/20261205/4528539.html",
+   "watch": [],
+   "id": "2026-12-04-2233-2"
+  },
+  {
+   "at": "2026-12-05T03:33:00Z",
+   "digest": "2026-12-04-2233",
+   "digestLabel": "Fri Dec 4, 10:33 PM EST · On demand",
+   "headline": "UK, EU and NATO press Russia to set a date for talks; Lavrov, not Putin, goes to the G20",
+   "markers": [
+    "King of the north (Russia)",
+    "Mystery Babylon (EU)"
+   ],
+   "rank": 3,
+   "source": "RTÉ",
+   "summary": "A joint statement after a virtual meeting that included US envoys urged Moscow to engage in Ukraine peace talks without delay. Lavrov will lead Russia's delegation at the G20 in Florida, Dec 14–15.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.rte.ie/news/world/2026/1204/1601776-ukraine-russia-talks/",
+   "watch": [],
+   "id": "2026-12-04-2233-3"
   }
  ],
  "topics": [
@@ -601,6 +686,14 @@
    "label": "Targeted swearing-in of Eisenkot government",
    "note": "reported target",
    "id": "eisenkot-swearing-in"
+  },
+  {
+   "date": "2026-12-14",
+   "end": "2026-12-15",
+   "kind": "event",
+   "label": "G20 summit in Florida (Lavrov, not Putin)",
+   "note": "RTÉ",
+   "id": "g20-summit-2026-12-14"
   },
   {
    "date": "2028-11-07",
