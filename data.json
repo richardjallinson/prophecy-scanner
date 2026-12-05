@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:34:24+00:00",
+ "updated": "2026-12-05T04:34:29+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -269,6 +269,43 @@
    "reason": "Held. Six Bennett MKs now back Eisenkot and a Sunday government announcement is reported, but nothing has formed yet; no other factor moved.",
    "run": "On demand",
    "id": "2026-12-04-2233"
+  },
+  {
+   "at": "2026-12-05T04:33:00Z",
+   "change": 0,
+   "day": "Dec 4",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Fri Dec 4, 11:33 PM EST",
+   "reading": 52,
+   "reason": "Held. A US F-16 downed near Hormuz (Iran suspected) reinforces the Iran factor's existing direction; Eisenkot is pressing ahead but no government has formed.",
+   "run": "On demand",
+   "id": "2026-12-04-2333"
   }
  ],
  "headlines": [
@@ -614,8 +651,54 @@
    "url": "https://www.rte.ie/news/world/2026/1204/1601776-ukraine-russia-talks/",
    "watch": [],
    "id": "2026-12-04-2233-3"
+  },
+  {
+   "at": "2026-12-05T04:33:00Z",
+   "digest": "2026-12-04-2333",
+   "digestLabel": "Fri Dec 4, 11:33 PM EST · On demand",
+   "headline": "US F-16 goes down near the Strait of Hormuz; US reportedly believes Iran shot it",
+   "markers": [],
+   "rank": 1,
+   "source": "Al Jazeera",
+   "summary": "Trump says the pilot was rescued and is in great shape. The Washington Post reports the Pentagon believes an Iranian surface-to-air missile hit the jet; not confirmed on the record.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+   "watch": [],
+   "id": "2026-12-04-2333-1"
+  },
+  {
+   "at": "2026-12-05T04:33:00Z",
+   "digest": "2026-12-04-2333",
+   "digestLabel": "Fri Dec 4, 11:33 PM EST · On demand",
+   "headline": "Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh",
+   "markers": [],
+   "rank": 2,
+   "source": "Malay Mail",
+   "summary": "The coalition says it destroyed a missile headed for the Riyadh region and vowed a firm response; a civil-defence alert was issued and then lifted.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008",
+   "watch": [],
+   "id": "2026-12-04-2333-2"
+  },
+  {
+   "at": "2026-12-05T04:33:00Z",
+   "digest": "2026-12-04-2333",
+   "digestLabel": "Fri Dec 4, 11:33 PM EST · On demand",
+   "headline": "Report: Eisenkot plans to say he can form a government even without a Haredi draft deal",
+   "markers": [],
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "Times of Israel reports Eisenkot plans to tell Herzog he can form a government even if UTJ doesn't sign a draft deal; Haaretz writes a draft law could face a High Court challenge.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/",
+   "watch": [],
+   "id": "2026-12-04-2333-3"
   }
  ],
+ "signs": [],
  "topics": [
   {
    "name": "Board of Peace / Gaza",
