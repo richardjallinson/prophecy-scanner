@@ -57,7 +57,7 @@ body{font-size:16px;line-height:1.5}
 .cm-logo::before{content:"";position:absolute;left:8px;right:8px;top:13px;height:32px;border-radius:32px 32px 0 0;border:4px solid #2148b8;border-bottom:0}
 .cm-logo span{position:absolute;left:24px;bottom:8px;width:3px;height:28px;background:#d42a1e;border-radius:2px;transform-origin:bottom center;transform:rotate(-6deg)}
 .cm-last{margin:0;font-size:14px;color:var(--color-fg-muted)}
-.cm-tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:#1b1f25;border:1px solid var(--color-border-line)}
+.cm-tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:4px;border-radius:12px;background:#1b1f25;border:1px solid var(--color-border-line)}
 .cm-tab{font:inherit;font-size:15px;font-weight:600;min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--color-fg-muted);cursor:pointer}
 .cm-tab[aria-selected=true]{background:#2d333c;color:var(--color-fg)}
 .cm-sec{display:grid;gap:var(--cds-gap-lg)}
@@ -150,7 +150,7 @@ body{font-size:16px;line-height:1.5}
 .cm-tname b{display:block}
 .cm-tname span{color:var(--color-fg-muted);font-size:13px}
 @media(min-width:900px){.cm-two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--cds-gap-lg);align-items:start}}
-@media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:14px}}
+@media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:13px;padding:0 2px}}
 </style>
 
 <div class="cm">
@@ -170,6 +170,7 @@ body{font-size:16px;line-height:1.5}
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
     <button type="button" class="cm-tab" role="tab" data-tab="news" aria-selected="false">News</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="signs" aria-selected="false">Signs</button>
     <button type="button" class="cm-tab" role="tab" data-tab="history" aria-selected="false">History</button>
     <button type="button" class="cm-tab" role="tab" data-tab="topics" aria-selected="false">Topics</button>
   </nav>
@@ -220,6 +221,12 @@ body{font-size:16px;line-height:1.5}
     <div class="cm-chips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
     <div class="cm-chips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
+  </section>
+
+  <section class="cm-sec" id="signs" data-panel="signs" hidden>
+    <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, riots and civil unrest, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
+    <div class="cm-chips" data-draw="schips" role="group" aria-label="Filter by kind of event"></div>
+    <div class="cm-news" data-draw="signs" data-source="signs"></div>
   </section>
 
   <section class="cm-sec" id="history" data-panel="history" hidden>
@@ -286,7 +293,7 @@ body{font-size:16px;line-height:1.5}
   dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
 
   /* ---------- tabs ---------- */
-  const TABS = ['meter', 'news', 'history', 'topics'];
+  const TABS = ['meter', 'news', 'signs', 'history', 'topics'];
   function show(name) {
     if (!TABS.includes(name)) name = 'meter';
     document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.getAttribute('data-panel') !== name; });
@@ -511,6 +518,37 @@ body{font-size:16px;line-height:1.5}
         list(it.watch).forEach(w => tags.append(el('span', 'cm-tag watch', 'Watch: ' + w)));
         if (it.topic) tags.append(el('span', 'cm-tag', it.topic));
         list(it.markers).forEach(m => tags.append(el('span', 'cm-tag mk', m)));
+        if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
+        const s = el('p', 'cm-muted'), url = String(it.url || '');
+        if (/^https?:\/\//.test(url)) { const a = el('a', '', it.source || 'Source'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; s.append(a); } else s.textContent = it.source || '';
+        li.append(tags, el('b', '', it.headline || ''), el('p', '', it.summary || ''), s); ol.append(li);
+      });
+      card.append(ol); box.append(card);
+    });
+  });
+  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Unrest', 'Other'];
+  let pickS = '';
+  dash.draw('schips', box => {
+    box.replaceChildren();
+    const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickS === val)); b.onclick = () => { pickS = val; dash.draw('schips'); dash.draw('signs'); }; box.append(b); };
+    mk('All', ''); SIGN_KINDS.forEach(k => mk(k === 'Fire' ? 'Fires' : k === 'Other' ? 'Other major' : k, k));
+  });
+  dash.draw('signs', box => {
+    const d = dash.data('signs'); box.replaceChildren();
+    if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Signs didn\u2019t load.' : '\u2014'; return; }
+    let rows = d.data || [];
+    if (pickS) rows = rows.filter(h => (h.category || 'Other') === pickS);
+    if (!rows.length) { box.textContent = pickS ? 'Nothing in this category yet.' : 'No signs yet. They appear after the next scan.'; return; }
+    const groups = d3.groups(rows, h => h.digest).map(([k, v]) => ({k, v: v.sort((a, b) => Number(a.rank) - Number(b.rank))}))
+      .sort((a, b) => String(b.v[0].at).localeCompare(String(a.v[0].at))).slice(0, pickS ? 40 : 6);
+    groups.forEach(g => {
+      const card = el('div', 'cm-card cm-dig'); card.append(el('h3', '', g.v[0].digestLabel || g.k));
+      const ol = el('ol');
+      g.v.forEach(it => {
+        const li = el('li'); const tags = el('div', 'cm-tags');
+        tags.append(el('span', 'cm-tag', it.category || 'Other'));
+        if (it.magnitude) tags.append(el('span', 'cm-tag mk', 'M' + it.magnitude));
+        if (it.place) tags.append(el('span', 'cm-tag', it.place));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
         const s = el('p', 'cm-muted'), url = String(it.url || '');
         if (/^https?:\/\//.test(url)) { const a = el('a', '', it.source || 'Source'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; s.append(a); } else s.textContent = it.source || '';
