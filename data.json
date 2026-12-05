@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:45:57+00:00",
+ "updated": "2026-12-05T21:46:31+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -343,6 +343,43 @@
    "reason": "Held. Eisenkot readies a minority emergency government and may seek a swearing-in Monday, but nothing has formed; a 30–60 day Gaza force timeline reinforces the existing direction.",
    "run": "Morning",
    "id": "2026-12-05-0644"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "change": 0,
+   "day": "Dec 5",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Sat Dec 5, 4:45 PM EST",
+   "reading": 52,
+   "reason": "Held. Eisenkot is expected to declare a government Sunday without an extension, but nothing has formed; more Hormuz shipping attacks and Houthi threats to Riyadh reinforce Iran's existing direction.",
+   "run": "Afternoon",
+   "id": "2026-12-05-1645"
   }
  ],
  "headlines": [
@@ -828,6 +865,98 @@
    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868892",
    "watch": [],
    "id": "2026-12-05-0644-6"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Eisenkot expected to announce a government Sunday; no extension",
+   "markers": [],
+   "rank": 1,
+   "source": "Jerusalem Post / Al Jazeera",
+   "summary": "JPost reports Eisenkot met Lapid ahead of an expected Sunday announcement; Al Jazeera says he won't seek Herzog's extension before the mandate ends at midnight Sunday Israel time. A Knesset vote must follow within a week.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-election-2026/2026-12-05/live-updates-917160",
+   "watch": [],
+   "id": "2026-12-05-1645-1"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "UTJ rabbis weigh joining; Bennett's faction splits from him",
+   "markers": [],
+   "rank": 2,
+   "source": "Al Jazeera",
+   "summary": "UTJ's senior rabbis meet tonight on a draft-exemption deal, with no decision yet. Bennett's six MKs say they'll negotiate with Eisenkot directly while Bennett opposes a minority government backed by the Joint List.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+   "watch": [],
+   "id": "2026-12-05-1645-2"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Indian tanker hit near Hormuz; Iran claims it seized a US drone boat",
+   "markers": [],
+   "rank": 3,
+   "source": "Gulf News",
+   "summary": "The MT Desh Viraat was struck by an unidentified projectile; India says all 33 crew are safe. The IRGC claims it captured a US unmanned vessel (unverified), and Trump says the blockade has kept over $30B in oil revenue from Iran.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
+   "watch": [],
+   "id": "2026-12-05-1645-3"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Houthis threaten Aramco HQ and Al Faisaliah Tower in Riyadh",
+   "markers": [],
+   "rank": 4,
+   "source": "Gulf News",
+   "summary": "The Houthis told staff to evacuate both sites if Saudi Arabia strikes Sanaa. The Saudi-led coalition reports a missile at a Farasan Islands port with limited damage.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
+   "watch": [],
+   "id": "2026-12-05-1645-4"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Nvidia reviews Taiwan shipments and delays its quarterly report",
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "rank": 5,
+   "source": "Taipei Times / Bloomberg",
+   "summary": "In a filing after Huang's congressional testimony, Nvidia said it is re-evaluating some Taiwan shipments for US-law compliance and cited material weaknesses, including undisclosed relationships among senior management.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+   "watch": [],
+   "id": "2026-12-05-1645-5"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Mladenov: it took 'massive pressure' to get Israel to address Gaza's humanitarian crisis",
+   "markers": [],
+   "rank": 6,
+   "source": "Times of Israel",
+   "summary": "The Board of Peace envoy credits US and Board of Peace pressure; the IDF says it killed 2 Hamas operatives in Gaza over the past week.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+   "watch": [],
+   "id": "2026-12-05-1645-6"
   }
  ],
  "signs": [
@@ -848,6 +977,24 @@
    "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695",
    "watch": [],
    "id": "2026-12-05-0644-s1"
+  },
+  {
+   "at": "2026-12-05T21:45:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-05-1645",
+   "digestLabel": "Sat Dec 5, 4:45 PM EST · Afternoon",
+   "headline": "Riots over Papua self-rule reportedly kill 62",
+   "kind": "sign",
+   "markers": [],
+   "place": "Papua, Indonesia",
+   "rank": 1,
+   "source": "Manila Times",
+   "summary": "Manila Times reports 62 killed in riots over Papua self-rule in Indonesia; details not independently confirmed.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/riots-over-papua-self-rule-kill-62-in-indonesia/2483955",
+   "watch": [],
+   "id": "2026-12-05-1645-s1"
   }
  ],
  "topics": [
