@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:46:31+00:00",
+ "updated": "2026-12-06T11:46:55+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -380,6 +380,43 @@
    "reason": "Held. Eisenkot is expected to declare a government Sunday without an extension, but nothing has formed; more Hormuz shipping attacks and Houthi threats to Riyadh reinforce Iran's existing direction.",
    "run": "Afternoon",
    "id": "2026-12-05-1645"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "change": 0,
+   "day": "Dec 6",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Sun Dec 6, 6:45 AM EST",
+   "reading": 52,
+   "reason": "Held. Eisenkot is expected to tell Herzog today or Monday morning that he has a government, but nothing has formed and UTJ is undecided; Israel's strike on Hamas's military chief strains the Gaza ceasefire without changing its direction.",
+   "run": "Morning",
+   "id": "2026-12-06-0645"
   }
  ],
  "headlines": [
@@ -957,6 +994,85 @@
    "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
    "watch": [],
    "id": "2026-12-05-1645-6"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "Eisenkot's deadline is today; UTJ rabbis still undecided",
+   "markers": [],
+   "rank": 1,
+   "source": "Jerusalem Post / AP",
+   "summary": "JPost says Eisenkot will inform Herzog Sunday or by Monday morning that he has a government, with or without UTJ; a confidence vote would follow 24 hours after agreements are tabled. AP puts Netanyahu's bloc at 53 seats.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+   "watch": [],
+   "id": "2026-12-06-0645-1"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "Israel says it struck Hamas military chief Nafiz Sobaih in Gaza City",
+   "markers": [],
+   "rank": 2,
+   "source": "AP",
+   "summary": "Netanyahu and Katz named Sobaih as the target of an early-Sunday strike on an apartment building; Shifa Hospital says 4 killed and 9 wounded. Hamas has not confirmed the dead.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.news4jax.com/news/world/2026/12/06/israel-says-it-targeted-top-hamas-militant-in-gaza-strike/",
+   "watch": [],
+   "id": "2026-12-06-0645-2"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "US investigates possible friendly fire in F-16 loss near Hormuz",
+   "markers": [],
+   "rank": 3,
+   "source": "CBS News",
+   "summary": "US officials told CBS the Friday downing may have been friendly fire but an Iranian missile is not ruled out; Iranian state media claimed then withdrew a shootdown. CENTCOM says the pilot is safe and 4,000+ ships have transited under US protection.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+   "watch": [],
+   "id": "2026-12-06-0645-3"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "Heavy Russian strikes on Zaporizhzhia, including a Christmas tree square",
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "rank": 4,
+   "source": "Euronews",
+   "summary": "A regional official says Russia made 724 strikes on 57 settlements in 24 hours, killing 5 and injuring 40. Zelensky says Friday night's barrage used 123 drones plus cruise and ballistic missiles.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+   "watch": [],
+   "id": "2026-12-06-0645-4"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "MI6 chief: more than 600,000 Russian troops killed",
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "rank": 5,
+   "source": "AP via 1News",
+   "summary": "Blaise Metreweli told the Doha Forum Russian casualties exceed 1.6 million and Russia took only about 0.3% of Ukraine's territory this year. The Kremlin did not comment.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
+   "watch": [],
+   "id": "2026-12-06-0645-5"
   }
  ],
  "signs": [
@@ -995,6 +1111,25 @@
    "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/riots-over-papua-self-rule-kill-62-in-indonesia/2483955",
    "watch": [],
    "id": "2026-12-05-1645-s1"
+  },
+  {
+   "at": "2026-12-06T11:45:00Z",
+   "category": "Earthquake",
+   "digest": "2026-12-06-0645",
+   "digestLabel": "Sun Dec 6, 6:45 AM EST · Morning",
+   "headline": "M6.1 earthquake on the southern East Pacific Rise",
+   "kind": "sign",
+   "magnitude": "6.1",
+   "markers": [],
+   "place": "Southern East Pacific Rise",
+   "rank": 1,
+   "source": "The Watchers",
+   "summary": "A strong, shallow M6.1 quake struck the remote southern East Pacific Rise on Dec 5; no tsunami flagged. Exact time not confirmed.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://watchers.news/2026/12/05/strong-and-shallow-m6-1-earthquake-hits-southern-east-pacific-rise/",
+   "watch": [],
+   "id": "2026-12-06-0645-s1"
   }
  ],
  "topics": [
