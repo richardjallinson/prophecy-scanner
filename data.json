@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:56:38+00:00",
+ "updated": "2026-12-06T21:45:53+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -417,6 +417,43 @@
    "reason": "Held. Eisenkot is expected to tell Herzog today or Monday morning that he has a government, but nothing has formed and UTJ is undecided; Israel's strike on Hamas's military chief strains the Gaza ceasefire without changing its direction.",
    "run": "Morning",
    "id": "2026-12-06-0645"
+  },
+  {
+   "at": "2026-12-06T21:44:00Z",
+   "change": 3,
+   "day": "Dec 6",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": true,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Sun Dec 6, 4:44 PM EST",
+   "reading": 55,
+   "reason": "Eisenkot told Herzog he formed a minority government, breaking the coalition deadlock; held below +5 because it is not yet sworn in, UTJ is out, and Eisenkot warns of new elections if he can't expand.",
+   "run": "Afternoon",
+   "id": "2026-12-06-1644"
   }
  ],
  "headlines": [
@@ -1073,6 +1110,66 @@
    "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/",
    "watch": [],
    "id": "2026-12-06-0645-5"
+  },
+  {
+   "at": "2026-12-06T21:44:00Z",
+   "digest": "2026-12-06-1644",
+   "digestLabel": "Sun Dec 6, 4:44 PM EST · Afternoon",
+   "headline": "Eisenkot tells Herzog he has formed a government",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Hours before his mandate expired, Eisenkot told Herzog he formed a minority government: his 47-seat bloc, with Ra'am and the Joint List (19 seats) expected to back it from outside and UTJ not in. A Knesset confidence vote must follow within 7 days.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/",
+   "watch": [],
+   "id": "2026-12-06-1644-1"
+  },
+  {
+   "at": "2026-12-06T21:44:00Z",
+   "digest": "2026-12-06-1644",
+   "digestLabel": "Sun Dec 6, 4:44 PM EST · Afternoon",
+   "headline": "Eisenkot calls it an 'emergency government', door open to Likud and UTJ",
+   "markers": [],
+   "rank": 2,
+   "source": "JNS",
+   "summary": "Eisenkot says he will form the government first and broaden it later; UTJ talks continue before the confidence vote. Times of Israel reports he told his faction Israel could face new elections if he can't expand soon.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jns.org/news/israel-news/eisenkot-vows-to-broaden-emergency-government-says-door-remains-open-to-likud-and-haredi-parties",
+   "watch": [],
+   "id": "2026-12-06-1644-2"
+  },
+  {
+   "at": "2026-12-06T21:44:00Z",
+   "digest": "2026-12-06-1644",
+   "digestLabel": "Sun Dec 6, 4:44 PM EST · Afternoon",
+   "headline": "Iran says tankers on fire in Hormuz; projectile hits Riyadh office tower",
+   "markers": [],
+   "rank": 3,
+   "source": "Al Jazeera",
+   "summary": "Iran claims five or six tankers exploded trying to transit the Strait (count unconfirmed). The Saudi-led coalition says a projectile hit a Riyadh office tower with no injuries; diplomats from six countries met in Doha urging de-escalation.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+   "watch": [],
+   "id": "2026-12-06-1644-3"
+  },
+  {
+   "at": "2026-12-06T21:44:00Z",
+   "digest": "2026-12-06-1644",
+   "digestLabel": "Sun Dec 6, 4:44 PM EST · Afternoon",
+   "headline": "US military: F-16 downed by 'incorrect targeting' from another US aircraft",
+   "markers": [],
+   "rank": 4,
+   "source": "US News / Reuters",
+   "summary": "The US military now attributes Friday's F-16 loss near Hormuz to friendly fire rather than Iran; the pilot is safe.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.usnews.com/news/world/articles/2026-12-06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft",
+   "watch": [],
+   "id": "2026-12-06-1644-4"
   }
  ],
  "signs": [
