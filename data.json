@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:46:55+00:00",
+ "updated": "2026-12-06T12:56:38+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1238,5 +1238,15 @@
    "id": "window-2028"
   }
  ],
- "weekly": []
+ "weekly": [
+  {
+   "at": "2026-12-06T12:56:16Z",
+   "endReading": 52,
+   "startReading": 55,
+   "text": "Meter: 55% → 52% toward 2027 (down 3). Israeli coalition talks moved toward 2028 (Dec 2); Board of Peace / Gaza moved from mixed to toward 2027 (Dec 3). Every scan since has held at 52%.\n\nBiggest stories\n• Eisenkot's mandate expires today; he is expected to tell Herzog today or Monday morning that he has a government, with or without UTJ, whose rabbis are still undecided. Nothing formed yet. (Jerusalem Post / AP)\n• Six of Bennett's MKs broke away to back Eisenkot; Netanyahu's late unity offer was reportedly rebuffed. (Times of Israel; Washington Post via Times of Israel)\n• US F-16 lost near Hormuz; pilot safe. US officials say friendly fire is possible, an Iranian missile not ruled out. (CBS News)\n• Gaza stabilization force could enter within 30–60 days, about 500 troops; Israel struck Hamas military chief Nafiz Sobaih in Gaza City today. (AP)\n• Houthis targeted Riyadh three nights running and threatened Aramco HQ. (Gulf News)\n\nProphetic markers\n• King of the north (Russia): heavy strikes on Zaporizhzhia; MI6 chief says 600,000+ Russian troops killed. (Euronews; AP)\n• Mystery Babylon (EU): EU, UK and NATO urged Russia to set a date for peace talks. (European Council via SANA; RTÉ)\n• Kings of the east (China): Nvidia's Huang questioned over chips reaching China; Nvidia delays its quarterly report. (Taipei Times / Bloomberg)\n\nWatch-word alerts: none fired this week.\n\nSigns: fire at Russia's Sarov nuclear centre kills 5 (CBC); Papua riots reportedly kill 62 (Manila Times, unconfirmed); M6.1 quake, southern East Pacific Rise (The Watchers, unconfirmed).\n\nComing up\n• Mon Dec 7: targeted swearing-in of an Eisenkot government (reported target)\n• Mon–Tue Dec 14–15: G20 summit in Florida (Lavrov, not Putin)\n• Fri Jan 1, 2027: US takes the G7 presidency",
+   "title": "Weekly summary",
+   "weekOf": "Week ending Sun Dec 6, 2026",
+   "id": "2026-12-06"
+  }
+ ]
 }
