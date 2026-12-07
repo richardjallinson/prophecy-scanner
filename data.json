@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:45:53+00:00",
+ "updated": "2026-12-07T11:47:04+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -454,6 +454,43 @@
    "reason": "Eisenkot told Herzog he formed a minority government, breaking the coalition deadlock; held below +5 because it is not yet sworn in, UTJ is out, and Eisenkot warns of new elections if he can't expand.",
    "run": "Afternoon",
    "id": "2026-12-06-1644"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 6:45 AM EST",
+   "reading": 55,
+   "reason": "Held. Eisenkot formally notified the Knesset (vote due by Dec 14), but only 46 confirmed supporters, UTJ undecided and a slipping swearing-in keep coalition talks Mixed; Iran talks remain stalled.",
+   "run": "Morning",
+   "id": "2026-12-07-0645"
   }
  ],
  "headlines": [
@@ -1170,6 +1207,99 @@
    "url": "https://www.usnews.com/news/world/articles/2026-12-06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft",
    "watch": [],
    "id": "2026-12-06-1644-4"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Eisenkot formally notifies Knesset; confidence vote must come by Mon Dec 14",
+   "markers": [],
+   "rank": 1,
+   "source": "Ynet",
+   "summary": "The Speaker's office confirmed receipt of Eisenkot's notice; reports say the swearing-in won't come before Thursday amid UTJ talks. Al Jazeera counts only 46 confirmed supporters.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.ynetnews.com/article/hjmkmk4lqg",
+   "watch": [],
+   "id": "2026-12-07-0645-1"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Katz says Eisenkot rushed government to head off Iran strike; Yashar calls it a lie",
+   "markers": [],
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Defense Minister Katz claimed the timing aimed to stop a joint Israeli–US strike on Iran; Eisenkot's party and Herzog's office denied it.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say",
+   "watch": [],
+   "id": "2026-12-07-0645-2"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Iran says two-day Hormuz offer stands; tanker incidents continue",
+   "markers": [],
+   "rank": 3,
+   "source": "Business Recorder / AFP",
+   "summary": "Spokesman Baqaei said the war and US blockade must end before talks resume. The IRGC claims tankers hit mines east of the Strait (unconfirmed).",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.brecorder.com/news/40452452/iran-says-us-sanctions-wont-raise-diplomatic-leverage",
+   "watch": [],
+   "id": "2026-12-07-0645-3"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Houthis claim drone strike on Riyadh's Faisaliah Tower",
+   "markers": [],
+   "rank": 4,
+   "source": "Anadolu Agency",
+   "summary": "The Houthis said it was retaliation for Saudi airstrikes on Sanaa; Houthi claim only.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+   "watch": [],
+   "id": "2026-12-07-0645-4"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Europe agrees framework for Russia talks with sanctions 'snapback'",
+   "markers": [
+    "King of the north (Russia)",
+    "Mystery Babylon (EU)"
+   ],
+   "rank": 5,
+   "source": "Kyiv Independent / Politico",
+   "summary": "Per Politico, sanctions would ease in steps for compliance and return immediately if Russia breaks a deal. Moscow hasn't accepted the format; Abu Dhabi is considered for the next round.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+   "watch": [],
+   "id": "2026-12-07-0645-5"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Gaza: floods swamp displacement camps; strikes strain ceasefire",
+   "markers": [],
+   "rank": 6,
+   "source": "Anadolu Agency",
+   "summary": "Heavy rain turned camps into 'disaster zones'. Hamas confirmed military chief Sbeih was killed, and a Gaza City strike killed 2.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+   "watch": [],
+   "id": "2026-12-07-0645-6"
   }
  ],
  "signs": [
@@ -1227,6 +1357,78 @@
    "url": "https://watchers.news/2026/12/05/strong-and-shallow-m6-1-earthquake-hits-southern-east-pacific-rise/",
    "watch": [],
    "id": "2026-12-06-0645-s1"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Hundreds evacuated from riot-hit Papuan cities",
+   "kind": "sign",
+   "markers": [],
+   "place": "Papua, Indonesia",
+   "rank": 1,
+   "source": "Malay Mail / AFP",
+   "summary": "Indonesia's military is evacuating civilians fearing reprisals after riots that killed at least 64 and displaced over 11,000.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.malaymail.com/news/world/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities/246324",
+   "watch": [],
+   "id": "2026-12-07-0645-s1"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "category": "Other",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Coordinated attacks in Nigeria's Plateau state kill 98",
+   "kind": "sign",
+   "markers": [],
+   "place": "Plateau state, Nigeria",
+   "rank": 2,
+   "source": "Anadolu Agency",
+   "summary": "Attacks on communities killed 98 people with 11 missing.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+   "watch": [],
+   "id": "2026-12-07-0645-s2"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Over 111 Lebanese security personnel hurt in Hezbollah-supporter protests",
+   "kind": "sign",
+   "markers": [],
+   "place": "Lebanon",
+   "rank": 3,
+   "source": "Anadolu Agency",
+   "summary": "PM Nawaf Salam said more than 111 soldiers and police were injured over four days of protests.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+   "watch": [],
+   "id": "2026-12-07-0645-s3"
+  },
+  {
+   "at": "2026-12-07T11:45:00Z",
+   "category": "Other",
+   "digest": "2026-12-07-0645",
+   "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
+   "headline": "Two Ebola-response workers killed in DR Congo attack",
+   "kind": "sign",
+   "markers": [],
+   "place": "DR Congo",
+   "rank": 4,
+   "source": "Anadolu Agency",
+   "summary": "Two WHO-linked workers carrying Ebola response supplies were killed in an armed attack.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+   "watch": [],
+   "id": "2026-12-07-0645-s4"
   }
  ],
  "topics": [
@@ -1307,6 +1509,13 @@
    "label": "G20 summit in Florida (Lavrov, not Putin)",
    "note": "RTÉ",
    "id": "g20-summit-2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "event",
+   "label": "Deadline for Knesset confidence vote on Eisenkot government",
+   "note": "Ynet",
+   "id": "knesset-vote-2026-12-14"
   },
   {
    "date": "2028-11-07",
