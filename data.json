@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:47:04+00:00",
+ "updated": "2026-12-07T21:46:22+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -491,6 +491,43 @@
    "reason": "Held. Eisenkot formally notified the Knesset (vote due by Dec 14), but only 46 confirmed supporters, UTJ undecided and a slipping swearing-in keep coalition talks Mixed; Iran talks remain stalled.",
    "run": "Morning",
    "id": "2026-12-07-0645"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 4:45 PM EST",
+   "reading": 55,
+   "reason": "Held. Eisenkot appears to have a Knesset majority with Ra'am/Joint List backing and UTJ talks progressing, with a vote expected Wednesday or Sunday, but the government is not yet sworn in; Hormuz tanker attacks continue with Iran talks stalled.",
+   "run": "Afternoon",
+   "id": "2026-12-07-1645"
   }
  ],
  "headlines": [
@@ -1300,6 +1337,83 @@
    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
    "watch": [],
    "id": "2026-12-07-0645-6"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Eisenkot–UTJ talks progress; leaked 'veto' document sparks uproar",
+   "markers": [],
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "Yisrael Hayom published a leaked UTJ paper seeking a veto over religion-and-state status quo changes, including Western Wall arrangements; UTJ called it an internal draft and Yashar denied receiving it. Conscription remains the main open issue.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917415",
+   "watch": [],
+   "id": "2026-12-07-1645-1"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Knesset vote seen Wednesday or Sunday; majority appears secure even without UTJ",
+   "markers": [],
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Hebrew media expect the confidence vote Wednesday or next Sunday; Ra'am and the Joint List would back the government if needed. A report says Yashar's Peretz may vote against (single source).",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog-december-7-2026/",
+   "watch": [],
+   "id": "2026-12-07-1645-2"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Iran says four tankers ablaze after hitting mines in Hormuz; US disables another tanker",
+   "markers": [],
+   "rank": 3,
+   "source": "Khaleej Times / AFP",
+   "summary": "Iran's claim per AFP (unconfirmed); a commercial tanker in the Gulf of Oman was disabled by the US military and oil rose over $1. Iran's nuclear chief said the Supreme Leader does not allow nuclear talks.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026",
+   "watch": [],
+   "id": "2026-12-07-1645-3"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Saudi–Houthi fighting widens",
+   "markers": [],
+   "rank": 4,
+   "source": "Khaleej Times / AFP",
+   "summary": "The Saudi-led coalition says Houthis attacked the Farasan power plant; Houthis say Saudi strikes killed 9. Claims from each side unconfirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026",
+   "watch": [],
+   "id": "2026-12-07-1645-4"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Russian strikes on Kharkiv injure 10; Germany warns US on Russia's demands",
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "rank": 5,
+   "source": "Just Security",
+   "summary": "Germany's Pistorius urged Washington not to accept Russia's security demands; CIA's Ratcliffe says Putin will fight through winter, which the Kremlin disputes.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/",
+   "watch": [],
+   "id": "2026-12-07-1645-5"
   }
  ],
  "signs": [
@@ -1429,6 +1543,24 @@
    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
    "watch": [],
    "id": "2026-12-07-0645-s4"
+  },
+  {
+   "at": "2026-12-07T21:45:00Z",
+   "category": "Flooding",
+   "digest": "2026-12-07-1645",
+   "digestLabel": "Mon Dec 7, 4:45 PM EST · Afternoon",
+   "headline": "Deadly El Niño floods hit Ecuador's Pacific coast",
+   "kind": "sign",
+   "markers": [],
+   "place": "Manabí, Ecuador",
+   "rank": 1,
+   "source": "Euronews via Yahoo",
+   "summary": "At least 3 dead and several missing in San Vicente, with up to 800 homes damaged; El Niño-linked floods have killed 38 nationwide since late August.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://ca.news.yahoo.com/ecuador-deadly-floods-leave-hundreds-100452819.html",
+   "watch": [],
+   "id": "2026-12-07-1645-s1"
   }
  ],
  "topics": [
