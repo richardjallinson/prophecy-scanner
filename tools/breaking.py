@@ -3,6 +3,7 @@
   items  = Israel (Times of Israel, Jerusalem Post)
   world  = World (BBC, CBC, Al Jazeera, The Guardian, NPR)
   trump  = stories that name Trump, from US and world outlets (NPR, CBS, ABC, Fox News, BBC, The Guardian, CBC)
+  iran, saudi, temple, ruchina = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each; older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
@@ -35,10 +36,31 @@ TRUMP_FEEDS = [
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
 ]
 TRUMP = re.compile(r"\bTrump", re.I)
+
+def gnews(q, days=1):
+    return ("Google News", "https://news.google.com/rss/search?q=" + q + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
+ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS
+TOPICS = {
+    "iran": (re.compile(r"\b(Iran\w*|Tehran|Hormuz|IRGC|Khamenei|Pezeshkian|Araghchi)\b", re.I),
+             [gnews("Iran+war+OR+Hormuz+OR+Tehran")]),
+    "saudi": (re.compile(r"\b(Saudi\w*|Riyadh|bin Salman|MBS|Abraham Accords|normali[sz]\w*)\b", re.I),
+              [gnews("Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh", 2)]),
+    "temple": (re.compile(r"\b(Temple Mount|Temple Institute|Third Temple|Al-Aqsa|Aqsa|Haram al-Sharif|red heifers?|Western Wall)\b", re.I),
+               [gnews("%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22", 7)]),
+    "ruchina": (re.compile(r"\b(Russia\w*|Kremlin|Putin|Moscow|Lavrov|China|Chinese|Beijing|Xi Jinping|Taiwan)\b", re.I),
+                [gnews("Russia+Putin+OR+China+Xi")]),
+}
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
 
+_CACHE = {}
 def fetch(url):
+    if url in _CACHE:
+        return _CACHE[url]
+    _CACHE[url] = _fetch(url)
+    return _CACHE[url]
+
+def _fetch(url):
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
         "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
@@ -75,10 +97,14 @@ def collect(feeds, must=None, skip=None):
             link = text(it, "link").split("?")[0]
             title = clean(text(it, "title"))
             gnews = "news.google.com" in link
+            gsrc = ""
             if gnews:
+                gsrc = text(it, "source")
                 title = re.sub(r"\s*-\s+(The )?Times of Isra[eë]l( Blogs)?$", "", title)
+                if gsrc:
+                    title = re.sub(r"\s+-\s+" + re.escape(gsrc) + r"$", "", title)
                 # skip opinion blogs and section pages (very short titles)
-                if text(it, "source").lower().endswith("blogs") or len(title.split()) < 4:
+                if gsrc.lower().endswith("blogs") or len(title.split()) < 4:
                     continue
             if not link.startswith("http") or not title or SKIP.search(link):
                 continue
@@ -99,7 +125,7 @@ def collect(feeds, must=None, skip=None):
                 continue
             seen.add(key)
             seen.add(tkey)
-            src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
+            src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else (gsrc or source)
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
             items.append({"title": title, "url": link, "source": src,
@@ -111,15 +137,18 @@ def collect(feeds, must=None, skip=None):
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
+for k, (rx, extra) in TOPICS.items():
+    out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT)
+LISTS = ("items", "world", "trump") + tuple(TOPICS)
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
 try:  # keep the old "updated" time when nothing changed, so the file only changes with the news
     old = json.load(open("breaking.json"))
-    for k in ("items", "world", "trump"):  # a list whose feeds all failed keeps its old stories
+    for k in LISTS:  # a list whose feeds all failed keeps its old stories
         if not out[k] and old.get(k):
             out[k] = old[k]
-    if all(old.get(k) == out[k] for k in ("items", "world", "trump")):
+    if all(old.get(k) == out[k] for k in LISTS):
         out["updated"] = old.get("updated", now)
 except Exception:
     pass

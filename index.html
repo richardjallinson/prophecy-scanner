@@ -433,7 +433,7 @@ body::before{background:#020f25}
 
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
     <div class="cm-card"><h2 style="margin:0 0 4px" data-draw="brk-title">Breaking Israel</h2><p class="cm-muted" style="margin:0" data-draw="brk-desc">—</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
-    <div class="cm-chips" data-draw="brk-chips" role="group" aria-label="Israel, world or Trump"></div>
+    <div class="cm-chips" data-draw="brk-chips" role="group" aria-label="Choose a news list"></div>
     <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
 
@@ -885,10 +885,15 @@ body::before{background:#020f25}
   }
   /* ---------- breaking Israel (breaking.json, refreshed by a GitHub Action) ---------- */
   let BRK = null, brkAt = 0, brkView = 'israel';
-  const BRK_INFO = {israel: ['Breaking Israel', 'The latest 8 stories from the Times of Israel and the Jerusalem Post, newest first. Checked about every 15 minutes; older stories drop off.'], world: ['Breaking World', 'The latest 8 world stories from BBC, CBC, Al Jazeera, The Guardian and NPR, newest first. Checked about every 15 minutes; older stories drop off.'], trump: ['Trump News', 'The latest 8 stories naming Trump, from NPR, CBS, ABC, Fox News, BBC, The Guardian and CBC, newest first. Checked about every 15 minutes; older stories drop off.']};
+  const BRK_INFO = {israel: ['Breaking Israel', 'The latest 8 stories from the Times of Israel and the Jerusalem Post, newest first. Checked about every 15 minutes; older stories drop off.'], world: ['Breaking World', 'The latest 8 world stories from BBC, CBC, Al Jazeera, The Guardian and NPR, newest first. Checked about every 15 minutes; older stories drop off.'], trump: ['Trump News', 'The latest 8 stories naming Trump, from NPR, CBS, ABC, Fox News, BBC, The Guardian and CBC, newest first. Checked about every 15 minutes; older stories drop off.'],
+    iran: ['Iran', 'The latest 8 stories about Iran (the war, Hormuz, strikes and talks) from all the news sources above plus Google News, newest first. Checked about every 15 minutes.'],
+    saudi: ['Saudi Arabia', 'The latest 8 stories about Saudi Arabia, normalization and the Abraham Accords, from all the news sources plus Google News, newest first. Checked about every 15 minutes.'],
+    temple: ['Temple Mount', 'The latest stories about the Temple Mount, Al-Aqsa and the Temple Institute from the past week, newest first. These are rarer, so the list may be short. Checked about every 15 minutes.'],
+    ruchina: ['Russia / China', 'The latest 8 stories about Russia and China (Putin, Xi, Ukraine, Taiwan), from all the news sources plus Google News, newest first. Checked about every 15 minutes.']};
+  const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
@@ -898,8 +903,8 @@ body::before{background:#020f25}
     if (!BRK || Date.now() - brkAt > 120000) { if (Date.now() - brkAt > 5000) loadBrk(); }
     box.replaceChildren();
     if (!BRK) { box.textContent = 'Loading…'; return; }
-    const its = ((brkView === 'world' ? BRK.world : brkView === 'trump' ? BRK.trump : BRK.items) || []).slice(0, 8);
-    if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : 'No stories yet. They appear after the next automatic check.'; return; }
+    const its = (BRK[BRK_KEY[brkView] || 'items'] || []).slice(0, 8);
+    if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : (brkView === 'israel' || brkView === 'world' || brkView === 'trump') ? 'No stories yet. They appear after the next automatic check.' : 'No stories right now. This list fills in at the next automatic check (about every 15 minutes) when there is news.'; return; }
     its.forEach(it => {
       const li = el('li');
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
