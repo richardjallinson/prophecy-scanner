@@ -195,6 +195,42 @@ a.cm-wi:active{background:#252b35}
 
 /* gold section titles */
 .cm .cm-head h1,.cm h2,.cm-fh,.cm-dig h3,.cm-weekly h2,.cm-weekly h3.cm-wh{color:#f5c542!important}
+
+/* ---- Meter look: navy cabinet, brushed-steel bezel, cream gauge face ---- */
+.cm-unit{background:radial-gradient(ellipse at 50% 0%,#1a2c4f,#0c1830 60%,#08111f);border:2px solid #c9a24a;box-shadow:0 0 0 1px #5a4520,inset 0 0 0 1px rgba(255,220,150,.15),0 10px 30px rgba(0,0,0,.5);border-radius:20px}
+.cm-bezel{border-radius:20px;background:
+  linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 18%,rgba(0,0,0,0) 70%,rgba(0,0,0,.35)),
+  repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.04) 1px 3px),
+  linear-gradient(135deg,#d9dde1,#9aa0a7 30%,#e4e7ea 52%,#868c94 75%,#c3c8cd);
+  box-shadow:0 6px 14px rgba(0,0,0,.6),inset 0 1px 1px rgba(255,255,255,.8),inset 0 -2px 3px rgba(0,0,0,.4)}
+.cm-screw{width:16px;height:16px;border:0;background:radial-gradient(circle at 35% 30%,#f4f5f6,#a3a8ae 45%,#5c6168);box-shadow:0 1px 2px rgba(0,0,0,.7),inset 0 0 0 1px rgba(0,0,0,.35)}
+.cm-screw::after{content:"";position:absolute;left:2px;right:2px;top:50%;height:2px;margin-top:-1px;background:#3b3f45;transform:rotate(-35deg);border-radius:1px}
+.cm-screw.a{left:9px;top:9px}.cm-screw.b{right:9px;top:9px}.cm-screw.c{left:9px;bottom:9px}.cm-screw.d{right:9px;bottom:9px}
+.cm-frame{background:linear-gradient(180deg,#55595f,#2a2d31);padding:5px;border-radius:12px;box-shadow:inset 0 2px 4px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.6)}
+.cm-face{border-radius:9px 9px 0 0;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fbf5df 0%,#f3e8c6 55%,#e2d2a2 100%);box-shadow:inset 0 0 28px rgba(110,80,30,.35),inset 0 3px 8px rgba(0,0,0,.35)}
+.cm-face::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(160deg,rgba(255,255,255,.45) 0%,rgba(255,255,255,.08) 32%,rgba(255,255,255,0) 33%)}
+.cm-face .cm-needle{filter:drop-shadow(5px 6px 3px rgba(0,0,0,.35))}
+.cm-plate{border-radius:0 0 9px 9px;background:linear-gradient(180deg,#22252b,#0d0f12);color:#efe6cf;text-shadow:0 1px 0 #000,0 -1px 0 rgba(255,255,255,.12);font-family:"Helvetica Neue",Arial,sans-serif;box-shadow:inset 0 2px 3px rgba(0,0,0,.8);border-top:1px solid #000}
+.cm-stats{gap:0}
+.cm-stat{padding:0 12px;border-left:2px solid #c9a24a}
+.cm-stat:first-child{border-left:0;padding-left:0}
+.cm-stat b{font-family:"Libre Baskerville",Georgia,serif;color:#f6f0e0;font-weight:700;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+.cm-stat span{color:#e6dcc4}
+.cm-note{color:#d8cfb8}
+.cm-unit .cm-rule{border-top:2px solid #c9a24a;opacity:.85}
+.cm-fh{font-size:19px;font-weight:700;color:#f6f0e0!important;letter-spacing:.01em}
+.cm-factors{gap:0}
+.cm-factors li{border-left:0;border-radius:0;border-bottom:1px solid rgba(201,162,74,.28);padding:10px 8px}
+.cm-factors li.chg{background:linear-gradient(90deg,#1c2f55,#132342);border:2px solid #c9a24a;border-radius:10px;margin:2px -4px}
+.cm-dot{width:20px;height:20px;border:0;box-shadow:inset 0 -2px 3px rgba(0,0,0,.35),inset 0 2px 2px rgba(255,255,255,.45)}
+.cm-dot.y27{background:radial-gradient(circle at 35% 30%,#7fa6ff,#2f63e8 60%,#1c43b0)}
+.cm-dot.y28{background:radial-gradient(circle at 35% 30%,#e3e5e8,#9ba1a9 60%,#6b7179)}
+.cm-dot.mix{background:radial-gradient(circle at 35% 30%,#ffe08a,#e3a91c 60%,#a8760c)}
+.cm-fname{font-weight:600;color:#f3ede0}
+.cm-fdir{color:#ece3cd}
+.cm-fdir em{color:#f5c542;font-weight:700}
+.cm-foot b{letter-spacing:.06em;color:#f6f0e0;font-size:17px}
+@media(max-width:520px){.cm-screw{width:11px;height:11px}.cm-screw.a,.cm-screw.c{left:4px}.cm-screw.b,.cm-screw.d{right:4px}.cm-screw.a,.cm-screw.b{top:4px}.cm-screw.c,.cm-screw.d{bottom:4px}.cm-stat{padding:0 7px}.cm-fh{font-size:17px}}
 </style>
 
 <div class="cm">
