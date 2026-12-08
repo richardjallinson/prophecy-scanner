@@ -8,6 +8,21 @@ The needle is never set by hand. Every scan sets it from the news, or the lack o
 - Rumours, single-source or partisan reports: no move.
 - Factors: Saudi talks, Board of Peace / Gaza, Iran, Israeli coalition talks, US political clock.
 
+## 1a. How specific news is scored (set by Richard, Dec 8, 2026)
+These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
+- Board of Peace / Gaza:
+  - Progress on disarming Hamas, or any agreement reached through the Board of Peace: + (1–2; 5 or more for a signed agreement).
+  - Renewed or heavier fighting in Gaza: − (1–2).
+  - Stabilization force: once it is in place in Gaza, +2, give or take 1 depending on how far the deployment has advanced (announcements alone: +1 at most). Count each stage once, not on every scan.
+- Iran:
+  - Fighting with Iran does NOT move the needle toward 2028 for now. A hard fight is treated as pressure toward a settlement in time for a 2027 signing.
+  - Fighting moves the needle toward 2028 (−1–2) only if it is still going on and escalating in spring 2027 (from March 20, 2027).
+  - A ceasefire, settlement talks or an agreement with Iran: + (1–2; 5 or more if signed).
+- Temple Mount:
+  - Any negotiation over the Temple Mount status quo, or over dividing or sharing the Mount: + (1–2).
+  - Not one of the five factor rows; name it in the reason when it moves the needle.
+- Temple Institute: report anything significant (red heifer, altar, priestly preparations, building plans) as news under the Third Temple marker. It moves the needle only if it is tied to an actual negotiation or government decision about the Mount (+1).
+
 ## 2. Dated checkpoints (checkpoints.json)
 - Each checkpoint is an event that should happen by its "due" date if 2027 is the window.
 - When a scan finds reporting that a checkpoint's "met_if" is satisfied, set its status to "met" and add "met_on" (YYYY-MM-DD). Meeting a checkpoint adds no extra points (the news itself already moved the needle under rule 1).
