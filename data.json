@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:08:59+00:00",
+ "updated": "2026-12-08T20:09:15+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1064,6 +1064,43 @@
    "reason": "Held. Reports that UTJ's Pindrus would chair the Finance Committee point to an emerging UTJ–Yashar deal, but nothing is signed and no confidence vote yet. No checkpoint met.",
    "run": "Hourly",
    "id": "2026-12-08-0908"
+  },
+  {
+   "at": "2026-12-08T20:08:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Tue Dec 8, 3:08 PM EST",
+   "reading": 55,
+   "reason": "Held. Yashar MK Tropper's resignation removes one likely 'no' vote and UTJ talks continue, but no UTJ deal is signed and no confidence vote is set. No checkpoint met.",
+   "run": "Hourly",
+   "id": "2026-12-08-1508"
   }
  ],
  "headlines": [
@@ -2470,6 +2507,82 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/merz-says-democracy-still-strong-as-far-right-leader-sworn-in-after-interruption/",
    "watch": [],
    "id": "2026-12-08-0908-2"
+  },
+  {
+   "at": "2026-12-08T20:08:00Z",
+   "digest": "2026-12-08-1508",
+   "digestLabel": "Tue Dec 8, 3:08 PM EST · Hourly",
+   "headline": "Yashar MK Chili Tropper resigns from Knesset rather than back government relying on Joint List",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T18:48:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Tropper quit in opposition to a government relying on the Arab-majority Joint List; Col. (Res.) Nir Hajbi replaces him. Eisenkot said Tropper was 'honoring our prior agreement.'",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/yashar-mk-chili-tropper-resigns-from-knesset-in-opposition-to-formation-of-government/",
+   "watch": [],
+   "id": "2026-12-08-1508-1"
+  },
+  {
+   "at": "2026-12-08T20:08:00Z",
+   "digest": "2026-12-08-1508",
+   "digestLabel": "Tue Dec 8, 3:08 PM EST · Hourly",
+   "headline": "Eisenkot's cabinet takes shape; UTJ reportedly seeks Knesset House Committee chair",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T19:03:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Coalition talks with UTJ continue, with a Hebrew-media report that UTJ wants the powerful House Committee chairmanship. No deal has been signed.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-cabinet-takes-shape-as-utj-talks-continue/",
+   "watch": [],
+   "id": "2026-12-08-1508-2"
+  },
+  {
+   "at": "2026-12-08T20:08:00Z",
+   "digest": "2026-12-08-1508",
+   "digestLabel": "Tue Dec 8, 3:08 PM EST · Hourly",
+   "headline": "Netanyahu calls protest outside Knesset against 'government of destruction'",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T17:18:00Z",
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "Netanyahu urged supporters to rally outside the Knesset Wednesday evening and said he would attend; he urged wavering Yashar MKs to 'stay and object' rather than resign.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-supporters-to-protest-against-government-of-destruction-outside-knesset-tomorrow-night/",
+   "watch": [],
+   "id": "2026-12-08-1508-3"
+  },
+  {
+   "at": "2026-12-08T20:08:00Z",
+   "digest": "2026-12-08-1508",
+   "digestLabel": "Tue Dec 8, 3:08 PM EST · Hourly",
+   "headline": "Top UTJ rabbi said to refuse meeting with Netanyahu, leaving his letters unopened",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T18:56:00Z",
+   "rank": 4,
+   "source": "Times of Israel",
+   "summary": "A report says a senior UTJ rabbi declined to meet Netanyahu as the party moves toward joining Eisenkot. Single report.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/top-utj-rabbi-said-to-refuse-meeting-with-netanyahu-left-pms-letters-unopened/",
+   "watch": [],
+   "id": "2026-12-08-1508-4"
   }
  ],
  "signs": [
