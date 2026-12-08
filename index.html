@@ -667,7 +667,7 @@ body::before{background:#020f25}
     items.forEach(x => {
       const li = el('li', x.today ? 'today' : x.ckp ? 'ckp ' + x.status : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
       const left = el('div'); left.append(el('b', '', x.label || ''));
-      if (x.ckp) { left.firstChild.prepend(el('i', 'cm-ckp-tag', 'Checkpoint')); left.append(el('span', '', 'Due ' + fmtD(x.date) + (x.points ? ' · if missed, −' + x.points + ' toward 2028' : ''))); }
+      if (x.ckp) { left.firstChild.prepend(el('i', 'cm-ckp-tag', 'Checkpoint')); left.append(el('span', '', 'Due ' + fmtD(x.date) + (x.points ? ' · met +' + x.points + ' toward 2027, missed −' + x.points + ' toward 2028' : ''))); }
       else if (!x.today) left.append(el('span', '', fmtD(x.date) + (x.end ? ' – ' + fmtD(x.end) : '') + (x.note ? ' · ' + x.note : '')));
       const diff = Math.round(x.n - today);
       const right = x.ckp && x.status !== 'upcoming' ? el('em', 'cm-ckp-' + x.status, x.status === 'met' ? '✓ Met' : '✗ Missed') : el('em', '', x.today ? n.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : x.e < today ? 'passed' : diff <= 0 ? 'now' : 'in ' + diff + ' day' + (diff === 1 ? '' : 's'));

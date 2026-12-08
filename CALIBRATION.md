@@ -20,12 +20,13 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
   - A ceasefire, settlement talks or an agreement with Iran: + (1–2; 5 or more if signed).
 - Temple Mount:
   - Any negotiation over the Temple Mount status quo, or over dividing or sharing the Mount: + (1–2).
+  - Why it counts: Revelation 11:1–2, the temple measured and the outer court given to the Gentiles.
   - Not one of the five factor rows; name it in the reason when it moves the needle.
 - Temple Institute: report anything significant (red heifer, altar, priestly preparations, building plans) as news under the Third Temple marker. It moves the needle only if it is tied to an actual negotiation or government decision about the Mount (+1).
 
 ## 2. Dated checkpoints (checkpoints.json)
 - Each checkpoint is an event that should happen by its "due" date if 2027 is the window.
-- When a scan finds reporting that a checkpoint's "met_if" is satisfied, set its status to "met" and add "met_on" (YYYY-MM-DD). Meeting a checkpoint adds no extra points (the news itself already moved the needle under rule 1).
+- When a scan finds reporting that a checkpoint's "met_if" is satisfied, set its status to "met" and add "met_on" (YYYY-MM-DD), and move the needle toward 2027 by its "points", once. This is in addition to whatever the news itself moved under rule 1. Say so in the reason, e.g. "Checkpoint met: Knesset confidence vote (+3)." Any scan may do this.
 - The MORNING scan only: for every checkpoint still "upcoming" whose due date is before today (Eastern Time), set status "missed" and "missed_on", and move the needle toward 2028 by its "points". Say so in the reason, e.g. "Checkpoint missed: Saudi–Israel formal talks by Mar 31 (−5)."
 
 ## 3. Time pressure (MORNING scan on Mondays only)
