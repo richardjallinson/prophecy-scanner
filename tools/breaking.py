@@ -74,7 +74,8 @@ def collect(feeds, must=None):
             if not link.startswith("http") or not title or SKIP.search(link):
                 continue
             key = link.rstrip("/").lower()
-            if key in seen:
+            tkey = re.sub(r"\W+", " ", title.lower()).strip()
+            if key in seen or tkey in seen:
                 continue
             try:
                 t = email.utils.parsedate_to_datetime(text(it, "pubDate"))
@@ -86,6 +87,7 @@ def collect(feeds, must=None):
             if must and not must.search(title + " " + summary):
                 continue
             seen.add(key)
+            seen.add(tkey)
             src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
