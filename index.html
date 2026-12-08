@@ -171,8 +171,8 @@ a.cm-wi:active{background:#252b35}
 /* ---- professional theme ---- */
 .cm-tagline{margin:4px 0 0;font-size:15px;color:#d9d3c3;font-style:italic;font-family:var(--font-anthropic-serif)}
 .cm-brand{margin:2px 0 0;font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#9aa1ab}
-.cm-last{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:13.5px}
-.cm-live{display:inline-flex;align-items:center;gap:6px;color:#f5c542;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+.cm-last{display:block;font-size:13.5px;line-height:1.5}
+.cm-live{display:inline-flex;vertical-align:-1px;margin-right:2px;align-items:center;gap:6px;color:#f5c542;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
 .cm-live::before{content:"";width:8px;height:8px;border-radius:50%;background:#f5c542;box-shadow:0 0 0 0 rgba(245,197,66,.6);animation:cmPulse 2s infinite}
 @keyframes cmPulse{0%{box-shadow:0 0 0 0 rgba(245,197,66,.55)}70%{box-shadow:0 0 0 8px rgba(245,197,66,0)}100%{box-shadow:0 0 0 0 rgba(245,197,66,0)}}
 @media (prefers-reduced-motion:reduce){.cm-live::before{animation:none}}
@@ -243,6 +243,30 @@ html,body{background:#07101f}
 .cm-tab{color:#1c2433;text-shadow:0 1px 0 rgba(255,255,255,.6)}
 .cm-tab[aria-selected=true]{background:linear-gradient(180deg,#0b1730,#1a2d52);color:#f5c542;text-shadow:none;box-shadow:inset 0 2px 4px rgba(0,0,0,.7)}
 .cm-card,.cm-fold{background:linear-gradient(180deg,#132546,#0c1830);border:1.5px solid #8a6f33;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+
+/* ---- polish pass ---- */
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:#07101f;z-index:50;pointer-events:none}
+.cm-tabs{top:calc(env(safe-area-inset-top,0px) + 4px)!important}
+.cm-wi{background:linear-gradient(180deg,#0f2142,#0b1a35);border:1px solid #2b3d5e;border-left:4px solid #c9a24a;border-radius:10px}
+a.cm-wi:active{background:#16305c}
+.cm-chip{background:linear-gradient(180deg,#132546,#0c1830);border:1.5px solid #6b5a30;color:#e9dfc4;font-weight:600}
+.cm-chip[aria-pressed=true]{background:linear-gradient(180deg,#f5d77a,#c9a24a);color:#1a1205;border-color:#f5c542;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.cm-tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:start}
+.cm-tl li>div{min-width:0}
+.cm-tl li>div span{display:block}
+.cm-tl em{padding-top:2px;text-align:right}
+@media(max-width:640px){
+ .cm-hist thead{display:none}
+ .cm-hist,.cm-hist tbody{display:block}
+ .cm-hist tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:12px 0;border-bottom:1px solid #2b3d5e}
+ .cm-hist td{display:block;border:0!important;padding:1px 0!important;white-space:normal!important;text-align:left!important}
+ .cm-hist td:nth-child(1){font-weight:700;color:#f3ede0}
+ .cm-hist td:nth-child(2){grid-row:2;color:#9aa1ab;font-size:13px}
+ .cm-hist td:nth-child(3){grid-column:2;grid-row:1;text-align:right!important;font-weight:700;color:#f5c542}
+ .cm-hist td:nth-child(3)::after{content:"%"}
+ .cm-hist td:nth-child(4){grid-column:2;grid-row:2;text-align:right!important;font-size:13px;color:#9aa1ab}
+ .cm-hist td:nth-child(5){grid-column:1/-1;font-size:14px;color:#c9ccd1;margin-top:4px}
+}
 </style>
 
 <div class="cm">
@@ -337,7 +361,7 @@ html,body{background:#07101f}
     <div class="cm-card">
       <h2>Reading history</h2>
       <div class="cm-scroll">
-        <table data-source="readings" data-row-key="id">
+        <table class="cm-hist" data-source="readings" data-row-key="id">
           <thead><tr><th data-field="label">Checked</th><th data-field="run">Source</th><th class="n" data-field="reading">Reading %</th><th class="n" data-field="change">Change</th><th data-field="reason">Why</th></tr></thead>
           <tbody data-draw="hist"></tbody>
         </table>
@@ -486,6 +510,9 @@ html,body{background:#07101f}
   });
   dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Your reading')); });
   dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
+  let STATUS = null;
+  const loadStatus = () => fetch('status.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j) { STATUS = j; dash.draw('last-scan'); } }).catch(() => {});
+  loadStatus(); setInterval(loadStatus, 5 * 60 * 1000);
   dash.draw('last-scan', e => {
     const r = cm.rows(); const s = r && [...r].reverse().find(x => !cm.manual(x));
     e.replaceChildren();
@@ -493,8 +520,12 @@ html,body{background:#07101f}
     const tfmt = d => d.toLocaleTimeString('en-US', {timeZone: 'America/Toronto', hour: 'numeric', minute: '2-digit'});
     const now = new Date(), nx = new Date(now); nx.setUTCSeconds(0, 0);
     nx.setUTCMinutes(1); if (nx <= now) nx.setUTCHours(nx.getUTCHours() + 1);
-    const last = new Date(s.at), sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
-    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Last scan ' + (sameDay ? tfmt(last) : (s.label || '')) + ' · Next ' + tfmt(nx)));
+    let last = new Date(s.at), quiet = false;
+    const ck = STATUS && STATUS.checked ? new Date(STATUS.checked) : null;
+    if (ck && !isNaN(ck) && ck > last) { last = ck; quiet = true; }
+    const sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
+    const when = sameDay ? tfmt(last) : last.toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'});
+    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Checked ' + when + (quiet ? ', no change' : '') + ' · Next ' + tfmt(nx)));
   });
 
   /* ---------- timeline ---------- */
