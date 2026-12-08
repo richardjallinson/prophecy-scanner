@@ -131,6 +131,9 @@ body{font-size:16px;line-height:1.5}
 .cm-wbody{display:grid;gap:12px;margin-top:8px}
 .cm-weekly h3.cm-wh{color:#6ea8ff;font-size:17px;font-weight:600;margin:10px 0 -2px}
 .cm-wi{background:#1d2128;border-left:4px solid #4c86f5;border-radius:6px;padding:10px 12px;line-height:1.45}
+a.cm-wi{display:block;color:inherit;text-decoration:none}
+a.cm-wi:active{background:#252b35}
+.cm-wgo{display:block;margin-top:6px;font-size:13px;font-weight:600;color:#6ea8ff}
 .cm-weekly p.cm-wp{margin:0;line-height:1.45}
 .cm-wk{color:#6ea8ff;font-weight:600}
 .cm-meta{font-size:13px}
@@ -576,6 +579,24 @@ body{font-size:16px;line-height:1.5}
       card.append(ol); box.append(card);
     });
   });
+  const STOP = new Set('that this with from have been were they their there which about after before into over under than then them more most also said says will would could should while where when what whose today week still only some other such these those very just being does near against'.split(' '));
+  const toks = t => new Set(String(t || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f ]+/g, ' ').split(' ').filter(w => w.length >= 4 && !STOP.has(w)));
+  function matchArt(text, wk) {
+    const pool = [...(rowsOf('headlines') || []), ...(rowsOf('signs') || [])].filter(h => /^https?:\/\//.test(String(h.url || '')));
+    const end = wk && wk.at ? new Date(wk.at) : new Date(), start = new Date(+end - 8 * 864e5);
+    const a = toks(text), low = String(text).toLowerCase(); let best = null, bs = 0;
+    pool.forEach(h => {
+      const t = new Date(h.at); if (!(t >= start && t <= new Date(+end + 864e5))) return;
+      const b = toks((h.headline || '') + ' ' + (h.summary || ''));
+      let n = 0; a.forEach(w => { if (b.has(w)) n++; });
+      const src = String(h.source || '').toLowerCase().split(/[\/(,;]/)[0].trim();
+      const srcHit = src.length > 2 && low.includes(src);
+      if (n < (srcHit ? 3 : 5)) return;
+      const sc = n / Math.max(4, a.size) + n * 0.01 + (srcHit ? 1 : 0);
+      if (sc > bs) { bs = sc; best = h; }
+    });
+    return best;
+  }
   dash.draw('weekly', box => {
     box.replaceChildren();
     const w = rowsOf('weekly');
@@ -588,7 +609,17 @@ body{font-size:16px;line-height:1.5}
     String(x.text || '').split('\n').forEach(ln => {
       const t = ln.trim(); if (!t) return;
       const bm = t.match(/^(?:[•\-*▸]|\d+[.)])\s*(.*)$/), m = t.match(/^([^:•]{2,28}):\s(.*)$/);
-      if (bm) { const d = el('div', 'cm-wi'); const k = bm[1].match(/^([^:]{2,40}):\s(.*)$/); if (k) d.append(el('span', 'cm-wk', k[1] + ':'), document.createTextNode(' ' + k[2])); else d.textContent = bm[1]; body.append(d); }
+      if (bm) {
+        const md = bm[1].match(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/);
+        const txt = bm[1].replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '$1');
+        const hit = md ? {url: md[2], source: md[1]} : matchArt(txt, x);
+        const d = el(hit ? 'a' : 'div', 'cm-wi');
+        if (hit) { d.href = hit.url; d.target = '_blank'; d.rel = 'noopener'; }
+        const k = txt.match(/^([^:]{2,40}):\s(.*)$/);
+        if (k) d.append(el('span', 'cm-wk', k[1] + ':'), document.createTextNode(' ' + k[2])); else d.append(document.createTextNode(txt));
+        if (hit) d.append(el('span', 'cm-wgo', 'Open article' + (hit.source ? ' · ' + hit.source : '') + ' ›'));
+        body.append(d);
+      }
       else if (t.length <= 40 && !/[.:]$/.test(t)) body.append(el('h3', 'cm-wh', t));
       else if (m) { const d = el('p', 'cm-wp'); d.append(el('span', 'cm-wk', m[1] + ':'), document.createTextNode(' ' + m[2])); body.append(d); }
       else body.append(el('p', 'cm-wp', t));
