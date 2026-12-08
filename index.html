@@ -275,9 +275,17 @@ a.cm-wi:active{background:#16305c}
 .cm-tl em.cm-ckp-met{color:#5fd08a;font-weight:700}
 .cm-tl em.cm-ckp-missed{color:#ff7b6e;font-weight:700}
 .cm-trow{background:linear-gradient(180deg,#0f2142,#0b1a35);border:1px solid #2b3d5e}
+
+/* ---- Jerusalem (Mount of Olives view) header ---- */
+body::before{background:#020f25}
+.cm-hero{--pt:clamp(16px,3vw,32px);--px:max(4vw,16px);margin:calc(-1*var(--pt) - env(safe-area-inset-top,0px)) calc(-1*var(--px)) 14px;padding:calc(var(--pt) + env(safe-area-inset-top,0px)) var(--px) 10px;min-height:clamp(240px,58vw,470px);display:flex;flex-direction:column;justify-content:space-between;gap:12px;background:#020f25 url(jerusalem-header.jpg) center bottom/cover no-repeat}
+.cm-hero .cm-head h1,.cm-hero .cm-head p,.cm-hero .cm-last{text-shadow:0 1px 4px rgba(0,0,0,.85),0 0 12px rgba(0,0,0,.6)}
+.cm-hero .cm-last{color:#f3ede0}
+.cm-hero .cm-brand{color:#c9ccd1}
 </style>
 
 <div class="cm">
+  <div class="cm-hero">
   <header class="cm-head" id="title">
     <div class="cm-logo" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="lgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".35" stop-color="#9aa0a7"/><stop offset=".55" stop-color="#e4e7ea"/><stop offset="1" stop-color="#7d838b"/></linearGradient><radialGradient id="lgF" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fbf5df"/><stop offset="1" stop-color="#e2d2a2"/></radialGradient></defs><rect x="1" y="1" width="62" height="62" rx="13" fill="url(#lgS)"/><rect x="7" y="9" width="50" height="38" rx="5" fill="url(#lgF)" stroke="#2a2d31" stroke-width="2"/><path d="M15 40 A17 17 0 0 1 21 27" stroke="#d23a2c" stroke-width="4" fill="none"/><path d="M21 27 A17 17 0 0 1 43 27" stroke="#2e9d4f" stroke-width="4" fill="none"/><path d="M43 27 A17 17 0 0 1 49 40" stroke="#d23a2c" stroke-width="4" fill="none"/><line x1="32" y1="44" x2="29.5" y2="22" stroke="#d42a1e" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="44" r="2.5" fill="#121212"/><rect x="7" y="47" width="50" height="8" rx="2" fill="#14181e"/><circle cx="6" cy="6" r="2" fill="#5c6168"/><circle cx="58" cy="6" r="2" fill="#5c6168"/><circle cx="6" cy="58" r="2" fill="#5c6168"/><circle cx="58" cy="58" r="2" fill="#5c6168"/></svg></div>
     <div>
@@ -287,6 +295,7 @@ a.cm-wi:active{background:#16305c}
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
+  </div>
 
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
