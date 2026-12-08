@@ -324,6 +324,7 @@ body::before{background:#020f25}
 .cm-outlook{display:grid;gap:8px;margin:4px 0 2px}
 .cm-outlook div{background:rgba(7,16,31,.45);border:1px solid #2b3d5e;border-radius:10px;padding:8px 12px;font-size:14px;color:#e4e7ec;line-height:1.4}
 .cm-outlook b{color:#f5c542}
+.cm-meta .cm-srcname { color: #e8857a; }
 </style>
 
 <div class="cm">
@@ -860,7 +861,7 @@ body::before{background:#020f25}
     const link = (text, cls) => { const a = el('a', cls, text); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
     const title = ok ? link(it.headline || 'Article', 'cm-art') : el('b', '', it.headline || '');
     const meta = el('p', 'cm-muted cm-meta');
-    meta.append(ok ? link(it.source || 'Source') : document.createTextNode(it.source || ''));
+    meta.append(ok ? link(it.source || 'Source', 'cm-srcname') : el('span', 'cm-srcname', it.source || ''));
     const pub = it.published ? fmtET(it.published) : '';
     const found = fmtET(it.at);
     if (pub) meta.append(document.createTextNode(' · Published ' + pub));
@@ -888,7 +889,8 @@ body::before{background:#020f25}
       const li = el('li');
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
       const t = ok ? Object.assign(el('a', 'cm-art', it.title || ''), {href: url, target: '_blank', rel: 'noopener'}) : el('b', '', it.title || '');
-      const meta = el('p', 'cm-muted cm-meta', (it.source || '') + (it.published ? ' · ' + fmtET(it.published) : ''));
+      const meta = el('p', 'cm-muted cm-meta');
+      meta.append(el('span', 'cm-srcname', it.source || ''), document.createTextNode(it.published ? ' · ' + fmtET(it.published) : ''));
       li.append(t, meta); if (it.summary) li.append(el('p', '', it.summary));
       box.append(li);
     });
