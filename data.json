@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:13:39+00:00",
+ "updated": "2026-12-08T02:02:38+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -565,6 +565,43 @@
    "reason": "Held. Almost nothing new since the 4:45 PM reading: UTJ's rabbis let coalition talks continue and a reported religion-and-state understanding with Yashar is still unconfirmed, with no vote scheduled; Iran talks remain stalled.",
    "run": "On demand",
    "id": "2026-12-07-2012"
+  },
+  {
+   "at": "2026-12-08T02:01:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 9:01 PM EST",
+   "reading": 55,
+   "reason": "Held. No new reporting in the ~50 minutes since the 8:12 PM reading; Eisenkot government still not sworn in (confidence-vote deadline Dec 14) and Iran talks remain stalled.",
+   "run": "On demand",
+   "id": "2026-12-07-2101"
   }
  ],
  "headlines": [
