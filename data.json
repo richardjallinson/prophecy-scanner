@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:12:42+00:00",
+ "updated": "2026-12-08T11:08:16+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -947,6 +947,43 @@
     "why": "The verse speaks of rulers being removed and set up; the story concerns a change of government in Israel."
    },
    "id": "2026-12-08-0212"
+  },
+  {
+   "at": "2026-12-08T11:07:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Tue Dec 8, 6:07 AM EST",
+   "reading": 55,
+   "reason": "Held. Degel HaTorah's Rabbi Dov Lando told UTJ lawmakers to advance coalition talks with Eisenkot, a step but not yet a deal or confidence vote; Qatar's condemnation of an attack on its LNG tanker is Iran fighting, which does not move the needle before spring 2027.",
+   "run": "Hourly",
+   "id": "2026-12-08-0607"
   }
  ],
  "headlines": [
@@ -2107,6 +2144,44 @@
    "url": "https://jpost.com/middle-east/iran-news/article-917461",
    "watch": [],
    "id": "2026-12-08-0210-9"
+  },
+  {
+   "at": "2026-12-08T11:07:00Z",
+   "digest": "2026-12-08-0607",
+   "digestLabel": "Tue Dec 8, 6:07 AM EST · Hourly",
+   "headline": "UTJ rabbi Dov Lando tells party to advance coalition talks with Eisenkot",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T08:30:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Rabbi Dov Lando, spiritual leader of UTJ's Degel HaTorah faction, told its lawmakers to advance coalition talks with Eisenkot's Yashar, per his office. Rabbi Moshe Hillel Hirsch, who opposes joining, reportedly stepped aside and left the decision to Lando (Walla report).",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/utj-spiritual-leader-tells-lawmakers-to-advance-coalition-talks-with-eisenkots-yashar",
+   "watch": [],
+   "id": "2026-12-08-0607-1"
+  },
+  {
+   "at": "2026-12-08T11:07:00Z",
+   "digest": "2026-12-08-0607",
+   "digestLabel": "Tue Dec 8, 6:07 AM EST · Hourly",
+   "headline": "Qatar condemns attack on its LNG tanker Umm Salal as 'dangerous escalation'",
+   "lat": 25.2854,
+   "lon": 51.531,
+   "markers": [],
+   "place": "Doha, Qatar",
+   "published": "2026-12-08T08:49:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Qatar's foreign ministry condemned the targeting of the Qatar Gas tanker Umm Salal, days after Iran's foreign minister visited Doha, and reserved the right to protect its interests. Iran's navy separately said a tanker hit a mine and caught fire east of Hormuz early Tuesday.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/qatar-lashes-iran-for-attack-on-lng-tanker/",
+   "watch": [],
+   "id": "2026-12-08-0607-2"
   }
  ],
  "signs": [
