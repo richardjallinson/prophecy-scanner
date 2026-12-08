@@ -2,7 +2,8 @@ name: Breaking Israel
 # Refreshes breaking.json from the Times of Israel and Jerusalem Post feeds.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Off-peak minutes: GitHub often skips jobs scheduled on the quarter hour.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
