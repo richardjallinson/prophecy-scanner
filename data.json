@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:03:24+00:00",
+ "updated": "2026-12-08T07:11:26+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -867,6 +867,43 @@
     "why": "The verse speaks of hearing of wars and rumours of wars; the story concerns stepped-up US activity in the Mideast described as short of major combat."
    },
    "id": "2026-12-07-2202"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Tue Dec 8, 2:10 AM EST",
+   "reading": 55,
+   "reason": "Held. JPost reports Eisenkot plans to swear in his government Thursday (single source; UTJ still undecided); Trump's remark that the US no longer needs to deal with Iran is not a ceasefire or talks.",
+   "run": "On demand",
+   "id": "2026-12-08-0210"
   }
  ],
  "headlines": [
@@ -1903,6 +1940,130 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-visits-grave-of-his-son-gal-on-third-anniversary-of-his-death-fighting-in-gaza/",
    "watch": [],
    "id": "2026-12-07-2201-8"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Eisenkot government to be sworn in Thursday afternoon (report)",
+   "markers": [],
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "Jerusalem Post live updates say Eisenkot plans to swear in his government Thursday; the confidence vote must be held by Dec 14. UTJ has not yet decided whether to join.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460",
+   "watch": [],
+   "id": "2026-12-08-0210-1"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Poll: Israelis unhappy with result but hopeful about democracy",
+   "markers": [],
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "A plurality favor an Eisenkot-led government backed by Arab parties, per a poll in JPost's live updates.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460",
+   "watch": [],
+   "id": "2026-12-08-0210-10"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Trump: US 'no longer needs to deal with' Iran",
+   "markers": [],
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "Trump said Iran has 'no oil' and the US doesn't need to deal with Tehran anymore, without declaring the campaign over; Araghchi called for a deal ensuring 'real peace'.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://jpost.com/middle-east/iran-news/article-917456",
+   "watch": [],
+   "id": "2026-12-08-0210-2"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Rutte: NATO's eastern deployments not part of any Ukraine talks",
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "rank": 3,
+   "source": "LB.ua",
+   "summary": "NATO's Rutte called Russia's withdrawal demands 'absolutely unacceptable' and said Russia is not willing to take part in peace talks for real (citing Reuters).",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://en.lb.ua/news/2026/12/08/53392_rutte_says_natos_eastern.html",
+   "watch": [],
+   "id": "2026-12-08-0210-3"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Nvidia lawyer saw no proof Megaspeed diverted chips, but kept it blacklisted",
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "rank": 4,
+   "source": "Digitimes",
+   "summary": "Digitimes headline on the House Megaspeed inquiry; article could not be opened, details unverified.",
+   "topic": "China",
+   "unconfirmed": true,
+   "url": "https://www.digitimes.com/news/a20261208VL201/nvidia-oem-chips-shipments.html",
+   "watch": [],
+   "id": "2026-12-08-0210-4"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "Eisenkot reportedly plans to replace Mossad and Shin Bet chiefs",
+   "markers": [],
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Per JPost live updates, Eisenkot questioned whether Gofman and Zini suit their roles; Chili Tropper may resign from the Knesset; Ben-Gvir calls for new elections.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460",
+   "watch": [],
+   "id": "2026-12-08-0210-7"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "IDF soldier detained over incitement against Eisenkot",
+   "markers": [],
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "A 20-year-old soldier was questioned over a social media post and released to five days' house arrest, per Walla.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://jpost.com/israel-news/crime-in-israel/article-917466",
+   "watch": [],
+   "id": "2026-12-08-0210-8"
+  },
+  {
+   "at": "2026-12-08T07:10:00Z",
+   "digest": "2026-12-08-0210",
+   "digestLabel": "Tue Dec 8, 2:10 AM EST · On demand",
+   "headline": "US military struggles to define 'victory' over Iran",
+   "markers": [],
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Citing CNN, JPost says CENTCOM's Adm. Cooper was tasked with developing theories of victory; CENTCOM says it 'remains fully postured'.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://jpost.com/middle-east/iran-news/article-917461",
+   "watch": [],
+   "id": "2026-12-08-0210-9"
   }
  ],
  "signs": [
@@ -2115,6 +2276,13 @@
    "label": "Eisenkot's mandate reportedly expires",
    "note": "Times of Israel, reported",
    "id": "eisenkot-mandate"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "event",
+   "label": "Planned swearing-in of Eisenkot government (Thu afternoon)",
+   "note": "Jerusalem Post",
+   "id": "eisenkot-swearing-in-2026-12-10"
   },
   {
    "date": "2026-12-07",
