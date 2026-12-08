@@ -187,6 +187,12 @@ a.cm-wi:active{background:#252b35}
 .cm-chip.mk[aria-pressed=true]{background:var(--mc);color:#111;border-color:var(--mc)}
 .mk-ico{display:inline-block;margin-right:5px;font-weight:700}
 
+.cm-verse{background:linear-gradient(180deg,#1b2233,#141922);border-color:#3a3220}
+.cm-vq{margin:8px 0 6px;padding:0 0 0 14px;border-left:3px solid #f5c542;font-family:var(--font-anthropic-serif);font-style:italic;font-size:18px;line-height:1.55;color:#f3ecd8}
+.cm-vref{margin:0 0 10px 17px;color:#f5c542;font-weight:600;font-size:14px}
+.cm-vwhy{margin:0;font-size:14.5px;line-height:1.5;color:#c9ccd1}
+.cm-vdate{margin:8px 0 0;font-size:12px}
+
 /* gold section titles */
 .cm .cm-head h1,.cm h2,.cm-fh,.cm-dig h3,.cm-weekly h2,.cm-weekly h3.cm-wh{color:#f5c542!important}
 </style>
@@ -235,6 +241,8 @@ a.cm-wi:active{background:#252b35}
       <hr class="cm-rule">
       <div class="cm-foot"><b>THE FINAL SEVEN YEARS</b><span data-draw="updated">—</span></div>
     </div>
+
+    <div class="cm-card cm-verse" id="verse" data-draw="verse" data-source="readings" style="display:none"></div>
 
     <div class="cm-card" id="timeline">
       <h2>Key dates</h2>
@@ -396,6 +404,23 @@ a.cm-wi:active{background:#252b35}
     } else if (last) swung = true;
   });
 
+  dash.draw('verse', box => {
+    const r = cm.rows(); box.replaceChildren();
+    const v = r && [...r].reverse().find(x => { const o = typeof x.verse === 'string' ? (() => { try { return JSON.parse(x.verse); } catch { return null; } })() : x.verse; return o && o.text; });
+    if (!v) { box.style.display = 'none'; return; }
+    const o = typeof v.verse === 'string' ? JSON.parse(v.verse) : v.verse;
+    box.style.display = ''; box.setAttribute('data-where', 'id=' + encodeURIComponent(v.id));
+    box.append(el('h2', '', 'Verse of the day'));
+    const q = el('blockquote', 'cm-vq', '\u201C' + o.text + '\u201D');
+    box.append(q, el('p', 'cm-vref', '\u2014 ' + (o.ref || '') + ' (KJV)'));
+    if (o.why || o.story) {
+      const w = el('p', 'cm-vwhy');
+      if (o.story) w.append(el('span', 'cm-wk', 'In light of: '), document.createTextNode(o.story + (o.why ? ' \u2014 ' : '')));
+      if (o.why) w.append(document.createTextNode(o.why));
+      box.append(w);
+    }
+    box.append(el('p', 'cm-muted cm-vdate', 'Chosen ' + (v.label || '')));
+  });
   dash.draw('big', e => { const l = cm.last(); if (!l) { e.textContent = '—'; return; } e.setAttribute('data-where', 'id=' + encodeURIComponent(l.id)); e.textContent = l.reading + '%'; });
   dash.draw('delta', e => { const d = deltaInfo(); e.textContent = d ? d.big : '—'; });
   dash.draw('delta-since', e => { const d = deltaInfo(); e.textContent = d ? d.since : '—'; });
