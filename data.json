@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:46:22+00:00",
+ "updated": "2026-12-08T01:13:39+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -528,6 +528,43 @@
    "reason": "Held. Eisenkot appears to have a Knesset majority with Ra'am/Joint List backing and UTJ talks progressing, with a vote expected Wednesday or Sunday, but the government is not yet sworn in; Hormuz tanker attacks continue with Iran talks stalled.",
    "run": "Afternoon",
    "id": "2026-12-07-1645"
+  },
+  {
+   "at": "2026-12-08T01:12:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 8:12 PM EST",
+   "reading": 55,
+   "reason": "Held. Almost nothing new since the 4:45 PM reading: UTJ's rabbis let coalition talks continue and a reported religion-and-state understanding with Yashar is still unconfirmed, with no vote scheduled; Iran talks remain stalled.",
+   "run": "On demand",
+   "id": "2026-12-07-2012"
   }
  ],
  "headlines": [
@@ -1414,6 +1451,36 @@
    "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/",
    "watch": [],
    "id": "2026-12-07-1645-5"
+  },
+  {
+   "at": "2026-12-08T01:12:00Z",
+   "digest": "2026-12-07-2012",
+   "digestLabel": "Mon Dec 7, 8:12 PM EST · On demand",
+   "headline": "Gur rebbe lets UTJ keep negotiating with Eisenkot",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "The Gur Hasidic leader gave UTJ the go-ahead to continue coalition talks; UTJ's decision on joining is expected within days, and the vote is unlikely before Thursday.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-7-2026/",
+   "watch": [],
+   "id": "2026-12-07-2012-1"
+  },
+  {
+   "at": "2026-12-08T01:12:00Z",
+   "digest": "2026-12-07-2012",
+   "digestLabel": "Mon Dec 7, 8:12 PM EST · On demand",
+   "headline": "Report: UTJ and Yashar agree to keep religious status quo, including the Western Wall",
+   "markers": [],
+   "rank": 2,
+   "source": "JFeed",
+   "summary": "Citing Kikar HaShabbat, JFeed says the two parties agreed the government will keep the status quo on the Western Wall (including Reform prayer arrangements), Shabbat, kashrut and marriage. Single source.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jfeed.com/hareidim/utj-eisenkot-religious-status-quo-agreement",
+   "watch": [],
+   "id": "2026-12-07-2012-2"
   }
  ],
  "signs": [
