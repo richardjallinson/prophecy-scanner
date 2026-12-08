@@ -124,7 +124,12 @@ body{font-size:16px;line-height:1.5}
 .cm-dig h3{color:var(--color-fg-muted);font-weight:500}
 .cm-dig ol{margin:0;padding-left:1.2em;display:grid;gap:16px}
 .cm-dig li b{display:block}
-.cm-dig a.cm-art{display:block;font-weight:600;font-size:16px;color:#cfe0ff;text-decoration:underline;text-decoration-color:#4c86f5;text-underline-offset:3px}
+.cm-dig a.cm-art{display:block;font-weight:600;font-size:16px;color:#6ea8ff;text-decoration:none}
+.cm-dig a.cm-art:hover,.cm-dig a.cm-art:active{text-decoration:underline}
+.cm-dig li>b{color:#6ea8ff}
+.cm-dig h3,.cm-weekly h2{color:#6ea8ff}
+.cm-wh{color:#6ea8ff;font-weight:600}
+.cm-wk{color:#6ea8ff;font-weight:600}
 .cm-meta{font-size:13px}
 .cm-dig p{margin:2px 0}
 .cm-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
@@ -575,7 +580,16 @@ body{font-size:16px;line-height:1.5}
     if (!w.length) { box.append(el('h2', '', 'Weekly summary'), el('p', 'cm-muted', 'The first weekly summary arrives Sunday morning.')); return; }
     const x = [...w].sort((a, b) => String(b.at).localeCompare(String(a.at)))[0];
     box.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
-    box.append(el('h2', '', x.title || 'Weekly summary'), el('p', 'cm-muted', x.weekOf || ''), el('p', '', x.text || ''));
+    box.append(el('h2', '', x.title || 'Weekly summary'), el('p', 'cm-muted', x.weekOf || ''));
+    const body = el('p', '');
+    String(x.text || '').split('\n').forEach((ln, i) => {
+      if (i) body.append(document.createTextNode('\n'));
+      const t = ln.trim(), bullet = /^[•\-*]/.test(t), m = t.match(/^([^:•]{2,28}):\s(.*)$/);
+      if (t && !bullet && t.length <= 40 && !/[.:]$/.test(t)) body.append(el('span', 'cm-wh', t));
+      else if (t && !bullet && m) body.append(el('span', 'cm-wk', m[1] + ':'), document.createTextNode(' ' + m[2]));
+      else body.append(document.createTextNode(ln));
+    });
+    box.append(body);
   });
 
   /* ---------- history ---------- */
