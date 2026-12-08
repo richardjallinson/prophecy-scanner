@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Build breaking.json: the latest Israel breaking-news items from the Times of Israel
-and the Jerusalem Post RSS feeds. Keeps the newest KEEP items; older ones drop off.
+"""Build breaking.json: the latest breaking-news items, in two lists:
+  items  = Israel (Times of Israel, Jerusalem Post)
+  world  = World (BBC, CBC, Al Jazeera, The Guardian, NPR)
+Keeps the newest KEEP items in each; older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
 import xml.etree.ElementTree as ET
@@ -12,6 +14,13 @@ FEEDS = [
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),   # JPost breaking news
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
+]
+WORLD_FEEDS = [
+    ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+    ("The Guardian", "https://www.theguardian.com/world/rss"),
+    ("NPR", "https://feeds.npr.org/1004/rss.xml"),
 ]
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
@@ -29,45 +38,51 @@ def clean(s):
     s = re.sub(r"<[^>]+>", " ", s or "")
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
-items, seen = [], set()
-for source, url in FEEDS:
-    try:
-        root = ET.fromstring(fetch(url))
-    except Exception as e:
-        print(f"feed failed: {url}: {e}", file=sys.stderr)
-        continue
-    for it in root.iter("item"):
-        link = text(it, "link").split("?")[0]
-        title = clean(text(it, "title"))
-        if not link.startswith("http") or not title or SKIP.search(link):
-            continue
-        key = link.rstrip("/").lower()
-        if key in seen:
-            continue
+def collect(feeds):
+    items, seen = [], set()
+    for source, url in feeds:
         try:
-            t = email.utils.parsedate_to_datetime(text(it, "pubDate"))
-            if t.tzinfo is None:
-                t = t.replace(tzinfo=datetime.timezone.utc)
-        except Exception:
+            root = ET.fromstring(fetch(url))
+        except Exception as e:
+            print(f"feed failed: {url}: {e}", file=sys.stderr)
             continue
-        seen.add(key)
-        src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
-        summary = clean(text(it, "description"))
-        if len(summary) > 240:
-            summary = summary[:237].rsplit(" ", 1)[0] + "…"
-        items.append({"title": title, "url": link, "source": src,
-                      "published": t.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                      "summary": summary})
+        for it in root.iter("item"):
+            link = text(it, "link").split("?")[0]
+            title = clean(text(it, "title"))
+            if not link.startswith("http") or not title or SKIP.search(link):
+                continue
+            key = link.rstrip("/").lower()
+            if key in seen:
+                continue
+            try:
+                t = email.utils.parsedate_to_datetime(text(it, "pubDate"))
+                if t.tzinfo is None:
+                    t = t.replace(tzinfo=datetime.timezone.utc)
+            except Exception:
+                continue
+            seen.add(key)
+            src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
+            summary = clean(text(it, "description"))
+            if len(summary) > 240:
+                summary = summary[:237].rsplit(" ", 1)[0] + "…"
+            items.append({"title": title, "url": link, "source": src,
+                          "published": t.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                          "summary": summary})
 
-items.sort(key=lambda x: x["published"], reverse=True)
+    items.sort(key=lambda x: x["published"], reverse=True)
+    return items[:KEEP]
+
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-out = {"updated": now, "items": items[:KEEP]}
-if not out["items"]:
+out = {"updated": now, "items": collect(FEEDS), "world": collect(WORLD_FEEDS)}
+if not out["items"] and not out["world"]:
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
 try:  # keep the old "updated" time when nothing changed, so the file only changes with the news
     old = json.load(open("breaking.json"))
-    if old.get("items") == out["items"]:
+    for k in ("items", "world"):  # a list whose feeds all failed keeps its old stories
+        if not out[k] and old.get(k):
+            out[k] = old[k]
+    if old.get("items") == out["items"] and old.get("world") == out["world"]:
         out["updated"] = old.get("updated", now)
 except Exception:
     pass

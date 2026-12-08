@@ -260,7 +260,8 @@ a.cm-wi:active{background:#252b35}
   </section>
 
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">Breaking Israel</h2><p class="cm-muted" style="margin:0">The latest 8 stories from the Times of Israel and the Jerusalem Post, newest first. Checked about every 15 minutes; older stories drop off.</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px" data-draw="brk-title">Breaking Israel</h2><p class="cm-muted" style="margin:0" data-draw="brk-desc">—</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
+    <div class="cm-chips" data-draw="brk-chips" role="group" aria-label="Israel or world"></div>
     <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
 
@@ -595,7 +596,11 @@ a.cm-wi:active{background:#252b35}
     return [title, meta, el('p', '', it.summary || '')];
   }
   /* ---------- breaking Israel (breaking.json, refreshed by a GitHub Action) ---------- */
-  let BRK = null, brkAt = 0;
+  let BRK = null, brkAt = 0, brkView = 'israel';
+  const BRK_INFO = {israel: ['Breaking Israel', 'The latest 8 stories from the Times of Israel and the Jerusalem Post, newest first. Checked about every 15 minutes; older stories drop off.'], world: ['Breaking World', 'The latest 8 world stories from BBC, CBC, Al Jazeera, The Guardian and NPR, newest first. Checked about every 15 minutes; older stories drop off.']};
+  dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
+  dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
@@ -605,8 +610,8 @@ a.cm-wi:active{background:#252b35}
     if (!BRK || Date.now() - brkAt > 120000) { if (Date.now() - brkAt > 5000) loadBrk(); }
     box.replaceChildren();
     if (!BRK) { box.textContent = 'Loading…'; return; }
-    const its = (BRK.items || []).slice(0, 8);
-    if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : 'No stories yet.'; return; }
+    const its = ((brkView === 'world' ? BRK.world : BRK.items) || []).slice(0, 8);
+    if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : 'No stories yet. They appear after the next automatic check.'; return; }
     its.forEach(it => {
       const li = el('li');
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
