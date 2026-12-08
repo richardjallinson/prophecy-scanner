@@ -302,6 +302,7 @@ body::before{background:#020f25}
 .cm.f-serif{--font-anthropic-sans:"Libre Baskerville",Georgia,"Times New Roman",serif}
 @media(max-width:480px){.cm-hero .cm-head{gap:10px}.cm-hero .cm-head h1{font-size:min(6.7vw,28px);white-space:nowrap}.cm-hero .cm-logo{width:40px;height:40px}.cm-tagline{font-size:min(3.7vw,15px);white-space:nowrap}.cm-brand{font-size:min(3.2vw,13px);white-space:nowrap}.cm-tools{flex-direction:column;gap:6px}.cm-tool{width:38px;height:38px}.cm-tool svg{width:20px;height:20px}}
 .cm-shareimg img{display:block;width:100%;max-width:360px;height:auto;border-radius:10px;border:1px solid #2b3d5e}
+.cm.z-big .cm-stat b{font-size:clamp(20px,6.2vw,26px);white-space:nowrap}.cm.z-big .cm-stat{padding:0 8px}.cm.z-big .cm-stat:first-child{padding-left:0}
 </style>
 
 <div class="cm">
@@ -500,7 +501,13 @@ body::before{background:#020f25}
   const SIZES = {s: 0.9, m: 1, l: 1.15, xl: 1.3};
   const root = document.querySelector('.cm');
   function applyPref() {
-    root.style.zoom = String(SIZES[PREF.size] || 1);
+    // Enlarge the reading content only. The header, tab bar, dial and the three big figures keep
+    // their size so nothing overlaps at Large and Extra large.
+    const z = SIZES[PREF.size] || 1;
+    root.style.zoom = '';
+    document.querySelectorAll('.cm > .cm-sec, .cm > .cm-pfoot').forEach(e => { e.style.zoom = String(z); });
+    document.querySelectorAll('.cm-bezel, .cm-stats').forEach(e => { e.style.zoom = String(1 / z); });
+    root.classList.toggle('z-big', z > 1.05);
     root.classList.toggle('f-serif', PREF.font === 'serif');
   }
   function chipRow(id, key, opts) {
