@@ -1,6 +1,6 @@
 # Prophecy Scanner
 
-The Daniel 9:27 Covenant Meter and prophetic news, scanned every morning and afternoon.
+The Daniel 9:27 Covenant Meter and prophetic news, scanned every morning and evening.
 By Richard J. Allinson · THE FINAL SEVEN YEARS.
 
 Live site (after GitHub Pages is on): https://richardjallinson.github.io/prophecy-scanner/

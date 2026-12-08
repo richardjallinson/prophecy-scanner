@@ -339,7 +339,7 @@ body::before{background:#020f25}
       <div class="cm-chips" id="set-start" role="group" aria-label="Opening tab"></div>
       <h3>Updates</h3>
       <div class="cm-chips" id="set-auto" role="group" aria-label="Automatic refresh"></div>
-      <p class="cm-muted">Refresh loads the newest published scan and breaking news. Scans themselves run every 3 hours; breaking news is checked about every 15 minutes.</p>
+      <p class="cm-muted">Refresh loads the newest published scan and breaking news. Scans themselves run twice a day, at 6:43 AM and 6:43 PM Eastern; breaking news is checked about every 15 minutes.</p>
       <button type="button" class="cm-btn on" id="set-refresh">Refresh now</button>
       <h3>Share</h3>
       <button type="button" class="cm-btn" id="set-share">Share Prophecy Scanner</button>
@@ -702,18 +702,18 @@ body::before{background:#020f25}
     e.replaceChildren();
     if (!s) { e.textContent = r ? 'No scans yet.' : '—'; return; }
     const tfmt = d => d.toLocaleTimeString('en-US', {timeZone: 'America/Toronto', hour: 'numeric', minute: '2-digit'});
-    // Scans run at one minute past every third hour, Eastern Time (12, 3, 6, 9).
-    const now = new Date(), nx = new Date(now); nx.setUTCSeconds(0, 0); nx.setUTCMinutes(1);
+    // Scans run twice a day at 6:43 AM and 6:43 PM, Eastern Time.
+    const now = new Date(), nx = new Date(now); nx.setUTCSeconds(0, 0); nx.setUTCMinutes(43);
     const etHour = d => Number(d.toLocaleString('en-US', {timeZone: 'America/Toronto', hour: 'numeric', hourCycle: 'h23'}));
-    for (let i = 0; i < 30 && (nx <= now || etHour(nx) % 3 !== 0); i++) nx.setUTCHours(nx.getUTCHours() + 1);
+    for (let i = 0; i < 30 && (nx <= now || (etHour(nx) !== 6 && etHour(nx) !== 18)); i++) nx.setUTCHours(nx.getUTCHours() + 1);
     let last = new Date(s.at), quiet = false;
     const ck = STATUS && STATUS.checked ? new Date(STATUS.checked) : null;
     if (ck && !isNaN(ck) && ck > last) { last = ck; quiet = true; }
     const sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
     const when = sameDay ? tfmt(last) : last.toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'});
     const nxt = el('span', '', 'Next ' + tfmt(nx)); nxt.style.whiteSpace = 'nowrap';
-    // Scans run at least every 3 hours. If none has reported for well over that, say so plainly.
-    const overdue = now - last > 4 * 3600 * 1000;
+    // Scans run every 12 hours. If none has reported for well over that, say so plainly.
+    const overdue = now - last > 13 * 3600 * 1000;
     const live = el('span', 'cm-live' + (overdue ? ' late' : ''), overdue ? 'Scan overdue' : 'Live');
     e.append(live, document.createTextNode(' · ' + (overdue ? 'Last checked ' : 'Checked ') + when + (quiet && !overdue ? ', no change' : '') + ' · '), nxt);
     if (overdue) e.append(document.createTextNode(' · a scheduled scan did not run'));

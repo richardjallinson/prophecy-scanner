@@ -1,28 +1,49 @@
 name: Breaking Israel
-# Refreshes breaking.json from the Times of Israel and Jerusalem Post feeds.
+# Refreshes breaking.json from the Times of Israel, Jerusalem Post and world news feeds.
+#
+# GitHub's own timer skips most runs for small repositories, so this job does not rely on it:
+# each run stays up for about 5.5 hours, refreshing every 15 minutes, then starts the next run
+# itself. The timer below is only a backup that restarts the chain if it ever stops.
 on:
   schedule:
-    # Off-peak minutes: GitHub often skips jobs scheduled on the quarter hour.
-    - cron: "7,22,37,52 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: breaking
   cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch feeds
+      - name: Refresh every 15 minutes
         run: |
-          if python3 tools/breaking.py > /tmp/breaking.json; then cp /tmp/breaking.json breaking.json; fi
-      - name: Commit if changed
-        run: |
-          if git diff --quiet -- breaking.json; then echo "no change"; exit 0; fi
           git config user.name "Breaking Israel bot"
           git config user.email "actions@users.noreply.github.com"
-          git add breaking.json
-          git commit -m "Breaking Israel update"
-          for i in 1 2 3; do git push && break; git pull --rebase origin main; done
+          end=$((SECONDS + 330 * 60))
+          while true; do
+            if python3 tools/breaking.py > /tmp/breaking.json; then
+              for i in 1 2 3; do
+                git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+                cp /tmp/breaking.json breaking.json
+                if git diff --quiet -- breaking.json; then echo "$(date -u +%H:%M) no change"; break; fi
+                git add breaking.json
+                git commit -q -m "Breaking Israel update"
+                if git push -q origin HEAD:main; then echo "$(date -u +%H:%M) updated"; break; fi
+                sleep 10
+              done
+            else
+              echo "$(date -u +%H:%M) feed fetch failed; will try again"
+            fi
+            if [ $((SECONDS + 15 * 60)) -ge $end ]; then break; fi
+            sleep 900
+          done
+      - name: Start the next run
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run breaking.yml --ref main --repo "${{ github.repository }}"
