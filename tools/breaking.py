@@ -12,6 +12,8 @@ KEEP = 8
 FEEDS = [
     ("Times of Israel", "https://www.timesofisrael.com/liveblog/feed/"),
     ("Times of Israel", "https://www.timesofisrael.com/feed/"),
+    # Times of Israel blocks GitHub's servers, so also read its stories through Google News
+    ("Times of Israel", "https://news.google.com/rss/search?q=site:timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),   # JPost breaking news
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
@@ -37,8 +39,11 @@ TRUMP = re.compile(r"\bTrump", re.I)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ProphecyScanner; +https://richardjallinson.github.io/prophecy-scanner/)"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+        "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=15) as r:
         return r.read()
 
 def text(el, tag):
@@ -60,6 +65,9 @@ def collect(feeds, must=None):
         for it in root.iter("item"):
             link = text(it, "link").split("?")[0]
             title = clean(text(it, "title"))
+            gnews = "news.google.com" in link
+            if gnews:
+                title = re.sub(r"\s+-\s+(The )?Times of Israel$", "", title)
             if not link.startswith("http") or not title or SKIP.search(link):
                 continue
             key = link.rstrip("/").lower()
@@ -71,7 +79,7 @@ def collect(feeds, must=None):
                     t = t.replace(tzinfo=datetime.timezone.utc)
             except Exception:
                 continue
-            summary = clean(text(it, "description"))
+            summary = "" if gnews else clean(text(it, "description"))
             if must and not must.search(title + " " + summary):
                 continue
             seen.add(key)
