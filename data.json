@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:48:44+00:00",
+ "updated": "2026-12-08T03:02:30+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -787,6 +787,43 @@
    "reason": "Held. No new reporting in the minute since the 9:47 PM reading.",
    "run": "On demand",
    "id": "2026-12-07-2148"
+  },
+  {
+   "at": "2026-12-08T03:01:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 10:01 PM EST",
+   "reading": 55,
+   "reason": "Held. Liberman predicts UTJ will join Eisenkot's coalition, but no decision yet; Vance remarks on Mideast activity don't change the Iran picture.",
+   "run": "On demand",
+   "id": "2026-12-07-2201"
   }
  ],
  "headlines": [
@@ -1763,6 +1800,66 @@
    "url": "https://www.jpost.com/israel-news/article-917444",
    "watch": [],
    "id": "2026-12-07-2123-9"
+  },
+  {
+   "at": "2026-12-08T03:01:00Z",
+   "digest": "2026-12-07-2201",
+   "digestLabel": "Mon Dec 7, 10:01 PM EST · On demand",
+   "headline": "Liberman: I expect UTJ to join coalition tomorrow",
+   "markers": [],
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Avigdor Liberman says he expects United Torah Judaism to join Eisenkot's coalition; his prediction, not a UTJ decision. Seen via search; timing unconfirmed.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://timesofisrael.com/liveblog_entry/liberman-i-expect-united-torah-judaism-to-join-coalition-tomorrow",
+   "watch": [],
+   "id": "2026-12-07-2201-1"
+  },
+  {
+   "at": "2026-12-08T03:01:00Z",
+   "digest": "2026-12-07-2201",
+   "digestLabel": "Mon Dec 7, 10:01 PM EST · On demand",
+   "headline": "Vance: 'Acceleration of activity' in Mideast, but not a major combat operation",
+   "markers": [],
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Vice President Vance described increased US activity in the region but said it is not a major combat operation. Headline only; details unverified.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/vance-there-is-an-acceleration-of-activity-in-mideast-but-not-a-major-combat-operation/",
+   "watch": [],
+   "id": "2026-12-07-2201-2"
+  },
+  {
+   "at": "2026-12-08T03:01:00Z",
+   "digest": "2026-12-07-2201",
+   "digestLabel": "Mon Dec 7, 10:01 PM EST · On demand",
+   "headline": "IDF says 'nearly a third' of Hezbollah's forces killed during multi-front war",
+   "markers": [],
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "IDF figure, seen via search headline; details unverified.",
+   "topic": "Times of Israel & Jerusalem Post",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-nearly-a-third-of-hezbllahs-forces-killed-during-years-long-multi-front-war/",
+   "watch": [],
+   "id": "2026-12-07-2201-7"
+  },
+  {
+   "at": "2026-12-08T03:01:00Z",
+   "digest": "2026-12-07-2201",
+   "digestLabel": "Mon Dec 7, 10:01 PM EST · On demand",
+   "headline": "Eisenkot visits grave of son Gal on third anniversary of his death in Gaza",
+   "markers": [],
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Times of Israel live-blog entry; seen via search headline.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-visits-grave-of-his-son-gal-on-third-anniversary-of-his-death-fighting-in-gaza/",
+   "watch": [],
+   "id": "2026-12-07-2201-8"
   }
  ],
  "signs": [
