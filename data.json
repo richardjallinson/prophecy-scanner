@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:03:48+00:00",
+ "updated": "2026-12-08T02:24:42+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -639,6 +639,43 @@
    "reason": "Held. No new reporting in the 2 minutes since the 9:01 PM reading; Eisenkot government vote due by Dec 14 and Iran talks remain stalled.",
    "run": "On demand",
    "id": "2026-12-07-2103"
+  },
+  {
+   "at": "2026-12-08T02:23:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 9:23 PM EST",
+   "reading": 55,
+   "reason": "Held. No confirmed new developments in the 20 minutes since the 9:03 PM reading; UTJ talks continue ahead of the Dec 14 confidence-vote deadline and the Iran war is unresolved.",
+   "run": "On demand",
+   "id": "2026-12-07-2123"
   }
  ],
  "headlines": [
@@ -1555,6 +1592,66 @@
    "url": "https://www.jfeed.com/hareidim/utj-eisenkot-religious-status-quo-agreement",
    "watch": [],
    "id": "2026-12-07-2012-2"
+  },
+  {
+   "at": "2026-12-08T02:23:00Z",
+   "digest": "2026-12-07-2123",
+   "digestLabel": "Mon Dec 7, 9:23 PM EST · On demand",
+   "headline": "CENTCOM chief reportedly working on ways to define 'victory' in Iran war",
+   "markers": [],
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "Times of Israel live-blog entry citing a report; headline only, date unconfirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/us-centcom-chief-reportedly-working-on-ways-to-define-victory-in-war-on-iran",
+   "watch": [],
+   "id": "2026-12-07-2123-10"
+  },
+  {
+   "at": "2026-12-08T02:23:00Z",
+   "digest": "2026-12-07-2123",
+   "digestLabel": "Mon Dec 7, 9:23 PM EST · On demand",
+   "headline": "Bessent: Iran 'will lose all oil income by end of month'",
+   "markers": [],
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Headline of Times of Israel's Dec 8 live blog; page could not be opened, details unverified.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog-december-08-2026",
+   "watch": [],
+   "id": "2026-12-07-2123-7"
+  },
+  {
+   "at": "2026-12-08T02:23:00Z",
+   "digest": "2026-12-07-2123",
+   "digestLabel": "Mon Dec 7, 9:23 PM EST · On demand",
+   "headline": "UTJ leader Asher holds another late-night meeting with influential rabbi",
+   "markers": [],
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Live-blog entry on the Eisenkot–UTJ coalition talks; seen via search headline only, timing unconfirmed.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/utj-leader-asher-holds-another-late-night-meeting-with-influential-rabbi",
+   "watch": [],
+   "id": "2026-12-07-2123-8"
+  },
+  {
+   "at": "2026-12-08T02:23:00Z",
+   "digest": "2026-12-07-2123",
+   "digestLabel": "Mon Dec 7, 9:23 PM EST · On demand",
+   "headline": "Eisenkot told Trump Iran chemical-weapons threat is emerging, not immediate",
+   "markers": [],
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "JPost report following Eisenkot's call with Trump; headline only, details unverified.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/article-917444",
+   "watch": [],
+   "id": "2026-12-07-2123-9"
   }
  ],
  "signs": [
