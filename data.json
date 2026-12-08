@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:53:24+00:00",
+ "updated": "2026-12-08T14:08:59+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1027,6 +1027,43 @@
     "why": "Persia (today's Iran) is named in Ezekiel's list, and today's reporting is about outside help with Iran's weapons."
    },
    "id": "2026-12-08-0651"
+  },
+  {
+   "at": "2026-12-08T14:08:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Tue Dec 8, 9:08 AM EST",
+   "reading": 55,
+   "reason": "Held. Reports that UTJ's Pindrus would chair the Finance Committee point to an emerging UTJ–Yashar deal, but nothing is signed and no confidence vote yet. No checkpoint met.",
+   "run": "Hourly",
+   "id": "2026-12-08-0908"
   }
  ],
  "headlines": [
@@ -2399,6 +2436,40 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/gaza-woman-reported-killed-as-heavy-rains-bring-down-wall/",
    "watch": [],
    "id": "2026-12-08-0651-9"
+  },
+  {
+   "at": "2026-12-08T14:08:00Z",
+   "digest": "2026-12-08-0908",
+   "digestLabel": "Tue Dec 8, 9:08 AM EST · Hourly",
+   "headline": "UTJ's Pindrus reportedly set to chair Finance Committee under emerging Eisenkot deal",
+   "markers": [],
+   "published": "2026-12-08T13:33:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Times of Israel says UTJ MK Yitzhak Pindrus will reportedly head the Knesset Finance Committee as part of UTJ's emerging coalition deal with Eisenkot's Yashar; an LGBTQ group objected. A sign the deal's terms are being filled in, but no signing reported yet.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/lgbtq-group-cries-foul-over-plan-to-put-utjs-pindrus-at-head-of-finance-committee/",
+   "watch": [],
+   "id": "2026-12-08-0908-1"
+  },
+  {
+   "at": "2026-12-08T14:08:00Z",
+   "digest": "2026-12-08-0908",
+   "digestLabel": "Tue Dec 8, 9:08 AM EST · Hourly",
+   "headline": "AfD's Siegmund sworn in as Saxony-Anhalt premier, first far-right state leader in Germany",
+   "markers": [
+    "Mystery Babylon (EU)"
+   ],
+   "published": "2026-12-08T13:37:00Z",
+   "rank": 2,
+   "source": "Times of Israel (Reuters)",
+   "summary": "After failing in the first round, AfD's Ulrich Siegmund was elected and sworn in as Saxony-Anhalt premier. Chancellor Merz called it a deep rupture but said democracy and basic rights remain intact.",
+   "topic": "G7 and EU",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/merz-says-democracy-still-strong-as-far-right-leader-sworn-in-after-interruption/",
+   "watch": [],
+   "id": "2026-12-08-0908-2"
   }
  ],
  "signs": [
