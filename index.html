@@ -267,6 +267,13 @@ a.cm-wi:active{background:#16305c}
  .cm-hist td:nth-child(4){grid-column:2;grid-row:2;text-align:right!important;font-size:13px;color:#9aa1ab}
  .cm-hist td:nth-child(5){grid-column:1/-1;font-size:14px;color:#c9ccd1;margin-top:4px}
 }
+
+.cm-tl li.ckp::before{border-radius:3px;transform:rotate(45deg);background:#c9a24a}
+.cm-tl li.ckp.met::before{background:#3fb468}
+.cm-tl li.ckp.missed::before{background:#e2483a}
+.cm-ckp-tag{display:inline-block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1a1205;background:#c9a24a;border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+.cm-tl em.cm-ckp-met{color:#5fd08a;font-weight:700}
+.cm-tl em.cm-ckp-missed{color:#ff7b6e;font-weight:700}
 </style>
 
 <div class="cm">
@@ -303,7 +310,7 @@ a.cm-wi:active{background:#16305c}
         <div class="cm-stat"><b data-draw="delta">—</b><span data-draw="delta-since">—</span></div>
         <div class="cm-stat"><b data-draw="days">—</b><span>days to Aug 14, 2027</span></div>
       </div>
-      <p class="cm-note">My reading of the two windows</p>
+      <p class="cm-note">Not set by hand: each scan moves the needle by fixed rules, from the news (or the lack of it) and dated checkpoints.</p>
       <hr class="cm-rule">
       <div>
         <p class="cm-fh">Factors I'm watching</p>
@@ -356,7 +363,7 @@ a.cm-wi:active{background:#16305c}
       <h2>Reading over time</h2>
       <p class="cm-muted">% toward 2027 at each scan. Above 50 leans 2027, below 50 leans 2028.</p>
       <div class="cm-fig" data-draw="trend" data-source="readings"></div>
-      <div class="cm-legend"><span><i style="background:var(--blue)"></i>Scan</span><span><i style="background:var(--amber)"></i>Your reading</span></div>
+      <div class="cm-legend"><span><i style="background:var(--blue)"></i>Scan</span><span><i style="background:var(--amber)"></i>Set by hand (Dec 2, before the rules)</span></div>
     </div>
     <div class="cm-card">
       <h2>Reading history</h2>
@@ -381,7 +388,7 @@ a.cm-wi:active{background:#16305c}
 
   <footer class="cm-pfoot">
     <p>Prophecy Scanner by Richard J. Allinson · <b>THE FINAL SEVEN YEARS</b></p>
-    <p class="cm-muted">Headlines are short summaries of published reporting, with links to the original sources. The Covenant Meter is a personal reading of two windows, not a prediction. <span data-draw="site-updated"></span></p>
+    <p class="cm-muted">Headlines are short summaries of published reporting, with links to the original sources. The Covenant Meter is not set by hand. Each scan scores the news (or the lack of it) against fixed criteria: the five factors, dated checkpoints that must be met in time for the 2027 window, and a weekly time drift toward 2028 when nothing moves. It is not a prediction. <span data-draw="site-updated"></span></p>
   </footer>
 </div>
 
@@ -508,9 +515,10 @@ a.cm-wi:active{background:#16305c}
       box.append(li);
     });
   });
-  dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Your reading')); });
+  dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Set by hand')); });
   dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
-  let STATUS = null;
+  let STATUS = null, CKP = null;
+  fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); } }).catch(() => {});
   const loadStatus = () => fetch('status.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j) { STATUS = j; dash.draw('last-scan'); } }).catch(() => {});
   loadStatus(); setInterval(loadStatus, 5 * 60 * 1000);
   dash.draw('last-scan', e => {
@@ -537,15 +545,17 @@ a.cm-wi:active{background:#16305c}
     if (!d) { box.append(el('li', '', dash.data('dates').status === 'error' ? 'Dates didn’t load.' : '—')); return; }
     const n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5;
     const items = d.filter(x => /^\d{4}-\d{2}-\d{2}$/.test(String(x.date))).map(x => ({...x, n: dayNum(x.date), e: x.end ? dayNum(x.end) : dayNum(x.date)}));
+    (CKP || []).forEach(c => { if (/^\d{4}-\d{2}-\d{2}$/.test(String(c.due))) items.push({ckp: true, id: 'ckp-' + c.id, label: c.label, date: c.due, n: dayNum(c.due), e: dayNum(c.due), status: c.status || 'upcoming', points: c.points}); });
     items.push({label: 'Today', n: today, e: today, today: true});
     items.sort((a, b) => a.n - b.n || (a.today ? -1 : 1));
     items.forEach(x => {
-      const li = el('li', x.today ? 'today' : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
+      const li = el('li', x.today ? 'today' : x.ckp ? 'ckp ' + x.status : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
       const left = el('div'); left.append(el('b', '', x.label || ''));
-      if (!x.today) left.append(el('span', '', fmtD(x.date) + (x.end ? ' – ' + fmtD(x.end) : '') + (x.note ? ' · ' + x.note : '')));
+      if (x.ckp) { left.firstChild.prepend(el('i', 'cm-ckp-tag', 'Checkpoint')); left.append(el('span', '', 'Due ' + fmtD(x.date) + (x.points ? ' · if missed, −' + x.points + ' toward 2028' : ''))); }
+      else if (!x.today) left.append(el('span', '', fmtD(x.date) + (x.end ? ' – ' + fmtD(x.end) : '') + (x.note ? ' · ' + x.note : '')));
       const diff = Math.round(x.n - today);
-      const right = el('em', '', x.today ? n.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : x.e < today ? 'passed' : diff <= 0 ? 'now' : 'in ' + diff + ' day' + (diff === 1 ? '' : 's'));
-      if (!x.today) { li.setAttribute('data-source', 'dates'); li.setAttribute('data-field', 'label'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id)); }
+      const right = x.ckp && x.status !== 'upcoming' ? el('em', 'cm-ckp-' + x.status, x.status === 'met' ? '✓ Met' : '✗ Missed') : el('em', '', x.today ? n.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : x.e < today ? 'passed' : diff <= 0 ? 'now' : 'in ' + diff + ' day' + (diff === 1 ? '' : 's'));
+      if (!x.today && !x.ckp) { li.setAttribute('data-source', 'dates'); li.setAttribute('data-field', 'label'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id)); }
       li.append(left, right); box.append(li);
     });
   });
@@ -573,7 +583,7 @@ a.cm-wi:active{background:#16305c}
       <text x="400" y="836" font-size="26" fill="#c9ccd1" ${FF}>${esc(d.since)}</text>
       <text x="760" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${daysLeft()}</text>
       <text x="760" y="836" font-size="26" fill="#c9ccd1" ${FF}>days to Aug 14, 2027</text>
-      <text x="40" y="890" font-size="26" font-style="italic" fill="#9a9ea5" ${FF}>My reading of the two windows</text>
+      <text x="40" y="890" font-size="26" font-style="italic" fill="#9a9ea5" ${FF}>Moved by the news and dated checkpoints, not by hand</text>
       <line x1="40" x2="1040" y1="925" y2="925" stroke="#33363b" stroke-width="2"/>
       <text x="40" y="975" font-size="26" font-weight="600" fill="#c9ccd1" ${FF}>Factors I'm watching</text>`;
     f.forEach((x, i) => {
@@ -824,7 +834,7 @@ a.cm-wi:active{background:#16305c}
     svg.selectAll('circle').data(r).join('circle').attr('cx', d => x(new Date(d.at))).attr('cy', d => y(d.reading)).attr('r', d => cm.manual(d) ? 7 : 5)
       .style('fill', d => cm.manual(d) ? 'var(--amber)' : 'var(--blue)').style('stroke', 'var(--color-bg)').attr('stroke-width', 2).style('cursor', 'pointer')
       .on('pointerenter', (ev, d) => {
-        tip.replaceChildren(el('b', '', d.reading + '% · ' + (d.label || '')), el('div', '', (cm.manual(d) ? 'Your reading. ' : '') + (d.reason || '')));
+        tip.replaceChildren(el('b', '', d.reading + '% · ' + (d.label || '')), el('div', '', (cm.manual(d) ? 'Set by hand. ' : '') + (d.reason || '')));
         tip.hidden = false;
         const px = x(new Date(d.at)) * box.clientWidth / W;
         tip.style.left = Math.max(0, Math.min(px + 8, box.clientWidth - 250)) + 'px'; tip.style.top = Math.max(0, y(d.reading) - 60) + 'px';

@@ -1,0 +1,11 @@
+{
+  "note": "Dated checkpoints for the Covenant Meter. If the 2027 window (Aug 14-30, 2027) is the one, each event should happen by its date. A missed checkpoint moves the needle toward 2028 by its points. Scans update status: upcoming, met or missed.",
+  "items": [
+    {"id": "govt-confidence", "due": "2026-12-14", "label": "Israeli government wins Knesset confidence vote", "points": 3, "status": "upcoming", "met_if": "Any Israeli government (Eisenkot's or another) wins a Knesset confidence vote and is sworn in by this date."},
+    {"id": "g7-chair", "due": "2027-01-01", "label": "US takes the G7 presidency", "points": 2, "status": "upcoming", "met_if": "The United States formally holds the 2027 G7 presidency by this date."},
+    {"id": "saudi-talks", "due": "2027-03-31", "label": "Saudi–Israel normalization in formal negotiation", "points": 5, "status": "upcoming", "met_if": "Saudi Arabia and Israel are publicly reported (by more than one major outlet) to be in formal, direct normalization negotiations by this date."},
+    {"id": "g7-summit", "due": "2027-06-30", "label": "G7 summit held under US chair (watch for ten)", "points": 3, "status": "upcoming", "met_if": "The 2027 G7 leaders' summit has taken place by this date."},
+    {"id": "covenant-scheduled", "due": "2027-07-31", "label": "Covenant / agreement announced or signing scheduled", "points": 8, "status": "upcoming", "met_if": "A multi-party agreement involving Israel (security, peace or normalization covenant) is publicly announced or has a signing date set by this date."},
+    {"id": "window-2027", "due": "2027-08-30", "label": "2027 window closes (Aug 14–30)", "points": 0, "status": "upcoming", "lock": true, "met_if": "A qualifying Daniel 9:27-type covenant is confirmed between Aug 14 and Aug 30, 2027. If not, the meter locks to 2028."}
+  ]
+}
