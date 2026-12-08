@@ -12,11 +12,12 @@
     onData: function () {}, colors: ['#4c86f5'], params: function () { return {}; },
     setLink: function (n) { try { history.replaceState(null, '', '#' + n); } catch (e) {} setTimeout(runAll, 0); }
   };
-  document.addEventListener('DOMContentLoaded', function () {
-    runAll();
-    fetch('data.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-      Object.assign(D, j); window.__updated = j.updated; loaded = true; runAll();
-    }).catch(function () { loaded = true; runAll(); });
-  });
+  function load() {
+    return fetch('data.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
+      Object.assign(D, j); window.__updated = j.updated; loaded = true; runAll(); return true;
+    }).catch(function () { loaded = true; runAll(); return false; });
+  }
+  window.dash.reload = load;
+  document.addEventListener('DOMContentLoaded', function () { runAll(); load(); });
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(runAll, 150); });
 })();

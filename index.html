@@ -282,9 +282,51 @@ body::before{background:#020f25}
 .cm-hero .cm-head h1,.cm-hero .cm-head p,.cm-hero .cm-last{text-shadow:0 1px 4px rgba(0,0,0,.85),0 0 12px rgba(0,0,0,.6)}
 .cm-hero .cm-last{color:#f3ede0}
 .cm-hero .cm-brand{color:#c9ccd1}
+
+/* ---- settings cog, refresh button, toast ---- */
+.cm-head{align-items:flex-start}
+.cm-head>div:nth-child(2){flex:1;min-width:0}
+.cm-tools{display:flex;gap:8px;flex:none}
+.cm-tool{width:44px;height:44px;border-radius:50%;border:1.5px solid #c9a24a;background:rgba(7,16,31,.6);display:grid;place-items:center;cursor:pointer;padding:0}
+.cm-tool svg{width:22px;height:22px;fill:none;stroke:#f5c542;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cm-tool:active{background:#16305c}
+.cm-tool.spin svg{animation:cmSpin .8s linear infinite}
+@keyframes cmSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cm-tool.spin svg{animation:none}}
+.cm-toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);z-index:60;background:#0f2142;color:#f3ede0;border:1.5px solid #c9a24a;border-radius:12px;padding:10px 16px;font-size:14px;max-width:88vw;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.cm-ov{position:fixed;inset:0;z-index:70;background:rgba(2,8,20,.72);overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + 16px) 14px 24px}
+.cm-sheet{max-width:560px;margin:0 auto;background:linear-gradient(180deg,#132546,#0c1830);border:2px solid #c9a24a;border-radius:18px;padding:16px 18px 22px}
+.cm-sheet-h{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cm-sheet h3{margin:18px 0 8px;font-size:15px;color:#f3ede0}
+.cm-sheet .cm-muted{margin:8px 0}
+.cm.f-serif{--font-anthropic-sans:"Libre Baskerville",Georgia,"Times New Roman",serif}
+@media(max-width:420px){.cm-hero .cm-head h1{font-size:25px;white-space:nowrap}.cm-hero .cm-logo{width:40px;height:40px}.cm-tagline{font-size:13px}.cm-tool{width:40px;height:40px}.cm-tools{gap:6px}.cm-hero .cm-head{gap:10px}}
 </style>
 
 <div class="cm">
+  <div class="cm-toast" id="toast" role="status" aria-live="polite" style="display:none"></div>
+  <div class="cm-ov" id="settings" style="display:none" role="dialog" aria-modal="true" aria-labelledby="set-title">
+    <div class="cm-sheet">
+      <div class="cm-sheet-h"><h2 id="set-title">Settings</h2><button type="button" class="cm-btn" id="set-close">Done</button></div>
+      <h3>Text size</h3>
+      <div class="cm-chips" id="set-size" role="group" aria-label="Text size"></div>
+      <h3>Font</h3>
+      <div class="cm-chips" id="set-font" role="group" aria-label="Font"></div>
+      <h3>Open the app on</h3>
+      <div class="cm-chips" id="set-start" role="group" aria-label="Opening tab"></div>
+      <h3>Updates</h3>
+      <div class="cm-chips" id="set-auto" role="group" aria-label="Automatic refresh"></div>
+      <p class="cm-muted">Refresh loads the newest published scan and breaking news. Scans themselves run every 3 hours; breaking news is checked about every 15 minutes.</p>
+      <button type="button" class="cm-btn on" id="set-refresh">Refresh now</button>
+      <h3>Share</h3>
+      <button type="button" class="cm-btn" id="set-share">Share Prophecy Scanner</button>
+      <h3>Add to your Home Screen</h3>
+      <p class="cm-muted">iPhone: open this page in Safari, tap Share, then "Add to Home Screen". Android: open the browser menu and tap "Add to Home screen" or "Install app".</p>
+      <h3>About</h3>
+      <p class="cm-muted">Prophecy Scanner by Richard J. Allinson · THE FINAL SEVEN YEARS. The Covenant Meter is a scoring index within Richard Allinson's research framework. It is not a statistical probability or a prediction. <a href="privacy.html">Privacy</a></p>
+      <button type="button" class="cm-btn" id="set-reset">Reset settings</button>
+    </div>
+  </div>
   <div class="cm-hero">
   <header class="cm-head" id="title">
     <div class="cm-logo" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="lgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".35" stop-color="#9aa0a7"/><stop offset=".55" stop-color="#e4e7ea"/><stop offset="1" stop-color="#7d838b"/></linearGradient><radialGradient id="lgF" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fbf5df"/><stop offset="1" stop-color="#e2d2a2"/></radialGradient></defs><rect x="1" y="1" width="62" height="62" rx="13" fill="url(#lgS)"/><rect x="7" y="9" width="50" height="38" rx="5" fill="url(#lgF)" stroke="#2a2d31" stroke-width="2"/><path d="M15 40 A17 17 0 0 1 21 27" stroke="#d23a2c" stroke-width="4" fill="none"/><path d="M21 27 A17 17 0 0 1 43 27" stroke="#2e9d4f" stroke-width="4" fill="none"/><path d="M43 27 A17 17 0 0 1 49 40" stroke="#d23a2c" stroke-width="4" fill="none"/><line x1="32" y1="44" x2="29.5" y2="22" stroke="#d42a1e" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="44" r="2.5" fill="#121212"/><rect x="7" y="47" width="50" height="8" rx="2" fill="#14181e"/><circle cx="6" cy="6" r="2" fill="#5c6168"/><circle cx="58" cy="6" r="2" fill="#5c6168"/><circle cx="6" cy="58" r="2" fill="#5c6168"/><circle cx="58" cy="58" r="2" fill="#5c6168"/></svg></div>
@@ -292,6 +334,10 @@ body::before{background:#020f25}
       <h1>Prophecy Scanner</h1>
       <p class="cm-tagline">Tracking Daniel 9:27 in real time</p>
       <p class="cm-brand">THE FINAL SEVEN YEARS</p>
+    </div>
+    <div class="cm-tools">
+      <button type="button" class="cm-tool" id="btn-refresh" aria-label="Refresh: load the latest scan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+      <button type="button" class="cm-tool" id="btn-settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-2.6-1.5L14.2 2.5h-4l-.4 2.6a7.6 7.6 0 0 0-2.6 1.5l-2.3-1-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-1a7.6 7.6 0 0 0 2.6 1.5l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 2.6-1.5l2.3 1 2-3.4z"/></svg></button>
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
@@ -448,7 +494,64 @@ body::before{background:#020f25}
     try { dash.setLink(name); } catch {}
   }
   document.querySelectorAll('.cm-tab').forEach(b => b.addEventListener('click', () => { show(b.getAttribute('data-tab')); }));
-  show((location.hash || '').slice(1));
+
+  /* ---------- settings, refresh ---------- */
+  const PREF_KEY = 'ps-settings', PREF_DEF = {size: 'm', font: 'sans', start: 'meter', auto: 'on'};
+  let PREF = {...PREF_DEF};
+  try { Object.assign(PREF, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch {}
+  const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(PREF)); } catch {} };
+  const SIZES = {s: 0.9, m: 1, l: 1.15, xl: 1.3};
+  const root = document.querySelector('.cm');
+  function applyPref() {
+    root.style.zoom = String(SIZES[PREF.size] || 1);
+    root.classList.toggle('f-serif', PREF.font === 'serif');
+  }
+  function chipRow(id, key, opts) {
+    const box = document.getElementById(id); box.replaceChildren();
+    opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(PREF[key] === v)); b.onclick = () => { PREF[key] = v; savePref(); applyPref(); drawSettings(); }; box.append(b); });
+  }
+  function drawSettings() {
+    chipRow('set-size', 'size', [['s', 'Small'], ['m', 'Normal'], ['l', 'Large'], ['xl', 'Extra large']]);
+    chipRow('set-font', 'font', [['sans', 'Standard'], ['serif', 'Serif (book style)']]);
+    chipRow('set-start', 'start', [['meter', 'Meter'], ['breaking', 'Breaking'], ['news', 'News'], ['signs', 'Signs']]);
+    chipRow('set-auto', 'auto', [['on', 'Refresh every 5 minutes'], ['off', 'Only when I tap refresh']]);
+  }
+  applyPref();
+  const sheet = document.getElementById('settings');
+  const openSettings = on => { sheet.style.display = on ? '' : 'none'; document.body.style.overflow = on ? 'hidden' : ''; if (on) { drawSettings(); document.getElementById('set-close').focus(); } };
+  document.getElementById('btn-settings').onclick = () => openSettings(true);
+  document.getElementById('set-close').onclick = () => openSettings(false);
+  sheet.addEventListener('click', e => { if (e.target === sheet) openSettings(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.style.display !== 'none') openSettings(false); });
+  document.getElementById('set-reset').onclick = () => { PREF = {...PREF_DEF}; savePref(); applyPref(); drawSettings(); toast('Settings reset.'); };
+  let toastT;
+  function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.style.display = ''; clearTimeout(toastT); toastT = setTimeout(() => { t.style.display = 'none'; }, 3500); }
+  document.getElementById('set-share').onclick = () => {
+    const url = location.origin + location.pathname, data = {title: 'Prophecy Scanner', text: 'Prophecy Scanner: tracking Daniel 9:27 in real time', url};
+    if (navigator.share) { navigator.share(data).catch(() => {}); return; }
+    if (navigator.clipboard) { navigator.clipboard.writeText(url).then(() => toast('Link copied.'), () => toast(url)); } else toast(url);
+  };
+  let refreshing = false;
+  function refreshAll(quiet) {
+    if (refreshing) return; refreshing = true;
+    const btn = document.getElementById('btn-refresh'); if (!quiet) btn.classList.add('spin');
+    const before = window.__updated;
+    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); } }).catch(() => {})];
+    try { loadBrk(); } catch {}
+    Promise.all(jobs).then(([ok]) => {
+      refreshing = false; btn.classList.remove('spin');
+      if (quiet) return;
+      if (!ok) { toast('Couldn’t update. Check your connection and try again.'); return; }
+      const l = cm.last();
+      toast(window.__updated !== before ? 'Updated with the latest scan.' : 'You have the latest scan' + (l && l.label ? ' (' + l.label + ').' : '.'));
+    });
+  }
+  document.getElementById('btn-refresh').onclick = () => refreshAll(false);
+  document.getElementById('set-refresh').onclick = () => { openSettings(false); refreshAll(false); };
+  setInterval(() => { if (PREF.auto === 'on' && document.visibilityState === 'visible') refreshAll(true); }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && PREF.auto === 'on') refreshAll(true); });
+
+  show((location.hash || '').slice(1) || PREF.start);
 
   /* ---------- dial ---------- */
   const DW = 900, DH = 470, CX = 450, CY = 470, R = 330, A = 62 * Math.PI / 180;
