@@ -128,7 +128,10 @@ body{font-size:16px;line-height:1.5}
 .cm-dig a.cm-art:hover,.cm-dig a.cm-art:active{text-decoration:underline}
 .cm-dig li>b{color:#6ea8ff}
 .cm-dig h3,.cm-weekly h2{color:#6ea8ff}
-.cm-wh{color:#6ea8ff;font-weight:600}
+.cm-wbody{display:grid;gap:12px;margin-top:8px}
+.cm-weekly h3.cm-wh{color:#6ea8ff;font-size:17px;font-weight:600;margin:10px 0 -2px}
+.cm-wi{background:#1d2128;border-left:4px solid #4c86f5;border-radius:6px;padding:10px 12px;line-height:1.45}
+.cm-weekly p.cm-wp{margin:0;line-height:1.45}
 .cm-wk{color:#6ea8ff;font-weight:600}
 .cm-meta{font-size:13px}
 .cm-dig p{margin:2px 0}
@@ -581,13 +584,14 @@ body{font-size:16px;line-height:1.5}
     const x = [...w].sort((a, b) => String(b.at).localeCompare(String(a.at)))[0];
     box.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
     box.append(el('h2', '', x.title || 'Weekly summary'), el('p', 'cm-muted', x.weekOf || ''));
-    const body = el('p', '');
-    String(x.text || '').split('\n').forEach((ln, i) => {
-      if (i) body.append(document.createTextNode('\n'));
-      const t = ln.trim(), bullet = /^[•\-*]/.test(t), m = t.match(/^([^:•]{2,28}):\s(.*)$/);
-      if (t && !bullet && t.length <= 40 && !/[.:]$/.test(t)) body.append(el('span', 'cm-wh', t));
-      else if (t && !bullet && m) body.append(el('span', 'cm-wk', m[1] + ':'), document.createTextNode(' ' + m[2]));
-      else body.append(document.createTextNode(ln));
+    const body = el('div', 'cm-wbody');
+    String(x.text || '').split('\n').forEach(ln => {
+      const t = ln.trim(); if (!t) return;
+      const bm = t.match(/^(?:[•\-*▸]|\d+[.)])\s*(.*)$/), m = t.match(/^([^:•]{2,28}):\s(.*)$/);
+      if (bm) { const d = el('div', 'cm-wi'); const k = bm[1].match(/^([^:]{2,40}):\s(.*)$/); if (k) d.append(el('span', 'cm-wk', k[1] + ':'), document.createTextNode(' ' + k[2])); else d.textContent = bm[1]; body.append(d); }
+      else if (t.length <= 40 && !/[.:]$/.test(t)) body.append(el('h3', 'cm-wh', t));
+      else if (m) { const d = el('p', 'cm-wp'); d.append(el('span', 'cm-wk', m[1] + ':'), document.createTextNode(' ' + m[2])); body.append(d); }
+      else body.append(el('p', 'cm-wp', t));
     });
     box.append(body);
   });
