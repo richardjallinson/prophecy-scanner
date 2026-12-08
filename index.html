@@ -319,6 +319,7 @@ body::before{background:#020f25}
 .cm-mapbtns .cm-tool{width:38px;height:38px;color:#f5c542;font-size:20px;font-weight:700;line-height:1}
 .cm-maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#c9ccd1;margin-top:10px}
 .cm-maplegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.cm-histbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}.cm-histbar .cm-muted{margin:0}
 </style>
 
 <div class="cm">
@@ -446,12 +447,13 @@ body::before{background:#020f25}
   <section class="cm-sec" id="history" data-panel="history" hidden>
     <div class="cm-card">
       <h2>Reading over time</h2>
-      <p class="cm-muted">% toward 2027 at each scan. Above 50 leans 2027, below 50 leans 2028.</p>
+      <p class="cm-muted">% toward 2027. Above 50 leans 2027, below 50 leans 2028. Scans that simply held are left out unless you choose “Show all” below.</p>
       <div class="cm-fig" data-draw="trend" data-source="readings"></div>
       <div class="cm-legend"><span><i style="background:var(--blue)"></i>Scan</span><span><i style="background:var(--amber)"></i>Set by hand (Dec 2, before the rules)</span></div>
     </div>
     <div class="cm-card">
       <h2>Reading history</h2>
+      <div class="cm-row cm-histbar" data-draw="hist-toggle" data-source="readings"></div>
       <div class="cm-scroll">
         <table class="cm-hist" data-source="readings" data-row-key="id">
           <thead><tr><th data-field="label">Checked</th><th data-field="run">Source</th><th class="n" data-field="reading">Reading %</th><th class="n" data-field="change">Change</th><th data-field="reason">Why</th></tr></thead>
@@ -1089,8 +1091,20 @@ body::before{background:#020f25}
   });
 
   /* ---------- history ---------- */
+  // "Key" readings: the first, the latest, and any where the reading or a factor changed.
+  // Scans that simply held are hidden unless the reader asks for all of them.
+  let histAll = false;
+  const keyRows = r => r.filter((d, i) => i === 0 || i === r.length - 1 || Number(d.reading) !== Number(r[i - 1].reading) || Number(d.change) !== 0 || (Array.isArray(d.factors) && d.factors.some(f => f.changed === true || f.changed === 'true')));
+  dash.draw('hist-toggle', box => {
+    const r = cm.rows(); box.replaceChildren(); if (!r) return;
+    const k = keyRows(r).length;
+    if (k === r.length) return;
+    box.append(el('span', 'cm-muted', histAll ? 'Showing all ' + r.length + ' readings.' : 'Showing ' + k + ' readings where something changed, of ' + r.length + '.'));
+    const b = el('button', 'cm-btn', histAll ? 'Show changes only' : 'Show all ' + r.length); b.type = 'button';
+    b.onclick = () => { histAll = !histAll; ['hist-toggle', 'trend', 'hist'].forEach(n => dash.draw(n)); }; box.append(b);
+  });
   dash.draw('trend', box => {
-    const r = cm.rows(); box.replaceChildren();
+    const all = cm.rows(); box.replaceChildren(); const r = all && !histAll ? keyRows(all) : all;
     if (!r) { box.textContent = dash.data('readings').status === 'error' ? 'The readings didn’t load.' : '—'; return; }
     if (!r.length) { box.textContent = 'No readings yet.'; return; }
     const W = box.clientWidth || 600, H = 240, m = {t: 16, r: 44, b: 28, l: 34};
@@ -1103,7 +1117,7 @@ body::before{background:#020f25}
     svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r))).call(g => g.select('.domain').remove()).call(g => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
     svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(50)).attr('y2', y(50)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 4');
     svg.append('text').attr('x', W - m.r + 4).attr('y', y(50) + 4).text('Even');
-    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--blue)').attr('stroke-width', 2.5).attr('d', d3.line().x(d => x(new Date(d.at))).y(d => y(d.reading)));
+    svg.append('path').datum(r).attr('fill', 'none').style('stroke', 'var(--blue)').attr('stroke-width', 2.5).attr('d', d3.line().curve(d3.curveStepAfter).x(d => x(new Date(d.at))).y(d => y(d.reading)));
     const tip = el('div', 'cm-tip'); tip.hidden = true; box.append(tip);
     svg.selectAll('circle').data(r).join('circle').attr('cx', d => x(new Date(d.at))).attr('cy', d => y(d.reading)).attr('r', d => cm.manual(d) ? 7 : 5)
       .style('fill', d => cm.manual(d) ? 'var(--amber)' : 'var(--blue)').style('stroke', 'var(--color-bg)').attr('stroke-width', 2).style('cursor', 'pointer')
@@ -1117,7 +1131,7 @@ body::before{background:#020f25}
     svg.append('text').attr('x', x(new Date(l.at)) + 8).attr('y', y(l.reading) - 8).style('fill', 'var(--color-fg)').text(l.reading + '%');
   });
   dash.draw('hist', box => {
-    const r = cm.rows(); box.replaceChildren(); if (!r) return;
+    const all = cm.rows(); box.replaceChildren(); if (!all) return; const r = histAll ? all : keyRows(all);
     r.slice().reverse().forEach(d => {
       const tr = el('tr'); tr.setAttribute('data-key', encodeURIComponent(d.id));
       const ch = d.change === 0 ? 'Held' : (d.change > 0 ? '+' : '−') + Math.abs(d.change);
