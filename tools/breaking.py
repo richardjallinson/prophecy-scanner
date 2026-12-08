@@ -67,7 +67,7 @@ def collect(feeds, must=None):
             title = clean(text(it, "title"))
             gnews = "news.google.com" in link
             if gnews:
-                title = re.sub(r"\s+-\s+(The )?Times of Israel( Blogs)?$", "", title)
+                title = re.sub(r"\s*-\s+(The )?Times of Israel( Blogs)?$", "", title)
                 # skip opinion blogs and section pages (very short titles)
                 if text(it, "source").lower().endswith("blogs") or len(title.split()) < 4:
                     continue
