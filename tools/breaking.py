@@ -37,8 +37,14 @@ TRUMP_FEEDS = [
 ]
 TRUMP = re.compile(r"\bTrump", re.I)
 
+# Google News searches are limited to established English-language outlets
+GN_SITES = "+(" + "+OR+".join("site:" + d for d in (
+    "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "aljazeera.com", "timesofisrael.com", "jpost.com",
+    "theguardian.com", "npr.org", "cbsnews.com", "nbcnews.com", "abcnews.go.com", "cnn.com", "foxnews.com",
+    "cbc.ca", "arabnews.com", "bloomberg.com", "axios.com", "politico.com", "france24.com", "dw.com",
+    "washingtonpost.com", "nytimes.com", "wsj.com", "ynetnews.com", "haaretz.com", "i24news.tv")) + ")"
 def gnews(q, days=1):
-    return ("Google News", "https://news.google.com/rss/search?q=" + q + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
+    return ("Google News", "https://news.google.com/rss/search?q=" + q + GN_SITES + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
 ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS
 TOPICS = {
     "iran": (re.compile(r"\b(Iran\w*|Tehran|Hormuz|IRGC|Khamenei|Pezeshkian|Araghchi)\b", re.I),
@@ -85,7 +91,10 @@ ISRAEL = re.compile(r"\b(IDF|army|military|soldiers?|troops|strikes?|air ?strike
 SOFT = re.compile(r"\b(Hanukkah|Chanukah|menorah|candle[- ]lighting|festival|concert|film|movie|museum|exhibit\w*|recipe|cuisine|wine|fashion|celebrit\w*|singer|actor|actress|football|soccer|basketball|Maccabi|Hapoel|Olympic\w*|marathon|tourism|tourists?|toddler|obituar\w*|dies at|birthday|wedding|memoir|podcast|synagogue attack|Holocaust survivor|archaeolog\w*)\b", re.I)
 
 
-def collect(feeds, must=None, skip=None):
+NOT_TEMPLE = re.compile(r"Aqsa (Flood|Martyrs)|Al-Aqsa (Flood|Martyrs)|Tufan al-Aqsa", re.I)
+NON_LATIN = re.compile(r"[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u4E00-\u9FFF]")
+
+def collect(feeds, must=None, skip=None, title_only=False, drop=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
@@ -119,7 +128,11 @@ def collect(feeds, must=None, skip=None):
             except Exception:
                 continue
             summary = "" if gnews else clean(text(it, "description"))
-            if must and not must.search(title + " " + summary):
+            if must and not must.search(title if title_only else title + " " + summary):
+                continue
+            if title_only and (NON_LATIN.search(title) or NON_LATIN.search(gsrc)):
+                continue
+            if drop and drop.search(title):
                 continue
             if skip and skip.search(title):
                 continue
@@ -138,7 +151,8 @@ def collect(feeds, must=None, skip=None):
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
 for k, (rx, extra) in TOPICS.items():
-    out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT)
+    out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT, title_only=True,
+                     drop=NOT_TEMPLE if k == "temple" else None)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
