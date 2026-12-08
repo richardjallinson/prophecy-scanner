@@ -13,7 +13,7 @@ FEEDS = [
     ("Times of Israel", "https://www.timesofisrael.com/liveblog/feed/"),
     ("Times of Israel", "https://www.timesofisrael.com/feed/"),
     # Times of Israel blocks GitHub's servers, so also read its stories through Google News
-    ("Times of Israel", "https://news.google.com/rss/search?q=site:timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Times of Israel", "https://news.google.com/rss/search?q=site:timesofisrael.com+-site:blogs.timesofisrael.com+-inurl:blogs+when:1d&hl=en-US&gl=US&ceid=US:en"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),   # JPost breaking news
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
@@ -67,7 +67,10 @@ def collect(feeds, must=None):
             title = clean(text(it, "title"))
             gnews = "news.google.com" in link
             if gnews:
-                title = re.sub(r"\s+-\s+(The )?Times of Israel$", "", title)
+                title = re.sub(r"\s+-\s+(The )?Times of Israel( Blogs)?$", "", title)
+                # skip opinion blogs and section pages (very short titles)
+                if text(it, "source").lower().endswith("blogs") or len(title.split()) < 4:
+                    continue
             if not link.startswith("http") or not title or SKIP.search(link):
                 continue
             key = link.rstrip("/").lower()
