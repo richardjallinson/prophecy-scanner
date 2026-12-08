@@ -124,6 +124,8 @@ body{font-size:16px;line-height:1.5}
 .cm-dig h3{color:var(--color-fg-muted);font-weight:500}
 .cm-dig ol{margin:0;padding-left:1.2em;display:grid;gap:16px}
 .cm-dig li b{display:block}
+.cm-dig a.cm-art{display:block;font-weight:600;font-size:16px;color:#cfe0ff;text-decoration:underline;text-decoration-color:#4c86f5;text-underline-offset:3px}
+.cm-meta{font-size:13px}
 .cm-dig p{margin:2px 0}
 .cm-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
 .cm-tag{display:inline-block;font-size:12px;color:var(--color-fg-muted);border:1px solid var(--color-border-line);border-radius:999px;padding:0 8px}
@@ -498,6 +500,19 @@ body{font-size:16px;line-height:1.5}
     MARKERS.forEach(m => mk(m, m));
   });
   document.querySelectorAll('#q').forEach(q => q.addEventListener('input', () => dash.draw('news')));
+  const fmtET = iso => { const t = new Date(iso); return isNaN(t) ? '' : t.toLocaleString('en-US', {timeZone: 'America/Toronto', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}).replace(/,(?=[^,]*$)/, ''); };
+  function artLines(it) {
+    const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
+    const link = (text, cls) => { const a = el('a', cls, text); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
+    const title = ok ? link(it.headline || 'Article', 'cm-art') : el('b', '', it.headline || '');
+    const meta = el('p', 'cm-muted cm-meta');
+    meta.append(ok ? link(it.source || 'Source') : document.createTextNode(it.source || ''));
+    const pub = it.published ? fmtET(it.published) : '';
+    const found = fmtET(it.at);
+    if (pub) meta.append(document.createTextNode(' · Published ' + pub));
+    else if (found) meta.append(document.createTextNode(' · Found ' + found));
+    return [title, meta, el('p', '', it.summary || '')];
+  }
   dash.draw('news', box => {
     const d = dash.data('headlines'); box.replaceChildren();
     if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Headlines didn’t load.' : '—'; return; }
@@ -519,9 +534,7 @@ body{font-size:16px;line-height:1.5}
         if (it.topic) tags.append(el('span', 'cm-tag', it.topic));
         list(it.markers).forEach(m => tags.append(el('span', 'cm-tag mk', m)));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
-        const s = el('p', 'cm-muted'), url = String(it.url || '');
-        if (/^https?:\/\//.test(url)) { const a = el('a', '', it.source || 'Source'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; s.append(a); } else s.textContent = it.source || '';
-        li.append(tags, el('b', '', it.headline || ''), el('p', '', it.summary || ''), s); ol.append(li);
+        li.append(tags, ...artLines(it)); ol.append(li);
       });
       card.append(ol); box.append(card);
     });
@@ -550,9 +563,7 @@ body{font-size:16px;line-height:1.5}
         if (it.magnitude) tags.append(el('span', 'cm-tag mk', 'M' + it.magnitude));
         if (it.place) tags.append(el('span', 'cm-tag', it.place));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
-        const s = el('p', 'cm-muted'), url = String(it.url || '');
-        if (/^https?:\/\//.test(url)) { const a = el('a', '', it.source || 'Source'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; s.append(a); } else s.textContent = it.source || '';
-        li.append(tags, el('b', '', it.headline || ''), el('p', '', it.summary || ''), s); ol.append(li);
+        li.append(tags, ...artLines(it)); ol.append(li);
       });
       card.append(ol); box.append(card);
     });
