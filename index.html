@@ -274,6 +274,7 @@ a.cm-wi:active{background:#16305c}
 .cm-ckp-tag{display:inline-block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1a1205;background:#c9a24a;border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:2px}
 .cm-tl em.cm-ckp-met{color:#5fd08a;font-weight:700}
 .cm-tl em.cm-ckp-missed{color:#ff7b6e;font-weight:700}
+.cm-trow{background:linear-gradient(180deg,#0f2142,#0b1a35);border:1px solid #2b3d5e}
 </style>
 
 <div class="cm">
@@ -535,7 +536,8 @@ a.cm-wi:active{background:#16305c}
     if (ck && !isNaN(ck) && ck > last) { last = ck; quiet = true; }
     const sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
     const when = sameDay ? tfmt(last) : last.toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'});
-    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Checked ' + when + (quiet ? ', no change' : '') + ' · Next ' + tfmt(nx)));
+    const nxt = el('span', '', 'Next ' + tfmt(nx)); nxt.style.whiteSpace = 'nowrap';
+    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Checked ' + when + (quiet ? ', no change' : '') + ' · '), nxt);
   });
 
   /* ---------- timeline ---------- */
