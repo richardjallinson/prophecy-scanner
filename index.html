@@ -10,6 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Prophecy Scanner">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -35,7 +38,7 @@
    LAYOUT title, tabs, then one section at a time; phone first */
 html,body{margin:0;background:#0e1013;-webkit-text-size-adjust:100%}
 body{font-size:16px;line-height:1.5}
-:root{--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-anthropic-serif:"Iowan Old Style",Georgia,"Times New Roman",serif;--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-gap-xl:28px}
+:root{--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-anthropic-serif:"Libre Baskerville","Iowan Old Style",Georgia,"Times New Roman",serif;--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-gap-xl:28px}
 .cm{padding-top:calc(env(safe-area-inset-top,0px) + clamp(16px,3vw,32px))!important;max-width:1100px;margin:0 auto}
 .cm-tabs{top:env(safe-area-inset-top,0px)!important}
 .cm-pfoot{border-top:1px solid var(--color-border-line);padding-top:16px;font-size:14px}
@@ -165,6 +168,25 @@ a.cm-wi:active{background:#252b35}
 @media(min-width:900px){.cm-two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--cds-gap-lg);align-items:start}}
 @media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:12.5px;padding:0 1px;letter-spacing:-.01em}}
 
+/* ---- professional theme ---- */
+.cm-tagline{margin:4px 0 0;font-size:15px;color:#d9d3c3;font-style:italic;font-family:var(--font-anthropic-serif)}
+.cm-brand{margin:2px 0 0;font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#9aa1ab}
+.cm-last{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:13.5px}
+.cm-live{display:inline-flex;align-items:center;gap:6px;color:#f5c542;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+.cm-live::before{content:"";width:8px;height:8px;border-radius:50%;background:#f5c542;box-shadow:0 0 0 0 rgba(245,197,66,.6);animation:cmPulse 2s infinite}
+@keyframes cmPulse{0%{box-shadow:0 0 0 0 rgba(245,197,66,.55)}70%{box-shadow:0 0 0 8px rgba(245,197,66,0)}100%{box-shadow:0 0 0 0 rgba(245,197,66,0)}}
+@media (prefers-reduced-motion:reduce){.cm-live::before{animation:none}}
+.cm .cm-head h1,.cm h2,.cm-fh,.cm-weekly h3.cm-wh{font-family:var(--font-anthropic-serif);letter-spacing:-.01em}
+.cm h2{font-weight:700}
+.cm-fh{font-size:17px}
+.cm-btn.on{border-color:#4c86f5;color:#8fb4ff}
+.cm-tl li.today::before{background:#f5c542}
+/* prophetic marker badges */
+.cm-tag.mk,.cm-chip.mk{--mc:#c7b8ff;color:var(--mc);border:1px solid color-mix(in srgb,var(--mc) 55%,transparent);background:color-mix(in srgb,var(--mc) 12%,transparent);font-weight:600}
+.cm-chip.mk{border-style:solid}
+.cm-chip.mk[aria-pressed=true]{background:var(--mc);color:#111;border-color:var(--mc)}
+.mk-ico{display:inline-block;margin-right:5px;font-weight:700}
+
 /* gold section titles */
 .cm .cm-head h1,.cm h2,.cm-fh,.cm-dig h3,.cm-weekly h2,.cm-weekly h3.cm-wh{color:#f5c542!important}
 </style>
@@ -174,14 +196,11 @@ a.cm-wi:active{background:#252b35}
     <div class="cm-logo" aria-hidden="true"><span></span></div>
     <div>
       <h1>Prophecy Scanner</h1>
-      <p class="cm-muted">Prophetic news scanned every morning and afternoon · THE FINAL SEVEN YEARS</p>
+      <p class="cm-tagline">Tracking Daniel 9:27 in real time</p>
+      <p class="cm-brand">THE FINAL SEVEN YEARS</p>
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
-  <div class="cm-row" id="owner-scan" style="margin:10px 0 4px;align-items:center;gap:10px;flex-wrap:wrap">
-    <a class="cm-btn on" id="owner-scan-btn" href="https://claude.ai/project/01a1e237-d9c5-77f6-ab6f-1a8b0be688bc" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Scan now</a>
-    <span class="cm-muted" id="owner-scan-note" style="font-size:13px">Opens Claude · say “run a scan” (copied for you)</span>
-  </div>
 
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
@@ -294,6 +313,14 @@ a.cm-wi:active{background:#252b35}
   const list = v => Array.isArray(v) ? v : (typeof v === 'string' && v ? (() => { try { const x = JSON.parse(v); return Array.isArray(x) ? x : [v]; } catch { return [v]; } })() : []);
   const isOn = t => !(t.on === false || t.on === 'false');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const MK = {
+    'Ten horns (G7)': {ico: 'Ⅹ', c: '#ff6b6b'},
+    'Mystery Babylon (EU)': {ico: '♛\uFE0E', c: '#c38bff'},
+    'King of the north (Russia)': {ico: '▲', c: '#6ec6ff'},
+    'Kings of the east (China)': {ico: '☀\uFE0E', c: '#ff9f43'},
+    'Third Temple': {ico: '⌂', c: '#f5c542'}
+  };
+  const mkBadge = (m, cls) => { const b = el(cls === 'chip' ? 'button' : 'span', cls === 'chip' ? 'cm-chip mk' : 'cm-tag mk'); const d = MK[m]; if (d) { b.style.setProperty('--mc', d.c); b.append(el('span', 'mk-ico', d.ico)); } b.append(document.createTextNode(m)); return b; };
   window.cm = {
     rows() {
       const r = rowsOf('readings'); if (!r) return null;
@@ -385,7 +412,16 @@ a.cm-wi:active{background:#252b35}
   });
   dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Your reading')); });
   dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
-  dash.draw('last-scan', e => { const r = cm.rows(); const s = r && [...r].reverse().find(x => !cm.manual(x)); e.textContent = s ? 'Last scan: ' + (s.label || '') : (r ? 'No scans yet.' : '—'); });
+  dash.draw('last-scan', e => {
+    const r = cm.rows(); const s = r && [...r].reverse().find(x => !cm.manual(x));
+    e.replaceChildren();
+    if (!s) { e.textContent = r ? 'No scans yet.' : '—'; return; }
+    const tfmt = d => d.toLocaleTimeString('en-US', {timeZone: 'America/Toronto', hour: 'numeric', minute: '2-digit'});
+    const now = new Date(), nx = new Date(now); nx.setUTCSeconds(0, 0);
+    nx.setUTCMinutes(1); if (nx <= now) nx.setUTCHours(nx.getUTCHours() + 1);
+    const last = new Date(s.at), sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
+    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Last scan ' + (sameDay ? tfmt(last) : (s.label || '')) + ' · Next ' + tfmt(nx)));
+  });
 
   /* ---------- timeline ---------- */
   const fmtD = iso => { const [y, m, d] = String(iso).split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'}); };
@@ -516,7 +552,7 @@ a.cm-wi:active{background:#252b35}
   });
   dash.draw('mchips', box => {
     box.replaceChildren();
-    const mk = (label, val) => { const b = el('button', 'cm-chip mk', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickM === val)); b.onclick = () => { pickM = pickM === val ? '' : val; dash.draw('mchips'); dash.draw('news'); }; box.append(b); };
+    const mk = (label, val) => { const b = mkBadge(label, 'chip'); b.type = 'button'; b.setAttribute('aria-pressed', String(pickM === val)); b.onclick = () => { pickM = pickM === val ? '' : val; dash.draw('mchips'); dash.draw('news'); }; box.append(b); };
     MARKERS.forEach(m => mk(m, m));
   });
   document.querySelectorAll('#q').forEach(q => q.addEventListener('input', () => dash.draw('news')));
@@ -575,7 +611,7 @@ a.cm-wi:active{background:#252b35}
         const tags = el('div', 'cm-tags');
         list(it.watch).forEach(w => tags.append(el('span', 'cm-tag watch', 'Watch: ' + w)));
         if (it.topic) tags.append(el('span', 'cm-tag', it.topic));
-        list(it.markers).forEach(m => tags.append(el('span', 'cm-tag mk', m)));
+        list(it.markers).forEach(m => tags.append(mkBadge(m)));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
         li.append(tags, ...artLines(it)); ol.append(li);
       });
@@ -774,15 +810,6 @@ a.cm-wi:active{background:#252b35}
 }
 </script>
 
-<script>
-/* "Scan now" button: opens Richard's Claude project and copies the request text. */
-(function () {
-  var btn = document.getElementById('owner-scan-btn');
-  if (btn) btn.addEventListener('click', function () {
-    try { if (navigator.clipboard) navigator.clipboard.writeText('Run a Prophecy Scanner scan'); } catch (e) {}
-  });
-})();
-</script>
 
 </body>
 </html>
