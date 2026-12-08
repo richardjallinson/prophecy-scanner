@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:02:30+00:00",
+ "updated": "2026-12-08T03:03:24+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -824,6 +824,49 @@
    "reason": "Held. Liberman predicts UTJ will join Eisenkot's coalition, but no decision yet; Vance remarks on Mideast activity don't change the Iran picture.",
    "run": "On demand",
    "id": "2026-12-07-2201"
+  },
+  {
+   "at": "2026-12-08T03:02:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 10:02 PM EST",
+   "reading": 55,
+   "reason": "Held. No new reporting in the minute since the 10:01 PM reading.",
+   "run": "On demand",
+   "verse": {
+    "ref": "Matthew 24:6",
+    "story": "Vance: 'Acceleration of activity' in Mideast, but not a major combat operation",
+    "text": "And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.",
+    "why": "The verse speaks of hearing of wars and rumours of wars; the story concerns stepped-up US activity in the Mideast described as short of major combat."
+   },
+   "id": "2026-12-07-2202"
   }
  ],
  "headlines": [
