@@ -303,6 +303,22 @@ body::before{background:#020f25}
 @media(max-width:480px){.cm-hero .cm-head{gap:10px}.cm-hero .cm-head h1{font-size:min(6.7vw,28px);white-space:nowrap}.cm-hero .cm-logo{width:40px;height:40px}.cm-tagline{font-size:min(3.7vw,15px);white-space:nowrap}.cm-brand{font-size:min(3.2vw,13px);white-space:nowrap}.cm-tools{flex-direction:column;gap:6px}.cm-tool{width:38px;height:38px}.cm-tool svg{width:20px;height:20px}}
 .cm-shareimg img{display:block;width:100%;max-width:360px;height:auto;border-radius:10px;border:1px solid #2b3d5e}
 .cm.z-big .cm-stat b{font-size:clamp(20px,6.2vw,26px);white-space:nowrap}.cm.z-big .cm-stat{padding:0 8px}.cm.z-big .cm-stat:first-child{padding-left:0}
+
+/* ---- 7 tabs, world map ---- */
+.cm-tabs{grid-template-columns:repeat(7,minmax(0,1fr))}
+@media(max-width:560px){.cm-tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}.cm-tabs::-webkit-scrollbar{display:none}.cm-tab{flex:1 0 auto;padding:0 4px;font-size:min(3.3vw,14px)}}
+.cm-mapcard{padding:10px}
+.cm-mapwrap{position:relative;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#0d2247,#061022);border:1px solid #2b3d5e}
+.cm-map svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.cm-map .land{fill:#1b3157;stroke:#3a5384;stroke-width:.5;vector-effect:non-scaling-stroke}
+.cm-map .pin{cursor:pointer;stroke:#07101f;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.cm-map .pin.sel{stroke:#fff;stroke-width:2.5}
+.cm-map .halo{fill:none;stroke-width:1.5;vector-effect:non-scaling-stroke;opacity:.55}
+.cm-map text{fill:#07101f;font-weight:800;pointer-events:none;text-anchor:middle;dominant-baseline:central}
+.cm-mapbtns{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:8px}.cm-mapbtns .cm-muted{margin:0 auto 0 0;font-size:13px}
+.cm-mapbtns .cm-tool{width:38px;height:38px;color:#f5c542;font-size:20px;font-weight:700;line-height:1}
+.cm-maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#c9ccd1;margin-top:10px}
+.cm-maplegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 </style>
 
 <div class="cm">
@@ -354,6 +370,7 @@ body::before{background:#020f25}
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
     <button type="button" class="cm-tab" role="tab" data-tab="breaking" aria-selected="false">Breaking</button>
     <button type="button" class="cm-tab" role="tab" data-tab="news" aria-selected="false">News</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="map" aria-selected="false">Map</button>
     <button type="button" class="cm-tab" role="tab" data-tab="signs" aria-selected="false">Signs</button>
     <button type="button" class="cm-tab" role="tab" data-tab="history" aria-selected="false">History</button>
     <button type="button" class="cm-tab" role="tab" data-tab="topics" aria-selected="false">Topics</button>
@@ -406,8 +423,22 @@ body::before{background:#020f25}
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
   </section>
 
+  <section class="cm-sec" id="map" data-panel="map" hidden>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey. Tap a pin to see what happened there.</p></div>
+    <div class="cm-chips" data-draw="map-chips" role="group" aria-label="Filter the map by kind of event"></div>
+    <div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div>
+    <div class="cm-card cm-mapcard">
+      <div class="cm-mapwrap">
+        <div class="cm-map" data-draw="map" data-source="signs"></div>
+      </div>
+      <div class="cm-mapbtns"><span class="cm-muted">Zoom in, then drag to move</span><button type="button" class="cm-tool" id="map-in" aria-label="Zoom in">+</button><button type="button" class="cm-tool" id="map-out" aria-label="Zoom out">−</button><button type="button" class="cm-tool" id="map-reset" aria-label="Show the whole world">⤢</button></div>
+      <div class="cm-maplegend" data-draw="map-legend"></div>
+    </div>
+    <div class="cm-card cm-dig" data-draw="map-list"></div>
+  </section>
+
   <section class="cm-sec" id="signs" data-panel="signs" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, riots and civil unrest, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, wild weather, riots and civil unrest, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
     <div class="cm-chips" data-draw="schips" role="group" aria-label="Filter by kind of event"></div>
     <div class="cm-news" data-draw="signs" data-source="signs"></div>
   </section>
@@ -484,7 +515,7 @@ body::before{background:#020f25}
   dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
 
   /* ---------- tabs ---------- */
-  const TABS = ['meter', 'breaking', 'news', 'signs', 'history', 'topics'];
+  const TABS = ['meter', 'breaking', 'news', 'map', 'signs', 'history', 'topics'];
   function show(name) {
     if (!TABS.includes(name)) name = 'meter';
     document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.getAttribute('data-panel') !== name; });
@@ -857,12 +888,13 @@ body::before{background:#020f25}
       card.append(ol); box.append(card);
     });
   });
-  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Unrest', 'Other'];
+  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Other'];
+  const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather'};
   let pickS = '';
   dash.draw('schips', box => {
     box.replaceChildren();
     const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickS === val)); b.onclick = () => { pickS = val; dash.draw('schips'); dash.draw('signs'); }; box.append(b); };
-    mk('All', ''); SIGN_KINDS.forEach(k => mk(k === 'Fire' ? 'Fires' : k === 'Other' ? 'Other major' : k, k));
+    mk('All', ''); SIGN_KINDS.forEach(k => mk(KIND_LABEL[k] || k, k));
   });
   dash.draw('signs', box => {
     const d = dash.data('signs'); box.replaceChildren();
@@ -886,6 +918,128 @@ body::before{background:#020f25}
       card.append(ol); box.append(card);
     });
   });
+
+  /* ---------- world map ---------- */
+  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Other', 'News'];
+  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Other: '#b7bcc4', News: '#f5c542'};
+  const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
+  // Places the scans mention often, and where each news topic is centred. [longitude, latitude]
+  const GAZ = {jerusalem: [35.22, 31.78], 'temple mount': [35.235, 31.778], gaza: [34.45, 31.5], 'west bank': [35.25, 32.0], 'tel aviv': [34.78, 32.08], tehran: [51.39, 35.69], hormuz: [56.3, 26.6], 'strait of hormuz': [56.3, 26.6], beirut: [35.5, 33.89], riyadh: [46.68, 24.71], moscow: [37.62, 55.75], beijing: [116.4, 39.9], washington: [-77.04, 38.9], brussels: [4.35, 50.85], kyiv: [30.52, 50.45], taiwan: [121.0, 23.7], 'hong kong': [114.17, 22.32], singapore: [103.82, 1.35], 'santa clara': [-121.97, 37.37]};
+  const TOPIC_AT = [[/temple/i, 'temple mount'], [/gaza|board of peace/i, 'gaza'], [/saudi/i, 'riyadh'], [/iran/i, 'tehran'], [/russia/i, 'moscow'], [/china/i, 'beijing'], [/g7|eu\b/i, 'brussels'], [/trump/i, 'washington'], [/nvidia|cyber|\bai\b/i, 'santa clara'], [/israel|jerusalem post/i, 'jerusalem']];
+  const CN_ALIAS = {usa: 'united states of america', us: 'united states of america', 'u.s.': 'united states of america', 'united states': 'united states of america', america: 'united states of america', uk: 'united kingdom', britain: 'united kingdom', england: 'united kingdom', 'dr congo': 'dem. rep. congo', drc: 'dem. rep. congo', 'democratic republic of the congo': 'dem. rep. congo', 'south korea': 'south korea', 'north korea': 'north korea', uae: 'united arab emirates', 'czech republic': 'czechia', burma: 'myanmar', 'ivory coast': "côte d'ivoire", 'bosnia': 'bosnia and herz.', 'dominican republic': 'dominican rep.', 'south sudan': 'S. Sudan'.toLowerCase(), 'central african republic': 'central african rep.'};
+  let WORLD = null, worldAsked = false, CN = null, QUAKES = [], quakesAt = 0, mapKind = '', mapDays = '7', mapSel = null, mapK = 1, mapTX = 0, mapTY = 0;
+  const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+  function loadWorld() {
+    if (worldAsked) return; worldAsked = true;
+    fetch('world.json').then(r => r.json()).then(j => {
+      WORLD = j; CN = new Map();
+      j.features.forEach(f => { const p = f.properties; [p.n, ...(p.a || [])].forEach(n => { const k = norm(n); if (k && !CN.has(k)) CN.set(k, [p.x, p.y]); }); });
+      ['map', 'map-list', 'map-legend'].forEach(n => dash.draw(n));
+    }).catch(() => { worldAsked = false; });
+  }
+  function loadQuakes() {
+    if (Date.now() - quakesAt < 10 * 60 * 1000) return; quakesAt = Date.now();
+    fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson').then(r => r.ok ? r.json() : null).then(j => {
+      if (!j || !Array.isArray(j.features)) return;
+      QUAKES = j.features.filter(f => f && f.properties && Number(f.properties.mag) >= 6 && f.geometry && Array.isArray(f.geometry.coordinates)).map(f => ({
+        id: 'usgs-' + f.id, category: 'Earthquake', magnitude: Number(f.properties.mag).toFixed(1), place: f.properties.place || '', headline: 'Magnitude ' + Number(f.properties.mag).toFixed(1) + ' earthquake, ' + (f.properties.place || 'location not given'),
+        url: f.properties.url || '', source: 'US Geological Survey (live)', published: new Date(f.properties.time).toISOString(), at: new Date(f.properties.time).toISOString(), lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1]}));
+      ['map', 'map-list'].forEach(n => dash.draw(n));
+    }).catch(() => {});
+  }
+  function locate(it) {
+    const la = Number(it.lat), lo = Number(it.lon);
+    if (it.lat != null && it.lon != null && it.lat !== '' && !isNaN(la) && !isNaN(lo) && Math.abs(la) <= 90 && Math.abs(lo) <= 180) return [lo, la];
+    const parts = String(it.place || '').split(',').map(norm).filter(Boolean);
+    for (const q of parts) { if (GAZ[q]) return GAZ[q]; }
+    for (const q of parts.slice().reverse()) { const k = CN_ALIAS[q] || q; if (CN && CN.has(k)) return CN.get(k); }
+    if (it.kind !== 'sign') { for (const [re, key] of TOPIC_AT) { if (re.test(it.topic || '')) return GAZ[key]; } }
+    return null;
+  }
+  function mapItems() {
+    const cut = Date.now() - Number(mapDays) * 864e5, out = [];
+    const when = it => new Date(it.published || it.at).getTime();
+    (rowsOf('signs') || []).forEach(it => out.push({...it, kind: 'sign', category: SIGN_KINDS.includes(it.category) ? it.category : 'Other'}));
+    (rowsOf('headlines') || []).forEach(it => out.push({...it, category: 'News'}));
+    // A live USGS quake replaces a scan's report of the same quake (same magnitude within a day).
+    QUAKES.forEach(q => { const dup = out.findIndex(o => o.category === 'Earthquake' && String(o.magnitude || '').slice(0, 3) === q.magnitude.slice(0, 3) && Math.abs(when(o) - when(q)) < 864e5); if (dup >= 0) out.splice(dup, 1); out.push(q); });
+    return out.filter(it => { const t = when(it); return !isNaN(t) && t >= cut && (!mapKind || it.category === mapKind); })
+      .map(it => ({...it, pos: locate(it)})).sort((a, b) => when(b) - when(a));
+  }
+  function mapPins(items) {
+    const m = new Map();
+    items.forEach(it => { if (!it.pos) return; const k = it.pos[0].toFixed(1) + ',' + it.pos[1].toFixed(1); if (!m.has(k)) m.set(k, {k, pos: it.pos, items: []}); m.get(k).items.push(it); });
+    return [...m.values()];
+  }
+  const chipSet = (box, opts, get, set) => { box.replaceChildren(); opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(get() === v)); b.onclick = () => { set(v); mapSel = null; ['map-chips', 'map-range', 'map', 'map-list'].forEach(n => dash.draw(n)); }; box.append(b); }); };
+  dash.draw('map-chips', box => chipSet(box, [['', 'All'], ...MAP_KINDS.map(k => [k, k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k)])], () => mapKind, v => { mapKind = v; }));
+  dash.draw('map-range', box => chipSet(box, MAP_RANGES, () => mapDays, v => { mapDays = v; }));
+  dash.draw('map-legend', box => { box.replaceChildren(); MAP_KINDS.forEach(k => { const s = el('span'); const i = el('i'); i.style.background = MAP_COL[k]; s.append(i, document.createTextNode(k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k))); box.append(s); }); });
+  dash.draw('map', box => {
+    loadWorld(); loadQuakes();
+    if (!WORLD) { box.textContent = 'Loading the map…'; return; }
+    const W = 960, H = 500, NS = 'http://www.w3.org/2000/svg';
+    const proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], {type: 'Sphere'});
+    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img');
+    const pins = mapPins(mapItems());
+    // U = map units per screen pixel, so pins stay finger-sized on a phone.
+    const U = W / Math.max(280, box.clientWidth || 700);
+    svg.setAttribute('aria-label', 'World map with ' + pins.length + ' marked places');
+    const g = document.createElementNS(NS, 'g'); svg.append(g);
+    const land = document.createElementNS(NS, 'path'); land.setAttribute('class', 'land'); let d = '';
+    WORLD.features.forEach(f => f.geometry.coordinates.forEach(poly => poly.forEach(ring => { ring.forEach((c, i) => { const q = proj(c); d += (i ? 'L' : 'M') + q[0].toFixed(1) + ',' + q[1].toFixed(1); }); d += 'Z'; })));
+    land.setAttribute('d', d); land.setAttribute('fill-rule', 'evenodd'); g.append(land);
+    const apply = () => { g.setAttribute('transform', `translate(${mapTX},${mapTY}) scale(${mapK})`); g.querySelectorAll('[data-r]').forEach(c => c.setAttribute('r', Number(c.getAttribute('data-r')) / mapK)); g.querySelectorAll('text').forEach(t => t.setAttribute('font-size', 11 * U / mapK)); };
+    pins.sort((a, b) => b.items.length - a.items.length).forEach(pn => {
+      const xy = proj(pn.pos); if (!xy) return;
+      const top = pn.items[0], col = MAP_COL[top.category] || MAP_COL.Other, n = pn.items.length, r = (n > 1 ? 10 : 7) * U;
+      const fresh = Date.now() - new Date(top.published || top.at).getTime() < 864e5;
+      if (fresh) { const h = document.createElementNS(NS, 'circle'); h.setAttribute('class', 'halo'); h.setAttribute('cx', xy[0]); h.setAttribute('cy', xy[1]); h.setAttribute('data-r', r + 5 * U); h.setAttribute('stroke', col); g.append(h); }
+      const c = document.createElementNS(NS, 'circle'); c.setAttribute('class', 'pin' + (mapSel === pn.k ? ' sel' : '')); c.setAttribute('cx', xy[0]); c.setAttribute('cy', xy[1]); c.setAttribute('data-r', r); c.setAttribute('fill', col);
+      c.setAttribute('tabindex', '0'); c.setAttribute('role', 'button'); c.setAttribute('aria-label', n + (n === 1 ? ' event: ' : ' events, latest: ') + (top.headline || ''));
+      const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); };
+      c.addEventListener('click', pick); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+      g.append(c);
+      if (n > 1) { const t = document.createElementNS(NS, 'text'); t.setAttribute('x', xy[0]); t.setAttribute('y', xy[1]); t.textContent = n > 99 ? '99+' : String(n); g.append(t); }
+    });
+    // Zoom with the buttons; drag to move only once zoomed in, so the page still scrolls normally.
+    const clamp = () => { mapK = Math.max(1, Math.min(8, mapK)); mapTX = Math.min(0, Math.max(W - W * mapK, mapTX)); mapTY = Math.min(0, Math.max(H - H * mapK, mapTY)); };
+    const zoomBy = f => { const k0 = mapK; mapK = Math.max(1, Math.min(8, mapK * f)); mapTX = W / 2 - (W / 2 - mapTX) * mapK / k0; mapTY = H / 2 - (H / 2 - mapTY) * mapK / k0; clamp(); svg.style.touchAction = mapK > 1 ? 'none' : 'pan-y'; apply(); };
+    box._zoomBy = zoomBy; box._reset = () => { mapK = 1; mapTX = 0; mapTY = 0; svg.style.touchAction = 'pan-y'; apply(); };
+    let drag = null;
+    svg.addEventListener('pointerdown', e => { if (mapK <= 1) return; drag = {x: e.clientX, y: e.clientY, tx: mapTX, ty: mapTY}; });
+    svg.addEventListener('pointermove', e => { if (!drag) return; const s = W / svg.getBoundingClientRect().width; mapTX = drag.tx + (e.clientX - drag.x) * s; mapTY = drag.ty + (e.clientY - drag.y) * s; clamp(); apply(); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(n => svg.addEventListener(n, () => { drag = null; }));
+    svg.style.touchAction = mapK > 1 ? 'none' : 'pan-y';
+    clamp(); apply(); box.replaceChildren(svg);
+  });
+  const mapBox = () => document.querySelector('[data-draw="map"]');
+  document.getElementById('map-in').onclick = () => { const b = mapBox(); if (b && b._zoomBy) b._zoomBy(1.6); };
+  document.getElementById('map-out').onclick = () => { const b = mapBox(); if (b && b._zoomBy) b._zoomBy(1 / 1.6); };
+  document.getElementById('map-reset').onclick = () => { const b = mapBox(); if (b && b._reset) b._reset(); };
+  dash.draw('map-list', box => {
+    box.replaceChildren();
+    if (!WORLD) return;
+    const items = mapItems(), pins = mapPins(items), sel = mapSel && pins.find(p => p.k === mapSel);
+    const shown = sel ? sel.items : items.slice(0, 25);
+    const head = el('h3', '', sel ? (sel.items.length + (sel.items.length === 1 ? ' event at this pin' : ' events at this pin')) : 'Latest on the map');
+    box.append(head);
+    if (sel) { const b = el('button', 'cm-btn', 'Show all places'); b.type = 'button'; b.style.marginBottom = '10px'; b.onclick = () => { mapSel = null; dash.draw('map'); dash.draw('map-list'); }; box.append(b); }
+    if (!shown.length) { box.append(el('p', 'cm-muted', 'Nothing in this time range. Try 7 days or 30 days.')); return; }
+    const ol = el('ol');
+    shown.forEach(it => {
+      const li = el('li'), tags = el('div', 'cm-tags');
+      const t = el('span', 'cm-tag', it.category === 'News' ? (it.topic || 'Scanner news') : (KIND_LABEL[it.category] || it.category)); t.style.borderColor = MAP_COL[it.category]; t.style.color = MAP_COL[it.category]; tags.append(t);
+      if (it.magnitude) tags.append(el('span', 'cm-tag mk', 'M' + it.magnitude));
+      if (it.place) tags.append(el('span', 'cm-tag', it.place));
+      if (!it.pos) tags.append(el('span', 'cm-tag', 'Not on the map'));
+      if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
+      li.append(tags, ...artLines(it)); ol.append(li);
+    });
+    box.append(ol);
+    if (!sel && items.length > shown.length) box.append(el('p', 'cm-muted', 'Showing the newest ' + shown.length + ' of ' + items.length + '. Tap a pin or use the filters to see more.'));
+  });
+
   const STOP = new Set('that this with from have been were they their there which about after before into over under than then them more most also said says will would could should while where when what whose today week still only some other such these those very just being does near against'.split(' '));
   const toks = t => new Set(String(t || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f ]+/g, ' ').split(' ').filter(w => w.length >= 4 && !STOP.has(w)));
   function matchArt(text, wk) {

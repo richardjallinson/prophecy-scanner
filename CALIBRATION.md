@@ -41,3 +41,10 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
 
 ## Saving
 - Any scan that changes checkpoints.json commits it along with its other files.
+
+## Map and signs (applies to every scan; does not affect the meter)
+The website has a world map of signs and news. So that pins land in the right place:
+- Every sign document also gets "lat" and "lon" (numbers, decimal degrees; west and south are negative) for where the event happened, as exactly as the reporting allows (the city or region, else the country's centre). For an earthquake use the epicentre.
+- Every news headline document (digest items and Times of Israel / Jerusalem Post items) also gets "place" (short, e.g. "Jerusalem, Israel") and "lat" and "lon" for where the story is centred. If a story has no real location, leave these three fields out.
+- Never guess coordinates for a place you cannot identify; leave them out instead.
+- Signs have one more category: "Weather" (major storms, hurricanes and typhoons, tornado outbreaks, extreme heat or cold, blizzards). Add a seventh signs search for it in the same time window. So "category" is exactly one of "Earthquake", "Flooding", "Drought", "Fire", "Weather", "Unrest", "Other".
