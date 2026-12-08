@@ -57,7 +57,7 @@ body{font-size:16px;line-height:1.5}
 .cm-logo::before{content:"";position:absolute;left:8px;right:8px;top:13px;height:32px;border-radius:32px 32px 0 0;border:4px solid #2148b8;border-bottom:0}
 .cm-logo span{position:absolute;left:24px;bottom:8px;width:3px;height:28px;background:#d42a1e;border-radius:2px;transform-origin:bottom center;transform:rotate(-6deg)}
 .cm-last{margin:0;font-size:14px;color:var(--color-fg-muted)}
-.cm-tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:4px;border-radius:12px;background:#1b1f25;border:1px solid var(--color-border-line)}
+.cm-tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;padding:4px;border-radius:12px;background:#1b1f25;border:1px solid var(--color-border-line)}
 .cm-tab{font:inherit;font-size:15px;font-weight:600;min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--color-fg-muted);cursor:pointer}
 .cm-tab[aria-selected=true]{background:#2d333c;color:var(--color-fg)}
 .cm-sec{display:grid;gap:var(--cds-gap-lg)}
@@ -163,7 +163,7 @@ a.cm-wi:active{background:#252b35}
 .cm-tname b{display:block}
 .cm-tname span{color:var(--color-fg-muted);font-size:13px}
 @media(min-width:900px){.cm-two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--cds-gap-lg);align-items:start}}
-@media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:13px;padding:0 2px}}
+@media(max-width:520px){.cm-head h1{font-size:30px}.cm-logo{width:44px;height:44px}.cm-logo::before{left:6px;right:6px;top:11px;height:26px}.cm-logo span{left:20px;bottom:7px;height:23px}.cm-unit{padding:12px}.cm-bezel{padding:14px}.cm-screw{width:9px;height:9px}.cm-screw.a,.cm-screw.c{left:3px}.cm-screw.b,.cm-screw.d{right:3px}.cm-screw.a,.cm-screw.b{top:3px}.cm-screw.c,.cm-screw.d{bottom:3px}.cm-plate{letter-spacing:.07em}.cm-stats{gap:8px}.cm-stat span{font-size:13px}.cm-fname{font-size:15px}.cm-fdir{font-size:13px}.cm-tab{font-size:12.5px;padding:0 1px;letter-spacing:-.01em}}
 </style>
 
 <div class="cm">
@@ -182,6 +182,7 @@ a.cm-wi:active{background:#252b35}
 
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="breaking" aria-selected="false">Breaking</button>
     <button type="button" class="cm-tab" role="tab" data-tab="news" aria-selected="false">News</button>
     <button type="button" class="cm-tab" role="tab" data-tab="signs" aria-selected="false">Signs</button>
     <button type="button" class="cm-tab" role="tab" data-tab="history" aria-selected="false">History</button>
@@ -226,6 +227,11 @@ a.cm-wi:active{background:#252b35}
       <div class="cm-row" style="margin-top:10px"><button type="button" class="cm-btn" id="share-save" hidden>Save image</button></div>
       <p class="cm-err" id="share-err" hidden>Saving isn't available here. Press and hold the image instead.</p>
     </details>
+  </section>
+
+  <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
+    <div class="cm-card"><h2 style="margin:0 0 4px;color:#6ea8ff">Breaking Israel</h2><p class="cm-muted" style="margin:0">The latest 8 stories from the Times of Israel and the Jerusalem Post, newest first. Checked about every 15 minutes; older stories drop off.</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
+    <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
 
   <section class="cm-sec" id="news" data-panel="news" hidden>
@@ -306,7 +312,7 @@ a.cm-wi:active{background:#252b35}
   dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
 
   /* ---------- tabs ---------- */
-  const TABS = ['meter', 'news', 'signs', 'history', 'topics'];
+  const TABS = ['meter', 'breaking', 'news', 'signs', 'history', 'topics'];
   function show(name) {
     if (!TABS.includes(name)) name = 'meter';
     document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.getAttribute('data-panel') !== name; });
@@ -524,6 +530,29 @@ a.cm-wi:active{background:#252b35}
     else if (found) meta.append(document.createTextNode(' · Found ' + found));
     return [title, meta, el('p', '', it.summary || '')];
   }
+  /* ---------- breaking Israel (breaking.json, refreshed by a GitHub Action) ---------- */
+  let BRK = null, brkAt = 0;
+  function loadBrk() {
+    brkAt = Date.now();
+    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
+  }
+  dash.draw('brk-upd', e => { e.textContent = BRK && BRK.updated ? 'Last checked ' + fmtET(BRK.updated) : '—'; });
+  dash.draw('breaking', box => {
+    if (!BRK || Date.now() - brkAt > 120000) { if (Date.now() - brkAt > 5000) loadBrk(); }
+    box.replaceChildren();
+    if (!BRK) { box.textContent = 'Loading…'; return; }
+    const its = (BRK.items || []).slice(0, 8);
+    if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : 'No stories yet.'; return; }
+    its.forEach(it => {
+      const li = el('li');
+      const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
+      const t = ok ? Object.assign(el('a', 'cm-art', it.title || ''), {href: url, target: '_blank', rel: 'noopener'}) : el('b', '', it.title || '');
+      const meta = el('p', 'cm-muted cm-meta', (it.source || '') + (it.published ? ' · ' + fmtET(it.published) : ''));
+      li.append(t, meta); if (it.summary) li.append(el('p', '', it.summary));
+      box.append(li);
+    });
+  });
+  setInterval(() => { const p = document.getElementById('breaking'); if (p && !p.hidden) loadBrk(); }, 120000);
   dash.draw('news', box => {
     const d = dash.data('headlines'); box.replaceChildren();
     if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Headlines didn’t load.' : '—'; return; }

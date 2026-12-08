@@ -1,0 +1,27 @@
+name: Breaking Israel
+# Refreshes breaking.json from the Times of Israel and Jerusalem Post feeds.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: breaking
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch feeds
+        run: |
+          if python3 tools/breaking.py > /tmp/breaking.json; then cp /tmp/breaking.json breaking.json; fi
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- breaking.json; then echo "no change"; exit 0; fi
+          git config user.name "Breaking Israel bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add breaking.json
+          git commit -m "Breaking Israel update"
+          for i in 1 2 3; do git push && break; git pull --rebase origin main; done
