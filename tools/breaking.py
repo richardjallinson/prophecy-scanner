@@ -9,9 +9,9 @@ KEEP = 8
 FEEDS = [
     ("Times of Israel", "https://www.timesofisrael.com/liveblog/feed/"),
     ("Times of Israel", "https://www.timesofisrael.com/feed/"),
-    ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsheadlines.aspx"),
+    ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),   # JPost breaking news
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
-    ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),
+    ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
 ]
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
