@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:47:50+00:00",
+ "updated": "2026-12-08T02:48:44+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -750,6 +750,43 @@
    "reason": "Held. No new reporting since the 9:25 PM reading; UTJ decision still pending ahead of the Dec 14 confidence-vote deadline.",
    "run": "On demand",
    "id": "2026-12-07-2147"
+  },
+  {
+   "at": "2026-12-08T02:48:00Z",
+   "change": 0,
+   "day": "Dec 7",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2028",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Mon Dec 7, 9:48 PM EST",
+   "reading": 55,
+   "reason": "Held. No new reporting in the minute since the 9:47 PM reading.",
+   "run": "On demand",
+   "id": "2026-12-07-2148"
   }
  ],
  "headlines": [
