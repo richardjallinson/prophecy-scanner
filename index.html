@@ -301,6 +301,7 @@ body::before{background:#020f25}
 .cm-sheet .cm-muted{margin:8px 0}
 .cm.f-serif{--font-anthropic-sans:"Libre Baskerville",Georgia,"Times New Roman",serif}
 @media(max-width:480px){.cm-hero .cm-head{gap:10px}.cm-hero .cm-head h1{font-size:min(6.7vw,28px);white-space:nowrap}.cm-hero .cm-logo{width:40px;height:40px}.cm-tagline{font-size:min(3.7vw,15px);white-space:nowrap}.cm-brand{font-size:min(3.2vw,13px);white-space:nowrap}.cm-tools{flex-direction:column;gap:6px}.cm-tool{width:38px;height:38px}.cm-tool svg{width:20px;height:20px}}
+.cm-shareimg img{display:block;width:100%;max-width:360px;height:auto;border-radius:10px;border:1px solid #2b3d5e}
 </style>
 
 <div class="cm">
@@ -322,6 +323,11 @@ body::before{background:#020f25}
       <button type="button" class="cm-btn" id="set-share">Share Prophecy Scanner</button>
       <h3>Add to your Home Screen</h3>
       <p class="cm-muted">iPhone: open this page in Safari, tap Share, then "Add to Home Screen". Android: open the browser menu and tap "Add to Home screen" or "Install app".</p>
+      <h3>Meter image for Facebook</h3>
+      <p class="cm-muted">The current meter as a picture, for posting as a photo. Press and hold it to save it to Photos.</p>
+      <div class="cm-shareimg" data-draw="share-img" data-source="readings"></div>
+      <div class="cm-row" style="margin-top:10px"><button type="button" class="cm-btn" id="share-save" hidden>Save image</button></div>
+      <p class="cm-err" id="share-err" hidden>Saving isn't available here. Press and hold the image instead.</p>
       <h3>About</h3>
       <p class="cm-muted">Prophecy Scanner by Richard J. Allinson · THE FINAL SEVEN YEARS. The Covenant Meter is a scoring index within Richard Allinson's research framework. It is not a statistical probability or a prediction. <a href="privacy.html">Privacy</a></p>
       <button type="button" class="cm-btn" id="set-reset">Reset settings</button>
@@ -383,15 +389,6 @@ body::before{background:#020f25}
       <h2>Key dates</h2>
       <ul class="cm-tl" data-draw="timeline" data-source="dates"></ul>
     </div>
-
-
-    <details class="cm-fold cm-share" id="share">
-      <summary><span>Meter image for Facebook</span></summary>
-      <p class="cm-muted">The current meter as a picture. Press and hold it to save it to Photos, or use Save image.</p>
-      <div data-draw="share-img" data-source="readings"></div>
-      <div class="cm-row" style="margin-top:10px"><button type="button" class="cm-btn" id="share-save" hidden>Save image</button></div>
-      <p class="cm-err" id="share-err" hidden>Saving isn't available here. Press and hold the image instead.</p>
-    </details>
   </section>
 
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
