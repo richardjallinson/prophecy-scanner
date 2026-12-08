@@ -2,6 +2,7 @@
 """Build breaking.json: the latest breaking-news items, in two lists:
   items  = Israel (Times of Israel, Jerusalem Post)
   world  = World (BBC, CBC, Al Jazeera, The Guardian, NPR)
+  trump  = stories that name Trump, from US and world outlets (NPR, CBS, ABC, Fox News, BBC, The Guardian, CBC)
 Keeps the newest KEEP items in each; older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
@@ -22,6 +23,16 @@ WORLD_FEEDS = [
     ("The Guardian", "https://www.theguardian.com/world/rss"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml"),
 ]
+TRUMP_FEEDS = [
+    ("NPR", "https://feeds.npr.org/1014/rss.xml"),
+    ("CBS News", "https://www.cbsnews.com/latest/rss/politics"),
+    ("ABC News", "https://abcnews.go.com/abcnews/politicsheadlines"),
+    ("Fox News", "https://moxie.foxnews.com/google-publisher/politics.xml"),
+    ("BBC News", "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"),
+    ("The Guardian", "https://www.theguardian.com/us-news/rss"),
+    ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
+]
+TRUMP = re.compile(r"\bTrump", re.I)
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
 
@@ -38,7 +49,7 @@ def clean(s):
     s = re.sub(r"<[^>]+>", " ", s or "")
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
-def collect(feeds):
+def collect(feeds, must=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
@@ -60,9 +71,11 @@ def collect(feeds):
                     t = t.replace(tzinfo=datetime.timezone.utc)
             except Exception:
                 continue
+            summary = clean(text(it, "description"))
+            if must and not must.search(title + " " + summary):
+                continue
             seen.add(key)
             src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
-            summary = clean(text(it, "description"))
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
             items.append({"title": title, "url": link, "source": src,
@@ -73,16 +86,16 @@ def collect(feeds):
     return items[:KEEP]
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-out = {"updated": now, "items": collect(FEEDS), "world": collect(WORLD_FEEDS)}
-if not out["items"] and not out["world"]:
+out = {"updated": now, "items": collect(FEEDS), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
+if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
 try:  # keep the old "updated" time when nothing changed, so the file only changes with the news
     old = json.load(open("breaking.json"))
-    for k in ("items", "world"):  # a list whose feeds all failed keeps its old stories
+    for k in ("items", "world", "trump"):  # a list whose feeds all failed keeps its old stories
         if not out[k] and old.get(k):
             out[k] = old[k]
-    if old.get("items") == out["items"] and old.get("world") == out["world"]:
+    if all(old.get(k) == out[k] for k in ("items", "world", "trump")):
         out["updated"] = old.get("updated", now)
 except Exception:
     pass
