@@ -6,7 +6,7 @@ The needle is never set by hand. Every scan sets it from the news, or the lack o
 - One factor clearly shifting: 1–2 points in that direction.
 - A major event (a signed agreement, a government forming or falling): 5 or more points.
 - Rumours, single-source or partisan reports: no move.
-- Factors: Saudi talks, Board of Peace / Gaza, Iran, Israeli coalition talks, US political clock.
+- Factors, in this order (seven; this replaces any "exactly these five" wording in a scan's instructions): Saudi talks, Board of Peace / Gaza, Iran, Israeli coalition talks, US political clock, Abraham Accords, G7 toward ten. Every reading's "factors" list carries all seven. The first time the two new factors appear, give each the direction "Mixed" with "changed": false.
 
 ## 1a. How specific news is scored (set by Richard, Dec 8, 2026)
 These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
@@ -22,6 +22,14 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
   - Any negotiation over the Temple Mount status quo, or over dividing or sharing the Mount: + (1–2).
   - Why it counts: Revelation 11:1–2, the temple measured and the outer court given to the Gentiles.
   - Not one of the five factor rows; name it in the reason when it moves the needle.
+- Abraham Accords (added Dec 8, 2026):
+  - A country joins the Accords, or formally announces normalization with Israel: + (2; 5 or more if it is signed). Saudi Arabia is scored under "Saudi talks", not here.
+  - Formal talks with a new country confirmed by more than one major outlet: + (1).
+  - A member suspends, downgrades or leaves its agreement with Israel: − (1–2).
+- G7 toward ten (added Dec 8, 2026):
+  - A formal step toward a ten-member body (the G7 chair or members announcing an expansion, or standing invitations that would make ten): + (1–2; 5 or more if a ten-member group is formally announced).
+  - Talk, speculation or guest invitations to a single summit: no move.
+  - A formal decision against expansion: − (1).
 - Temple Institute: report anything significant (red heifer, altar, priestly preparations, building plans) as news under the Third Temple marker. It moves the needle only if it is tied to an actual negotiation or government decision about the Mount (+1).
 
 ## 2. Dated checkpoints (checkpoints.json)
@@ -48,3 +56,11 @@ The website has a world map of signs and news. So that pins land in the right pl
 - Every news headline document (digest items and Times of Israel / Jerusalem Post items) also gets "place" (short, e.g. "Jerusalem, Israel") and "lat" and "lon" for where the story is centred. If a story has no real location, leave these three fields out.
 - Never guess coordinates for a place you cannot identify; leave them out instead.
 - Signs have one more category: "Weather" (major storms, hurricanes and typhoons, tornado outbreaks, extreme heat or cold, blizzards). Add a seventh signs search for it in the same time window. So "category" is exactly one of "Earthquake", "Flooding", "Drought", "Fire", "Weather", "Unrest", "Other".
+
+## Housekeeping (applies to every scan; does not affect the meter)
+- Topics that must exist. After reading the topics collection ("data/scanner/topics"), add any of these that is missing (match by name, ignoring case), with ArtifactData "set" on a new document, and search for it in this scan:
+  - doc_id "digital-currency-id": {"name": "Digital currency & digital ID", "keywords": "central bank digital currency, CBDC, digital euro, digital ID, biometric ID, cashless, social credit", "on": true, "order": 12}
+  - doc_id "turkey-syria": {"name": "Turkey & Syria", "keywords": "Turkey, Erdogan, Syria, Damascus, al-Sharaa, Golan, Turkish forces in Syria", "on": true, "order": 13}
+  - doc_id "euphrates": {"name": "Euphrates River", "keywords": "Euphrates water level, Euphrates drying, Ataturk Dam, Tabqa Dam, Iraq water crisis", "on": true, "order": 14}
+  - doc_id "vatican-interfaith": {"name": "Vatican & interfaith moves", "keywords": "Vatican, Pope, interfaith, Abrahamic Family House, one world religion, ecumenical summit", "on": true, "order": 15}
+- No duplicate readings. If the latest reading is less than 30 minutes old and this scan found nothing new (no new item, no sign, no checkpoint or drift to apply), do not write a new reading or headlines. Write status.json and end the run as a quiet run.

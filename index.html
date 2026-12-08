@@ -320,6 +320,10 @@ body::before{background:#020f25}
 .cm-maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#c9ccd1;margin-top:10px}
 .cm-maplegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .cm-histbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}.cm-histbar .cm-muted{margin:0}
+.cm-live.late{color:#ff9f43}.cm-live.late::before{background:#ff9f43;box-shadow:none}
+.cm-outlook{display:grid;gap:8px;margin:4px 0 2px}
+.cm-outlook div{background:rgba(7,16,31,.45);border:1px solid #2b3d5e;border-radius:10px;padding:8px 12px;font-size:14px;color:#e4e7ec;line-height:1.4}
+.cm-outlook b{color:#f5c542}
 </style>
 
 <div class="cm">
@@ -391,6 +395,7 @@ body::before{background:#020f25}
         <div class="cm-stat"><b data-draw="delta">—</b><span data-draw="delta-since">—</span></div>
         <div class="cm-stat"><b data-draw="days">—</b><span>days to Aug 14, 2027</span></div>
       </div>
+      <div class="cm-outlook" data-draw="outlook" data-source="readings"></div>
       <p class="cm-note">Not set by hand: each scan moves the needle by fixed rules, from the news (or the lack of it) and dated checkpoints.</p>
       <hr class="cm-rule">
       <div>
@@ -573,7 +578,7 @@ body::before{background:#020f25}
     if (refreshing) return; refreshing = true;
     const btn = document.getElementById('btn-refresh'); if (!quiet) btn.classList.add('spin');
     const before = window.__updated;
-    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); } }).catch(() => {})];
+    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {})];
     try { loadBrk(); } catch {}
     Promise.all(jobs).then(([ok]) => {
       refreshing = false; btn.classList.remove('spin');
@@ -668,7 +673,28 @@ body::before{background:#020f25}
   dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Set by hand')); });
   dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
   let STATUS = null, CKP = null;
-  fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); } }).catch(() => {});
+  dash.draw('outlook', box => {
+    const r = cm.rows(); box.replaceChildren(); if (!r || !r.length) return;
+    // 30-day trend: the latest reading against the last reading from 30 or more days ago
+    // (or the very first reading, if the record is shorter than that).
+    const last = r[r.length - 1], cut = Date.now() - 30 * 864e5;
+    let base = r[0]; r.forEach(d => { if (new Date(d.at).getTime() <= cut) base = d; });
+    if (base !== last) {
+      const diff = Number(last.reading) - Number(base.reading), full = new Date(base.at).getTime() <= cut;
+      const t = el('div'); t.append(el('b', '', (full ? '30-day trend: ' : 'Trend since ' + (base.day || 'the first reading') + ': ')),
+        document.createTextNode(diff === 0 ? 'level at ' + last.reading + '%' : (diff > 0 ? '↑ up ' : '↓ down ') + Math.abs(diff) + (Math.abs(diff) === 1 ? ' point' : ' points') + (diff > 0 ? ' toward 2027' : ' toward 2028')));
+      box.append(t);
+    }
+    const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/Toronto'});
+    const next = (CKP || []).filter(c => (c.status || 'upcoming') === 'upcoming' && String(c.due) >= today).sort((a, b) => String(a.due).localeCompare(String(b.due)))[0];
+    if (next) {
+      const days = Math.round((Date.parse(next.due + 'T00:00:00Z') - Date.parse(today + 'T00:00:00Z')) / 864e5);
+      const c = el('div'); c.append(el('b', '', 'Next checkpoint: '), document.createTextNode(next.label + ', due ' + new Date(next.due + 'T12:00:00Z').toLocaleDateString('en-US', {month: 'short', day: 'numeric', timeZone: 'UTC'}) + ' (' + (days === 0 ? 'today' : days === 1 ? 'tomorrow' : 'in ' + days + ' days') + ')' + (next.points ? '. Met +' + next.points + ', missed −' + next.points + '.' : next.lock ? '. If missed, the meter locks to 2028.' : '.')));
+      box.append(c);
+    }
+  });
+
+  fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {});
   const loadStatus = () => fetch('status.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j) { STATUS = j; dash.draw('last-scan'); } }).catch(() => {});
   loadStatus(); setInterval(loadStatus, 5 * 60 * 1000);
   dash.draw('last-scan', e => {
@@ -686,7 +712,11 @@ body::before{background:#020f25}
     const sameDay = last.toLocaleDateString('en-US', {timeZone: 'America/Toronto'}) === now.toLocaleDateString('en-US', {timeZone: 'America/Toronto'});
     const when = sameDay ? tfmt(last) : last.toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'});
     const nxt = el('span', '', 'Next ' + tfmt(nx)); nxt.style.whiteSpace = 'nowrap';
-    e.append(el('span', 'cm-live', 'Live'), document.createTextNode(' · Checked ' + when + (quiet ? ', no change' : '') + ' · '), nxt);
+    // Scans run at least every 3 hours. If none has reported for well over that, say so plainly.
+    const overdue = now - last > 4 * 3600 * 1000;
+    const live = el('span', 'cm-live' + (overdue ? ' late' : ''), overdue ? 'Scan overdue' : 'Live');
+    e.append(live, document.createTextNode(' · ' + (overdue ? 'Last checked ' : 'Checked ') + when + (quiet && !overdue ? ', no change' : '') + ' · '), nxt);
+    if (overdue) e.append(document.createTextNode(' · a scheduled scan did not run'));
   });
 
   /* ---------- timeline ---------- */

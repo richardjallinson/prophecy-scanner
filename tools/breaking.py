@@ -59,7 +59,11 @@ def clean(s):
 ISRAEL = re.compile(r"\b(IDF|army|military|soldiers?|troops|strikes?|air ?strikes?|missiles?|rockets?|drones?|attack(s|ed)?|terror\w*|hostages?|cease-?fire|truce|war|Gaza|Hamas|Hezbollah|Lebanon|Syria|Iran\w*|Houthis?|Yemen|West Bank|Judea|Samaria|settlers?|Palestinian\w*|Knesset|coalition|government|cabinet|minister|Netanyahu|Eisenkot|Bennett|Herzog|Likud|election\w*|High Court|Supreme Court|Trump|White House|Washington|Saudi\w*|normalization|Abraham Accords|Board of Peace|stabilization force|UN|United Nations|Security Council|sanctions?|nuclear|Mossad|Shin Bet|Temple Mount|Temple Institute|Al-Aqsa|Jerusalem status|embassy|Egypt|Jordan|Qatar|Turkey|Russia|China|EU|G7|peace (deal|plan|talks)|treaty|agreement|annex\w*|antisemit\w*)\b", re.I)
 
 
-def collect(feeds, must=None):
+# Soft stories that slip through on a keyword (holiday events, sport, crime abroad, features).
+SOFT = re.compile(r"\b(Hanukkah|Chanukah|menorah|candle[- ]lighting|festival|concert|film|movie|museum|exhibit\w*|recipe|cuisine|wine|fashion|celebrit\w*|singer|actor|actress|football|soccer|basketball|Maccabi|Hapoel|Olympic\w*|marathon|tourism|tourists?|toddler|obituar\w*|dies at|birthday|wedding|memoir|podcast|synagogue attack|Holocaust survivor|archaeolog\w*)\b", re.I)
+
+
+def collect(feeds, must=None, skip=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
@@ -91,6 +95,8 @@ def collect(feeds, must=None):
             summary = "" if gnews else clean(text(it, "description"))
             if must and not must.search(title + " " + summary):
                 continue
+            if skip and skip.search(title):
+                continue
             seen.add(key)
             seen.add(tkey)
             src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else source
@@ -104,7 +110,7 @@ def collect(feeds, must=None):
     return items[:KEEP]
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-out = {"updated": now, "items": collect(FEEDS, ISRAEL), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
+out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
