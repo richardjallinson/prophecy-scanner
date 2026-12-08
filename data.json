@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:11:26+00:00",
+ "updated": "2026-12-08T07:12:42+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -904,6 +904,49 @@
    "reason": "Held. JPost reports Eisenkot plans to swear in his government Thursday (single source; UTJ still undecided); Trump's remark that the US no longer needs to deal with Iran is not a ceasefire or talks.",
    "run": "On demand",
    "id": "2026-12-08-0210"
+  },
+  {
+   "at": "2026-12-08T07:12:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": true,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    }
+   ],
+   "label": "Tue Dec 8, 2:12 AM EST",
+   "reading": 55,
+   "reason": "Held. Iran factor changed from Toward 2028 to Mixed under the new rule 1a (fighting no longer counts toward 2028 before spring 2027), with no points since there are no talks or ceasefire; no new reporting since 2:10 AM.",
+   "run": "On demand",
+   "verse": {
+    "ref": "Daniel 2:21",
+    "story": "Eisenkot government to be sworn in Thursday afternoon (report)",
+    "text": "And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding:",
+    "why": "The verse speaks of rulers being removed and set up; the story concerns a change of government in Israel."
+   },
+   "id": "2026-12-08-0212"
   }
  ],
  "headlines": [
@@ -2215,6 +2258,12 @@
  ],
  "topics": [
   {
+   "name": "AI, cyber attacks & Nvidia",
+   "on": true,
+   "order": 11,
+   "id": "ai-cyber-nvidia"
+  },
+  {
    "name": "Board of Peace / Gaza",
    "on": true,
    "order": 2,
@@ -2255,6 +2304,12 @@
    "on": true,
    "order": 3,
    "id": "saudi-israel"
+  },
+  {
+   "name": "Temple Institute",
+   "on": true,
+   "order": 10,
+   "id": "temple-institute"
   },
   {
    "name": "Temple Mount / Third Temple",
