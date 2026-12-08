@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:09:15+00:00",
+ "updated": "2026-12-08T23:51:43+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1101,6 +1101,59 @@
    "reason": "Held. Yashar MK Tropper's resignation removes one likely 'no' vote and UTJ talks continue, but no UTJ deal is signed and no confidence vote is set. No checkpoint met.",
    "run": "Hourly",
    "id": "2026-12-08-1508"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "change": 0,
+   "day": "Dec 8",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Tue Dec 8, 6:50 PM EST",
+   "reading": 55,
+   "reason": "Held. Eisenkot and UTJ aim to sign deals Wednesday for a Thursday swearing-in, but nothing is signed and no confidence vote has been held; the Iran strike claims are denied or unconfirmed. No checkpoint met. Abraham Accords and G7 toward ten are added as factors (Mixed).",
+   "run": "Evening",
+   "verse": {
+    "ref": "Daniel 2:21",
+    "story": "Eisenkot and UTJ aim to sign deals Wednesday for a Thursday swearing-in",
+    "text": "And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding:",
+    "why": "A change of leadership in Israel appears close."
+   },
+   "id": "2026-12-08-1850"
   }
  ],
  "headlines": [
@@ -2583,6 +2636,119 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/top-utj-rabbi-said-to-refuse-meeting-with-netanyahu-left-pms-letters-unopened/",
    "watch": [],
    "id": "2026-12-08-1508-4"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "Eisenkot and UTJ aim to sign deals Wednesday for a Thursday swearing-in",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T14:47:00Z",
+   "rank": 1,
+   "source": "i24NEWS",
+   "summary": "Citing Channel 12, i24 reports Yashar and UTJ hope to file signed agreements with the Knesset as early as Wednesday morning; Haredi enlistment under a proposed Basic Law on service is the main sticking point.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-united-torah-judaism-close-in-on-coalition-deal-as-draft-talks-intensify",
+   "watch": [],
+   "id": "2026-12-08-1850-1"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "Eisenkot government reportedly set to be sworn in Thu Dec 10 at 1:30 PM",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T19:33:00Z",
+   "rank": 2,
+   "source": "JFeed",
+   "summary": "JFeed, citing ynet, says the swearing-in is expected Thursday afternoon after MK Tropper resigned; MK Elyasaf Peretz, the last Yashar holdout, wants a pledge of early elections.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday-3",
+   "watch": [],
+   "id": "2026-12-08-1850-2"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "UTJ reportedly offered three ministries; Shas posts held open",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T13:35:02Z",
+   "rank": 3,
+   "source": "World Israel News",
+   "summary": "Citing Israel Hayom, World Israel News reports Yaakov Asher would be interior minister, with Health and Religious Services reserved for Shas, though Deri reportedly seeks to rule out joining.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://worldisraelnews.com/eisenkot-offers-3-ministries-to-united-torah-judaism-reserves-2-for-shas-in-bid-to-avoid-relying-on-joint-arab-list/",
+   "watch": [],
+   "id": "2026-12-08-1850-3"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "Chikli claims Trump asked Eisenkot to delay swearing-in for an Iran strike",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T11:43:50Z",
+   "rank": 4,
+   "source": "World Israel News",
+   "summary": "Minister Amichai Chikli told 103FM Trump asked for a one-to-two-week delay so a joint operation against Iran could be completed; the President's Residence said the remarks were 'not said at all as claimed' and Yashar rejected the claim.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://worldisraelnews.com/israeli-minister-trump-urged-eisenkot-to-hold-off-on-forming-govt-in-order-to-strike-iran/",
+   "watch": [],
+   "id": "2026-12-08-1850-4"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "US officials deny joint strike plans, accuse Netanyahu of trying to 'manufacture war'",
+   "lat": 38.907,
+   "lon": -77.037,
+   "markers": [],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-08T09:38:00Z",
+   "rank": 5,
+   "source": "Jerusalem Post (via Yahoo News)",
+   "summary": "Unnamed US officials told Axios no joint strike on Iran is planned; one source said Trump declined a call from Netanyahu.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.yahoo.com/news/politics/articles/us-officials-deny-plans-strikes-093855315.html",
+   "watch": [],
+   "id": "2026-12-08-1850-5"
+  },
+  {
+   "at": "2026-12-08T23:50:00Z",
+   "digest": "2026-12-08-1850",
+   "digestLabel": "Tue Dec 8, 6:50 PM EST · Evening",
+   "headline": "Analysis: Eisenkot's Haredi deal could win over final undecided MKs",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "A Jerusalem Post analysis says the UTJ deal may bring in the last holdouts in Eisenkot's emerging coalition.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917506",
+   "watch": [],
+   "id": "2026-12-08-1850-7"
   }
  ],
  "signs": [
@@ -2815,6 +2981,18 @@
    "id": "china"
   },
   {
+   "name": "Digital currency & digital ID",
+   "on": true,
+   "order": 12,
+   "id": "digital-currency-id"
+  },
+  {
+   "name": "Euphrates River",
+   "on": true,
+   "order": 14,
+   "id": "euphrates"
+  },
+  {
    "name": "G7 and EU",
    "on": true,
    "order": 7,
@@ -2861,6 +3039,18 @@
    "on": true,
    "order": 9,
    "id": "trump-israel-security"
+  },
+  {
+   "name": "Turkey & Syria",
+   "on": true,
+   "order": 13,
+   "id": "turkey-syria"
+  },
+  {
+   "name": "Vatican & interfaith moves",
+   "on": true,
+   "order": 15,
+   "id": "vatican-interfaith"
   }
  ],
  "dates": [
