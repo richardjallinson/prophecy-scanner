@@ -605,7 +605,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 <script>
 {
   const TARGET = Date.UTC(2027, 7, 14);
-  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple', 'Image of the beast (AI)'];
+  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple', 'Image of the beast (AI)', 'False prophet'];
   const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const rowsOf = id => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : null; };
   const list = v => Array.isArray(v) ? v : (typeof v === 'string' && v ? (() => { try { const x = JSON.parse(v); return Array.isArray(x) ? x : [v]; } catch { return [v]; } })() : []);
@@ -617,7 +617,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     'King of the north (Russia)': {ico: '▲', c: '#6ec6ff'},
     'Kings of the east (China)': {ico: '☀\uFE0E', c: '#ff9f43'},
     'Third Temple': {ico: '⌂', c: '#f5c542'},
-    'Image of the beast (AI)': {ico: '◉', c: '#3ee0e0'}
+    'Image of the beast (AI)': {ico: '◉', c: '#3ee0e0'},
+    'False prophet': {ico: '☄\uFE0E', c: '#ff8a5c'}
   };
   const mkBadge = (m, cls) => { const b = el(cls === 'chip' ? 'button' : 'span', cls === 'chip' ? 'cm-chip mk' : 'cm-tag mk'); const d = MK[m]; if (d) { b.style.setProperty('--mc', d.c); b.append(el('span', 'mk-ico', d.ico)); } b.append(document.createTextNode(m)); return b; };
   window.cm = {
@@ -1015,7 +1016,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   /* ---------- news ---------- */
   let pickT = '', pickM = '';
   /* one colour per topic, the same in the iPhone app */
-  const TOPIC_C = {'Jerusalem and the nations': '#ffd166', 'Jordan & Egypt': '#59c9a5', "Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
+  const TOPIC_C = {'Musk & Project Meridian': '#ff8a5c', 'Jerusalem and the nations': '#ffd166', 'Jordan & Egypt': '#59c9a5', "Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
   const TOPIC_P = ['#4c9bff', '#7ed957', '#2fd4b0', '#ff5c5c', '#a9b8ff', '#ff9f43', '#c38bff', '#f5c542', '#ff5fa8', '#3ee0e0', '#b7e34a', '#e5875a'];
   const tColor = n => { n = String(n || ''); if (TOPIC_C[n]) return TOPIC_C[n]; let h = 0; for (const ch of n) h += ch.codePointAt(0); return TOPIC_P[h % TOPIC_P.length]; };
   const pickTopic = t => { pickT = pickT === t ? '' : t; dash.draw('chips'); dash.draw('news'); const n = document.getElementById('news'); if (n && pickT) n.scrollIntoView({behavior: 'smooth', block: 'start'}); };
