@@ -43,7 +43,7 @@ body{font-size:16px;line-height:1.5}
 .cm-tabs{top:env(safe-area-inset-top,0px)!important}
 .cm-pfoot{border-top:1px solid var(--color-border-line);padding-top:16px;font-size:14px}
 .cm-pfoot p{margin:4px 0}
-.cm{--color-fg:#eceef1;--color-fg-muted:#9aa1ab;--color-bg:#0e1013;--color-panel:#171a1f;--color-border-line:#2a2f37;--color-ok:#5fd08a;--color-warn:#e3a72f;--color-bad:#ff6b5e;--cds-chart-grid:#252a31;--cds-chart-axis:#3a404a;--cds-chart-reference:#6b7280;--cds-text-secondary:#9aa1ab;--cds-surface-popover:#20242b;--cds-border:#363c46;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.5);--blue:#4c86f5;--amber:#e3a72f;
+.cm{--color-fg:#eceef1;--color-fg-muted:#b3b9c2;--color-bg:#0e1013;--color-panel:#171a1f;--color-border-line:#2a2f37;--color-ok:#5fd08a;--color-warn:#e3a72f;--color-bad:#ff6b5e;--cds-chart-grid:#252a31;--cds-chart-axis:#3a404a;--cds-chart-reference:#6b7280;--cds-text-secondary:#b3b9c2;--cds-surface-popover:#20242b;--cds-border:#363c46;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.5);--blue:#4c86f5;--amber:#e3a72f;
   color-scheme:dark;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg);width:100%;overflow-x:clip;
   padding:clamp(16px,3vw,32px) max(4vw,16px,env(safe-area-inset-right,0px)) 48px max(4vw,16px,env(safe-area-inset-left,0px));min-height:100%}
 .cm,.cm *{box-sizing:border-box;min-width:0}
@@ -96,7 +96,7 @@ body{font-size:16px;line-height:1.5}
 .cm-tl li.today::before{background:var(--color-ok)}
 .cm-tl li.win27::before{background:var(--blue)}
 .cm-tl li.win28::before{background:#8d939c}
-.cm-tl li.past{opacity:.5}
+.cm-tl li.past{opacity:.78}
 .cm-tl b{display:block;font-size:15px}
 .cm-tl span{font-size:13px;color:var(--color-fg-muted)}
 .cm-tl em{font-style:normal;font-size:13px;color:var(--color-fg-muted);white-space:nowrap}
@@ -170,7 +170,7 @@ a.cm-wi:active{background:#252b35}
 
 /* ---- professional theme ---- */
 .cm-tagline{margin:4px 0 0;font-size:15px;color:#d9d3c3;font-style:italic;font-family:var(--font-anthropic-serif)}
-.cm-brand{margin:2px 0 0;font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#9aa1ab}
+.cm-brand{margin:2px 0 0;font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#b3b9c2}
 .cm-last{display:block;font-size:13.5px;line-height:1.5}
 .cm-live{display:inline-flex;vertical-align:-1px;margin-right:2px;align-items:center;gap:6px;color:#f5c542;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
 .cm-live::before{content:"";width:8px;height:8px;border-radius:50%;background:#f5c542;box-shadow:0 0 0 0 rgba(245,197,66,.6);animation:cmPulse 2s infinite}
@@ -261,10 +261,10 @@ a.cm-wi:active{background:#16305c}
  .cm-hist tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:12px 0;border-bottom:1px solid #2b3d5e}
  .cm-hist td{display:block;border:0!important;padding:1px 0!important;white-space:normal!important;text-align:left!important}
  .cm-hist td:nth-child(1){font-weight:700;color:#f3ede0}
- .cm-hist td:nth-child(2){grid-row:2;color:#9aa1ab;font-size:13px}
+ .cm-hist td:nth-child(2){grid-row:2;color:#b3b9c2;font-size:13px}
  .cm-hist td:nth-child(3){grid-column:2;grid-row:1;text-align:right!important;font-weight:700;color:#f5c542}
  .cm-hist td:nth-child(3)::after{content:"%"}
- .cm-hist td:nth-child(4){grid-column:2;grid-row:2;text-align:right!important;font-size:13px;color:#9aa1ab}
+ .cm-hist td:nth-child(4){grid-column:2;grid-row:2;text-align:right!important;font-size:13px;color:#b3b9c2}
  .cm-hist td:nth-child(5){grid-column:1/-1;font-size:14px;color:#c9ccd1;margin-top:4px}
 }
 
@@ -357,7 +357,7 @@ body::before{background:#020f25}
 .ac-m:first-of-type{border-top:0}
 .ac-mh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .ac-mh b{color:#f3ede0;font-size:16px}
-.ac-pill{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid #4a5a78;color:#9aa1ab}
+.ac-pill{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid #4a5a78;color:#b3b9c2}
 .ac-pill.met{background:#c9a24a;border-color:#f5c542;color:#1a1205}
 .ac-ref{color:#e8857a;font-size:13px;font-weight:600}
 .ac-test{margin:3px 0 0;font-size:14px;color:#c9ccd1}
@@ -380,6 +380,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .tp-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc);margin-right:7px;vertical-align:1px}
 .cm-fbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;padding:10px 14px!important}
 .cm-fbar .cm-chip{min-height:32px;font-size:13px}
+.cm-tag.pl{color:#d3d7de;border-color:#4a5568;background:rgba(255,255,255,.04)}
+.cm-more summary{cursor:pointer;color:#6ea8ff;font-size:14px;font-weight:600;margin-top:6px}
+.cm-meta{color:#b3b9c2}
 </style>
 
 <div class="cm">
@@ -416,7 +419,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     <div class="cm-logo" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="lgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".35" stop-color="#9aa0a7"/><stop offset=".55" stop-color="#e4e7ea"/><stop offset="1" stop-color="#7d838b"/></linearGradient><radialGradient id="lgF" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fbf5df"/><stop offset="1" stop-color="#e2d2a2"/></radialGradient></defs><rect x="1" y="1" width="62" height="62" rx="13" fill="url(#lgS)"/><rect x="7" y="9" width="50" height="38" rx="5" fill="url(#lgF)" stroke="#2a2d31" stroke-width="2"/><path d="M15 40 A17 17 0 0 1 21 27" stroke="#d23a2c" stroke-width="4" fill="none"/><path d="M21 27 A17 17 0 0 1 43 27" stroke="#2e9d4f" stroke-width="4" fill="none"/><path d="M43 27 A17 17 0 0 1 49 40" stroke="#d23a2c" stroke-width="4" fill="none"/><line x1="32" y1="44" x2="29.5" y2="22" stroke="#d42a1e" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="44" r="2.5" fill="#121212"/><rect x="7" y="47" width="50" height="8" rx="2" fill="#14181e"/><circle cx="6" cy="6" r="2" fill="#5c6168"/><circle cx="58" cy="6" r="2" fill="#5c6168"/><circle cx="6" cy="58" r="2" fill="#5c6168"/><circle cx="58" cy="58" r="2" fill="#5c6168"/></svg></div>
     <div>
       <h1>Prophecy Scanner</h1>
-      <p class="cm-tagline">Tracking Daniel 9:27 in real time</p>
+      <p class="cm-tagline">Tracking the news toward Daniel 9:27</p>
       <p class="cm-brand">THE FINAL SEVEN YEARS</p>
     </div>
     <div class="cm-tools">
@@ -492,7 +495,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey. Tap a pin to see what happened there.</p></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Events the scans found, plus live earthquakes of 6.0+. Tap a pin for details.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey.</p></details></div>
     <div class="cm-chips" data-draw="map-chips" role="group" aria-label="Filter the map by kind of event"></div>
     <div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div>
     <div class="cm-card cm-mapcard">
@@ -632,7 +635,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   let toastT;
   function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.style.display = ''; clearTimeout(toastT); toastT = setTimeout(() => { t.style.display = 'none'; }, 3500); }
   document.getElementById('set-share').onclick = () => {
-    const url = location.origin + location.pathname, data = {title: 'Prophecy Scanner', text: 'Prophecy Scanner: tracking Daniel 9:27 in real time', url};
+    const url = location.origin + location.pathname, data = {title: 'Prophecy Scanner', text: 'Prophecy Scanner: tracking the news toward Daniel 9:27', url};
     if (navigator.share) { navigator.share(data).catch(() => {}); return; }
     if (navigator.clipboard) { navigator.clipboard.writeText(url).then(() => toast('Link copied.'), () => toast(url)); } else toast(url);
   };
@@ -1028,9 +1031,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       const ol = el('ol');
       g.v.forEach(it => {
         const li = el('li'); const tags = el('div', 'cm-tags');
-        tags.append(el('span', 'cm-tag', it.category || 'Other'));
-        if (it.magnitude) tags.append(el('span', 'cm-tag mk', 'M' + it.magnitude));
-        if (it.place) tags.append(el('span', 'cm-tag', it.place));
+        const cat = it.category || 'Other', ct = el('span', 'cm-tag tp', cat + (it.magnitude ? ' M' + it.magnitude : ''));
+        ct.style.setProperty('--tc', MAP_COL[cat] || '#b7bcc4'); tags.append(ct);
+        if (it.place) tags.append(el('span', 'cm-tag pl', it.place));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
         li.append(tags, ...artLines(it)); ol.append(li);
       });
