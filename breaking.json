@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:22:08Z",
+ "updated": "2026-12-09T20:37:17Z",
  "items": [
   {
    "title": "UTJ deal with Eisenkot still unsigned",
@@ -102,6 +102,13 @@
    "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013."
   },
   {
+   "title": "China executes former official in rare capital punishment case involving bribery",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2tJNV84M3FOTDJlMzI3NTVCZzVUZ01JM0ttbHk2VFhldUhVRi1lS2dVN3UwTU5NRUNkWUd2UWpzRVF0d2JVNnhNVEhYWmo0dWFoNklsV0lDdzFMOUlhNDJMTXk0QkRDbWpqakdWSUk5dFhCWGVsZ21RY0FPdGpsVVhIbTV5c2NGYlBhWU5iVmhNN3JlRnc1bHhLR3dtMDI1b0h1ajZCcWlEZUI5R0J3SXFn",
+   "source": "AP News",
+   "published": "2026-12-09T19:43:00Z",
+   "summary": ""
+  },
+  {
    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
    "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
    "source": "BBC News",
@@ -128,13 +135,6 @@
    "source": "ABC News",
    "published": "2026-12-09T19:14:28Z",
    "summary": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area"
-  },
-  {
-   "title": "Storms tear through Paraguay's capital, killing at least 11 and cutting power to most of the city",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT0xLMVcwV1NWNG9JTjkyel82M0VueExHZGpuREZBVFRxblNlYlVxcVBReVdmUlQ1X1VycHhnelh2Zjl0Z3E2YkRQMDh0QUxjR3ZMTlU5WTZCS2JLNno2MGF5TmtGdDNEMXl6cDVYdlJDeF9Ia3F0emxucHBEZGkxd2tsZDVtdWpRUkhnZDdvb0I4bnBib0I3TUxRejc2cy1uWDV2ajhNdFRtWmRwSjNNU0lRWFI1WGNJbmQyeHhXTGxLdmFQdDdrQQ",
-   "source": "AP News",
-   "published": "2026-12-09T19:10:00Z",
-   "summary": ""
   },
   {
    "title": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
@@ -174,13 +174,6 @@
  ],
  "trump": [
   {
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ",
-   "source": "AP News",
-   "published": "2026-12-09T20:10:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump thanks White House Political Director Matt Brasseaux for 'outstanding service' amid wave of staff exits",
    "url": "https://www.foxnews.com/politics/trump-thanks-white-house-political-director-matt-brasseaux-outstanding-service-amid-wave-staff-exits",
    "source": "Fox News",
@@ -193,13 +186,6 @@
    "source": "Fox News",
    "published": "2026-12-09T19:59:12Z",
    "summary": "President Donald Trump will tout what the White House calls the lowest U.S. murder rate in 125 years in a speech to FBI National Academy graduates."
-  },
-  {
-   "title": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG5sc3BxbU1waEpldXRhQjJQNzRvUnRQcFVwbWxJZUZlSTZ5NHJacVB5RUJSWVQtQ18zVFJMbzMxa244bm1QQ2JycWVmM3RpbGxmNWxKS3Z3ajJZMFNqV0czVkpoYTg0Qy1JcndoTTB2SUhEMmI5U2tQT0NNQmlxNFF0SDY2QmR5ek9EY1VHODMySHlOcHFHYUtHeDZXWVlPbVhfRnpsOA",
-   "source": "AP News",
-   "published": "2026-12-09T19:58:00Z",
-   "summary": ""
   },
   {
    "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
@@ -216,11 +202,18 @@
    "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
   },
   {
-   "title": "Supreme Court wrestles with Trump’s 3rd-country deportations",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmt2ajNwbmZQbTRFak1zNmpUSXJxZ29UOGVibWt5VE1mRE9YNGF6a1FMcm5SWGpfeTBhMEU0WFctWGtCY2RzUE9WRVNnNV9EbFdUR1ZxYUFZODhkSHRnTkxvTjdZTldmd0NONFRhUzNSQ3dERVBwVUFnTmhPcFFTd3NRWktlTnJDUVBHMW9VNEdPV1ZNd1E",
-   "source": "Politico",
-   "published": "2026-12-09T18:56:00Z",
-   "summary": ""
+   "title": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
+   "url": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613",
+   "source": "CBC News",
+   "published": "2026-12-09T19:23:11Z",
+   "summary": "The U.S. Federal Reserve brushed off President Donald Trump's complaints that interest rates are too high and hiked its benchmark rate on Wednesday, while suggesting more rate hikes are likely next year."
+  },
+  {
+   "title": "Supreme Court grapples with Trump's third-country deportation policy",
+   "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+   "source": "CBS News",
+   "published": "2026-12-09T18:12:33Z",
+   "summary": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\""
   },
   {
    "title": "DOJ drops subpoenas against officials involved in Mar-a-Lago search",
@@ -230,17 +223,17 @@
    "summary": "The Trump administration has accused Obama and Biden-era intelligence officials of conspiracy to keep President Trump out of office."
   },
   {
-   "title": "New Jensen Huang polling is bad news for him — and Trump",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaVdEeVNWbEtzTkthY2ZDbnV2Ry1fZURUQ01hV1d2WGhncG9ScG9sQnZveGIzRnh4dXpleGhYekRXaFVDaWhYVzFwRE85WXQ4VnBxUlZuRnVJU3RfOUJGUlc0TEN0Z29HZW5qVzhXRFkwcElO",
-   "source": "CNN",
-   "published": "2026-12-09T16:07:34Z",
-   "summary": ""
+   "title": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
+   "url": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786",
+   "source": "CBC News",
+   "published": "2026-12-09T13:08:35Z",
+   "summary": "The Supreme Court's conservative justices signalled skepticism on Wednesday toward a challenge to a contentious policy used by Donald Trump's administration to rapidly deport migrants to countries where they have no ties, though several…"
   },
   {
-   "title": "Zelensky says Trump administration does not want Ukraine to win war",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWVqQXQzckxQNFBBN2NyeUFwN3RSMk8wcWpjN3Q1U0hNd3M2UnVXZkw5MlZXMDNab0NpdVNJLXVlNm5pd1RRM0RtaGRMNmQ4U29jNm1Jbm9zTnItMHRUSXpvNGJDLTRIRHhkenBnSTFweHh0TzR1emtLZTdUT0gtNkpmWEF5NEF6a0E",
-   "source": "CNN",
-   "published": "2026-12-09T12:49:04Z",
+   "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+   "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
+   "source": "Politico",
+   "published": "2026-12-09T10:45:00Z",
    "summary": ""
   },
   {
@@ -469,6 +462,13 @@
    "summary": ""
   },
   {
+   "title": "China executes former official in rare capital punishment case involving bribery",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2tJNV84M3FOTDJlMzI3NTVCZzVUZ01JM0ttbHk2VFhldUhVRi1lS2dVN3UwTU5NRUNkWUd2UWpzRVF0d2JVNnhNVEhYWmo0dWFoNklsV0lDdzFMOUlhNDJMTXk0QkRDbWpqakdWSUk5dFhCWGVsZ21RY0FPdGpsVVhIbTV5c2NGYlBhWU5iVmhNN3JlRnc1bHhLR3dtMDI1b0h1ajZCcWlEZUI5R0J3SXFn",
+   "source": "AP News",
+   "published": "2026-12-09T19:43:00Z",
+   "summary": ""
+  },
+  {
    "title": "Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump",
    "url": "https://www.foxnews.com/politics/russiagate-target-accuses-obama-era-fbi-jaw-dropping-bid-derail-trump-after-new-honey-pot-doc-dump",
    "source": "Fox News",
@@ -518,13 +518,6 @@
    "summary": "Residents in the southern Ukrainian city of Zaporizhzhia say increased Russian missile, drone and bomb attacks are making their lives more difficult and increasingly miserable. CBC’s Briar Stewart breaks down how the city is fortifying…"
   },
   {
-   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkNzZDIweGxlZlFuaF9zZlp3RFU4cjVPbnFrMmM5ZWp1V3JpYjdyVjZKUDdPRTdLZy1aYUFrdkFPdXl6LVZfbU9lRTl4cWdkYVVKTUkwX1NQYmxwNjRTcnFjajNNbktzcmVYU3Z0dThTOWhENXRwVjJIa1JsVDlOWklfT04yTFZ3S0dJamJLUWwwN29rMElwYmtINA",
-   "source": "AP News",
-   "published": "2026-12-09T11:50:00Z",
-   "summary": ""
-  },
-  {
    "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
    "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
    "source": "ABC News",
@@ -548,10 +541,10 @@
    "summary": "Brad Smith asked Congress for a law requiring government testing of advanced AI models before release, with power to 'halt and delay' a release, saying AI firms can't regulate themselves."
   },
   {
-   "title": "AI agents could soon work, earn money and operate without a boss. Society isn't ready.",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4YUp5ay1KRjFRRFV5dW9vWDRVMHc3T1F6cmlXUnAzUFpGeXl2Z0ZGT2t6alA3NUFuLWpKM0pqYUprTUI3aVZrMHJTWW9rSjlpSlBXRGxIRC1xN1ZYLVZmSUNraE91cUNpSTF2bkYzT1BGQmZ4WHdwSEtXS18",
-   "source": "CBS News",
-   "published": "2026-12-09T19:15:10Z",
+   "title": "Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
+   "source": "AP News",
+   "published": "2026-12-09T19:32:00Z",
    "summary": ""
   },
   {
@@ -590,6 +583,13 @@
    "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals."
   },
   {
+   "title": "AI agents could soon work, earn money and operate without a boss. Society isn't ready.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4YUp5ay1KRjFRRFV5dW9vWDRVMHc3T1F6cmlXUnAzUFpGeXl2Z0ZGT2t6alA3NUFuLWpKM0pqYUprTUI3aVZrMHJTWW9rSjlpSlBXRGxIRC1xN1ZYLVZmSUNraE91cUNpSTF2bkYzT1BGQmZ4WHdwSEtXS18",
+   "source": "CBS News",
+   "published": "2026-12-09T16:33:00Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
    "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
    "source": "Fox News",
@@ -615,13 +615,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU1hVUVrX2hzZnhWY2FoVFE1c01jQ2JTbnp6MFd3SEdXZXdvcFBrV0FnQWV4VjlVcmw5NGFlcU56b2Y2ZDRsVUJCc0diRDlMSzBmS0J1SzJ4cDR4blNwYThNLTRpTXphWktRd1REbVhvWUtCa0RRVXF4TTNDbnpiSnBsNEoycWpoQ09IVVAxZkY1Y1F1aWVMaVJHYWZLSC03ZHRzSEs2bGJkVGUt",
    "source": "Politico",
    "published": "2026-12-08T23:04:00Z",
-   "summary": ""
-  },
-  {
-   "title": "NSA working with AI labs to protect US tech from foreign spies",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzFlSkRqWEZlbXQybzZPVEF3WmQtREJLb3l0TnFvcENNYWppcHBJMVRsNEpZOE9CRVY1YkdVN2NVdlVFY0dhdnRLdW5VS0o1VnpiaXhnaXI1V1kwOFUyUWJmTWpZWi02S3puZW40RDV2RkdYVFl2UXVxN0ZaWXRmTVBCYWZQY2hRb0dzSmRmNFI1bC1Z",
-   "source": "Politico",
-   "published": "2026-12-08T19:32:00Z",
    "summary": ""
   }
  ],
