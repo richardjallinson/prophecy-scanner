@@ -4,12 +4,41 @@
   world  = World (BBC, CBC, NPR, CBS, ABC, Fox, plus AP, CNN, Politico and NBC via Google News); free-to-read outlets only, at most 2 per outlet
   trump  = stories that name Trump (NPR, CBS, ABC, Fox, Politico, BBC, CBC, plus AP, CNN and NBC via Google News)
   iran, saudi, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
-Keeps the newest KEEP items in each; older ones drop off.
+Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
 import xml.etree.ElementTree as ET
 
-KEEP = 8
+KEEP = 12
+SAME_STORY = 2  # at most this many articles on one story in a list
+STORY_STOP = set("""the and for with from that this after over into amid about says said say will could would than more what
+why how who its his her their they them has have had been was were are not but new news report reports analysis video live
+watch iran iranian israel israeli saudi saudis trump gaza russia russian china chinese temple mount jerusalem aqsa mosque
+compound site backed other first second last one two three week day days year years least""".split())
+
+def story_words(title):
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", title.lower().replace("\u2019", "'").replace("'s", "")):
+        if len(w) < 3 or w in STORY_STOP:
+            continue
+        if w.endswith("s") and len(w) > 4:
+            w = w[:-1]
+        if w not in STORY_STOP:
+            out.add(w)
+    return out
+
+def limit_stories(items):
+    """Keep the newest KEEP items, with no more than SAME_STORY on one story
+    (two headlines sharing two or more key words count as the same story)."""
+    kept = []
+    for it in items:
+        w = story_words(it["title"])
+        if sum(1 for _, kw in kept if len(w & kw) >= 2) >= SAME_STORY:
+            continue
+        kept.append((it, w))
+        if len(kept) >= KEEP:
+            break
+    return [it for it, _ in kept]
 FEEDS = [
     ("Times of Israel", "https://www.timesofisrael.com/liveblog/feed/"),
     ("Times of Israel", "https://www.timesofisrael.com/feed/"),
@@ -173,7 +202,7 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
             n[it["source"]] = n.get(it["source"], 0) + 1
             out.append(it)
         items = out
-    return items[:KEEP]
+    return limit_stories(items)
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2)}
