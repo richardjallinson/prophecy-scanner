@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T00:23:58Z",
+ "updated": "2026-12-09T00:39:05Z",
  "items": [
+  {
+   "title": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjAwREI1Yk1hbmI0WXFvWUxBUExqV3RiLVFySEtBQy13UG9wdUdIdXlWUmdaSG5uUnA1ZWRTWGhoV2RUZDJaQmxfM2FESzFwdTM0WmV2WUczVU0zajhvRnhDVVFrLXFDMm1OeUNULXFLRmQyU2xBeEJqZWlSaU5yM2Q4WVJEUnBBUk5hVmlvVzJGV0F0bWNLd0xNY21USXJOQmxhUHc4Y2FQVlBrR3FRekdwaDFkOWpjdVVtd2N0OTZSTG1l",
+   "source": "The Times of Israel",
+   "published": "2026-12-09T00:31:24Z",
+   "summary": ""
+  },
   {
    "title": "Only 13% of Bennett voters would vote for him again, 53% would back Eisenkot - poll",
    "url": "https://www.jpost.com/israel-news/article-917560",
@@ -49,13 +56,6 @@
    "source": "The Times of Israel",
    "published": "2026-12-08T22:36:16Z",
    "summary": ""
-  },
-  {
-   "title": "Russia bars Bashar al-Assad from public appearances, keeps him under Kremlin protection - report",
-   "url": "https://www.jpost.com/middle-east/article-917557",
-   "source": "Jerusalem Post",
-   "published": "2026-12-08T22:33:39Z",
-   "summary": "The former Syrian president has resumed his ophthalmology studies and is learning Russian, while his family continues to live under the protection of Russian intelligence services."
   }
  ],
  "world": [
@@ -234,6 +234,13 @@
  ],
  "saudi": [
   {
+   "title": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjAwREI1Yk1hbmI0WXFvWUxBUExqV3RiLVFySEtBQy13UG9wdUdIdXlWUmdaSG5uUnA1ZWRTWGhoV2RUZDJaQmxfM2FESzFwdTM0WmV2WUczVU0zajhvRnhDVVFrLXFDMm1OeUNULXFLRmQyU2xBeEJqZWlSaU5yM2Q4WVJEUnBBUk5hVmlvVzJGV0F0bWNLd0xNY21USXJOQmxhUHc4Y2FQVlBrR3FRekdwaDFkOWpjdVVtd2N0OTZSTG1l",
+   "source": "The Times of Israel",
+   "published": "2026-12-09T00:31:24Z",
+   "summary": ""
+  },
+  {
    "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
    "source": "The Guardian",
@@ -246,6 +253,13 @@
    "source": "Al Jazeera",
    "published": "2026-12-09T00:00:00Z",
    "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh."
+  },
+  {
+   "title": "US Senate blocks bid to stop Trump's Saudi nuclear deal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg",
+   "source": "Reuters",
+   "published": "2026-12-08T23:55:51Z",
+   "summary": ""
   },
   {
    "title": "Missile hits central Riyadh after Houthi tower threat, Reuters witness reports",
@@ -274,20 +288,6 @@
    "source": "The Times of Israel",
    "published": "2026-12-08T22:51:24Z",
    "summary": ""
-  },
-  {
-   "title": "Saudi consortium eyes potential $10 billion takeover of Manchester United, reports say",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHBGX1ZJSzRPVXB6WWJLRnM0c1JaSzBCaFhvUDF5X2pGd0duQjRYTnNGMnBULTM1ZzlxdXhJaW5qV2NCMU1IUHlaMmhLUXBQSXIwWVFGSW51V3E1MEFTTVB1SS1YY2xYNTU5WVMzZmlHUHdrbGVXMmJBS2VucjdmdzN1ZHY2UkhVZzFhZmJyZU9qTG43elRpVGVOMHd3ZWdLZWN5VWNNeXVTY1BucVBQeU56al9BaGJvYWp5NA",
-   "source": "Reuters",
-   "published": "2026-12-08T17:44:12Z",
-   "summary": ""
-  },
-  {
-   "title": "Houthi drone injures four, disrupts operations at Saudi gas facility",
-   "url": "https://www.jpost.com/middle-east/article-917525",
-   "source": "Jerusalem Post",
-   "published": "2026-12-08T16:03:03Z",
-   "summary": "In a separate statement on Tuesday, the coalition said Saudi air defenses had intercepted and destroyed a drone launched by the Houthis towards the kingdom's western region."
   }
  ],
  "temple": [
@@ -357,25 +357,11 @@
    "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night."
   },
   {
-   "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T22:38:48Z",
-   "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system."
-  },
-  {
    "title": "Russia bars Bashar al-Assad from public appearances, keeps him under Kremlin protection - report",
    "url": "https://www.jpost.com/middle-east/article-917557",
    "source": "Jerusalem Post",
    "published": "2026-12-08T22:33:39Z",
    "summary": "The former Syrian president has resumed his ophthalmology studies and is learning Russian, while his family continues to live under the protection of Russian intelligence services."
-  },
-  {
-   "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q",
-   "source": "Reuters",
-   "published": "2026-12-08T22:20:09Z",
-   "summary": ""
   },
   {
    "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
@@ -404,6 +390,20 @@
    "source": "Reuters",
    "published": "2026-12-08T19:47:10Z",
    "summary": ""
+  },
+  {
+   "title": "How Zaporizhzhia is racing to fortify itself against Russian strikes",
+   "url": "https://www.cbc.ca/player/play/9.7452962",
+   "source": "CBC News",
+   "published": "2026-12-08T19:13:48Z",
+   "summary": "Residents in the southern Ukrainian city of Zaporizhzhia say increased Russian missile, drone and bomb attacks are making their lives more difficult and increasingly miserable. CBC’s Briar Stewart breaks down how the city is fortifying…"
+  },
+  {
+   "title": "Executive charged with diverting Nvidia tech to China",
+   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+   "source": "CBS News",
+   "published": "2026-12-08T19:01:00Z",
+   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   }
  ]
 }
