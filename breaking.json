@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T14:17:47Z",
+ "updated": "2026-12-09T14:32:56Z",
  "items": [
+  {
+   "title": "Reservist detained for allegedly smuggling Captagon pills into Gaza",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVlGYjBXWVp6d00tc1A3SFkwOUktcnhRdGsyTDdnVVBPNXdPYTdiQXFvemM2VFZQRGUwbE1yYU5MZzY0dDRRVEpTbEs1RWRHNkwtdUpqYzdzWVNtS3pDSWtmaDF3RE42STlHSnI2ZUVPNkM2REJ6QVNMeDYxOVBQQ0phNFJLWFljQ05QRWFwanlsQ1R0a0RhX2RpMjdIMzNXY3BFUGl4eENSaTlRM2FiOUxRdw",
+   "source": "Times of Israel",
+   "published": "2026-12-09T14:29:37Z",
+   "summary": ""
+  },
+  {
+   "title": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
+   "url": "https://www.jpost.com/middle-east/article-917640",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T14:27:41Z",
+   "summary": "Saudi Civil Defense said earlier that 13 people were injured when a Houthi projectile struck a tower in Riyadh."
+  },
   {
    "title": "Shoham petitions High Court over exclusion from Ben-Gurion Airport revenue sharing",
    "url": "https://www.jpost.com/israel-news/article-917636",
@@ -42,36 +56,29 @@
    "source": "Times of Israel",
    "published": "2026-12-09T12:54:38Z",
    "summary": ""
-  },
-  {
-   "title": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack",
-   "url": "https://www.jpost.com/international/article-917630",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T12:40:57Z",
-   "summary": "Fresh tensions erupted between the Islamic neighbors after separatist militants in Balochistan targeted the Reko Diq copper-gold mine operated by Canada's Barrick Mining."
-  },
-  {
-   "title": "With Ocasio-Cortez out of 2028 US presidential race, other progressives eye White House bids",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0xuNWtSTzJTNGxhd3ppNU14U0c0S1JWeTNQVV9oVjdvODZ6N3d4TWZpazhzWUlzYWFzQnNqNGFDNGV4ZkpZNnZKeVF4VVB5X3pvZXdCblJKWEhUWXdQRWtHMXM3ckJMY19lQUc5QnlRV1A1NnVlWV9iMVFmd1NmVHh3b2o4Yko4aHRqZm5mQ2MtUXdVLS1yVVc1REFBTlJYZmppX05OVUtMNHhXNlFYcGhGWVUyTy1PNEg0VFdEcw",
-   "source": "Times of Israel",
-   "published": "2026-12-09T12:31:52Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+   "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+   "source": "CBS News",
+   "published": "2026-12-09T14:26:45Z",
+   "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
+  },
+  {
+   "title": "Executive charged with diverting Nvidia tech to China",
+   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+   "source": "CBS News",
+   "published": "2026-12-09T14:21:43Z",
+   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
+  },
   {
    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
    "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
    "source": "BBC News",
    "published": "2026-12-09T14:14:29Z",
    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider."
-  },
-  {
-   "title": "Executive charged with diverting Nvidia tech to China",
-   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
-   "source": "CBS News",
-   "published": "2026-12-09T14:13:36Z",
-   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   },
   {
    "title": "Yemen's Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
@@ -86,13 +93,6 @@
    "source": "BBC News",
    "published": "2026-12-09T14:04:52Z",
    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu."
-  },
-  {
-   "title": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
-   "url": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
-   "source": "CBS News",
-   "published": "2026-12-09T13:52:40Z",
-   "summary": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida."
   },
   {
    "title": "British-Iranian national charged with carrying out surveillance on UK Foreign Office staff",
@@ -117,6 +117,13 @@
   }
  ],
  "trump": [
+  {
+   "title": "Trump urges Fed to cut borrowing costs as rate hike looms",
+   "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/",
+   "source": "CBS News",
+   "published": "2026-12-09T14:15:59Z",
+   "summary": "President Trump is pressing the Federal Reserve to lower borrowing costs as policymakers are widely expected to hike their benchmark interest rate on Wednesday."
+  },
   {
    "title": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
    "url": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786",
@@ -163,13 +170,6 @@
    "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
    "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
    "source": "Politico",
-   "published": "2026-12-09T10:45:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc",
-   "source": "AP News",
    "published": "2026-12-09T10:45:00Z",
    "summary": ""
   }
@@ -234,6 +234,20 @@
  ],
  "saudi": [
   {
+   "title": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
+   "url": "https://www.jpost.com/middle-east/article-917640",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T14:27:41Z",
+   "summary": "Saudi Civil Defense said earlier that 13 people were injured when a Houthi projectile struck a tower in Riyadh."
+  },
+  {
+   "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+   "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+   "source": "CBS News",
+   "published": "2026-12-09T14:26:45Z",
+   "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
+  },
+  {
    "title": "Yemen's Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
    "source": "AP News",
@@ -274,20 +288,6 @@
    "source": "CBC News",
    "published": "2026-12-09T09:36:59Z",
    "summary": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark."
-  },
-  {
-   "title": "Saudi-Syrian military pact signals regional shift away from Iran - analysis",
-   "url": "https://www.jpost.com/middle-east/article-917600",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T09:27:08Z",
-   "summary": "The agreement was signed on November 4 during Syrian President Ahmad al-Sharaa’s visit to Riyadh, where he met with Saudi Crown Prince Mohammed bin Salman."
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-   "source": "NPR",
-   "published": "2026-12-09T08:40:12Z",
-   "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
   }
  ],
  "temple": [
@@ -353,7 +353,7 @@
    "title": "Executive charged with diverting Nvidia tech to China",
    "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
    "source": "CBS News",
-   "published": "2026-12-09T14:13:36Z",
+   "published": "2026-12-09T14:21:43Z",
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   },
   {
@@ -411,7 +411,7 @@
    "title": "Executive charged with diverting Nvidia tech to China",
    "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
    "source": "CBS News",
-   "published": "2026-12-09T14:13:36Z",
+   "published": "2026-12-09T14:21:43Z",
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   },
   {
