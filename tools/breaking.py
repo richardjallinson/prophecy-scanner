@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build breaking.json: the latest breaking-news items, in two lists:
   items  = Israel (Times of Israel, Jerusalem Post)
-  world  = World (BBC, CBC, Al Jazeera, The Guardian, NPR)
-  trump  = stories that name Trump, from US and world outlets (NPR, CBS, ABC, Fox News, BBC, The Guardian, CBC)
+  world  = World (BBC, CBC, NPR, CBS, ABC, Fox, plus AP, CNN, Politico and NBC via Google News); free-to-read outlets only, at most 2 per outlet
+  trump  = stories that name Trump (NPR, CBS, ABC, Fox, Politico, BBC, CBC, plus AP, CNN and NBC via Google News)
   iran, saudi, temple, ruchina = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each; older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
@@ -19,30 +19,35 @@ FEEDS = [
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
 ]
+# Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
+FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
+              "foxnews.com", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
+              "ynetnews.com", "i24news.tv", "france24.com", "dw.com")
+def _sites(*ds):
+    return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
 WORLD_FEEDS = [
     ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
-    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
-    ("The Guardian", "https://www.theguardian.com/world/rss"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml"),
+    ("CBS News", "https://www.cbsnews.com/latest/rss/world"),
+    ("ABC News", "https://abcnews.go.com/abcnews/internationalheadlines"),
+    ("Fox News", "https://moxie.foxnews.com/google-publisher/world.xml"),
+    ("Google News", "https://news.google.com/rss/search?q=world" + _sites("apnews.com", "cnn.com", "politico.com", "nbcnews.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP_FEEDS = [
     ("NPR", "https://feeds.npr.org/1014/rss.xml"),
     ("CBS News", "https://www.cbsnews.com/latest/rss/politics"),
     ("ABC News", "https://abcnews.go.com/abcnews/politicsheadlines"),
     ("Fox News", "https://moxie.foxnews.com/google-publisher/politics.xml"),
+    ("Politico", "https://rss.politico.com/politics-news.xml"),
     ("BBC News", "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"),
-    ("The Guardian", "https://www.theguardian.com/us-news/rss"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
+    ("Google News", "https://news.google.com/rss/search?q=Trump" + _sites("apnews.com", "cnn.com", "politico.com", "nbcnews.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP = re.compile(r"\bTrump", re.I)
 
-# Google News searches are limited to established English-language outlets
-GN_SITES = "+(" + "+OR+".join("site:" + d for d in (
-    "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "aljazeera.com", "timesofisrael.com", "jpost.com",
-    "theguardian.com", "npr.org", "cbsnews.com", "nbcnews.com", "abcnews.go.com", "cnn.com", "foxnews.com",
-    "cbc.ca", "arabnews.com", "bloomberg.com", "axios.com", "politico.com", "france24.com", "dw.com",
-    "washingtonpost.com", "nytimes.com", "wsj.com", "ynetnews.com", "haaretz.com", "i24news.tv")) + ")"
+# Google News searches for the topic lists use the same free-to-read outlets
+GN_SITES = _sites(*FREE_SITES)
 def gnews(q, days=1):
     return ("Google News", "https://news.google.com/rss/search?q=" + q + GN_SITES + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
 ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS
@@ -94,7 +99,15 @@ SOFT = re.compile(r"\b(Hanukkah|Chanukah|menorah|candle[- ]lighting|festival|con
 NOT_TEMPLE = re.compile(r"Aqsa (Flood|Martyrs)|Al-Aqsa (Flood|Martyrs)|Tufan al-Aqsa", re.I)
 NON_LATIN = re.compile(r"[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u4E00-\u9FFF]")
 
-def collect(feeds, must=None, skip=None, title_only=False, drop=None):
+SOURCE_NAMES = {"the jerusalem post": "Jerusalem Post", "the times of israel": "Times of Israel",
+                "associated press": "AP News", "ap": "AP News", "ap news": "AP News", "cnn": "CNN",
+                "politico": "Politico", "nbc news": "NBC News", "cbs news": "CBS News", "abc news": "ABC News",
+                "fox news": "Fox News", "cbc": "CBC News", "cbc news": "CBC News", "bbc": "BBC News", "bbc news": "BBC News"}
+BLOCKED = re.compile(r"aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
+BLOCKED_NAMES = {"al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
+                 "the new york times", "new york times", "the wall street journal", "wall street journal", "bloomberg", "haaretz"}
+
+def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
@@ -139,6 +152,9 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None):
             seen.add(key)
             seen.add(tkey)
             src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else (gsrc or source)
+            src = SOURCE_NAMES.get(src.strip().lower(), src.strip())
+            if BLOCKED.search(link) or src.lower() in BLOCKED_NAMES:
+                continue
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
             items.append({"title": title, "url": link, "source": src,
@@ -146,13 +162,21 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None):
                           "summary": summary})
 
     items.sort(key=lambda x: x["published"], reverse=True)
+    if per_source:
+        out, n = [], {}
+        for it in items:
+            if n.get(it["source"], 0) >= per_source:
+                continue
+            n[it["source"]] = n.get(it["source"], 0) + 1
+            out.append(it)
+        items = out
     return items[:KEEP]
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS), "trump": collect(TRUMP_FEEDS, TRUMP)}
+out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2)}
 for k, (rx, extra) in TOPICS.items():
     out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT, title_only=True,
-                     drop=NOT_TEMPLE if k == "temple" else None)
+                     drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
