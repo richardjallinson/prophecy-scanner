@@ -53,7 +53,7 @@ TOPICS = {
               [gnews("Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh", 2)]),
     "temple": (re.compile(r"\b(Temple Mount|Temple Institute|Third Temple|Al-Aqsa|Aqsa|Haram al-Sharif|red heifers?|Western Wall)\b", re.I),
                [gnews("%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22", 7)]),
-    "ruchina": (re.compile(r"\b(Russia\w*|Kremlin|Putin|Moscow|Lavrov|China|Chinese|Beijing|Xi Jinping|Taiwan)\b", re.I),
+    "ruchina": (re.compile(r"\b(Russia\w*|Kremlin|Putin|Moscow|Lavrov|China|Beijing|Xi Jinping|Taiwan)\b", re.I),
                 [gnews("Russia+Putin+OR+China+Xi")]),
 }
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
