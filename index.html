@@ -306,7 +306,7 @@ body::before{background:#020f25}
 
 /* ---- 7 tabs, world map ---- */
 .cm-tabs{grid-template-columns:repeat(8,minmax(0,1fr))}
-@media(max-width:560px){.cm-tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}.cm-tabs::-webkit-scrollbar{display:none}.cm-tab{flex:1 0 auto;padding:0 4px;font-size:min(3.3vw,14px)}}
+@media(max-width:560px){.cm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:4px}.cm-tab{padding:0 2px;font-size:min(3.6vw,15px);min-height:40px}}
 .cm-mapcard{padding:10px}
 .cm-mapwrap{position:relative;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#0d2247,#061022);border:1px solid #2b3d5e}
 .cm-map svg{display:block;width:100%;height:auto;touch-action:pan-y}
@@ -1057,7 +1057,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China'], ['ai', 'AI']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
