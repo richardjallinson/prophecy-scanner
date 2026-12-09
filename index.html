@@ -367,6 +367,13 @@ body::before{background:#020f25}
 .ac-read b{display:block;font-size:44px;font-weight:800;color:#f3ede0;line-height:1.1}
 .ac-read b.pos{color:#5fd08a}.ac-read b.neg{color:#ff7b6e}
 .ac-read span{font-size:14px;color:#c9ccd1}
+.cm-filt{border:1.5px solid #6b5a30;border-radius:14px;background:#0c1830;padding:0 14px}
+.cm-filt summary{cursor:pointer;list-style:none;min-height:46px;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:#f5c542}
+.cm-filt summary::-webkit-details-marker{display:none}
+.cm-filt summary::after{content:"\203A";font-size:24px;transform:rotate(90deg);color:#c9a24a}
+.cm-filt[open] summary::after{transform:rotate(-90deg)}
+.cm-filt[open]{padding-bottom:14px}
+.cm-filt>*+*{margin-top:10px}
 </style>
 
 <div class="cm">
@@ -467,11 +474,14 @@ body::before{background:#020f25}
   </section>
 
   <section class="cm-sec" id="news" data-panel="news" hidden>
-    <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
-    <input class="cm-search" id="q" type="search" placeholder="Search headlines, e.g. Ra'am" aria-label="Search headlines" autocomplete="off">
-    <div class="cm-chips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
-    <div class="cm-chips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
+    <details class="cm-filt">
+      <summary>Search &amp; filter headlines</summary>
+      <input class="cm-search" id="q" type="search" placeholder="Search headlines, e.g. Ra'am" aria-label="Search headlines" autocomplete="off">
+      <div class="cm-chips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
+      <div class="cm-chips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
+    </details>
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
+    <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
