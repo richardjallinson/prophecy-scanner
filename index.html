@@ -367,7 +367,7 @@ body::before{background:#020f25}
 .ac-read b{display:block;font-size:44px;font-weight:800;color:#f3ede0;line-height:1.1}
 .ac-read b.pos{color:#5fd08a}.ac-read b.neg{color:#ff7b6e}
 .ac-read span{font-size:14px;color:#c9ccd1}
-.cm-filt{border:1.5px solid #6b5a30;border-radius:14px;background:#0c1830;padding:0 14px}
+.cm-nchips{gap:5px!important}.cm-nchips .cm-chip{min-height:28px!important;font-size:12px!important;padding:1px 9px!important;line-height:1.2}.cm-nchips .tp-dot{width:7px;height:7px;margin-right:5px}.cm-nmore summary{min-height:38px;font-size:14px}.cm-wfold{margin-top:10px}.cm-wfold[open] .cm-wbody{margin-top:4px}.cm-filt{border:1.5px solid #6b5a30;border-radius:14px;background:#0c1830;padding:0 14px}
 .cm-filt summary{cursor:pointer;list-style:none;min-height:46px;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:#f5c542}
 .cm-filt summary::-webkit-details-marker{display:none}
 .cm-filt summary::after{content:"\203A";font-size:24px;transform:rotate(90deg);color:#c9a24a}
@@ -520,11 +520,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="news" data-panel="news" hidden>
-    <details class="cm-filt">
-      <summary>Search &amp; filter headlines</summary>
+    <div class="cm-chips cm-nchips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
+    <details class="cm-filt cm-nmore">
+      <summary>Prophetic markers &amp; search</summary>
+      <div class="cm-chips cm-nchips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
       <input class="cm-search" id="q" type="search" placeholder="Search headlines, e.g. Ra'am" aria-label="Search headlines" autocomplete="off">
-      <div class="cm-chips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
-      <div class="cm-chips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
     </details>
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
     <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
@@ -1023,8 +1023,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const pickTopic = t => { pickT = pickT === t ? '' : t; dash.draw('chips'); dash.draw('news'); const n = document.getElementById('news'); if (n && pickT) n.scrollIntoView({behavior: 'smooth', block: 'start'}); };
   dash.draw('chips', box => {
     box.replaceChildren(); const t = rowsOf('topics'); if (!t) return;
-    const mk = (label, val) => { const b = el('button', 'cm-chip'); b.type = 'button'; if (val) { b.style.setProperty('--tc', tColor(val)); b.append(el('span', 'tp-dot')); } b.append(document.createTextNode(label)); b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
-    mk('All topics', '');
+    const mk = (label, val) => { const b = el('button', 'cm-chip'); b.type = 'button'; if (val) { b.style.setProperty('--tc', tColor(val)); b.append(el('span', 'tp-dot')); } b.append(document.createTextNode(label)); b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = pickT === val ? '' : val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
+    mk('All', '');
     [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).filter(isOn).forEach(x => mk(x.name || '', x.name || ''));
   });
   dash.draw('mchips', box => {
@@ -1379,18 +1379,17 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     });
     return best;
   }
-  dash.draw('weekly', box => {
-    box.replaceChildren();
-    const w = rowsOf('weekly');
-    if (!w) { box.textContent = '—'; return; }
-    if (!w.length) { box.append(el('h2', '', 'Weekly summary'), el('p', 'cm-muted', 'The first weekly summary arrives Sunday morning.')); return; }
-    const x = [...w].sort((a, b) => String(b.at).localeCompare(String(a.at)))[0];
-    box.setAttribute('data-where', 'id=' + encodeURIComponent(x.id));
-    box.append(el('h2', '', x.title || 'Weekly summary'), el('p', 'cm-muted', x.weekOf || ''));
-    const body = el('div', 'cm-wbody');
+  let WEEK = null;
+  const loadWeek = () => fetch('week.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && j.text) { WEEK = j; dash.draw('weekly'); } }).catch(() => {});
+  loadWeek();
+  // A summary's text as cards. Its own "Coming up" list is left out: that list is drawn live from the key dates.
+  function wkBody(x) {
+    const body = el('div', 'cm-wbody'); let skip = false;
     String(x.text || '').split('\n').forEach(ln => {
       const t = ln.trim(); if (!t) return;
       const bm = t.match(/^(?:[•\-*▸]|\d+[.)])\s*(.*)$/), m = t.match(/^([^:•]{2,28}):\s(.*)$/);
+      if (/^coming up:?$/i.test(t)) { skip = true; return; }
+      if (skip) { if (bm) return; skip = false; }
       if (bm) {
         const md = bm[1].match(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/);
         const txt = bm[1].replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '$1');
@@ -1406,7 +1405,27 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       else if (m) { const d = el('p', 'cm-wp'); d.append(el('span', 'cm-wk', m[1] + ':'), document.createTextNode(' ' + m[2])); body.append(d); }
       else body.append(el('p', 'cm-wp', t));
     });
-    box.append(body);
+    return body;
+  }
+  const wkFold = (title, x) => { const d = el('details', 'cm-filt cm-wfold'); d.append(el('summary', '', title), wkBody(x)); return d; };
+  dash.draw('weekly', box => {
+    box.replaceChildren();
+    const w = rowsOf('weekly');
+    box.append(el('h2', '', 'The week'));
+    if (WEEK) box.append(wkFold('This week so far' + (WEEK.at ? ' · ' + fmtET(WEEK.at).replace(/,? \d+:\d+.*$/, '') : ''), WEEK));
+    if (w && w.length) {
+      const x = [...w].sort((a, b) => String(b.at).localeCompare(String(a.at)))[0];
+      box.append(wkFold('Last week' + (x.weekOf ? ' (' + String(x.weekOf).replace(/^Week /, '').replace(/,? \d{4}$/, '') + ')' : ''), x));
+    } else if (!WEEK) box.append(el('p', 'cm-muted', 'The first weekly summary arrives Sunday morning.'));
+    const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/Toronto'});
+    const up = (rowsOf('dates') || []).filter(d => d && d.date && String(d.end || d.date) >= today).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 4);
+    if (up.length) {
+      box.append(el('h3', 'cm-wh', 'Coming up'));
+      const body = el('div', 'cm-wbody');
+      const fd = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: iso.slice(0, 4) === today.slice(0, 4) ? undefined : 'numeric'}).replace(',', '');
+      up.forEach(d => { const r = el('div', 'cm-wi'); r.append(el('span', 'cm-wk', fd(d.date) + (d.end && d.end !== d.date ? ' – ' + fd(d.end) : '') + ':'), document.createTextNode(' ' + (d.label || ''))); body.append(r); });
+      box.append(body);
+    }
   });
 
   /* ---------- history ---------- */
