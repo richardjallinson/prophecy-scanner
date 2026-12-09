@@ -139,7 +139,7 @@ BLOCKED = re.compile(r"aljazeera\.com|theguardian\.com|reuters\.com|washingtonpo
 BLOCKED_NAMES = {"al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
                  "the new york times", "new york times", "the wall street journal", "wall street journal", "bloomberg", "haaretz"}
 
-def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None):
+def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None, max_days=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
@@ -193,6 +193,9 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
                           "published": t.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
                           "summary": summary})
 
+    if max_days:  # search feeds can return stories that are months old; leave those out
+        cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=max_days)).isoformat(timespec="seconds").replace("+00:00", "Z")
+        items = [it for it in items if it["published"] >= cut]
     items.sort(key=lambda x: x["published"], reverse=True)
     if per_source:
         out, n = [], {}
@@ -208,7 +211,8 @@ now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2)}
 for k, (rx, extra) in TOPICS.items():
     out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT, title_only=True,
-                     drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2)
+                     drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2,
+                     max_days=30 if k == "temple" else 7)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
@@ -240,6 +244,21 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
                     links[k] = {"title": str(l.get("title") or "").strip()[:200], "source": str(l.get("source") or "").strip()[:80], "url": u[:500]}
             if links:
                 out["noteLinks"] = links
+                try:  # the scan's own record of each article (time and summary), if it has one
+                    known = {str(h.get("url") or "").rstrip("/").lower(): h for h in json.load(open("data.json")).get("headlines", [])}
+                except Exception:
+                    known = {}
+                for k, l in links.items():  # the article a comment is about always leads its list
+                    lk = "items" if k == "israel" else k
+                    key = l["url"].rstrip("/").lower()
+                    rest = [it for it in out.get(lk, []) if str(it.get("url") or "").rstrip("/").lower() != key]
+                    same = [it for it in out.get(lk, []) if str(it.get("url") or "").rstrip("/").lower() == key]
+                    h = known.get(key, {})
+                    top = same[0] if same else {"title": l["title"] or str(h.get("headline") or ""), "url": l["url"],
+                                                "source": l["source"] or str(h.get("source") or ""),
+                                                "published": h.get("published") or h.get("at") or c.get("at"),
+                                                "summary": str(h.get("summary") or "")[:240]}
+                    out[lk] = ([top] + rest)[:KEEP]
 except Exception:
     pass
 try:  # "this week so far" (week.json, rewritten by each morning scan); dropped when older than 8 days
