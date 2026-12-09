@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:25:51Z",
+ "updated": "2026-12-09T03:40:59Z",
  "items": [
   {
    "title": "US charges Chinese executive in $2.5B Nvidia chip diversion scheme via Megaspeed",
@@ -81,6 +81,13 @@
    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
   },
   {
+   "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVgtd29XRlpUY2QtRWwzY0ExaDdJYVlEZFRHSGtRMFFhWW1jSTZIOTNGemllYU5oSm9qOWJCQXV1WHV5TzdrZUhPb1d1eFptUG9udUJ0OU1vcXBlSVAxQmE1cF9Sd3RnUmR1VGZhVm9iS0RuWEl3Y0ZTczJucE0zUC1Uc1BFMXRMZ19QOThWR2c4WUlGNVh4SQ",
+   "source": "AP News",
+   "published": "2026-12-09T02:54:00Z",
+   "summary": ""
+  },
+  {
    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
    "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
    "source": "Fox News",
@@ -107,16 +114,16 @@
    "source": "CBS News",
    "published": "2026-12-09T02:07:56Z",
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
-  },
-  {
-   "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
-   "url": "https://www.foxnews.com/world/us-australia-conduct-secretive-hypersonic-missile-tests-china-expands-military-might",
-   "source": "Fox News",
-   "published": "2026-12-09T02:04:52Z",
-   "summary": "Australia confirms hypersonic cruise missile tests with the U.S. Air Force, nine months after reports of secretive trials at the Woomera Test Range."
   }
  ],
  "trump": [
+  {
+   "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVgtd29XRlpUY2QtRWwzY0ExaDdJYVlEZFRHSGtRMFFhWW1jSTZIOTNGemllYU5oSm9qOWJCQXV1WHV5TzdrZUhPb1d1eFptUG9udUJ0OU1vcXBlSVAxQmE1cF9Sd3RnUmR1VGZhVm9iS0RuWEl3Y0ZTczJucE0zUC1Uc1BFMXRMZ19QOThWR2c4WUlGNVh4SQ",
+   "source": "AP News",
+   "published": "2026-12-09T02:54:00Z",
+   "summary": ""
+  },
   {
    "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
@@ -165,13 +172,6 @@
    "source": "Politico",
    "published": "2026-12-08T22:27:00Z",
    "summary": ""
-  },
-  {
-   "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
-   "source": "NPR",
-   "published": "2026-12-08T22:25:29Z",
-   "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents."
   }
  ],
  "iran": [
@@ -241,6 +241,13 @@
    "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
   },
   {
+   "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqQUlKRTdQdXFzdEM4YmpXTEhEN0J3c1k4ZDlyYnVTVng4VHZjd2RoMmVBRlFOUnpPU1l0anhHeHlHY0MwclJkdURGOGNLYkxicGJZNU9QOUcwWDhzUjd0LWEzdWdROUVnWkZKMWZCeGZpQQ",
+   "source": "CBS News",
+   "published": "2026-12-09T02:59:00Z",
+   "summary": ""
+  },
+  {
    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
    "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
    "source": "Fox News",
@@ -281,13 +288,6 @@
    "source": "Times of Israel",
    "published": "2026-12-09T00:31:24Z",
    "summary": ""
-  },
-  {
-   "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-   "url": "https://www.jpost.com/middle-east/article-917561",
-   "source": "Jerusalem Post",
-   "published": "2026-12-08T23:51:30Z",
-   "summary": "This marks the third time a building in Riyadh's busy central Olaya district has been hit in less than a week, and the sixth strike on a tall building since November."
   }
  ],
  "temple": [
@@ -341,10 +341,10 @@
    "summary": ""
   },
   {
-   "title": "Palestinian youths and Israeli police clash at al-Aqsa site",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Hamx4V09iWnpPM1hnYU9BRGF2WW4zejA5QlFaQWsyakhadXNhT0NvOGRHMGIzbUVEZG1QazZxTnMxV0J2ZGxSWWduT01VVHFkc1ZOLWwyQkVEeUx2YmljY2puNzNubXlrR2U4QjR5QQ",
+   "title": "Israeli judge’s ruling on Jews who prayed in Al-Aqsa compound ignites controversy",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGx6RjJONGk2cEdHQ2dLTHpfVXdBTnlUZFJaRzVPdW5pQ0hFWkJYdG1rSkxxV0lWSHYyLXFJYnlwRzFKUVlpV2Z1STg4aC1kMHVMZ3J6RXdGcHRJU0FSYmpCZzVFZUlMalhEbmkzeTNyU2E4WEVPNmlyTU1VN2RULVV3aVQ1TlpNcjEzUGRUZDdka0E",
    "source": "CNN",
-   "published": "2015-07-26T07:00:00Z",
+   "published": "2022-05-23T07:00:00Z",
    "summary": ""
   }
  ],
