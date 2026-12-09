@@ -374,7 +374,7 @@ body::before{background:#020f25}
 .cm-filt[open] summary::after{transform:rotate(-90deg)}
 .cm-filt[open]{padding-bottom:14px}
 .cm-filt>*+*{margin-top:10px}
-.cm-brknote{border-left:4px solid #f5c542}.cm-brknote p{margin:0 0 6px}.cm-brknote p:last-child{margin:0}.cm-brknote-h{font:800 13px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f5c542}
+.cm-brknote{border-left:4px solid #f5c542}.cm-brknote p{margin:0 0 6px}.cm-brknote p:last-child{margin:0}.cm-brknote p.cm-brknote-about{margin-top:6px;font-size:.92em}.cm-brknote-about a{color:#7fb2ff;font-weight:600}.cm-brknote-h{font:800 13px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f5c542}
 .cm-tag.tp{--tc:#c9a24a;font:inherit;font-size:12px;font-weight:700;line-height:1.6;color:var(--tc);border:1px solid color-mix(in srgb,var(--tc) 60%,transparent);background:color-mix(in srgb,var(--tc) 14%,transparent);padding:1px 10px;cursor:pointer}
 button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(in srgb,var(--tc) 30%,transparent)}
 .tp-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc);margin-right:7px;vertical-align:1px}
@@ -1066,6 +1066,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
     box.replaceChildren(); box.style.display = n ? '' : 'none'; if (!n) return;
     box.append(el('p', 'cm-brknote-h', 'Comment'), el('p', '', n));
+    const L = BRK.noteLinks && BRK.noteLinks[brkView];
+    if (L && L.url) { const p = el('p', 'cm-brknote-about', 'About: '); const a = el('a', '', L.title || L.url); a.href = L.url; a.target = '_blank'; a.rel = 'noopener'; p.append(a); if (L.source) p.append(document.createTextNode(' · ' + L.source)); box.append(p); }
     if (BRK.notesAt) box.append(el('p', 'cm-muted', 'From the scan of ' + fmtET(BRK.notesAt)));
   });
   dash.draw('brk-upd', e => { e.textContent = BRK && BRK.updated ? 'Last checked ' + fmtET(BRK.updated) : '—'; });

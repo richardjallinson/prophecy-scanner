@@ -203,6 +203,14 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
         if notes:
             out["notes"] = notes
             out["notesAt"] = c.get("at")
+            links = {}
+            for k in notes:  # the article each comment is about, shown under it
+                l = (c.get("links") or {}).get(k) or {}
+                u = str(l.get("url") or "").strip()
+                if u.startswith("https://"):
+                    links[k] = {"title": str(l.get("title") or "").strip()[:200], "source": str(l.get("source") or "").strip()[:80], "url": u[:500]}
+            if links:
+                out["noteLinks"] = links
 except Exception:
     pass
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
