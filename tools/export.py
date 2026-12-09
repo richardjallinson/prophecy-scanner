@@ -22,9 +22,17 @@ signs = [h for h in allh if h.get('kind') == 'sign'][-300:]
 headlines = [h for h in allh if h.get('kind') != 'sign'][-400:]
 topics = [t for t in load('data/scanner/topics') if t.get('on') is not False]
 for t in topics: t.pop('keywords', None)
+dates = load('data/scanner/dates')
+# Fixed key dates kept in the repository (tools/extra-dates.json), added unless the page already has that id.
+try:
+    have = {d.get('id') for d in dates}
+    for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra-dates.json'))):
+        if x.get('id') not in have: dates.append(x)
+except Exception:
+    pass
 data = {
     'updated': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
     'readings': readings, 'headlines': headlines, 'signs': signs, 'topics': topics,
-    'dates': load('data/scanner/dates'), 'weekly': load('data/scanner/weekly'),
+    'dates': dates, 'weekly': load('data/scanner/weekly'),
 }
 json.dump(data, sys.stdout, ensure_ascii=False, indent=1)
