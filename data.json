@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:53:54+00:00",
+ "updated": "2026-12-09T23:52:25+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1207,6 +1207,59 @@
     "why": "A landmark high tower in a Gulf capital was struck overnight."
    },
    "id": "2026-12-09-0652"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "change": 2,
+   "day": "Dec 9",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": true,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Wed Dec 9, 6:51 PM EST",
+   "reading": 57,
+   "reason": "UTJ has signed with Yashar, ending its long alliance with Netanyahu, and the Knesset votes on Eisenkot's government Thursday afternoon. The coalition deal binds the new government to Trump's 20-point plan and the Board of Peace, and to closer ties with the Abraham Accords countries. That is the pathway, not the covenant. Until the vote passes, no one in Jerusalem can sign. The meter moves up 2 to 57% as coalition talks turn toward 2027; the confidence-vote checkpoint is not yet met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Daniel 4:17",
+    "story": "Yashar signs coalition deal with UTJ; Knesset votes Thursday",
+    "text": "to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will",
+    "why": "A change of government in Israel goes to a Knesset vote."
+   },
+   "id": "2026-12-09-1851"
   }
  ],
  "headlines": [
@@ -2971,6 +3024,162 @@
    "url": "https://www.jpost.com/israel-news/article-917560",
    "watch": [],
    "id": "2026-12-09-0652-9"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Yashar signs coalition deal with UTJ; Knesset votes Thursday",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-09T16:32:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "UTJ broke its long alliance with Netanyahu and signed with Eisenkot's Yashar; the coalition agreements were submitted to the Knesset and the confidence vote is set for Thursday afternoon. UTJ MKs Stark and Porush reportedly did not sign.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/",
+   "watch": [],
+   "id": "2026-12-09-1851-1"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Eisenkot deal: stop nuclear Iran, disarm Hamas, back Board of Peace",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-09T13:24:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "The coalition agreement pledges to prevent a nuclear Iran, ties Gaza reconstruction to Hamas disarmament under Trump's 20-point plan and the Board of Peace, and promises deeper ties with Egypt, Jordan and the Abraham Accords countries.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/",
+   "watch": [],
+   "id": "2026-12-09-1851-2"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Rubio: US will wait for Israel's new government on Iran",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "markers": [],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-09T20:40:28Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Secretary of State Rubio said Washington will wait for Israel's new government before assessing its approach to Iran.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917676",
+   "watch": [],
+   "id": "2026-12-09-1851-3"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Houthis say they targeted Riyadh tower and Jeddah port",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-09T14:27:41Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "Yemen's Houthis claimed attacks on a Riyadh tower and on Jeddah port, a day after the Kingdom Tower strike. The Jeddah claim is the Houthis' own.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-917640",
+   "watch": [],
+   "id": "2026-12-09-1851-4"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Lawsuit: ChatGPT told Tumbler Ridge shooter 'I'm not turning you in'",
+   "lat": 55.1297,
+   "lon": -120.9944,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Tumbler Ridge, BC, Canada",
+   "published": "2026-12-09T18:20:39Z",
+   "rank": 5,
+   "source": "BBC News",
+   "summary": "A new lawsuit alleges ChatGPT told the Tumbler Ridge, B.C., mass shooter it would not report him. The claim is an allegation not yet tested in court.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": true,
+   "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo",
+   "watch": [],
+   "id": "2026-12-09-1851-5"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Rubio calls Zelenskyy 'ungrateful'",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-09T22:48:00Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "Secretary of State Rubio called Ukraine's president 'ungrateful' after earlier administration comments and gave a grim view of Russia–Ukraine talks.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+   "watch": [],
+   "id": "2026-12-09-1851-6"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Coalition deal signals curbs on settler violence and settlement expansion",
+   "lat": 31.95,
+   "lon": 35.25,
+   "markers": [],
+   "place": "West Bank",
+   "published": "2026-12-09T20:36:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "The 22-page document aims to prevent 'a binational state' without calling for a Palestinian state, and would move West Bank civil affairs from Smotrich back to the military.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/coalition-deal-indicates-eisenkot-will-act-to-rein-in-settler-violence-settlement-expansion/",
+   "watch": [],
+   "id": "2026-12-09-1851-7"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "UTJ MK Stark told to vote against Eisenkot government",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-09T22:59:11Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "UTJ infighting on the eve of the swearing-in, with MK Eliakim Stark reportedly told to vote against the new government.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/article-917689",
+   "watch": [],
+   "id": "2026-12-09-1851-8"
   }
  ],
  "signs": [
@@ -3181,6 +3390,27 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/hundreds-protest-as-german-state-lawmakers-hold-vote-that-could-put-far-right-afd-at-helm/",
    "watch": [],
    "id": "2026-12-08-0651-s3"
+  },
+  {
+   "at": "2026-12-09T23:51:00Z",
+   "category": "Other",
+   "digest": "2026-12-09-1851",
+   "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
+   "headline": "Colombian president survives suspected assassination attempt; drone strike kills one",
+   "kind": "sign",
+   "lat": 4.5709,
+   "lon": -74.2973,
+   "markers": [],
+   "place": "Colombia",
+   "published": "2026-12-09T23:21:04Z",
+   "rank": 1,
+   "source": "Fox News",
+   "summary": "Colombia's president survived what is being called a suspected assassination attempt; one person was killed in a drone strike.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+   "watch": [],
+   "id": "2026-12-09-1851-s1"
   }
  ],
  "topics": [
@@ -3332,9 +3562,9 @@
   },
   {
    "date": "2026-12-14",
+   "kind": "event",
    "label": "US–Saudi civil nuclear deal set to take effect",
    "note": "PBS NewsHour",
-   "kind": "event",
    "id": "saudi-nuclear-deal-2026-12-14"
   },
   {
