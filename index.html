@@ -514,7 +514,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
     <div class="cm-card"><h2 style="margin:0 0 4px" data-draw="brk-title">Breaking Israel</h2><p class="cm-muted" style="margin:0" data-draw="brk-desc">—</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
-    <div class="cm-chips" data-draw="brk-chips" role="group" aria-label="Choose a news list"></div>
+    <div class="cm-chips cm-nchips" data-draw="brk-chips" role="group" aria-label="Choose a news list"></div>
     <div class="cm-card cm-brknote" data-draw="brk-note" style="display:none"></div>
     <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
@@ -1057,15 +1057,16 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', temple: '#f5c542', ruchina: '#a9b8ff'};
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
   }
   dash.draw('brk-note', box => {
     const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
-    box.replaceChildren(); box.style.display = n ? '' : 'none'; if (!n) return;
-    box.append(el('p', 'cm-brknote-h', 'Comment'), el('p', '', n));
+    box.replaceChildren(); box.style.display = n ? '' : 'none'; if (!n) return; box.style.setProperty('border-color', BRK_C[brkView] || '', 'important');
+    const ch = el('p', 'cm-brknote-h', 'Comment'); ch.style.setProperty('color', BRK_C[brkView] || '', 'important'); box.append(ch, el('p', '', n));
     const L = BRK.noteLinks && BRK.noteLinks[brkView];
     if (L && L.url) { const p = el('p', 'cm-brknote-about', 'About: '); const a = el('a', '', L.title || L.url); a.href = L.url; a.target = '_blank'; a.rel = 'noopener'; p.append(a); if (L.source) p.append(document.createTextNode(' · ' + L.source)); box.append(p); }
     if (BRK.notesAt) box.append(el('p', 'cm-muted', 'From the scan of ' + fmtET(BRK.notesAt)));
