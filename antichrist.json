@@ -1,0 +1,39 @@
+{
+ "public": false,
+ "updated": "2026-12-08",
+ "title": "Antichrist Meter",
+ "intro": "Tracks the markers of the little horn in Richard J. Allinson's reading of Daniel, 2 Thessalonians and Revelation. Watching markers are recorded but not scored (Paper B, IX.8). Test markers are scored exactly as Paper B sets out. A marker is marked met only when its stated test is met, never by hand. This is not a prediction.",
+ "groups": [
+  {"name": "Rise and standing", "kind": "watch", "markers": [
+   {"id": "wound", "title": "Wound healed", "refs": "Rev 13:3", "test": "Survives an attempt on his life and returns to power.", "status": "met", "met_on": "2025-01-20", "evidence": [{"text": "Assassination attempt survived, Butler, Pennsylvania, July 13, 2024; inaugurated January 20, 2025"}]},
+   {"id": "rise", "title": "Rises against expectation", "refs": "Dan 11:21", "test": "First elected with no prior political office or military service.", "status": "met", "met_on": "2016-11-08", "evidence": [{"text": "Elected November 8, 2016"}]},
+   {"id": "forces", "title": "Honours the god of forces", "refs": "Dan 11:38a", "test": "A signed defence build-up program under his name or authority.", "status": "watching"},
+   {"id": "gold", "title": "Honours with gold", "refs": "Dan 11:38b", "test": "Gold bearing his name or image, and gold displays.", "status": "met", "met_on": "2026-12-08", "evidence": [
+     {"text": "The Trump Gold Card, on an official US government website", "url": "https://trumpcard.gov/"},
+     {"text": "Gold-filled Oval Office makeover; Trump put the cost at $10–12 million (Reality Tea via Yahoo News, Dec 3, 2026)", "url": "https://www.yahoo.com/news/politics/articles/donald-trump-gold-filled-oval-083048097.html"},
+     {"text": "24K gold coin: pending until issued (USA Today, Nov 1, 2026)"}]}
+  ]},
+  {"name": "The ten kings", "kind": "watch", "markers": [
+   {"id": "chair", "title": "Takes the chair of the table", "refs": "Dan 7:24", "test": "Takes the G7 presidency (January 1, 2027).", "status": "watching"},
+   {"id": "ten", "title": "Ten-member body formed", "refs": "Dan 7:24; Rev 17:12", "test": "The G7 formally becomes ten members, or the Board of Peace takes that form.", "status": "watching"},
+   {"id": "three", "title": "Three horns plucked up", "refs": "Dan 7:8, 24", "test": "Three of the ten leaders lose real authority to the dominant figure.", "status": "watching"},
+   {"id": "handover", "title": "Authority handed over", "refs": "Rev 17:13, 17", "test": "The body formally defers to one leader.", "status": "watching"}
+  ]},
+  {"name": "The covenant's setting", "kind": "watch", "markers": [
+   {"id": "land", "title": "Divides the land for gain", "refs": "Dan 11:39", "test": "Brokers a land or territory deal for money or investment, signed or formally announced.", "status": "watching"},
+   {"id": "beyond", "title": "A role beyond his term", "refs": "Dan 9:27", "test": "Holds a chair or post (e.g. the Board of Peace) formally not ending with the US presidency.", "status": "watching"},
+   {"id": "templetalks", "title": "Temple Mount talks open", "refs": "Rev 11:1–2", "test": "Official negotiations on the Temple Mount's status or division.", "status": "watching"},
+   {"id": "peace", "title": "\"Peace and safety\"", "refs": "1 Thess 5:3", "test": "A deal formally announced as bringing peace and security to Israel and the region.", "status": "watching"}
+  ]},
+  {"name": "The north and the east", "kind": "watch", "markers": [
+   {"id": "north", "title": "King of the north moves", "refs": "Dan 11:40; Ezek 38", "test": "Russian forces commit to the Middle East.", "status": "watching"},
+   {"id": "tidings", "title": "Tidings from east and north", "refs": "Dan 11:44", "test": "News from China and Russia that provokes his fury.", "status": "watching"}
+  ]},
+  {"name": "The test (scored, Paper B)", "kind": "test", "markers": [
+   {"id": "covenant", "title": "Covenant confirmed", "refs": "Dan 9:27", "test": "Paper B criteria C1–C5, in the 2027 (Aug 14–30) or 2028 (Sept 2–18) window.", "status": "watching"},
+   {"id": "m1", "title": "Worship stopped on the Temple Mount", "refs": "Dan 9:27; 12:11", "test": "Paper B M1, on the midpoint day.", "status": "watching"},
+   {"id": "m2", "title": "By Trump personally", "refs": "Dan 9:27", "test": "Paper B M2.", "status": "watching"},
+   {"id": "m3", "title": "Desecration at the site", "refs": "2 Thess 2:4; Rev 13:14–15", "test": "Paper B M3, identified by a recognized Jewish religious authority.", "status": "watching"}
+  ]}
+ ]
+}

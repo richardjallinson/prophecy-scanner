@@ -340,6 +340,29 @@ body::before{background:#020f25}
 .cm-dig ol li::marker{color:#f3ede0;font-weight:800}
 .cm-wi{border:1px solid #2b3d5e!important;border-left:4px solid #c9a24a!important}
 .cm-wgo{color:#e8857a!important}
+
+/* ---- meter switch + Antichrist Meter ---- */
+#meter.ac>:not(#meter-switch):not(#ac-view){display:none!important}
+.ac-score{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.ac-score div{background:#0c1830;border:1px solid #2b3d5e;border-radius:14px;padding:12px;text-align:center}
+.ac-score b{display:block;font-size:34px;color:#f5c542;line-height:1.1}
+.ac-score span{font-size:13px;color:#c9ccd1}
+.ac-bar{display:flex;gap:4px;margin-top:12px}
+.ac-bar i{flex:1;height:10px;border-radius:3px;background:#22324f}
+.ac-bar i.met{background:linear-gradient(180deg,#f5d77a,#c9a24a)}
+.ac-bar i.test{background:#1a2540;outline:1px solid #6b5a30}
+.ac-bar i.test.met{background:#5fd08a}
+.ac-grp h3{margin:0 0 10px;font-size:17px;font-weight:800;color:#f5c542}
+.ac-m{padding:10px 0;border-top:1px solid #22324f}
+.ac-m:first-of-type{border-top:0}
+.ac-mh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.ac-mh b{color:#f3ede0;font-size:16px}
+.ac-pill{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;border:1px solid #4a5a78;color:#9aa1ab}
+.ac-pill.met{background:#c9a24a;border-color:#f5c542;color:#1a1205}
+.ac-ref{color:#e8857a;font-size:13px;font-weight:600}
+.ac-test{margin:3px 0 0;font-size:14px;color:#c9ccd1}
+.ac-ev{margin:6px 0 0;padding-left:18px;font-size:13px;color:#c9ccd1}
+.ac-ev a{color:#6ea8ff}
 </style>
 
 <div class="cm">
@@ -398,6 +421,8 @@ body::before{background:#020f25}
   </nav>
 
   <section class="cm-sec" id="meter" data-panel="meter">
+    <div class="cm-chips" id="meter-switch" role="group" aria-label="Choose a meter" style="display:none"></div>
+    <div id="ac-view" style="display:none"></div>
     <div class="cm-unit" aria-label="Daniel 9:27 Covenant Meter">
       <div class="cm-bezel">
         <span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span>
@@ -1270,5 +1295,64 @@ body::before{background:#020f25}
 </script>
 
 
+
+<script>
+/* Meter switch: Covenant / Antichrist. The Antichrist Meter shows only when antichrist.json says "public": true, or with ?preview=1 in the address. */
+(function () {
+  var sec = document.getElementById('meter'), sw = document.getElementById('meter-switch'), view = document.getElementById('ac-view');
+  if (!sec || !sw || !view) return;
+  var preview = /[?&]preview=1/.test(location.search), AC = null, cur = 'covenant';
+  function E(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  function fmt(d) { try { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}); } catch (e) { return d; } }
+  function chips() {
+    sw.replaceChildren();
+    [['covenant', 'Covenant'], ['antichrist', 'Antichrist']].forEach(function (o) {
+      var b = E('button', 'cm-chip', o[1]); b.type = 'button'; b.setAttribute('aria-pressed', String(cur === o[0]));
+      b.onclick = function () { cur = o[0]; sec.classList.toggle('ac', cur === 'antichrist'); view.style.display = cur === 'antichrist' ? '' : 'none'; chips(); if (cur === 'covenant') window.dispatchEvent(new Event('resize')); };
+      sw.append(b);
+    });
+  }
+  function draw() {
+    view.replaceChildren();
+    var all = [], watch = [], test = [];
+    AC.groups.forEach(function (g) { g.markers.forEach(function (m) { m._kind = g.kind; all.push(m); (g.kind === 'test' ? test : watch).push(m); }); });
+    var met = function (a) { return a.filter(function (m) { return m.status === 'met'; }).length; };
+    var head = E('div', 'cm-card');
+    head.append(E('h2', '', AC.title || 'Antichrist Meter'), E('p', 'cm-muted', AC.intro || ''));
+    var sc = E('div', 'ac-score'), a = E('div'), b = E('div');
+    a.append(E('b', '', met(watch) + ' of ' + watch.length), E('span', '', 'Watching markers met'));
+    b.append(E('b', '', met(test) + ' of ' + test.length), E('span', '', 'Test markers met (Paper B)'));
+    sc.append(a, b); head.append(sc);
+    var bar = E('div', 'ac-bar');
+    all.forEach(function (m) { bar.append(E('i', (m._kind === 'test' ? 'test ' : '') + (m.status === 'met' ? 'met' : ''))); });
+    head.append(bar);
+    if (AC.updated) head.append(E('p', 'cm-muted', 'Updated ' + fmt(AC.updated)));
+    view.append(head);
+    AC.groups.forEach(function (g) {
+      var c = E('div', 'cm-card ac-grp'); c.append(E('h3', '', g.name));
+      g.markers.forEach(function (m) {
+        var d = E('div', 'ac-m'), h = E('div', 'ac-mh');
+        h.append(E('b', '', m.title), E('span', 'ac-pill' + (m.status === 'met' ? ' met' : ''), m.status === 'met' ? 'Met' + (m.met_on ? ' · ' + fmt(m.met_on) : '') : 'Not yet'));
+        d.append(h, E('div', 'ac-ref', m.refs || ''), E('p', 'ac-test', 'Test: ' + (m.test || '')));
+        if (m.evidence && m.evidence.length) {
+          var ul = E('ul', 'ac-ev');
+          m.evidence.forEach(function (ev) {
+            var li = E('li');
+            if (ev.url && /^https?:\/\//.test(ev.url)) { var l = E('a', '', ev.text); l.href = ev.url; l.target = '_blank'; l.rel = 'noopener'; li.append(l); } else li.textContent = ev.text;
+            ul.append(li);
+          });
+          d.append(ul);
+        }
+        c.append(d);
+      });
+      view.append(c);
+    });
+  }
+  fetch('antichrist.json?t=' + Date.now(), {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (j) {
+    AC = j; if (!(j.public || preview)) return;
+    sw.style.display = ''; chips(); draw();
+  }).catch(function () {});
+})();
+</script>
 </body>
 </html>
