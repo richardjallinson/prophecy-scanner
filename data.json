@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:51:43+00:00",
+ "updated": "2026-12-09T11:53:54+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1154,6 +1154,59 @@
     "why": "A change of leadership in Israel appears close."
    },
    "id": "2026-12-08-1850"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "change": 0,
+   "day": "Dec 9",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Wed Dec 9, 6:52 AM EST",
+   "reading": 55,
+   "reason": "Overnight a Houthi projectile struck Riyadh's Kingdom Tower and wounded 13, as the war around Iran keeps pressing on the Gulf. In Washington the Senate let the Saudi nuclear deal stand, and the administration still ties Saudi Arabia to normalization with Israel. In Israel the UTJ deal is still unsigned, so there is no government able to sign yet. The meter holds at 55%: no factor clearly moved, no checkpoint was met or missed, and there is no time drift.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Isaiah 2:15",
+    "story": "Houthi projectile hits Riyadh's Kingdom Tower, 13 hurt",
+    "text": "And upon every high tower, and upon every fenced wall,",
+    "why": "A landmark high tower in a Gulf capital was struck overnight."
+   },
+   "id": "2026-12-09-0652"
   }
  ],
  "headlines": [
@@ -2749,6 +2802,175 @@
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917506",
    "watch": [],
    "id": "2026-12-08-1850-7"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Houthi projectile hits Riyadh's Kingdom Tower, 13 hurt",
+   "lat": 24.7114,
+   "lon": 46.6744,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-09T00:16:35Z",
+   "rank": 1,
+   "source": "Fox News",
+   "summary": "Saudi Civil Defense says a Houthi projectile struck the 99-story Kingdom Tower, causing damage and injuring seven Saudis and six foreign residents. The Houthis had earlier called the tower a 'legitimate target'.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+   "watch": [],
+   "id": "2026-12-09-0652-1"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "UTJ deal with Eisenkot still unsigned",
+   "lat": 32.1663,
+   "lon": 34.8433,
+   "markers": [],
+   "place": "Herzliya, Israel",
+   "published": "2026-12-09T00:18:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Leaving overnight talks in Herzliya, UTJ's Goldknopf said the agreement with Yashar is still not signed and UTJ will sign only when fully satisfied. Eisenkot still aims for a Thursday swearing-in; the Knesset vote deadline is Dec 14.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/leaving-coalition-talks-utjs-goldknopf-says-deal-with-yashar-still-not-signed/",
+   "watch": [],
+   "id": "2026-12-09-0652-2"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Senate lets Trump's Saudi nuclear deal stand, 50–49",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "markers": [],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-09T00:29:17Z",
+   "rank": 3,
+   "source": "PBS NewsHour",
+   "summary": "A resolution to block the US–Saudi civil nuclear deal failed 50–49; the deal is set to take effect Dec 14. PBS notes the administration still says Saudi Arabia must normalize with Israel via the Abraham Accords.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+   "watch": [],
+   "id": "2026-12-09-0652-3"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Microsoft's president: AI 'slipping beyond our control'",
+   "lat": 47.674,
+   "lon": -122.1215,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Redmond, Washington, USA",
+   "published": "2026-12-08T12:12:44Z",
+   "rank": 4,
+   "source": "ABC News",
+   "summary": "Brad Smith asked Congress for a law requiring government testing of advanced AI models before release, with power to 'halt and delay' a release, saying AI firms can't regulate themselves.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253",
+   "watch": [],
+   "id": "2026-12-09-0652-4"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Iran skips UN nuclear meeting; tanker mine claims",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "markers": [],
+   "place": "Strait of Hormuz",
+   "rank": 5,
+   "source": "Gulf News",
+   "summary": "Iran boycotted a UN Security Council meeting on its nuclear program, and its atomic chief says the supreme leader has not authorized nuclear talks. The IRGC claims three tankers hit mines in Hormuz (not independently confirmed).",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://gulfnews.com/world/americas/middle-east-conflict-us-unveils-new-sanctions-on-iran-houthis-attack-saudi-gas-station-1.500774893",
+   "watch": [],
+   "id": "2026-12-09-0652-5"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Netanyahu calls supporters to protest outside the Knesset tonight",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-08T21:35:00Z",
+   "rank": 6,
+   "source": "Times of Israel",
+   "summary": "Netanyahu called the incoming coalition a 'government of destruction' and urged lawmakers in Eisenkot's bloc to vote against it rather than resign.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/netanyahu-urges-supporters-to-protest-wednesday-against-government-of-destruction/",
+   "watch": [],
+   "id": "2026-12-09-0652-6"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Leaked haredi draft deal: quotas dropped, exemptions kept",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "A leaked document on Eisenkot's draft deal with UTJ says enlistment quotas would end and exemptions stay; Yashar calls the details incomplete and inaccurate.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917518",
+   "watch": [],
+   "id": "2026-12-09-0652-7"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Tropper's Knesset seat goes to Col. (res.) Nir Hagbi",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Yashar MK Chili Tropper resigned and is replaced by Nir Hagbi, a reserve battalion commander; Eisenkot says Tropper acted properly.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917541",
+   "watch": [],
+   "id": "2026-12-09-0652-8"
+  },
+  {
+   "at": "2026-12-09T11:52:00Z",
+   "digest": "2026-12-09-0652",
+   "digestLabel": "Wed Dec 9, 6:52 AM EST · Morning",
+   "headline": "Poll: 86% of change-bloc voters want Eisenkot sworn in now",
+   "lat": 31.0461,
+   "lon": 34.8516,
+   "markers": [],
+   "place": "Israel",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "A poll taken Tuesday found 86% of change-bloc voters back swearing in an Eisenkot-led government immediately.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-917560",
+   "watch": [],
+   "id": "2026-12-09-0652-9"
   }
  ],
  "signs": [
@@ -3011,6 +3233,24 @@
    "id": "israel-government"
   },
   {
+   "name": "Jerusalem and the nations",
+   "on": true,
+   "order": 16,
+   "id": "jerusalem-nations"
+  },
+  {
+   "name": "Jordan & Egypt",
+   "on": true,
+   "order": 17,
+   "id": "jordan-egypt"
+  },
+  {
+   "name": "Musk & Project Meridian",
+   "on": true,
+   "order": 18,
+   "id": "musk-meridian"
+  },
+  {
    "name": "Russia",
    "on": true,
    "order": 5,
@@ -3089,6 +3329,13 @@
    "label": "Deadline for Knesset confidence vote on Eisenkot government",
    "note": "Ynet",
    "id": "knesset-vote-2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "US–Saudi civil nuclear deal set to take effect",
+   "note": "PBS NewsHour",
+   "kind": "event",
+   "id": "saudi-nuclear-deal-2026-12-14"
   },
   {
    "date": "2028-11-07",
