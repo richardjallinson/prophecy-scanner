@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T05:42:22Z",
+ "updated": "2026-12-09T05:57:31Z",
  "items": [
+  {
+   "title": "Hamas tightens grip on Gaza through humanitarian aid, civilian institutions, officials warn",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-917576",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T05:50:32Z",
+   "summary": "Officials within the security establishment further assess that the US administration does not intend to wait much longer for the implementation of the process."
+  },
+  {
+   "title": "Airlines flew an extra 73.3 million km to avoid Middle East airspace during Iran war, IATA says",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917574",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T05:48:05Z",
+   "summary": "Flights studied averaged 461 km farther and 22 minutes longer in the air than their monthly benchmarks in March, though by October those gaps had narrowed to 19 km and 6 minutes."
+  },
   {
    "title": "Israel on high alert over Iran as Trump’s budget battle with Congress raises military concerns",
    "url": "https://www.jpost.com/israel-news/defense-news/article-917573",
@@ -42,20 +56,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T01:22:19Z",
    "summary": "Pro-Palestinian activism by cast members of Broadway's Holocaust drama \"Here There Are Blueberries\" is forcing Jewish audiences to ask whether to separate the art from the artist."
-  },
-  {
-   "title": "Israel’s spin on a deadly border clash can’t mask questions over its Syria policy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXpHMm1UYmFNUmNNbjM1SFpYWkpwR0Q1WDdIbmM1RlpMaTVEV25XSEtHQjVockZTWTd6SUpSRGxVYTRnMm5RNW9oOGs1c0Z2cXBFT19zaVl2NjRRUjRlRkg5dlhlb0twbHhYc1ZWTlZ0d1I4Snc3UDdBVkVTa1MwUTBXQzUwbnhVWkpXTmR2SEMtOFBjdXBMaTFrRlM5bmUyR1RmQjMzUzhSdUMzdURLOHIzOXA",
-   "source": "Times of Israel",
-   "published": "2026-12-09T00:36:31Z",
-   "summary": ""
-  },
-  {
-   "title": "Projectile strikes iconic Kingdom Tower in Riyadh",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1R3Ml84TDYzbnNGdGxYclFVVDdNeUdUbnAtUmQ4RXZtbmM2aHBfVnBwX1RhS3pnXzVIXzl6SWx3RkRwMWlSRXFxRXNNVW1mRUhUXzRzUVN2RFVqUnotdFd3RHJDN1pIYUFZQ0VISzMxaGJOTTlaRl9mS2JKQXpGOEFtbnVfRkllNWhTZ25POWxKOWxhTnFRVG0ySQ",
-   "source": "Times of Israel",
-   "published": "2026-12-09T00:31:24Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -81,18 +81,18 @@
    "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
   },
   {
+   "title": "House panel says intelligence agencies interfered with medical findings about 'Havana syndrome'",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTZrcmVHMHliM2lDNEktY3UwVnlHUXhSZ21NS1k5ZnVhczBYcVBkUnR0c2N5M3VNOGlZSlRZRzM1YWFlS3BLNUYxWmxPZGxyU01jMVZUOHBiTjdhY2dVanVDOWxQUXBsa1hDaFU1ay1lTk9vYkthU3JkcWxmM1UwOUFIWnZZN3M4SVQ5S2w4TFFrZG1EMkxvdE5hRDluQVhLdGhHaHVIOUw4N1VJ",
+   "source": "AP News",
+   "published": "2026-12-09T02:56:00Z",
+   "summary": ""
+  },
+  {
    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
    "source": "BBC News",
    "published": "2026-12-09T02:54:35Z",
    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
-  },
-  {
-   "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVgtd29XRlpUY2QtRWwzY0ExaDdJYVlEZFRHSGtRMFFhWW1jSTZIOTNGemllYU5oSm9qOWJCQXV1WHV5TzdrZUhPb1d1eFptUG9udUJ0OU1vcXBlSVAxQmE1cF9Sd3RnUmR1VGZhVm9iS0RuWEl3Y0ZTczJucE0zUC1Uc1BFMXRMZ19QOThWR2c4WUlGNVh4SQ",
-   "source": "AP News",
-   "published": "2026-12-09T02:54:00Z",
-   "summary": ""
   },
   {
    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
@@ -118,6 +118,13 @@
  ],
  "trump": [
   {
+   "title": "Trump aide emailed Fed’s board urging lower rates",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg",
+   "source": "CNN",
+   "published": "2026-12-09T04:48:00Z",
+   "summary": ""
+  },
+  {
    "title": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as U.S. tariff talks continue",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA",
    "source": "NBC News",
@@ -129,13 +136,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVgtd29XRlpUY2QtRWwzY0ExaDdJYVlEZFRHSGtRMFFhWW1jSTZIOTNGemllYU5oSm9qOWJCQXV1WHV5TzdrZUhPb1d1eFptUG9udUJ0OU1vcXBlSVAxQmE1cF9Sd3RnUmR1VGZhVm9iS0RuWEl3Y0ZTczJucE0zUC1Uc1BFMXRMZ19QOThWR2c4WUlGNVh4SQ",
    "source": "AP News",
    "published": "2026-12-09T02:54:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Supreme Court wrestles with one of Trump’s top election security priorities",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOVJrVUN4bm9CSkJlWXZlbEVmU0tPU295Y3duR2FxQURLdlZhcXp2Wk53bE5yY0xCZkdGMHFJSEFLbHZCM3hTYVZmbU9TVE9yeVlheGVUMEdYbGQ2VHduLTRSbzRkS3Z3eXJTZlNMeTBUZFNoYllMcXJlYnpQN2xMMTRpR1ZkM1pFYW9j",
-   "source": "CNN",
-   "published": "2026-12-09T02:41:00Z",
    "summary": ""
   },
   {
@@ -176,6 +176,13 @@
  ],
  "iran": [
   {
+   "title": "Airlines flew an extra 73.3 million km to avoid Middle East airspace during Iran war, IATA says",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917574",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T05:48:05Z",
+   "summary": "Flights studied averaged 461 km farther and 22 minutes longer in the air than their monthly benchmarks in March, though by October those gaps had narrowed to 19 km and 6 minutes."
+  },
+  {
    "title": "Israel on high alert over Iran as Trump’s budget battle with Congress raises military concerns",
    "url": "https://www.jpost.com/israel-news/defense-news/article-917573",
    "source": "Jerusalem Post",
@@ -188,13 +195,6 @@
    "source": "Fox News",
    "published": "2026-12-08T23:38:07Z",
    "summary": "Treasury says Viktor Baranskyi's oil network used front companies to move Iranian oil for the IRGC as new sanctions hit Moldova, Hong Kong and the UK."
-  },
-  {
-   "title": "Iran has stepped up plots against US leaders, intelligence chief tells ‘Post’",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917559",
-   "source": "Jerusalem Post",
-   "published": "2026-12-08T23:18:30Z",
-   "summary": "The Trump administration wants to begin the court renewal process this week, but lawmakers say existing authorizations can keep collection running until March."
   },
   {
    "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
@@ -378,6 +378,13 @@
    "summary": "A Chinese electronics executive is accused of diverting billions of dollars worth of technology containing Nvidia AI chips to China, according to a newly unsealed indictment from the Justice Department. It's the clearest illegal…"
   },
   {
+   "title": "US government plane reported in Russia for the second time in 3 days",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRUs5LTdOa3NyR1h2cU9aemdSUnNFMlBxNUpKeUg4R29iRWc1RmhaamV0ampqYjkwZ0wyLV9qMk45eWJaZEF1MVFSTURKUWk3ZkI1YlhGcC1QQTZLUUdJZjdzUVE5YllzYkcxWjdCc0Q3aGZKQTQ5alRkX0tNUjhWV0ZZdm96TGJndnhJSGlQaw",
+   "source": "AP News",
+   "published": "2026-12-09T00:30:00Z",
+   "summary": ""
+  },
+  {
    "title": "Asian communities from US to China remain rattled by deadly attack on Chinese chef in NY subway",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWc3dFpnMHpZckszTWNHOTlIaC1PRlRxRWhNOEtWRnhncHBfcmZKaXlReU5yLUdFenlDYWtDMTVlWDV2Zjc4TWNWbXlodEZ0Z1ZvMGlQM3VqM0FvU3VyOXV6TnY2ZjhwWURDZ1VXY2UzWk95SWd4QXg0MmZieXJheXRmeFZ1WFFFZzVGMEI0UTl0YjBPaTFfMWNZZlhEMGpNTTVGVA",
    "source": "AP News",
@@ -397,13 +404,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-08T22:33:39Z",
    "summary": "The former Syrian president has resumed his ophthalmology studies and is learning Russian, while his family continues to live under the protection of Russian intelligence services."
-  },
-  {
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg",
-   "source": "AP News",
-   "published": "2026-12-08T21:56:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -457,10 +457,10 @@
    "summary": ""
   },
   {
-   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw",
-   "source": "CNN",
-   "published": "2026-12-08T19:05:00Z",
+   "title": "NSA working with AI labs to protect US tech from foreign spies",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzFlSkRqWEZlbXQybzZPVEF3WmQtREJLb3l0TnFvcENNYWppcHBJMVRsNEpZOE9CRVY1YkdVN2NVdlVFY0dhdnRLdW5VS0o1VnpiaXhnaXI1V1kwOFUyUWJmTWpZWi02S3puZW40RDV2RkdYVFl2UXVxN0ZaWXRmTVBCYWZQY2hRb0dzSmRmNFI1bC1Z",
+   "source": "Politico",
+   "published": "2026-12-08T19:32:00Z",
    "summary": ""
   }
  ]
