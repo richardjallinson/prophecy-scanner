@@ -305,7 +305,7 @@ body::before{background:#020f25}
 .cm.z-big .cm-stat b{font-size:clamp(20px,6.2vw,26px);white-space:nowrap}.cm.z-big .cm-stat{padding:0 8px}.cm.z-big .cm-stat:first-child{padding-left:0}
 
 /* ---- 7 tabs, world map ---- */
-.cm-tabs{grid-template-columns:repeat(7,minmax(0,1fr))}
+.cm-tabs{grid-template-columns:repeat(8,minmax(0,1fr))}
 @media(max-width:560px){.cm-tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}.cm-tabs::-webkit-scrollbar{display:none}.cm-tab{flex:1 0 auto;padding:0 4px;font-size:min(3.3vw,14px)}}
 .cm-mapcard{padding:10px}
 .cm-mapwrap{position:relative;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#0d2247,#061022);border:1px solid #2b3d5e}
@@ -383,6 +383,40 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-tag.pl{color:#d3d7de;border-color:#4a5568;background:rgba(255,255,255,.04)}
 .cm-more summary{cursor:pointer;color:#6ea8ff;font-size:14px;font-weight:600;margin-top:6px}
 .cm-meta{color:#b3b9c2}
+.cm-hebline{display:inline-flex;align-items:center;gap:8px;margin:8px 0 0;font:inherit;font-size:13.5px;font-weight:600;color:#f5c542;background:rgba(11,23,48,.78);border:1px solid #6b5a30;border-radius:999px;padding:5px 14px;min-height:32px;cursor:pointer;text-align:left}
+.cm-hebline i{width:8px;height:8px;border-radius:50%;background:#f5c542;flex:none}
+.cm-tl li.feast::before{background:var(--color-panel);border-color:#f5c542}
+.cm-ckp-tag.feast{background:#132546;color:#f5c542;border:1px solid #6b5a30}
+.cm-cal{background:linear-gradient(180deg,#1b2233,#141922);border-color:#3a3220}
+.cm-cal-k{margin:0;font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3b9c2}
+.cm-cal-big{margin:6px 0 4px;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;font-size:clamp(28px,8vw,44px);line-height:1.1;color:#f5c542}
+.cm-cal-on{margin:10px 0 0}
+.cm-cal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.cm-cal-cell{border:1px solid var(--color-border-line);border-radius:12px;padding:12px;background:rgba(255,255,255,.03);display:grid;gap:3px;align-content:start}
+.cm-cal-cell .k{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b3b9c2}
+.cm-cal-cell b{font-size:16px;color:#f6f0e0}
+.cm-cal-cell span{font-size:13px;color:var(--color-fg-muted)}
+.cm-cal-cell em{font-style:normal;font-size:13px;font-weight:700;color:#f5c542}
+@media(max-width:640px){.cm-cal-grid{grid-template-columns:1fr}}
+.cm-cnt-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.cm-cnt-top input{width:auto;flex:1 1 180px;min-height:44px;color-scheme:dark}
+.cm-cnt-top .cm-chips{margin:0}
+.cm-cnt{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:0}
+.cm-cnt li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;padding:12px 0;border-top:1px solid var(--color-border-line);align-items:start}
+.cm-cnt li.cm-cnt-from{display:block;border-top:0;padding:0 0 10px;font-size:13.5px;color:var(--color-fg-muted)}
+.cm-cnt li>div{display:grid;gap:2px;justify-items:start}
+.cm-cnt li>div:last-child{justify-items:end;text-align:right}
+.cm-cnt b{font-size:16px}
+.cm-cnt li>div:first-child b{color:#f5c542}
+.cm-cnt span{font-size:13px;color:var(--color-fg-muted)}
+.cm-cnt-note{margin:10px 0 0;font-size:13px}
+.cm-sky{margin-bottom:var(--cds-gap-md,12px)}
+.cm-sky>p{margin:0 0 14px}
+.cm-sky ol{list-style:none;padding:0}
+.cm-sky li{padding-top:14px;border-top:1px solid var(--color-border-line)}
+.cm-sky li:first-child{padding-top:0;border-top:0}
+.cm-card.cm-sky li>b{color:#f6f0e0!important;font-size:16px;margin-top:6px}
+.cm-sky .cm-tag.tp{cursor:default}
 </style>
 
 <div class="cm">
@@ -428,6 +462,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     </div>
   </header>
   <p class="cm-last" data-draw="last-scan" data-source="readings">—</p>
+  <button type="button" class="cm-hebline" data-draw="heb-date" aria-label="Hebrew date. Open the calendar">—</button>
   </div>
 
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
@@ -436,6 +471,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     <button type="button" class="cm-tab" role="tab" data-tab="news" aria-selected="false">News</button>
     <button type="button" class="cm-tab" role="tab" data-tab="map" aria-selected="false">Map</button>
     <button type="button" class="cm-tab" role="tab" data-tab="signs" aria-selected="false">Signs</button>
+    <button type="button" class="cm-tab" role="tab" data-tab="calendar" aria-selected="false">Calendar</button>
     <button type="button" class="cm-tab" role="tab" data-tab="history" aria-selected="false">History</button>
     <button type="button" class="cm-tab" role="tab" data-tab="topics" aria-selected="false">Topics</button>
   </nav>
@@ -511,7 +547,23 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   <section class="cm-sec" id="signs" data-panel="signs" hidden>
     <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, wild weather, riots and civil unrest, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
     <div class="cm-chips" data-draw="schips" role="group" aria-label="Filter by kind of event"></div>
+    <div data-draw="sky"></div>
     <div class="cm-news" data-draw="signs" data-source="signs"></div>
+  </section>
+
+  <section class="cm-sec" id="calendar" data-panel="calendar" hidden>
+    <div class="cm-card cm-cal" data-draw="cal-today"></div>
+    <div class="cm-card">
+      <h2>Appointed times</h2>
+      <p class="cm-muted" style="margin:0 0 14px">The feasts of Leviticus 23 and the days kept with them, on the fixed Hebrew calendar. Each begins at sunset the evening before the date shown.</p>
+      <ul class="cm-tl" data-draw="cal-feasts"></ul>
+    </div>
+    <div class="cm-card">
+      <h2>Day counts</h2>
+      <p class="cm-muted" style="margin:0 0 12px">Count the day spans of Daniel and Revelation from any date, and see the Hebrew date each one lands on.</p>
+      <div data-draw="cal-count"></div>
+    </div>
+    <p class="cm-muted" style="margin:0 4px">Dates and eclipses are computed with the engine of the Hebrew Calendar Explorer.</p>
   </section>
 
   <section class="cm-sec" id="history" data-panel="history" hidden>
@@ -588,8 +640,59 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 
   dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
 
+  /* ---------- Hebrew calendar, appointed times, day counts, eclipses ----------
+     Calendar arithmetic and the eclipse list come from the Hebrew Calendar Explorer.
+     Both were checked against its engine before being placed here. */
+  const HC = (() => {
+    const fl = Math.floor;
+    const rdOf = (y, m, d) => { y -= m <= 2 ? 1 : 0; const era = fl(y / 400), yoe = y - era * 400, doy = fl((153 * (m + (m > 2 ? -3 : 9)) + 2) / 5) + d - 1; return era * 146097 + yoe * 365 + fl(yoe / 4) - fl(yoe / 100) + doy - 719468 + 719163; };
+    const civil = rd => { let z = rd - 719163 + 719468; const era = fl(z / 146097), doe = z - era * 146097, yoe = fl((doe - fl(doe / 1460) + fl(doe / 36524) - fl(doe / 146096)) / 365), doy = doe - (365 * yoe + fl(yoe / 4) - fl(yoe / 100)), mp = fl((5 * doy + 2) / 153), d = doy - fl((153 * mp + 2) / 5) + 1, m = mp + (mp < 10 ? 3 : -9); return {y: yoe + era * 400 + (m <= 2 ? 1 : 0), m, d}; };
+    const leap = y => ((7 * y + 1) % 19) < 7;
+    const elapsed = y => { const mo = fl((235 * y - 234) / 19), parts = 12084 + 13753 * mo; let day = 29 * mo + fl(parts / 25920); if ((3 * (day + 1)) % 7 < 3) day += 1; return day; };
+    const delay = y => { const a = elapsed(y - 1), b = elapsed(y), c = elapsed(y + 1); return c - b === 356 ? 2 : b - a === 382 ? 1 : 0; };
+    const newYear = y => -1373427 + elapsed(y) + delay(y);
+    const months = y => { const n = newYear(y + 1) - newYear(y), lp = leap(y); const list = [['Tishri', 30], ['Cheshvan', n % 10 === 5 ? 30 : 29], ['Kislev', n % 10 === 3 ? 29 : 30], ['Tevet', 29], ['Shevat', 30]].concat(lp ? [['Adar I', 30], ['Adar II', 29]] : [['Adar', 29]], [['Nisan', 30], ['Iyar', 29], ['Sivan', 30], ['Tammuz', 29], ['Av', 30], ['Elul', 29]]); let acc = 0; return list.map(([name, len]) => { const r = {name, len, start: acc}; acc += len; return r; }); };
+    const toRD = (y, month, day) => { const m = months(y).find(r => r.name === month); return m ? newYear(y) + m.start + day - 1 : null; };
+    const heb = rd => { let y = civil(rd).y + 3760; while (newYear(y) > rd) y -= 1; while (newYear(y + 1) <= rd) y += 1; const doy = rd - newYear(y); const m = months(y).find(r => doy >= r.start && doy < r.start + r.len); return {y, month: m.name, d: doy - m.start + 1}; };
+    // Appointed times: [name, also called, month, day, days long, reference]
+    const FEASTS = [
+      ['Feast of Trumpets', 'Rosh Hashanah', 'Tishri', 1, 2, 'Leviticus 23:23–25'],
+      ['Day of Atonement', 'Yom Kippur', 'Tishri', 10, 1, 'Leviticus 23:26–32'],
+      ['Feast of Tabernacles', 'Sukkot', 'Tishri', 15, 7, 'Leviticus 23:33–43'],
+      ['The Eighth Day', 'Shemini Atzeret', 'Tishri', 22, 1, 'Leviticus 23:36'],
+      ['Hanukkah', 'Feast of Dedication', 'Kislev', 25, 8, 'John 10:22'],
+      ['Purim', 'Feast of Lots', 'ADAR', 14, 1, 'Esther 9:20–22'],
+      ['Passover', 'Pesach', 'Nisan', 14, 1, 'Leviticus 23:4–5'],
+      ['Unleavened Bread', 'Chag HaMatzot', 'Nisan', 15, 7, 'Leviticus 23:6–8'],
+      ['Firstfruits', 'rabbinic reckoning', 'Nisan', 16, 1, 'Leviticus 23:9–14'],
+      ['Pentecost', 'Shavuot · Feast of Weeks', 'Sivan', 6, 1, 'Leviticus 23:15–22'],
+      ['Tisha B’Av', 'Fast of the fifth month', 'Av', 9, 1, 'Zechariah 8:19']
+    ];
+    const feastsOf = y => FEASTS.map(([name, aka, month, day, span, ref]) => {
+      const mo = month === 'ADAR' ? (leap(y) ? 'Adar II' : 'Adar') : month;
+      let rd = toRD(y, mo, day), note = '';
+      if (name === 'Tisha B’Av' && ((rd % 7) + 7) % 7 === 6) { rd += 1; note = 'observed Sunday'; }
+      return {name, aka, ref, rd, end: rd + span - 1, span, note};
+    }).sort((a, b) => a.rd - b.rd);
+    // Every appointed time that ends on or after fromRD, soonest first.
+    const upcoming = (fromRD, count) => { const y = heb(fromRD).y; return [y, y + 1, y + 2, y + 3].flatMap(feastsOf).filter(f => f.end >= fromRD).sort((a, b) => a.rd - b.rd).slice(0, count); };
+    const feastOn = rd => { const y = heb(rd).y; const f = feastsOf(y).filter(x => x.rd <= rd && rd <= x.end); const pick = f.find(x => x.name === 'Passover') || f.find(x => x.name === 'Firstfruits') || f[0]; return pick ? {...pick, dayNo: rd - pick.rd + 1} : null; };
+    const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const fmtHeb = rd => { const h = heb(rd); return h.d + ' ' + h.month + ' ' + h.y; };
+    const fmtCivil = (rd, wd) => { const c = civil(rd); return (wd ? WD[((rd % 7) + 7) % 7] + ' ' : '') + MO[c.m - 1] + ' ' + c.d + ', ' + c.y; };
+    return {rdOf, civil, heb, toRD, leap, feastsOf, upcoming, feastOn, fmtHeb, fmtCivil};
+  })();
+  const SKY = [{"k":"solar","type":"annular","at":"2027-02-06T16:00Z","heb":"30 Shevat 5787","feast":null,"jer":false,"jerPct":0,"regions":["South America","Africa"],"win":null},{"k":"lunar","type":"penumbral","at":"2027-02-20T23:23Z","heb":"14 Adar I 5787","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa","Middle East","Asia"],"win":null},{"k":"solar","type":"total","at":"2027-08-02T10:07Z","heb":"28 Tammuz 5787","feast":null,"jer":true,"jerPct":80,"regions":["Europe","Africa","Middle East","Asia"],"win":null},{"k":"lunar","type":"penumbral","at":"2027-08-17T07:28Z","heb":"14 Av 5787","feast":null,"jer":false,"regions":["North America","South America","Australia & Pacific"],"win":"August 2027 window"},{"k":"lunar","type":"partial","at":"2028-01-12T04:02Z","heb":"13 Tevet 5788","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa","Middle East"],"win":null},{"k":"solar","type":"annular","at":"2028-01-26T15:08Z","heb":"28 Tevet 5788","feast":null,"jer":false,"jerPct":0,"regions":["North America","South America","Europe","Africa"],"win":null},{"k":"lunar","type":"partial","at":"2028-07-06T18:10Z","heb":"13 Tammuz 5788","feast":null,"jer":true,"regions":["Europe","Africa","Middle East","Asia","Australia & Pacific"],"win":null},{"k":"solar","type":"total","at":"2028-07-22T02:56Z","heb":"28 Tammuz 5788","feast":null,"jer":false,"jerPct":0,"regions":["Asia","Australia & Pacific"],"win":null},{"k":"lunar","type":"total","at":"2028-12-31T16:48Z","heb":"14 Tevet 5789","feast":null,"jer":true,"regions":["Europe","Africa","Middle East","Asia","Australia & Pacific"],"win":null},{"k":"solar","type":"partial","at":"2029-01-14T17:13Z","heb":"28 Tevet 5789","feast":null,"jer":false,"jerPct":0,"regions":["North America"],"win":null},{"k":"solar","type":"partial","at":"2029-06-12T04:06Z","heb":"29 Sivan 5789","feast":null,"jer":false,"jerPct":0,"regions":[],"win":null},{"k":"lunar","type":"total","at":"2029-06-26T03:22Z","heb":"13 Tammuz 5789","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa"],"win":null},{"k":"solar","type":"partial","at":"2029-07-11T15:37Z","heb":"28 Tammuz 5789","feast":null,"jer":false,"jerPct":0,"regions":[],"win":null},{"k":"solar","type":"partial","at":"2029-12-05T15:03Z","heb":"29 Kislev 5790","feast":"Hanukkah","jer":false,"jerPct":0,"regions":[],"win":null},{"k":"lunar","type":"total","at":"2029-12-20T22:46Z","heb":"15 Tevet 5790","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa","Middle East","Asia"],"win":null},{"k":"solar","type":"annular","at":"2030-06-01T06:28Z","heb":"29 Iyar 5790","feast":null,"jer":true,"jerPct":63,"regions":["Europe","Africa","Middle East","Asia"],"win":null},{"k":"lunar","type":"partial","at":"2030-06-15T18:40Z","heb":"15 Sivan 5790","feast":null,"jer":true,"regions":["Europe","Africa","Middle East","Asia","Australia & Pacific"],"win":null},{"k":"solar","type":"total","at":"2030-11-25T06:51Z","heb":"29 Cheshvan 5791","feast":null,"jer":false,"jerPct":0,"regions":["Africa","Australia & Pacific"],"win":null},{"k":"lunar","type":"penumbral","at":"2030-12-09T22:40Z","heb":"14 Kislev 5791","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa","Middle East","Asia"],"win":null},{"k":"lunar","type":"penumbral","at":"2031-05-07T03:39Z","heb":"14 Iyar 5791","feast":null,"jer":true,"regions":["North America","South America","Europe","Africa"],"win":null},{"k":"solar","type":"annular","at":"2031-05-21T07:15Z","heb":"28 Iyar 5791","feast":null,"jer":false,"jerPct":0,"regions":["Africa","Middle East","Asia"],"win":null},{"k":"lunar","type":"penumbral","at":"2031-06-05T11:58Z","heb":"14 Sivan 5791","feast":null,"jer":false,"regions":["North America","Asia","Australia & Pacific"],"win":null},{"k":"lunar","type":"penumbral","at":"2031-10-30T07:32Z","heb":"13 Cheshvan 5792","feast":null,"jer":false,"regions":["North America","South America","Australia & Pacific"],"win":null},{"k":"solar","type":"hybrid","at":"2031-11-14T21:07Z","heb":"29 Cheshvan 5792","feast":null,"jer":false,"jerPct":0,"regions":["North America","South America","Australia & Pacific"],"win":null},{"k":"lunar","type":"total","at":"2032-04-25T15:09Z","heb":"14 Iyar 5792","feast":null,"jer":true,"regions":["Middle East","Asia","Australia & Pacific"],"win":null},{"k":"solar","type":"annular","at":"2032-05-09T13:25Z","heb":"28 Iyar 5792","feast":null,"jer":false,"jerPct":0,"regions":["South America","Africa"],"win":null},{"k":"lunar","type":"total","at":"2032-10-18T18:58Z","heb":"14 Cheshvan 5793","feast":null,"jer":true,"regions":["Europe","Africa","Middle East","Asia","Australia & Pacific"],"win":null},{"k":"solar","type":"partial","at":"2032-11-03T05:34Z","heb":"29 Cheshvan 5793","feast":null,"jer":false,"jerPct":0,"regions":["Europe","Asia"],"win":null}];
+  const EPOCH_RD = 719163;
+  const todayRD = () => { const n = new Date(); return HC.rdOf(n.getFullYear(), n.getMonth() + 1, n.getDate()); };
+  const inDays = n => n < 0 ? 'passed' : n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n.toLocaleString('en-US') + ' days';
+  const isoOfRD = rd => { const c = HC.civil(rd); return c.y + '-' + String(c.m).padStart(2, '0') + '-' + String(c.d).padStart(2, '0'); };
+  const hebSpan = (a, b) => { const x = HC.heb(a), y = HC.heb(b); return x.y === y.y && x.month === y.month ? x.d + '–' + y.d + ' ' + x.month + ' ' + x.y : HC.fmtHeb(a) + ' – ' + HC.fmtHeb(b); };
+  const civSpan = (a, b) => { const x = HC.civil(a), y = HC.civil(b); if (a === b) return HC.fmtCivil(a, true); return x.y === y.y && x.m === y.m ? HC.fmtCivil(a).replace(',', '–' + y.d + ',') : HC.fmtCivil(a) + ' – ' + HC.fmtCivil(b); };
+  const WINDOWS = [['August 2027 window', HC.rdOf(2027, 8, 14), HC.rdOf(2027, 8, 30)], ['September 2028 window', HC.rdOf(2028, 9, 2), HC.rdOf(2028, 9, 18)]];
+
   /* ---------- tabs ---------- */
-  const TABS = ['meter', 'breaking', 'news', 'map', 'signs', 'history', 'topics'];
+  const TABS = ['meter', 'breaking', 'news', 'map', 'signs', 'calendar', 'history', 'topics'];
   function show(name) {
     if (!TABS.includes(name)) name = 'meter';
     document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.getAttribute('data-panel') !== name; });
@@ -796,16 +899,18 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5;
     const items = d.filter(x => /^\d{4}-\d{2}-\d{2}$/.test(String(x.date))).map(x => ({...x, n: dayNum(x.date), e: x.end ? dayNum(x.end) : dayNum(x.date)}));
     (CKP || []).forEach(c => { if (/^\d{4}-\d{2}-\d{2}$/.test(String(c.due))) items.push({ckp: true, id: 'ckp-' + c.id, label: c.label, date: c.due, n: dayNum(c.due), e: dayNum(c.due), status: c.status || 'upcoming', points: c.points}); });
+    HC.upcoming(today + EPOCH_RD, 3).forEach(f => items.push({feast: true, label: f.name, date: isoOfRD(f.rd), end: f.span > 1 ? isoOfRD(f.end) : '', note: f.span > 1 ? hebSpan(f.rd, f.end) : HC.fmtHeb(f.rd), n: f.rd - EPOCH_RD, e: f.end - EPOCH_RD}));
     items.push({label: 'Today', n: today, e: today, today: true});
     items.sort((a, b) => a.n - b.n || (a.today ? -1 : 1));
     items.forEach(x => {
-      const li = el('li', x.today ? 'today' : x.ckp ? 'ckp ' + x.status : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
+      const li = el('li', x.today ? 'today' : x.feast ? 'feast' : x.ckp ? 'ckp ' + x.status : x.kind === 'window2027' ? 'win27' : x.kind === 'window2028' ? 'win28' : (x.e < today ? 'past' : ''));
       const left = el('div'); left.append(el('b', '', x.label || ''));
+      if (x.feast) left.firstChild.prepend(el('i', 'cm-ckp-tag feast', 'Feast'));
       if (x.ckp) { left.firstChild.prepend(el('i', 'cm-ckp-tag', 'Checkpoint')); left.append(el('span', '', 'Due ' + fmtD(x.date) + (x.points ? ' · met +' + x.points + ' toward 2027, missed −' + x.points + ' toward 2028' : ''))); }
       else if (!x.today) left.append(el('span', '', fmtD(x.date) + (x.end ? ' – ' + fmtD(x.end) : '') + (x.note ? ' · ' + x.note : '')));
       const diff = Math.round(x.n - today);
       const right = x.ckp && x.status !== 'upcoming' ? el('em', 'cm-ckp-' + x.status, x.status === 'met' ? '✓ Met' : '✗ Missed') : el('em', '', x.today ? n.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : x.e < today ? 'passed' : diff <= 0 ? 'now' : 'in ' + diff + ' day' + (diff === 1 ? '' : 's'));
-      if (!x.today && !x.ckp) { li.setAttribute('data-source', 'dates'); li.setAttribute('data-field', 'label'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id)); }
+      if (!x.today && !x.ckp && !x.feast) { li.setAttribute('data-source', 'dates'); li.setAttribute('data-field', 'label'); li.setAttribute('data-where', 'id=' + encodeURIComponent(x.id)); }
       li.append(left, right); box.append(li);
     });
   });
@@ -1017,11 +1122,12 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   let pickS = '';
   dash.draw('schips', box => {
     box.replaceChildren();
-    const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickS === val)); b.onclick = () => { pickS = val; dash.draw('schips'); dash.draw('signs'); }; box.append(b); };
-    mk('All', ''); SIGN_KINDS.forEach(k => mk(KIND_LABEL[k] || k, k));
+    const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickS === val)); b.onclick = () => { pickS = val; dash.draw('schips'); dash.draw('signs'); dash.draw('sky'); }; box.append(b); };
+    mk('All', ''); mk('Sky', 'Sky'); SIGN_KINDS.forEach(k => mk(KIND_LABEL[k] || k, k));
   });
   dash.draw('signs', box => {
     const d = dash.data('signs'); box.replaceChildren();
+    if (pickS === 'Sky') return;
     if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Signs didn\u2019t load.' : '\u2014'; return; }
     let rows = d.data || [];
     if (pickS) rows = rows.filter(h => (h.category || 'Other') === pickS);
@@ -1041,6 +1147,93 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       });
       card.append(ol); box.append(card);
     });
+  });
+
+  /* ---------- Hebrew date, appointed times, day counts ---------- */
+  dash.draw('heb-date', e => {
+    const rd = todayRD(), f = HC.feastOn(rd), nx = HC.upcoming(rd, 12).find(x => x.rd > rd);
+    e.replaceChildren(el('i'), document.createTextNode(HC.fmtHeb(rd) + ' · ' + (f ? f.name + (f.span > 1 ? ', day ' + f.dayNo + ' of ' + f.span : ' today') : nx ? nx.name + ' ' + inDays(nx.rd - rd) : '')));
+    e.onclick = () => { show('calendar'); const c = document.getElementById('calendar'); if (c) c.scrollIntoView({block: 'start'}); };
+  });
+  dash.draw('cal-today', box => {
+    const rd = todayRD(), f = HC.feastOn(rd), n = new Date(); box.replaceChildren();
+    box.append(el('p', 'cm-cal-k', 'Today on the Hebrew calendar'), el('p', 'cm-cal-big', HC.fmtHeb(rd)),
+      el('p', 'cm-muted', n.toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'}) + ' · the Hebrew day begins at sunset the evening before'));
+    if (f) { const t = el('span', 'cm-tag tp', f.name + (f.span > 1 ? ' · day ' + f.dayNo + ' of ' + f.span : '')); t.style.setProperty('--tc', '#f5c542'); const w = el('p', 'cm-cal-on'); w.append(t); box.append(w); }
+    const grid = el('div', 'cm-cal-grid');
+    const cell = (k, a, b, c) => { const d = el('div', 'cm-cal-cell'); d.append(el('span', 'k', k), el('b', '', a), el('span', '', b), el('em', '', c)); grid.append(d); };
+    const nx = HC.upcoming(rd, 12).find(x => x.rd > rd);
+    if (nx) cell('Next appointed time', nx.name, civSpan(nx.rd, nx.end), inDays(nx.rd - rd));
+    WINDOWS.forEach(([name, a, b]) => cell(name, hebSpan(a, b), civSpan(a, b), rd > b ? 'passed' : rd >= a ? 'now' : inDays(a - rd)));
+    box.append(grid);
+  });
+  dash.draw('cal-feasts', box => {
+    const rd = todayRD(); box.replaceChildren();
+    HC.upcoming(rd, 12).forEach(f => {
+      const li = el('li', f.rd <= rd ? 'today' : 'feast'), left = el('div');
+      left.append(el('b', '', f.name), el('span', '', f.aka + ' · ' + f.ref), el('span', '', civSpan(f.rd, f.end) + ' · ' + (f.span > 1 ? hebSpan(f.rd, f.end) : HC.fmtHeb(f.rd)) + (f.note ? ' · ' + f.note : '')));
+      li.append(left, el('em', '', f.rd <= rd ? 'now' : inDays(f.rd - rd))); box.append(li);
+    });
+  });
+  const COUNTS = [[1260, 'Revelation 11:3; 12:6'], [1290, 'Daniel 12:11'], [1335, 'Daniel 12:12'], [2300, 'Daniel 8:14']];
+  let cntStart = '', cntBack = false;
+  dash.draw('cal-count', box => {
+    if (!cntStart) cntStart = isoOfRD(todayRD());
+    box.replaceChildren();
+    const row = el('div', 'cm-cnt-top'), inp = el('input', 'cm-search'); inp.type = 'date'; inp.value = cntStart; inp.setAttribute('aria-label', 'Start date');
+    const res = el('ul', 'cm-cnt');
+    const render = () => {
+      res.replaceChildren();
+      const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(cntStart); if (!m || +m[1] < 1900 || +m[1] > 2200) { res.append(el('li', 'cm-muted', 'Choose a start date.')); return; }
+      const s = HC.rdOf(+m[1], +m[2], +m[3]);
+      const head = el('li', 'cm-cnt-from'); head.append(el('span', '', (cntBack ? 'Counting back from ' : 'Counting forward from ') + HC.fmtCivil(s, true) + ' · ' + HC.fmtHeb(s))); res.append(head);
+      COUNTS.forEach(([n, ref]) => {
+        const e = s + (cntBack ? -n : n), f = HC.feastOn(e), li = el('li'), l = el('div'), r = el('div');
+        l.append(el('b', '', n.toLocaleString('en-US') + ' days'), el('span', '', ref));
+        r.append(el('b', '', HC.fmtCivil(e, true)), el('span', '', HC.fmtHeb(e)));
+        if (f) { const t = el('span', 'cm-tag tp', f.name); t.style.setProperty('--tc', '#f5c542'); r.append(t); }
+        li.append(l, r); res.append(li);
+      });
+    };
+    inp.addEventListener('change', () => { cntStart = inp.value; drawChips(); render(); });
+    const chips = el('div', 'cm-chips'), dir = el('div', 'cm-chips');
+    const drawChips = () => {
+      chips.replaceChildren(); dir.replaceChildren();
+      [['Today', isoOfRD(todayRD())], ['Aug 14, 2027', '2027-08-14'], ['Sep 2, 2028', '2028-09-02']].forEach(([label, iso]) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(cntStart === iso)); b.onclick = () => { cntStart = iso; inp.value = iso; drawChips(); render(); }; chips.append(b); });
+      [['Forward', false], ['Back', true]].forEach(([label, v]) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(cntBack === v)); b.onclick = () => { cntBack = v; drawChips(); render(); }; dir.append(b); });
+    };
+    row.append(inp, dir); drawChips(); render();
+    box.append(row, chips, res, el('p', 'cm-muted cm-cnt-note', 'The start day is not counted: day 1 is the day after it. A feast name appears when a count lands on an appointed time.'));
+  });
+
+  /* ---------- eclipses ---------- */
+  const SKY_NAME = {solar: {total: 'Total solar eclipse', annular: 'Annular solar eclipse', partial: 'Partial solar eclipse', hybrid: 'Hybrid solar eclipse'}, lunar: {total: 'Total lunar eclipse', partial: 'Partial lunar eclipse', penumbral: 'Penumbral lunar eclipse'}};
+  dash.draw('sky', box => {
+    box.replaceChildren();
+    const all = pickS === 'Sky';
+    if (pickS && !all) { box.style.display = 'none'; return; }
+    box.style.display = '';
+    const now = Date.now(), n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5;
+    const rows = SKY.filter(s => new Date(s.at).getTime() > now - 864e5).slice(0, all ? 12 : 3);
+    const card = el('div', 'cm-card cm-dig cm-sky'); card.append(el('h3', '', 'Signs in the heavens'), el('p', 'cm-muted', 'Solar and lunar eclipses ahead, with the Hebrew date in Jerusalem. Times are in your own time zone. Joel 2:31 · Luke 21:25'));
+    const ol = el('ol');
+    rows.forEach(s => {
+      const li = el('li'), tags = el('div', 'cm-tags'), d = new Date(s.at);
+      const tag = (text, c) => { const t = el('span', 'cm-tag tp', text); t.style.setProperty('--tc', c); tags.append(t); };
+      tag(s.k === 'solar' ? 'Solar eclipse' : 'Lunar eclipse', s.k === 'solar' ? '#f5c542' : '#c7b8ff');
+      if (s.k === 'lunar' && s.type === 'total') tag('Blood moon', '#ff6b6b');
+      if (s.jer) tag(s.k === 'solar' ? 'Jerusalem: ' + s.jerPct + '% of the sun covered' : 'Visible from Jerusalem', '#3ee0e0');
+      if (s.feast) tag('On ' + s.feast, '#f5c542');
+      if (s.win) tag('Inside the ' + s.win, '#6ea8ff');
+      const ld = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5;
+      li.append(tags, el('b', '', SKY_NAME[s.k][s.type] || 'Eclipse'),
+        el('p', '', d.toLocaleString('en-US', {weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + ' · ' + inDays(Math.round(ld - today))),
+        el('p', 'cm-muted', s.heb + (s.regions.length ? ' · Seen from ' + s.regions.join(', ') : ' · Seen only from the far north or south')));
+      ol.append(li);
+    });
+    card.append(ol);
+    if (!all) { const b = el('button', 'cm-btn', 'Show all eclipses'); b.type = 'button'; b.style.marginTop = '12px'; b.onclick = () => { pickS = 'Sky'; dash.draw('schips'); dash.draw('signs'); dash.draw('sky'); }; card.append(b); }
+    box.append(card);
   });
 
   /* ---------- world map ---------- */
