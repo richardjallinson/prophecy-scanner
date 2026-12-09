@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:39:05Z",
+ "updated": "2026-12-09T00:54:12Z",
  "items": [
   {
    "title": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
@@ -60,6 +60,20 @@
  ],
  "world": [
   {
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "source": "The Guardian",
+   "published": "2026-12-09T00:37:21Z",
+   "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a…"
+  },
+  {
+   "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+   "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+   "source": "The Guardian",
+   "published": "2026-12-09T00:32:15Z",
+   "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding…"
+  },
+  {
    "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
    "source": "The Guardian",
@@ -100,20 +114,6 @@
    "source": "NPR",
    "published": "2026-12-09T00:00:54Z",
    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found."
-  },
-  {
-   "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
-   "source": "Al Jazeera",
-   "published": "2026-12-09T00:00:00Z",
-   "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh."
-  },
-  {
-   "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
-   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T23:49:34Z",
-   "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears."
   }
  ],
  "trump": [
@@ -234,6 +234,13 @@
  ],
  "saudi": [
   {
+   "title": "US Senate blocks bid to stop Trump's Saudi nuclear deal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg",
+   "source": "Reuters",
+   "published": "2026-12-09T00:35:24Z",
+   "summary": ""
+  },
+  {
    "title": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjAwREI1Yk1hbmI0WXFvWUxBUExqV3RiLVFySEtBQy13UG9wdUdIdXlWUmdaSG5uUnA1ZWRTWGhoV2RUZDJaQmxfM2FESzFwdTM0WmV2WUczVU0zajhvRnhDVVFrLXFDMm1OeUNULXFLRmQyU2xBeEJqZWlSaU5yM2Q4WVJEUnBBUk5hVmlvVzJGV0F0bWNLd0xNY21USXJOQmxhUHc4Y2FQVlBrR3FRekdwaDFkOWpjdVVtd2N0OTZSTG1l",
    "source": "The Times of Israel",
@@ -255,13 +262,6 @@
    "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh."
   },
   {
-   "title": "US Senate blocks bid to stop Trump's Saudi nuclear deal",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg",
-   "source": "Reuters",
-   "published": "2026-12-08T23:55:51Z",
-   "summary": ""
-  },
-  {
    "title": "Missile hits central Riyadh after Houthi tower threat, Reuters witness reports",
    "url": "https://www.jpost.com/middle-east/article-917561",
    "source": "Jerusalem Post",
@@ -269,7 +269,7 @@
    "summary": "A Reuters witness reported a missile heading toward central Riyadh and a loud blast after the Houthis threatened to attack a tower in the Saudi capital."
   },
   {
-   "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+   "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
    "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
    "source": "Al Jazeera",
    "published": "2026-12-08T23:49:34Z",
@@ -327,13 +327,6 @@
    "summary": ""
   },
   {
-   "title": "Arab and Muslim countries condemn Israeli storming of Al-Aqsa Mosque",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkRGY05ha2ZzNkVSaVp2cjE4SndEZ0JUU21VVE44cjRJcWFsLVNIdWVSTTJyUlZCazFiSGhkRjBpRVZmUi1MOHc5YjBsMnVDOE5OYXV6WDYxNWJLNldSa2NOMXZkdEJyRFpSbmZrUzZVdDhpMEdjNTFNakMtZlpCSl8yQUVCOGhwZkFyTXdFSmZxbFpub25UeGVLd05LMVlhV1BTbHpIdVNidlkwdHFaY9IBtgFBVV95cUxOaXlyOVYyZUdkZC1vTG9IeTBTREFIYjJwRGJQT0RUcXRES04teEJDSnJRZWY0d3FiUzVTbmFsdFIzTmp4N1VEcUx5MDhSQUIydGo5ZHYtbFduZ2lYM25yUGVDWE1ZMGdNdmtocm5mMnVoNXN4SXlNVl9HR1diVW81cDd4WVZIOUs2b1JNLXJvWW1EWmx0MHlCZFk0d3lpQkMtOW1XUEZSNXluRnJUV0F6aGwzT2RIQQ",
-   "source": "Al Jazeera",
-   "published": "2026-07-23T07:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Ashkenazi chief rabbi reiterates Jewish law ban on ascending the Temple Mount",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNczc2Sk1ZZnU1aGtEaDBxMG9QUnBjV01zb0oxdHJRYWI4NTFDVU5LdHhsRnFIdnVqd2JzWTdEU0FNYkpTSGR0Vkk5X3pmcVA3MTdTeTFNclZwYXFYMC14LV82QUh0VUowazF0OTdjeGs3d2s3dllCV3NJYUV5X04yblJLRUNaUWpiMUQ5TWFhZkVVSVJiOWZ3M0Z3SjRUUzMxOXZzenBkVzh5TzZ4U2ktQ2tsRk02cC1fY0ZJdlJhanY",
    "source": "The Times of Israel",
@@ -345,6 +338,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTJSOG9WNk5EbVZMZnNZMlp1dHVsNEpYdVd1M2dKUU5rbXVPTGF6ZWlRa1hxTGg3dlZWNUlmN3lfQlVDbEQ1Y002c2RWT0tZNE92SFd4QzFYWHV1ZVM4OGFuU2RDVXRRZHdHRUZFeWxDZGFEME5ISEw1YWZmNEFtUUZkSlNaTEE5c0otVWlzZHpEMEVWdG03OHE4cnZBSzBiZUZPaFg0aXB3Z9IBrwFBVV95cUxQLWYzU3ZaT0VPZEhSNGtCel9RZnJrQUxVWnFYdGthb3U4dUNONDV4SlQ2ZWlJWXJNbndGblNMekk1cG5IeDZCWnBicmNWallaaGFYTDNpTUZaYTdRSTZtdkV3bHFPdGxrTzB4LV9EdDc1Mmp4OWNqRkh3WW9JZ0d6NmRCaFB2SVdJeFdvNnJXeW81WFV4S1RhbGJuT3VLU25hTGxaQzdiQ1pyWjUweW1Z",
    "source": "Al Jazeera",
    "published": "2026-03-05T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Israel's Ben-Gvir prays at Al-Aqsa mosque compound, urges 'Gaza victory'",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUDhmakVDOVpZYXB4YWFRd1ZTVUo4WXFnWDR6bnlBWW91M3Z5NFUyTk1ZT0JmTXhmRzZBNlBEY013RzdncjFDbm4xVnpaVVRfWllmWElXVFdZVG91SnlFSEZfTElKTXhiUDNkMVIzSGxaVmVIbzJfclpLWFJIa3dyNnJzeVo2aWxLeGM5dTdGSlkwYjhub3ZMOFpPR3JrZVRNWFhUdENOUkFEZlQzN2JsZTl3",
+   "source": "Reuters",
+   "published": "2025-10-08T07:00:00Z",
    "summary": ""
   }
  ],
