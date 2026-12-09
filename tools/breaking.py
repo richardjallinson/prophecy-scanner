@@ -190,4 +190,16 @@ try:  # keep the old "updated" time when nothing changed, so the file only chang
         out["updated"] = old.get("updated", now)
 except Exception:
     pass
+try:  # comments the scans write for each tab (comments.json); dropped when older than 30 hours
+    c = json.load(open("comments.json"))
+    at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
+    if (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 30 * 3600:
+        tabs = ("israel", "world", "trump", "iran", "saudi", "temple", "ruchina")
+        notes = {k: str((c.get("tabs") or {}).get(k) or "").strip()[:700] for k in tabs}
+        notes = {k: v for k, v in notes.items() if v}
+        if notes:
+            out["notes"] = notes
+            out["notesAt"] = c.get("at")
+except Exception:
+    pass
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)

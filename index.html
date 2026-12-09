@@ -374,6 +374,7 @@ body::before{background:#020f25}
 .cm-filt[open] summary::after{transform:rotate(-90deg)}
 .cm-filt[open]{padding-bottom:14px}
 .cm-filt>*+*{margin-top:10px}
+.cm-brknote{border-left:4px solid #f5c542}.cm-brknote p{margin:0 0 6px}.cm-brknote p:last-child{margin:0}.cm-brknote-h{font:800 13px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f5c542}
 </style>
 
 <div class="cm">
@@ -470,6 +471,7 @@ body::before{background:#020f25}
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
     <div class="cm-card"><h2 style="margin:0 0 4px" data-draw="brk-title">Breaking Israel</h2><p class="cm-muted" style="margin:0" data-draw="brk-desc">—</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
     <div class="cm-chips" data-draw="brk-chips" role="group" aria-label="Choose a news list"></div>
+    <div class="cm-card cm-brknote" data-draw="brk-note" style="display:none"></div>
     <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
 
@@ -932,11 +934,17 @@ body::before{background:#020f25}
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
-    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
+    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
   }
+  dash.draw('brk-note', box => {
+    const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
+    box.replaceChildren(); box.style.display = n ? '' : 'none'; if (!n) return;
+    box.append(el('p', 'cm-brknote-h', 'Comment'), el('p', '', n));
+    if (BRK.notesAt) box.append(el('p', 'cm-muted', 'From the scan of ' + fmtET(BRK.notesAt)));
+  });
   dash.draw('brk-upd', e => { e.textContent = BRK && BRK.updated ? 'Last checked ' + fmtET(BRK.updated) : '—'; });
   dash.draw('breaking', box => {
     if (!BRK || Date.now() - brkAt > 120000) { if (Date.now() - brkAt > 5000) loadBrk(); }
