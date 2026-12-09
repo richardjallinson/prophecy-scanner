@@ -3,7 +3,7 @@
   items  = Israel (Times of Israel, Jerusalem Post)
   world  = World (BBC, CBC, NPR, CBS, ABC, Fox, plus AP, CNN, Politico and NBC via Google News); free-to-read outlets only, at most 2 per outlet
   trump  = stories that name Trump (NPR, CBS, ABC, Fox, Politico, BBC, CBC, plus AP, CNN and NBC via Google News)
-  iran, saudi, temple, ruchina = topic lists drawn from all the feeds above plus a Google News search per topic
+  iran, saudi, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each; older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
@@ -60,6 +60,9 @@ TOPICS = {
                [gnews("%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22", 7)]),
     "ruchina": (re.compile(r"\b(Russia\w*|Kremlin|Putin|Moscow|Lavrov|China|Beijing|Xi Jinping|Taiwan)\b", re.I),
                 [gnews("Russia+Putin+OR+China+Xi")]),
+    # Case-sensitive on purpose: "AI" as a word, not "ai" inside names.
+    "ai": (re.compile(r"\b(AI|A\.I\.|[Aa]rtificial [Ii]ntelligence|OpenAI|ChatGPT|Anthropic|Gemini|DeepMind|Nvidia|[Ss]uperintelligen\w*|AGI|[Cc]hatbots?|[Dd]eepfakes?|[Ll]arge language models?|xAI|Grok|Copilot)\b"),
+           [gnews("%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22")]),
 }
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
@@ -194,7 +197,7 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
     if (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 30 * 3600:
-        tabs = ("israel", "world", "trump", "iran", "saudi", "temple", "ruchina")
+        tabs = ("israel", "world", "trump", "iran", "saudi", "temple", "ruchina", "ai")
         notes = {k: str((c.get("tabs") or {}).get(k) or "").strip()[:700] for k in tabs}
         notes = {k: v for k, v in notes.items() if v}
         if notes:

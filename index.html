@@ -553,7 +553,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 <script>
 {
   const TARGET = Date.UTC(2027, 7, 14);
-  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple'];
+  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple', 'Image of the beast (AI)'];
   const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const rowsOf = id => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : null; };
   const list = v => Array.isArray(v) ? v : (typeof v === 'string' && v ? (() => { try { const x = JSON.parse(v); return Array.isArray(x) ? x : [v]; } catch { return [v]; } })() : []);
@@ -564,7 +564,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     'Mystery Babylon (EU)': {ico: '♛\uFE0E', c: '#c38bff'},
     'King of the north (Russia)': {ico: '▲', c: '#6ec6ff'},
     'Kings of the east (China)': {ico: '☀\uFE0E', c: '#ff9f43'},
-    'Third Temple': {ico: '⌂', c: '#f5c542'}
+    'Third Temple': {ico: '⌂', c: '#f5c542'},
+    'Image of the beast (AI)': {ico: '◉', c: '#3ee0e0'}
   };
   const mkBadge = (m, cls) => { const b = el(cls === 'chip' ? 'button' : 'span', cls === 'chip' ? 'cm-chip mk' : 'cm-tag mk'); const d = MK[m]; if (d) { b.style.setProperty('--mc', d.c); b.append(el('span', 'mk-ico', d.ico)); } b.append(document.createTextNode(m)); return b; };
   window.cm = {
@@ -944,11 +945,12 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     iran: ['Iran', 'The latest 8 stories about Iran (the war, Hormuz, strikes and talks) from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.'],
     saudi: ['Saudi Arabia', 'The latest 8 stories about Saudi Arabia, normalization and the Abraham Accords, from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.'],
     temple: ['Temple Mount', 'The latest stories about the Temple Mount, Al-Aqsa and the Temple Institute from the past week, newest first. These are rarer, so the list may be short. Checked about every 15 minutes.'],
+    ai: ['AI', 'The latest 8 stories about artificial intelligence (new models, AI agents, safety warnings, regulation and deepfakes) from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.'],
     ruchina: ['Russia / China', 'The latest 8 stories about Russia and China (Putin, Xi, Ukraine, Taiwan), from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.']};
-  const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina'};
+  const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China'], ['ai', 'AI']].forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
