@@ -26,6 +26,14 @@
       "met_if": "Saudi Arabia and Israel are publicly reported (by more than one major outlet) to be in formal, direct normalization negotiations by this date."
     },
     {
+      "id": "board-of-peace-mandate",
+      "due": "2027-05-31",
+      "label": "Board of Peace given a formal role beyond Gaza",
+      "points": 3,
+      "status": "upcoming",
+      "met_if": "The Board of Peace is publicly reported (by more than one major outlet) to have formally taken on a role beyond Gaza by this date: authority over another conflict, a regional security arrangement involving Israel, or a wider mandate formally adopted by its members. Talk of it replacing the United Nations, without a formal step, does not count."
+    },
+    {
       "id": "g7-summit",
       "due": "2027-06-30",
       "label": "G7 summit held under US chair (watch for ten)",
