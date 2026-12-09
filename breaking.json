@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:16:29Z",
+ "updated": "2026-12-09T12:31:38Z",
  "items": [
   {
    "title": "Eisenkot coalition deal pledges Oct. 7 inquiry, haredi veto on religious affairs, new IDF draft law",
@@ -37,13 +37,6 @@
    "summary": "The protesters also shut roads in southern and northeastern Lebanon, and the army is working to reopen them, Lebanon's National News Agency (NNA) reported."
   },
   {
-   "title": "Israel, Lebanon to hold military-to-military talks by video tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFQc00xTVctcC1vRnVPVUZpc2dWdy11bDRzU1hvSmFYaW9rX1pBTS1YWEI5ZHFnTUVDanhZQnR6Sm1ha2tpdEhraHJ0OERZZmVObDBIZjFveHhNLWMyLXpVTHI2Q0draDZXNzBLaC01Z3FiTjA0YTdTZHJTTlhncDd0QkFkaVFOZ1JBNUM5Tjlfa19iVEk4OU9Fa2tMbHpxUGtCZS1oS2czY2R0TEVpeTRNdw",
-   "source": "Times of Israel",
-   "published": "2026-12-09T10:29:37Z",
-   "summary": ""
-  },
-  {
    "title": "‘Fear of losing man I love’: Egypt makes Christian convert wait months for life-or death verdict",
    "url": "https://www.jpost.com/middle-east/article-917609",
    "source": "Jerusalem Post",
@@ -56,9 +49,30 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T10:14:54Z",
    "summary": "According to KAN, Israeli sources have directed the blame at Jordan, claiming that the delays are tied to payments made to forces on the other side of the border."
+  },
+  {
+   "title": "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis",
+   "url": "https://www.jpost.com/middle-east/article-917607",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T09:53:15Z",
+   "summary": "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis"
   }
  ],
  "world": [
+  {
+   "title": "Iran implements shutdown to save energy, curb flu amid economic pressure",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
+   "source": "CBS News",
+   "published": "2026-12-09T12:17:51Z",
+   "summary": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter."
+  },
+  {
+   "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+   "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo",
+   "source": "BBC News",
+   "published": "2026-12-09T12:16:54Z",
+   "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them."
+  },
   {
    "title": "Costa Rica makes historic drug seizure in Pacific, aided by U.S.",
    "url": "https://www.cbsnews.com/news/costa-rica-record-drug-seizure-pacific-coast-us-help/",
@@ -72,13 +86,6 @@
    "source": "NPR",
    "published": "2026-12-09T12:10:33Z",
    "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China."
-  },
-  {
-   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkNzZDIweGxlZlFuaF9zZlp3RFU4cjVPbnFrMmM5ZWp1V3JpYjdyVjZKUDdPRTdLZy1aYUFrdkFPdXl6LVZfbU9lRTl4cWdkYVVKTUkwX1NQYmxwNjRTcnFjajNNbktzcmVYU3Z0dThTOWhENXRwVjJIa1JsVDlOWklfT04yTFZ3S0dJamJLUWwwN29rMElwYmtINA",
-   "source": "AP News",
-   "published": "2026-12-09T11:50:00Z",
-   "summary": ""
   },
   {
    "title": "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl",
@@ -107,13 +114,6 @@
    "source": "Fox News",
    "published": "2026-12-09T11:00:52Z",
    "summary": "An Iran expert warns the Islamic Republic is ramping up repression ahead of the first anniversary of anti-regime protests as Trump's pressure builds."
-  },
-  {
-   "title": "Russian court sentences US man to 10 years and six months in prison for drug smuggling, state media reports",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmUGxGRXJUUGU0RFFXU2QtdGxhbDkzdHVFbUZYeFJ2cEQtUEwtWEdLZmw0dTJUYmctTlJ0ZWlEbE16NkYxaHlvelM4YXh0cExienJhUXFmRVhhYlNYV2RqLWNPV0ozbFpPMkQ1QWlWRGhUUDZYSWM1M1Vqc3BoZw",
-   "source": "CNN",
-   "published": "2026-12-09T10:48:46Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -176,6 +176,13 @@
  ],
  "iran": [
   {
+   "title": "Iran implements shutdown to save energy, curb flu amid economic pressure",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
+   "source": "CBS News",
+   "published": "2026-12-09T12:17:51Z",
+   "summary": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter."
+  },
+  {
    "title": "UK says Iranian state actors likely carried out July cyberattack",
    "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
    "source": "ABC News",
@@ -223,13 +230,6 @@
    "source": "CBC News",
    "published": "2026-12-09T09:36:59Z",
    "summary": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark."
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-   "source": "NPR",
-   "published": "2026-12-09T08:40:12Z",
-   "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
   }
  ],
  "saudi": [
@@ -246,6 +246,13 @@
    "source": "BBC News",
    "published": "2026-12-09T10:33:42Z",
    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+  },
+  {
+   "title": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw",
+   "source": "NBC News",
+   "published": "2026-12-09T09:59:00Z",
+   "summary": ""
   },
   {
    "title": "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis",
@@ -280,13 +287,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR",
    "source": "AP News",
    "published": "2026-12-09T08:19:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Smoke seen rising near Riyadh’s Kingdom Center Tower after suspected Houthi attack",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVNPa1d3SkF4UW1wZUhRZWdlM0ZXVDVHYzY5MF9FVjR4c2NiTnpZYlpsUVY5ME9UNGZXbVdLdmV2a0FpN3lkQ1J4aWZYcmg0Nkw3aFBuNnhMZE4yb3RTanljZDFiYkFpR1hUZzZNVDVIX3BFdEtLNDNIS183UHZjVmo0eWdGTTVuSkRsQW1yaFZUN2M0NkNBRzZFSHQ4VWxIZmwwdXJSYVpfeEd4RnV6dg",
-   "source": "CNN",
-   "published": "2026-12-09T07:54:31Z",
    "summary": ""
   }
  ],
@@ -371,7 +371,7 @@
    "summary": ""
   },
   {
-   "title": "Russian court sentences US man to 10 years and six months in prison for drug smuggling, state media reports",
+   "title": "Russian court sentences US man to 10 years and six months in prison for drug smuggling",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmUGxGRXJUUGU0RFFXU2QtdGxhbDkzdHVFbUZYeFJ2cEQtUEwtWEdLZmw0dTJUYmctTlJ0ZWlEbE16NkYxaHlvelM4YXh0cExienJhUXFmRVhhYlNYV2RqLWNPV0ozbFpPMkQ1QWlWRGhUUDZYSWM1M1Vqc3BoZw",
    "source": "CNN",
    "published": "2026-12-09T10:48:46Z",
@@ -429,17 +429,17 @@
    "summary": ""
   },
   {
+   "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oM0ZyRjg2NWxOaVAxSFRGQVFLeV81QWw4dUkweEhvWFRUVlVnd2thUGZ4eHMxQUdEZkM3X1hKVlU4UGFocXJrRlJiYnU4c2k1dVVUWFRHOUthUng0M3E1U3paNnR3bXdzOWpQUjBxSy1GenQ2",
+   "source": "CBS News",
+   "published": "2026-12-09T04:54:00Z",
+   "summary": ""
+  },
+  {
    "title": "Scott Jennings on Nvidia scandal: Have 'a little patience here'",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUZFQmRYd2NBTkZ5YUpsSHFETEN3b3hoWVZKdVdDV0hhLXpfQWtCaHg1Tm9fQVFMa2VTTWN0SmhrVHdfY3doaGZSTC1KXy1vdS1tMF9lamttNW5lRnBpdU9uVWNrSVVWNnN0U2ZDekxpTk0yQ2xrbE8tNk1aLVF4MF83WjJLOTRZb1hDNHNVd1pudktJZmI3SzNKVjRQMnltaUxkVWlFQVdLdw",
    "source": "CNN",
    "published": "2026-12-09T03:35:12Z",
-   "summary": ""
-  },
-  {
-   "title": "Dec. 8: Deadly elementary school shooting, Nvidia chips smuggling charges",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObF9uQ1ZxU3BVR3RhYmJaNGM3c3lDM1gzUHdaUm9wQW9BQTdhdmY0MEtDNldnLW5kckxWMTJyLTk5OHlwNTBKczdmdHlXems2YkNjQ0prNkVQb0NvNmpKaFpVX1piYzV6aEoxSk9vZFlBZGxfV3cxRllCNHlMcEJwaDUwdTk5cHFZbFFUakZDOXBHWDBTUnUyeGN6bzZZTnNz",
-   "source": "NBC News",
-   "published": "2026-12-09T03:24:59Z",
    "summary": ""
   },
   {
@@ -457,11 +457,11 @@
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   },
   {
-   "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
-   "url": "https://www.cbsnews.com/video/trump-administration-makes-strongest-allegations-yet-nvidia-chips-illegally-sent-china/",
-   "source": "CBS News",
-   "published": "2026-12-09T00:55:11Z",
-   "summary": "A Chinese electronics executive is accused of diverting billions of dollars worth of technology containing Nvidia AI chips to China, according to a newly unsealed indictment from the Justice Department. It's the clearest illegal…"
+   "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjBxU1hNNXNUZ0RRMDQtZm5XV0daOUtUaGEzcFpvVVZVbU43bU05dE9pd3NGWDhhQW9IN1hYWEdqWWctYy1FcFpjSk5ramk5d2JuTHA1bU13SGQ4TVg0NG1PQTdGOTVaWHdYcV83NVBzYVBxa1FNZlh4dEprd1JRN082SDNzMTNqT0N0TWt5SUhrdmpkNVBGN1RrME9ydmlSX1FjdlBzRQ",
+   "source": "AP News",
+   "published": "2026-12-09T00:32:00Z",
+   "summary": ""
   }
  ],
  "notes": {
