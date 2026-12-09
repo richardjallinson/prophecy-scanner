@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T07:43:28Z",
+ "updated": "2026-12-09T07:58:36Z",
  "items": [
+  {
+   "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk",
+   "source": "Times of Israel",
+   "published": "2026-12-09T07:56:25Z",
+   "summary": ""
+  },
   {
    "title": "Iran closely monitoring differences between Netanyahu, Eisenkot amid US pressure, expert says",
    "url": "https://www.jpost.com/middle-east/iran-news/article-917586",
@@ -49,16 +56,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T05:50:32Z",
    "summary": "Officials within the security establishment further assess that the US administration does not intend to wait much longer for the implementation of the process."
-  },
-  {
-   "title": "Airlines flew an extra 73.3 million km to avoid Middle East airspace during Iran war, IATA says",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917574",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T05:48:05Z",
-   "summary": "Flights studied averaged 461 km farther and 22 minutes longer in the air than their monthly benchmarks in March, though by October those gaps had narrowed to 19 km and 6 minutes."
   }
  ],
  "world": [
+  {
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "source": "BBC News",
+   "published": "2026-12-09T07:55:55Z",
+   "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
+  },
   {
    "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died",
    "url": "https://abcnews.com/International/wireStory/japanese-police-investigating-shooting-dental-clinic-hiroshima-2-138775581",
@@ -107,13 +114,6 @@
    "source": "AP News",
    "published": "2026-12-09T05:54:00Z",
    "summary": ""
-  },
-  {
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-   "source": "BBC News",
-   "published": "2026-12-09T05:46:52Z",
-   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
   }
  ],
  "trump": [
@@ -176,6 +176,20 @@
  ],
  "iran": [
   {
+   "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk",
+   "source": "Times of Israel",
+   "published": "2026-12-09T07:56:25Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "source": "BBC News",
+   "published": "2026-12-09T07:55:55Z",
+   "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
+  },
+  {
    "title": "Iran closely monitoring differences between Netanyahu, Eisenkot amid US pressure, expert says",
    "url": "https://www.jpost.com/middle-east/iran-news/article-917586",
    "source": "Jerusalem Post",
@@ -197,13 +211,6 @@
    "summary": ""
   },
   {
-   "title": "Iran declares public shutdown over flu outbreak and gas shortages",
-   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "source": "BBC News",
-   "published": "2026-12-09T05:21:32Z",
-   "summary": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure."
-  },
-  {
    "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
    "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
    "source": "Fox News",
@@ -223,13 +230,6 @@
    "source": "CBS News",
    "published": "2026-12-08T22:31:19Z",
    "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois."
-  },
-  {
-   "title": "US announces raft of new Iran sanctions, vows ‘devastating response’ if Tehran reacts",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDkzb0JLclFwenQ1OXZ5bU9XZU1Wd0FJY2pxSHQtLW41YmZCbWR0Y0V1UGVtNnBQN1FyWTFGdEE4amlELXVKVTlUUzl6MmRjRk83dG96Q0p3TWV4TFg5cloyVUFvbEZXd2VvRHVKamM0c0tab3ltejU2UUZYWk56bGdaZ3ZQUHVscVBWb2dSeXEyOTV0STBoM25BenhRcExfV2w4RGFtS2RoWEN1S1E1WnVJdw",
-   "source": "Times of Israel",
-   "published": "2026-12-08T18:07:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -350,6 +350,13 @@
  ],
  "ruchina": [
   {
+   "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+   "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
+   "source": "Fox News",
+   "published": "2026-12-09T07:49:02Z",
+   "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings."
+  },
+  {
    "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
    "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
    "source": "BBC News",
@@ -369,13 +376,6 @@
    "source": "CBS News",
    "published": "2026-12-09T02:07:56Z",
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
-  },
-  {
-   "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
-   "url": "https://www.foxnews.com/world/us-australia-conduct-secretive-hypersonic-missile-tests-china-expands-military-might",
-   "source": "Fox News",
-   "published": "2026-12-09T02:04:52Z",
-   "summary": "Australia confirms hypersonic cruise missile tests with the U.S. Air Force, nine months after reports of secretive trials at the Woomera Test Range."
   },
   {
    "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
@@ -407,6 +407,13 @@
   }
  ],
  "ai": [
+  {
+   "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+   "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
+   "source": "Fox News",
+   "published": "2026-12-09T07:49:02Z",
+   "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings."
+  },
   {
    "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oM0ZyRjg2NWxOaVAxSFRGQVFLeV81QWw4dUkweEhvWFRUVlVnd2thUGZ4eHMxQUdEZkM3X1hKVlU4UGFocXJrRlJiYnU4c2k1dVVUWFRHOUthUng0M3E1U3paNnR3bXdzOWpQUjBxSy1GenQ2",
@@ -454,13 +461,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzFlSkRqWEZlbXQybzZPVEF3WmQtREJLb3l0TnFvcENNYWppcHBJMVRsNEpZOE9CRVY1YkdVN2NVdlVFY0dhdnRLdW5VS0o1VnpiaXhnaXI1V1kwOFUyUWJmTWpZWi02S3puZW40RDV2RkdYVFl2UXVxN0ZaWXRmTVBCYWZQY2hRb0dzSmRmNFI1bC1Z",
    "source": "Politico",
    "published": "2026-12-08T19:32:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw",
-   "source": "CNN",
-   "published": "2026-12-08T19:05:00Z",
    "summary": ""
   }
  ]
