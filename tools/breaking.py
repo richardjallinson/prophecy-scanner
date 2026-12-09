@@ -242,4 +242,11 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
                 out["noteLinks"] = links
 except Exception:
     pass
+try:  # "this week so far" (week.json, rewritten by each morning scan); dropped when older than 8 days
+    w = json.load(open("week.json"))
+    at = datetime.datetime.fromisoformat(str(w.get("at", "")).replace("Z", "+00:00"))
+    if str(w.get("text") or "").strip() and (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 8 * 86400:
+        out["week"] = {"at": w.get("at"), "weekOf": str(w.get("weekOf") or "")[:80], "title": "This week so far", "text": str(w["text"])[:6000]}
+except Exception:
+    pass
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
