@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:04:10Z",
+ "updated": "2026-12-09T16:19:20Z",
  "items": [
   {
    "title": "IDF says troops raided home of top Hezbollah commander killed in 2024",
@@ -88,6 +88,20 @@
  ],
  "world": [
   {
+   "title": "Young girl wounded in U.K. knife attack gets top award for bravery",
+   "url": "https://www.cbsnews.com/news/uk-southport-stabbing-attack-wounded-girl-george-cross-award-bravery/",
+   "source": "CBS News",
+   "published": "2026-12-09T16:10:09Z",
+   "summary": "A girl who was seriously wounded as she tried to protect younger children from a knife-wielding attacker has received Britain's highest civilian honor for bravery."
+  },
+  {
+   "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
+   "source": "AP News",
+   "published": "2026-12-09T16:06:00Z",
+   "summary": ""
+  },
+  {
    "title": "EU rolls out economic defenses aimed at China in all but name",
    "url": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101",
    "source": "ABC News",
@@ -137,25 +151,11 @@
    "summary": "Protests have erupted across Beirut after Lebanon's government referred a massive seizure of Hezbollah-linked explosives to the country's highest security court for the first time. With Israeli troops still occupying southern Lebanon…"
   },
   {
-   "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWdJOC01QlEtR2F4MDREbXJLZHFOWExodTA0M3I2VUkwMS1NVDM5Y0NSdEM2emhKTm9XRkhYYlU1MjJTdUxoZ093U0xlQWdULUdLVkJ4Nm1lcFFBUjNaVkJ4bEJzRGdpdmMwRTBYUEIyNlBSdzR2aVBGTkxfSVhZTGFuNkpxWjNBd29Nc0pFeENzY29peTg2SURZbEdqRXliQXo4",
-   "source": "AP News",
-   "published": "2026-12-09T15:03:00Z",
-   "summary": ""
-  },
-  {
    "title": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28",
    "source": "CNN",
    "published": "2026-12-09T14:32:54Z",
    "summary": ""
-  },
-  {
-   "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
-   "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
-   "source": "CBS News",
-   "published": "2026-12-09T14:26:45Z",
-   "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
   },
   {
    "title": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
@@ -260,6 +260,13 @@
  ],
  "iran": [
   {
+   "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
+   "source": "AP News",
+   "published": "2026-12-09T16:06:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran orders nationwide shutdown to save energy amid fuel shortages",
    "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
    "source": "CBS News",
@@ -292,13 +299,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR",
    "source": "AP News",
    "published": "2026-12-09T14:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
-   "source": "AP News",
-   "published": "2026-12-09T14:41:00Z",
    "summary": ""
   },
   {
@@ -346,17 +346,17 @@
  ],
  "saudi": [
   {
+   "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
+   "source": "AP News",
+   "published": "2026-12-09T16:06:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR",
    "source": "AP News",
    "published": "2026-12-09T14:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
-   "source": "AP News",
-   "published": "2026-12-09T14:41:00Z",
    "summary": ""
   },
   {
@@ -490,18 +490,18 @@
    "summary": "Residents in the southern Ukrainian city of Zaporizhzhia say increased Russian missile, drone and bomb attacks are making their lives more difficult and increasingly miserable. CBC’s Briar Stewart breaks down how the city is fortifying…"
   },
   {
+   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkNzZDIweGxlZlFuaF9zZlp3RFU4cjVPbnFrMmM5ZWp1V3JpYjdyVjZKUDdPRTdLZy1aYUFrdkFPdXl6LVZfbU9lRTl4cWdkYVVKTUkwX1NQYmxwNjRTcnFjajNNbktzcmVYU3Z0dThTOWhENXRwVjJIa1JsVDlOWklfT04yTFZ3S0dJamJLUWwwN29rMElwYmtINA",
+   "source": "AP News",
+   "published": "2026-12-09T11:50:00Z",
+   "summary": ""
+  },
+  {
    "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
    "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
    "source": "ABC News",
    "published": "2026-12-09T11:18:57Z",
    "summary": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow"
-  },
-  {
-   "title": "Dutch minister heads to Washington in last-ditch bid to halt ban on selling chip machines to China",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0FmTnEzXzllS2VXanJadjJoektBQXVrZDh0ekdVbi1HTm9DRS1ZcTRvSDMwYU9vUlNaTzhYSjJGZlVRNE5rdXdKZUx6d0ZLVUx2NUlXcm02WENoaDFMM3dxSTEtU2oxMXZhMFFFMExyRUN6YzRjb0w1OFpNcWdEc2IzTnRmQU9RSENDTEM2V2g2SV81WDV4c2JnRnVXZ0U2a1BrNlpnQ1BDMTlPLTZF",
-   "source": "AP News",
-   "published": "2026-12-09T11:11:00Z",
-   "summary": ""
   },
   {
    "title": "Russian court sentences US man to 10 years and six months in prison for drug smuggling",
@@ -516,13 +516,6 @@
    "source": "CBS News",
    "published": "2026-12-09T10:48:28Z",
    "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\""
-  },
-  {
-   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHBFUFh1VG9rRExlTXpKR3dGZkxwNmhtYktxVjhRZUI2Z1JEeUlkWGYwdDZTbGR4eFQ1MUxiNkFvazdSTS1kNVFHQ0dabXMteGNfZC10M3o4MGRRM1loMVFnRDJpWG80TXBBY1dkYnZlQnNYbW04eTZBaHJTMnpyZ0IwZ0ZuQW4yb1hGX2NVSUVsREQteGNxaHpHOENKbzZQbTBqWVZDUmNiLXZoQWpBOC1SX2x4Zw",
-   "source": "NBC News",
-   "published": "2026-12-09T10:39:37Z",
-   "summary": ""
   },
   {
    "title": "Trump’s incoming press secretary once slammed him as unfit, a draft-dodger and a Putin ally",
@@ -544,6 +537,13 @@
    "source": "NBC News",
    "published": "2026-12-09T09:24:58Z",
    "summary": ""
+  },
+  {
+   "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+   "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
+   "source": "Fox News",
+   "published": "2026-12-09T07:49:02Z",
+   "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings."
   }
  ],
  "ai": [
@@ -583,7 +583,7 @@
    "summary": ""
   },
   {
-   "title": "Scott Jennings on Nvidia scandal: Have ‘a little patience here’",
+   "title": "Scott Jennings on Nvidia scandal: Have 'a little patience here'",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUZFQmRYd2NBTkZ5YUpsSHFETEN3b3hoWVZKdVdDV0hhLXpfQWtCaHg1Tm9fQVFMa2VTTWN0SmhrVHdfY3doaGZSTC1KXy1vdS1tMF9lamttNW5lRnBpdU9uVWNrSVVWNnN0U2ZDekxpTk0yQ2xrbE8tNk1aLVF4MF83WjJLOTRZb1hDNHNVd1pudktJZmI3SzNKVjRQMnltaUxkVWlFQVdLdw",
    "source": "CNN",
    "published": "2026-12-09T03:35:12Z",
@@ -653,5 +653,11 @@
    "source": "ABC News",
    "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253"
   }
+ },
+ "week": {
+  "at": "2026-12-09T15:50:00Z",
+  "weekOf": "Week of Mon Dec 7, 2026",
+  "title": "This week so far",
+  "text": "Meter: 55% toward 2027, unchanged since Monday. The Iran factor moved to mixed on Tuesday.\n\nBiggest stories\n• Eisenkot formally notified the Knesset that he has a government; the confidence vote must come by Mon Dec 14. ([Ynet](https://www.ynetnews.com/article/hjmkmk4lqg))\n• UTJ's rabbis let the party negotiate, but its deal with Eisenkot is still unsigned. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/leaving-coalition-talks-utjs-goldknopf-says-deal-with-yashar-still-not-signed/))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n• A Houthi projectile hit Riyadh's Kingdom Tower, injuring 13. ([Fox News](https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation))\n• Trump said the US \"no longer needs to deal with\" Iran. ([Jerusalem Post](https://jpost.com/middle-east/iran-news/article-917456))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president said AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• Mystery Babylon (EU): the AfD's Siegmund was sworn in as Saxony-Anhalt premier, Germany's first far-right state leader. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/merz-says-democracy-still-strong-as-far-right-leader-sworn-in-after-interruption/))"
  }
 }
