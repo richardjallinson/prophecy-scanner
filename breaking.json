@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:15:51Z",
+ "updated": "2026-12-09T11:31:01Z",
  "items": [
   {
    "title": "Israeli man sentenced to almost five years in prison after having contact with an Iranian agent",
@@ -14,6 +14,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T10:45:58Z",
    "summary": "The protesters also shut roads in southern and northeastern Lebanon, and the army is working to reopen them, Lebanon's National News Agency (NNA) reported."
+  },
+  {
+   "title": "Israel, Lebanon to hold military-to-military talks by video tomorrow",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFQc00xTVctcC1vRnVPVUZpc2dWdy11bDRzU1hvSmFYaW9rX1pBTS1YWEI5ZHFnTUVDanhZQnR6Sm1ha2tpdEhraHJ0OERZZmVObDBIZjFveHhNLWMyLXpVTHI2Q0draDZXNzBLaC01Z3FiTjA0YTdTZHJTTlhncDd0QkFkaVFOZ1JBNUM5Tjlfa19iVEk4OU9Fa2tMbHpxUGtCZS1oS2czY2R0TEVpeTRNdw",
+   "source": "Times of Israel",
+   "published": "2026-12-09T10:29:37Z",
+   "summary": ""
   },
   {
    "title": "‘Fear of losing man I love’: Egypt makes Christian convert wait months for life-or death verdict",
@@ -49,16 +56,23 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T09:49:52Z",
    "summary": "Dozens of Elected Officials from Around the World Sign Petition Declaring “Friends Don’t Sanction Friends”, opposing sanctions against Israel and pledging support for Judea and Samaria."
-  },
-  {
-   "title": "Elon Musk agreed to grant Hamas Starlink access for humanitarian purposes, his father claims",
-   "url": "https://www.jpost.com/international/article-917602",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T09:38:01Z",
-   "summary": "Errol Musk claimed he persuaded his son to grant Hamas access to satellite internet for humanitarian purposes, though no independent evidence supports his account."
   }
  ],
  "world": [
+  {
+   "title": "UK says Iranian state actors likely carried out July cyberattack",
+   "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+   "source": "ABC News",
+   "published": "2026-12-09T11:28:32Z",
+   "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company"
+  },
+  {
+   "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+   "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+   "source": "ABC News",
+   "published": "2026-12-09T11:25:29Z",
+   "summary": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era"
+  },
   {
    "title": "TikTok first company to be fined under Australia's social media ban",
    "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
@@ -100,23 +114,16 @@
    "source": "AP News",
    "published": "2026-12-09T10:13:00Z",
    "summary": ""
-  },
-  {
-   "title": "Syrians celebrate the anniversary of the fall of a dictator",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-   "source": "NPR",
-   "published": "2026-12-09T10:00:00Z",
-   "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary"
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
-   "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773",
-   "source": "CBC News",
-   "published": "2026-12-09T09:36:59Z",
-   "summary": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark."
   }
  ],
  "trump": [
+  {
+   "title": "Supreme Court weighing Trump's \"third-country\" deportation policy",
+   "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+   "source": "CBS News",
+   "published": "2026-12-09T11:23:41Z",
+   "summary": "The Supreme Court is hearing arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\""
+  },
   {
    "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
    "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
@@ -165,16 +172,16 @@
    "source": "CNN",
    "published": "2026-12-09T08:48:53Z",
    "summary": ""
-  },
-  {
-   "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
-   "url": "https://abcnews.com/Politics/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776790",
-   "source": "ABC News",
-   "published": "2026-12-09T07:30:29Z",
-   "summary": "Miami has become a gathering place for the world’s power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week’s Group of 20 summit"
   }
  ],
  "iran": [
+  {
+   "title": "UK says Iranian state actors likely carried out July cyberattack",
+   "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+   "source": "ABC News",
+   "published": "2026-12-09T11:28:32Z",
+   "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company"
+  },
   {
    "title": "Israeli man sentenced to almost five years in prison after having contact with an Iranian agent",
    "url": "https://www.jpost.com/israel-news/article-917619",
@@ -223,13 +230,6 @@
    "source": "ABC News",
    "published": "2026-12-09T09:03:55Z",
    "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court"
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-   "source": "NPR",
-   "published": "2026-12-09T08:40:12Z",
-   "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
   }
  ],
  "saudi": [
@@ -350,6 +350,13 @@
  ],
  "ruchina": [
   {
+   "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+   "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+   "source": "ABC News",
+   "published": "2026-12-09T11:18:57Z",
+   "summary": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow"
+  },
+  {
    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
    "source": "CBS News",
@@ -397,13 +404,6 @@
    "source": "AP News",
    "published": "2026-12-09T00:30:00Z",
    "summary": ""
-  },
-  {
-   "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-   "source": "NPR",
-   "published": "2026-12-08T23:15:44Z",
-   "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night."
   }
  ],
  "ai": [
