@@ -545,7 +545,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="signs" data-panel="signs" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, wild weather, riots and civil unrest, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">Signs</h2><p class="cm-muted" style="margin:0">Earthquakes of magnitude 6.0 or more, major flooding, drought, fires, wild weather, riots and civil unrest, pestilence, famine, and other major world events, found by each scan. These don't move the Covenant Meter.</p></div>
     <div class="cm-chips" data-draw="schips" role="group" aria-label="Filter by kind of event"></div>
     <div data-draw="sky"></div>
     <div class="cm-news" data-draw="signs" data-source="signs"></div>
@@ -1015,7 +1015,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   /* ---------- news ---------- */
   let pickT = '', pickM = '';
   /* one colour per topic, the same in the iPhone app */
-  const TOPIC_C = {"Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
+  const TOPIC_C = {'Jerusalem and the nations': '#ffd166', 'Jordan & Egypt': '#59c9a5', "Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
   const TOPIC_P = ['#4c9bff', '#7ed957', '#2fd4b0', '#ff5c5c', '#a9b8ff', '#ff9f43', '#c38bff', '#f5c542', '#ff5fa8', '#3ee0e0', '#b7e34a', '#e5875a'];
   const tColor = n => { n = String(n || ''); if (TOPIC_C[n]) return TOPIC_C[n]; let h = 0; for (const ch of n) h += ch.codePointAt(0); return TOPIC_P[h % TOPIC_P.length]; };
   const pickTopic = t => { pickT = pickT === t ? '' : t; dash.draw('chips'); dash.draw('news'); const n = document.getElementById('news'); if (n && pickT) n.scrollIntoView({behavior: 'smooth', block: 'start'}); };
@@ -1117,7 +1117,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       card.append(ol); box.append(card);
     });
   });
-  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Other'];
+  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Pestilence', 'Famine', 'Other'];
   const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather'};
   let pickS = '';
   dash.draw('schips', box => {
@@ -1237,8 +1237,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   });
 
   /* ---------- world map ---------- */
-  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Other', 'News'];
-  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Other: '#b7bcc4', News: '#f5c542'};
+  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Pestilence', 'Famine', 'Other', 'News'];
+  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Pestilence: '#7ed957', Famine: '#d9a066', Other: '#b7bcc4', News: '#f5c542'};
   const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
   // Places the scans mention often, and where each news topic is centred. [longitude, latitude]
   const GAZ = {jerusalem: [35.22, 31.78], 'temple mount': [35.235, 31.778], gaza: [34.45, 31.5], 'west bank': [35.25, 32.0], 'tel aviv': [34.78, 32.08], tehran: [51.39, 35.69], hormuz: [56.3, 26.6], 'strait of hormuz': [56.3, 26.6], beirut: [35.5, 33.89], riyadh: [46.68, 24.71], moscow: [37.62, 55.75], beijing: [116.4, 39.9], washington: [-77.04, 38.9], brussels: [4.35, 50.85], kyiv: [30.52, 50.45], taiwan: [121.0, 23.7], 'hong kong': [114.17, 22.32], singapore: [103.82, 1.35], 'santa clara': [-121.97, 37.37]};
