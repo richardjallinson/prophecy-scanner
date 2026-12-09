@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T08:59:08Z",
+ "updated": "2026-12-09T09:14:16Z",
  "items": [
+  {
+   "title": "Knesset passes bill repealing Netanyahu coalition’s Judicial Selection Committee overhaul",
+   "url": "https://www.jpost.com/israel-news/article-917596",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T09:06:02Z",
+   "summary": "The Netanyahu coalition's bill amended the Judicial Selection Committee, which selects judges, to increase political involvement in judicial appointments."
+  },
   {
    "title": "UK summons Iranian ambassador after dual national charged with spying on Foreign Office staff",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1JkTXYtTUpac2Iya1ZnU1BiMEdoelpyWExaMXdUdTFLRUdtWnZiMTJ3bDBRTXhrVktvdlRZQUs3dVRZdjhRb1pkcHZrT2I5SXROWTZKYm85c0FRYUFpTVllZm5sX0NDVFZ3MkVqcFptc0FpaEhzdWZfZ21VTTJzV1BLRDl2d2h2RWs2QVgtMUhWbTdDNjRxa0gyRlpLVTl3bXhlZ2stZ3d3Q1hVOGl2eHVfaDNLVzhwSUEySjRyWmh5WjctY04xbVlWSnA3RElFZTVhQTln",
@@ -49,16 +56,30 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T07:19:02Z",
    "summary": "The report compiled and broke down crime and police data from across the country and was expected to be published publicly, as is customary each year."
-  },
-  {
-   "title": "Netanyahu to join right-wing protest as bloc rallies against Eisenkot gov't with Arab support",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917580",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T07:01:26Z",
-   "summary": "Netanyahu announced on Tuesday that he would attend Wednesday evening's demonstration, while Feiglin warned of a \"second War of Independence\" over Israel's Jewish identity."
   }
  ],
  "world": [
+  {
+   "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+   "url": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
+   "source": "ABC News",
+   "published": "2026-12-09T09:03:55Z",
+   "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court"
+  },
+  {
+   "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+   "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+   "source": "ABC News",
+   "published": "2026-12-09T09:02:08Z",
+   "summary": "North Korea has launched an unidentified projectile toward the sea, according to South Korea's military"
+  },
+  {
+   "title": "Porter Airlines told of fake pilot's fraud scheme 4 years before arrest, emails show",
+   "url": "https://www.cbc.ca/news/world/pokornik-fake-pilot-porter-9.7453395",
+   "source": "CBC News",
+   "published": "2026-12-09T09:00:00Z",
+   "summary": "Porter Airlines was warned in 2021 of a former employee's use of a falsified ID badge to pose as a pilot and claim free flights around the world, according to emails obtained by CBC News. It took a further three years — and the…"
+  },
   {
    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
@@ -81,13 +102,6 @@
    "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure."
   },
   {
-   "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died",
-   "url": "https://abcnews.com/International/wireStory/japanese-police-investigating-shooting-dental-clinic-hiroshima-2-138775581",
-   "source": "ABC News",
-   "published": "2026-12-09T07:29:00Z",
-   "summary": "An apparent shooting has occurred at a dental clinic in the western Japanese city of Hiroshima, and two men were found dead"
-  },
-  {
    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
    "source": "AP News",
@@ -95,25 +109,11 @@
    "summary": ""
   },
   {
-   "title": "For NATO's new data sharing system the biggest hurdle is politics, not tech",
-   "url": "https://abcnews.com/International/wireStory/natos-new-data-sharing-system-biggest-hurdle-politics-138777712",
-   "source": "ABC News",
-   "published": "2026-12-09T06:58:29Z",
-   "summary": "NATO has been working on a new system called the Data Backbone to improve data sharing among its member countries"
-  },
-  {
    "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
    "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
    "source": "CBS News",
    "published": "2026-12-09T06:52:16Z",
    "summary": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports."
-  },
-  {
-   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-   "source": "NPR",
-   "published": "2026-12-09T06:49:16Z",
-   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment."
   }
  ],
  "trump": [
@@ -176,6 +176,13 @@
  ],
  "iran": [
   {
+   "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+   "url": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
+   "source": "ABC News",
+   "published": "2026-12-09T09:03:55Z",
+   "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court"
+  },
+  {
    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
    "source": "NPR",
@@ -223,13 +230,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T06:23:16Z",
    "summary": "The US has pressed Baghdad to restrict trade across its border with Iran. Baghdad and the Kurdistan Regional Government have also been at odds over control of border crossings and oil revenue."
-  },
-  {
-   "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
-   "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
-   "source": "Fox News",
-   "published": "2026-12-08T23:38:07Z",
-   "summary": "Treasury says Viktor Baranskyi's oil network used front companies to move Iranian oil for the IRGC as new sanctions hit Moldova, Hong Kong and the UK."
   }
  ],
  "saudi": [
@@ -323,7 +323,7 @@
    "title": "Why the Al-Aqsa site is so important to Muslims and Jews — and the site of renewed violence",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QUzVFSjhIcl9NX1BXQlg0NTN0Y2xqQm9yX2xWR3h4OVc5OFpWdWFxckJrbnZPbERQbnBNRlpfR0lsZjdMUWc0WG10WDBPTVlUelhySTVKRE44eEw0ZlNncGlsbHhuZXpz",
    "source": "CBC News",
-   "published": "2023-04-11T07:00:00Z",
+   "published": "2023-04-06T07:00:00Z",
    "summary": ""
   },
   {
@@ -457,10 +457,10 @@
    "summary": ""
   },
   {
-   "title": "Chinese CEO charged with smuggling Nvidia chips",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGpub0tqdk1iSG15TG9HRGdTdXAtcXVtVVA0ZmpjUkp2eGNieFhWTTd4R09ERGlZYlpCM3hOZFJTamZPZEM1QTFmQVNaUEFWck00WkFpWmMxd1hSVmxCOHdTN2xlcUVkQjNVY09LQ2w2WDFKLVlYd25tcWpVM3MwQlBzdDZiMkRtSjByb3NiVmpQR0Nna0hpenhqYjdjTkd3dGkycFZR",
-   "source": "NBC News",
-   "published": "2026-12-08T23:58:58Z",
+   "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU1hVUVrX2hzZnhWY2FoVFE1c01jQ2JTbnp6MFd3SEdXZXdvcFBrV0FnQWV4VjlVcmw5NGFlcU56b2Y2ZDRsVUJCc0diRDlMSzBmS0J1SzJ4cDR4blNwYThNLTRpTXphWktRd1REbVhvWUtCa0RRVXF4TTNDbnpiSnBsNEoycWpoQ09IVVAxZkY1Y1F1aWVMaVJHYWZLSC03ZHRzSEs2bGJkVGUt",
+   "source": "Politico",
+   "published": "2026-12-08T22:27:00Z",
    "summary": ""
   }
  ]
