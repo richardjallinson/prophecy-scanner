@@ -375,6 +375,11 @@ body::before{background:#020f25}
 .cm-filt[open]{padding-bottom:14px}
 .cm-filt>*+*{margin-top:10px}
 .cm-brknote{border-left:4px solid #f5c542}.cm-brknote p{margin:0 0 6px}.cm-brknote p:last-child{margin:0}.cm-brknote-h{font:800 13px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f5c542}
+.cm-tag.tp{--tc:#c9a24a;font:inherit;font-size:12px;font-weight:700;line-height:1.6;color:var(--tc);border:1px solid color-mix(in srgb,var(--tc) 60%,transparent);background:color-mix(in srgb,var(--tc) 14%,transparent);padding:1px 10px;cursor:pointer}
+button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(in srgb,var(--tc) 30%,transparent)}
+.tp-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc);margin-right:7px;vertical-align:1px}
+.cm-fbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;padding:10px 14px!important}
+.cm-fbar .cm-chip{min-height:32px;font-size:13px}
 </style>
 
 <div class="cm">
@@ -900,9 +905,14 @@ body::before{background:#020f25}
 
   /* ---------- news ---------- */
   let pickT = '', pickM = '';
+  /* one colour per topic, the same in the iPhone app */
+  const TOPIC_C = {"Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
+  const TOPIC_P = ['#4c9bff', '#7ed957', '#2fd4b0', '#ff5c5c', '#a9b8ff', '#ff9f43', '#c38bff', '#f5c542', '#ff5fa8', '#3ee0e0', '#b7e34a', '#e5875a'];
+  const tColor = n => { n = String(n || ''); if (TOPIC_C[n]) return TOPIC_C[n]; let h = 0; for (const ch of n) h += ch.codePointAt(0); return TOPIC_P[h % TOPIC_P.length]; };
+  const pickTopic = t => { pickT = pickT === t ? '' : t; dash.draw('chips'); dash.draw('news'); const n = document.getElementById('news'); if (n && pickT) n.scrollIntoView({behavior: 'smooth', block: 'start'}); };
   dash.draw('chips', box => {
     box.replaceChildren(); const t = rowsOf('topics'); if (!t) return;
-    const mk = (label, val) => { const b = el('button', 'cm-chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
+    const mk = (label, val) => { const b = el('button', 'cm-chip'); b.type = 'button'; if (val) { b.style.setProperty('--tc', tColor(val)); b.append(el('span', 'tp-dot')); } b.append(document.createTextNode(label)); b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
     mk('All topics', '');
     [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).filter(isOn).forEach(x => mk(x.name || '', x.name || ''));
   });
@@ -972,7 +982,14 @@ body::before{background:#020f25}
     if (pickT) rows = rows.filter(h => h.topic === pickT);
     if (pickM) rows = rows.filter(h => list(h.markers).includes(pickM));
     if (q) rows = rows.filter(h => [h.headline, h.summary, h.source, h.topic].join(' ').toLowerCase().includes(q));
-    if (!rows.length) { box.textContent = (q || pickT || pickM) ? 'No headlines match.' : 'No headlines yet. They appear after the next scan.'; return; }
+    if (pickT || pickM) {
+      const bar = el('div', 'cm-card cm-fbar'); bar.append(el('span', 'cm-muted', 'Showing only'));
+      if (pickT) { const t = el('span', 'cm-tag tp', pickT); t.style.setProperty('--tc', tColor(pickT)); bar.append(t); }
+      if (pickM) bar.append(mkBadge(pickM));
+      const x = el('button', 'cm-chip', 'Show all \u2715'); x.type = 'button'; x.onclick = () => { pickT = ''; pickM = ''; ['chips', 'mchips', 'news'].forEach(n => dash.draw(n)); }; bar.append(x);
+      box.append(bar);
+    }
+    if (!rows.length) { box.append(document.createTextNode((q || pickT || pickM) ? 'No headlines match.' : 'No headlines yet. They appear after the next scan.')); return; }
     const groups = d3.groups(rows, h => h.digest).map(([k, v]) => ({k, v: v.sort((a, b) => Number(a.rank) - Number(b.rank))}))
       .sort((a, b) => String(b.v[0].at).localeCompare(String(a.v[0].at))).slice(0, (q || pickT || pickM) ? 60 : 4);
     groups.forEach(g => {
@@ -982,7 +999,7 @@ body::before{background:#020f25}
         const li = el('li'); li.setAttribute('data-source', 'headlines'); li.setAttribute('data-field', 'headline'); li.setAttribute('data-where', 'id=' + encodeURIComponent(it.id));
         const tags = el('div', 'cm-tags');
         list(it.watch).forEach(w => tags.append(el('span', 'cm-tag watch', 'Watch: ' + w)));
-        if (it.topic) tags.append(el('span', 'cm-tag', it.topic));
+        if (it.topic) { const t = el('button', 'cm-tag tp', it.topic); t.type = 'button'; t.style.setProperty('--tc', tColor(it.topic)); t.title = 'Show every story on ' + it.topic; t.setAttribute('aria-pressed', String(pickT === it.topic)); t.onclick = () => pickTopic(it.topic); tags.append(t); }
         list(it.markers).forEach(m => tags.append(mkBadge(m)));
         if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));
         li.append(tags, ...artLines(it)); ol.append(li);
