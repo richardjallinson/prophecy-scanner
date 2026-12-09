@@ -363,6 +363,10 @@ body::before{background:#020f25}
 .ac-test{margin:3px 0 0;font-size:14px;color:#c9ccd1}
 .ac-ev{margin:6px 0 0;padding-left:18px;font-size:13px;color:#c9ccd1}
 .ac-ev a{color:#6ea8ff}
+.ac-read{text-align:center;margin-top:12px}
+.ac-read b{display:block;font-size:44px;font-weight:800;color:#f3ede0;line-height:1.1}
+.ac-read b.pos{color:#5fd08a}.ac-read b.neg{color:#ff7b6e}
+.ac-read span{font-size:14px;color:#c9ccd1}
 </style>
 
 <div class="cm">
@@ -1312,8 +1316,47 @@ body::before{background:#020f25}
       sw.append(b);
     });
   }
+  function score() {
+    var sc = AC.scoring || {}, r = AC.results || {}, v = Number(sc.start || 0), parts = [];
+    AC.groups.forEach(function (g) { g.markers.forEach(function (m) {
+      if (m.status !== 'met') return;
+      if (g.kind !== 'test') { v += Number(sc.watch_each || 0); }
+      else if (m.id === 'covenant') { v += Number(sc.covenant || 0); parts.push('covenant +' + (sc.covenant || 0)); }
+      else { v += Number(sc.midpoint_each || 0); }
+    }); });
+    if (r.miss_2027) v += Number(sc.miss_2027 || 0);
+    if (r.miss_final) v = -100;
+    return Math.max(-100, Math.min(100, v));
+  }
+  function dial(val) {
+    var W = 900, H = 470, CX = 450, CY = 470, R = 330, A = 62 * Math.PI / 180;
+    var ang = function (v) { return -A + (Math.max(-100, Math.min(100, v)) + 100) / 200 * 2 * A; };
+    var pt = function (a, r) { return [CX + r * Math.sin(a), CY - r * Math.cos(a)]; };
+    var arc = function (v0, v1, r, c, w) { var p0 = pt(ang(v0), r), p1 = pt(ang(v1), r); return '<path d="M' + p0[0] + ',' + p0[1] + ' A' + r + ',' + r + ' 0 0 1 ' + p1[0] + ',' + p1[1] + '" stroke="' + c + '" stroke-width="' + w + '" fill="none"/>'; };
+    var F = 'font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif"';
+    var s = [[-100, -60, '#c62f22'], [-60, -20, '#e0782c'], [-20, 20, '#e3b21c'], [20, 60, '#8cc63f'], [60, 100, '#2e9d4f']].map(function (z) { return arc(z[0], z[1], R, z[2], 20); }).join('') + arc(-100, 100, R - 11, '#2a2a2a', 2.5);
+    for (var v = -100; v <= 100; v += 10) {
+      var a = ang(v), major = v % 50 === 0, p1 = pt(a, R - 11), p2 = pt(a, R - (major ? 52 : 34));
+      s += '<line x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '" stroke="#1a1a1a" stroke-width="' + (major ? 5 : 2.5) + '"/>';
+    }
+    [[-100, '100'], [-50, '50'], [50, '50'], [100, '100']].forEach(function (z) { var q = pt(ang(z[0]), R - 92); s += '<text x="' + q[0] + '" y="' + (q[1] + 13) + '" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ' + F + '>' + z[1] + '</text>'; });
+    s += '<text x="' + CX + '" y="' + (CY - R - 22) + '" font-size="40" font-weight="800" fill="#14306a" text-anchor="middle" letter-spacing="1" ' + F + '>DONALD TRUMP?</text>';
+    // red X (left) and green check (right)
+    s += '<g stroke="#c62f22" stroke-width="16" stroke-linecap="round"><line x1="72" y1="52" x2="142" y2="122"/><line x1="142" y1="52" x2="72" y2="122"/></g>';
+    s += '<polyline points="760,92 790,124 846,50" fill="none" stroke="#2e9d4f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>';
+    var dg = ang(val) * 180 / Math.PI;
+    s += '<g transform="rotate(' + dg + ' ' + CX + ' ' + CY + ')"><line x1="' + CX + '" y1="' + CY + '" x2="' + CX + '" y2="' + (CY - R + 115) + '" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="' + CX + '" y1="' + (CY - R + 115) + '" x2="' + CX + '" y2="' + (CY - R + 8) + '" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="' + CX + '" cy="' + CY + '" r="10" fill="#121212"/></g>';
+    return '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Antichrist Meter: needle at ' + Math.abs(val) + (val > 0 ? ' toward the green check' : val < 0 ? ' toward the red X' : ' in the middle') + '">' + s + '</svg>';
+  }
   function draw() {
     view.replaceChildren();
+    var val = score();
+    var unit = E('div', 'cm-unit'); unit.setAttribute('aria-label', 'Antichrist Meter');
+    unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + dial(val) + '</div><div class="cm-plate">THE ANTICHRIST</div></div></div>';
+    var big = E('div', 'ac-read');
+    big.append(E('b', val > 0 ? 'pos' : val < 0 ? 'neg' : '', val === 0 ? '0' : Math.abs(val) + (val > 0 ? ' ✓' : ' ✗')), E('span', '', val > 0 ? 'toward the green check' : val < 0 ? 'toward the red X' : 'in the middle'));
+    unit.append(big);
+    view.append(unit);
     var all = [], watch = [], test = [];
     AC.groups.forEach(function (g) { g.markers.forEach(function (m) { m._kind = g.kind; all.push(m); (g.kind === 'test' ? test : watch).push(m); }); });
     var met = function (a) { return a.filter(function (m) { return m.status === 'met'; }).length; };
@@ -1326,6 +1369,7 @@ body::before{background:#020f25}
     var bar = E('div', 'ac-bar');
     all.forEach(function (m) { bar.append(E('i', (m._kind === 'test' ? 'test ' : '') + (m.status === 'met' ? 'met' : ''))); });
     head.append(bar);
+    if (AC.scoring && AC.scoring.explain) head.append(E('p', 'cm-muted', AC.scoring.explain));
     if (AC.updated) head.append(E('p', 'cm-muted', 'Updated ' + fmt(AC.updated)));
     view.append(head);
     AC.groups.forEach(function (g) {
