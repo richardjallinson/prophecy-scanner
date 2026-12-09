@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T08:13:44Z",
+ "updated": "2026-12-09T08:28:52Z",
  "items": [
+  {
+   "title": "UK police charge man with spying on Foreign Office staff for Iran",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk12T2RNNzJ4dWpKOEhVT3JxamFVZ0MwSDRwamdGcDlxazRkeUhqWG9tR2JlVUJFTER2ZUNrZHI0eHpjdDBOdExfdGZLMjN2Q2xaLUo2Z3hfMHpFY3V3TV9MX25rNllteUhuNHNNQ3NHc2RIcGFsRERrY2ZwYUttQTVMYlFBUl95MExLZThyRk5jTTlrWFhFODFGY1k0M21GenRIUjgwRG51RnJGNXY5dQ",
+   "source": "Times of Israel",
+   "published": "2026-12-09T08:16:54Z",
+   "summary": ""
+  },
   {
    "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk",
@@ -49,16 +56,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-09T06:23:16Z",
    "summary": "The US has pressed Baghdad to restrict trade across its border with Iran. Baghdad and the Kurdistan Regional Government have also been at odds over control of border crossings and oil revenue."
-  },
-  {
-   "title": "US Supreme Court to hear arguments in case of Ohio Jewish prayer group stopped by zoning",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNckYwUmJDQVE3cWxUOElBUmNBUjFwQU1hd1AyOTltU05zb3diemZkU0haMTVMdk1hbF9HUGxYd0VPX1RORWNIVENrOWZlX0tnMDR6ekxRWkZzbFlFaWV3TzRnZGxnSmw3V3FESXpZY251NzE5djM1RjJPTF9teFVFbXZMcEM2cVBtbVNhYTl5UXVMV0FTUTJUOUN0RjZ0Mk1SRXF0bVhYYmdhTmliSTlXOE9qcnlrSFhtNEJuMHQwWVBuUWkyYjVWNzhQaGNpVFk",
-   "source": "Times of Israel",
-   "published": "2026-12-09T06:06:24Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+   "source": "BBC News",
+   "published": "2026-12-09T08:23:34Z",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+  },
   {
    "title": "Iran in public shutdown over flu outbreak and gas shortages",
    "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
@@ -100,13 +107,6 @@
    "source": "AP News",
    "published": "2026-12-09T05:56:00Z",
    "summary": ""
-  },
-  {
-   "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-   "source": "BBC News",
-   "published": "2026-12-09T05:54:58Z",
-   "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
   },
   {
    "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
@@ -176,6 +176,13 @@
  ],
  "iran": [
   {
+   "title": "UK police charge man with spying on Foreign Office staff for Iran",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk12T2RNNzJ4dWpKOEhVT3JxamFVZ0MwSDRwamdGcDlxazRkeUhqWG9tR2JlVUJFTER2ZUNrZHI0eHpjdDBOdExfdGZLMjN2Q2xaLUo2Z3hfMHpFY3V3TV9MX25rNllteUhuNHNNQ3NHc2RIcGFsRERrY2ZwYUttQTVMYlFBUl95MExLZThyRk5jTTlrWFhFODFGY1k0M21GenRIUjgwRG51RnJGNXY5dQ",
+   "source": "Times of Israel",
+   "published": "2026-12-09T08:16:54Z",
+   "summary": ""
+  },
+  {
    "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk",
    "source": "Times of Israel",
@@ -223,29 +230,22 @@
    "source": "Fox News",
    "published": "2026-12-08T22:46:14Z",
    "summary": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf claims he ordered commanders to target U.S. warships if they advanced during peace talks with JD Vance."
-  },
-  {
-   "title": "Navy tallies suicides in carrier strike groups since Iran war began",
-   "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
-   "source": "CBS News",
-   "published": "2026-12-08T22:31:19Z",
-   "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois."
   }
  ],
  "saudi": [
+  {
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+   "source": "BBC News",
+   "published": "2026-12-09T08:23:34Z",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+  },
   {
    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw",
    "source": "AP News",
    "published": "2026-12-09T05:56:00Z",
    "summary": ""
-  },
-  {
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-   "source": "BBC News",
-   "published": "2026-12-09T05:46:52Z",
-   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
   },
   {
    "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
@@ -415,6 +415,13 @@
    "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings."
   },
   {
+   "title": "Anthropic blocks Claude AI from being used to crack security systems",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "source": "BBC News",
+   "published": "2026-12-09T06:36:58Z",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+  },
+  {
    "title": "Microsoft says AI is ‘veering off course’ in urgent new warning",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3BkWlJwaUR4eFhXM3A0SkRTWGU2VVB3TUh4RnQwV2xSY3o1ZnVoN1ZZV1RDR2dTZjJjYUNTNWNNY0RjdUlJSWZDblZ3djF1MHd6cXZOTThLdHNITVEzVURyR0JBcWZTTlRPUnVsQ3RiTVUtN3FnNUN0NUN1MUFER3ZLdHMwc0xDQ1JnQV9zeU96TWJ3M2RQT25YRVBUdlhhbDBBYnMwcDVBWm0w",
    "source": "CNN",
@@ -454,13 +461,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU1hVUVrX2hzZnhWY2FoVFE1c01jQ2JTbnp6MFd3SEdXZXdvcFBrV0FnQWV4VjlVcmw5NGFlcU56b2Y2ZDRsVUJCc0diRDlMSzBmS0J1SzJ4cDR4blNwYThNLTRpTXphWktRd1REbVhvWUtCa0RRVXF4TTNDbnpiSnBsNEoycWpoQ09IVVAxZkY1Y1F1aWVMaVJHYWZLSC03ZHRzSEs2bGJkVGUt",
    "source": "Politico",
    "published": "2026-12-08T23:04:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg",
-   "source": "AP News",
-   "published": "2026-12-08T21:56:00Z",
    "summary": ""
   }
  ]
