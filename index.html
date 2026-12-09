@@ -1301,11 +1301,11 @@ body::before{background:#020f25}
 
 
 <script>
-/* Meter switch: Covenant / Antichrist. The Antichrist Meter shows only when antichrist.json says "public": true, or with ?preview=1 in the address. */
+/* Meter switch: Covenant / Antichrist. LOCKED: the Antichrist Meter shows only when antichrist.json says "public": true. */
 (function () {
   var sec = document.getElementById('meter'), sw = document.getElementById('meter-switch'), view = document.getElementById('ac-view');
   if (!sec || !sw || !view) return;
-  var preview = /[?&]preview=1/.test(location.search), AC = null, cur = 'covenant';
+  var preview = false, AC = null, cur = 'covenant'; // locked: shows only when antichrist.json has "public": true
   function E(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function fmt(d) { try { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}); } catch (e) { return d; } }
   function chips() {
