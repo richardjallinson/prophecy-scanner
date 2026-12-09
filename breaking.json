@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:31:01Z",
+ "updated": "2026-12-09T11:46:10Z",
  "items": [
   {
    "title": "Israeli man sentenced to almost five years in prison after having contact with an Iranian agent",
@@ -60,18 +60,18 @@
  ],
  "world": [
   {
+   "title": "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl",
+   "url": "https://abcnews.com/International/wireStory/thai-court-rule-year-trial-australian-man-accused-138779193",
+   "source": "ABC News",
+   "published": "2026-12-09T11:32:21Z",
+   "summary": "A court in Thailand will rule in February in the trial of an Australian man accused of killing a 17-year-old girl"
+  },
+  {
    "title": "UK says Iranian state actors likely carried out July cyberattack",
    "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
    "source": "ABC News",
-   "published": "2026-12-09T11:28:32Z",
+   "published": "2026-12-09T11:30:21Z",
    "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company"
-  },
-  {
-   "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
-   "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
-   "source": "ABC News",
-   "published": "2026-12-09T11:25:29Z",
-   "summary": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era"
   },
   {
    "title": "TikTok first company to be fined under Australia's social media ban",
@@ -118,6 +118,13 @@
  ],
  "trump": [
   {
+   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+   "url": "https://abcnews.com/Politics/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777348",
+   "source": "ABC News",
+   "published": "2026-12-09T11:30:17Z",
+   "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered"
+  },
+  {
    "title": "Supreme Court weighing Trump's \"third-country\" deportation policy",
    "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
    "source": "CBS News",
@@ -132,6 +139,13 @@
    "summary": ""
   },
   {
+   "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR",
+   "source": "NBC News",
+   "published": "2026-12-09T10:00:40Z",
+   "summary": ""
+  },
+  {
    "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
    "source": "NPR",
@@ -139,10 +153,17 @@
    "summary": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse."
   },
   {
-   "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR",
-   "source": "NBC News",
+   "title": "Warsh risks Trump’s wrath with Fed poised for another rate hike",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR",
+   "source": "Politico",
    "published": "2026-12-09T10:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. officials and wife say",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmlaR0N2aHE3b3NuV3dWYnVPRDhTTmZEeEFVYzFXVktzcVhGdy1vOU9kQUFORHlpQ01qS3dNc05pb2ZvdmMyWk9kNURoY2h0UTFpRlFVZlFwd01NSHA4NHBpbi1KNEZ2M291TXBXeEd2SWpFQV96MUVRSTB2emc2Z2xxZmM2SXI1bjZvU05lWHJROUxIdnRvN3pRbnlaNFdsanVSenR6Rk9pSUNJYUNoeQ",
+   "source": "NBC News",
+   "published": "2026-12-09T09:24:58Z",
    "summary": ""
   },
   {
@@ -151,27 +172,6 @@
    "source": "Fox News",
    "published": "2026-12-09T09:09:50Z",
    "summary": "NATO Secretary-General Mark Rutte says he has \"every trust\" in the Trump administration despite Trump's Truth Social threat to pull troops in a shutdown."
-  },
-  {
-   "title": "Inside the push to steer TikTok’s child privacy settlement money to Trump’s DC projects",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1hRMl81UEpMTVRxa2hkRHZWNnZGYmxneWM2My1IWGhBZW1EcUEybGZIUVQ3ZlEyODBHTkh5MVNRTXBiTVpBbWZ2aHY4QWdSVVRYSWhlVm05YmJkY2RmaU1tZnZiWXlKT2pXMkJtS2U1cnF4eFZFWl9HS0dOUWVPN2JoMkhSTHBFWHBr",
-   "source": "CNN",
-   "published": "2026-12-09T09:00:15Z",
-   "summary": ""
-  },
-  {
-   "title": "In Arkansas county, ardent Trump supporters join efforts to release man detained by ICE",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWl1Wnl3SFFuUl9QMjQxWmVfTGJBdWVRdHFfNVVpSWJZanFtN3BsNmxWck12b0ZOOFZzckZoSUlPWVdXMUFIbUZ6T0sxTEYwN3BUcExoYmlrRkRjVXdlV2w1bDVINDJBV3ZCN1ZEVG9KVWR4X09fbUpJdmhfb0pUdmRCalpnalJWVEVBeTZEbTJKLXlCT2MwZWVrb1FfSW4taDRpTjRwMFJGcGVHYzBlbkdObk10TDQ3d3c",
-   "source": "NBC News",
-   "published": "2026-12-09T08:56:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump doesn’t want Ukraine to win the war, Zelensky says",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc",
-   "source": "CNN",
-   "published": "2026-12-09T08:48:53Z",
-   "summary": ""
   }
  ],
  "iran": [
@@ -179,7 +179,7 @@
    "title": "UK says Iranian state actors likely carried out July cyberattack",
    "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
    "source": "ABC News",
-   "published": "2026-12-09T11:28:32Z",
+   "published": "2026-12-09T11:30:21Z",
    "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company"
   },
   {
@@ -195,6 +195,13 @@
    "source": "Fox News",
    "published": "2026-12-09T11:00:52Z",
    "summary": "An Iran expert warns the Islamic Republic is ramping up repression ahead of the first anniversary of anti-regime protests as Trump's pressure builds."
+  },
+  {
+   "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+   "url": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
+   "source": "ABC News",
+   "published": "2026-12-09T10:42:18Z",
+   "summary": "Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was arrested on allegations of conducting surveillance on workers at Britain’s Foreign Office"
   },
   {
    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
@@ -223,13 +230,6 @@
    "source": "CBC News",
    "published": "2026-12-09T09:36:59Z",
    "summary": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark."
-  },
-  {
-   "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
-   "url": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
-   "source": "ABC News",
-   "published": "2026-12-09T09:03:55Z",
-   "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court"
   }
  ],
  "saudi": [
@@ -371,6 +371,13 @@
    "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine."
   },
   {
+   "title": "China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. officials and wife say",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmlaR0N2aHE3b3NuV3dWYnVPRDhTTmZEeEFVYzFXVktzcVhGdy1vOU9kQUFORHlpQ01qS3dNc05pb2ZvdmMyWk9kNURoY2h0UTFpRlFVZlFwd01NSHA4NHBpbi1KNEZ2M291TXBXeEd2SWpFQV96MUVRSTB2emc2Z2xxZmM2SXI1bjZvU05lWHJROUxIdnRvN3pRbnlaNFdsanVSenR6Rk9pSUNJYUNoeQ",
+   "source": "NBC News",
+   "published": "2026-12-09T09:24:58Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
    "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
    "source": "Fox News",
@@ -397,13 +404,6 @@
    "source": "CBS News",
    "published": "2026-12-09T02:07:56Z",
    "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
-  },
-  {
-   "title": "US government plane reported in Russia for the second time in 3 days",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRUs5LTdOa3NyR1h2cU9aemdSUnNFMlBxNUpKeUg4R29iRWc1RmhaamV0ampqYjkwZ0wyLV9qMk45eWJaZEF1MVFSTURKUWk3ZkI1YlhGcC1QQTZLUUdJZjdzUVE5YllzYkcxWjdCc0Q3aGZKQTQ5alRkX0tNUjhWV0ZZdm96TGJndnhJSGlQaw",
-   "source": "AP News",
-   "published": "2026-12-09T00:30:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -436,6 +436,13 @@
    "summary": ""
   },
   {
+   "title": "Dec. 8: Deadly elementary school shooting, Nvidia chips smuggling charges",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObF9uQ1ZxU3BVR3RhYmJaNGM3c3lDM1gzUHdaUm9wQW9BQTdhdmY0MEtDNldnLW5kckxWMTJyLTk5OHlwNTBKczdmdHlXems2YkNjQ0prNkVQb0NvNmpKaFpVX1piYzV6aEoxSk9vZFlBZGxfV3cxRllCNHlMcEJwaDUwdTk5cHFZbFFUakZDOXBHWDBTUnUyeGN6bzZZTnNz",
+   "source": "NBC News",
+   "published": "2026-12-09T03:24:59Z",
+   "summary": ""
+  },
+  {
    "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
    "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
    "source": "Fox News",
@@ -454,13 +461,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjBxU1hNNXNUZ0RRMDQtZm5XV0daOUtUaGEzcFpvVVZVbU43bU05dE9pd3NGWDhhQW9IN1hYWEdqWWctYy1FcFpjSk5ramk5d2JuTHA1bU13SGQ4TVg0NG1PQTdGOTVaWHdYcV83NVBzYVBxa1FNZlh4dEprd1JRN082SDNzMTNqT0N0TWt5SUhrdmpkNVBGN1RrME9ydmlSX1FjdlBzRQ",
    "source": "AP News",
    "published": "2026-12-09T00:32:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU1hVUVrX2hzZnhWY2FoVFE1c01jQ2JTbnp6MFd3SEdXZXdvcFBrV0FnQWV4VjlVcmw5NGFlcU56b2Y2ZDRsVUJCc0diRDlMSzBmS0J1SzJ4cDR4blNwYThNLTRpTXphWktRd1REbVhvWUtCa0RRVXF4TTNDbnpiSnBsNEoycWpoQ09IVVAxZkY1Y1F1aWVMaVJHYWZLSC03ZHRzSEs2bGJkVGUt",
-   "source": "Politico",
-   "published": "2026-12-08T22:27:00Z",
    "summary": ""
   }
  ]
