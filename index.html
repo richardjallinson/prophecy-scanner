@@ -605,7 +605,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 <script>
 {
   const TARGET = Date.UTC(2027, 7, 14);
-  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple', 'Image of the beast (AI)', 'False prophet'];
+  const MARKERS = ['Ten horns (G7)', 'Mystery Babylon (EU)', 'King of the north (Russia)', 'Kings of the east (China)', 'Third Temple', 'Image of the beast (AI)', 'Little horn (Daniel 7)', 'Second beast (Revelation 13)'];
   const reduce = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const rowsOf = id => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : null; };
   const list = v => Array.isArray(v) ? v : (typeof v === 'string' && v ? (() => { try { const x = JSON.parse(v); return Array.isArray(x) ? x : [v]; } catch { return [v]; } })() : []);
@@ -618,7 +618,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     'Kings of the east (China)': {ico: '☀\uFE0E', c: '#ff9f43'},
     'Third Temple': {ico: '⌂', c: '#f5c542'},
     'Image of the beast (AI)': {ico: '◉', c: '#3ee0e0'},
-    'False prophet': {ico: '☄\uFE0E', c: '#ff8a5c'}
+    'Little horn (Daniel 7)': {ico: '♔\uFE0E', c: '#ff5fa8'},
+    'Second beast (Revelation 13)': {ico: '☄\uFE0E', c: '#ff8a5c'}
   };
   const mkBadge = (m, cls) => { const b = el(cls === 'chip' ? 'button' : 'span', cls === 'chip' ? 'cm-chip mk' : 'cm-tag mk'); const d = MK[m]; if (d) { b.style.setProperty('--mc', d.c); b.append(el('span', 'mk-ico', d.ico)); } b.append(document.createTextNode(m)); return b; };
   window.cm = {

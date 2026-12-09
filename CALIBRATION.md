@@ -55,7 +55,7 @@ The website has a world map of signs and news. So that pins land in the right pl
 - Every sign document also gets "lat" and "lon" (numbers, decimal degrees; west and south are negative) for where the event happened, as exactly as the reporting allows (the city or region, else the country's centre). For an earthquake use the epicentre.
 - Every news headline document (digest items and Times of Israel / Jerusalem Post items) also gets "place" (short, e.g. "Jerusalem, Israel") and "lat" and "lon" for where the story is centred. If a story has no real location, leave these three fields out.
 - Never guess coordinates for a place you cannot identify; leave them out instead.
-- Signs have one more category: "Weather" (major storms, hurricanes and typhoons, tornado outbreaks, extreme heat or cold, blizzards). Add a seventh signs search for it in the same time window. So "category" is exactly one of "Earthquake", "Flooding", "Drought", "Fire", "Weather", "Unrest", "Other".
+- Signs have one more category: "Weather" (major storms, hurricanes and typhoons, tornado outbreaks, extreme heat or cold, blizzards). Add a seventh signs search for it in the same time window. So "category" is exactly one of "Earthquake", "Flooding", "Drought", "Fire", "Weather", "Unrest", "Pestilence", "Famine", "Other" (this replaces the category list in a scan's instructions).
 
 ## Housekeeping (applies to every scan; does not affect the meter)
 - Topics that must exist. After reading the topics collection ("data/scanner/topics"), add any of these that is missing (match by name, ignoring case), with ArtifactData "set" on a new document, and search for it in this scan:
@@ -64,3 +64,10 @@ The website has a world map of signs and news. So that pins land in the right pl
   - doc_id "euphrates": {"name": "Euphrates River", "keywords": "Euphrates water level, Euphrates drying, Ataturk Dam, Tabqa Dam, Iraq water crisis", "on": true, "order": 14}
   - doc_id "vatican-interfaith": {"name": "Vatican & interfaith moves", "keywords": "Vatican, Pope, interfaith, Abrahamic Family House, one world religion, ecumenical summit", "on": true, "order": 15}
 - No duplicate readings. If the latest reading is less than 30 minutes old and this scan found nothing new (no new item, no sign, no checkpoint or drift to apply), do not write a new reading or headlines. Write status.json and end the run as a quiet run.
+
+## Prophetic markers (applies to every scan; does not affect the meter)
+The "markers" list on a headline is chosen only from exactly these eight (this replaces the marker list in a scan's instructions):
+"Ten horns (G7)", "Mystery Babylon (EU)", "King of the north (Russia)", "Kings of the east (China)", "Third Temple", "Image of the beast (AI)", "Little horn (Daniel 7)", "Second beast (Revelation 13)".
+- "False prophet" is no longer used. Where a scan's instructions say "False prophet", use "Second beast (Revelation 13)" instead, under the same conditions (stories that bear on Revelation 13:11–18).
+- "Little horn (Daniel 7)": for a story in which a ruler's reported words or actions match the traits Scripture gives the little horn and the man of sin: speaking great things (Daniel 7:8, 20), exalting himself (Daniel 11:36; 2 Thessalonians 2:4), changing times and laws (Daniel 7:25), subduing other rulers (Daniel 7:8, 24), confirming a covenant with many (Daniel 9:27), the world wondering after him (Revelation 13:3). Use it only when the match is clear from the reporting; most stories get neither of these two markers.
+- A marker names the passage, never a person. Markers, headlines and summaries never say that anyone is the Antichrist, the little horn, the man of sin, the beast or the false prophet. Comments may hint by pointing to the verse, as the scan's instructions describe, and never state it.
