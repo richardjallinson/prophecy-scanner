@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:40:27Z",
+ "updated": "2026-12-09T02:55:36Z",
  "items": [
   {
    "title": "Allderdice student urges schools to confront antisemitism",
@@ -7,6 +7,13 @@
    "source": "The Pittsburgh Jewish Chronicle",
    "published": "2026-12-09T02:11:27Z",
    "summary": ""
+  },
+  {
+   "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+   "url": "https://www.jpost.com/international/article-917565",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T01:49:47Z",
+   "summary": "Despite defections by three Republicans and the presence of 9/11 victims' families in the gallery, the US Senate narrowly defeated a bid to block Trump's Saudi nuclear deal."
   },
   {
    "title": "Yashar MK Tropper quits Knesset, heeding pressure not to vote against Eisenkot government",
@@ -49,16 +56,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-08T23:18:30Z",
    "summary": "The Trump administration wants to begin the court renewal process this week, but lawmakers say existing authorizations can keep collection running until March."
-  },
-  {
-   "title": "Trump’s communications chief Steven Cheung says he’s leaving White House",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjQtcmlCNWZlWmNLb1BOcFdfVXNuR2VCaWVxNzdBYzc0c21jRDdrcURCNURtekhua0tVT1p0ck1kZHBVSVNja0NydkZvcjVWV3BtY2phcFNnWVRVZWkzZmNTU3c1cmdhaXhLWVhHSkpsVVVPY0NhTklSSGtORXQxT0duUEF2N2VIdzQyandCYUltNWZmTkNITjkyLWx2azNjMU00",
-   "source": "Times of Israel",
-   "published": "2026-12-08T23:16:24Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+   "source": "BBC News",
+   "published": "2026-12-09T02:54:35Z",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+  },
   {
    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
    "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
@@ -95,33 +102,26 @@
    "summary": "Australia confirms hypersonic cruise missile tests with the U.S. Air Force, nine months after reports of secretive trials at the Woomera Test Range."
   },
   {
+   "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFpaT2pSZDZBeGp0NjVLQ2pIRUFJOHdpMmsyRzhIeXF3T05Ya3k4TGw2VXN1SmF3TDdiY3hGTEJMbU1iVEg5S0tYNDhmSV9lcVZVWGdRYko3RGxfY0lzUk5qck5xYkZUWTI4cUdNRlpncS01amtqQnBSMWV1ZTR2MENlYWttUzdReDQ0SngyRjdvZk0",
+   "source": "AP News",
+   "published": "2026-12-09T01:42:00Z",
+   "summary": ""
+  },
+  {
    "title": "Lawmakers allege feds downplayed \"Havana Syndrome\" symptoms",
    "url": "https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/",
    "source": "CBS News",
    "published": "2026-12-09T01:34:16Z",
    "summary": "A House committee on Tuesday accused U.S. intelligence agencies of engaging in a yearslong effort to downplay cases of \"Havana Syndrome,\" the mysterious symptoms reported by more than 1,400 federal officials."
-  },
-  {
-   "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc",
-   "source": "AP News",
-   "published": "2026-12-09T01:28:00Z",
-   "summary": ""
-  },
-  {
-   "title": "For Jewish teens in Singapore, Hanukkah is a time to connect and keep traditions alive",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXNzbUFvUXl4MVNyQktOTXJtNVdvdW1RMzVISDlZajFYNE9YczFkTFVhOHYyZElUWnlJa2dabDFYU0J0VndFQmlOS2c5RWtFOHFldzdWVUNYdmM2c2lMTFhtSDg5VnVsT3FkNnNzZVl1b2RjVjJMNUE1Q3dJZTNNYnprTHFUZDZhZjFTM18zdWxQT3ZNakZZUzVZenlpQm1YNlRpZHktUnhZYmVW",
-   "source": "AP News",
-   "published": "2026-12-09T01:12:00Z",
-   "summary": ""
   }
  ],
  "trump": [
   {
    "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc",
-   "source": "AP News",
-   "published": "2026-12-09T01:28:00Z",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
+   "source": "NBC News",
+   "published": "2026-12-09T01:50:00Z",
    "summary": ""
   },
   {
@@ -225,10 +225,10 @@
    "summary": ""
   },
   {
-   "title": "US sanctions ‘major’ Iranian oil export network it says operates through Russian nationals",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWdpNUxjclpLTHFnb09ZWksxaTRXeXJhM3JZZ1dBTmpPU2tLWnpKQzJmN2FSMmtSd3IwaGpiWGlabldNNEVOenBYcWMtTUR0ZmZ2SmZwWnFRTGN1SnFtbE84dDZSbzNGNmJqbXBWcEZXcGx6a01aYlVJTlctdEdQeEV1YzAtRmxvZkE5YndEUDlzcUdqbUV6VmJnNU5valJFdUdJRFhwNVczMlAtMFU4aE5YUEp2bE5QV3pNd0JIdVpCSHF2TUdDaGhObE95N0k",
-   "source": "Times of Israel",
-   "published": "2026-12-08T15:26:16Z",
+   "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tDUEJOclNqdXRucW1PTjdaRFhZaVNqelRzWW1GZXNHOVJhQ1RXQWtKMEdsbmFCeGtrazExUS1vUmc3anZRVk94MU5oaWtYVlViYktRZTNJU3ZpVFVwejNCQ2FLUHJXaERhUlRNVzlUVURsd1BodWhkSEJsMklrcVdVckhzS2cyUmgxeU54VnhhTDJkNGln",
+   "source": "AP News",
+   "published": "2026-12-08T17:05:00Z",
    "summary": ""
   }
  ],
@@ -239,6 +239,13 @@
    "source": "Fox News",
    "published": "2026-12-09T02:22:21Z",
    "summary": "Kingdom Tower in Riyadh was struck Tuesday, per AFP, as smoke rose from the landmark skyscraper amid a fresh wave of attacks by Yemen's Houthi rebels."
+  },
+  {
+   "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+   "url": "https://www.jpost.com/international/article-917565",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T01:49:47Z",
+   "summary": "Despite defections by three Republicans and the presence of 9/11 victims' families in the gallery, the US Senate narrowly defeated a bid to block Trump's Saudi nuclear deal."
   },
   {
    "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
@@ -274,13 +281,6 @@
    "source": "Times of Israel",
    "published": "2026-12-08T22:51:24Z",
    "summary": ""
-  },
-  {
-   "title": "Houthi drone injures four, disrupts operations at Saudi gas facility",
-   "url": "https://www.jpost.com/middle-east/article-917525",
-   "source": "Jerusalem Post",
-   "published": "2026-12-08T16:03:03Z",
-   "summary": "In a separate statement on Tuesday, the coalition said Saudi air defenses had intercepted and destroyed a drone launched by the Houthis towards the kingdom's western region."
   },
   {
    "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
