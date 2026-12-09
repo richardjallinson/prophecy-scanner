@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:11:15Z",
+ "updated": "2026-12-09T04:11:30Z",
  "items": [
   {
    "title": "US charges Chinese executive in $2.5B Nvidia chip diversion scheme via Megaspeed",
@@ -67,13 +67,6 @@
    "summary": "New York Democratic Senator Chuck Schumer's announced retirement represents a significant change for the Democrats, with a new generation expected to play a more significant role in guiding the future of the party, according to some…"
   },
   {
-   "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3",
-   "source": "AP News",
-   "published": "2026-12-09T03:19:00Z",
-   "summary": ""
-  },
-  {
    "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
    "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
    "source": "CBS News",
@@ -86,13 +79,6 @@
    "source": "BBC News",
    "published": "2026-12-09T02:54:35Z",
    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
-  },
-  {
-   "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVgtd29XRlpUY2QtRWwzY0ExaDdJYVlEZFRHSGtRMFFhWW1jSTZIOTNGemllYU5oSm9qOWJCQXV1WHV5TzdrZUhPb1d1eFptUG9udUJ0OU1vcXBlSVAxQmE1cF9Sd3RnUmR1VGZhVm9iS0RuWEl3Y0ZTczJucE0zUC1Uc1BFMXRMZ19QOThWR2c4WUlGNVh4SQ",
-   "source": "AP News",
-   "published": "2026-12-09T02:54:00Z",
-   "summary": ""
   },
   {
    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
@@ -114,6 +100,20 @@
    "source": "ABC News",
    "published": "2026-12-09T02:08:51Z",
    "summary": "The impacts of climate change are disrupting cricket worldwide, putting players at risk and damaging venues"
+  },
+  {
+   "title": "Executive charged with diverting Nvidia tech to China",
+   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+   "source": "CBS News",
+   "published": "2026-12-09T02:07:56Z",
+   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
+  },
+  {
+   "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
+   "url": "https://www.foxnews.com/world/us-australia-conduct-secretive-hypersonic-missile-tests-china-expands-military-might",
+   "source": "Fox News",
+   "published": "2026-12-09T02:04:52Z",
+   "summary": "Australia confirms hypersonic cruise missile tests with the U.S. Air Force, nine months after reports of secretive trials at the Woomera Test Range."
   }
  ],
  "trump": [
@@ -276,15 +276,15 @@
    "summary": ""
   },
   {
-   "title": "Projectile strikes iconic Kingdom Tower in Riyadh",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1R3Ml84TDYzbnNGdGxYclFVVDdNeUdUbnAtUmQ4RXZtbmM2aHBfVnBwX1RhS3pnXzVIXzl6SWx3RkRwMWlSRXFxRXNNVW1mRUhUXzRzUVN2RFVqUnotdFd3RHJDN1pIYUFZQ0VISzMxaGJOTTlaRl9mS2JKQXpGOEFtbnVfRkllNWhTZ25POWxKOWxhTnFRVG0ySQ",
-   "source": "Times of Israel",
-   "published": "2026-12-09T00:31:24Z",
+   "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ",
+   "source": "CNN",
+   "published": "2026-12-09T01:03:00Z",
    "summary": ""
   },
   {
-   "title": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjAwREI1Yk1hbmI0WXFvWUxBUExqV3RiLVFySEtBQy13UG9wdUdIdXlWUmdaSG5uUnA1ZWRTWGhoV2RUZDJaQmxfM2FESzFwdTM0WmV2WUczVU0zajhvRnhDVVFrLXFDMm1OeUNULXFLRmQyU2xBeEJqZWlSaU5yM2Q4WVJEUnBBUk5hVmlvVzJGV0F0bWNLd0xNY21USXJOQmxhUHc4Y2FQVlBrR3FRekdwaDFkOWpjdVVtd2N0OTZSTG1l",
+   "title": "Projectile strikes iconic Kingdom Tower in Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1R3Ml84TDYzbnNGdGxYclFVVDdNeUdUbnAtUmQ4RXZtbmM2aHBfVnBwX1RhS3pnXzVIXzl6SWx3RkRwMWlSRXFxRXNNVW1mRUhUXzRzUVN2RFVqUnotdFd3RHJDN1pIYUFZQ0VISzMxaGJOTTlaRl9mS2JKQXpGOEFtbnVfRkllNWhTZ25POWxKOWxhTnFRVG0ySQ",
    "source": "Times of Israel",
    "published": "2026-12-09T00:31:24Z",
    "summary": ""
