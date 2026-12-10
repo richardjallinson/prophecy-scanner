@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:02:29Z",
+ "updated": "2026-12-10T13:17:38Z",
  "items": [
   {
    "title": "Bennett to vote against Eisenkot gov't in Knesset, accuses coalition of abandoning IDF soldiers",
@@ -504,6 +504,13 @@
    "summary": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if."
   },
   {
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
+   "source": "AP News",
+   "published": "2026-12-10T00:27:00Z",
+   "summary": ""
+  },
+  {
    "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
    "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
    "source": "CBC News",
@@ -523,13 +530,6 @@
    "source": "NBC News",
    "published": "2026-12-09T14:45:56Z",
    "summary": ""
-  },
-  {
-   "title": "Executive charged with diverting Nvidia tech to China",
-   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
-   "source": "CBS News",
-   "published": "2026-12-09T14:21:43Z",
-   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   }
  ],
  "ai": [
@@ -539,6 +539,13 @@
    "source": "ABC7 New York",
    "published": "2026-12-10T11:50:00Z",
    "summary": "A government official told AP that AI-driven attacks hit at least 17 states' unemployment systems over six days, and seven took their portals offline."
+  },
+  {
+   "title": "Huang faces new US Congress grilling, as Nvidia announces his salary was slashed to $1",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnhNbGN0akdSbFpTaDJVY2NULUNwNUNmTzFBZmtwMTZBaWpaYTB5bFRoQnBwRFBLS1oxQXFTaTFWOG1pbGlCaHFRRXZJREtjRmhpRjJoZE9WMGNXTkhNVG5SdWVBQnNab213UzlLY2VULV85T1JuV2RrMFlDRndTVm9fUEktNU01RENGRVdzWTZaNE5fNWtSZWdpZWJqem04MTlUQXdOSVdSLTJKblk3N0o1UEZjQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-10T12:59:22Z",
+   "summary": ""
   },
   {
    "title": "How Nvidia and Microsoft rallied tech execs against new AI rules",
@@ -560,13 +567,6 @@
    "source": "CBS News",
    "published": "2026-12-10T11:00:15Z",
    "summary": "The Nvidia executive returns to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct."
-  },
-  {
-   "title": "Nvidia's Jensen Huang to face House Intelligence Committee in classified hearing",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3ZSTXB1STJXUmUwZWVaRXlKTkx6Zmh0eE5tTHBmMW5FbUJaMndhTU96eVlOWlJPS280Y2hoSE1xR0xzSVBZSTZxeFl5VldZdU00Rk9PRWNuZ1RpbVVmUEdfVi1KS0xSdkp1VzBqQ1dlbERscVNlb1VZRHE3WFlTWlZ5SmFjVVZIVDlvQ3g2QVFTaUdFSmhRY2FoRHdzUQ",
-   "source": "CBS News",
-   "published": "2026-12-10T11:00:15Z",
-   "summary": ""
   },
   {
    "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
@@ -597,6 +597,13 @@
    "summary": ""
   },
   {
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
+   "source": "AP News",
+   "published": "2026-12-10T00:27:00Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia outlines sweeping federal, state probes in new filing",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWdfMGRjTUtWOGNtQXUxZXowU0lOZ2JjS2cwTHRCRGVwY3ZDc0ZOcTJIMUVfZFZtNG5QN3F5aUk4dFFwU2lwLWlObXV4cldlS19zZ2FtOUlsWjV0OE9paGdiZmZlaWtJRFJSSzlYZHpnWEpabnlZN3VKa2JBZzNHZjFHTDJSeU9nb3JMLXY3TXVPek9NcVl4OUJB",
    "source": "Politico",
@@ -608,13 +615,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1owTklPM1lyYndYYmNna0V4eFRBWUxFQUJWZ2I5RXJocTlQXzNLbloyd3g3YjlGbTdEeldBTlFDaUNVTk8xbVNSMFVxdW9BVHRUUE1ZQnRLaFdSNG9weV84N0hRazBWeUdWdjJzQUh5bnNtX1YtV2dTMV9JdFhaUnJ0X0hfRjllOXVlMUVwUGRBcWdnemhaWmhKZ21pN2h5UWNJbURtZTdTa1htSldoRQ",
    "source": "NBC News",
    "published": "2026-12-09T22:38:39Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
-   "source": "AP News",
-   "published": "2026-12-09T20:26:22Z",
    "summary": ""
   }
  ],
