@@ -329,6 +329,9 @@ body::before{background:#020f25}
 .cm-cloudnote{margin:8px 0 0;font-size:13px}.cm-cloudnote:empty{margin:0}
 .cm-magchips{margin-left:2px}
 .cm-maplegend b.ic{font-weight:400;margin-right:5px}
+.cm-map .pin.warn{stroke:#fff;stroke-width:2.5}
+.cm-space{display:block;margin:0 0 10px;padding:10px 14px;border-radius:10px;border:1.5px solid #f5a623;background:rgba(245,166,35,.14);color:#f3ede0;text-decoration:none}
+.cm-space.hi{border-color:#e5372d;background:rgba(229,55,45,.16)}.cm-space b{display:block;color:#ffd27a;font-size:15px}.cm-space.hi b{color:#ff8f86}.cm-space span{display:block;font-size:12.5px;color:#c9ccd1;margin-top:2px}
 .cm-mapbtns{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:8px}.cm-mapbtns .cm-muted{margin:0 auto 0 0;font-size:13px}
 .cm-mapbtns .cm-tool{width:38px;height:38px;color:#f5c542;font-size:20px;font-weight:700;line-height:1}
 .cm-maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#c9ccd1;margin-top:10px}
@@ -545,9 +548,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 6.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Earthquakes of magnitude 6.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 6.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Official warnings in force (white ring) come live: the most severe weather warnings from the US National Weather Service and MeteoAlarm (Europe and Israel), and tsunami warnings, advisories and watches from the US Tsunami Warning Centers. A banner appears when NOAA reports a strong solar storm. Earthquakes of magnitude 6.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
     <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
+      <div data-draw="map-space"></div>
       <div class="cm-mapwrap">
         <div class="cm-map" data-draw="map" data-source="signs"></div>
       </div>
@@ -1075,7 +1079,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
-    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
+    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); dash.draw('map-space'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
   }
   dash.draw('brk-note', box => {
     const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
@@ -1256,14 +1260,23 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   });
 
   /* ---------- world map ---------- */
-  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts'];
-  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Conflict: '#e5484d', Pestilence: '#7ed957', Famine: '#d9a066', Locusts: '#b5c33a', Other: '#b7bcc4'};
-  const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}'};
-  const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms'};
+  const MAP_KINDS = ['Earthquake', 'Tsunami', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts'];
+  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Conflict: '#e5484d', Pestilence: '#7ed957', Famine: '#d9a066', Locusts: '#b5c33a', Tsunami: '#ff4d6d', Other: '#b7bcc4'};
+  const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}', Tsunami: '\u{1F30A}'};
+  const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms', Tsunami: 'tsunami warnings'};
   const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
   const MAP_MAGS = [['0', 'All 6.0+'], ['6.5', '6.5+'], ['7', '7+'], ['8', '8+']];
   const isStorm = it => it.storm === true || /hurricane|typhoon|cyclone|tropical storm/i.test(String(it.headline || ''));
-  const iconOf = it => it.category === 'Weather' && isStorm(it) ? '\u{1F300}' : (MAP_ICON[it.category] || '');
+  const iconOf = it => {
+    if (it.category === 'Weather') {
+      const h = String(it.headline || '');
+      if (isStorm(it)) return '\u{1F300}';
+      if (/blizzard|snow|ice storm|winter|freez|cold|wind chill/i.test(h)) return '\u2744\uFE0F';
+      if (/heat|high temperature/i.test(h)) return '\u{1F321}\uFE0F';
+    }
+    return MAP_ICON[it.category] || '';
+  };
+  const stillOn = it => !it.until || isNaN(Date.parse(it.until)) || Date.parse(it.until) > Date.now();
   const magOf = it => { const m = parseFloat(it.magnitude); return isNaN(m) ? null : m; };
   const magCol = m => m >= 7 ? '#e5372d' : m >= 6.5 ? '#ff8c2a' : '#f5c542';
   // Places the scans mention often, and where each news topic is centred. [longitude, latitude]
@@ -1335,6 +1348,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     (rowsOf('signs') || []).forEach(it => { if (!MAP_KINDS.includes(it.category)) return; if (it.category === 'Earthquake') { const m = parseFloat(it.magnitude); if (!isNaN(m) && m < 6) return; } out.push({...it, kind: 'sign'}); });
     // Live storms, floods and droughts (GDACS), carried in breaking.json.
     ((BRK && BRK.hazards) || []).forEach(h => { if (MAP_KINDS.includes(h.category)) out.push({...h, kind: 'sign'}); });
+    // Live warnings (severe weather, tsunamis), shown only while they are in force.
+    ((BRK && BRK.warnings) || []).forEach(h => { if (MAP_KINDS.includes(h.category) && stillOn(h)) out.push({...h, kind: 'sign'}); });
     // A live USGS quake replaces a scan's report of the same quake (same magnitude within a day).
     QUAKES.forEach(q => { const dup = out.findIndex(o => o.category === 'Earthquake' && String(o.magnitude || '').slice(0, 3) === q.magnitude.slice(0, 3) && Math.abs(when(o) - when(q)) < 864e5); if (dup >= 0) out.splice(dup, 1); out.push(q); });
     const minMag = mapKind === 'Earthquake' ? Number(mapMag) : 0;
@@ -1366,7 +1381,16 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     box.replaceChildren();
     [['#f5c542', 'Quake 6.0+'], ['#ff8c2a', 'Quake 6.5+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
     MAP_KINDS.filter(k => k !== 'Earthquake').forEach(k => { const s = el('span'); s.append(el('b', 'ic', MAP_ICON[k]), document.createTextNode(KIND_LABEL[k] || k)); box.append(s); });
-    const h = el('span'); h.append(el('b', 'ic', '\u{1F300}'), document.createTextNode('Hurricane, typhoon or cyclone')); box.append(h);
+    [['\u{1F300}', 'Hurricane, typhoon or cyclone'], ['\u2744\uFE0F', 'Blizzard or extreme cold'], ['\u{1F321}\uFE0F', 'Extreme heat']].forEach(([i, l]) => { const h = el('span'); h.append(el('b', 'ic', i), document.createTextNode(l)); box.append(h); });
+    const w = el('span'); const wi = el('i'); wi.style.background = 'transparent'; wi.style.border = '2px solid #fff'; w.append(wi, document.createTextNode('White ring: official warning in force')); box.append(w);
+  });
+  // A banner when NOAA reports a strong solar storm (level 3 or more). "There shall be signs in the sun" (Luke 21:25).
+  dash.draw('map-space', box => {
+    box.replaceChildren();
+    const sp = BRK && BRK.space; if (!sp || !sp.text) return;
+    const a = el('a', 'cm-space' + (Number(sp.level) >= 4 ? ' hi' : '')); a.href = sp.url || 'https://www.swpc.noaa.gov/'; a.target = '_blank'; a.rel = 'noopener';
+    a.append(el('b', '', '\u2600\uFE0F ' + sp.text), el('span', '', '\u201CThere shall be signs in the sun\u201D (Luke 21:25) \u00B7 NOAA'));
+    box.append(a);
   });
   dash.draw('map-cloudnote', box => {
     box.textContent = !cloudsOn ? '' : cloudsState === 'loading' ? 'Loading yesterday’s satellite picture…' : cloudsState === 'error' ? 'The satellite picture didn’t load. Try again later.' : cloudsState === 'ok' ? 'Satellite picture: yesterday’s whole-Earth view from NASA. Dark stripes are gaps between satellite passes.' : '';
@@ -1419,7 +1443,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       } else {
         const R = 11 * U, col = MAP_COL[top.category] || MAP_COL.Other, ic = iconOf(top);
         if (fresh) pg.append(mk('circle', {'class': 'halo', cx: 0, cy: 0, r: R + 5 * U, stroke: col}));
-        pg.append(mk('circle', {'class': 'pin', cx: 0, cy: 0, r: R, fill: col}));
+        pg.append(mk('circle', {'class': 'pin' + (top.warning ? ' warn' : ''), cx: 0, cy: 0, r: R, fill: col}));
         if (ic) { const t = mk('text', {x: 0, y: 0.5 * U, 'font-size': R * 1.15, 'class': 'ico'}); t.textContent = ic; pg.append(t); }
         bx = R * 0.85; by = -R * 0.85;
       }
