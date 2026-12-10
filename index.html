@@ -319,6 +319,16 @@ body::before{background:#020f25}
 .cm-map .pin.sel{stroke:#fff;stroke-width:2.5}
 .cm-map .halo{fill:none;stroke-width:1.5;vector-effect:non-scaling-stroke;opacity:.55}
 .cm-map text{fill:#07101f;font-weight:800;pointer-events:none;text-anchor:middle;dominant-baseline:central}
+.cm-map .land.over{fill:none;stroke:rgba(255,255,255,.55);stroke-width:.6}
+.cm-map .trk{fill:none;stroke:#bfe6ff;stroke-width:2;stroke-dasharray:5 4;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.9}
+.cm-map .pg{cursor:pointer;outline:none}.cm-map .pg.sel .pin{stroke:#fff;stroke-width:2.5}.cm-map .pg:focus-visible .pin{stroke:#fff;stroke-width:2.5}
+.cm-map text.mag{fill:#07101f}.cm-map text.mag.hi{fill:#fff}.cm-map text.ico{font-weight:400}
+.cm-map .cnt{fill:#07101f;stroke:#f5c542;stroke-width:1;vector-effect:non-scaling-stroke}.cm-map text.cntt{fill:#fff}
+.cm-map text.none{fill:#e8ecf3;font-weight:600}
+.cm-mapbtns #map-clouds[aria-pressed="true"]{background:#f5c542;color:#07101f}
+.cm-cloudnote{margin:8px 0 0;font-size:13px}.cm-cloudnote:empty{margin:0}
+.cm-magchips{margin-left:2px}
+.cm-maplegend b.ic{font-weight:400;margin-right:5px}
 .cm-mapbtns{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:8px}.cm-mapbtns .cm-muted{margin:0 auto 0 0;font-size:13px}
 .cm-mapbtns .cm-tool{width:38px;height:38px;color:#f5c542;font-size:20px;font-weight:700;line-height:1}
 .cm-maplegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#c9ccd1;margin-top:10px}
@@ -535,13 +545,14 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Events the scans found, plus live earthquakes of 6.0+. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey.</p></details></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 5.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Earthquakes of magnitude 5.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
     <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
       <div class="cm-mapwrap">
         <div class="cm-map" data-draw="map" data-source="signs"></div>
       </div>
-      <div class="cm-mapbtns"><span class="cm-muted">Zoom in, then drag to move</span><button type="button" class="cm-tool" id="map-in" aria-label="Zoom in">+</button><button type="button" class="cm-tool" id="map-out" aria-label="Zoom out">−</button><button type="button" class="cm-tool" id="map-reset" aria-label="Show the whole world">⤢</button></div>
+      <div class="cm-mapbtns"><span class="cm-muted">Zoom in, then drag to move</span><button type="button" class="cm-tool" id="map-clouds" aria-label="Satellite clouds" aria-pressed="false" title="Satellite clouds">☁</button><button type="button" class="cm-tool" id="map-in" aria-label="Zoom in">+</button><button type="button" class="cm-tool" id="map-out" aria-label="Zoom out">−</button><button type="button" class="cm-tool" id="map-reset" aria-label="Show the whole world">⤢</button></div>
+      <p class="cm-muted cm-cloudnote" data-draw="map-cloudnote"></p>
       <div class="cm-maplegend" data-draw="map-legend"></div>
     </div>
     <div class="cm-card cm-dig" data-draw="map-list"></div>
@@ -1064,7 +1075,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
-    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
+    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
   }
   dash.draw('brk-note', box => {
     const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
@@ -1125,8 +1136,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       card.append(ol); box.append(card);
     });
   });
-  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Pestilence', 'Famine', 'Other'];
-  const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather'};
+  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts', 'Other'];
+  const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather', Locusts: 'Locust swarms'};
   let pickS = '';
   dash.draw('schips', box => {
     box.replaceChildren();
@@ -1245,14 +1256,22 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   });
 
   /* ---------- world map ---------- */
-  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Pestilence', 'Famine', 'Other', 'News'];
-  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Pestilence: '#7ed957', Famine: '#d9a066', Other: '#b7bcc4', News: '#f5c542'};
+  const MAP_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts'];
+  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Conflict: '#e5484d', Pestilence: '#7ed957', Famine: '#d9a066', Locusts: '#b5c33a', Other: '#b7bcc4'};
+  const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}'};
+  const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms'};
   const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
+  const MAP_MAGS = [['0', 'All'], ['5', '5+'], ['6', '6+'], ['7', '7+']];
+  const isStorm = it => it.storm === true || /hurricane|typhoon|cyclone|tropical storm/i.test(String(it.headline || ''));
+  const iconOf = it => it.category === 'Weather' && isStorm(it) ? '\u{1F300}' : (MAP_ICON[it.category] || '');
+  const magOf = it => { const m = parseFloat(it.magnitude); return isNaN(m) ? null : m; };
+  const magCol = m => m >= 7 ? '#e5372d' : m >= 6 ? '#ff8c2a' : '#f5c542';
   // Places the scans mention often, and where each news topic is centred. [longitude, latitude]
   const GAZ = {jerusalem: [35.22, 31.78], 'temple mount': [35.235, 31.778], gaza: [34.45, 31.5], 'west bank': [35.25, 32.0], 'tel aviv': [34.78, 32.08], tehran: [51.39, 35.69], hormuz: [56.3, 26.6], 'strait of hormuz': [56.3, 26.6], beirut: [35.5, 33.89], riyadh: [46.68, 24.71], moscow: [37.62, 55.75], beijing: [116.4, 39.9], washington: [-77.04, 38.9], brussels: [4.35, 50.85], kyiv: [30.52, 50.45], taiwan: [121.0, 23.7], 'hong kong': [114.17, 22.32], singapore: [103.82, 1.35], 'santa clara': [-121.97, 37.37]};
   const TOPIC_AT = [[/temple/i, 'temple mount'], [/gaza|board of peace/i, 'gaza'], [/saudi/i, 'riyadh'], [/iran/i, 'tehran'], [/russia/i, 'moscow'], [/china/i, 'beijing'], [/g7|eu\b/i, 'brussels'], [/trump/i, 'washington'], [/nvidia|cyber|\bai\b/i, 'santa clara'], [/israel|jerusalem post/i, 'jerusalem']];
   const CN_ALIAS = {usa: 'united states of america', us: 'united states of america', 'u.s.': 'united states of america', 'united states': 'united states of america', america: 'united states of america', uk: 'united kingdom', britain: 'united kingdom', england: 'united kingdom', 'dr congo': 'dem. rep. congo', drc: 'dem. rep. congo', 'democratic republic of the congo': 'dem. rep. congo', 'south korea': 'south korea', 'north korea': 'north korea', uae: 'united arab emirates', 'czech republic': 'czechia', burma: 'myanmar', 'ivory coast': "côte d'ivoire", 'bosnia': 'bosnia and herz.', 'dominican republic': 'dominican rep.', 'south sudan': 'S. Sudan'.toLowerCase(), 'central african republic': 'central african rep.'};
-  let WORLD = null, worldAsked = false, CN = null, QUAKES = [], quakesAt = 0, mapKind = '', mapDays = '7', mapSel = null, mapK = 1, mapTX = 0, mapTY = 0;
+  let WORLD = null, worldAsked = false, CN = null, QUAKES = [], quakesAt = 0, mapKind = '', mapDays = '7', mapMag = '0', mapSel = null, mapK = 1, mapTX = 0, mapTY = 0;
+  let cloudsOn = false, cloudsImg = null, cloudsState = '';
   const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
   function loadWorld() {
     if (worldAsked) return; worldAsked = true;
@@ -1266,11 +1285,38 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (Date.now() - quakesAt < 10 * 60 * 1000) return; quakesAt = Date.now();
     fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson').then(r => r.ok ? r.json() : null).then(j => {
       if (!j || !Array.isArray(j.features)) return;
-      QUAKES = j.features.filter(f => f && f.properties && Number(f.properties.mag) >= 6 && f.geometry && Array.isArray(f.geometry.coordinates)).map(f => ({
-        id: 'usgs-' + f.id, category: 'Earthquake', magnitude: Number(f.properties.mag).toFixed(1), place: f.properties.place || '', headline: 'Magnitude ' + Number(f.properties.mag).toFixed(1) + ' earthquake, ' + (f.properties.place || 'location not given'),
+      QUAKES = j.features.filter(f => f && f.properties && Number(f.properties.mag) >= 5 && f.geometry && Array.isArray(f.geometry.coordinates)).map(f => ({
+        id: 'usgs-' + f.id, kind: 'sign', category: 'Earthquake', magnitude: Number(f.properties.mag).toFixed(1), place: f.properties.place || '', headline: 'Magnitude ' + Number(f.properties.mag).toFixed(1) + ' earthquake, ' + (f.properties.place || 'location not given'),
         url: f.properties.url || '', source: 'US Geological Survey (live)', published: new Date(f.properties.time).toISOString(), at: new Date(f.properties.time).toISOString(), lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1]}));
       ['map', 'map-list'].forEach(n => dash.draw(n));
     }).catch(() => {});
+  }
+  // Yesterday's whole-Earth satellite picture from NASA (GIBS), redrawn to fit this map's shape.
+  function loadClouds() {
+    if (cloudsState === 'loading' || cloudsState === 'ok') return;
+    cloudsState = 'loading';
+    const day = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+    const src = 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=VIIRS_SNPP_CorrectedReflectance_TrueColor&STYLES=&FORMAT=image%2Fjpeg&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=1440&HEIGHT=720&TIME=' + day;
+    const im = new Image(); im.crossOrigin = 'anonymous';
+    im.onload = () => {
+      try {
+        const sw = im.naturalWidth, sh = im.naturalHeight, sc = document.createElement('canvas'); sc.width = sw; sc.height = sh;
+        const sx = sc.getContext('2d'); sx.drawImage(im, 0, 0); const sd = sx.getImageData(0, 0, sw, sh).data;
+        const W = 960, H = 500, K = 1.5, ow = W * K, oh = H * K, oc = document.createElement('canvas'); oc.width = ow; oc.height = oh;
+        const ox = oc.getContext('2d'), od = ox.createImageData(ow, oh), o = od.data;
+        const proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], {type: 'Sphere'});
+        for (let y = 0; y < oh; y++) for (let x = 0; x < ow; x++) {
+          const ll = proj.invert([x / K, y / K]), i = (y * ow + x) * 4;
+          if (!ll || isNaN(ll[0]) || Math.abs(ll[0]) > 180 || Math.abs(ll[1]) > 90) { o[i + 3] = 0; continue; }
+          const u = Math.min(sw - 1, Math.max(0, Math.floor((ll[0] + 180) / 360 * sw))), v = Math.min(sh - 1, Math.max(0, Math.floor((90 - ll[1]) / 180 * sh))), k = (v * sw + u) * 4;
+          o[i] = sd[k]; o[i + 1] = sd[k + 1]; o[i + 2] = sd[k + 2]; o[i + 3] = 255;
+        }
+        ox.putImageData(od, 0, 0); cloudsImg = oc.toDataURL('image/jpeg', 0.86); cloudsState = 'ok';
+      } catch (e) { cloudsState = 'error'; }
+      dash.draw('map'); dash.draw('map-cloudnote');
+    };
+    im.onerror = () => { cloudsState = 'error'; dash.draw('map'); dash.draw('map-cloudnote'); };
+    im.src = src;
   }
   function locate(it) {
     const la = Number(it.lat), lo = Number(it.lon);
@@ -1284,58 +1330,105 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   function mapItems() {
     const cut = Date.now() - Number(mapDays) * 864e5, out = [];
     const when = it => new Date(it.published || it.at).getTime();
-    (rowsOf('signs') || []).forEach(it => out.push({...it, kind: 'sign', category: SIGN_KINDS.includes(it.category) ? it.category : 'Other'}));
-    (rowsOf('headlines') || []).forEach(it => out.push({...it, category: 'News'}));
+    // Signs only: scanner news and "other major" items are not put on the map.
+    (rowsOf('signs') || []).forEach(it => { if (MAP_KINDS.includes(it.category)) out.push({...it, kind: 'sign'}); });
+    // Live storms, floods and droughts (GDACS), carried in breaking.json.
+    ((BRK && BRK.hazards) || []).forEach(h => { if (MAP_KINDS.includes(h.category)) out.push({...h, kind: 'sign'}); });
     // A live USGS quake replaces a scan's report of the same quake (same magnitude within a day).
     QUAKES.forEach(q => { const dup = out.findIndex(o => o.category === 'Earthquake' && String(o.magnitude || '').slice(0, 3) === q.magnitude.slice(0, 3) && Math.abs(when(o) - when(q)) < 864e5); if (dup >= 0) out.splice(dup, 1); out.push(q); });
-    return out.filter(it => { const t = when(it); return !isNaN(t) && t >= cut && (!mapKind || it.category === mapKind); })
+    const minMag = mapKind === 'Earthquake' ? Number(mapMag) : 0;
+    return out.filter(it => { const t = when(it); if (isNaN(t) || t < cut || (mapKind && it.category !== mapKind)) return false; if (minMag && it.category === 'Earthquake') { const m = magOf(it); return m != null && m >= minMag; } return true; })
       .map(it => ({...it, pos: locate(it)})).sort((a, b) => when(b) - when(a));
   }
+  const mapEmpty = () => 'No ' + (mapKind ? MAP_NOUN[mapKind] : 'events') + (mapKind === 'Earthquake' && Number(mapMag) ? ' of ' + Number(mapMag).toFixed(1) + ' or more' : '') + ' reported in the last ' + (MAP_RANGES.find(r => r[0] === mapDays) || ['', mapDays + ' days'])[1] + '.';
   function mapPins(items) {
     const m = new Map();
     items.forEach(it => { if (!it.pos) return; const k = it.pos[0].toFixed(1) + ',' + it.pos[1].toFixed(1); if (!m.has(k)) m.set(k, {k, pos: it.pos, items: []}); m.get(k).items.push(it); });
+    // The strongest earthquake leads a pin that holds several.
+    m.forEach(pn => { const q = pn.items.filter(i => i.category === 'Earthquake' && magOf(i) != null).sort((a, b) => magOf(b) - magOf(a))[0]; if (q && pn.items[0].category === 'Earthquake') { pn.items.splice(pn.items.indexOf(q), 1); pn.items.unshift(q); } });
     return [...m.values()];
   }
-  const chipSet = (box, opts, get, set) => { box.replaceChildren(); opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(get() === v)); b.onclick = () => { set(v); mapSel = null; ['map-chips', 'map-range', 'map', 'map-list'].forEach(n => dash.draw(n)); }; box.append(b); }); };
-  // One compact menu instead of a long scrolling row of kinds.
+  const mapRedraw = () => ['map-chips', 'map-range', 'map', 'map-list'].forEach(n => dash.draw(n));
+  const chipSet = (box, opts, get, set) => { box.replaceChildren(); opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(get() === v)); b.onclick = () => { set(v); mapSel = null; mapRedraw(); }; box.append(b); }); };
+  // One compact menu instead of a long scrolling row of kinds; magnitude chips appear with Earthquake.
   dash.draw('map-chips', box => {
     box.replaceChildren();
     const lab = el('label', 'cm-pick'), sel = el('select');
     sel.setAttribute('aria-label', 'Show on the map');
-    [['', 'All events'], ...MAP_KINDS.map(k => [k, k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k)])].forEach(([v, l]) => { const o = el('option', '', l); o.value = v; if (v === mapKind) o.selected = true; sel.append(o); });
-    sel.onchange = () => { mapKind = sel.value; mapSel = null; ['map-chips', 'map', 'map-list'].forEach(n => dash.draw(n)); };
+    [['', 'All kinds'], ...MAP_KINDS.map(k => [k, KIND_LABEL[k] || k])].forEach(([v, l]) => { const o = el('option', '', l); o.value = v; if (v === mapKind) o.selected = true; sel.append(o); });
+    sel.onchange = () => { mapKind = sel.value; mapSel = null; mapRedraw(); };
     lab.append(el('span', 'cm-pick-l', 'Show'), sel); box.append(lab);
+    if (mapKind === 'Earthquake') { const mg = el('div', 'cm-chips cm-magchips'); mg.setAttribute('role', 'group'); mg.setAttribute('aria-label', 'Magnitude'); chipSet(mg, MAP_MAGS, () => mapMag, v => { mapMag = v; }); box.append(mg); }
   });
   dash.draw('map-range', box => chipSet(box, MAP_RANGES, () => mapDays, v => { mapDays = v; }));
-  dash.draw('map-legend', box => { box.replaceChildren(); MAP_KINDS.forEach(k => { const s = el('span'); const i = el('i'); i.style.background = MAP_COL[k]; s.append(i, document.createTextNode(k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k))); box.append(s); }); });
+  dash.draw('map-legend', box => {
+    box.replaceChildren();
+    [['#f5c542', 'Quake 5+'], ['#ff8c2a', 'Quake 6+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
+    MAP_KINDS.filter(k => k !== 'Earthquake').forEach(k => { const s = el('span'); s.append(el('b', 'ic', MAP_ICON[k]), document.createTextNode(KIND_LABEL[k] || k)); box.append(s); });
+    const h = el('span'); h.append(el('b', 'ic', '\u{1F300}'), document.createTextNode('Hurricane, typhoon or cyclone')); box.append(h);
+  });
+  dash.draw('map-cloudnote', box => {
+    box.textContent = !cloudsOn ? '' : cloudsState === 'loading' ? 'Loading yesterday’s satellite picture…' : cloudsState === 'error' ? 'The satellite picture didn’t load. Try again later.' : cloudsState === 'ok' ? 'Satellite picture: yesterday’s whole-Earth view from NASA. Dark stripes are gaps between satellite passes.' : '';
+  });
   dash.draw('map', box => {
     loadWorld(); loadQuakes();
+    if (!BRK && Date.now() - brkAt > 5000) loadBrk();
     if (!WORLD) { box.textContent = 'Loading the map…'; return; }
     const W = 960, H = 500, NS = 'http://www.w3.org/2000/svg';
+    const mk = (tag, attrs) => { const n = document.createElementNS(NS, tag); Object.entries(attrs || {}).forEach(([k, v]) => n.setAttribute(k, v)); return n; };
     const proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], {type: 'Sphere'});
-    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img');
-    const pins = mapPins(mapItems());
+    const svg = mk('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img'});
+    const items = mapItems(), pins = mapPins(items);
     // U = map units per screen pixel, so pins stay finger-sized on a phone.
     const U = W / Math.max(280, box.clientWidth || 700);
     svg.setAttribute('aria-label', 'World map with ' + pins.length + ' marked places');
-    const g = document.createElementNS(NS, 'g'); svg.append(g);
-    const land = document.createElementNS(NS, 'path'); land.setAttribute('class', 'land'); let d = '';
+    const g = mk('g'); svg.append(g);
+    const showClouds = cloudsOn && cloudsState === 'ok' && cloudsImg;
+    if (showClouds) {
+      const defs = mk('defs'), cp = mk('clipPath', {id: 'cm-sph'}); cp.append(mk('path', {d: d3.geoPath(proj)({type: 'Sphere'})})); defs.append(cp); svg.prepend(defs);
+      const im = mk('image', {x: 0, y: 0, width: W, height: H, preserveAspectRatio: 'none', 'clip-path': 'url(#cm-sph)'}); im.setAttribute('href', cloudsImg); g.append(im);
+    }
+    const land = mk('path', {'class': 'land' + (showClouds ? ' over' : ''), 'fill-rule': 'evenodd'}); let d = '';
     WORLD.features.forEach(f => f.geometry.coordinates.forEach(poly => poly.forEach(ring => { ring.forEach((c, i) => { const q = proj(c); d += (i ? 'L' : 'M') + q[0].toFixed(1) + ',' + q[1].toFixed(1); }); d += 'Z'; })));
-    land.setAttribute('d', d); land.setAttribute('fill-rule', 'evenodd'); g.append(land);
-    const apply = () => { g.setAttribute('transform', `translate(${mapTX},${mapTY}) scale(${mapK})`); g.querySelectorAll('[data-r]').forEach(c => c.setAttribute('r', Number(c.getAttribute('data-r')) / mapK)); g.querySelectorAll('text').forEach(t => t.setAttribute('font-size', 11 * U / mapK)); };
-    pins.sort((a, b) => b.items.length - a.items.length).forEach(pn => {
+    land.setAttribute('d', d); g.append(land);
+    // Storm paths (hurricanes, typhoons, cyclones), drawn under the pins.
+    items.forEach(it => {
+      if (!Array.isArray(it.track) || it.track.length < 2) return;
+      let td = '', prev = null;
+      it.track.forEach(c => { const q = proj(c); if (!q) return; td += (prev == null || Math.abs(c[0] - prev) > 180 ? 'M' : 'L') + q[0].toFixed(1) + ',' + q[1].toFixed(1); prev = c[0]; });
+      if (td) g.append(mk('path', {'class': 'trk', d: td}));
+    });
+    const apply = () => { g.setAttribute('transform', `translate(${mapTX},${mapTY}) scale(${mapK})`); g.querySelectorAll('[data-px]').forEach(n => n.setAttribute('transform', `translate(${n.getAttribute('data-px')},${n.getAttribute('data-py')}) scale(${1 / mapK})`)); };
+    // Biggest earthquakes and busiest pins are drawn last, so they sit on top.
+    const weight = pn => { const t = pn.items[0], m = t.category === 'Earthquake' ? magOf(t) : null; return m != null ? m : 4 + Math.min(0.9, pn.items.length / 100); };
+    pins.sort((a, b) => weight(a) - weight(b)).forEach(pn => {
       const xy = proj(pn.pos); if (!xy) return;
-      const top = pn.items[0], col = MAP_COL[top.category] || MAP_COL.Other, n = pn.items.length, r = (n > 1 ? 10 : 7) * U;
+      const top = pn.items[0], n = pn.items.length, mag = top.category === 'Earthquake' ? magOf(top) : null;
+      const pg = mk('g', {'class': 'pg' + (mapSel === pn.k ? ' sel' : ''), 'data-px': xy[0].toFixed(1), 'data-py': xy[1].toFixed(1), tabindex: '0', role: 'button'});
+      pg.setAttribute('aria-label', n + (n === 1 ? ' event: ' : ' events, latest: ') + (top.headline || ''));
       const fresh = Date.now() - new Date(top.published || top.at).getTime() < 864e5;
-      if (fresh) { const h = document.createElementNS(NS, 'circle'); h.setAttribute('class', 'halo'); h.setAttribute('cx', xy[0]); h.setAttribute('cy', xy[1]); h.setAttribute('data-r', r + 5 * U); h.setAttribute('stroke', col); g.append(h); }
-      const c = document.createElementNS(NS, 'circle'); c.setAttribute('class', 'pin' + (mapSel === pn.k ? ' sel' : '')); c.setAttribute('cx', xy[0]); c.setAttribute('cy', xy[1]); c.setAttribute('data-r', r); c.setAttribute('fill', col);
-      c.setAttribute('tabindex', '0'); c.setAttribute('role', 'button'); c.setAttribute('aria-label', n + (n === 1 ? ' event: ' : ' events, latest: ') + (top.headline || ''));
+      let bx, by;
+      if (mag != null) {
+        // A teardrop with the magnitude in it; stronger quakes are bigger and redder.
+        const R = Math.max(10, Math.min(17, 10 + (mag - 5) * 3.2)) * U, col = magCol(mag), cy = -1.45 * R;
+        if (fresh) pg.append(mk('circle', {'class': 'halo', cx: 0, cy, r: R + 5 * U, stroke: col}));
+        pg.append(mk('path', {'class': 'pin', fill: col, d: `M0,0C${-0.45 * R},${-0.6 * R} ${-R},${-0.95 * R} ${-R},${cy}A${R},${R} 0 1 1 ${R},${cy}C${R},${-0.95 * R} ${0.45 * R},${-0.6 * R} 0,0Z`}));
+        const t = mk('text', {x: 0, y: cy, 'font-size': R * 0.92, 'class': 'mag' + (mag >= 7 ? ' hi' : '')}); t.textContent = mag.toFixed(1); pg.append(t);
+        bx = R * 0.8; by = cy - R * 0.8;
+      } else {
+        const R = 11 * U, col = MAP_COL[top.category] || MAP_COL.Other, ic = iconOf(top);
+        if (fresh) pg.append(mk('circle', {'class': 'halo', cx: 0, cy: 0, r: R + 5 * U, stroke: col}));
+        pg.append(mk('circle', {'class': 'pin', cx: 0, cy: 0, r: R, fill: col}));
+        if (ic) { const t = mk('text', {x: 0, y: 0.5 * U, 'font-size': R * 1.15, 'class': 'ico'}); t.textContent = ic; pg.append(t); }
+        bx = R * 0.85; by = -R * 0.85;
+      }
+      if (n > 1) { pg.append(mk('circle', {'class': 'cnt', cx: bx, cy: by, r: 7 * U})); const t = mk('text', {x: bx, y: by, 'font-size': 8.5 * U, 'class': 'cntt'}); t.textContent = n > 99 ? '99+' : String(n); pg.append(t); }
       // Tapping a pin opens its stories right away: the list below fills with them and the page scrolls to it.
       const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); if (mapSel) requestAnimationFrame(() => { const l = document.querySelector('[data-draw="map-list"]'), nv = document.querySelector('.cm-tabs'); if (l) window.scrollTo({top: Math.max(0, l.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }); };
-      c.addEventListener('click', pick); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
-      g.append(c);
-      if (n > 1) { const t = document.createElementNS(NS, 'text'); t.setAttribute('x', xy[0]); t.setAttribute('y', xy[1]); t.textContent = n > 99 ? '99+' : String(n); g.append(t); }
+      pg.addEventListener('click', pick); pg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+      g.append(pg);
     });
+    if (!pins.length) { const t = mk('text', {x: W / 2, y: H / 2, 'font-size': 19 * U, 'class': 'none'}); t.textContent = mapEmpty(); svg.append(t); }
     // Zoom with the buttons; drag to move only once zoomed in, so the page still scrolls normally.
     const clamp = () => { mapK = Math.max(1, Math.min(8, mapK)); mapTX = Math.min(0, Math.max(W - W * mapK, mapTX)); mapTY = Math.min(0, Math.max(H - H * mapK, mapTY)); };
     const zoomBy = f => { const k0 = mapK; mapK = Math.max(1, Math.min(8, mapK * f)); mapTX = W / 2 - (W / 2 - mapTX) * mapK / k0; mapTY = H / 2 - (H / 2 - mapTY) * mapK / k0; clamp(); svg.style.touchAction = mapK > 1 ? 'none' : 'pan-y'; apply(); };
@@ -1351,6 +1444,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   document.getElementById('map-in').onclick = () => { const b = mapBox(); if (b && b._zoomBy) b._zoomBy(1.6); };
   document.getElementById('map-out').onclick = () => { const b = mapBox(); if (b && b._zoomBy) b._zoomBy(1 / 1.6); };
   document.getElementById('map-reset').onclick = () => { const b = mapBox(); if (b && b._reset) b._reset(); };
+  document.getElementById('map-clouds').onclick = e => { cloudsOn = !cloudsOn; e.currentTarget.setAttribute('aria-pressed', String(cloudsOn)); if (cloudsOn) { if (cloudsState === 'error') cloudsState = ''; loadClouds(); } dash.draw('map'); dash.draw('map-cloudnote'); };
   dash.draw('map-list', box => {
     box.replaceChildren();
     if (!WORLD) return;
@@ -1358,13 +1452,13 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const shown = sel ? sel.items : items.slice(0, 25);
     const head = el('h3', '', sel ? (sel.items.length + (sel.items.length === 1 ? ' event at this pin' : ' events at this pin')) : 'Latest on the map');
     box.append(head);
-    if (sel) { const row = el('div', 'cm-pinbar'); const up = el('button', 'cm-btn', '\u2191 Back to the map'); up.type = 'button'; up.onclick = () => { const m = document.querySelector('.cm-mapcard'), nv = document.querySelector('.cm-tabs'); if (m) window.scrollTo({top: Math.max(0, m.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }; const b = el('button', 'cm-btn', 'Show all places'); b.type = 'button'; b.onclick = () => { mapSel = null; dash.draw('map'); dash.draw('map-list'); }; row.append(up, b); box.append(row); }
-    if (!shown.length) { box.append(el('p', 'cm-muted', 'Nothing in this time range. Try 7 days or 30 days.')); return; }
+    if (sel) { const row = el('div', 'cm-pinbar'); const up = el('button', 'cm-btn', '↑ Back to the map'); up.type = 'button'; up.onclick = () => { const m = document.querySelector('.cm-mapcard'), nv = document.querySelector('.cm-tabs'); if (m) window.scrollTo({top: Math.max(0, m.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }; const b = el('button', 'cm-btn', 'Show all places'); b.type = 'button'; b.onclick = () => { mapSel = null; dash.draw('map'); dash.draw('map-list'); }; row.append(up, b); box.append(row); }
+    if (!shown.length) { box.append(el('p', 'cm-muted', mapEmpty())); return; }
     const ol = el('ol');
     shown.forEach(it => {
       const li = el('li'), tags = el('div', 'cm-tags');
-      const t = el('span', 'cm-tag', it.category === 'News' ? (it.topic || 'Scanner news') : (KIND_LABEL[it.category] || it.category)); t.style.borderColor = MAP_COL[it.category]; t.style.color = MAP_COL[it.category]; tags.append(t);
-      if (it.magnitude) tags.append(el('span', 'cm-tag mk', 'M' + it.magnitude));
+      const ic = iconOf(it), t = el('span', 'cm-tag', (ic ? ic + ' ' : '') + (KIND_LABEL[it.category] || it.category)); t.style.borderColor = MAP_COL[it.category]; t.style.color = MAP_COL[it.category]; tags.append(t);
+      if (it.magnitude) { const m = el('span', 'cm-tag mk', 'M' + it.magnitude), mv = magOf(it); if (it.category === 'Earthquake' && mv != null) { m.style.background = magCol(mv); m.style.borderColor = magCol(mv); m.style.color = mv >= 7 ? '#fff' : '#07101f'; } tags.append(m); }
       if (it.place) tags.append(el('span', 'cm-tag', it.place));
       if (!it.pos) tags.append(el('span', 'cm-tag', 'Not on the map'));
       if (it.unconfirmed === true || it.unconfirmed === 'true') tags.append(el('span', 'cm-tag unc', 'Unconfirmed'));

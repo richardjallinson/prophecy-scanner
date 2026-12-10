@@ -268,4 +268,93 @@ try:  # "this week so far" (week.json, rewritten by each morning scan); dropped 
         out["week"] = {"at": w.get("at"), "weekOf": str(w.get("weekOf") or "")[:80], "title": "This week so far", "text": str(w["text"])[:6000]}
 except Exception:
     pass
+
+# ---- live hazards for the map (GDACS: tropical cyclones with their tracks, floods, droughts) ----
+def _iso(v):
+    v = str(v or "").strip()
+    if not v:
+        return ""
+    return v if v.endswith("Z") or "+" in v[10:] else v + "Z"
+
+def _thin(pts, cap=48):
+    """At most `cap` points, always keeping the first and last."""
+    if len(pts) <= cap:
+        return pts
+    step = (len(pts) - 1) / (cap - 1)
+    return [pts[round(i * step)] for i in range(cap)]
+
+def _track(url):
+    """A cyclone's path as [[lon, lat], ...] from its GDACS geometry file: the longest line in it."""
+    try:
+        g = json.loads(fetch(url))
+    except Exception:
+        return []
+    best = []
+    for f in g.get("features") or []:
+        geo = f.get("geometry") or {}
+        cls = str((f.get("properties") or {}).get("Class") or (f.get("properties") or {}).get("class") or "")
+        lines = [geo.get("coordinates")] if geo.get("type") == "LineString" else (geo.get("coordinates") or []) if geo.get("type") == "MultiLineString" else []
+        if "cone" in cls.lower():
+            continue
+        for ln in lines:
+            pts = [[round(float(c[0]), 2), round(float(c[1]), 2)] for c in (ln or []) if isinstance(c, list) and len(c) >= 2]
+            if len(pts) > len(best):
+                best = pts
+    return _thin(best)
+
+def hazards(days=30):
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    start = today - datetime.timedelta(days=days)
+    url = ("https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC;FL;DR"
+           "&fromdate=%s&todate=%s&alertlevel=red;orange;green&pageSize=100" % (start.isoformat(), (today + datetime.timedelta(days=1)).isoformat()))
+    feats = json.loads(fetch(url)).get("features") or []
+    kinds = {"TC": "Weather", "FL": "Flooding", "DR": "Drought"}
+    seen, out = set(), []
+    for f in feats:
+        p = f.get("properties") or {}
+        et, level = str(p.get("eventtype") or ""), str(p.get("alertlevel") or "").lower()
+        geo = f.get("geometry") or {}
+        c = geo.get("coordinates") or []
+        if et not in kinds or geo.get("type") != "Point" or len(c) < 2:
+            continue
+        if et != "TC" and level not in ("orange", "red"):  # minor floods and droughts would crowd the map
+            continue
+        key = (et, p.get("eventid"))
+        if key in seen:
+            continue
+        seen.add(key)
+        u = p.get("url") or {}
+        sev = p.get("severitydata") or {}
+        name = str(p.get("eventname") or "").strip()
+        title = str(p.get("name") or p.get("description") or "").strip() or (name or kinds[et])
+        it = {"id": "gdacs-%s-%s" % (et, p.get("eventid")), "category": kinds[et], "headline": title[:200],
+              "summary": str(sev.get("severitytext") or p.get("description") or "")[:300],
+              "place": str(p.get("country") or "")[:120], "lon": round(float(c[0]), 3), "lat": round(float(c[1]), 3),
+              "at": _iso(p.get("todate") or p.get("fromdate")), "from": _iso(p.get("fromdate")), "alert": level,
+              "url": str(u.get("report") or "")[:300], "source": "GDACS (live)"}
+        if et == "TC":
+            it["storm"] = True
+            it["name"] = name[:60]
+            if u.get("geometry"):
+                tr = _track(str(u["geometry"]))
+                if len(tr) > 1:
+                    it["track"] = tr
+        if it["at"]:
+            out.append(it)
+    out.sort(key=lambda x: x["at"], reverse=True)
+    return out[:60]
+
+try:
+    hz = hazards()
+    out["hazards"] = hz
+    out["hazardsAt"] = now
+except Exception as e:  # GDACS unreachable: keep the last list rather than emptying the map
+    print("hazards: %s" % e, file=sys.stderr)
+    try:
+        prev = json.load(open("breaking.json"))
+        if prev.get("hazards"):
+            out["hazards"] = prev["hazards"]
+            out["hazardsAt"] = prev.get("hazardsAt")
+    except Exception:
+        pass
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
