@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:44:26Z",
+ "updated": "2026-12-10T07:59:33Z",
  "items": [
   {
    "title": "Eisenkot's Yashar inks coalition deal with UTJ, breaking its longtime alliance with Netanyahu",
@@ -123,6 +123,13 @@
    "summary": ""
   },
   {
+   "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+   "source": "BBC News",
+   "published": "2026-12-10T05:49:20Z",
+   "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+  },
+  {
    "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkh3QmhRN2pZYTE4RjlYZ21PaF9hWHpfVWJCNXI4MDZLRnZvLW1qZUZKektFNGtNczVaZUNaSGVMcDRUSHdlR1IwSnpLNGRFSmFqQTdHYkdfMDdhVUJBaWE3WnJ2T2wyTkFzczg1UmJsekJpR3QtNTdwbE90b3cyQkczRGxobGVMYy1leDQ2VElVbVd4RkM0ckxqRlJMSnp0RHR1dXR3cl9Sdw",
    "source": "AP News",
@@ -144,20 +151,6 @@
    "summary": "Colombian President Abelardo de la Espriella dispatched troops to a southwestern city after one person was killed and another seriously injured in what he said was a failed drone attack on his helicopter."
   },
   {
-   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "source": "BBC News",
-   "published": "2026-12-10T03:04:24Z",
-   "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect."
-  },
-  {
-   "title": "Netanyahu could come to a close as Israel’s parliament votes on new government",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzVFbmlJckxOMktKRExPVnd1TlNCVG1hbndwYjNOUzJkZExRdFEweUNJMFY4cUlzOEp1NXVna19ESS1qWUFSRWxUbGFNcW9sRXRrd3VXY0I5X2N6Nkg2dnN0Q3dndTNKaFJUTVRIMTF3ZGU5ZUNsTUNVWENGc2ozcm5qZDFGdUttYmRFTTZmVnZNUTVtUWFOOTVMdw",
-   "source": "CNN",
-   "published": "2026-12-10T03:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Spain’s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
    "url": "https://www.foxnews.com/world/spains-right-wing-party-vows-end-new-citizenship-law-600000-applications-approved",
    "source": "Fox News",
@@ -170,6 +163,13 @@
    "source": "Fox News",
    "published": "2026-12-10T01:04:22Z",
    "summary": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if."
+  },
+  {
+   "title": "Israel's likely coalition government is already facing threats from political rival Netanyahu",
+   "url": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990",
+   "source": "CBC News",
+   "published": "2026-12-10T00:38:45Z",
+   "summary": "A proposed Israeli minority government will face a confidence vote in the country's parliament Thursday and is already dealing with threats from outgoing Prime Minister Benjamin Netanyahu. Last-minute deals have made it likely the vote…"
   }
  ],
  "trump": [
@@ -448,10 +448,24 @@
  ],
  "ruchina": [
   {
+   "title": "Putin faces Russian public as questions mount over the Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc",
+   "source": "NBC News",
+   "published": "2026-12-10T07:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "‘Every year is harder’: Intense Russian strikes have changed the calculus for Kyiv residents",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS01KMm1NMDNJNHJNVUhOU2ZZZ0c0djJJZE9BNjVOZmNCbDlLVlpjNkZ2dDZDSW5KcTg1YTA5M3ZGWFM4eVBnUlpNRDZPal91WUJKTmNUT2tjRmI3MmxROXVycUR5LXdsMUIxWHpHV2FCU3FkVS1nS3NiMWJjZGVJSHg5SQ",
    "source": "CNN",
    "published": "2026-12-10T06:09:08Z",
+   "summary": ""
+  },
+  {
+   "title": "16x9 Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVRIdUFQUWNPdHpTRXRlbUticnpjajZWRW5VM0pzUlNvWU40WkItV25kM0VscjhPNFhlcmJaZkxXQncxejFoWks5UTRNTW5jaXpWNUNQcGZNWTNPX29xd3JRUVZjeXZUVFJfS3d2M2kwbGhkcXAtczZOQjc2YTRfeHhpU3Z0aFFVUGpFU0tucnlaZ1dITFlZN1JLMVNOR3hNb05RWTkzZWE2emZHUk9pRjJlU251Qi1ZRmkzZGY4Q1JPdF9pcTl6aVc5SkFydTNfM01J",
+   "source": "CNN",
+   "published": "2026-12-10T05:27:36Z",
    "summary": ""
   },
   {
@@ -460,13 +474,6 @@
    "source": "BBC News",
    "published": "2026-12-10T03:59:52Z",
    "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
-  },
-  {
-   "title": "Zelensky: ‘Of course’ US doesn’t want Ukraine to win, ‘if we will win, Russia will lose’",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDlSSmpKbzI0QXJDa1dLOTd4R0ptQ2plUm1hMFNURjZTTF9QLUhzQzN0QnIzMGZ5Vnprb0hVbzFhWFl3X1FDYzNYdmpHVlRPY0ozUHFfNEpsb29ObnpiR05JdDRCemRaZU56WUFnNXhrV1oxbkcyOHV2X1VkWGoweG9TMWVrWW11T0UxcG5NZ0t4akRMN1llbmlB",
-   "source": "CNN",
-   "published": "2026-12-10T01:10:34Z",
-   "summary": ""
   },
   {
    "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
@@ -523,13 +530,6 @@
    "source": "ABC News",
    "published": "2026-12-09T21:12:47Z",
    "summary": "China has executed a former official for accepting $325 million in bribes over three decades"
-  },
-  {
-   "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2tCdFJMN3F1S3RpY2hBeXlJZ1NuQWZlZUNreTRrTHRkUndZbHpsNzIyaGI4RXVXLVNYNFdMd0N6Nm1YaGYwTVlueDRTTEM3U290ZjZNUVQ3TUNxMHZST3M0XzhMVllJYjJ2aHdKbEJ6REpfY1FyaVZaYk1MckV1LUtkam42QUdsSXdOVktOa25YRWlmaFhOX0dOckZpMjFjWmczVTlhZzJ5Z0dxd3U0UUo3bEw",
-   "source": "NBC News",
-   "published": "2026-12-09T14:45:56Z",
-   "summary": ""
   }
  ],
  "ai": [
