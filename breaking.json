@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:30:48Z",
+ "updated": "2026-12-10T10:45:56Z",
  "items": [
   {
    "title": "Eisenkot's Yashar inks coalition deal with UTJ, breaking its longtime alliance with Netanyahu",
@@ -9,6 +9,13 @@
    "summary": "UTJ broke its long alliance with Netanyahu and signed with Eisenkot's Yashar; the coalition agreements were submitted to the Knesset and the confidence vote is set for Thursday afternoon. UTJ MKs Stark and Porush reportedly did not sign."
   },
   {
+   "title": "Bennett says he will vote against Eisenkot government",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW9kUFJrTk1udFpIbXhWSmV0emxEWndhTUFyMEdLOHBYS00wRE9JUEtmMkowTGMwUmpiVVhnT1AxNWp4MGJFdkVtYWJJSUNQRXpJa0hUSkFKMWxYV25wWjBwSUFJaUxBa1RTTUhDbEU2WUtNT190OHpDR1pTWWdXYnJYa0tKd0hsbDlWSGtwYUZnOVBZbm9GdnNHVV91a0hL",
+   "source": "Times of Israel",
+   "published": "2026-12-10T10:34:23Z",
+   "summary": ""
+  },
+  {
    "title": "Italy's Meloni urges new Israeli government to push peace talks with Beirut, offers support for Lebanese army",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQVNDZmVxMmMxWjNmRnVzNVRqOE1KWHJ5SGgxRU0wYW5BSk1RbjRPQ0ZaSnRuT2ppempHZzZNZ2dYVFJOaVVidkFfRmQ0TVhGS2QydDdQV1RLOW1UNmNsQ0JyQU9mRXdqNEtTY200dEZqVk1yVEZZMmY4bWhMT3RReG5qYnA4MG9hcldHb0F5OWtVNTkxOElCZnF4RmFrWEZwUXk1ck1wNTVEZlJadUlTRU00SmJJa0hPRXJHZVFZaFFwbmI5SUF4dk1DN1lrWXpLazF2V0h6eWdGSW1NUnpNWGxhRUZJMXhH",
    "source": "Times of Israel",
@@ -16,18 +23,11 @@
    "summary": ""
   },
   {
-   "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWs",
-   "source": "Times of Israel",
-   "published": "2026-12-10T09:53:09Z",
-   "summary": ""
-  },
-  {
-   "title": "'You were abandoned': Bennett rejects incoming government over haredi conscription concessions",
+   "title": "Bennett to vote against Eisenkot gov't in Knesset, accuses coalition of abandoning IDF soldiers",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737",
    "source": "Jerusalem Post",
    "published": "2026-12-10T09:47:24Z",
-   "summary": "Former prime minister Naftali Bennett confirmed he would vote against Gadi Eisenkot's incoming government in Thursday's Knesset confidence vote."
+   "summary": "Despite his criticism, Bennett stressed that he would recognize the legitimacy of the incoming government and support its policies when he believed they served Israel's interests."
   },
   {
    "title": "Colombia president says he was target in attack which killed one person",
@@ -102,13 +102,6 @@
    "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
   },
   {
-   "title": "Putin faces Russian public as questions mount over the Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc",
-   "source": "NBC News",
-   "published": "2026-12-10T09:58:00Z",
-   "summary": ""
-  },
-  {
    "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
    "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
    "source": "ABC News",
@@ -137,10 +130,24 @@
    "summary": ""
   },
   {
+   "title": "Takeaways from AP’s rare trip to Sudan’s Darfur region and an interview with the paramilitary chief",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkIyMHZBLVlIRmZsRElnWlpZNXhNWEZyZ3R2TUU5Z1BqVnFSaXhSNmlKTkcxa3FOSFZLRVdJdzEyb1d1UHhmZzVEdjMwSlBCSzBULVNzM2NsOEcxQlN0WnJwWXc4elNnSzluZEY1QnNDVVotM3F4cVRGckpud3hCTFE0bzdGT2wwRjNQcjJzWDNScGl1bzYwTUliU18tNjY1MjNPdDZB",
+   "source": "AP News",
+   "published": "2026-12-10T08:02:00Z",
+   "summary": ""
+  },
+  {
    "title": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09BazIzMnBwcnZkTFhsRGRGdUN3LXBpR2JkQVdqMTVraDlNeWVkeTZEbjJxTDZySFdjVjh5dFJMdjZ1TXkyVTl3R1RmZzBPOHptS2huMHJabWhKbnBMTFR6SzVVaVE2cHRFNndLUGw3dnRHRkt5Q244cWpuUGhxcjZUZEZRb1hkWEZWUHI0VzA5X3BFYUl3dVBoaDV1aUFwdXdwTWJB",
    "source": "AP News",
    "published": "2026-12-10T07:59:00Z",
+   "summary": ""
+  },
+  {
+   "title": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UFBPSS1ORURkRkUzWTdxaXVUZ2Nxd2NxckFmOWMzLUVHNHRoYVhiLTU3eUFaVDdRMGJzaGV4ZkVCYXFDUURrNnQyX0poRkxCZU11QjJRdWlrakE4T3NHUTEwajByRDYxTlFMWk0tUTg1X2s",
+   "source": "CNN",
+   "published": "2026-12-10T07:44:31Z",
    "summary": ""
   },
   {
@@ -158,18 +165,11 @@
    "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country."
   },
   {
-   "title": "Takeaways from AP’s rare trip to Sudan’s Darfur region and an interview with the paramilitary chief",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkIyMHZBLVlIRmZsRElnWlpZNXhNWEZyZ3R2TUU5Z1BqVnFSaXhSNmlKTkcxa3FOSFZLRVdJdzEyb1d1UHhmZzVEdjMwSlBCSzBULVNzM2NsOEcxQlN0WnJwWXc4elNnSzluZEY1QnNDVVotM3F4cVRGckpud3hCTFE0bzdGT2wwRjNQcjJzWDNScGl1bzYwTUliU18tNjY1MjNPdDZB",
-   "source": "AP News",
-   "published": "2026-12-10T06:20:00Z",
-   "summary": ""
-  },
-  {
-   "title": "‘Every year is harder’: Intense Russian strikes have changed the calculus for Kyiv residents",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS01KMm1NMDNJNHJNVUhOU2ZZZ0c0djJJZE9BNjVOZmNCbDlLVlpjNkZ2dDZDSW5KcTg1YTA5M3ZGWFM4eVBnUlpNRDZPal91WUJKTmNUT2tjRmI3MmxROXVycUR5LXdsMUIxWHpHV2FCU3FkVS1nS3NiMWJjZGVJSHg5SQ",
-   "source": "CNN",
-   "published": "2026-12-10T06:09:08Z",
-   "summary": ""
+   "title": "Colombian president says his chopper was targeted by drone strike",
+   "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+   "source": "CBS News",
+   "published": "2026-12-10T03:49:01Z",
+   "summary": "Colombian President Abelardo de la Espriella dispatched troops to a southwestern city after one person was killed and another seriously injured in what he said was a failed drone attack on his helicopter."
   }
  ],
  "trump": [
@@ -267,13 +267,6 @@
    "summary": "The US secretary of state said Israel’s coalition talks had slowed long-term planning for Gaza, and pledged to keep advancing talks between Israel and pledged to keep advancing Israel-Syria talks."
   },
   {
-   "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWs",
-   "source": "Times of Israel",
-   "published": "2026-12-10T09:53:09Z",
-   "summary": ""
-  },
-  {
    "title": "CENTCOM chief warned Trump's aides Israeli-backed uprising in Iran unlikely to succeed - report",
    "url": "https://www.jpost.com/middle-east/iran-news/article-917702",
    "source": "Jerusalem Post",
@@ -285,6 +278,13 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTE4xb1FQTXZaWHc3Tnd0ZTJqRGFLd0tRQWozdVBPdXM3SDdHWk1BX2VuVTFQQjJPODd5RVhQR1ZTYnZtSUZ3RnFmUExYOEdKM1pwSlU1UUsxLTFMOE5aWFpISVp5ZXd1U2VwS09lcl9aRUJWVHZwU2FZM0lHMnhrSnE1WDd1enhudzEzdVJFUXJ0OHF3dUk5SndTbDNrS2hGWmlhMjJBRGJPOHJf",
    "source": "Times of Israel",
    "published": "2026-12-10T01:34:22Z",
+   "summary": ""
+  },
+  {
+   "title": "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUV0cHdCNC14ODlQeE5EUEZ5YUsycWViMU55SF9aNjEyTWR4Q1VhV2lHVTFnRy1FTGFlU2FzV1RYSTF4eVc0Mks5Wi1iaFJ2TGgycGFFTHNFaklocGNyeG5EcktRNFQyTVVuVUVGTFZnZ25xMWthNnhZUERwNWxqYTY0NkFScnVOZFU5TnNTWExPQXhnaFd3Q2JtUnFMZkJmZ0tOY3NsbVU4NWNLMkxzU3hoY2J0c2gwYjlldi1jc1F0aUVHWG81Z2YwU2w",
+   "source": "Times of Israel",
+   "published": "2026-12-10T01:09:22Z",
    "summary": ""
   },
   {
@@ -462,24 +462,24 @@
    "summary": ""
   },
   {
-   "title": "Putin is set to hold his annual year-end news conference",
-   "url": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
-   "source": "ABC News",
-   "published": "2026-12-10T07:13:13Z",
-   "summary": "Russian President Vladimir Putin is set to hold his year-end news conference and call-in show"
-  },
-  {
-   "title": "‘Every year is harder’: Intense Russian strikes have changed the calculus for Kyiv residents",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS01KMm1NMDNJNHJNVUhOU2ZZZ0c0djJJZE9BNjVOZmNCbDlLVlpjNkZ2dDZDSW5KcTg1YTA5M3ZGWFM4eVBnUlpNRDZPal91WUJKTmNUT2tjRmI3MmxROXVycUR5LXdsMUIxWHpHV2FCU3FkVS1nS3NiMWJjZGVJSHg5SQ",
+   "title": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UFBPSS1ORURkRkUzWTdxaXVUZ2Nxd2NxckFmOWMzLUVHNHRoYVhiLTU3eUFaVDdRMGJzaGV4ZkVCYXFDUURrNnQyX0poRkxCZU11QjJRdWlrakE4T3NHUTEwajByRDYxTlFMWk0tUTg1X2s",
    "source": "CNN",
-   "published": "2026-12-10T06:09:08Z",
+   "published": "2026-12-10T07:44:31Z",
    "summary": ""
   },
   {
-   "title": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVTdGbWM3RWs3VW4wcG1mSWJ5cnRqY0RJSGUwSXFGRFlOV0FuYTlzUkRxYUpHOGhjZFl3eGdpMDVSbVBXaENBekhEbl9QUWhoR1cxaTlSYlAyLUxKU3UwOERraVlXcHBpc24tZUJkLW4zZHRUT2prUWdyVmxqYTBqenNKcDNkZXA4ZUc0a2Mxd0RIektXVFVQNnFTRGtfbHBrSVpxTVFFOW1tRklQemRfenJqcUYyQWRUN3dmYkVMVGN1NW1Pb0xmWGlqcUcxZTRvZWVQXzkzOWMtQQ",
+   "title": "Putin is set to hold his annual year-end news conference",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn",
+   "source": "AP News",
+   "published": "2026-12-10T07:27:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia’s jet-powered drones bring fear and darkness to Kyiv in absence of Patriot interceptors",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS01KMm1NMDNJNHJNVUhOU2ZZZ0c0djJJZE9BNjVOZmNCbDlLVlpjNkZ2dDZDSW5KcTg1YTA5M3ZGWFM4eVBnUlpNRDZPal91WUJKTmNUT2tjRmI3MmxROXVycUR5LXdsMUIxWHpHV2FCU3FkVS1nS3NiMWJjZGVJSHg5SQ",
    "source": "CNN",
-   "published": "2026-12-10T05:28:00Z",
+   "published": "2026-12-10T06:09:08Z",
    "summary": ""
   },
   {
@@ -488,13 +488,6 @@
    "source": "Fox News",
    "published": "2026-12-10T01:04:22Z",
    "summary": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if."
-  },
-  {
-   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
-   "source": "AP News",
-   "published": "2026-12-10T00:27:00Z",
-   "summary": ""
   },
   {
    "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
@@ -530,6 +523,13 @@
    "source": "ABC News",
    "published": "2026-12-09T21:12:47Z",
    "summary": "China has executed a former official for accepting $325 million in bribes over three decades"
+  },
+  {
+   "title": "Executive charged with diverting Nvidia tech to China",
+   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+   "source": "CBS News",
+   "published": "2026-12-09T14:21:43Z",
+   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China."
   }
  ],
  "ai": [
@@ -569,6 +569,13 @@
    "summary": ""
   },
   {
+   "title": "Rahm Emanuel: \"people are rightfully panicking\" about AI",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFgwd3BEUkNEYTlJUWxMck54RzE4OXVnSFBJekxEWW1hQlFfRjJWLTk4dzh4eWhnZGMxY1VEUjRJRUxCdXo3Nm90ZGVja2VDNTlPY3dwTVd2UlBBMmdJb2FBcnNoZ1F4MGRTVXVZdDJIN01YM2JUODZhZ1dBWnkwRUpiekYwUEN0R2FzMXp0MWFGY2pTODNMVFlFbXNycVhrLWQwWUo2MEFnaGc3SXd1dDRyaXZ1a01obVpreXVOTQ",
+   "source": "CNN",
+   "published": "2026-12-10T02:27:58Z",
+   "summary": ""
+  },
+  {
    "title": "ChatGPT spots signs of stroke during tech support chat, sends man to Jerusalem hospital",
    "url": "https://www.jpost.com/israel-news/article-917696",
    "source": "Jerusalem Post",
@@ -580,13 +587,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcU91ZXg1OUZTemJVenIwT2lJUGVwbUU2aDlWR19TN2VRNl9SMDJTN3lEVGQ4MmRvOUVxNkNFb2tVSDN5ZVBZb1BHWWotc2dGX2NjMHdra0JfS1pVZ3hMRG01S2dBQTNMNEZ2RXR3Qi1IbHBLNzZEbUlSQ3JDMWdJN09XRnI5MjVGNm5FWGtPZmloS3UwWEtWVGV3dzEyUjR4ZmRIY3A4NFl3ZXBleGNCVF96YzZodw",
    "source": "NBC News",
    "published": "2026-12-10T01:19:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ",
-   "source": "AP News",
-   "published": "2026-12-10T00:27:00Z",
    "summary": ""
   },
   {
@@ -604,18 +604,18 @@
    "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows."
   },
   {
+   "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLW5weFNqUEdKT1pKOVFSMW1Yd1NvS1V5UGo1bVdJNnRfUXNkNXBFS1dRRnVsMjIydUNEXzlTdE1SQVdQT1VuTHNSN0ljaEFtaVg2eENYNmRHZlF4UUdTWVAyYmJ4aW9iWW1KT1lhRDl1dE9rUE1Jd0VRaFdGZ0FWUVF6akx0amlSNU9MYWRpcTlsYzlXTGZ2cnJlUQ",
+   "source": "AP News",
+   "published": "2026-12-09T23:02:01Z",
+   "summary": ""
+  },
+  {
    "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1owTklPM1lyYndYYmNna0V4eFRBWUxFQUJWZ2I5RXJocTlQXzNLbloyd3g3YjlGbTdEeldBTlFDaUNVTk8xbVNSMFVxdW9BVHRUUE1ZQnRLaFdSNG9weV84N0hRazBWeUdWdjJzQUh5bnNtX1YtV2dTMV9JdFhaUnJ0X0hfRjllOXVlMUVwUGRBcWdnemhaWmhKZ21pN2h5UWNJbURtZTdTa1htSldoRQ",
    "source": "NBC News",
    "published": "2026-12-09T22:38:39Z",
    "summary": ""
-  },
-  {
-   "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-   "url": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
-   "source": "ABC News",
-   "published": "2026-12-09T17:48:33Z",
-   "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp"
   }
  ],
  "notes": {
