@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:51:59+00:00",
+ "updated": "2026-12-10T12:49:42+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2329,7 +2329,7 @@
    "rank": 7,
    "source": "Times of Israel",
    "summary": "IDF figure, seen via search headline; details unverified.",
-   "topic": "Times of Israel & Jerusalem Post",
+   "topic": "Israel's government",
    "unconfirmed": true,
    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-nearly-a-third-of-hezbllahs-forces-killed-during-years-long-multi-front-war/",
    "watch": [],
@@ -3341,7 +3341,7 @@
    "rank": 6,
    "source": "Jerusalem Post",
    "summary": "The US-mediated talks resume ahead of the new government's swearing-in. Italy's Meloni offered support for Lebanon's army after the UN mission ends.",
-   "topic": "Jerusalem and the nations",
+   "topic": "Israel's government",
    "unconfirmed": false,
    "url": "https://www.jpost.com/middle-east/article-917725",
    "watch": [],
@@ -3378,7 +3378,7 @@
    "rank": 8,
    "source": "Times of Israel",
    "summary": "Italy's prime minister also offered support for the Lebanese army.",
-   "topic": "Times of Israel & Jerusalem Post",
+   "topic": "Israel's government",
    "unconfirmed": false,
    "url": "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/",
    "watch": [],
@@ -3700,12 +3700,6 @@
    "on": true,
    "order": 1,
    "id": "israel-government"
-  },
-  {
-   "name": "Jerusalem and the nations",
-   "on": true,
-   "order": 16,
-   "id": "jerusalem-nations"
   },
   {
    "name": "Jordan & Egypt",

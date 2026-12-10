@@ -78,3 +78,9 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - Say whether AI involvement is confirmed on the record or only claimed. If the claim comes from an anonymous or single source, set "unconfirmed": true.
 - Add "Image of the beast (AI)" to the markers only when the attack bears on a system of control over buying and selling, identity or surveillance (Revelation 13:16–17), such as payment, benefit, banking or digital-ID systems. Otherwise leave the markers empty.
 - Follow-ups count: when a cyber attack already reported has a real new development (states named, a federal investigation, attribution, money stolen), report it again with what is new.
+
+## Israel topics (applies to every scan; set by Richard, Dec 10, 2026)
+- Never use "Times of Israel & Jerusalem Post" or "Jerusalem and the nations" as a headline's "topic". This replaces the scan instructions that use "Times of Israel & Jerusalem Post" for an extra item that fits none of the topics.
+- File every Times of Israel / Jerusalem Post item under the topic it fits (for example "Iran war" or "Board of Peace / Gaza"). If it fits none, or it is about Israel generally, use "Israel's government".
+- Stories about the nations and Jerusalem (antisemitism rising, UN votes on Israel, recognition of a Palestinian state, the two-state solution, dividing Jerusalem, East Jerusalem, sanctions on Israel, the ICC, the ICJ) go under "Israel's government".
+- The "Jerusalem and the nations" topic is switched off as a separate chip, but its search still runs every scan: one search with those keywords, for the same window. Do not switch the topic back on.
