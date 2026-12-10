@@ -6,8 +6,9 @@
       "due": "2026-12-14",
       "label": "Israeli government wins Knesset confidence vote",
       "points": 3,
-      "status": "upcoming",
-      "met_if": "Any Israeli government (Eisenkot's or another) wins a Knesset confidence vote and is sworn in by this date."
+      "status": "met",
+      "met_if": "Any Israeli government (Eisenkot's or another) wins a Knesset confidence vote and is sworn in by this date.",
+      "met_on": "2026-12-10"
     },
     {
       "id": "g7-chair",
