@@ -308,6 +308,10 @@ body::before{background:#020f25}
 .cm-tabs{grid-template-columns:repeat(8,minmax(0,1fr))}
 @media(max-width:560px){.cm-tabs{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:4px}.cm-tab{padding:0 2px;font-size:min(3.6vw,15px);min-height:40px}}
 .cm-mapcard{padding:10px}
+.cm-mapfilt{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.cm-mapfilt .cm-chips{flex-wrap:nowrap}.cm-mapfilt .cm-chip{min-height:34px;font-size:13.5px;padding:2px 12px}
+.cm-pick{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 6px 0 14px;border:1.5px solid #c9a24a;border-radius:999px;background:#0c1830;color:#f3ede0;font-size:13.5px;font-weight:600}
+.cm-pick select{font:inherit;color:#f5d77a;background:transparent;border:0;padding:6px 4px;max-width:12em}.cm-pick select option{color:#111}
+.cm-pinbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .cm-mapwrap{position:relative;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#0d2247,#061022);border:1px solid #2b3d5e}
 .cm-map svg{display:block;width:100%;height:auto;touch-action:pan-y}
 .cm-map .land{fill:#1b3157;stroke:#3a5384;stroke-width:.5;vector-effect:non-scaling-stroke}
@@ -531,9 +535,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Events the scans found, plus live earthquakes of 6.0+. Tap a pin for details.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey.</p></details></div>
-    <div class="cm-chips" data-draw="map-chips" role="group" aria-label="Filter the map by kind of event"></div>
-    <div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Events the scans found, plus live earthquakes of 6.0+. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Significant events found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest and other major events, plus the scanner's news stories. Earthquakes of magnitude 6.0 or more also come live from the US Geological Survey.</p></details></div>
+    <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
       <div class="cm-mapwrap">
         <div class="cm-map" data-draw="map" data-source="signs"></div>
@@ -1294,7 +1297,15 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     return [...m.values()];
   }
   const chipSet = (box, opts, get, set) => { box.replaceChildren(); opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(get() === v)); b.onclick = () => { set(v); mapSel = null; ['map-chips', 'map-range', 'map', 'map-list'].forEach(n => dash.draw(n)); }; box.append(b); }); };
-  dash.draw('map-chips', box => chipSet(box, [['', 'All'], ...MAP_KINDS.map(k => [k, k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k)])], () => mapKind, v => { mapKind = v; }));
+  // One compact menu instead of a long scrolling row of kinds.
+  dash.draw('map-chips', box => {
+    box.replaceChildren();
+    const lab = el('label', 'cm-pick'), sel = el('select');
+    sel.setAttribute('aria-label', 'Show on the map');
+    [['', 'All events'], ...MAP_KINDS.map(k => [k, k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k)])].forEach(([v, l]) => { const o = el('option', '', l); o.value = v; if (v === mapKind) o.selected = true; sel.append(o); });
+    sel.onchange = () => { mapKind = sel.value; mapSel = null; ['map-chips', 'map', 'map-list'].forEach(n => dash.draw(n)); };
+    lab.append(el('span', 'cm-pick-l', 'Show'), sel); box.append(lab);
+  });
   dash.draw('map-range', box => chipSet(box, MAP_RANGES, () => mapDays, v => { mapDays = v; }));
   dash.draw('map-legend', box => { box.replaceChildren(); MAP_KINDS.forEach(k => { const s = el('span'); const i = el('i'); i.style.background = MAP_COL[k]; s.append(i, document.createTextNode(k === 'News' ? 'Scanner news' : (KIND_LABEL[k] || k))); box.append(s); }); });
   dash.draw('map', box => {
@@ -1319,7 +1330,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       if (fresh) { const h = document.createElementNS(NS, 'circle'); h.setAttribute('class', 'halo'); h.setAttribute('cx', xy[0]); h.setAttribute('cy', xy[1]); h.setAttribute('data-r', r + 5 * U); h.setAttribute('stroke', col); g.append(h); }
       const c = document.createElementNS(NS, 'circle'); c.setAttribute('class', 'pin' + (mapSel === pn.k ? ' sel' : '')); c.setAttribute('cx', xy[0]); c.setAttribute('cy', xy[1]); c.setAttribute('data-r', r); c.setAttribute('fill', col);
       c.setAttribute('tabindex', '0'); c.setAttribute('role', 'button'); c.setAttribute('aria-label', n + (n === 1 ? ' event: ' : ' events, latest: ') + (top.headline || ''));
-      const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); };
+      // Tapping a pin opens its stories right away: the list below fills with them and the page scrolls to it.
+      const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); if (mapSel) requestAnimationFrame(() => { const l = document.querySelector('[data-draw="map-list"]'), nv = document.querySelector('.cm-tabs'); if (l) window.scrollTo({top: Math.max(0, l.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }); };
       c.addEventListener('click', pick); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
       g.append(c);
       if (n > 1) { const t = document.createElementNS(NS, 'text'); t.setAttribute('x', xy[0]); t.setAttribute('y', xy[1]); t.textContent = n > 99 ? '99+' : String(n); g.append(t); }
@@ -1346,7 +1358,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const shown = sel ? sel.items : items.slice(0, 25);
     const head = el('h3', '', sel ? (sel.items.length + (sel.items.length === 1 ? ' event at this pin' : ' events at this pin')) : 'Latest on the map');
     box.append(head);
-    if (sel) { const b = el('button', 'cm-btn', 'Show all places'); b.type = 'button'; b.style.marginBottom = '10px'; b.onclick = () => { mapSel = null; dash.draw('map'); dash.draw('map-list'); }; box.append(b); }
+    if (sel) { const row = el('div', 'cm-pinbar'); const up = el('button', 'cm-btn', '\u2191 Back to the map'); up.type = 'button'; up.onclick = () => { const m = document.querySelector('.cm-mapcard'), nv = document.querySelector('.cm-tabs'); if (m) window.scrollTo({top: Math.max(0, m.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }; const b = el('button', 'cm-btn', 'Show all places'); b.type = 'button'; b.onclick = () => { mapSel = null; dash.draw('map'); dash.draw('map-list'); }; row.append(up, b); box.append(row); }
     if (!shown.length) { box.append(el('p', 'cm-muted', 'Nothing in this time range. Try 7 days or 30 days.')); return; }
     const ol = el('ol');
     shown.forEach(it => {
