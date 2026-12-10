@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:56:28Z",
+ "updated": "2026-12-10T20:12:10Z",
  "items": [
   {
    "title": "Bennett to vote against Eisenkot gov't in Knesset, accuses coalition of abandoning IDF soldiers",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-10T09:47:24Z",
    "summary": "Naftali Bennett says he will vote no in the Knesset, accusing the coalition of abandoning IDF soldiers. Reports still give Eisenkot the votes to pass."
+  },
+  {
+   "title": "Tibi accuses outgoing Netanyahu government of support for terrorism: ‘You’re lecturing us?’",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelkwbWM5QzdLTXg2dTdiVHJ2bHQzMWNpUFpVc3liSUtWVF9rMngyRnZKMFB6MnhXUFF0ZDZlWEFxZENLMWFXTjV4allUWHN2TXFPSWx1Z3RDVEgtdDRNc3c3ckQ4cGd5dExETG83ODFXQ0dpSmluS0tTQW9QQlRVaGpWSmcxRzRkVmxxTjRORGhKT3FtNGlfb3V2YnpheDh5RXhlbEVnc2gwS2lUeGNHLUYxUVlhUUdkV1hZcWpveVU2aEd6Sm5sdFJHc3Q",
+   "source": "Times of Israel",
+   "published": "2026-12-10T19:59:38Z",
+   "summary": ""
   },
   {
    "title": "Knesset begins voting on Eisenkot’s government, placing Netanyahu on verge of defeat",
@@ -34,13 +41,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXFpSDEzZlRKVHBfSjVvNXpuNnV3cUk1QnpMMk9QZjZ6a1FRSWRWb29RdU11Y1VBU1U5TndlNjRRSWJ4a2g4eV9vMGhOcHR2TW1hZGk2NTQtMldQbDNqSWVuU01FLThrZ0VKbVJJMVJXVXVGOG14SVlCbUdOaDA0WXhtU1VadVdWeXd2azl5S1NiMWZPUEFHMFQwZG1IbDJPNEVsbVgwYTZvSnpCWmNMWWE1NVBBMlF0NGh0MjRnWWQxbko5SzFSQWVrNG0",
    "source": "Times of Israel",
    "published": "2026-12-10T18:28:13Z",
-   "summary": ""
-  },
-  {
-   "title": "Netanyahu: I will work daily to topple this evil and dangerous government",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1V1ZDdybVdHOUg0c1FkT09LR0pMNTVZQU5TUlpPSW5VemwwaUZCMzkzSUZhdHNhbFBhSmMyZVR6cnJVbXUzMTJpXzdDN0l3STd5dndPU2JCQS1QYWRQTFR1dlkzWGZlTWFQSkt0ejhoc3ZqaHZIM0VJY1RTZUNMTjhEU3p5V19pdmRYaC1xUUpDNVNkQ2QwVXduNjhJbTgzRUtCWHFsdEJJV2xVb3ByT1V1dWVsOFBZclE",
-   "source": "Times of Israel",
-   "published": "2026-12-10T18:10:34Z",
    "summary": ""
   },
   {
@@ -88,6 +88,27 @@
  ],
  "world": [
   {
+   "title": "Israeli lawmakers poised to oust Prime Minister Netanyahu",
+   "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+   "source": "CBS News",
+   "published": "2026-12-10T20:10:07Z",
+   "summary": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is widely expected to be replaced today by a new coalition helmed by centrist Gadi Eisenkot."
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3",
+   "source": "AP News",
+   "published": "2026-12-10T19:59:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc",
+   "source": "AP News",
+   "published": "2026-12-10T19:52:00Z",
+   "summary": ""
+  },
+  {
    "title": "Gazans express faint hope for Israel's post-Netanyahu era",
    "url": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
    "source": "CBS News",
@@ -109,32 +130,11 @@
    "summary": "Nine people were still missing following the attack on Wednesday, local authorities said."
   },
   {
-   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug",
-   "source": "AP News",
-   "published": "2026-12-10T19:23:00Z",
-   "summary": ""
-  },
-  {
    "title": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
    "url": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
    "source": "ABC News",
    "published": "2026-12-10T19:16:00Z",
    "summary": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”"
-  },
-  {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
-   "title": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv",
-   "source": "AP News",
-   "published": "2026-12-10T18:52:00Z",
-   "summary": ""
   },
   {
    "title": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
@@ -151,11 +151,11 @@
    "summary": ""
   },
   {
-   "title": "Putin touts nuclear arsenal during marathon year-end press conference",
-   "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
-   "source": "CBS News",
-   "published": "2026-12-10T17:25:25Z",
-   "summary": "Critics say the event is highly choreographed, questions are vetted and interactions with callers are staged to portray Putin as in touch with the Russian people."
+   "title": "Israel’s Eisenkot heckled and legislators ejected ahead of crucial vote to oust Netanyahu",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ",
+   "source": "NBC News",
+   "published": "2026-12-10T17:22:15Z",
+   "summary": ""
   },
   {
    "title": "Gaza infant dies of hypothermia as storms flood tents and wreck buildings",
@@ -462,13 +462,6 @@
    "summary": "Nine people were still missing following the attack on Wednesday, local authorities said."
   },
   {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw",
    "source": "AP News",
@@ -480,6 +473,13 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
    "published": "2026-12-10T16:08:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjNmal8yeEgwajNaU2dQNVhWNk1naFRQT1pFMHM0WWt5Q2tiMHJ5dDZibk92Wjh2dTVTUU9QTWJhUk9MRm1MdmxwUWY2Z2pHeXVJYXhZcGpGMEkwQzNGMzhBRXFRMGZtUjluTGtEam9yT0pTMDhHSGpCNXhJbHo1bFFrODBPcXdWWlp6MW9SN2xfV24yS3lyUTF3",
+   "source": "AP News",
+   "published": "2026-12-10T16:07:00Z",
    "summary": ""
   },
   {
@@ -504,13 +504,6 @@
    "summary": ""
   },
   {
-   "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkJFekpxOW1FeVo5bWVLWjRCN3BUMDRFMmU2R3pPQW1WVjVTOUllQ1FGcV9UMEZacC1VR1hSa0RMRUlWLTR2WGRJR2xDd0d4R3l1RGNHak1QT3pjenNpZDZYNlRpdnp3d3loS1UzSkZ4dGJEYm53Mzd3aEg2R2FlcGZ5azNZTE1rd0w3Sk1oaFhIX2JlT25QRjBsVnFEUG1fTmRpMUlqR1JfaHpN",
-   "source": "AP News",
-   "published": "2026-12-10T14:25:00Z",
-   "summary": ""
-  },
-  {
    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
    "source": "BBC News",
@@ -530,6 +523,13 @@
    "source": "Fox News",
    "published": "2026-12-10T11:00:11Z",
    "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -539,6 +539,13 @@
    "source": "ABC7 New York",
    "published": "2026-12-10T11:50:00Z",
    "summary": "A government official told AP that AI-driven attacks hit at least 17 states' unemployment systems over six days, and seven took their portals offline."
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3",
+   "source": "AP News",
+   "published": "2026-12-10T19:59:00Z",
+   "summary": ""
   },
   {
    "title": "AI firms want Australia to change copyright laws - artists are crying foul",
@@ -574,13 +581,6 @@
    "source": "BBC News",
    "published": "2026-12-10T16:09:02Z",
    "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3",
-   "source": "AP News",
-   "published": "2026-12-10T15:53:00Z",
-   "summary": ""
   },
   {
    "title": "How Nvidia has tried to influence congressional regulation",
@@ -844,5 +844,5 @@
  ],
  "hazardsAt": "2026-12-10T18:35:31Z",
  "warnings": [],
- "checked": "2026-12-10T19:56:28Z"
+ "checked": "2026-12-10T20:12:10Z"
 }
