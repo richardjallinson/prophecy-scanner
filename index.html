@@ -330,6 +330,9 @@ body::before{background:#020f25}
 .cm-magchips{margin-left:2px}
 .cm-maplegend b.ic{font-weight:400;margin-right:5px}
 .cm-map .pin.warn{stroke:#fff;stroke-width:2.5}
+.cm-map .plate{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:.85}
+.cm-faults{flex-basis:100%;display:flex;flex-direction:column;gap:4px;padding:8px 10px;margin-bottom:4px;border:1px solid #2b3d5e;border-radius:8px}.cm-faults b{color:#f5d77a;font-size:13px}.cm-faults small{color:#8f97a6;font-size:11px}
+.cm-maplegend i.ln{width:16px;height:4px;border-radius:2px;vertical-align:middle}
 .cm-space{display:block;margin:0 0 10px;padding:10px 14px;border-radius:10px;border:1.5px solid #f5a623;background:rgba(245,166,35,.14);color:#f3ede0;text-decoration:none}
 .cm-space.hi{border-color:#e5372d;background:rgba(229,55,45,.16)}.cm-space b{display:block;color:#ffd27a;font-size:15px}.cm-space.hi b{color:#ff8f86}.cm-space span{display:block;font-size:12.5px;color:#c9ccd1;margin-top:2px}
 .cm-mapbtns{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:8px}.cm-mapbtns .cm-muted{margin:0 auto 0 0;font-size:13px}
@@ -1285,6 +1288,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const CN_ALIAS = {usa: 'united states of america', us: 'united states of america', 'u.s.': 'united states of america', 'united states': 'united states of america', america: 'united states of america', uk: 'united kingdom', britain: 'united kingdom', england: 'united kingdom', 'dr congo': 'dem. rep. congo', drc: 'dem. rep. congo', 'democratic republic of the congo': 'dem. rep. congo', 'south korea': 'south korea', 'north korea': 'north korea', uae: 'united arab emirates', 'czech republic': 'czechia', burma: 'myanmar', 'ivory coast': "côte d'ivoire", 'bosnia': 'bosnia and herz.', 'dominican republic': 'dominican rep.', 'south sudan': 'S. Sudan'.toLowerCase(), 'central african republic': 'central african rep.'};
   let WORLD = null, worldAsked = false, CN = null, QUAKES = [], quakesAt = 0, mapKind = '', mapDays = '7', mapMag = '0', mapSel = null, mapK = 1, mapTX = 0, mapTY = 0;
   let cloudsOn = false, cloudsImg = null, cloudsState = '';
+  // Tectonic plate boundaries (Bird 2003), shown with earthquakes: c = convergent, d = divergent, t = transform.
+  let PLATES = null, platesAsked = false;
+  const PLATE_COL = {c: '#e5372d', d: '#35c46a', t: '#ff9f1a'};
+  const loadPlates = () => { if (platesAsked) return; platesAsked = true; fetch('plates.json').then(r => r.json()).then(j => { PLATES = j.lines || []; dash.draw('map'); }).catch(() => { platesAsked = false; }); };
   const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
   function loadWorld() {
     if (worldAsked) return; worldAsked = true;
@@ -1364,7 +1371,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     m.forEach(pn => { const q = pn.items.filter(i => i.category === 'Earthquake' && magOf(i) != null).sort((a, b) => magOf(b) - magOf(a))[0]; if (q && pn.items[0].category === 'Earthquake') { pn.items.splice(pn.items.indexOf(q), 1); pn.items.unshift(q); } });
     return [...m.values()];
   }
-  const mapRedraw = () => ['map-chips', 'map-range', 'map', 'map-list'].forEach(n => dash.draw(n));
+  const mapRedraw = () => ['map-chips', 'map-range', 'map', 'map-list', 'map-legend'].forEach(n => dash.draw(n));
   const chipSet = (box, opts, get, set) => { box.replaceChildren(); opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(get() === v)); b.onclick = () => { set(v); mapSel = null; mapRedraw(); }; box.append(b); }); };
   // One compact menu instead of a long scrolling row of kinds; magnitude chips appear with Earthquake.
   dash.draw('map-chips', box => {
@@ -1379,6 +1386,13 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('map-range', box => chipSet(box, MAP_RANGES, () => mapDays, v => { mapDays = v; }));
   dash.draw('map-legend', box => {
     box.replaceChildren();
+    if (mapKind === 'Earthquake' || mapSel) {
+      const fl = el('div', 'cm-faults');
+      fl.append(el('b', '', 'Fault lines (plate boundaries)'));
+      [['c', 'Subduction or collision: plates push together (largest quakes, tsunamis)'], ['d', 'Spreading: plates pull apart'], ['t', 'Sliding: plates grind past each other (e.g. the Dead Sea fault)']].forEach(([k, l]) => { const s = el('span'); const i = el('i', 'ln'); i.style.background = PLATE_COL[k]; s.append(i, document.createTextNode(l)); fl.append(s); });
+      fl.append(el('small', '', 'Plate boundaries: Bird (2003), G\u00B3 4(3):1027; data by Hugo Ahlenius, Nordpil (ODC-By).'));
+      box.append(fl);
+    }
     [['#f5c542', 'Quake 6.0+'], ['#ff8c2a', 'Quake 6.5+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
     MAP_KINDS.filter(k => k !== 'Earthquake').forEach(k => { const s = el('span'); s.append(el('b', 'ic', MAP_ICON[k]), document.createTextNode(KIND_LABEL[k] || k)); box.append(s); });
     [['\u{1F300}', 'Hurricane, typhoon or cyclone'], ['\u2744\uFE0F', 'Blizzard or extreme cold'], ['\u{1F321}\uFE0F', 'Extreme heat']].forEach(([i, l]) => { const h = el('span'); h.append(el('b', 'ic', i), document.createTextNode(l)); box.append(h); });
@@ -1416,6 +1430,17 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const land = mk('path', {'class': 'land' + (showClouds ? ' over' : ''), 'fill-rule': 'evenodd'}); let d = '';
     WORLD.features.forEach(f => f.geometry.coordinates.forEach(poly => poly.forEach(ring => { ring.forEach((c, i) => { const q = proj(c); d += (i ? 'L' : 'M') + q[0].toFixed(1) + ',' + q[1].toFixed(1); }); d += 'Z'; })));
     land.setAttribute('d', d); g.append(land);
+    // Fault lines (plate boundaries) when earthquakes are shown or an earthquake pin is open.
+    const selPin = mapSel && pins.find(p => p.k === mapSel);
+    const quakeOpen = !!(selPin && selPin.items[0] && selPin.items[0].category === 'Earthquake');
+    if (mapKind === 'Earthquake' || quakeOpen) {
+      loadPlates();
+      if (PLATES) PLATES.forEach(([k, pts]) => {
+        let pd = '', prev = null;
+        pts.forEach(c => { const q = proj(c); if (!q) return; pd += (prev == null || Math.abs(c[0] - prev) > 180 ? 'M' : 'L') + q[0].toFixed(1) + ',' + q[1].toFixed(1); prev = c[0]; });
+        if (pd) g.append(mk('path', {'class': 'plate', d: pd, stroke: PLATE_COL[k] || PLATE_COL.t}));
+      });
+    }
     // Storm paths (hurricanes, typhoons, cyclones), drawn under the pins.
     items.forEach(it => {
       if (!Array.isArray(it.track) || it.track.length < 2) return;
@@ -1449,7 +1474,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       }
       if (n > 1) { pg.append(mk('circle', {'class': 'cnt', cx: bx, cy: by, r: 7 * U})); const t = mk('text', {x: bx, y: by, 'font-size': 8.5 * U, 'class': 'cntt'}); t.textContent = n > 99 ? '99+' : String(n); pg.append(t); }
       // Tapping a pin opens its stories right away: the list below fills with them and the page scrolls to it.
-      const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); if (mapSel) requestAnimationFrame(() => { const l = document.querySelector('[data-draw="map-list"]'), nv = document.querySelector('.cm-tabs'); if (l) window.scrollTo({top: Math.max(0, l.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }); };
+      const pick = () => { mapSel = mapSel === pn.k ? null : pn.k; dash.draw('map'); dash.draw('map-list'); dash.draw('map-legend'); if (mapSel) requestAnimationFrame(() => { const l = document.querySelector('[data-draw="map-list"]'), nv = document.querySelector('.cm-tabs'); if (l) window.scrollTo({top: Math.max(0, l.getBoundingClientRect().top + window.scrollY - (nv ? nv.getBoundingClientRect().height + 16 : 16)), behavior: 'smooth'}); }); };
       pg.addEventListener('click', pick); pg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
       g.append(pg);
     });
