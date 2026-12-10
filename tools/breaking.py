@@ -289,23 +289,50 @@ def _thin(pts, cap=48):
     step = (len(pts) - 1) / (cap - 1)
     return [pts[round(i * step)] for i in range(cap)]
 
+def _centre(geo):
+    """Rough centre of a GeoJSON Polygon/MultiPolygon as (lon, lat)."""
+    pts = []
+    def walk(c):
+        if isinstance(c, list) and len(c) >= 2 and all(isinstance(v, (int, float)) for v in c[:2]):
+            pts.append(c)
+        elif isinstance(c, list):
+            for x in c:
+                walk(x)
+    walk((geo or {}).get("coordinates"))
+    if not pts:
+        return None
+    return (round(sum(p[0] for p in pts) / len(pts), 3), round(sum(p[1] for p in pts) / len(pts), 3))
+
 def _track(url):
-    """A cyclone's path as [[lon, lat], ...] from its GDACS geometry file: the longest line in it."""
+    """A cyclone's path as [[lon, lat], ...], oldest first, from its GDACS geometry file.
+    GDACS marks each track position with a small polygon whose Class is "Point_Polygon_Point_<n>"; the path joins
+    their centres in order of n. Any line features are used if they give a longer path."""
     try:
         g = json.loads(_get(url, "application/json"))
     except Exception:
         return []
-    best = []
+    numbered, lines = [], []
     for f in g.get("features") or []:
         geo = f.get("geometry") or {}
-        cls = str((f.get("properties") or {}).get("Class") or (f.get("properties") or {}).get("class") or "")
-        lines = [geo.get("coordinates")] if geo.get("type") == "LineString" else (geo.get("coordinates") or []) if geo.get("type") == "MultiLineString" else []
+        props = f.get("properties") or {}
+        cls = str(props.get("Class") or props.get("class") or "")
         if "cone" in cls.lower():
             continue
-        for ln in lines:
-            pts = [[round(float(c[0]), 2), round(float(c[1]), 2)] for c in (ln or []) if isinstance(c, list) and len(c) >= 2]
-            if len(pts) > len(best):
-                best = pts
+        m = re.match(r"Point_Polygon_Point_(\d+)$", cls)
+        if m:
+            c = _centre(geo) if geo.get("type") != "Point" else tuple((geo.get("coordinates") or [None, None])[:2])
+            if c and c[0] is not None:
+                numbered.append((int(m.group(1)), [round(float(c[0]), 2), round(float(c[1]), 2)]))
+            continue
+        if geo.get("type") == "LineString":
+            lines.append(geo.get("coordinates") or [])
+        elif geo.get("type") == "MultiLineString":
+            lines.extend(geo.get("coordinates") or [])
+    best = [p for _, p in sorted(numbered)]
+    for ln in lines:
+        pts = [[round(float(c[0]), 2), round(float(c[1]), 2)] for c in (ln or []) if isinstance(c, list) and len(c) >= 2]
+        if len(pts) > len(best):
+            best = pts
     return _thin(best)
 
 def hazards(days=30):
@@ -366,20 +393,6 @@ except Exception as e:  # GDACS unreachable: keep the last list rather than empt
         pass
 
 # ---- live warnings for the map: severe weather (US National Weather Service, MeteoAlarm Europe), tsunamis (NOAA) ----
-
-def _centre(geo):
-    """Rough centre of a GeoJSON Polygon/MultiPolygon as (lon, lat)."""
-    pts = []
-    def walk(c):
-        if isinstance(c, list) and len(c) >= 2 and all(isinstance(v, (int, float)) for v in c[:2]):
-            pts.append(c)
-        elif isinstance(c, list):
-            for x in c:
-                walk(x)
-    walk((geo or {}).get("coordinates"))
-    if not pts:
-        return None
-    return (round(sum(p[0] for p in pts) / len(pts), 3), round(sum(p[1] for p in pts) / len(pts), 3))
 
 def _warn_kind(event):
     e = event.lower()

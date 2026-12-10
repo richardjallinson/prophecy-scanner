@@ -551,7 +551,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 6.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Official warnings in force (white ring) come live: the most severe weather warnings from the US National Weather Service and MeteoAlarm (Europe and Israel), and tsunami warnings, advisories and watches from the US Tsunami Warning Centers. A banner appears when NOAA reports a strong solar storm. Earthquakes of magnitude 6.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 6.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, cyber and AI attacks on public systems, pestilence, famine and locust swarms. The water drop on the Euphrates holds the latest reports on the river (Revelation 16:12). Official warnings in force (white ring) come live: the most severe weather warnings from the US National Weather Service and MeteoAlarm (Europe and Israel), and tsunami warnings, advisories and watches from the US Tsunami Warning Centers. A banner appears when NOAA reports a strong solar storm. Earthquakes of magnitude 6.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
     <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
       <div data-draw="map-space"></div>
@@ -1143,8 +1143,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       card.append(ol); box.append(card);
     });
   });
-  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts', 'Other'];
-  const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather', Locusts: 'Locust swarms'};
+  const SIGN_KINDS = ['Earthquake', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Cyber', 'Pestilence', 'Famine', 'Locusts', 'Other'];
+  const KIND_LABEL = {Fire: 'Fires', Other: 'Other major', Weather: 'Wild weather', Locusts: 'Locust swarms', Cyber: 'Cyber & AI', Euphrates: 'Euphrates River'};
   let pickS = '';
   dash.draw('schips', box => {
     box.replaceChildren();
@@ -1263,11 +1263,12 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   });
 
   /* ---------- world map ---------- */
-  const MAP_KINDS = ['Earthquake', 'Tsunami', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Pestilence', 'Famine', 'Locusts'];
-  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Conflict: '#e5484d', Pestilence: '#7ed957', Famine: '#d9a066', Locusts: '#b5c33a', Tsunami: '#ff4d6d', Other: '#b7bcc4'};
-  const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}', Tsunami: '\u{1F30A}'};
-  const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms', Tsunami: 'tsunami warnings'};
+  const MAP_KINDS = ['Earthquake', 'Tsunami', 'Flooding', 'Drought', 'Fire', 'Weather', 'Unrest', 'Conflict', 'Cyber', 'Pestilence', 'Famine', 'Locusts'];
+  const MAP_COL = {Earthquake: '#ff6b6b', Flooding: '#4c86f5', Drought: '#e3a91c', Fire: '#ff9f43', Weather: '#6ec6ff', Unrest: '#c38bff', Conflict: '#e5484d', Pestilence: '#7ed957', Famine: '#d9a066', Locusts: '#b5c33a', Tsunami: '#ff4d6d', Cyber: '#3ee0e0', Euphrates: '#2fb7ff', Other: '#b7bcc4'};
+  const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}', Tsunami: '\u{1F30A}', Cyber: '\u{1F4BB}', Euphrates: '\u{1F4A7}'};
+  const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms', Tsunami: 'tsunami warnings', Cyber: 'cyber or AI incidents'};
   const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
+  const EUPHRATES = [40.14, 35.33]; // on the river at Deir ez-Zor, Syria [lon, lat]
   const MAP_MAGS = [['0', 'All 6.0+'], ['6.5', '6.5+'], ['7', '7+'], ['8', '8+']];
   const isStorm = it => it.storm === true || /hurricane|typhoon|cyclone|tropical storm/i.test(String(it.headline || ''));
   const iconOf = it => {
@@ -1359,8 +1360,16 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     ((BRK && BRK.warnings) || []).forEach(h => { if (MAP_KINDS.includes(h.category) && stillOn(h)) out.push({...h, kind: 'sign'}); });
     // A live USGS quake replaces a scan's report of the same quake (same magnitude within a day).
     QUAKES.forEach(q => { const dup = out.findIndex(o => o.category === 'Earthquake' && String(o.magnitude || '').slice(0, 3) === q.magnitude.slice(0, 3) && Math.abs(when(o) - when(q)) < 864e5); if (dup >= 0) out.splice(dup, 1); out.push(q); });
+    // The Euphrates River (Revelation 16:12): one marker on the river with its latest stories, on "All kinds".
+    if (!mapKind) {
+      const eu = (rowsOf('headlines') || []).filter(h => /euphrates/i.test(String(h.topic || '') + ' ' + String(h.headline || '') + ' ' + String(h.summary || '')) && when(h) >= Date.now() - 30 * 864e5)
+        .map(h => ({...h, category: 'Euphrates', kind: 'sign', place: 'Euphrates River', lat: EUPHRATES[1], lon: EUPHRATES[0], euphrates: true}));
+      if (eu.length) eu.forEach(h => out.push(h));
+      else out.push({id: 'euphrates-watch', category: 'Euphrates', kind: 'sign', euphrates: true, place: 'Euphrates River (Syria and Iraq)', lat: EUPHRATES[1], lon: EUPHRATES[0], at: new Date(Date.now() - 29 * 864e5).toISOString(),
+        headline: 'Euphrates River: no new reports on its water level in the last 30 days', summary: '\u201CAnd the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.\u201D (Revelation 16:12)', source: 'Prophecy Scanner'});
+    }
     const minMag = mapKind === 'Earthquake' ? Number(mapMag) : 0;
-    return out.filter(it => { const t = when(it); if (isNaN(t) || t < cut || (mapKind && it.category !== mapKind)) return false; if (minMag && it.category === 'Earthquake') { const m = magOf(it); return m != null && m >= minMag; } return true; })
+    return out.filter(it => { const t = when(it); if (it.euphrates) return true; if (isNaN(t) || t < cut || (mapKind && it.category !== mapKind)) return false; if (minMag && it.category === 'Earthquake') { const m = magOf(it); return m != null && m >= minMag; } return true; })
       .map(it => ({...it, pos: locate(it)})).sort((a, b) => when(b) - when(a));
   }
   const mapEmpty = () => 'No ' + (mapKind ? MAP_NOUN[mapKind] : 'events') + (mapKind === 'Earthquake' && Number(mapMag) ? ' of ' + Number(mapMag).toFixed(1) + ' or more' : '') + ' reported in the last ' + (MAP_RANGES.find(r => r[0] === mapDays) || ['', mapDays + ' days'])[1] + '.';
@@ -1395,7 +1404,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     }
     [['#f5c542', 'Quake 6.0+'], ['#ff8c2a', 'Quake 6.5+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
     MAP_KINDS.filter(k => k !== 'Earthquake').forEach(k => { const s = el('span'); s.append(el('b', 'ic', MAP_ICON[k]), document.createTextNode(KIND_LABEL[k] || k)); box.append(s); });
-    [['\u{1F300}', 'Hurricane, typhoon or cyclone'], ['\u2744\uFE0F', 'Blizzard or extreme cold'], ['\u{1F321}\uFE0F', 'Extreme heat']].forEach(([i, l]) => { const h = el('span'); h.append(el('b', 'ic', i), document.createTextNode(l)); box.append(h); });
+    [['\u{1F4A7}', 'Euphrates River (Revelation 16:12)'], ['\u{1F300}', 'Hurricane, typhoon or cyclone'], ['\u2744\uFE0F', 'Blizzard or extreme cold'], ['\u{1F321}\uFE0F', 'Extreme heat']].forEach(([i, l]) => { const h = el('span'); h.append(el('b', 'ic', i), document.createTextNode(l)); box.append(h); });
     const w = el('span'); const wi = el('i'); wi.style.background = 'transparent'; wi.style.border = '2px solid #fff'; w.append(wi, document.createTextNode('White ring: official warning in force')); box.append(w);
   });
   // A banner when NOAA reports a strong solar storm (level 3 or more). "There shall be signs in the sun" (Luke 21:25).
