@@ -549,4 +549,5 @@ try:
 except Exception as e:
     print("space weather: %s" % e, file=sys.stderr)
     out.setdefault("feedErrors", []).append("space: %s" % str(e)[:200])
+out["checked"] = now  # when this check ran, shown as "updated X min ago"
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)

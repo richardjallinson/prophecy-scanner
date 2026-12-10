@@ -330,6 +330,10 @@ body::before{background:#020f25}
 .cm-magchips{margin-left:2px}
 .cm-maplegend b.ic{font-weight:400;margin-right:5px}
 .cm-map .pin.warn{stroke:#fff;stroke-width:2.5}
+.cm-live{font-size:13px;color:#b9e8c4}.cm-live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#35c46a;margin-right:6px;vertical-align:1px;box-shadow:0 0 0 0 rgba(53,196,106,.6);animation:cmPulse 2s infinite}
+.cm-live.late{color:#ffd27a}.cm-live.late i{background:#f5a623;animation:none}
+@keyframes cmPulse{0%{box-shadow:0 0 0 0 rgba(53,196,106,.6)}70%{box-shadow:0 0 0 6px rgba(53,196,106,0)}100%{box-shadow:0 0 0 0 rgba(53,196,106,0)}}
+@media (prefers-reduced-motion:reduce){.cm-live i{animation:none}}
 .cm-map .plate{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:.85}
 .cm-faults{flex-basis:100%;display:flex;flex-direction:column;gap:4px;padding:8px 10px;margin-bottom:4px;border:1px solid #2b3d5e;border-radius:8px}.cm-faults b{color:#f5d77a;font-size:13px}.cm-faults small{color:#8f97a6;font-size:11px}
 .cm-maplegend i.ln{width:16px;height:4px;border-radius:2px;vertical-align:middle}
@@ -555,6 +559,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
       <div data-draw="map-space"></div>
+      <p class="cm-muted" data-draw="map-live" style="margin:0 0 8px">—</p>
       <div class="cm-mapwrap">
         <div class="cm-map" data-draw="map" data-source="signs"></div>
       </div>
@@ -1082,7 +1087,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
-    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); dash.draw('map-space'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
+    fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { BRK = j; dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); dash.draw('map-space'); dash.draw('map-live'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
   }
   dash.draw('brk-note', box => {
     const n = BRK && BRK.notes ? String(BRK.notes[brkView] || '').trim() : '';
@@ -1092,7 +1097,18 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (L && L.url) { const p = el('p', 'cm-brknote-about', 'About: '); const a = el('a', '', L.title || L.url); a.href = L.url; a.target = '_blank'; a.rel = 'noopener'; p.append(a); if (L.source) p.append(document.createTextNode(' · ' + L.source)); box.append(p); }
     if (BRK.notesAt) box.append(el('p', 'cm-muted', 'From the scan of ' + fmtET(BRK.notesAt)));
   });
-  dash.draw('brk-upd', e => { e.textContent = BRK && BRK.updated ? 'Last checked ' + fmtET(BRK.updated) : '—'; });
+  // "Live · updated 4 min ago": when the 15-minute check last ran. Amber if it's running late.
+  const liveAt = () => BRK && (BRK.checked || BRK.hazardsAt || BRK.updated);
+  function liveStamp(e, extra) {
+    e.replaceChildren(); const at = liveAt(); if (!at) { e.textContent = '\u2014'; return; }
+    const mins = Math.max(0, Math.round((Date.now() - new Date(at).getTime()) / 60000));
+    const ago = mins < 2 ? 'just now' : mins < 60 ? mins + ' min ago' : Math.round(mins / 60) + ' hr ago';
+    e.className = (e.className.replace(/\s*cm-live(\s+late)?/g, '') + ' cm-live' + (mins > 45 ? ' late' : '')).trim();
+    e.append(el('i'), document.createTextNode((mins > 45 ? 'Delayed \u00B7 updated ' : 'Live \u00B7 updated ') + ago + (extra || '')));
+  }
+  dash.draw('brk-upd', e => liveStamp(e, ' \u00B7 checked every 15 minutes'));
+  dash.draw('map-live', e => liveStamp(e, ' \u00B7 quakes, storms and warnings checked every 15 minutes'));
+  setInterval(() => { dash.draw('brk-upd'); dash.draw('map-live'); if (Date.now() - brkAt > 5 * 60000) loadBrk(); }, 60000);
   dash.draw('breaking', box => {
     if (!BRK || Date.now() - brkAt > 120000) { if (Date.now() - brkAt > 5000) loadBrk(); }
     box.replaceChildren();
