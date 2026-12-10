@@ -269,6 +269,12 @@ try:  # "this week so far" (week.json, rewritten by each morning scan); dropped 
 except Exception:
     pass
 
+# Plain download with our own Accept header (the news fetch above asks for RSS, which makes some APIs answer in XML).
+def _get(url, accept="*/*"):
+    req = urllib.request.Request(url, headers={"User-Agent": "ProphecyScanner/1.0 (github.com/richardjallinson/prophecy-scanner)", "Accept": accept})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return r.read()
+
 # ---- live hazards for the map (GDACS: tropical cyclones with their tracks, floods, droughts) ----
 def _iso(v):
     v = str(v or "").strip()
@@ -286,7 +292,7 @@ def _thin(pts, cap=48):
 def _track(url):
     """A cyclone's path as [[lon, lat], ...] from its GDACS geometry file: the longest line in it."""
     try:
-        g = json.loads(fetch(url))
+        g = json.loads(_get(url, "application/json"))
     except Exception:
         return []
     best = []
@@ -306,8 +312,8 @@ def hazards(days=30):
     today = datetime.datetime.now(datetime.timezone.utc).date()
     start = today - datetime.timedelta(days=days)
     url = ("https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC;FL;DR"
-           "&fromdate=%s&todate=%s&alertlevel=red;orange;green&pageSize=100" % (start.isoformat(), (today + datetime.timedelta(days=1)).isoformat()))
-    feats = json.loads(fetch(url)).get("features") or []
+           "&fromdate=%s&todate=%s&alertlevel=red;orange;green" % (start.isoformat(), (today + datetime.timedelta(days=1)).isoformat()))
+    feats = json.loads(_get(url, "application/json")).get("features") or []
     kinds = {"TC": "Weather", "FL": "Flooding", "DR": "Drought"}
     seen, out = set(), []
     for f in feats:
@@ -350,6 +356,7 @@ try:
     out["hazardsAt"] = now
 except Exception as e:  # GDACS unreachable: keep the last list rather than emptying the map
     print("hazards: %s" % e, file=sys.stderr)
+    out.setdefault("feedErrors", []).append("gdacs: %s" % str(e)[:200])
     try:
         prev = json.load(open("breaking.json"))
         if prev.get("hazards"):
@@ -357,4 +364,176 @@ except Exception as e:  # GDACS unreachable: keep the last list rather than empt
             out["hazardsAt"] = prev.get("hazardsAt")
     except Exception:
         pass
+
+# ---- live warnings for the map: severe weather (US National Weather Service, MeteoAlarm Europe), tsunamis (NOAA) ----
+
+def _centre(geo):
+    """Rough centre of a GeoJSON Polygon/MultiPolygon as (lon, lat)."""
+    pts = []
+    def walk(c):
+        if isinstance(c, list) and len(c) >= 2 and all(isinstance(v, (int, float)) for v in c[:2]):
+            pts.append(c)
+        elif isinstance(c, list):
+            for x in c:
+                walk(x)
+    walk((geo or {}).get("coordinates"))
+    if not pts:
+        return None
+    return (round(sum(p[0] for p in pts) / len(pts), 3), round(sum(p[1] for p in pts) / len(pts), 3))
+
+def _warn_kind(event):
+    e = event.lower()
+    if "flood" in e:
+        return "Flooding"
+    if "fire" in e or "red flag" in e:
+        return "Fire"
+    return "Weather"
+
+def nws_warnings():
+    j = json.loads(_get("https://api.weather.gov/alerts/active?status=actual&message_type=alert,update&severity=Extreme", "application/geo+json"))
+    seen, out = set(), []
+    for f in j.get("features") or []:
+        p = f.get("properties") or {}
+        c = _centre(f.get("geometry"))
+        if not c:
+            continue
+        event = str(p.get("event") or "").strip()
+        if not event or "test" in event.lower():
+            continue
+        key = (event, round(c[0]), round(c[1]))
+        if key in seen:
+            continue
+        seen.add(key)
+        area = str(p.get("areaDesc") or "").split(";")[0].strip()
+        out.append({"id": "nws-" + str(p.get("id") or f.get("id") or len(out))[-40:], "category": _warn_kind(event), "warning": True,
+                    "headline": (event + (" · " + area if area else ""))[:200], "summary": str(p.get("headline") or "")[:300],
+                    "place": (area + ", United States") if area else "United States", "lon": c[0], "lat": c[1],
+                    "at": str(p.get("sent") or p.get("effective") or ""), "until": str(p.get("expires") or p.get("ends") or ""),
+                    "url": "https://alerts.weather.gov/", "source": "US National Weather Service (live)"})
+    return out[:25]
+
+# MeteoAlarm countries (Europe and Israel) with a rough centre for the pin. [lon, lat]
+METEOALARM = {"israel": [34.9, 31.4], "greece": [22.6, 39.1], "cyprus": [33.2, 35.0], "italy": [12.6, 42.8], "spain": [-3.7, 40.2],
+              "portugal": [-8.2, 39.6], "france": [2.4, 46.6], "germany": [10.4, 51.2], "united-kingdom": [-2.0, 53.5],
+              "netherlands": [5.3, 52.2], "belgium": [4.5, 50.6], "austria": [14.5, 47.6], "switzerland": [8.2, 46.8],
+              "poland": [19.4, 52.0], "czechia": [15.5, 49.8], "romania": [25.0, 45.9], "bulgaria": [25.5, 42.7],
+              "serbia": [20.9, 44.0], "croatia": [16.4, 45.1], "hungary": [19.5, 47.2], "ukraine": [31.2, 49.0],
+              "norway": [9.0, 61.0], "sweden": [16.0, 62.0], "finland": [26.0, 63.0], "denmark": [9.5, 56.0], "ireland": [-8.0, 53.3]}
+_CAP = "{urn:oasis:names:tc:emergency:cap:1.2}"
+_ATOM = "{http://www.w3.org/2005/Atom}"
+
+def meteoalarm_warnings():
+    out = []
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for country, (lon, lat) in METEOALARM.items():
+        try:
+            root = ET.fromstring(_get("https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-" + country, "application/atom+xml"))
+        except Exception:
+            continue
+        best = None
+        for e in root.iter(_ATOM + "entry"):
+            sev = (e.findtext(_CAP + "severity") or "").strip()
+            if sev != "Extreme":
+                continue
+            exp = (e.findtext(_CAP + "expires") or "").strip()
+            try:
+                if exp and datetime.datetime.fromisoformat(exp.replace("Z", "+00:00")) < now:
+                    continue
+            except Exception:
+                pass
+            event = (e.findtext(_CAP + "event") or e.findtext(_ATOM + "title") or "").strip()
+            area = (e.findtext(_CAP + "areaDesc") or "").strip()
+            sent = (e.findtext(_CAP + "sent") or e.findtext(_ATOM + "updated") or "").strip()
+            best = best or {"event": event, "area": area, "sent": sent, "exp": exp}
+        if best:
+            name = country.replace("-", " ").title()
+            out.append({"id": "meteoalarm-" + country, "category": _warn_kind(best["event"]), "warning": True,
+                        "headline": ("Red warning: " + (best["event"] or "severe weather") + " · " + (best["area"] or name))[:200],
+                        "summary": "Highest level of warning from the national weather service.", "place": ((best["area"] + ", ") if best["area"] else "") + name,
+                        "lon": lon, "lat": lat, "at": best["sent"], "until": best["exp"],
+                        "url": "https://meteoalarm.org/", "source": "MeteoAlarm (live)"})
+    return out
+
+def tsunami_warnings():
+    out, seen = [], set()
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for code in ("PAAQ", "PHEB"):
+        try:
+            root = ET.fromstring(_get("https://www.tsunami.gov/events/xml/%sAtom.xml" % code, "application/atom+xml"))
+        except Exception:
+            continue
+        for e in root.iter(_ATOM + "entry"):
+            title = (e.findtext(_ATOM + "title") or "").strip()
+            summ = re.sub(r"<[^>]+>", " ", ET.tostring(e.find(_ATOM + "summary"), encoding="unicode") if e.find(_ATOM + "summary") is not None else "")
+            text = (title + " " + summ).lower()
+            if "no tsunami threat" in text or "no threat" in text or "information statement" in text or "test" in title.lower():
+                continue
+            level = next((w for w in ("warning", "advisory", "watch", "threat") if ("tsunami " + w) in text), None)
+            if not level:
+                continue
+            upd = (e.findtext(_ATOM + "updated") or "").strip()
+            try:
+                if (now - datetime.datetime.fromisoformat(upd.replace("Z", "+00:00"))).total_seconds() > 3 * 86400:
+                    continue
+            except Exception:
+                continue
+            try:
+                lat = float((e.findtext("{http://www.w3.org/2003/01/geo/wgs84_pos#}lat") or "").strip().rstrip("."))
+                lon = float((e.findtext("{http://www.w3.org/2003/01/geo/wgs84_pos#}long") or "").strip().rstrip("."))
+            except Exception:
+                continue
+            key = (round(lat), round(lon), level)
+            if key in seen:  # both warning centres often carry the same event
+                continue
+            seen.add(key)
+            link = ""
+            for l in e.findall(_ATOM + "link"):
+                h = l.get("href") or ""
+                if h.endswith(".txt") or "events" in h:
+                    link = h
+                    break
+            out.append({"id": "tsunami-" + code + "-" + upd, "category": "Tsunami", "warning": True,
+                        "headline": ("Tsunami " + level + " · " + title)[:200], "summary": "", "place": title[:120],
+                        "lon": round(lon, 3), "lat": round(lat, 3), "at": upd, "url": link or "https://www.tsunami.gov/",
+                        "source": "US Tsunami Warning Center (live)"})
+    return out
+
+def space_weather():
+    """The strongest solar storm level today (NOAA scales). Only strong ones (level 3+) are kept."""
+    j = json.loads(_get("https://services.swpc.noaa.gov/products/noaa-scales.json", "application/json"))
+    best = None
+    for day in ("0", "-1"):
+        d = j.get(day) if isinstance(j, dict) else None
+        if not isinstance(d, dict):
+            continue
+        for k, name in (("G", "geomagnetic storm"), ("S", "solar radiation storm"), ("R", "radio blackout from a solar flare")):
+            v = d.get(k) or {}
+            try:
+                n = int(str(v.get("Scale") if isinstance(v, dict) else v).strip())
+            except Exception:
+                continue
+            if n >= 3 and (best is None or n > best[1]):
+                best = (k, n, name, day)
+    if not best:
+        return None
+    word = {3: "Strong", 4: "Severe", 5: "Extreme"}.get(best[1], "Strong")
+    return {"scale": best[0] + str(best[1]), "level": best[1], "at": now,
+            "text": "%s %s (%s%d) %s" % (word, best[2], best[0], best[1], "today" if best[3] == "0" else "in the last day"),
+            "url": "https://www.swpc.noaa.gov/"}
+
+warn = []
+for fn in (nws_warnings, meteoalarm_warnings, tsunami_warnings):
+    try:
+        warn += fn()
+    except Exception as e:
+        print("warnings %s: %s" % (fn.__name__, e), file=sys.stderr)
+        out.setdefault("feedErrors", []).append("%s: %s" % (fn.__name__, str(e)[:200]))
+out["warnings"] = warn
+try:
+    sp = space_weather()
+    if sp:
+        out["space"] = sp
+except Exception as e:
+    print("space weather: %s" % e, file=sys.stderr)
+    out.setdefault("feedErrors", []).append("space: %s" % str(e)[:200])
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
