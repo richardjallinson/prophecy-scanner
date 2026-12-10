@@ -545,7 +545,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="map" data-panel="map" hidden>
-    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 5.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Earthquakes of magnitude 5.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
+    <div class="cm-card"><h2 style="margin:0 0 4px">World map</h2><p class="cm-muted" style="margin:0">Signs the scans found, plus live earthquakes of 6.0+ and live storms. Tap a pin to open its stories.</p><details class="cm-more"><summary>More about the map</summary><p class="cm-muted" style="margin:6px 0 0">Signs found by the scans: earthquakes, flooding, drought, fires, wild weather, unrest, conflict, pestilence, famine and locust swarms. Earthquakes of magnitude 6.0 or more come live from the US Geological Survey; the number on the pin is the magnitude. Hurricanes, typhoons and cyclones, with their paths, and major floods and droughts come live from GDACS, the UN and EU disaster alert service. The cloud button lays yesterday's satellite picture from NASA over the map.</p></details></div>
     <div class="cm-mapfilt"><div data-draw="map-chips"></div><div class="cm-chips" data-draw="map-range" role="group" aria-label="Time range"></div></div>
     <div class="cm-card cm-mapcard">
       <div class="cm-mapwrap">
@@ -1148,7 +1148,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const d = dash.data('signs'); box.replaceChildren();
     if (pickS === 'Sky') return;
     if (d.status !== 'ok') { box.textContent = d.status === 'error' ? 'Signs didn\u2019t load.' : '\u2014'; return; }
-    let rows = d.data || [];
+    let rows = (d.data || []).filter(it => !(it.category === 'Earthquake' && parseFloat(it.magnitude) < 6));
     if (pickS) rows = rows.filter(h => (h.category || 'Other') === pickS);
     if (!rows.length) { box.textContent = pickS ? 'Nothing in this category yet.' : 'No signs yet. They appear after the next scan.'; return; }
     const groups = d3.groups(rows, h => h.digest).map(([k, v]) => ({k, v: v.sort((a, b) => Number(a.rank) - Number(b.rank))}))
@@ -1261,11 +1261,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const MAP_ICON = {Flooding: '\u{1F30A}', Drought: '☀️', Fire: '\u{1F525}', Weather: '\u{1F32A}️', Unrest: '✊', Conflict: '⚔️', Pestilence: '\u{1F637}', Famine: '\u{1F33E}', Locusts: '\u{1F997}'};
   const MAP_NOUN = {Earthquake: 'earthquakes', Flooding: 'flooding', Drought: 'drought', Fire: 'fires', Weather: 'wild weather', Unrest: 'unrest', Conflict: 'conflict', Pestilence: 'pestilence', Famine: 'famine', Locusts: 'locust swarms'};
   const MAP_RANGES = [['1', '24 hours'], ['7', '7 days'], ['30', '30 days']];
-  const MAP_MAGS = [['0', 'All'], ['5', '5+'], ['6', '6+'], ['7', '7+']];
+  const MAP_MAGS = [['0', 'All 6.0+'], ['6.5', '6.5+'], ['7', '7+'], ['8', '8+']];
   const isStorm = it => it.storm === true || /hurricane|typhoon|cyclone|tropical storm/i.test(String(it.headline || ''));
   const iconOf = it => it.category === 'Weather' && isStorm(it) ? '\u{1F300}' : (MAP_ICON[it.category] || '');
   const magOf = it => { const m = parseFloat(it.magnitude); return isNaN(m) ? null : m; };
-  const magCol = m => m >= 7 ? '#e5372d' : m >= 6 ? '#ff8c2a' : '#f5c542';
+  const magCol = m => m >= 7 ? '#e5372d' : m >= 6.5 ? '#ff8c2a' : '#f5c542';
   // Places the scans mention often, and where each news topic is centred. [longitude, latitude]
   const GAZ = {jerusalem: [35.22, 31.78], 'temple mount': [35.235, 31.778], gaza: [34.45, 31.5], 'west bank': [35.25, 32.0], 'tel aviv': [34.78, 32.08], tehran: [51.39, 35.69], hormuz: [56.3, 26.6], 'strait of hormuz': [56.3, 26.6], beirut: [35.5, 33.89], riyadh: [46.68, 24.71], moscow: [37.62, 55.75], beijing: [116.4, 39.9], washington: [-77.04, 38.9], brussels: [4.35, 50.85], kyiv: [30.52, 50.45], taiwan: [121.0, 23.7], 'hong kong': [114.17, 22.32], singapore: [103.82, 1.35], 'santa clara': [-121.97, 37.37]};
   const TOPIC_AT = [[/temple/i, 'temple mount'], [/gaza|board of peace/i, 'gaza'], [/saudi/i, 'riyadh'], [/iran/i, 'tehran'], [/russia/i, 'moscow'], [/china/i, 'beijing'], [/g7|eu\b/i, 'brussels'], [/trump/i, 'washington'], [/nvidia|cyber|\bai\b/i, 'santa clara'], [/israel|jerusalem post/i, 'jerusalem']];
@@ -1285,7 +1285,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (Date.now() - quakesAt < 10 * 60 * 1000) return; quakesAt = Date.now();
     fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson').then(r => r.ok ? r.json() : null).then(j => {
       if (!j || !Array.isArray(j.features)) return;
-      QUAKES = j.features.filter(f => f && f.properties && Number(f.properties.mag) >= 5 && f.geometry && Array.isArray(f.geometry.coordinates)).map(f => ({
+      QUAKES = j.features.filter(f => f && f.properties && Number(f.properties.mag) >= 6 && f.geometry && Array.isArray(f.geometry.coordinates)).map(f => ({
         id: 'usgs-' + f.id, kind: 'sign', category: 'Earthquake', magnitude: Number(f.properties.mag).toFixed(1), place: f.properties.place || '', headline: 'Magnitude ' + Number(f.properties.mag).toFixed(1) + ' earthquake, ' + (f.properties.place || 'location not given'),
         url: f.properties.url || '', source: 'US Geological Survey (live)', published: new Date(f.properties.time).toISOString(), at: new Date(f.properties.time).toISOString(), lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1]}));
       ['map', 'map-list'].forEach(n => dash.draw(n));
@@ -1331,7 +1331,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const cut = Date.now() - Number(mapDays) * 864e5, out = [];
     const when = it => new Date(it.published || it.at).getTime();
     // Signs only: scanner news and "other major" items are not put on the map.
-    (rowsOf('signs') || []).forEach(it => { if (MAP_KINDS.includes(it.category)) out.push({...it, kind: 'sign'}); });
+    // Earthquakes under magnitude 6.0 are not shown.
+    (rowsOf('signs') || []).forEach(it => { if (!MAP_KINDS.includes(it.category)) return; if (it.category === 'Earthquake') { const m = parseFloat(it.magnitude); if (!isNaN(m) && m < 6) return; } out.push({...it, kind: 'sign'}); });
     // Live storms, floods and droughts (GDACS), carried in breaking.json.
     ((BRK && BRK.hazards) || []).forEach(h => { if (MAP_KINDS.includes(h.category)) out.push({...h, kind: 'sign'}); });
     // A live USGS quake replaces a scan's report of the same quake (same magnitude within a day).
@@ -1363,7 +1364,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('map-range', box => chipSet(box, MAP_RANGES, () => mapDays, v => { mapDays = v; }));
   dash.draw('map-legend', box => {
     box.replaceChildren();
-    [['#f5c542', 'Quake 5+'], ['#ff8c2a', 'Quake 6+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
+    [['#f5c542', 'Quake 6.0+'], ['#ff8c2a', 'Quake 6.5+'], ['#e5372d', 'Quake 7+']].forEach(([c, l]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(l)); box.append(s); });
     MAP_KINDS.filter(k => k !== 'Earthquake').forEach(k => { const s = el('span'); s.append(el('b', 'ic', MAP_ICON[k]), document.createTextNode(KIND_LABEL[k] || k)); box.append(s); });
     const h = el('span'); h.append(el('b', 'ic', '\u{1F300}'), document.createTextNode('Hurricane, typhoon or cyclone')); box.append(h);
   });
@@ -1410,7 +1411,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       let bx, by;
       if (mag != null) {
         // A teardrop with the magnitude in it; stronger quakes are bigger and redder.
-        const R = Math.max(10, Math.min(17, 10 + (mag - 5) * 3.2)) * U, col = magCol(mag), cy = -1.45 * R;
+        const R = Math.max(11, Math.min(18, 11 + (mag - 6) * 3.5)) * U, col = magCol(mag), cy = -1.45 * R;
         if (fresh) pg.append(mk('circle', {'class': 'halo', cx: 0, cy, r: R + 5 * U, stroke: col}));
         pg.append(mk('path', {'class': 'pin', fill: col, d: `M0,0C${-0.45 * R},${-0.6 * R} ${-R},${-0.95 * R} ${-R},${cy}A${R},${R} 0 1 1 ${R},${cy}C${R},${-0.95 * R} ${0.45 * R},${-0.6 * R} 0,0Z`}));
         const t = mk('text', {x: 0, y: cy, 'font-size': R * 0.92, 'class': 'mag' + (mag >= 7 ? ' hi' : '')}); t.textContent = mag.toFixed(1); pg.append(t);
