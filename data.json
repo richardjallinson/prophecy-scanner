@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:52:25+00:00",
+ "updated": "2026-12-10T11:51:59+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1260,6 +1260,59 @@
     "why": "A change of government in Israel goes to a Knesset vote."
    },
    "id": "2026-12-09-1851"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "change": 0,
+   "day": "Dec 10",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Thu Dec 10, 6:50 AM EST",
+   "reading": 57,
+   "reason": "The Knesset votes on Eisenkot's government this evening, and Bennett says he will vote no. If it passes, Israel has a government able to sign, though its coalition papers are not a covenant. Fox News reports Russian documents showing Moscow moving closer to Tehran since the war began. Ezekiel 38 puts Persia in Gog's company. The meter holds at 57%: the confidence-vote checkpoint is not met until the vote passes, and none was missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Ezekiel 38:7",
+    "story": "Russian documents reveal Moscow's push to deepen Iran ties after war began",
+    "text": "Be thou prepared, and prepare for thyself, thou, and all thy company that are assembled unto thee, and be thou a guard unto them.",
+    "why": "Reporting describes Russia drawing closer to Iran during the war."
+   },
+   "id": "2026-12-10-0650"
   }
  ],
  "headlines": [
@@ -3180,6 +3233,172 @@
    "url": "https://www.jpost.com/israel-news/article-917689",
    "watch": [],
    "id": "2026-12-09-1851-8"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Knesset votes on Eisenkot's government today at 5:30 PM Israel time",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "The confidence vote was moved to 5:30 p.m. Thursday (10:30 AM ET), and the session is expected to run late into the night. If it passes, Netanyahu's government is replaced.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/",
+   "watch": [],
+   "id": "2026-12-10-0650-1"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Bennett to vote against Eisenkot government",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-10T09:47:24Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "Naftali Bennett says he will vote no in the Knesset, accusing the coalition of abandoning IDF soldiers. Reports still give Eisenkot the votes to pass.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737",
+   "watch": [],
+   "id": "2026-12-10-0650-2"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Russian documents show Moscow's push to deepen Iran ties after the war began",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Moscow, Russia",
+   "published": "2026-12-10T11:00:11Z",
+   "rank": 3,
+   "source": "Fox News",
+   "summary": "Fox News says documents it obtained show Russia working to expand ties with Iran during the war. Single-outlet exclusive.",
+   "topic": "Russia",
+   "unconfirmed": true,
+   "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
+   "watch": [],
+   "id": "2026-12-10-0650-3"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "AI attacks hit unemployment systems in at least 17 states",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "rank": 4,
+   "source": "ABC7 New York (AP)",
+   "summary": "A government official told AP that AI-driven attacks hit at least 17 states' unemployment systems over six days, and seven took their portals offline.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://abc7ny.com/technology/ai-attacks-disrupt-unemployment-systems-in-17-states/20140179/",
+   "watch": [],
+   "id": "2026-12-10-0650-4"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Putin boasts of Ukraine gains and nuclear might at year-end news conference",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Moscow, Russia",
+   "rank": 5,
+   "source": "NBC News",
+   "summary": "At his annual news conference, Putin pointed to battlefield advances in Ukraine and Russia's nuclear arsenal.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+   "watch": [],
+   "id": "2026-12-10-0650-5"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Israel and Lebanon to resume talks on Hezbollah disarmament and IDF withdrawal",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "markers": [],
+   "place": "Beirut, Lebanon",
+   "rank": 6,
+   "source": "Jerusalem Post",
+   "summary": "The US-mediated talks resume ahead of the new government's swearing-in. Italy's Meloni offered support for Lebanon's army after the UN mission ends.",
+   "topic": "Jerusalem and the nations",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917725",
+   "watch": [],
+   "id": "2026-12-10-0650-6"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Eisenkot names Yashar No. 2 Yoram Cohen to security cabinet",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Former Shin Bet chief Yoram Cohen will serve as a minister in a smaller security cabinet.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-yashar-no-2-yoram-cohen-will-serve-as-minister-in-security-cabinet",
+   "watch": [],
+   "id": "2026-12-10-0650-7"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Meloni urges new Israeli government to push peace talks with Beirut",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "markers": [],
+   "place": "Rome, Italy",
+   "published": "2026-12-10T10:19:22Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Italy's prime minister also offered support for the Lebanese army.",
+   "topic": "Times of Israel & Jerusalem Post",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/",
+   "watch": [],
+   "id": "2026-12-10-0650-8"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "CENTCOM chief warned Trump aides an Israeli-backed uprising in Iran was unlikely to succeed (report)",
+   "markers": [],
+   "published": "2026-12-10T06:52:20Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post cites a report that the commander cautioned the White House before the war.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917702",
+   "watch": [],
+   "id": "2026-12-10-0650-9"
   }
  ],
  "signs": [
@@ -3411,6 +3630,26 @@
    "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
    "watch": [],
    "id": "2026-12-09-1851-s1"
+  },
+  {
+   "at": "2026-12-10T11:50:00Z",
+   "category": "Weather",
+   "digest": "2026-12-10-0650",
+   "digestLabel": "Thu Dec 10, 6:50 AM EST · Morning",
+   "headline": "Storms tear through Paraguay's capital, killing 11",
+   "kind": "sign",
+   "lat": -25.2637,
+   "lon": -57.5759,
+   "markers": [],
+   "place": "Asunción, Paraguay",
+   "rank": 1,
+   "source": "NBC News",
+   "summary": "Powerful storms killed at least 11 and cut power and water for many; the president declared an emergency.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.nbcnews.com/weather/storms/storms-tear-paraguays-capital-killing-11-cutting-power-many-rcna613849",
+   "watch": [],
+   "id": "2026-12-10-0650-s1"
   }
  ],
  "topics": [
