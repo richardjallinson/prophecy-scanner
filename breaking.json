@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:12:10Z",
+ "updated": "2026-12-10T20:27:53Z",
  "items": [
   {
    "title": "Bennett to vote against Eisenkot gov't in Knesset, accuses coalition of abandoning IDF soldiers",
@@ -88,11 +88,25 @@
  ],
  "world": [
   {
-   "title": "Israeli lawmakers poised to oust Prime Minister Netanyahu",
+   "title": "Israeli lawmakers oust Prime Minister Netanyahu",
    "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
    "source": "CBS News",
-   "published": "2026-12-10T20:10:07Z",
-   "summary": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is widely expected to be replaced today by a new coalition helmed by centrist Gadi Eisenkot."
+   "published": "2026-12-10T20:27:36Z",
+   "summary": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is set to be replaced today by a new coalition helmed by centrist Gadi Eisenkot."
+  },
+  {
+   "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+   "source": "BBC News",
+   "published": "2026-12-10T20:21:05Z",
+   "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity."
+  },
+  {
+   "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+   "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+   "source": "Fox News",
+   "published": "2026-12-10T20:15:51Z",
+   "summary": "Gadi Eisenkot's coalition ends Benjamin Netanyahu's tenure as Israel prime minister, with United Torah Judaism concessions testing his fragile alliance."
   },
   {
    "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
@@ -123,13 +137,6 @@
    "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\"."
   },
   {
-   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-   "source": "BBC News",
-   "published": "2026-12-10T19:23:11Z",
-   "summary": "Nine people were still missing following the attack on Wednesday, local authorities said."
-  },
-  {
    "title": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
    "url": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
    "source": "ABC News",
@@ -137,24 +144,10 @@
    "summary": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”"
   },
   {
-   "title": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ",
-   "source": "CNN",
-   "published": "2026-12-10T18:45:02Z",
-   "summary": ""
-  },
-  {
    "title": "Senate expected to vote to avert government shutdown as broader compromise with Democrats languishes",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw",
    "source": "CNN",
    "published": "2026-12-10T17:37:32Z",
-   "summary": ""
-  },
-  {
-   "title": "Israel’s Eisenkot heckled and legislators ejected ahead of crucial vote to oust Netanyahu",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ",
-   "source": "NBC News",
-   "published": "2026-12-10T17:22:15Z",
    "summary": ""
   },
   {
@@ -170,6 +163,13 @@
    "source": "Fox News",
    "published": "2026-12-10T16:20:41Z",
    "summary": "Huckabee warns the Jewish state that it must act against extremist settlers but says Palestinian violence against Israelis has received far less attention"
+  },
+  {
+   "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
+   "url": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631",
+   "source": "CBC News",
+   "published": "2026-12-10T15:16:01Z",
+   "summary": "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ruled Thursday."
   }
  ],
  "trump": [
@@ -216,6 +216,13 @@
    "summary": "President Donald Trump said Thursday that one of the suspects in the fatal New York City subway beating of Jie Cai \"Jacky\" Liang is a \"sick kid.\""
   },
   {
+   "title": "Trump says there are ‘always limits’ to his support of Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjNmSndPdVk3b0stQXY5bEQ0ZEpNT1ktRUlVZUZwLTRrTFJmWnJ3b0N6UUVyVUIydi02MlRtVEVTS0hIWUhVMC1oMmJrZzZGR0tiQ3NYcG1Nem96aUdXa1JTLUdHMGRYeW8zUjh5cHFHelVFV0U0QnZWb0lGam92UFU1TDY5a2ZFcHhlbmJHODJCSklwd05uR3NFQ2VsT1VTUlZVZ3d2bjVFMUZI",
+   "source": "CNN",
+   "published": "2026-12-10T17:27:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says US to extend trade truce with China",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
@@ -227,13 +234,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVVLMkg3OURqYXZORWpNY1NjUXJaWjI4c3cyVTlfZmM0SHR5S3kzLVltblVRbXAtdFc2SXcydW0zRzJic29TYWZObDRpMHdxY2t1TXRrZE5WRGk4bmJsSXB6aXhtc295UDRqYXRFVlU1Y0hHZElHQm82RVZBaHktYVN1QUVpdDZWdUt0WlZoOF96WGZfa2s4bzZpZw",
    "source": "NBC News",
    "published": "2026-12-10T15:14:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump ‘disappointed’ with Warsh’s support for hiking Fed interest rate",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy",
-   "source": "CNN",
-   "published": "2026-12-10T14:59:00Z",
    "summary": ""
   },
   {
@@ -372,13 +372,6 @@
    "source": "CBS News",
    "published": "2026-12-09T14:26:45Z",
    "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
-  },
-  {
-   "title": "Hospital damaged in Yemen as Saudi coalition steps up airstrikes",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFNRNS0xLUh6UDAxSlZjd1JqcjY4RG5SWDZmRngxVDh5eWZHUE9NVm5fS1VoSk4yU0YxX0JKWF94RkxYb29jRGg5QzBUaGF5cW0wZktIUjBWUVJjMm1sbjhFYTZIaG1pN3hleE1BQ0M5MEZadm9WMTdfNDJOeWtfS1NMcFhEcm14aUxDTXItNVM0YVV6SV9RZmdRYw",
-   "source": "CNN",
-   "published": "2026-12-09T06:56:00Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -462,6 +455,13 @@
    "summary": "Nine people were still missing following the attack on Wednesday, local authorities said."
   },
   {
+   "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn",
+   "source": "AP News",
+   "published": "2026-12-10T17:48:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw",
    "source": "AP News",
@@ -473,13 +473,6 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
    "published": "2026-12-10T16:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjNmal8yeEgwajNaU2dQNVhWNk1naFRQT1pFMHM0WWt5Q2tiMHJ5dDZibk92Wjh2dTVTUU9QTWJhUk9MRm1MdmxwUWY2Z2pHeXVJYXhZcGpGMEkwQzNGMzhBRXFRMGZtUjluTGtEam9yT0pTMDhHSGpCNXhJbHo1bFFrODBPcXdWWlp6MW9SN2xfV24yS3lyUTF3",
-   "source": "AP News",
-   "published": "2026-12-10T16:07:00Z",
    "summary": ""
   },
   {
@@ -504,13 +497,6 @@
    "summary": ""
   },
   {
-   "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
-   "source": "BBC News",
-   "published": "2026-12-10T13:44:50Z",
-   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
-  },
-  {
    "title": "Russian President Vladimir Putin praises First Lady Melania Trump’s humanitarian efforts",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWk3dkdLaFBSNWhaemtubV8yck1uQlFlWS1sQ3ZrT1hzbjJYVFNlUkpiVy1Udi1tc0RBRzY0M3hqRE1KOV9NbGFTaGlVSTlEUXduUEFjTDhHZkY0ZGlBcW5PQ25pN1VOTXQyaVNfZnk2bnlRZzZ4SF9UN0pYZVJTZ2VQRlpsR2NXYXVtWWhn",
    "source": "CNN",
@@ -530,6 +516,13 @@
    "source": "CBC News",
    "published": "2026-12-09T23:09:54Z",
    "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
+  },
+  {
+   "title": "Kash Patel traveled to Russia on unannounced trip",
+   "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/",
+   "source": "CBS News",
+   "published": "2026-12-09T22:11:27Z",
+   "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013."
   }
  ],
  "ai": [
@@ -539,6 +532,13 @@
    "source": "ABC7 New York",
    "published": "2026-12-10T11:50:00Z",
    "summary": "A government official told AP that AI-driven attacks hit at least 17 states' unemployment systems over six days, and seven took their portals offline."
+  },
+  {
+   "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+   "source": "NPR",
+   "published": "2026-12-10T20:19:00Z",
+   "summary": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws."
   },
   {
    "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
@@ -560,13 +560,6 @@
    "source": "CBS News",
    "published": "2026-12-10T19:12:53Z",
    "summary": ""
-  },
-  {
-   "title": "Nvidia's Jensen Huang returns to Capitol Hill for classified hearing",
-   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
-   "source": "CBS News",
-   "published": "2026-12-10T18:50:21Z",
-   "summary": "The Nvidia executive returned to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct."
   },
   {
    "title": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
@@ -844,5 +837,5 @@
  ],
  "hazardsAt": "2026-12-10T18:35:31Z",
  "warnings": [],
- "checked": "2026-12-10T20:12:10Z"
+ "checked": "2026-12-10T20:27:53Z"
 }
