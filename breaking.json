@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:05:46Z",
+ "updated": "2026-12-11T15:21:29Z",
  "items": [
   {
    "title": "In first decision, Eisenkot government approves 8-member national security cabinet",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T11:50:00Z",
    "summary": "In its first cabinet meeting the new government approved an eight-member national security cabinet. Eisenkot told ministers it is a very charged period and many voters are angry, but the government will work for all citizens."
+  },
+  {
+   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T15:07:37Z",
+   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
   },
   {
    "title": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
@@ -77,13 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-11T13:16:58Z",
    "summary": ""
-  },
-  {
-   "title": "Defense Minister Liberman reinstates administrative detention for settlers",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-917871",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T13:11:31Z",
-   "summary": "Liberman reinstated administrative detention orders for Jewish extremists in the West Bank on Friday."
   }
  ],
  "world": [
@@ -95,24 +95,52 @@
    "summary": "Turkey's ruling party says Erdogan will visit Syria soon at President al-Sharaa's invitation, after pledging continued Turkish support on Syria's liberation anniversary."
   },
   {
-   "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
-   "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/",
+   "title": "New Israeli leader likely to visit D.C. quickly, U.S. envoy says",
+   "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/",
    "source": "CBS News",
-   "published": "2026-12-11T14:57:31Z",
-   "summary": "Punch, a baby monkey that became a viral sensation, clutching a soft toy after he was abandoned by his mother, has died at a zoo in Japan, officials say."
+   "published": "2026-12-11T15:15:44Z",
+   "summary": "New Prime Minister Gadi Eisenkot will likely visit the White House in \"a matter of weeks,\" U.S. Ambassador to Israel Mike Huckabee tells CBS News."
   },
   {
-   "title": "Punch the monkey dies in Japan, zoo says",
-   "url": "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/",
+   "title": "Trump predicts Israeli foreign relations to improve under Eisenkot",
+   "url": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/",
    "source": "CBS News",
-   "published": "2026-12-11T14:55:08Z",
-   "summary": "Punch, the baby orphan monkey who became a viral sensation after he was seen bonding with a plush orangutan toy, has died, a zoo in Japan said. Ramy Inocencio has more."
+   "published": "2026-12-11T15:14:46Z",
+   "summary": "President Trump says \"it was time\" for Netanyahu to go, and he predicts Israel will have \"much better\" relations with the world under new Prime Minister Gadi Eisenkot."
+  },
+  {
+   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+   "source": "BBC News",
+   "published": "2026-12-11T15:11:21Z",
+   "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
+  },
+  {
+   "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+   "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252",
+   "source": "CBC News",
+   "published": "2026-12-11T15:06:23Z",
+   "summary": "A car bombing in central Kyiv on Friday killed four people, including a senior Ukrainian military commander, a Ukrainian law enforcement official said."
+  },
+  {
+   "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+   "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
+   "source": "BBC News",
+   "published": "2026-12-11T14:55:06Z",
+   "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death."
   },
   {
    "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF",
    "source": "AP News",
    "published": "2026-12-11T14:53:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Colosseum battle pits YouTuber MrBeast against Rome City Hall",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzFvTlZsMnNucFR6Y3BYYXcwYmdJLTFqVlloSkRMUmx4dERkVFZIN3BZREFjR3V1ejhkc0RSNlVaRXVELUFJRDd5WEhlQy1yRUlIbmxhdC1saVBGZVR4ekVwY01KdnVtOTFFYU1nRW9iRG1HVzlITDNYWTYyOE9BTkJnOVFuWU9RQlE",
+   "source": "CNN",
+   "published": "2026-12-11T14:38:28Z",
    "summary": ""
   },
   {
@@ -137,42 +165,21 @@
    "summary": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait"
   },
   {
-   "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "source": "BBC News",
-   "published": "2026-12-11T14:22:47Z",
-   "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
-  },
-  {
    "title": "U.K. royals, world leaders appear to have been caught up in a huge passport hack",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWUZlcklVN2VuMThkalZabDQwd091emxaY3JQZTEzbjNqUE9mbGR5TmFFUEdnTWw2RlhUak8zenkwcUVTdTc4M0pjaVMweHBLTlEteWtuU0tkcXVZQzJ2S1JGbzhycm5UeFZYN1ZCQnBFYWo4V3Zsa2JCMm5YTkxHVG56TDVFOF9JRlFkRF9SWHpxRm5ab1psWUZZZFFGTDhjT3dQWGpyM2dSN1htczBqWEpXay0",
    "source": "NBC News",
    "published": "2026-12-11T14:20:34Z",
    "summary": ""
-  },
-  {
-   "title": "African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats",
-   "url": "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
-   "source": "Fox News",
-   "published": "2026-12-11T14:17:27Z",
-   "summary": "African religious leaders urge sustained Trump administration pressure as Nigeria seeks U.S. help against Islamist militants targeting Christians."
-  },
-  {
-   "title": "Indonesia elects new vice president as authorities probe alleged plot",
-   "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-   "source": "NPR",
-   "published": "2026-12-11T13:55:39Z",
-   "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls."
-  },
-  {
-   "title": "Hacker dumps passport info of millions of people, including Bill Gates, Prince Harry, Angelina Jolie",
-   "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
-   "source": "Fox News",
-   "published": "2026-12-11T13:52:51Z",
-   "summary": "Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers. High-profile…"
   }
  ],
  "trump": [
+  {
+   "title": "Trump predicts Israeli foreign relations to improve under Eisenkot",
+   "url": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/",
+   "source": "CBS News",
+   "published": "2026-12-11T15:14:46Z",
+   "summary": "President Trump says \"it was time\" for Netanyahu to go, and he predicts Israel will have \"much better\" relations with the world under new Prime Minister Gadi Eisenkot."
+  },
   {
    "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
    "url": "https://abcnews.com/Politics/wireStory/trump-mixes-properties-presidency-g20-decry-bad-optics-138844829",
@@ -248,13 +255,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMC0yQkVwamVZUDB2RUZMWnVydWRJbnBkUDh6QkladmhjTElWZmtlVmR0dThYZlVjRHg4VU9zbWxReWxyZWhsX0gwYXUtZmlCM3RMSkdiWFNjWTdrczZ4Tlg0WURSbFhxZXhDTDF4dnlLVUdxeXlwaUR1VTR5YnJpWXItYW9UcFhwX1dHY09QcGhKRjRQeDR5bmMtcmEzbzZqYlJyQTFHUUEyMThPVGFrVnIyQWhiaGJj",
    "source": "AP News",
    "published": "2026-12-11T00:23:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump ally Larry Ellison battered by lawmakers' fraud allegations over VA health records work",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjlqbXo2WWZUWWNZQ01uN1FERUFrSnNiWDFRUkE3YVNkd0pxdWRTY2ZLeTAwYjlRY1NyTHh5RGtneDlsZEpyS1dSTm5pUHBmMmJJS2ZnLTBYVFIyelRoWURleDFvS2ZaMFVxQ0p1SVd5aGw4N3F5dGZ5LUdfWVhTeVlhTUx5clZJd3Z0Y0pSZi1OSXY0ZGI5VHBodmJDX2dyLTlIUjh4eXZjUmNfZmlWUThNeE1Vb28zUTg5YW8yNTA3MnpGcjNaRGZnS0xfdnluQTBBV1V6Q0JLZw",
-   "source": "Politico",
-   "published": "2026-12-10T23:33:00Z",
    "summary": ""
   }
  ],
@@ -353,6 +353,13 @@
    "summary": "AP reports Mohammed bin Salman will not attend next week's G20 summit in Florida after a run of Houthi strikes on the kingdom, including Riyadh's Kingdom Tower."
   },
   {
+   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T15:07:37Z",
+   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
+  },
+  {
    "title": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkQ1bHA1UVViT1V4Z0p6SnlNei15dWRlMXNwUzU2cXFBM09hSEFuZGpmTFB6WW9NeFVORmJpRzFic1V6WVlrM0ViR184UTNUY1ZmSlREOGNRWUZrN2I5SmlKT1dISEJWVVExQ25uUlJQUVZqWGNSY1NWbHNjR3lXSDl4SW9rODd2eXFpVTNuTU5GeGViaWh5Ulk5Ui1rRkpDZmF0bVRB",
    "source": "Times of Israel",
@@ -379,13 +386,6 @@
    "source": "AP News",
    "published": "2026-12-09T20:56:00Z",
    "summary": ""
-  },
-  {
-   "title": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
-   "url": "https://www.jpost.com/middle-east/article-917640",
-   "source": "Jerusalem Post",
-   "published": "2026-12-09T14:27:41Z",
-   "summary": "Saudi Civil Defense said earlier that 13 people were injured when a Houthi projectile struck a tower in Riyadh."
   },
   {
    "title": "Hospital damaged in Yemen as Saudi coalition steps up airstrikes",
@@ -630,9 +630,6 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027. Iran moved to mixed on Tuesday; Israeli coalition talks turned toward 2027 on Wednesday. Checkpoint met Thursday: Knesset confidence vote.\n\nBiggest stories\n• Gadi Eisenkot won a 58–50 Knesset vote and was sworn in as prime minister, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• The coalition deal binds the new government to Trump's Gaza plan and the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• A Houthi projectile hit Riyadh's Kingdom Tower, wounding 13; the crown prince is now skipping the G20. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control\"; AI attacks hit 17 states' unemployment systems. ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• King of the north (Russia): Fox News reports Russian documents showing Moscow deepening Iran ties (unconfirmed). ([Fox News](https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1479,7 +1476,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-11T14:49:57Z",
+ "hazardsAt": "2026-12-11T15:21:29Z",
  "warnings": [],
- "checked": "2026-12-11T15:05:46Z"
+ "checked": "2026-12-11T15:21:29Z"
 }
