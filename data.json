@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:39:08+00:00",
+ "updated": "2026-12-11T11:51:54+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1366,6 +1366,59 @@
     "why": "Israel's leadership changed hands tonight by a vote in the Knesset."
    },
    "id": "2026-12-10-1851"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "change": 0,
+   "day": "Dec 11",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Fri Dec 11, 6:50 AM EST",
+   "reading": 65,
+   "reason": "Israel's new government spent its first day on security and named an eight-member security cabinet. In Riyadh the crown prince is staying away from the G20 while Houthi attacks hit the kingdom. Brussels agreed the law for a digital euro, with a pilot planned for 2027 (compare Revelation 13:17). A security cabinet is not a covenant. The meter holds at 65%: no factor clearly moved, and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "1 Thessalonians 5:3",
+    "story": "In first decision, Eisenkot government approves 8-member national security cabinet",
+    "text": "For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.",
+    "why": "Israel's new government made security its first order of business."
+   },
+   "id": "2026-12-11-0650"
   }
  ],
  "headlines": [
@@ -3640,6 +3693,193 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-to-establish-oct-7-state-commission-of-inquiry-increase-idf-enlistment-amid-heckling-from-outgoing-coalition/",
    "watch": [],
    "id": "2026-12-10-1851-9"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Eisenkot government's first decision: an 8-member security cabinet",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "In its first cabinet meeting the new government approved an eight-member national security cabinet. Eisenkot told ministers it is a very charged period and many voters are angry, but the government will work for all citizens.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/",
+   "watch": [],
+   "id": "2026-12-11-0650-1"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Haredi deal, Oct. 7 commission: the landmines facing Eisenkot's first weeks",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "A Jerusalem Post analysis looks at the draft-law deal with the Haredi parties and the promised Oct. 7 inquiry as early tests for the new government.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917848",
+   "watch": [],
+   "id": "2026-12-11-0650-10"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Saudi crown prince to skip G20 in Florida as Houthi attacks escalate",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-11T00:05:00Z",
+   "rank": 2,
+   "source": "ABC News (AP)",
+   "summary": "AP reports Mohammed bin Salman will not attend next week's G20 summit in Florida after a run of Houthi strikes on the kingdom, including Riyadh's Kingdom Tower.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083",
+   "watch": [],
+   "id": "2026-12-11-0650-2"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "EU institutions reach deal on a digital euro",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "markers": [
+    "Mystery Babylon (EU)"
+   ],
+   "place": "Brussels, Belgium",
+   "rank": 3,
+   "source": "CoinDesk",
+   "summary": "EU negotiators agreed the law for a digital euro, including merchant acceptance rules and offline payments, opening the way to a pilot in 2027.",
+   "topic": "Digital currency & digital ID",
+   "unconfirmed": false,
+   "url": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+   "watch": [],
+   "id": "2026-12-11-0650-3"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Huang's testimony angers lawmakers despite vow to overhaul Nvidia's chip sales",
+   "lat": 38.8899,
+   "lon": -77.0091,
+   "markers": [],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-11T11:15:53Z",
+   "rank": 4,
+   "source": "BBC News",
+   "summary": "Nvidia's chief apologized and promised changes to how its AI chips are sold, but US lawmakers remained angry over chips reaching China.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "watch": [],
+   "id": "2026-12-11-0650-4"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Erdogan plans Syria visit at al-Sharaa's invitation",
+   "lat": 33.5138,
+   "lon": 36.2765,
+   "markers": [],
+   "place": "Damascus, Syria",
+   "rank": 5,
+   "source": "Asharq Al-Awsat",
+   "summary": "Turkey's ruling party says Erdogan will visit Syria soon at President al-Sharaa's invitation, after pledging continued Turkish support on Syria's liberation anniversary.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://english.aawsat.com/arab-world/5351401-erdogan-plans-syria-visit-soon-sharaa%E2%80%99s-invitation",
+   "watch": [],
+   "id": "2026-12-11-0650-5"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Putin sends written congratulations to Eisenkot",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Moscow, Russia",
+   "rank": 6,
+   "source": "Times of Israel",
+   "summary": "Russia's president sent Israel's new prime minister a written message of congratulations.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot",
+   "watch": [],
+   "id": "2026-12-11-0650-6"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Eisenkot's first day as PM: Western Wall, then a memorial for his fallen son",
+   "lat": 31.7767,
+   "lon": 35.2344,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "The new prime minister visited the Western Wall overnight and later a memorial for his son, killed in Gaza.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/",
+   "watch": [],
+   "id": "2026-12-11-0650-7"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Justice Minister Forer ends predecessor's boycott of Supreme Court president",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "New Justice Minister Oded Forer spoke with Supreme Court President Isaac Amit, ending the boycott kept by the previous minister.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/justice-min-oded-forer-ends-predecessors-boycott-speaks-with-supreme-court-president-isaac-amit/",
+   "watch": [],
+   "id": "2026-12-11-0650-8"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "IDF to begin large-scale drill in northern Israel and southern Lebanon on Sunday",
+   "lat": 33,
+   "lon": 35.5,
+   "markers": [],
+   "place": "Northern Israel",
+   "published": "2026-12-11T10:21:58Z",
+   "rank": 9,
+   "source": "Times of Israel",
+   "summary": "The army announced a large exercise in the north and in southern Lebanon starting Sunday.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-to-begin-large-scale-drill-in-northern-israel-southern-lebanon-on-sunday/",
+   "watch": [],
+   "id": "2026-12-11-0650-9"
   }
  ],
  "signs": [
@@ -4056,6 +4296,87 @@
    "url": "https://www.timesfreepress.com/news/2026/dec/06/israeli-strike-kills-hamas-military-chief-and-3-others-in-gaza/",
    "watch": [],
    "id": "2026-12-10-1851-s8"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "category": "Famine",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "South Sudan: record 8.7 million face severe hunger, famine risk in five counties",
+   "kind": "sign",
+   "lat": 7.86,
+   "lon": 29.69,
+   "markers": [],
+   "place": "South Sudan",
+   "rank": 1,
+   "source": "UN News",
+   "summary": "A new UN-backed report projects record hunger in South Sudan in 2027, reaching more than half the population, with famine risk in five counties.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://news.un.org/en/story/2026/12/1168980",
+   "watch": [],
+   "id": "2026-12-11-0650-s1"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "At least 62 killed as riots sparked by fake news engulf Indonesia's Papua",
+   "kind": "sign",
+   "lat": -4.27,
+   "lon": 138.08,
+   "markers": [],
+   "place": "Papua, Indonesia",
+   "rank": 2,
+   "source": "ABC News (AP)",
+   "summary": "AP reports false online claims set off deadly riots across Indonesia's Papua region.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
+   "watch": [],
+   "id": "2026-12-11-0650-s2"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "category": "Flooding",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "El Niño rains flood coastal Ecuador and Peru; landslide kills 5 children",
+   "kind": "sign",
+   "lat": -1.83,
+   "lon": -79.5,
+   "markers": [],
+   "place": "Ecuador",
+   "rank": 3,
+   "source": "AccuWeather",
+   "summary": "Heavy El Niño rains brought floods to coastal Ecuador and Peru, and a landslide in Ecuador killed five children.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://accuweather.com/en/weather-news/landslide-kills-5-children-in-ecuador-as-el-ni%C3%B1o-rains-flood-peru/1969957",
+   "watch": [],
+   "id": "2026-12-11-0650-s3"
+  },
+  {
+   "at": "2026-12-11T11:50:00Z",
+   "category": "Other",
+   "digest": "2026-12-11-0650",
+   "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
+   "headline": "Car explodes in central Kyiv, killing 4",
+   "kind": "sign",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "markers": [],
+   "place": "Kyiv, Ukraine",
+   "published": "2026-12-11T11:17:40Z",
+   "rank": 4,
+   "source": "CBS News",
+   "summary": "Kyiv's mayor and police say four people died after a car blast and fire in the capital; the cause was not yet stated.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+   "watch": [],
+   "id": "2026-12-11-0650-s4"
   }
  ],
  "topics": [

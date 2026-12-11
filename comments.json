@@ -1,35 +1,45 @@
 {
- "at": "2026-12-10T23:51:58Z",
+ "at": "2026-12-11T11:50:00Z",
  "tabs": {
-  "israel": "Leaders from the US, Europe, Ukraine and India welcomed the new government within hours, many calling for regional peace. For the first time in months, Israel has a government able to sign an agreement.",
-  "world": "",
-  "trump": "Trump says he has invited the new prime minister to the White House, and Eisenkot has pledged to work hand in hand with him. Before the election, Trump had openly backed Netanyahu.",
-  "iran": "The House passed a fourth measure to end the Iran war, with four Republicans voting yes. Pressure in Washington is building toward an end to the fighting.",
-  "saudi": "",
+  "israel": "The new government's first decision was an eight-member security cabinet. Any security pact with Washington or the Gulf would pass through that small room before it reached the full government.",
+  "world": "Erdogan plans a visit to Damascus at al-Sharaa's invitation, his party says. Ezekiel 38:6 counts \"the house of Togarmah of the north quarters\" among Gog's bands.",
+  "trump": "",
+  "iran": "Iran is shutting the country for a day again on Saturday to stretch its energy supply. A war economy this strained has every reason to look for a settlement.",
+  "saudi": "The crown prince will skip the G20 in Florida while Houthi attacks hit the kingdom. Any normalization with Israel waits on Riyadh, and Riyadh is under fire.",
   "temple": "",
-  "ruchina": "",
-  "ai": "CrowdStrike says a China-linked group let AI agents run attacks on more than 200 organizations. The claim is the security firm's own. Machines are now doing the hacking with little human hand on them."
+  "ruchina": "Putin sent written congratulations to Israel's new prime minister. Ezekiel 38:11 has Gog come later against \"them that are at rest, that dwell safely.\"",
+  "ai": "Huang apologized and promised to overhaul how Nvidia's chips are sold, and lawmakers stayed angry. The fight in Washington is over who controls the hardware that runs the strongest AI."
  },
  "links": {
   "israel": {
-   "title": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/international/article-917833"
+   "title": "In first decision, Eisenkot government approves 8-member national security cabinet",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
   },
-  "trump": {
-   "title": "Trump invites Eisenkot to White House, he tells Axios",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
+  "world": {
+   "title": "Erdogan Plans Syria Visit Soon at Sharaa's Invitation",
+   "source": "Asharq Al-Awsat",
+   "url": "https://english.aawsat.com/arab-world/5351401-erdogan-plans-syria-visit-soon-sharaa%E2%80%99s-invitation"
   },
   "iran": {
-   "title": "Another measure to end Iran war clears the House with 4 GOP votes",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+   "title": "Iran declares public holiday on Saturday to save limited energy",
+   "source": "Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW9adlRneHVmc0lFcVpxYlpJZVlFaS1RNWo0NHo0RXRoNDUtaXpKMlZQTVdkV1g5bkJUd1E5eVBYOEtJcEEzcjdZZ3J1TUEyVjl0VTBKaDRnOVFQQ0xLb1d0NElBcXBPNXRZbVpGSEx6SWZwLUZaWWxRY0ROOGhNUE9FM1oyM3Z4Rm1MdkJtVjlPTEJhdFBJUGxwOWY1UEFSN3RHWVJlMVdvdTVLQlE"
+  },
+  "saudi": {
+   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
+   "source": "ABC News (AP)",
+   "url": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083"
+  },
+  "ruchina": {
+   "title": "Putin sends written congratulations to Eisenkot",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot"
   },
   "ai": {
-   "title": "Chinese hackers use Artex AI in automated attacks against 200 orgs",
-   "source": "BleepingComputer",
-   "url": "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs"
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
   }
  }
 }
