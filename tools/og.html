@@ -13,12 +13,12 @@
 .br{margin-top:34px;font-size:22px;color:#f2f2f2;font-weight:700}.br span{display:block;font-weight:400;color:#9aa1ab;margin-top:4px}
 </style></head><body><div class="w">
 <div class="bz"><div class="fr"><div class="fa" id="dial"></div><div class="pl">DANIEL 9:27 COVENANT METER</div></div></div>
-<div><p class="k">PROPHECY SCANNER</p><div class="big" id="pct"></div><p class="sub">lean toward August 2027</p>
-<div class="row"><div><b id="dl"></b><span id="ds"></span></div><div><b id="days"></b><span>days to Aug 14, 2027</span></div></div>
+<div><p class="k">PROPHECY SCANNER</p><div class="big" id="pct"></div><p class="sub" id="lean">lean toward August 2027</p>
+<div class="row"><div><b id="dl"></b><span id="ds"></span></div><div><b id="days"></b><span id="dlab">days to Aug 14, 2027 (11 Av)</span></div></div>
 <p class="br">THE FINAL SEVEN YEARS <span id="up"></span></p></div></div>
 <script src="dial.js"></script>
 <script>
 const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
-pct.textContent=D.reading+'%';dl.textContent=D.delta;ds.textContent=D.since;days.textContent=D.days;up.textContent="Update "+D.updated;
+pct.textContent=D.pct||(D.reading+'%');if(D.lean)lean.textContent=D.lean;if(D.daysLabel)dlab.textContent=D.daysLabel;dl.textContent=D.delta;ds.textContent=D.since;days.textContent=D.days;up.textContent="Update "+D.updated;
 drawDial(document.getElementById('dial'),D.reading);
 </script></body></html>

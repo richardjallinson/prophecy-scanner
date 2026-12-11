@@ -512,9 +512,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
         </div>
       </div>
       <div class="cm-stats">
-        <div class="cm-stat"><b data-draw="big" data-source="readings" data-field="reading">—</b><span>lean toward August 2027</span></div>
+        <div class="cm-stat"><b data-draw="big" data-source="readings" data-field="reading">—</b><span data-draw="lean-label">lean toward August 2027</span></div>
         <div class="cm-stat"><b data-draw="delta">—</b><span data-draw="delta-since">—</span></div>
-        <div class="cm-stat"><b data-draw="days">—</b><span>days to Aug 14, 2027</span></div>
+        <div class="cm-stat"><b data-draw="days">—</b><span data-draw="days-label">days to Aug 14, 2027 (11 Av)</span></div>
       </div>
       <div class="cm-outlook" data-draw="outlook" data-source="readings"></div>
       <p class="cm-note">Not set by hand: each scan moves the needle by fixed rules, from the news (or the lack of it) and dated checkpoints.</p>
@@ -662,9 +662,21 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const last = r[r.length - 1], p = [...r].reverse().find(x => x.reading !== last.reading);
     if (!p) return {big: 'Held', since: 'no change yet'};
     const d = last.reading - p.reading;
-    return {big: (d > 0 ? '↑ ' : '↓ ') + Math.abs(d) + ' pts', since: 'since ' + (p.day || p.label)};
+    return {big: (d > 0 ? '↑ ' : '↓ ') + Math.abs(d) + ' pts', since: 'toward ' + (d > 0 ? '2027' : '2028') + ', since ' + (p.day || p.label)};
   };
   const daysLeft = () => { const n = new Date(); return Math.max(0, Math.round((TARGET - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5)); };
+  /* Reading shown toward whichever window it leans to (the stored reading is always % toward 2027). */
+  const leanInfo = r => { r = Number(r); if (isNaN(r)) return {pct: '—', label: 'lean toward August 2027'}; return r === 50 ? {pct: '50%', label: 'even between the windows'} : r > 50 ? {pct: r + '%', label: 'lean toward August 2027'} : {pct: (100 - r) + '%', label: 'lean toward September 2028'}; };
+  /* Countdown in civil days (Toronto date); each window opens at sunset the evening before in Jerusalem. */
+  const countInfo = () => {
+    const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), D = (y, m, d) => Date.UTC(y, m - 1, d);
+    const W = [[D(2027, 8, 14), D(2027, 8, 30), 'Aug 14, 2027 (11 Av)', '2027 window (11–27 Av)'], [D(2028, 9, 2), D(2028, 9, 18), 'Sep 2, 2028 (11 Elul)', '2028 window (11–27 Elul)']];
+    for (const [a, b, lbl, name] of W) {
+      if (t < a) return {big: String(Math.round((a - t) / 864e5)), label: 'days to ' + lbl};
+      if (t <= b) return {big: 'Open', label: name + ' open now'};
+    }
+    return {big: 'Closed', label: 'both windows have passed'};
+  };
 
   dash.draw('site-updated', e => { const u = window.__updated; e.textContent = u ? 'Data updated ' + new Date(u).toLocaleString('en-US', {timeZone: 'America/Toronto', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}) + '.' : ''; });
 
@@ -811,8 +823,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     s += `<text x="${CX}" y="${CY - R - 24}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>50</text>
       <text x="64" y="94" font-size="64" font-weight="700" fill="#14306a" ${SF}>2027</text>
       <text x="64" y="134" font-size="29" font-weight="600" fill="#2b2620" ${F}>Aug 14–30</text>
+      <text x="64" y="166" font-size="24" font-weight="500" fill="#5a5146" ${F}>11–27 Av</text>
       <text x="836" y="94" font-size="64" font-weight="700" fill="#14306a" text-anchor="end" ${SF}>2028</text>
-      <text x="836" y="134" font-size="29" font-weight="600" fill="#2b2620" text-anchor="end" ${F}>Sep 2–18</text>`;
+      <text x="836" y="134" font-size="29" font-weight="600" fill="#2b2620" text-anchor="end" ${F}>Sep 2–18</text>
+      <text x="836" y="166" font-size="24" font-weight="500" fill="#5a5146" text-anchor="end" ${F}>11–27 Elul</text>`;
     if (reading != null) {
       const deg = needleDeg != null ? needleDeg : ang(reading) * 180 / Math.PI;
       s += `<g class="cm-needle" transform="rotate(${deg} ${CX} ${CY})"><line x1="${CX}" y1="${CY}" x2="${CX}" y2="${CY - R + 115}" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="${CX}" y1="${CY - R + 115}" x2="${CX}" y2="${CY - R + 8}" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="${CX}" cy="${CY}" r="10" fill="#121212"/></g>`;
@@ -854,10 +868,12 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     }
     box.append(el('p', 'cm-muted cm-vdate', 'Chosen ' + (v.label || '')));
   });
-  dash.draw('big', e => { const l = cm.last(); if (!l) { e.textContent = '—'; return; } e.setAttribute('data-where', 'id=' + encodeURIComponent(l.id)); e.textContent = l.reading + '%'; });
+  dash.draw('big', e => { const l = cm.last(); if (!l) { e.textContent = '—'; return; } e.setAttribute('data-where', 'id=' + encodeURIComponent(l.id)); e.textContent = leanInfo(l.reading).pct; });
+  dash.draw('lean-label', e => { const l = cm.last(); e.textContent = leanInfo(l ? l.reading : NaN).label; });
   dash.draw('delta', e => { const d = deltaInfo(); e.textContent = d ? d.big : '—'; });
   dash.draw('delta-since', e => { const d = deltaInfo(); e.textContent = d ? d.since : '—'; });
-  dash.draw('days', e => { e.textContent = String(daysLeft()); });
+  dash.draw('days', e => { e.textContent = countInfo().big; });
+  dash.draw('days-label', e => { e.textContent = countInfo().label; });
   dash.draw('factors', box => {
     box.replaceChildren(); const l = cm.last(); if (!l) return;
     list(l.factors).forEach(f => {
@@ -960,13 +976,13 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <svg x="86" y="86" width="908" height="474" viewBox="0 0 ${DW} ${DH}">${dialSVG(l.reading)}</svg>
       <rect x="86" y="560" width="908" height="74" fill="#13233d"/>
       <text x="540" y="609" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="5" fill="#f1e4c0" ${FF}>DANIEL 9:27 COVENANT METER</text>
-      <text x="40" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(l.reading)}%</text>
-      <text x="40" y="836" font-size="26" fill="#c9ccd1" ${FF}>lean toward August 2027</text>
+      <text x="40" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(leanInfo(l.reading).pct)}</text>
+      <text x="40" y="836" font-size="26" fill="#c9ccd1" ${FF}>${esc(leanInfo(l.reading).label)}</text>
       <text x="400" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(d.big)}</text>
       <text x="400" y="836" font-size="26" fill="#c9ccd1" ${FF}>${esc(d.since)}</text>
-      <text x="760" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${daysLeft()}</text>
-      <text x="760" y="836" font-size="26" fill="#c9ccd1" ${FF}>days to Aug 14, 2027</text>
-      <text x="40" y="890" font-size="26" font-style="italic" fill="#9a9ea5" ${FF}>Moved by the news and dated checkpoints, not by hand</text>
+      <text x="760" y="790" font-size="70" font-weight="700" fill="#f2f2f2" ${FF}>${esc(countInfo().big)}</text>
+      <text x="760" y="836" font-size="22" fill="#c9ccd1" ${FF}>${esc(countInfo().label)}</text>
+      <text x="40" y="890" font-size="24" font-style="italic" fill="#9a9ea5" ${FF}>Which of the two windows the news favours. Moved by fixed rules, not by hand. Not a probability.</text>
       <line x1="40" x2="1040" y1="925" y2="925" stroke="#33363b" stroke-width="2"/>
       <text x="40" y="975" font-size="26" font-weight="600" fill="#c9ccd1" ${FF}>Factors I'm watching</text>`;
     f.forEach((x, i) => {

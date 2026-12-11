@@ -16,8 +16,10 @@ function dialSVG(reading) {
     s += `<text x="${CX}" y="${CY - R - 24}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>50</text>
       <text x="64" y="94" font-size="64" font-weight="700" fill="#14306a" ${SF}>2027</text>
       <text x="64" y="134" font-size="29" font-weight="600" fill="#2b2620" ${F}>Aug 14–30</text>
+      <text x="64" y="166" font-size="24" font-weight="500" fill="#5a5146" ${F}>11–27 Av</text>
       <text x="836" y="94" font-size="64" font-weight="700" fill="#14306a" text-anchor="end" ${SF}>2028</text>
-      <text x="836" y="134" font-size="29" font-weight="600" fill="#2b2620" text-anchor="end" ${F}>Sep 2–18</text>`;
+      <text x="836" y="134" font-size="29" font-weight="600" fill="#2b2620" text-anchor="end" ${F}>Sep 2–18</text>
+      <text x="836" y="166" font-size="24" font-weight="500" fill="#5a5146" text-anchor="end" ${F}>11–27 Elul</text>`;
     const deg = ang(reading) * 180 / Math.PI;
     s += `<g transform="rotate(${deg} ${CX} ${CY})"><line x1="${CX}" y1="${CY}" x2="${CX}" y2="${CY - R + 115}" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="${CX}" y1="${CY - R + 115}" x2="${CX}" y2="${CY - R + 8}" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="${CX}" cy="${CY}" r="10" fill="#121212"/></g>`;
     return s;

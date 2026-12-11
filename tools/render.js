@@ -9,12 +9,21 @@ if (!r.length) { console.error('no readings'); process.exit(1); }
 const last = r[r.length - 1], lastN = Number(last.reading);
 const prev = [...r].reverse().find(x => Number(x.reading) !== lastN);
 const delta = prev ? (lastN > Number(prev.reading) ? '↑ ' : '↓ ') + Math.abs(lastN - Number(prev.reading)) + ' pts' : 'Held';
-const since = prev ? 'since ' + (prev.day || prev.label) : 'no change yet';
+const since = prev ? 'toward ' + (lastN > Number(prev.reading) ? '2027' : '2028') + ', since ' + (prev.day || prev.label) : 'no change yet';
 const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-const days = Math.max(0, Math.round((Date.UTC(2027, 7, 14) - today) / 864e5));
+const lean = lastN === 50 ? {pct: '50%', label: 'even between the windows'} : lastN > 50 ? {pct: lastN + '%', label: 'lean toward August 2027'} : {pct: (100 - lastN) + '%', label: 'lean toward September 2028'};
+const count = (() => {
+  const D = (y, m, d) => Date.UTC(y, m - 1, d);
+  for (const [a, b, lbl, name] of [[D(2027, 8, 14), D(2027, 8, 30), 'Aug 14, 2027 (11 Av)', '2027 window (11–27 Av)'], [D(2028, 9, 2), D(2028, 9, 18), 'Sep 2, 2028 (11 Elul)', '2028 window (11–27 Elul)']]) {
+    if (today < a) return {big: String(Math.round((a - today) / 864e5)), label: 'days to ' + lbl};
+    if (today <= b) return {big: 'Open', label: name + ' open now'};
+  }
+  return {big: 'Closed', label: 'both windows have passed'};
+})();
+const days = count.big;
 let factors = last.factors || [];
 if (typeof factors === 'string') { try { factors = JSON.parse(factors); } catch { factors = []; } }
-const info = {reading: lastN, delta, since, days, updated: last.day || last.label || '', factors: factors.map(f => ({name: f.name, direction: f.direction, changed: f.changed === true || f.changed === 'true'}))};
+const info = {reading: lastN, pct: lean.pct, lean: lean.label, daysLabel: count.label, delta, since, days, updated: last.day || last.label || '', factors: factors.map(f => ({name: f.name, direction: f.direction, changed: f.changed === true || f.changed === 'true'}))};
 const hash = '#' + encodeURIComponent(JSON.stringify(info));
 (async () => {
   const b = await chromium.launch();
@@ -36,5 +45,5 @@ const hash = '#' + encodeURIComponent(JSON.stringify(info));
     }
   }
   await b.close();
-  console.log('rendered', info.reading + '%', delta, since);
+  console.log('rendered', lean.pct, lean.label, delta, since, days, count.label);
 })();
