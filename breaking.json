@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:21:50Z",
+ "updated": "2026-12-11T20:37:37Z",
  "items": [
   {
    "title": "In first decision, Eisenkot government approves 8-member national security cabinet",
@@ -7,6 +7,20 @@
    "source": "Times of Israel",
    "published": "2026-12-11T11:50:00Z",
    "summary": "In its first cabinet meeting the new government approved an eight-member national security cabinet. Eisenkot told ministers it is a very charged period and many voters are angry, but the government will work for all citizens."
+  },
+  {
+   "title": "Iran said to reject US offer to deliver medicine to curb flu outbreak",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0JueE9lbC1YSy1kNDFRcGx5YzliMHYxOXYwaGdyb29femVwWUctdUVwVkJNZWNjM3R5REtLYTlsRzFpemdsdHNIZV9mTWNjRGFENGVEX2hfbzJqX0V6WXZTQm9MWG1BdDV0Y0R4ZXo2MUV6cl9RWndlaHRiY0dxVHhFbllVSUNTZjFFNnpNZkJkaEpBRV9FckJXUkM3MHRjQXRiYTVMeGlPN08zQWV3YloxVlRzQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-11T20:22:15Z",
+   "summary": ""
+  },
+  {
+   "title": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSTVjaHM5dVpjS00xNzQ0d2ZDTVpBZjJ6WDllSExhS0ZmU3l5eFU1QzBnOGlpVXF6X1JIdGxPZXI2NEstQ1liRk1GV0VvLVVrbUpKdEwzd0N2YU9iSms1SFZGckt3Q2ZncnVLVTlqUzlndXRuejlJMU9hOS1pV0pDVWRPOWNSME5RS0RwWVBLUjRuNVdoNFphREpUeUxUY3BJSFdaeFFJdzhrLXlsN2xTcE9wcTlzRFlvRnh4TWk4ZmFUOXc",
+   "source": "Times of Israel",
+   "published": "2026-12-11T20:13:47Z",
+   "summary": ""
   },
   {
    "title": "Liberian delegation visits southern Israel base housing multinational Gaza force, as it weighs joining ISF",
@@ -70,20 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-11T17:42:13Z",
    "summary": "IRAN AFFAIRS: Over 770 people have been executed in Iran this year, yet the Islamic Republic continues to enjoy diplomatic standing within a UN that devotes disproportionate attention to Israel."
-  },
-  {
-   "title": "UK seeks to repatriate British ISIS terrorists from Iraq to serve prison sentences - report",
-   "url": "https://www.jpost.com/middle-east/isis-threat/article-917880",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T17:10:44Z",
-   "summary": "UK Ambassador to Iraq Irfan Siddiq met with Iraqi Justice Minister Khalid Shawani in November as part of talks dedicated to \"developing mechanisms for judicial and legal cooperation.\""
-  },
-  {
-   "title": "US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
-   "url": "https://www.jpost.com/american-politics/article-917883",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T16:43:46Z",
-   "summary": "\"Our system of justice does not exist to help the president build vanity projects using penalties paid for violating children’s online privacy,\" the senators wrote."
   }
  ],
  "world": [
@@ -95,11 +95,32 @@
    "summary": "Turkey's ruling party says Erdogan will visit Syria soon at President al-Sharaa's invitation, after pledging continued Turkish support on Syria's liberation anniversary."
   },
   {
+   "title": "Trump renders verdict on Netanyahu exit",
+   "url": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+   "source": "Fox News",
+   "published": "2026-12-11T20:21:21Z",
+   "summary": "Gadi Eisenkot's win drew immediate reaction from Donald Trump, who said it was time, as Hamas and the Palestinian Authority signaled what comes next."
+  },
+  {
+   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
+   "source": "AP News",
+   "published": "2026-12-11T20:14:00Z",
+   "summary": ""
+  },
+  {
    "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
    "url": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582",
    "source": "ABC News",
    "published": "2026-12-11T19:01:59Z",
    "summary": "Pakistan’s interior minister has told a visiting senior U.S. official Friday that 25 militant groups are operating in neighboring Afghanistan, warning that cooperation among them could threaten security beyond the region"
+  },
+  {
+   "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ",
+   "source": "AP News",
+   "published": "2026-12-11T18:57:00Z",
+   "summary": ""
   },
   {
    "title": "Eritreans flee to the mountains as military call-up intensifies",
@@ -130,27 +151,6 @@
    "summary": ""
   },
   {
-   "title": "2027 Women's World Cup draw sets up major group clashes: US vs Sweden, Germany vs Norway",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVlWR3ZudENLY1g3ZkxvZkhwR3hnU25aN0pPS1hMOW1ZUkNsbDRaR1ZJb1MxSXdzUG5hNGFvRmdUeGR5T0ZJd0ZXd1NucGN6YndzU19kN01DeUtQdlZJN1FsQVBmbi15UlRmTHJmVDNZMmlOc1pJa291dFpwTS04cHIwcWJQWWlIRjFtT1lfZ1VLVk91WXg2a2FfSQ",
-   "source": "AP News",
-   "published": "2026-12-11T18:41:00Z",
-   "summary": ""
-  },
-  {
-   "title": "South American drug cartels swamp Africa as US spearheads massive drugs seizures",
-   "url": "https://www.foxnews.com/world/south-american-drug-cartels-swamp-africa-us-spearheads-massive-drugs-seizures",
-   "source": "Fox News",
-   "published": "2026-12-11T18:40:54Z",
-   "summary": "Dagvin Anderson says cocaine trafficking through Africa surged sixfold in two years as Mexican cartels like Sinaloa build super labs across the continent."
-  },
-  {
-   "title": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmlucmNSSXFpbllvLXlwdURiZmdWaXhocXdVamtZS2hDZjlVUFdOVm9NbTJnc3lQQWdteEliajNsTnA5ejNOYVJSYk85VFNLOE9HMUVBY0RCZjFQdnBMOWpYMTl2MThtMzlMSTR2ajkxa3hEdTd2WUcyanQ5Zkl6Szhoaw",
-   "source": "AP News",
-   "published": "2026-12-11T18:40:00Z",
-   "summary": ""
-  },
-  {
    "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
    "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
    "source": "NPR",
@@ -178,6 +178,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVExQaFRMVTRlUWdjbUVJa0RWTDhOTTZURGxGdC1rRXVBa2VySmNkY0RHdXA4UnlrOFlaa3VndHhnal9fbTlIZ0VVenU0dlV6ZEtZU0ZLMTNiNzBBWi1tQjNLQnpNNlhmcTBKbTd0ZzNxVmtBMkhiOHN3UlVsMFc3SE1vbTlMNVdCOThiTw",
    "source": "AP News",
    "published": "2026-12-11T19:29:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's DC projects",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzFYd1F0VXlOaHhwVU94Y1REV3ljb3hwLW4xUVlmSVV0dFhrTTR4Q250Q3ItbXdmdndObHhVTEp4MWlWcXp6SHNEWFh5ZXpmUkJxRktJX3NkM1BwaFhFaTd6WUo5cTFFYlh0Q1RESi1wMkpCRmViN0xYWkt0NlVNRlFfa2F5TGk0S3NSaTRFTTh2UVNXdlZXZGVyZGJTQQ",
+   "source": "AP News",
+   "published": "2026-12-11T19:20:18Z",
    "summary": ""
   },
   {
@@ -249,13 +256,6 @@
    "source": "CBC News",
    "published": "2026-12-11T09:00:00Z",
    "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Trump's legacy. On the Democratic side, the first debate…"
-  },
-  {
-   "title": "‘This is a new era’: Hayes win brings House Ed fight to Trump",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0RfT1E2clQ3NzhQWFdISmxac2RBUjRwd21QNGRsLXV3QnlKVmRWVEFuZGtpQzhjMlZQWEVQT0FTamhVa0RDMjY5Y2JQVnZucVhObXdSRDdEci1ISklHRWV1ejlvenVlWUVMVkpUNURzT0NyemhGOEFOWFR4ZnRMcElXSHBnNHpOb2oyLWlGMjUzbEc2ZC1jUU5rTlZ4SkxmSnhoaEUzd1haS1RKSzZlWEVXTWpYdjdod2NPYndoSQ",
-   "source": "Politico",
-   "published": "2026-12-11T02:05:00Z",
-   "summary": ""
   }
  ],
  "iran": [
@@ -263,7 +263,14 @@
    "title": "Iran declares public holiday on Saturday to save limited energy",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW9adlRneHVmc0lFcVpxYlpJZVlFaS1RNWo0NHo0RXRoNDUtaXpKMlZQTVdkV1g5bkJUd1E5eVBYOEtJcEEzcjdZZ3J1TUEyVjl0VTBKaDRnOVFQQ0xLb1d0NElBcXBPNXRZbVpGSEx6SWZwLUZaWWxRY0ROOGhNUE9FM1oyM3Z4Rm1MdkJtVjlPTEJhdFBJUGxwOWY1UEFSN3RHWVJlMVdvdTVLQlE",
    "source": "Times of Israel",
-   "published": "2026-12-11T10:06:10Z",
+   "published": "2026-12-11T11:50:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran said to reject US offer to deliver medicine to curb flu outbreak",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0JueE9lbC1YSy1kNDFRcGx5YzliMHYxOXYwaGdyb29femVwWUctdUVwVkJNZWNjM3R5REtLYTlsRzFpemdsdHNIZV9mTWNjRGFENGVEX2hfbzJqX0V6WXZTQm9MWG1BdDV0Y0R4ZXo2MUV6cl9RWndlaHRiY0dxVHhFbllVSUNTZjFFNnpNZkJkaEpBRV9FckJXUkM3MHRjQXRiYTVMeGlPN08zQWV3YloxVlRzQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-11T20:22:15Z",
    "summary": ""
   },
   {
@@ -335,13 +342,6 @@
    "source": "AP News",
    "published": "2026-12-10T20:49:00Z",
    "summary": ""
-  },
-  {
-   "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
-   "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
-   "source": "Fox News",
-   "published": "2026-12-10T11:00:11Z",
-   "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
   }
  ],
  "saudi": [
@@ -513,6 +513,13 @@
    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
   },
   {
+   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
+   "source": "AP News",
+   "published": "2026-12-11T20:14:00Z",
+   "summary": ""
+  },
+  {
    "title": "5 reasons investors are freaking out about AI and fleeing stocks",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ",
    "source": "CBS News",
@@ -527,6 +534,13 @@
    "summary": ""
   },
   {
+   "title": "Jeffries vows Dems will ‘get to the bottom’ of Lutnick’s role in Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tcFFRX2NLZmxMZU1ndzJGZS1vdGNTTU9IbTlOSHFfRmVXSlVGeXZSZFczVHg1Nk51TVczWDhiUFRpc3RIVVQtR2FJNkJ1UEVpVXFiWTRSZUtCN25PMW5wLWhzb1hWRTZyNTZHYV9RV0ZGN1E",
+   "source": "CNN",
+   "published": "2026-12-11T17:05:00Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia’s stock bounce fades under congressional scrutiny, legal risks",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmlYX28zMzhBd2NpdjYwa3hQRDBtWmxkNmswOWpUUTIzeW9ib19ESDhIdFQ5eXB1R09BbXJ0dy1kR0xoeGNCVkZxRmdHTmh1TXVQZ3IydXpJZHk1M2dmSUNPV1RCQURpdkZHY1ZMdUFTb045alpmM2FEU0lZYUIxQ3VZanJEZw",
    "source": "AP News",
@@ -534,17 +548,10 @@
    "summary": ""
   },
   {
-   "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
-   "source": "AP News",
-   "published": "2026-12-11T16:38:00Z",
-   "summary": ""
-  },
-  {
-   "title": "The market is starting to separate the AI winners from the losers",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR",
-   "source": "CNN",
-   "published": "2026-12-11T10:00:20Z",
+   "title": "Newsom sets out new AI safety measures in final days of office",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlA2M041ckZqUHhONk4yS0JHODlNUWpxTExlMGtaZWVUclBiQ1habmM5U0ZHV2FLT2gzaHFXQW5YWGxKU3Q0VFgyUTVWSzJBMlFublgtNmxYVGZoS1JnZ3p3cUVfemRJV0RoSlRMOUlRX0I5eldJa2s5UmJITnV1ZnlRc21rZw",
+   "source": "Politico",
+   "published": "2026-12-11T11:55:00Z",
    "summary": ""
   },
   {
@@ -580,13 +587,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM",
    "source": "Politico",
    "published": "2026-12-10T12:01:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Mattel says it isn’t developing AI toys for kids, 18 months after OpenAI deal",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkNWLXRCTzVyNUhDVDAydEVPN1pfZ3NPUENPcE1jOEJDZlJlRUM3Y18xWktWU1lvLUN3VUJ2V3BoT1oxTHBjQkgxWE1ZMG9BeHFmMFNYMzB5N2pucVFWWTdGZUFnNTFadjh3LUtNTWw1d3RqU1B3bURYNXZ6Q2lCLUktS0dYcXc",
-   "source": "NBC News",
-   "published": "2026-12-09T22:16:30Z",
    "summary": ""
   }
  ],
@@ -1541,7 +1541,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-11T20:21:50Z",
+ "hazardsAt": "2026-12-11T20:37:37Z",
  "warnings": [],
- "checked": "2026-12-11T20:21:50Z"
+ "checked": "2026-12-11T20:37:37Z"
 }
