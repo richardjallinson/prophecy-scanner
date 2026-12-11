@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:43:36Z",
+ "updated": "2026-12-11T06:05:45Z",
  "items": [
   {
    "title": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
@@ -88,11 +88,18 @@
  ],
  "world": [
   {
+   "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+   "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+   "source": "ABC News",
+   "published": "2026-12-11T05:40:39Z",
+   "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations…"
+  },
+  {
    "title": "Africa's $10bn startup boom in question as firms close shop",
    "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
    "source": "BBC News",
    "published": "2026-12-11T04:57:17Z",
-   "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands without jobs."
+   "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
   },
   {
    "title": "Who is Time Person of The Year Dario Amodei?",
@@ -158,17 +165,10 @@
    "summary": "Donald Trump floated Mike Lawler as a possible U.N. ambassador pick, but Senate confirmation may prove tricky with Democrats set to hold 56 seats in January."
   },
   {
-   "title": "Critical Senate vote to avoid federal government shutdown",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDg1bDJrOWJfa2hMYWNUUFNQbmR6c3FkQ1BlelhRbVE3eFZ4YXVkWTk3cVBhZE13bzNKUHl1MFJ4azVQV3ZPVzlIMXRtNjhGenR1MU9paDFVeWdNcVgyXzRjeG1zYm9RVzIxclhtU0I3ZkJSTnZqSW9PMVUtS0FNY0t3bUEzRmZiN2JteHZFdnRkOUN0NVlaVUozbUZUWFVTTTAxSXkzRzdXZWQ2Q21nb3RWbw",
+   "title": "Nvidia CEO Jensen Huang grilled by lawmakers",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1Q1LWVpYl94Wl9qY0liMVFSeENkSFFUdVBHWnpWOXRWQU4wT2NfQTM0OU5ZYUNFcHBFbXZsbGZWT1h3ZTlaUmR4LVVNbmI2NWRncGU5MWxraVNrVTdKSjg0cEdQQ202UW5zcHYtTjNadXBvQXdOTXc0SU9RNzFRRXNNaXhIenRoajk4WXdmdHppMHlkdkRkUkFPVlhTTDR0bHc",
    "source": "NBC News",
-   "published": "2026-12-10T23:56:02Z",
-   "summary": ""
-  },
-  {
-   "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ",
-   "source": "NBC News",
-   "published": "2026-12-10T23:54:47Z",
+   "published": "2026-12-10T23:56:26Z",
    "summary": ""
   }
  ],
@@ -507,7 +507,7 @@
    "title": "Trump says US to extend trade truce with China",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
-   "published": "2026-12-10T16:08:00Z",
+   "published": "2026-12-10T17:02:00Z",
    "summary": ""
   },
   {
@@ -562,6 +562,13 @@
    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
   },
   {
+   "title": "Rep. Trahan on her AI liability legislation: Congress needs to ‘get off the sidelines’",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBubHBKTEYxcFJmdW5iNXJvTTJxVUEyNEdFS1Q2M0U1aGpscFJsVDBkT2d6cF8yQ0tjZUVfOWkyUUdBMTFYM3NMTnp1TUFFVi0zaGg3THk3QnlXY2pYODVESzJPYkstNEFuS0s1SmUzVlU",
+   "source": "CNN",
+   "published": "2026-12-11T02:11:26Z",
+   "summary": ""
+  },
+  {
    "title": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc",
    "source": "NBC News",
@@ -590,13 +597,6 @@
    "summary": ""
   },
   {
-   "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR",
-   "source": "CNN",
-   "published": "2026-12-10T17:46:36Z",
-   "summary": ""
-  },
-  {
    "title": "Suspected AI cyberattack hits Pennsylvania, New Jersey unemployment sites",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDJnUVdGY3R4YklsbVRsQ3lGT002S0RjTVNkUERScFZtMXRXTE11TDJQY2ZZQTVxcjBoeDBDSkV6X1UxTXhPcnR3eGZLVE0xNUR2aHJCOGlHeFlCa2FrRHFDN0NYZUN2Um1MbnhJb1BGbFJKcEg1aFNlUWk4S2l5UmFrelNPRFhxWjVnQS1NQ0hDaEgzYkE",
    "source": "CBS News",
@@ -618,10 +618,10 @@
    "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee."
   },
   {
-   "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs",
-   "source": "NBC News",
-   "published": "2026-12-10T13:31:11Z",
+   "title": "‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM",
+   "source": "Politico",
+   "published": "2026-12-10T12:01:00Z",
    "summary": ""
   }
  ],
@@ -660,6 +660,9 @@
   "title": "This week so far",
   "text": "Meter: 55% → 57% toward 2027. Iran moved to mixed on Tuesday; Israeli coalition talks turned toward 2027 on Wednesday.\n\nBiggest stories\n• Yashar signed its coalition deal with UTJ, ending UTJ's long alliance with Netanyahu; the Knesset votes Thursday evening. ([Times of Israel](https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/))\n• The coalition deal pledges to stop a nuclear Iran, disarm Hamas and back the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Bennett says he will vote against Eisenkot's government. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737))\n• A Houthi projectile hit Riyadh's Kingdom Tower, wounding 13. ([Fox News](https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control\"; AI attacks hit 17 states' unemployment systems. ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• King of the north (Russia): Fox News reports Russian documents showing Moscow deepening Iran ties (unconfirmed); Putin boasted of Ukraine gains. ([Fox News](https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began))\n• Mystery Babylon (EU): The AfD's Siegmund was sworn in as Saxony-Anhalt premier, Germany's first far-right state leader. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/merz-says-democracy-still-strong-as-far-right-leader-sworn-in-after-interruption/))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1464,5 +1467,5 @@
  ],
  "hazardsAt": "2026-12-11T05:43:36Z",
  "warnings": [],
- "checked": "2026-12-11T05:43:36Z"
+ "checked": "2026-12-11T06:05:45Z"
 }
