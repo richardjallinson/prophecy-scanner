@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:52:33+00:00",
+ "updated": "2026-12-11T04:39:08+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -3473,6 +3473,25 @@
     "Eisenkot sworn in"
    ],
    "id": "2026-12-10-1851-1"
+  },
+  {
+   "at": "2026-12-10T23:51:00Z",
+   "digest": "2026-12-10-1851",
+   "digestLabel": "Thu Dec 10, 6:51 PM EST · Evening",
+   "headline": "Congratulating Eisenkot, Board of Peace says it looks forward to implementing Gaza plan with him",
+   "lat": 31.7767,
+   "lon": 35.2055,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-11T02:58:00Z",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "The Board of Peace congratulated Israel's 15th prime minister and said it looks forward to advancing Trump's Comprehensive Peace Plan with him. It also thanked Netanyahu for his role in developing the plan.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/congratulating-eisenkot-board-of-peace-says-it-looks-forward-to-implementing-gaza-plan-with-him/",
+   "watch": [],
+   "id": "2026-12-10-1851-10"
   },
   {
    "at": "2026-12-10T23:51:00Z",
