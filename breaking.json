@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:38:28Z",
+ "updated": "2026-12-11T11:54:03Z",
  "items": [
   {
    "title": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-10T22:19:32Z",
    "summary": "Messages came in from several capitals within hours of the swearing-in."
+  },
+  {
+   "title": "Kushnir vows to stand with Diaspora Jewry against rising antisemitism as he takes Diaspora ministry",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917865",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T11:44:31Z",
+   "summary": "Sworn in as Aliyah, Integration, and Diaspora Affairs Minister, Alex Kushnir says Israel and global Jewish communities are \"a source of strength for one another\" amid a troubling reality worldwide."
   },
   {
    "title": "Viral Japanese monkey Punch, who went viral for his stuffed orangutan, dies in Tokyo zoo",
@@ -77,16 +84,16 @@
    "source": "Times of Israel",
    "published": "2026-12-11T07:06:58Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot visits Western Wall overnight",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUlGdGlVSkN5X29tZjFGNk5mSUdScXB2QkFRUm1FdUY1TWstdlgwN3E4RVhaQjc3QnNqcmpqRGNCSTdFdS0xdW1EOU1jTXdIRUx5cnA0dWlzcUdHMHg3V2ptQ1JsMi0zSHdrMzN3cTRZdUhISExkNEVseHZ2YzBxanFzZy1QZDluZlB4eA",
-   "source": "Times of Israel",
-   "published": "2026-12-11T07:01:58Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+   "source": "BBC News",
+   "published": "2026-12-11T11:40:39Z",
+   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+  },
   {
    "title": "Politician who replaced murdered daughter on ballot is shot dead",
    "url": "https://www.cbsnews.com/news/mayoral-candidate-replaced-murdered-daughter-on-ballot-killed-mexico/",
@@ -151,13 +158,6 @@
    "summary": ""
   },
   {
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-   "source": "BBC News",
-   "published": "2026-12-11T09:53:07Z",
-   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
-  },
-  {
    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
    "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
    "source": "ABC News",
@@ -165,11 +165,11 @@
    "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database"
   },
   {
-   "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
-   "url": "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876",
-   "source": "CBC News",
-   "published": "2026-12-11T09:00:00Z",
-   "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Trump's legacy. On the Democratic side, the first debate…"
+   "title": "Jensen Huang’s fall makes a precarious balancing act between US and China harder",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn",
+   "source": "CNN",
+   "published": "2026-12-11T09:00:21Z",
+   "summary": ""
   }
  ],
  "trump": [
@@ -179,6 +179,13 @@
    "source": "Axios",
    "published": "2026-12-10T23:51:00Z",
    "summary": "Trump told Axios he spoke with the new prime minister and invited him to Washington. Earlier Thursday he said of Eisenkot, 'I think he'll be excellent.'"
+  },
+  {
+   "title": "Trump administration says it’s shutting down 14 organ procurement organizations that didn’t meet standards",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWlES3ZtNTlKV3J5T2QtdkRGNzMzRDhkbDZKcVQwamxlQW9HTE9IVG1tb1FZNXR6Rmd0V3pXTFdwY0tYSGpKWWlrbXRqV0NqN1ZiS05SQ1FvWnNUSThoX2FXUUNzR29PcHIteUZiUTJCMEN2THpJRUZFczhYTTNnT1dEaTlQTWZ0",
+   "source": "CNN",
+   "published": "2026-12-11T11:00:20Z",
+   "summary": ""
   },
   {
    "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
@@ -199,6 +206,13 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT05NMTh2RDgxYTE4TnhNQWpvaTV5VjhIWmh5dkR4S09MeFVMNERIdVNCb19CNDU4cjZtTGRKQVpLd1JxWms3N3JRSldpNHcyWXg3QVJCbzZ4aU1LZmlyVEk0V0UtN2lSNjRmWGZlTkR3Vi1hbjB5T2d3ckZoZ3RpZGxqUWNBalVLY3pKYzhNOXFULUVrdGZ2Q2ZpZEpHQQ",
    "source": "NBC News",
    "published": "2026-12-11T08:45:05Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDVncXVHRGV2bnI1MEIyOEFvUUsza3ZJUGxVNl9ib3BVUS1KZUlpeldsUmNReU94QjZuMUVhY2hmUnZvVVhDVDlwcVJuaXlOb3lPNVlYT2c5cjVqOGRvanNvWEl4WHRFN3k2UnZzZWZpVWIyOXVfN3RteWRtV1dqS21vNXpuckNkOFE2ZlhxU05PeElhWEloQi10Y0pGQktoVFlhSFlvakRMS2VTcEFlQ0lhT3c2eG4zLVB2cXh1Qjg2Zw",
+   "source": "NBC News",
+   "published": "2026-12-11T08:37:27Z",
    "summary": ""
   },
   {
@@ -237,24 +251,10 @@
    "summary": ""
   },
   {
-   "title": "Rep. Garcia: Trump can’t stop the Epstein files bill just by ignoring it",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm9rNW91VjVNZU9BRGxqb3FCaFU5QmlZRUJteTJUR0pIWTE2bWE0ZUZERkNkZnd0R2RZTTNFZ2FLM3Y3VmNfMk0ycUVlc1NCUUViRkhHb2EyM0RnMnprQVlybGc1T25VM1QyWFBZZ0g2bkc4QjZGajk1a1ZrWnZhNUJTdFdaLXp1Zk1uOU81WE9tdXptWjF4Q1F6WjNaNFNQN1ByOFZNTkU0ZWIxSVA4",
-   "source": "CNN",
-   "published": "2026-12-11T01:05:52Z",
-   "summary": ""
-  },
-  {
    "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMC0yQkVwamVZUDB2RUZMWnVydWRJbnBkUDh6QkladmhjTElWZmtlVmR0dThYZlVjRHg4VU9zbWxReWxyZWhsX0gwYXUtZmlCM3RMSkdiWFNjWTdrczZ4Tlg0WURSbFhxZXhDTDF4dnlLVUdxeXlwaUR1VTR5YnJpWXItYW9UcFhwX1dHY09QcGhKRjRQeDR5bmMtcmEzbzZqYlJyQTFHUUEyMThPVGFrVnIyQWhiaGJj",
    "source": "AP News",
    "published": "2026-12-11T00:23:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says there are ‘always limits’ to his support for Jensen Huang",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk5CenhZa0VHNU5hbFI2c0Z1cnJOQWp3RXlxTHhUeVBPS1lkMFI1RmdxT0lCUVRWdkZHZFpNbGlxX3ktVE5zRlR0WlRqSzd1NVVOemQzQnI1c2VqdHJOS2h0MUJuZllZWWJrc2Nzd1pPQmlVb3k0d3ZpQ1lqRDNzR1NGOTdiWllCeGFmTS1aUkU3WmNZOWNHU1V2XzZRZlV0Sms4UzZUSjdKSGtUYWdMRFZMSEZacmJTcU9ZdzVsVnpJUQ",
-   "source": "NBC News",
-   "published": "2026-12-10T22:12:35Z",
    "summary": ""
   }
  ],
@@ -472,7 +472,7 @@
    "title": "Trump says US to extend trade truce with China",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
-   "published": "2026-12-10T16:08:00Z",
+   "published": "2026-12-10T17:02:00Z",
    "summary": ""
   },
   {
@@ -942,6 +942,20 @@
    "from": "2026-05-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=15&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-FL-1104167",
+   "category": "Flooding",
+   "headline": "Flood in Ecuador",
+   "summary": "Magnitude 0 ",
+   "place": "Ecuador",
+   "lon": -79.554,
+   "lat": -1.494,
+   "at": "2026-12-07T01:00:00Z",
+   "from": "2026-09-15T01:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
    "source": "GDACS (live)"
   },
   {
@@ -1453,7 +1467,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-11T11:38:28Z",
+ "hazardsAt": "2026-12-11T11:54:03Z",
  "warnings": [],
- "checked": "2026-12-11T11:38:28Z"
+ "checked": "2026-12-11T11:54:03Z"
 }
