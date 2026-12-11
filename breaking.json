@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:51:37Z",
+ "updated": "2026-12-11T11:07:15Z",
  "items": [
   {
    "title": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-10T22:19:32Z",
    "summary": "Messages came in from several capitals within hours of the swearing-in."
+  },
+  {
+   "title": "As Eisenkot takes power, Israel's cycle of political protests and chaos begins anew",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917818",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T11:00:06Z",
+   "summary": "POLITICAL AFFAIRS: After a chaotic path to power, Prime Minister Gadi Eisenkot faces a fight for votes in the Knesset and the prospect of mass protests in the streets."
   },
   {
    "title": "IDF to begin large-scale drill in northern Israel, southern Lebanon on Sunday",
@@ -77,13 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-11T07:01:58Z",
    "summary": ""
-  },
-  {
-   "title": "Cypriot foreign minister congratulates Lapid, looks forward to 'open and constructive dialogue'",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMy1ZRnk2Smd6VTk4NVNqMnppRFlmRkZWTmZ4QUVacTBVZWVrYW8wRGFkZGRsaHVaVFNEdXFqNERFMkJ2R2RKLXVYZ0dmMV81ejh2NERJUDdMX3dYZGZLMUEwNWtEVE1jajZHZWc3UVpIX0FnaHc4aVowcFZ3QzFPUUtpa0JRNWdUOVpuWjhJd21PVjg3d0lOY1JEeWVla1JldkV6Zm1PNHo1WUhQQjlxZWVwNnRfT294Sm9IZ0VQTWIyZUN5Z3JQN2hqejRwLXZER1Rldw",
-   "source": "Times of Israel",
-   "published": "2026-12-11T06:41:58Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -91,8 +91,29 @@
    "title": "Car explodes in Ukraine's capital Kyiv, killing 4, mayor says",
    "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
    "source": "CBS News",
-   "published": "2026-12-11T10:45:36Z",
+   "published": "2026-12-11T10:49:08Z",
    "summary": "Mayor Vitali Klitschko confirmed that a car exploded in Ukraine's capital, killing four people."
+  },
+  {
+   "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died, zoo officials say",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVk4b1pwODNDYXFEVkI4Q0stNmRiLWNmOHpEUUItaXVvV3lzYUNTT3h3NEJZWE5iQVptZDVRRFJzT1BoQVRraUlwYlJGM25udzh1TWZUTFBxLUdjSmhmakdmaEJzUjRESkFicDhVMU5OakVmakFudDZzbXI3aEdmTndKX0dUSmRIVU4w",
+   "source": "AP News",
+   "published": "2026-12-11T10:44:00Z",
+   "summary": ""
+  },
+  {
+   "title": "World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E",
+   "source": "AP News",
+   "published": "2026-12-11T10:13:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Punch the lonely monkey, who captured hearts around the world, has died",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SnBpSGIxanZEUFJrODlZTndGcVFUdVJrM0FsaU1NeTF1LXdLekh0ajQ2Ui1QRWhVWXh0SlA5TzdORG5CeHFKMzU0Z2JZTEQ3WWFmZFhpbi1tVUhNVFVkY2l2eEdlZ3pqRXlPd1dpbw",
+   "source": "CNN",
+   "published": "2026-12-11T10:06:37Z",
+   "summary": ""
   },
   {
    "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
@@ -116,25 +137,11 @@
    "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
   },
   {
-   "title": "Punch the monkey, who gained global fame for cuddling orangutan stuffie, dies at 1",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJEemZWdkhNYmFUV2dKWVVFM2RQZ1Y1UmtJdjhpOV9JRVZMb3hPWHB6V2sxVHdDUFJUZnFseWt5ZExYTl8yNGh2Y0I5Mm9VSnJfOUcyc3hWenlKY3hydmRDY04xdjZZaDk4azFMS1NMbllRSi1OTkZtTE9OcS1uYTJkMVA2LXpnam9vRjRPNlQzRUlCM3o2T1VjVXlZQnQ2b3ltUWR1Yk9iUzV1UWNYN2Zn",
-   "source": "NBC News",
-   "published": "2026-12-11T09:48:51Z",
-   "summary": ""
-  },
-  {
    "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
    "source": "BBC News",
    "published": "2026-12-11T09:45:23Z",
    "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
-  },
-  {
-   "title": "Indonesia’s parliament elects new vice president as authorities probe alleged plot",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE",
-   "source": "AP News",
-   "published": "2026-12-11T09:40:00Z",
-   "summary": ""
   },
   {
    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
@@ -144,13 +151,6 @@
    "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database"
   },
   {
-   "title": "Jensen Huang’s fall makes a precarious balancing act between US and China harder",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn",
-   "source": "CNN",
-   "published": "2026-12-11T09:00:21Z",
-   "summary": ""
-  },
-  {
    "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
    "url": "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876",
    "source": "CBC News",
@@ -158,18 +158,18 @@
    "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Trump's legacy. On the Democratic side, the first debate…"
   },
   {
-   "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
-   "source": "AP News",
-   "published": "2026-12-11T09:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says he spoke to Xi about killing of Chinese immigrant chef",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT05NMTh2RDgxYTE4TnhNQWpvaTV5VjhIWmh5dkR4S09MeFVMNERIdVNCb19CNDU4cjZtTGRKQVpLd1JxWms3N3JRSldpNHcyWXg3QVJCbzZ4aU1LZmlyVEk0V0UtN2lSNjRmWGZlTkR3Vi1hbjB5T2d3ckZoZ3RpZGxqUWNBalVLY3pKYzhNOXFULUVrdGZ2Q2ZpZEpHQQ",
    "source": "NBC News",
    "published": "2026-12-11T08:45:05Z",
    "summary": ""
+  },
+  {
+   "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+   "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+   "source": "ABC News",
+   "published": "2026-12-11T08:18:35Z",
+   "summary": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election"
   }
  ],
  "trump": [
@@ -360,20 +360,6 @@
    "summary": ""
   },
   {
-   "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR",
-   "source": "AP News",
-   "published": "2026-12-09T20:56:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQampWcFpqMjNiNTRRbW1lR2RaWUlqTmFDNVAteWplc1lBVk9OdTNSVVgxbmZJMjNRS1ppamtCMXlhQmwwdkxXYUZxYXRIc1I2NmRpV0pfZlhnTUx0SGItNXp4ZnR2X1d2REp0bGQ2T2ZISV83WkI4eC0yVXREWTBaT2hjYUtDd3o2",
-   "source": "CBC News",
-   "published": "2026-12-09T15:27:05Z",
-   "summary": ""
-  },
-  {
    "title": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
    "url": "https://www.jpost.com/middle-east/article-917640",
    "source": "Jerusalem Post",
@@ -381,11 +367,18 @@
    "summary": "Saudi Civil Defense said earlier that 13 people were injured when a Houthi projectile struck a tower in Riyadh."
   },
   {
-   "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
-   "source": "NBC News",
-   "published": "2026-12-09T01:50:00Z",
-   "summary": ""
+   "title": "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis",
+   "url": "https://www.jpost.com/middle-east/article-917607",
+   "source": "Jerusalem Post",
+   "published": "2026-12-09T09:53:15Z",
+   "summary": "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis"
+  },
+  {
+   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+   "source": "NPR",
+   "published": "2026-12-09T08:40:12Z",
+   "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
   }
  ],
  "temple": [
@@ -410,13 +403,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGMxMHpqZGd3N1AxNDJQRm1xTTVLWE0wbE0waVM4Nkh3ZmJ4Ny1NQTJZeXJsdW5QRC1ZcHFIUXdPbmdESHljblBaUnVTU1FoZ1JhT0EyeTlLTzlnNjNwWG1xenhwRzQ4am4tOHByaE5jUUZsbW03bEtXamwtRGR0Zktn",
    "source": "CNN",
    "published": "2026-12-11T09:00:21Z",
-   "summary": ""
-  },
-  {
-   "title": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnVBQ1A3RTlhVERWRHdFbjhQZ0dDYUV5NjlDU293NGx3VldyUm5FZVFFWElOdVJONXpDaXZQNUo2a0tacW1rX1JpYTRic3FmendjSi1IcEFfMXd6LUgyeGVBcXlDZzdYWTBtM0JuZWE2azYySlRTdDVjNFhOcjl6aXprdElWeXJacnpSNXQ4WjYtcHBTRFhwOE1R",
-   "source": "AP News",
-   "published": "2026-12-11T07:14:00Z",
    "summary": ""
   },
   {
@@ -455,6 +441,13 @@
    "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
   },
   {
+   "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn",
+   "source": "AP News",
+   "published": "2026-12-10T17:48:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says US to extend trade truce with China",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ",
    "source": "Politico",
@@ -469,18 +462,18 @@
    "summary": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict…"
   },
   {
-   "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc",
-   "source": "NBC News",
-   "published": "2026-12-10T14:38:00Z",
-   "summary": ""
-  },
-  {
    "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
    "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
    "source": "Fox News",
    "published": "2026-12-10T11:00:11Z",
    "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1446,7 +1439,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-11T10:51:37Z",
+ "hazardsAt": "2026-12-11T11:07:15Z",
  "warnings": [],
- "checked": "2026-12-11T10:51:37Z"
+ "checked": "2026-12-11T11:07:15Z"
 }
