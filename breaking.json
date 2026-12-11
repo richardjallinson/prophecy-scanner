@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:05:00Z",
+ "updated": "2026-12-11T10:20:42Z",
  "items": [
   {
    "title": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
+   "url": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
+   "source": "Fox News",
+   "published": "2026-12-11T10:00:35Z",
+   "summary": "With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her UN bid."
+  },
+  {
    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
    "source": "BBC News",
@@ -100,20 +107,6 @@
    "source": "BBC News",
    "published": "2026-12-11T09:45:23Z",
    "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
-  },
-  {
-   "title": "Italy's Meloni emerges as far right's power broker",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker",
-   "source": "NPR",
-   "published": "2026-12-11T09:40:24Z",
-   "summary": "As Europe's nationalist right gains electoral ground, Italy's Prime Minister Giorgia Meloni is emerging as a key power broker."
-  },
-  {
-   "title": "Israel's future under its new prime minister Gadi Eisenkot",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot",
-   "source": "NPR",
-   "published": "2026-12-11T09:39:48Z",
-   "summary": "NPR's A Martinez speaks to former Israeli diplomat Alon Pinkas about what the future of Israel looks like under the country's new Prime Minister, Gadi Eisenkot."
   },
   {
    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
@@ -130,6 +123,13 @@
    "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Trump's legacy. On the Democratic side, the first debate…"
   },
   {
+   "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
+   "source": "AP News",
+   "published": "2026-12-11T09:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
    "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
    "source": "ABC News",
@@ -137,18 +137,18 @@
    "summary": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election"
   },
   {
-   "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw",
+   "title": "El Niño remains dangerous, but meteorologists are split on whether it’s strongest on record",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0w0VTVvVVFhdlRjbmp0SU8taDhuRTRqTjFXZnRsMndtQjNGZW1UVEltUDlkcHltSTkyczJKeHNYRC1UVmR4bGE3WmY0NFpmYWpVREFGN293bFZ6azZpUzFUeVVjd0FpOGt0WDBhbkx4ZEJwSUxHTDI3NDBIY2thbmFmVlJHZ0prQk1NQjYzeVROeW5CQmh1ZzVKYk44VGM0Snl6WTNSZw",
    "source": "AP News",
-   "published": "2026-12-11T07:11:00Z",
+   "published": "2026-12-11T07:28:00Z",
    "summary": ""
   },
   {
-   "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ",
-   "source": "AP News",
-   "published": "2026-12-11T07:02:00Z",
-   "summary": ""
+   "title": "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
+   "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+   "source": "CBS News",
+   "published": "2026-12-11T07:06:53Z",
+   "summary": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government has been replaced by a new coalition helmed by centrist Gadi Eisenkot."
   },
   {
    "title": "Escaped killer tiger becomes India’s latest internet sensation",
@@ -179,6 +179,13 @@
    "source": "Axios",
    "published": "2026-12-10T23:51:00Z",
    "summary": "Trump told Axios he spoke with the new prime minister and invited him to Washington. Earlier Thursday he said of Eisenkot, 'I think he'll be excellent.'"
+  },
+  {
+   "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
+   "url": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests",
+   "source": "Fox News",
+   "published": "2026-12-11T10:00:54Z",
+   "summary": "The District of Columbia council is urging six Democratic governors-elect to pull National Guard troops deployed under Trump's public-safety initiative."
   },
   {
    "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
@@ -228,13 +235,6 @@
    "source": "CNN",
    "published": "2026-12-11T01:05:52Z",
    "summary": ""
-  },
-  {
-   "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
-   "url": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps",
-   "source": "Fox News",
-   "published": "2026-12-11T00:46:06Z",
-   "summary": "The Trump administration asked the Supreme Court to pause a ruling restoring Venezuela TPS, warning DHS could be forced to release 2,000 detainees."
   },
   {
    "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship",
@@ -455,13 +455,6 @@
    "summary": ""
   },
   {
-   "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
-   "url": "https://www.foxnews.com/politics/china-beginning-erode-decisive-advantage-us-military-experts-say",
-   "source": "Fox News",
-   "published": "2026-12-10T14:43:14Z",
-   "summary": "Experts say China is actively working to erode a \"decisive advantage\" of the United States military following release of report to Congress."
-  },
-  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -481,6 +474,13 @@
    "source": "CNN",
    "published": "2026-12-10T11:40:27Z",
    "summary": ""
+  },
+  {
+   "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
+   "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
+   "source": "Fox News",
+   "published": "2026-12-10T11:00:11Z",
+   "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
   }
  ],
  "ai": [
@@ -548,6 +548,13 @@
    "summary": ""
   },
   {
+   "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVV6cGR5NUFXSE1ydFNCWmVaNkNaLUhveTBHcTVOUXVsbnlGVUZmR3p3YVg1N29LeUJrRjZTNUg2bHc2b0sxVTJ4ejhXWEZvd0hRTjc2Q3FnejI2LVNfem5lMVpOemlBZWdZZEdNZEs4Qzh0QXY0UnAyV04zZUxrQXpPZUlsZDdManVuaG9NQUNvSDM5",
+   "source": "AP News",
+   "published": "2026-12-10T14:42:00Z",
+   "summary": ""
+  },
+  {
    "title": "How Nvidia has tried to influence congressional regulation",
    "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
    "source": "NPR",
@@ -555,17 +562,10 @@
    "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee."
   },
   {
-   "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs",
+   "title": "AI toys build detailed profiles of children and store long-term memories of users, report says",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHM1R2ljeWZramVqX2RTQ0czczZmRXkzbTNoX25qTDZlY2NEcXFqWmFyQzFsclZ4eVZvMWF6WkN4MndGNkhLZmdSVHJzWUFGcFVYcUpJWmF0YTV1dHc5aVZ6WjdGX0QxWm9GSmVBMlNfM3ZuT1laU0Q5dnF3U042OEp6azJkcC1ITUJLU3lZODZfV0RjeDhLS24wSFpqb29wUTQxX1ZlQ2drOFREVVdUbTItbEdTZkVQZVRKUw",
    "source": "NBC News",
-   "published": "2026-12-10T13:31:11Z",
-   "summary": ""
-  },
-  {
-   "title": "‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM",
-   "source": "Politico",
-   "published": "2026-12-10T12:01:00Z",
+   "published": "2026-12-10T14:00:40Z",
    "summary": ""
   }
  ],
@@ -605,7 +605,7 @@
   "text": "Meter: 55% → 57% toward 2027. Iran moved to mixed on Tuesday; Israeli coalition talks turned toward 2027 on Wednesday.\n\nBiggest stories\n• Yashar signed its coalition deal with UTJ, ending UTJ's long alliance with Netanyahu; the Knesset votes Thursday evening. ([Times of Israel](https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/))\n• The coalition deal pledges to stop a nuclear Iran, disarm Hamas and back the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Bennett says he will vote against Eisenkot's government. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737))\n• A Houthi projectile hit Riyadh's Kingdom Tower, wounding 13. ([Fox News](https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control\"; AI attacks hit 17 states' unemployment systems. ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• King of the north (Russia): Fox News reports Russian documents showing Moscow deepening Iran ties (unconfirmed); Putin boasted of Ukraine gains. ([Fox News](https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began))\n• Mystery Babylon (EU): The AfD's Siegmund was sworn in as Saxony-Anhalt premier, Germany's first far-right state leader. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/merz-says-democracy-still-strong-as-far-right-leader-sworn-in-after-interruption/))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))"
  },
  "feedErrors": [
-  "gdacs: The read operation timed out"
+  "gdacs: HTTP Error 503: Service Unavailable"
  ],
  "hazards": [
   {
@@ -1255,5 +1255,5 @@
  ],
  "hazardsAt": "2026-12-11T09:48:51Z",
  "warnings": [],
- "checked": "2026-12-11T10:05:00Z"
+ "checked": "2026-12-11T10:20:42Z"
 }
