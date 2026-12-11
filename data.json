@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:51:54+00:00",
+ "updated": "2026-12-11T23:53:06+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1419,6 +1419,59 @@
     "why": "Israel's new government made security its first order of business."
    },
    "id": "2026-12-11-0650"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "change": 0,
+   "day": "Dec 11",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Fri Dec 11, 6:51 PM EST",
+   "reading": 65,
+   "reason": "Trump says Putin agreed to truces over Christmas and New Year and a prisoner swap, on a day Russian strikes killed 29 in Ukraine. In Jerusalem, Eisenkot is reported, unconfirmed, to have left his handover with Netanyahu unconvinced that Iran must be struck now. Maryland declared an emergency over AI-driven attacks on its unemployment system. None of it is a covenant with Israel. The meter holds at 65%: no factor clearly moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Jeremiah 6:14",
+    "story": "Trump says Putin agreed to holiday ceasefires with Ukraine and a prisoner exchange",
+    "text": "They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace.",
+    "why": "Talk of a holiday truce came on a day of deadly strikes in Ukraine."
+   },
+   "id": "2026-12-11-1851"
   }
  ],
  "headlines": [
@@ -3880,6 +3933,178 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/idf-to-begin-large-scale-drill-in-northern-israel-southern-lebanon-on-sunday/",
    "watch": [],
    "id": "2026-12-11-0650-9"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Trump says Putin agreed to two holiday ceasefires with Ukraine and a prisoner exchange",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-11T20:41:35Z",
+   "rank": 1,
+   "source": "CBS News",
+   "summary": "Trump said Putin agreed to truces over Christmas and New Year and finalized a prisoner swap; Ukraine and Russia both signalled support. The same day Russian strikes killed 29 in Ukraine, officials said.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+   "watch": [],
+   "id": "2026-12-11-1851-1"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Eisenkot said to leave handover with Netanyahu unconvinced an Iran strike is needed now",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-11T18:16:58Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "After a 90-minute handover, Eisenkot was reported to be unconvinced that an attack on Iran is needed imminently. Netanyahu's office denied reports he pressed for an immediate strike.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/",
+   "watch": [],
+   "id": "2026-12-11-1851-2"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Maryland declares state of emergency over AI-driven cyberattacks on state systems",
+   "lat": 38.98,
+   "lon": -76.49,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Annapolis, Maryland, USA",
+   "rank": 3,
+   "source": "NBC Washington",
+   "summary": "Gov. Wes Moore declared an emergency after attacks his office calls AI-driven hit the state's unemployment portal; Trump separately ordered a federal cybersecurity review as AI-fuelled attacks hit states, AP reported.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/",
+   "watch": [],
+   "id": "2026-12-11-1851-3"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
+   "lat": 35.69,
+   "lon": 51.39,
+   "markers": [],
+   "place": "Tehran, Iran",
+   "published": "2026-12-11T17:09:57Z",
+   "rank": 4,
+   "source": "CBS News",
+   "summary": "Iran is closing the country again Saturday to save energy, while the Iran-backed Houthis named Riyadh's towers and Jeddah's port as targets.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/",
+   "watch": [],
+   "id": "2026-12-11-1851-4"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Ousted Netanyahu calls 'save our country' protest for Saturday, same time as pro-Eisenkot rally",
+   "lat": 32.08,
+   "lon": 34.78,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "rank": 5,
+   "source": "Times of Israel",
+   "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/",
+   "watch": [],
+   "id": "2026-12-11-1851-5"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Israeli airstrikes kill at least 10 across Gaza Strip, Hamas health officials say",
+   "lat": 31.42,
+   "lon": 34.37,
+   "markers": [],
+   "place": "Gaza Strip",
+   "published": "2026-12-11T20:38:22Z",
+   "rank": 6,
+   "source": "Jerusalem Post",
+   "summary": "Hamas-run health officials reported at least 10 killed in strikes across Gaza; the IDF said it targeted terror operatives.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-917894",
+   "watch": [],
+   "id": "2026-12-11-1851-6"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "IAEA chief calls Iran war a 'mistake', says it had little effect on nuclear program",
+   "lat": 48.21,
+   "lon": 16.37,
+   "markers": [],
+   "place": "Vienna, Austria",
+   "published": "2026-12-11T20:43:57Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Rafael Grossi was reported as saying the war did little to set back Iran's nuclear program.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917893",
+   "watch": [],
+   "id": "2026-12-11-1851-7"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Police arrest woman who threatened to assassinate leaders of Eisenkot government",
+   "lat": 31.5,
+   "lon": 34.9,
+   "markers": [],
+   "place": "Israel",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Police arrested a Jewish woman over threats to kill leaders of the new government.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/police-arrest-jewish-woman-who-threatened-to-assassinate-leaders-of-eisenkot-government/",
+   "watch": [],
+   "id": "2026-12-11-1851-8"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Houthis threaten Saudi capital's towers, call Jeddah port a 'legitimate target'",
+   "lat": 24.71,
+   "lon": 46.68,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-11T15:07:37Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Yemen's Houthis warned they could strike Riyadh's towers and Jeddah's port as fighting with the Saudi coalition continues.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+   "watch": [],
+   "id": "2026-12-11-1851-9"
   }
  ],
  "signs": [
@@ -4377,6 +4602,89 @@
    "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
    "watch": [],
    "id": "2026-12-11-0650-s4"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Russian strikes kill 29 in Ukraine, including attack on a bus",
+   "kind": "sign",
+   "lat": 48.38,
+   "lon": 31.17,
+   "markers": [],
+   "place": "Ukraine",
+   "published": "2026-12-11T22:21:56Z",
+   "rank": 1,
+   "source": "BBC News",
+   "summary": "Zelensky condemned an 'insane' Russian strike on a bus as attacks across Ukraine killed 29, officials said.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "watch": [],
+   "id": "2026-12-11-1851-s1"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "category": "Cyber",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Maryland emergency over AI-driven attacks on unemployment system",
+   "kind": "sign",
+   "lat": 38.98,
+   "lon": -76.49,
+   "markers": [],
+   "place": "Maryland, USA",
+   "rank": 2,
+   "source": "NBC Washington",
+   "summary": "Maryland became the first state to declare an emergency over cyberattacks on government agencies.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/",
+   "watch": [],
+   "id": "2026-12-11-1851-s2"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Israeli strikes kill at least 10 in Gaza",
+   "kind": "sign",
+   "lat": 31.42,
+   "lon": 34.37,
+   "markers": [],
+   "place": "Gaza Strip",
+   "published": "2026-12-11T20:38:22Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Hamas health officials reported at least 10 killed in strikes across the Strip.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917894",
+   "watch": [],
+   "id": "2026-12-11-1851-s3"
+  },
+  {
+   "at": "2026-12-11T23:51:00Z",
+   "category": "Other",
+   "digest": "2026-12-11-1851",
+   "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
+   "headline": "Deadly shooting at Milwaukee mosque a 'targeted attack', police say",
+   "kind": "sign",
+   "lat": 43.04,
+   "lon": -87.91,
+   "markers": [],
+   "place": "Milwaukee, USA",
+   "published": "2026-12-11T20:51:50Z",
+   "rank": 4,
+   "source": "CBC News",
+   "summary": "Police called a deadly shooting at the Islamic Dawah Center a targeted attack on the Muslim community.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142",
+   "watch": [],
+   "id": "2026-12-11-1851-s4"
   }
  ],
  "topics": [
@@ -4521,6 +4829,13 @@
    "id": "knesset-vote-2026-12-14"
   },
   {
+   "date": "2027-01-28",
+   "kind": "event",
+   "label": "Project Meridian findings due",
+   "note": "Technology Org; The Clarity",
+   "id": "project-meridian-2027-01-28"
+  },
+  {
    "date": "2026-12-14",
    "kind": "event",
    "label": "US–Saudi civil nuclear deal set to take effect",
@@ -4552,13 +4867,6 @@
    "kind": "window2028",
    "label": "2028 window",
    "id": "window-2028"
-  },
-  {
-   "id": "project-meridian-2027-01-28",
-   "date": "2027-01-28",
-   "kind": "event",
-   "label": "Project Meridian findings due (Pentagon study co-led by Elon Musk)",
-   "note": "Stars and Stripes; public report to follow"
   }
  ],
  "weekly": [

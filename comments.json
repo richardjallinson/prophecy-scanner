@@ -1,45 +1,40 @@
 {
- "at": "2026-12-11T11:50:00Z",
+ "at": "2026-12-11T23:51:00Z",
  "tabs": {
-  "israel": "The new government's first decision was an eight-member security cabinet. Any security pact with Washington or the Gulf would pass through that small room before it reached the full government.",
-  "world": "Erdogan plans a visit to Damascus at al-Sharaa's invitation, his party says. Ezekiel 38:6 counts \"the house of Togarmah of the north quarters\" among Gog's bands.",
+  "israel": "Netanyahu has called his supporters out on Saturday night at the same hour as a rally for the new government. \"If a house be divided against itself, that house cannot stand\" (Mark 3:25).",
+  "world": "",
   "trump": "",
-  "iran": "Iran is shutting the country for a day again on Saturday to stretch its energy supply. A war economy this strained has every reason to look for a settlement.",
-  "saudi": "The crown prince will skip the G20 in Florida while Houthi attacks hit the kingdom. Any normalization with Israel waits on Riyadh, and Riyadh is under fire.",
+  "iran": "Eisenkot reportedly left the handover unconvinced that Iran has to be hit now. The report is unconfirmed. A pause on the Iran file is what any wider regional deal would need first.",
+  "saudi": "The Houthis now name Riyadh's towers and Jeddah's port as targets. A kingdom under that kind of threat will want security guarantees before it talks about Israel.",
   "temple": "",
-  "ruchina": "Putin sent written congratulations to Israel's new prime minister. Ezekiel 38:11 has Gog come later against \"them that are at rest, that dwell safely.\"",
-  "ai": "Huang apologized and promised to overhaul how Nvidia's chips are sold, and lawmakers stayed angry. The fight in Washington is over who controls the hardware that runs the strongest AI."
+  "ruchina": "Moscow and Kyiv both say they back short truces over Christmas and New Year. On the same day strikes killed 29 in Ukraine. A holiday pause is not a settlement.",
+  "ai": "Maryland declared an emergency after attacks its governor calls AI-driven hit the unemployment system. When benefits stop, people cannot pay for food. Revelation 13:17 speaks of control over who \"might buy or sell.\""
  },
  "links": {
   "israel": {
-   "title": "In first decision, Eisenkot government approves 8-member national security cabinet",
+   "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
    "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
-  },
-  "world": {
-   "title": "Erdogan Plans Syria Visit Soon at Sharaa's Invitation",
-   "source": "Asharq Al-Awsat",
-   "url": "https://english.aawsat.com/arab-world/5351401-erdogan-plans-syria-visit-soon-sharaa%E2%80%99s-invitation"
+   "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/"
   },
   "iran": {
-   "title": "Iran declares public holiday on Saturday to save limited energy",
+   "title": "Eisenkot said to leave handover with Netanyahu unconvinced that attack on Iran needed imminently",
    "source": "Times of Israel",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW9adlRneHVmc0lFcVpxYlpJZVlFaS1RNWo0NHo0RXRoNDUtaXpKMlZQTVdkV1g5bkJUd1E5eVBYOEtJcEEzcjdZZ3J1TUEyVjl0VTBKaDRnOVFQQ0xLb1d0NElBcXBPNXRZbVpGSEx6SWZwLUZaWWxRY0ROOGhNUE9FM1oyM3Z4Rm1MdkJtVjlPTEJhdFBJUGxwOWY1UEFSN3RHWVJlMVdvdTVLQlE"
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/"
   },
   "saudi": {
-   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
-   "source": "ABC News (AP)",
-   "url": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083"
+   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879"
   },
   "ruchina": {
-   "title": "Putin sends written congratulations to Eisenkot",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot"
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
   },
   "ai": {
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+   "title": "Gov. Moore declares state of emergency over unemployment hack",
+   "source": "NBC Washington",
+   "url": "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/"
   }
  }
 }
