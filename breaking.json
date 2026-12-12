@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:46:54Z",
+ "updated": "2026-12-12T04:02:49Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+  },
+  {
+   "title": "Hamas exploits UN humanitarian resources, threatens and extorts Gazans to reassert control - report",
+   "url": "https://www.jpost.com/middle-east/article-917908",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T03:51:13Z",
+   "summary": "Over the past six months, UNRWA recorded 44 instances of Hamas terrorists intruding on UNRWA sites and intimidating staff, the director of UNRWA’s Gaza operations told the New York Times"
   },
   {
    "title": "US Senate passes stopgap funding bill 82–14 to avoid government shutdown, sending it to Trump",
@@ -28,13 +35,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T01:25:05Z",
    "summary": "Overnight into Friday, Moscow's forces launched 36 cruise missiles and 158 drones, Kyiv's military said. Air defenses downed 130 drones, 31 cruise missiles, and 3 ballistic missiles, it added."
-  },
-  {
-   "title": "Trump said conditioning authorization of Saudi nuclear deal on Israel normalization",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
-   "source": "Times of Israel",
-   "published": "2026-12-12T01:02:57Z",
-   "summary": ""
   },
   {
    "title": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
@@ -88,6 +88,20 @@
  ],
  "world": [
   {
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "source": "BBC News",
+   "published": "2026-12-12T03:54:14Z",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+  },
+  {
+   "title": "Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlN2ZXR6ZDluWFA4a09vUURDdE5BZ0p6VkEwSzl3NGUyaUlqS1pkOFBUb2M2NDdacWhVdW91NXkxMF9ENTJNNnBoVzZwdUpEeVo5YjVTYXI2S0ZsSDNvLWItQWNidEFVOXZZTnlENkViYkppVFBpSTdzT3BNczhIbmZPWG1WclZNdldrWWtEaXBGQ3NHX3JSVFBJT001OEJzRVZUcmFhYnVQTUpsMElj",
+   "source": "AP News",
+   "published": "2026-12-12T02:33:00Z",
+   "summary": ""
+  },
+  {
    "title": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1hER3EyNXk5TThJRk1Vc29hSTVhb3BGS3ZUaXl1NWlMQmc2endkY0JGdk1qN3BPTjBwc2FaMHcxQ0NuMVRHbG5QT0o3dmxYTUJRUU1hNHJ3RUNiLXp2VDFBakFwUDV3d1oyVFRrWFRIYTQ4SW5QQV9YX3YyRFRndG42ZWhjTWhHMVR1MFZvUUt2VnQ1bkE",
    "source": "AP News",
@@ -95,25 +109,11 @@
    "summary": ""
   },
   {
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-   "source": "BBC News",
-   "published": "2026-12-12T02:16:56Z",
-   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
-  },
-  {
    "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
    "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
    "source": "Fox News",
    "published": "2026-12-12T02:07:09Z",
    "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official."
-  },
-  {
-   "title": "Federal judge halts HUD rule that would have stripped assistance from mixed-status families",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlNoNmhtcHI0WUp3djBrVkdZenRDOGVCM2FHWFhxSHdCWHkxUWZGaDdRS2MzNjNSR0lMUEtuWTQ4ZmlQVmNHYmpZanZPa1RMd0p5U2tnV0s4MlZfYVJhYV9HMFhJTWoydUNsRUtZYTAxWG41dkhxTWdKUzk1TTNYVmduVk9TTEUxMDRqWTJUNllvMUN4YjVLVHNBV0JONU9lQVZPbUFuNE8tQWZOTXc",
-   "source": "AP News",
-   "published": "2026-12-12T02:06:00Z",
-   "summary": ""
   },
   {
    "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
@@ -137,6 +137,13 @@
    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
   },
   {
+   "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
+   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw",
+   "source": "NBC News",
+   "published": "2026-12-12T00:59:58Z",
+   "summary": ""
+  },
+  {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
    "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
    "source": "Fox News",
@@ -148,13 +155,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF",
    "source": "NBC News",
    "published": "2026-12-12T00:34:10Z",
-   "summary": ""
-  },
-  {
-   "title": "Massive international hack exposes passports of world leaders",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUZxSzd4VEhFRFZ3UmV3Qi02TFItNDdIa3ZIajdlcTJmbEgyUGdnRkNtTVE2V2RBRTZGUXRXX1Q4OTc5Vl9FYWxSWFhhakZhQUZ3SHNSZHI5Y0V5MS1maHBWWlBFbk0wYXM3MlBmanpRTEhSSzdkMUNxV1FkeVNhTHpJVEJKRHNUT05hWTBPZDlPN0JaLVUyRHFRUFM3TTJpSktneEdFZWNpYUI3UVl1V1g1NDhSd1BZ",
-   "source": "NBC News",
-   "published": "2026-12-12T00:27:55Z",
    "summary": ""
   },
   {
@@ -177,7 +177,7 @@
    "title": "Senate passes funding bill to avert US government shutdown",
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
    "source": "BBC News",
-   "published": "2026-12-12T02:16:56Z",
+   "published": "2026-12-12T03:54:14Z",
    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
   },
   {
@@ -353,13 +353,6 @@
    "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
   },
   {
-   "title": "Trump said conditioning authorization of Saudi nuclear deal on Israel normalization",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
-   "source": "Times of Israel",
-   "published": "2026-12-12T01:02:57Z",
-   "summary": ""
-  },
-  {
    "title": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
    "url": "https://www.jpost.com/international/article-917898",
    "source": "Jerusalem Post",
@@ -399,6 +392,13 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFNRNS0xLUh6UDAxSlZjd1JqcjY4RG5SWDZmRngxVDh5eWZHUE9NVm5fS1VoSk4yU0YxX0JKWF94RkxYb29jRGg5QzBUaGF5cW0wZktIUjBWUVJjMm1sbjhFYTZIaG1pN3hleE1BQ0M5MEZadm9WMTdfNDJOeWtfS1NMcFhEcm14aUxDTXItNVM0YVV6SV9RZmdRYw",
    "source": "CNN",
    "published": "2026-12-09T06:56:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
+   "source": "NBC News",
+   "published": "2026-12-09T01:50:00Z",
    "summary": ""
   }
  ],
@@ -476,13 +476,6 @@
    "summary": ""
   },
   {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -495,6 +488,13 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T03:46:54Z",
+ "hazardsAt": "2026-12-12T04:02:49Z",
  "warnings": [],
- "checked": "2026-12-12T03:46:54Z"
+ "checked": "2026-12-12T04:02:49Z"
 }
