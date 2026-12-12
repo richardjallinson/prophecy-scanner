@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:53:59+00:00",
+ "updated": "2026-12-12T23:55:38+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1525,6 +1525,59 @@
     "why": "Egypt's president spoke of lasting peace with Israel's new government."
    },
    "id": "2026-12-12-0652"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "change": 0,
+   "day": "Dec 12",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sat Dec 12, 6:54 PM EST",
+   "reading": 65,
+   "reason": "Saturday night in Tel Aviv, supporters of the ousted prime minister blocked the Ayalon Highway and police made 24 arrests. Washington restated that the Saudi nuclear deal hinges on the Abraham Accords, and no date is set for Eisenkot to meet Trump. Strikes in Gaza killed at least 15, local health officials say. The meter holds at 65%: no factor clearly moved, and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Matthew 24:10",
+    "story": "24 arrested as right-wing protest against Eisenkot government blocks Tel Aviv highway",
+    "text": "And then shall many be offended, and shall betray one another, and shall hate one another.",
+    "why": "Israelis clashed in the streets over the new government."
+   },
+   "id": "2026-12-12-1854"
   }
  ],
  "headlines": [
@@ -4344,6 +4397,189 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/serbia-revealed-as-eu-country-behind-1-64b-weapons-deal-with-israels-elbit/",
    "watch": [],
    "id": "2026-12-12-0652-9"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "24 arrested as right-wing protest against Eisenkot government blocks Tel Aviv highway",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-12T22:56:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Police used a water cannon to clear protesters from the Ayalon Highway in what they called a riot; five officers were hurt. Netanyahu said he was 'proud' and 'we are just getting started.'",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/24-arrested-as-police-work-to-clear-right-wing-protesters-on-tel-aviv-highway-5-officers-injured/",
+   "watch": [],
+   "id": "2026-12-12-1854-1"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "UK's Miliband congratulates FM Lapid, urges end to Gaza suffering and settler violence",
+   "markers": [],
+   "published": "2026-12-12T22:38:09Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Britain's foreign secretary congratulated Israel's new foreign minister and pressed for an end to suffering in Gaza and settler violence in the West Bank.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-917957",
+   "watch": [],
+   "id": "2026-12-12-1854-10"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "US reaffirms Saudi nuclear deal hinges on Abraham Accords; no date set for Trump–Eisenkot meeting",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "markers": [],
+   "place": "Washington, US",
+   "published": "2026-12-12T17:57:51Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "The US restated that the Saudi civil nuclear deal, due to take effect Monday, depends on the kingdom joining the Abraham Accords. No date has been set for Eisenkot to meet Trump.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-917949",
+   "watch": [],
+   "id": "2026-12-12-1854-2"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Strikes in Gaza said to kill 15, including a girl; IDF says it targeted terror operatives",
+   "lat": 31.4,
+   "lon": 34.35,
+   "markers": [],
+   "place": "Gaza Strip",
+   "published": "2026-12-12T11:42:00Z",
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "Local health authorities say Israeli strikes Friday and Saturday killed at least 15, including a six-year-old girl in Mawasi. The IDF says it killed eight Hamas operatives and an Islamic Jihad commander.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted/",
+   "watch": [],
+   "id": "2026-12-12-1854-3"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Houthis say Saudi airstrikes on Yemen detention center killed at least 55",
+   "lat": 15.55,
+   "lon": 48.52,
+   "markers": [],
+   "place": "Yemen",
+   "published": "2026-12-12T19:44:39Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "The Houthi-reported toll from the Saudi strike on a prison in north Yemen rose from 41 to at least 55. The figure comes from the Houthis and is not independently confirmed.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-917953",
+   "watch": [],
+   "id": "2026-12-12-1854-4"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "published": "2026-12-12T20:18:37Z",
+   "rank": 5,
+   "source": "CBS News",
+   "summary": "Trump said the war must end and that he is confident Putin will stop escalating, as Russian attacks on Kyiv ramp up.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "watch": [],
+   "id": "2026-12-12-1854-5"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Anthropic's Amodei: 'I don't want to train Claude to take away your agency'",
+   "markers": [],
+   "published": "2026-12-12T14:26:55Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "In a 60 Minutes preview, Anthropic CEO Dario Amodei said he does not want his company's AI to take away people's agency.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+   "watch": [],
+   "id": "2026-12-12-1854-6"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Eisenkot taps veteran diplomat Ron Prosor as next ambassador to US",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-12T17:22:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Prosor, now envoy to Germany, replaces Yechiel Leiter, who resigned Friday. Eisenkot called the US alliance 'a central pillar' of national security.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-veteran-diplomat-ron-prosor-as-next-ambassador-to-us/",
+   "watch": [],
+   "id": "2026-12-12-1854-7"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Huckabee: Trump administration will work with new Israeli government 'without a hiccup'",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-12T17:32:00Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "The US ambassador told Newsmax 'this is the government that we have' and said he expects 'meaningful change' on settler violence.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/huckabee-says-trump-administration-will-work-with-new-israeli-government-without-a-hiccup/",
+   "watch": [],
+   "id": "2026-12-12-1854-8"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Netanyahu's camp protests at Kaplan as bereaved families rally for Eisenkot government nearby",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-12T19:08:00Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Opposition MKs including Ben-Gvir joined the anti-government protest; bereaved and hostage families rallied at Hostages Square. The government is expected to approve an Oct. 7 state inquiry on Monday.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
+   "watch": [],
+   "id": "2026-12-12-1854-9"
   }
  ],
  "signs": [
@@ -4986,6 +5222,69 @@
    "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
    "watch": [],
    "id": "2026-12-12-0652-s3"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Right-wing riot blocks Tel Aviv's Ayalon Highway; 24 arrested",
+   "kind": "sign",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-12T22:56:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Protesters against the new government threw stones and fences at police; five officers were injured.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/24-arrested-as-police-work-to-clear-right-wing-protesters-on-tel-aviv-highway-5-officers-injured/",
+   "watch": [],
+   "id": "2026-12-12-1854-s1"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "Israeli strikes in Gaza said to kill 15, including a girl",
+   "kind": "sign",
+   "lat": 31.4,
+   "lon": 34.35,
+   "markers": [],
+   "place": "Gaza Strip",
+   "published": "2026-12-12T11:42:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Local health authorities report at least 15 killed Friday and Saturday; the IDF says it hit Hamas and Islamic Jihad operatives.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted/",
+   "watch": [],
+   "id": "2026-12-12-1854-s2"
+  },
+  {
+   "at": "2026-12-12T23:54:00Z",
+   "category": "Cyber",
+   "digest": "2026-12-12-1854",
+   "digestLabel": "Sat Dec 12, 6:54 PM EST · Evening",
+   "headline": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+   "kind": "sign",
+   "lat": 51.66,
+   "lon": -1.23,
+   "markers": [],
+   "place": "Culham, UK",
+   "published": "2026-12-12T13:00:00Z",
+   "rank": 3,
+   "source": "Al Arabiya",
+   "summary": "Staff have been cut off from Microsoft email and Teams since Wednesday, per a Financial Times report that Reuters could not immediately verify.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://english.alarabiya.net/News/world/2026/12/12/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports",
+   "watch": [],
+   "id": "2026-12-12-1854-s3"
   }
  ],
  "topics": [
