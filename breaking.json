@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:59:32Z",
+ "updated": "2026-12-12T03:15:17Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "source": "BBC News",
+   "published": "2026-12-12T02:16:56Z",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+  },
+  {
    "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
    "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
    "source": "Fox News",
@@ -137,18 +144,18 @@
    "summary": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\""
   },
   {
+   "title": "President Trump works phones for holiday ceasefire in Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF",
+   "source": "NBC News",
+   "published": "2026-12-12T00:34:10Z",
+   "summary": ""
+  },
+  {
    "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
    "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw",
    "source": "NBC News",
    "published": "2026-12-12T00:01:58Z",
    "summary": ""
-  },
-  {
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "source": "BBC News",
-   "published": "2026-12-11T22:21:56Z",
-   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
   },
   {
    "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
@@ -163,16 +170,16 @@
    "source": "CBC News",
    "published": "2026-12-11T20:51:50Z",
    "summary": "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a Milwaukee Islamic centre on Friday, killing ‌one person and wounding another before he was himself shot dead by an armed bystander, police said,…"
-  },
-  {
-   "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
-   "url": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582",
-   "source": "ABC News",
-   "published": "2026-12-11T19:01:59Z",
-   "summary": "Pakistan’s interior minister has told a visiting senior U.S. official Friday that 25 militant groups are operating in neighboring Afghanistan, warning that cooperation among them could threaten security beyond the region"
   }
  ],
  "trump": [
+  {
+   "title": "Trump appointee in State Dept. charged with stealing government data",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
+   "source": "Politico",
+   "published": "2026-12-12T02:34:00Z",
+   "summary": ""
+  },
   {
    "title": "Senate passes funding bill to avert US government shutdown",
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
@@ -195,17 +202,17 @@
    "summary": "\"It was clear that a decision was made to not shine a bad light on a company that's 10% of the S&P 500,\" a former Commerce Department official said of Nvidia."
   },
   {
+   "title": "President Trump works phones for holiday ceasefire in Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF",
+   "source": "NBC News",
+   "published": "2026-12-12T00:34:10Z",
+   "summary": ""
+  },
+  {
    "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2FLZTRDQ1dfUFBCMk1HQklta3NSazNDQjkwUWpTZFFBY1poeEFBMVFjLUsxOExLcWlzb2xBd21jb3BRcVRJbS1tYzM3UWFJTEVUSXdaNzR6TGQxekdnSGxITGczS3hvR1loblBqaWp1NURZQWFrZndLTHBCWm1CMGJuYmt6SHlCMHczVG4yakxqLTcy",
    "source": "Politico",
    "published": "2026-12-12T00:13:00Z",
-   "summary": ""
-  },
-  {
-   "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star | CNN Business",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw",
-   "source": "CNN",
-   "published": "2026-12-12T00:10:47Z",
    "summary": ""
   },
   {
@@ -216,18 +223,18 @@
    "summary": ""
   },
   {
+   "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw",
+   "source": "CNN",
+   "published": "2026-12-12T00:09:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
    "url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
    "source": "Fox News",
    "published": "2026-12-12T00:00:30Z",
    "summary": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave."
-  },
-  {
-   "title": "Trump appointee in State Dept. charged with stealing government data",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
-   "source": "Politico",
-   "published": "2026-12-11T23:45:00Z",
-   "summary": ""
   },
   {
    "title": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
@@ -249,13 +256,6 @@
    "source": "CNN",
    "published": "2026-12-11T21:06:49Z",
    "summary": ""
-  },
-  {
-   "title": "Top Trump advisor under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
-   "url": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm",
-   "source": "Fox News",
-   "published": "2026-12-11T19:00:54Z",
-   "summary": "An ex-Commerce export control chief says the 17-month delay in blacklisting China-linked Megaspeed may have sought to appease Nvidia CEO Jensen Huang."
   }
  ],
  "iran": [
@@ -476,13 +476,6 @@
    "summary": ""
   },
   {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -495,6 +488,13 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T02:59:32Z",
+ "hazardsAt": "2026-12-12T03:15:17Z",
  "warnings": [],
- "checked": "2026-12-12T02:59:32Z"
+ "checked": "2026-12-12T03:15:17Z"
 }
