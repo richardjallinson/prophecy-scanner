@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-12T12:07:02Z",
+ "updated": "2026-12-12T12:07:56Z",
  "items": [
   {
-   "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
-   "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/",
+   "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
+   "url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
    "source": "Times of Israel",
-   "published": "2026-12-11T23:51:00Z",
-   "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+   "published": "2026-12-12T11:07:15Z",
+   "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel."
+  },
+  {
+   "title": "Economy Minister Meridor defends compromises made in coalition, says Eisenkot delivered on promises",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917926",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T12:05:48Z",
+   "summary": "Responding to allegations that Eisenkot’s bloc had broken its campaign promises, Meridor argued that the incoming government had fulfilled its primary commitment to voters."
   },
   {
    "title": "IDF drone makes 'controlled landing' in north after malfunction, without damage or injuries, army says",
@@ -77,13 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-12T06:17:15Z",
    "summary": ""
-  },
-  {
-   "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
-   "url": "https://www.jpost.com/middle-east/article-917911",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T06:16:08Z",
-   "summary": "US President Donald Trump said that the US had control over the Strait of Hormuz, adding that the naval blockade had denied Tehran of over $30 billion in oil revenue."
   }
  ],
  "world": [
@@ -154,7 +154,7 @@
    "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUpFZ3dBVzBjUWQxdlZ5akdOX2lyZHQtSXpfMGVyMEwxemZlczZKa2JzNVl0d3lOMTVGejVPOU84blpRdlBQMkcyUV9RS1FVcHdOYXRoN21ERlpjZjZwdkQ3OWRCamRDUWRPNWFxNmhHOEFaV0g1YWZKaFpSMXgtcHRRYUtLOGR4dzk5SzcxTWg3WVFKaXl3NHJpQVMxd3hxcVdOaTVoMnNKUkdfYVdmWC1zSQ",
    "source": "AP News",
-   "published": "2026-12-12T09:34:00Z",
+   "published": "2026-12-12T07:56:43Z",
    "summary": ""
   },
   {
@@ -260,13 +260,6 @@
  ],
  "iran": [
   {
-   "title": "Eisenkot said to leave handover with Netanyahu unconvinced that attack on Iran needed imminently",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/",
-   "source": "Times of Israel",
-   "published": "2026-12-11T18:16:58Z",
-   "summary": "After a 90-minute handover, Eisenkot was reported to be unconvinced that an attack on Iran is needed imminently. Netanyahu's office denied reports he pressed for an immediate strike."
-  },
-  {
    "title": "Voices from the Arab press: Neo-Zionism, US-Iran blockades, and Hezbollah's clash with the state",
    "url": "https://www.jpost.com/middle-east/article-917718",
    "source": "Jerusalem Post",
@@ -342,15 +335,22 @@
    "source": "CNN",
    "published": "2026-12-10T23:11:58Z",
    "summary": ""
+  },
+  {
+   "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ",
+   "source": "CNN",
+   "published": "2026-12-10T23:09:29Z",
+   "summary": ""
   }
  ],
  "saudi": [
   {
-   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+   "title": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
+   "url": "https://www.jpost.com/international/article-917898",
    "source": "Jerusalem Post",
-   "published": "2026-12-11T15:07:37Z",
-   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
+   "published": "2026-12-11T22:46:35Z",
+   "summary": "According to the report, the demand, which Trump first presented in July, could delay implementation of the civilian nuclear agreement between Washington and Riyadh, which was expected within days."
   },
   {
    "title": "Saudi-led coalition says it intercepted Houthi missiles, drones fired at Riyadh",
@@ -360,11 +360,11 @@
    "summary": ""
   },
   {
-   "title": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
-   "url": "https://www.jpost.com/international/article-917898",
+   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
    "source": "Jerusalem Post",
-   "published": "2026-12-11T22:46:35Z",
-   "summary": "According to the report, the demand, which Trump first presented in July, could delay implementation of the civilian nuclear agreement between Washington and Riyadh, which was expected within days."
+   "published": "2026-12-11T15:07:37Z",
+   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
   },
   {
    "title": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
@@ -392,13 +392,6 @@
  ],
  "ruchina": [
   {
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-   "source": "BBC News",
-   "published": "2026-12-12T06:02:14Z",
-   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
-  },
-  {
    "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
    "url": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925",
    "source": "ABC News",
@@ -411,6 +404,13 @@
    "source": "Times of Israel",
    "published": "2026-12-12T06:32:41Z",
    "summary": ""
+  },
+  {
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+   "source": "BBC News",
+   "published": "2026-12-12T06:02:14Z",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
   },
   {
    "title": "Why you can’t say no to a ‘cup of tea’ with a spy in China",
@@ -478,11 +478,11 @@
  ],
  "ai": [
   {
-   "title": "Gov. Moore declares state of emergency over unemployment hack",
-   "url": "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/",
-   "source": "NBC Washington",
-   "published": "2026-12-11T23:51:00Z",
-   "summary": "Gov. Wes Moore declared an emergency after attacks his office calls AI-driven hit the state's unemployment portal; Trump separately ordered a federal cybersecurity review as AI-fuelled attacks hit states, AP reported."
+   "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
+   "url": "https://www.nbcnews.com/video/bill-gates-says-more-cyberattacks-to-come-if-lawmakers-don-t-pass-more-ai-regulation-275147333788",
+   "source": "NBC News",
+   "published": "2026-12-12T01:00:22Z",
+   "summary": "Gates urged lawmakers to pass more AI rules as AI-driven attacks on state systems continue."
   },
   {
    "title": "Can influencers make people love AI, or will AI make people hate influencers?",
@@ -563,45 +563,33 @@
   }
  ],
  "notes": {
-  "israel": "Netanyahu has called his supporters out on Saturday night at the same hour as a rally for the new government. \"If a house be divided against itself, that house cannot stand\" (Mark 3:25).",
-  "iran": "Eisenkot reportedly left the handover unconvinced that Iran has to be hit now. The report is unconfirmed. A pause on the Iran file is what any wider regional deal would need first.",
-  "saudi": "The Houthis now name Riyadh's towers and Jeddah's port as targets. A kingdom under that kind of threat will want security guarantees before it talks about Israel.",
-  "ruchina": "Moscow and Kyiv both say they back short truces over Christmas and New Year. On the same day strikes killed 29 in Ukraine. A holiday pause is not a settlement.",
-  "ai": "Maryland declared an emergency after attacks its governor calls AI-driven hit the unemployment system. When benefits stop, people cannot pay for food. Revelation 13:17 speaks of control over who \"might buy or sell.\""
+  "israel": "Egypt's president says the 1979 peace with Israel stands under its new government. An old treaty reaffirmed is not a new covenant. Of the last days, Daniel 11:42 says \"the land of Egypt shall not escape.\"",
+  "saudi": "A report says Washington wants the kingdom in the Abraham Accords before Monday, when the nuclear deal is due to take effect. It is one report, and nothing is signed. Joining the Accords would be the road toward a covenant, not the covenant.",
+  "ai": "Bill Gates says more cyberattacks are coming unless lawmakers pass more AI rules. The warning lands in the same week AI-driven attacks knocked state unemployment systems offline. Daniel 12:4 speaks of a time when \"knowledge shall be increased.\""
  },
- "notesAt": "2026-12-11T23:51:00Z",
+ "notesAt": "2026-12-12T11:53:47Z",
  "noteLinks": {
   "israel": {
-   "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
+   "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
    "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/netanyahu-pushes-save-our-country-protest-on-saturday-at-same-time-as-pro-eisenkot-rally/"
-  },
-  "iran": {
-   "title": "Eisenkot said to leave handover with Netanyahu unconvinced that attack on Iran needed imminently",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/"
+   "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
   },
   "saudi": {
-   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "title": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917879"
-  },
-  "ruchina": {
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+   "url": "https://www.jpost.com/international/article-917898"
   },
   "ai": {
-   "title": "Gov. Moore declares state of emergency over unemployment hack",
-   "source": "NBC Washington",
-   "url": "https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/"
+   "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/video/bill-gates-says-more-cyberattacks-to-come-if-lawmakers-don-t-pass-more-ai-regulation-275147333788"
   }
  },
  "week": {
-  "at": "2026-12-11T11:50:00Z",
+  "at": "2026-12-12T11:53:47Z",
   "weekOf": "Week of Mon Dec 7, 2026",
   "title": "This week so far",
-  "text": "Meter: 55% → 65% toward 2027. Iran moved to mixed on Tuesday; Israeli coalition talks turned toward 2027 on Wednesday. Checkpoint met Thursday: Knesset confidence vote.\n\nBiggest stories\n• Gadi Eisenkot won a 58–50 Knesset vote and was sworn in as prime minister, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• The coalition deal binds the new government to Trump's Gaza plan and the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• A Houthi projectile hit Riyadh's Kingdom Tower, wounding 13; the crown prince is now skipping the G20. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control\"; AI attacks hit 17 states' unemployment systems. ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• King of the north (Russia): Fox News reports Russian documents showing Moscow deepening Iran ties (unconfirmed). ([Fox News](https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))"
+  "text": "Meter: 55% → 65% toward 2027\nIsraeli coalition talks turned toward 2027, and Iran moved from toward 2028 to mixed under the new fighting rule.\n\nBiggest stories\n• Gadi Eisenkot was sworn in as Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Eisenkot's coalition deal commits the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• AI-driven attacks hit unemployment systems in at least 17 states; Maryland declared an emergency. ([NBC Washington](https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/))\n• Houthi attacks on Saudi Arabia escalated, and the crown prince is skipping the G20 in Florida. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n\nProphetic markers\n• King of the north (Russia): Trump says Putin agreed to holiday truces with Ukraine and a prisoner exchange. ([CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• Kings of the east (China): documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))"
  },
  "feedErrors": [
   "gdacs: The read operation timed out"
@@ -1186,5 +1174,5 @@
  ],
  "hazardsAt": "2026-12-12T11:49:38Z",
  "warnings": [],
- "checked": "2026-12-12T12:07:02Z"
+ "checked": "2026-12-12T12:07:56Z"
 }
