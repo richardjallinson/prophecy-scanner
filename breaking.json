@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:53:20Z",
+ "updated": "2026-12-12T06:09:14Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+  },
+  {
+   "title": "Netanyahu eyes early Likud primaries to fend off potential leadership challengers",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917912",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T05:59:10Z",
+   "summary": "Netanyahu is determined to lead Likud from the opposition and may move up leadership primaries to make it harder for potential rivals to mount a challenge."
   },
   {
    "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
@@ -77,16 +84,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-11T22:05:46Z",
    "summary": "According to police, the suspect confessed to making the posts during questioning and was released after the interview to house arrest until Monday."
-  },
-  {
-   "title": "‘The next prime minister of Israel’: Netanyahu updates X bio",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGNERkZ4aHZPdlkwZTduX2N4SnlEQjRTX3pyODF3NW1wSm9nNzF0TXFYeGppUnpCX1hxa3ZCZGlLaHdhb3ZuckkwNnBoR2VOMm9WSnIxX2luUHYwSFQta0RlZ0dBQTlRYXRMOGhtOF9BbGJxaG81U182OTFBZWhkWnk5TWZUdUF4cGFBcEFHWldZTzFFbUVlTUROYjF2a1VGNEdWX21n",
-   "source": "Times of Israel",
-   "published": "2026-12-11T21:46:00Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+   "source": "BBC News",
+   "published": "2026-12-12T06:02:14Z",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+  },
   {
    "title": "1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation despite safety concerns",
    "url": "https://abcnews.com/International/wireStory/1450-myanmar-nationals-arrive-malaysia-2nd-sea-based-138866198",
@@ -144,13 +151,6 @@
    "summary": "Mayor Vitali Klitschko confirmed that a car exploded in Ukraine's capital, killing four people, and prosecutors call it a terror attack."
   },
   {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-   "source": "BBC News",
-   "published": "2026-12-12T01:25:30Z",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
-  },
-  {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
    "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
    "source": "Fox News",
@@ -188,6 +188,13 @@
    "summary": ""
   },
   {
+   "title": "Trump appointee in State Dept. charged with stealing government data",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
+   "source": "Politico",
+   "published": "2026-12-12T02:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
    "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
    "source": "CBS News",
@@ -221,13 +228,6 @@
    "source": "Fox News",
    "published": "2026-12-12T00:00:30Z",
    "summary": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave."
-  },
-  {
-   "title": "Trump appointee in State Dept. charged with stealing government data",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
-   "source": "Politico",
-   "published": "2026-12-11T23:45:00Z",
-   "summary": ""
   },
   {
    "title": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
@@ -416,7 +416,7 @@
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
    "source": "BBC News",
-   "published": "2026-12-11T22:08:16Z",
+   "published": "2026-12-12T06:02:14Z",
    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
   },
   {
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T05:53:20Z",
+ "hazardsAt": "2026-12-12T06:09:14Z",
  "warnings": [],
- "checked": "2026-12-12T05:53:20Z"
+ "checked": "2026-12-12T06:09:14Z"
 }
