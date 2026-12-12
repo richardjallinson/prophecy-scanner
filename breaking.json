@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:25:00Z",
+ "updated": "2026-12-12T06:40:52Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -58,13 +58,6 @@
    "summary": "NYC Mayor Zohran Mamdani welcomed Israel's leadership change while accusing the country of genocide, as Letitia James declined a bid for Chuck Schumer’s Senate seat."
   },
   {
-   "title": "Kyiv car bomb kills general, 25 people dead in Russian strike on buses",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-917903",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T01:25:05Z",
-   "summary": "Overnight into Friday, Moscow's forces launched 36 cruise missiles and 158 drones, Kyiv's military said. Air defenses downed 130 drones, 31 cruise missiles, and 3 ballistic missiles, it added."
-  },
-  {
    "title": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917902",
    "source": "Jerusalem Post",
@@ -72,18 +65,25 @@
    "summary": "The president had recently begun expressing increased concern about Israel’s plunging international reputation under Netanyahu."
   },
   {
-   "title": "US Intelligence Committee: Nvidia scandals constitute 'counterintelligence catastrophe' - report",
-   "url": "https://www.jpost.com/international/article-917901",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T00:18:52Z",
-   "summary": "Rep. Jim Himes, the committee's top Democrat, described the situation as a \"counterintelligence catastrophe\" involving both the US government and Huang."
-  },
-  {
    "title": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
    "url": "https://www.jpost.com/israel-news/article-917899",
    "source": "Jerusalem Post",
    "published": "2026-12-11T22:50:24Z",
    "summary": "Anti-Zionist and liberal Jewish critics warn that Prime Minister Gadi Eisenkot’s rise could stall pro-Palestinian momentum and ease global pressure on Israel after Benjamin Netanyahu’s ouster."
+  },
+  {
+   "title": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
+   "url": "https://www.jpost.com/international/article-917898",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T22:46:35Z",
+   "summary": "According to the report, the demand, which Trump first presented in July, could delay implementation of the civilian nuclear agreement between Washington and Riyadh, which was expected within days."
+  },
+  {
+   "title": "'I will carry out terrorist attacks': Police question women over posts threatening Eisenkot gov't",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-917896",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T22:05:46Z",
+   "summary": "According to police, the suspect confessed to making the posts during questioning and was released after the interview to house arrest until Monday."
   }
  ],
  "world": [
@@ -427,13 +427,6 @@
    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
   },
   {
-   "title": "Kyiv car bomb kills general, 25 people dead in Russian strike on buses",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-917903",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T01:25:05Z",
-   "summary": "Overnight into Friday, Moscow's forces launched 36 cruise missiles and 158 drones, Kyiv's military said. Air defenses downed 130 drones, 31 cruise missiles, and 3 ballistic missiles, it added."
-  },
-  {
    "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw",
    "source": "CNN",
@@ -452,6 +445,13 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ",
    "source": "AP News",
    "published": "2026-12-11T21:10:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF",
+   "source": "AP News",
+   "published": "2026-12-11T21:01:00Z",
    "summary": ""
   },
   {
@@ -483,6 +483,13 @@
    "summary": ""
   },
   {
+   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+   "source": "ABC News",
+   "published": "2026-12-10T19:15:22Z",
+   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
+  },
+  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -495,13 +502,6 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
-  },
-  {
-   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
-   "source": "CBC News",
-   "published": "2026-12-09T23:09:54Z",
-   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -511,6 +511,13 @@
    "source": "NBC Washington",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Gov. Wes Moore declared an emergency after attacks his office calls AI-driven hit the state's unemployment portal; Trump separately ordered a federal cybersecurity review as AI-fuelled attacks hit states, AP reported."
+  },
+  {
+   "title": "As Holocaust survivors dwindle, Israeli study warns AI could erase vital evidence",
+   "url": "https://www.jpost.com/history/article-917791",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T06:09:34Z",
+   "summary": "A Tel Aviv University study warns that AI digitization can obscure the physical traces that make Holocaust artifacts irreplaceable historical evidence."
   },
   {
    "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
@@ -525,13 +532,6 @@
    "source": "CNN",
    "published": "2026-12-12T00:44:30Z",
    "summary": ""
-  },
-  {
-   "title": "US Intelligence Committee: Nvidia scandals constitute 'counterintelligence catastrophe' - report",
-   "url": "https://www.jpost.com/international/article-917901",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T00:18:52Z",
-   "summary": "Rep. Jim Himes, the committee's top Democrat, described the situation as a \"counterintelligence catastrophe\" involving both the US government and Huang."
   },
   {
    "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
@@ -1421,7 +1421,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T06:25:00Z",
+ "hazardsAt": "2026-12-12T06:40:52Z",
  "warnings": [],
- "checked": "2026-12-12T06:25:00Z"
+ "checked": "2026-12-12T06:40:52Z"
 }
