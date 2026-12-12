@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:51:54Z",
+ "updated": "2026-12-12T19:07:51Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -88,18 +88,25 @@
  ],
  "world": [
   {
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+   "source": "BBC News",
+   "published": "2026-12-12T19:03:04Z",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget."
+  },
+  {
+   "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUpFZ3dBVzBjUWQxdlZ5akdOX2lyZHQtSXpfMGVyMEwxemZlczZKa2JzNVl0d3lOMTVGejVPOU84blpRdlBQMkcyUV9RS1FVcHdOYXRoN21ERlpjZjZwdkQ3OWRCamRDUWRPNWFxNmhHOEFaV0g1YWZKaFpSMXgtcHRRYUtLOGR4dzk5SzcxTWg3WVFKaXl3NHJpQVMxd3hxcVdOaTVoMnNKUkdfYVdmWC1zSQ",
+   "source": "AP News",
+   "published": "2026-12-12T18:58:00Z",
+   "summary": ""
+  },
+  {
    "title": "Senate passes funding bill to avert US government shutdown",
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
    "source": "BBC News",
    "published": "2026-12-12T18:35:31Z",
    "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
-  },
-  {
-   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
-   "source": "BBC News",
-   "published": "2026-12-12T18:04:30Z",
-   "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
   },
   {
    "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
@@ -114,13 +121,6 @@
    "source": "ABC News",
    "published": "2026-12-12T17:57:48Z",
    "summary": "British supercentenarian Ethel Caterham, the world’s oldest person, has died at 117"
-  },
-  {
-   "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ",
-   "source": "AP News",
-   "published": "2026-12-12T17:46:00Z",
-   "summary": ""
   },
   {
    "title": "Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
@@ -151,6 +151,13 @@
    "summary": "British supercentenarian Ethel Caterham, the world's oldest person, has died at the age of 117. Asked last year about the secret to her longevity, Caterham said: \"Never arguing with anyone. I listen and I do what I like.\""
   },
   {
+   "title": "‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQlBGbHNKLXFEQWRPalVEYkxZc05rQ1dTa3M1Rm9PRkNKQkFicjB4RUF0VU0zMnkwSzdpQ1ZYbWlTQ3BoSzdGMm1mSzQ1VHZ0V2l4UG9uOElZU0ZMQ2R4YUR5c01KTlFOc1lGNmt5V1N3VUZXd2hz",
+   "source": "CNN",
+   "published": "2026-12-12T15:22:39Z",
+   "summary": ""
+  },
+  {
    "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA",
    "source": "NBC News",
@@ -163,13 +170,6 @@
    "source": "Fox News",
    "published": "2026-12-12T15:00:33Z",
    "summary": "Israel's new government is advancing President Donald Trump's Middle East agenda and reversing settler policies, but experts warn a reset takes more."
-  },
-  {
-   "title": "Trump invited world leaders to his Doral resort. Many said no.",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUMycm9SX1I1b3FNckp2alpHSjRUSjEzN0tWRWh4R0JZTHgtM2llbzVWbFE3eVZxWWNOcE1xaHZ3STNSQk0tZGNPX2pjQ0FRSDNWNmV0eHZwWk9hZnNLSmxkRENOQVp5a1dDN1Vma2FuVGo1QllSYkFrOUR5RG4xdnVqS1lkc2VkM0xzZU5aWQ",
-   "source": "Politico",
-   "published": "2026-12-12T15:00:00Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -374,10 +374,10 @@
    "summary": ""
   },
   {
-   "title": "Houthi authorities say 55 people killed in Saudi strike on north Yemen prison",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
+   "title": "Trump said conditioning authorization of Saudi nuclear deal on Israel normalization",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnYmM1UnotbkxwQjhPS042eHhsdkN2bHN6Ykt4QWJZNHBqTlJrQkhhcG1Ua2MyWkpWX2djdWJqY2hjejQ1RWxZMk0zb0Vpek9LVEExWDBDalB4NGhXUHY0R2YzeUZjRjZvY0JlMg",
    "source": "Times of Israel",
-   "published": "2026-12-12T00:34:39Z",
+   "published": "2026-12-12T00:38:06Z",
    "summary": ""
   },
   {
@@ -386,6 +386,13 @@
    "source": "CBS News",
    "published": "2026-12-11T17:09:57Z",
    "summary": ""
+  },
+  {
+   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+   "source": "Jerusalem Post",
+   "published": "2026-12-11T15:07:37Z",
+   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
   },
   {
    "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
@@ -413,13 +420,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFNRNS0xLUh6UDAxSlZjd1JqcjY4RG5SWDZmRngxVDh5eWZHUE9NVm5fS1VoSk4yU0YxX0JKWF94RkxYb29jRGg5QzBUaGF5cW0wZktIUjBWUVJjMm1sbjhFYTZIaG1pN3hleE1BQ0M5MEZadm9WMTdfNDJOeWtfS1NMcFhEcm14aUxDTXItNVM0YVV6SV9RZmdRYw",
    "source": "CNN",
    "published": "2026-12-09T06:56:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
-   "source": "NBC News",
-   "published": "2026-12-09T01:50:00Z",
    "summary": ""
   }
  ],
@@ -455,11 +455,11 @@
    "summary": ""
   },
   {
-   "title": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3A0QVBLLUpPLWFaQWdvZ2RjUm1sRVNLcHpWMnJTSlYySVB1UzJTWGlxN2lfY0JHUl9tRTV1MWp3aFdlN3JkUDhZa2otUHdoMlNpVWw0YUU0QnpDUU4wOEl5clhMZWxGLTlYc3Y2azRRbGhVSUp6VTdNQi1QbDlSb054cWd0SHpzSnhCdTYzbw",
-   "source": "AP News",
-   "published": "2026-12-12T09:02:00Z",
-   "summary": ""
+   "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
+   "url": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925",
+   "source": "ABC News",
+   "published": "2026-12-12T11:42:22Z",
+   "summary": "Malaysian Prime Minister Anwar Ibrahim has praised China's \"fairer\" trade approach, contrasting it with U.S. restrictions that he says threaten developing economies"
   },
   {
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -483,11 +483,11 @@
    "summary": ""
   },
   {
-   "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-   "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-   "source": "Fox News",
-   "published": "2026-12-11T20:36:30Z",
-   "summary": "Kira Rudik told Fox News Digital Friday explosions rang out near her Kyiv home as air raid sirens sounded, forcing her to seek shelter in a bunker."
+   "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF",
+   "source": "AP News",
+   "published": "2026-12-11T21:01:00Z",
+   "summary": ""
   },
   {
    "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil",
@@ -501,13 +501,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlVfUXd5a2Z6dFJTNWx6Q0cwYnk3LUtka3FHVTFsc2VOM2ZRSlNaTEd1U1E0RzZmSW4yakZIeWRzbThQbU1XZ3BlVVhzU0didzFwZUxWaVk4Y25LZFBWeE00MFZVSUFrcUdfek5rdzZHM3RLek53R29wd1c3bE5lalY2Y2Z6SGdhbFE",
    "source": "CBC News",
    "published": "2026-12-10T14:46:10Z",
-   "summary": ""
-  },
-  {
-   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GV3NDb2dfU1o5UlJyb1ZEb21RUnFPM3lKOGtLekdKbEc0THAyUmNidzN0WTJCR21mbGo2eDZGTFFyRnhMaW1HSVdRNUo0d05LV0R0V2UzLTlpLXBhLXQ0ekVyZmU3ZlNDcDcweEhvcw",
-   "source": "CBC News",
-   "published": "2026-12-10T02:28:53Z",
    "summary": ""
   }
  ],
@@ -1420,7 +1413,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T18:51:54Z",
+ "hazardsAt": "2026-12-12T19:07:51Z",
  "warnings": [],
- "checked": "2026-12-12T18:51:54Z"
+ "checked": "2026-12-12T19:07:51Z"
 }
