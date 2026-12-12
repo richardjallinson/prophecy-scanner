@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:14:11Z",
+ "updated": "2026-12-12T10:30:38Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+  },
+  {
+   "title": "Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+   "url": "https://www.jpost.com/international/article-917921",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T09:52:00Z",
+   "summary": "His party, Junts, helped secure a second term for Prime Minister Pedro Sanchez's left-wing coalition government in 2023 in exchange for the amnesty."
   },
   {
    "title": "Voices from the Arab press: Neo-Zionism, US-Iran blockades, and Hezbollah's clash with the state",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T00:47:34Z",
    "summary": "The president had recently begun expressing increased concern about Israel’s plunging international reputation under Netanyahu."
-  },
-  {
-   "title": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
-   "url": "https://www.jpost.com/israel-news/article-917899",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T22:50:24Z",
-   "summary": "Anti-Zionist and liberal Jewish critics warn that Prime Minister Gadi Eisenkot’s rise could stall pro-Palestinian momentum and ease global pressure on Israel after Benjamin Netanyahu’s ouster."
   }
  ],
  "world": [
@@ -188,6 +188,13 @@
    "summary": ""
   },
   {
+   "title": "Trump appointee in State Dept. charged with stealing government data",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
+   "source": "Politico",
+   "published": "2026-12-12T02:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
    "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
    "source": "CBS News",
@@ -228,13 +235,6 @@
    "source": "Fox News",
    "published": "2026-12-12T00:00:30Z",
    "summary": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave."
-  },
-  {
-   "title": "Trump appointee in State Dept. charged with stealing government data",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
-   "source": "Politico",
-   "published": "2026-12-11T23:45:00Z",
-   "summary": ""
   },
   {
    "title": "Dem Sen. Kelly on Trump admin: ‘They don’t like people speaking out against them’",
@@ -441,13 +441,6 @@
    "summary": ""
   },
   {
-   "title": "Why you can’t say no to a ‘cup of tea’ with a spy in China",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lfWGdkcFIwajkwQURlY2JnckZtU2RET3dGX1VZT1FrTV9SX1BFaVNwLWhVQzRBelQ4ZHBBbUZmNjc4VW9BSzZFalA1TjlXdHV0OWtsTlpQaUhmSDZHWlpZZFU3U1ZOQ1YwUHBzbERnb0J1NWVoNE1pNFNKSEVzZW9SZmJGNndKbUYwS3BXc2ptYnM",
-   "source": "CNN",
-   "published": "2026-12-12T05:01:21Z",
-   "summary": ""
-  },
-  {
    "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw",
    "source": "CNN",
@@ -509,6 +502,13 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -638,6 +638,9 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027. Iran moved to mixed on Tuesday; Israeli coalition talks turned toward 2027 on Wednesday. Checkpoint met Thursday: Knesset confidence vote.\n\nBiggest stories\n• Gadi Eisenkot won a 58–50 Knesset vote and was sworn in as prime minister, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• The coalition deal binds the new government to Trump's Gaza plan and the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• A Houthi projectile hit Riyadh's Kingdom Tower, wounding 13; the crown prince is now skipping the G20. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n• The Senate let Trump's Saudi nuclear deal stand, 50–49. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n\nProphetic markers\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control\"; AI attacks hit 17 states' unemployment systems. ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• King of the north (Russia): Fox News reports Russian documents showing Moscow deepening Iran ties (unconfirmed). ([Fox News](https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1434,5 +1437,5 @@
  ],
  "hazardsAt": "2026-12-12T10:14:11Z",
  "warnings": [],
- "checked": "2026-12-12T10:14:11Z"
+ "checked": "2026-12-12T10:30:38Z"
 }
