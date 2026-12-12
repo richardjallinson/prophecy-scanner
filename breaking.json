@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:34:28Z",
+ "updated": "2026-12-12T04:50:12Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+  },
+  {
+   "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917910",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T04:36:14Z",
+   "summary": "US President Donald Trump’s administration offered to deliver roughly $300 million in American-made pharmaceuticals to Iran, with the UAE funding up to $200 million."
   },
   {
    "title": "Hamas exploits UN humanitarian resources, threatens and extorts Gazans to reassert control - report",
@@ -76,13 +83,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGNERkZ4aHZPdlkwZTduX2N4SnlEQjRTX3pyODF3NW1wSm9nNzF0TXFYeGppUnpCX1hxa3ZCZGlLaHdhb3ZuckkwNnBoR2VOMm9WSnIxX2luUHYwSFQta0RlZ0dBQTlRYXRMOGhtOF9BbGJxaG81U182OTFBZWhkWnk5TWZUdUF4cGFBcEFHWldZTzFFbUVlTUROYjF2a1VGNEdWX21n",
    "source": "Times of Israel",
    "published": "2026-12-11T21:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "White House defends Trump hosting G20 at his golf club",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWNjTkNwQnpkVlFWRHM1TExPaGpFNVkzRVh4UDRfWVNQLTR4Rm00ZWVBdXZLSmhEVmItQjh3VHJBQW1mNG5jR3c3OS1Rc3RzOGxrQks2WUVrUWJZYXhvT0k4dU5sZFlQSV9wYko3WmE1Q2VvY1J6c0k5M05remVUQzJqVzlQYUxnQkZFTnlnRWRYclk0YnVVeXlmTHpDVVBFOHc",
-   "source": "Times of Israel",
-   "published": "2026-12-11T21:04:51Z",
    "summary": ""
   }
  ],
@@ -267,6 +267,13 @@
    "summary": "After a 90-minute handover, Eisenkot was reported to be unconvinced that an attack on Iran is needed imminently. Netanyahu's office denied reports he pressed for an immediate strike."
   },
   {
+   "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917910",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T04:36:14Z",
+   "summary": "US President Donald Trump’s administration offered to deliver roughly $300 million in American-made pharmaceuticals to Iran, with the UAE funding up to $200 million."
+  },
+  {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
    "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
    "source": "Fox News",
@@ -307,13 +314,6 @@
    "source": "Times of Israel",
    "published": "2026-12-11T18:11:00Z",
    "summary": ""
-  },
-  {
-   "title": "Iran's gallows keep filling as the UN's moral failure toward Israel and the Iranian people deepens",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917817",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T17:42:13Z",
-   "summary": "IRAN AFFAIRS: Over 770 people have been executed in Iran this year, yet the Islamic Republic continues to enjoy diplomatic standing within a UN that devotes disproportionate attention to Israel."
   },
   {
    "title": "Iran orders second nationwide shutdown in a week",
@@ -476,13 +476,6 @@
    "summary": ""
   },
   {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -495,6 +488,13 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T04:34:28Z",
+ "hazardsAt": "2026-12-12T04:50:12Z",
  "warnings": [],
- "checked": "2026-12-12T04:34:28Z"
+ "checked": "2026-12-12T04:50:12Z"
 }
