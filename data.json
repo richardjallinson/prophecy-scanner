@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:53:06+00:00",
+ "updated": "2026-12-12T11:53:59+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1472,6 +1472,59 @@
     "why": "Talk of a holiday truce came on a day of deadly strikes in Ukraine."
    },
    "id": "2026-12-11-1851"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "change": 0,
+   "day": "Dec 12",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sat Dec 12, 6:52 AM EST",
+   "reading": 65,
+   "reason": "Egypt's president says the 1979 peace with Israel stands under the new government. A report says Trump wants Saudi Arabia inside the Abraham Accords before its nuclear deal takes effect Monday. It is one report, and nothing is signed. Houthi fire on the kingdom and Saudi strikes in Yemen go on. The meter holds at 65%: no factor clearly moved, and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Isaiah 19:24",
+    "story": "Egypt's Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
+    "text": "In that day shall Israel be the third with Egypt and with Assyria, even a blessing in the midst of the land:",
+    "why": "Egypt's president spoke of lasting peace with Israel's new government."
+   },
+   "id": "2026-12-12-0652"
   }
  ],
  "headlines": [
@@ -4105,6 +4158,192 @@
    "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
    "watch": [],
    "id": "2026-12-11-1851-9"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Egypt's Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
+   "lat": 30.04,
+   "lon": 31.24,
+   "markers": [],
+   "place": "Cairo, Egypt",
+   "published": "2026-12-12T11:07:15Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel.",
+   "topic": "Jordan & Egypt",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
+   "watch": [],
+   "id": "2026-12-12-0652-1"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Israeli strikes in Khan Younis, Gaza City reportedly kill four; no comment from IDF",
+   "lat": 31.34,
+   "lon": 34.3,
+   "markers": [],
+   "place": "Khan Younis, Gaza",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "Palestinian reports said Israeli strikes killed four people; the IDF did not comment.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-in-khan-younis-gaza-city-reportedly-kill-four-people-no-comment-from-idf",
+   "watch": [],
+   "id": "2026-12-12-0652-10"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Trump reportedly asks Saudi Arabia to join Abraham Accords before nuclear deal takes effect",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-11T22:46:35Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "A report says Washington wants the kingdom to join the Accords before the US–Saudi civil nuclear deal is implemented, due Dec 14. Single report.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/international/article-917898",
+   "watch": [],
+   "id": "2026-12-12-0652-2"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Houthis say Saudi strike on prison in north Yemen killed 41",
+   "lat": 16.5,
+   "lon": 44,
+   "markers": [],
+   "place": "Northern Yemen",
+   "rank": 3,
+   "source": "AP (via Local 10)",
+   "summary": "The Houthi-reported toll from a strike on a Houthi-run prison rose to 41; the Saudi-led coalition said it intercepted Houthi missiles and drones fired at Riyadh.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.local10.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/",
+   "watch": [],
+   "id": "2026-12-12-0652-3"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Oil tanker struck by unknown projectile near Strait of Hormuz, UKMTO says",
+   "lat": 26.57,
+   "lon": 56.25,
+   "markers": [],
+   "place": "Strait of Hormuz",
+   "published": "2026-12-12T06:16:08Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "UK Maritime Trade Operations reported a tanker hit near the entrance to the strait.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917911",
+   "watch": [],
+   "id": "2026-12-12-0652-4"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
+   "markers": [],
+   "published": "2026-12-12T01:00:22Z",
+   "rank": 5,
+   "source": "NBC News",
+   "summary": "Gates urged lawmakers to pass more AI rules as AI-driven attacks on state systems continue.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.nbcnews.com/video/bill-gates-says-more-cyberattacks-to-come-if-lawmakers-don-t-pass-more-ai-regulation-275147333788",
+   "watch": [],
+   "id": "2026-12-12-0652-5"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-12T01:24:58Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "Officials told CBS that Jensen Huang's ties to the president slowed investigations into AI chips reaching China.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+   "watch": [],
+   "id": "2026-12-12-0652-6"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Syria's new regime faces an old problem as jihadists within its ranks threaten Israel",
+   "lat": 34.8,
+   "lon": 38.99,
+   "markers": [],
+   "place": "Syria",
+   "published": "2026-12-12T10:59:05Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "A Jerusalem Post report on hardline fighters inside the forces of Syria's new government and the threat they pose to Israel.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917815",
+   "watch": [],
+   "id": "2026-12-12-0652-7"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "'A new Arye Deri': Yakov Asher emerges as political winner amid UTJ divisions",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-12T08:08:53Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Analysis of UTJ leader Yakov Asher's rise after the party split over joining Eisenkot's coalition.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917917",
+   "watch": [],
+   "id": "2026-12-12-0652-8"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Serbia revealed as EU country behind $1.64b weapons deal with Israel's Elbit",
+   "lat": 44.82,
+   "lon": 20.46,
+   "markers": [],
+   "place": "Belgrade, Serbia",
+   "rank": 9,
+   "source": "Times of Israel",
+   "summary": "Serbia was named as the European buyer in a large Elbit Systems arms deal, as a blast at a Serbian defense plant wounded hundreds.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/serbia-revealed-as-eu-country-behind-1-64b-weapons-deal-with-israels-elbit/",
+   "watch": [],
+   "id": "2026-12-12-0652-9"
   }
  ],
  "signs": [
@@ -4685,6 +4924,68 @@
    "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142",
    "watch": [],
    "id": "2026-12-11-1851-s4"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Death toll from Saudi strike on Houthi-run prison climbs to 41",
+   "kind": "sign",
+   "lat": 16.5,
+   "lon": 44,
+   "markers": [],
+   "place": "Northern Yemen",
+   "rank": 1,
+   "source": "AP (via Local 10)",
+   "summary": "Houthi officials put the toll from the strike at 41; the figures could not be independently confirmed.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.local10.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/",
+   "watch": [],
+   "id": "2026-12-12-0652-s1"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Tanker struck by unknown projectile near Strait of Hormuz",
+   "kind": "sign",
+   "lat": 26.57,
+   "lon": 56.25,
+   "markers": [],
+   "place": "Strait of Hormuz",
+   "published": "2026-12-12T06:16:08Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "UKMTO reported an oil tanker hit near the entrance to the strait.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-917911",
+   "watch": [],
+   "id": "2026-12-12-0652-s2"
+  },
+  {
+   "at": "2026-12-12T11:52:00Z",
+   "category": "Other",
+   "digest": "2026-12-12-0652",
+   "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
+   "headline": "Several killed, 700 injured in Serbian explosives factory blast",
+   "kind": "sign",
+   "lat": 44,
+   "lon": 20.9,
+   "markers": [],
+   "place": "Serbia",
+   "published": "2026-12-12T10:48:08Z",
+   "rank": 3,
+   "source": "CBS News",
+   "summary": "A massive blast at an explosives factory in Serbia killed several people, injured hundreds and forced a town to evacuate.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "watch": [],
+   "id": "2026-12-12-0652-s3"
   }
  ],
  "topics": [
