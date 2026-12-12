@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:11:37Z",
+ "updated": "2026-12-12T20:27:20Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-12T11:07:15Z",
    "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel."
+  },
+  {
+   "title": "Eisenkot taps veteran diplomat as new ambassador to US after Netanyahu appointee quits",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2RyemtxdmhVNTNhdUNzU3NBdXpnTG1kTjBNQnZBSm5uaHRpRDdRZmRpWmtUN1pRajdKU0U4b2lWRXJhNDZKVXVfLUN2TEFBZTN5b0VlVGtoVjlPd0N1R21TSVZIbmtSaU5Xb0gyVHNfeHpwM2szR3ZUUTVmZVh4MTlQazZXbE1WTWlwTDFGYXk4UGc2Y3RmbHo0cHFyYzkyTnVoYVJiekpkM0I0ZGdNbTZtdElOc2hR",
+   "source": "Times of Israel",
+   "published": "2026-12-12T20:15:00Z",
+   "summary": ""
   },
   {
    "title": "At least 55 killed in Saudi airstrikes on Yemen detention center, Houthis say",
@@ -21,13 +28,6 @@
    "source": "Times of Israel",
    "published": "2026-12-12T19:10:38Z",
    "summary": ""
-  },
-  {
-   "title": "WATCH: Netanyahu's camp protests at Kaplan as Eisenkot supporters rally for new gov't nearby",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T19:08:37Z",
-   "summary": "Netanyahu called his supporters to Kaplan Street, long a symbol of protests against him, as several well-known supporters of Eisenkot rallied for the new government hundreds of meters away."
   },
   {
    "title": "President Trump signs funding measure to prevent US government shutdown through March 19",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+   "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "source": "CBS News",
+   "published": "2026-12-12T20:18:37Z",
+   "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
+  },
+  {
    "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
    "source": "BBC News",
@@ -123,6 +130,13 @@
    "summary": ""
   },
   {
+   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
+   "source": "NBC Sports",
+   "published": "2026-12-12T18:12:16Z",
+   "summary": ""
+  },
+  {
    "title": "World's oldest person dies at 117",
    "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417",
    "source": "ABC News",
@@ -144,13 +158,6 @@
    "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
   },
   {
-   "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
-   "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
-   "source": "CBS News",
-   "published": "2026-12-12T16:34:15Z",
-   "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart."
-  },
-  {
    "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
    "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072",
    "source": "CBC News",
@@ -163,16 +170,16 @@
    "source": "CNN",
    "published": "2026-12-12T15:22:39Z",
    "summary": ""
-  },
-  {
-   "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA",
-   "source": "NBC News",
-   "published": "2026-12-12T15:14:02Z",
-   "summary": ""
   }
  ],
  "trump": [
+  {
+   "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+   "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "source": "CBS News",
+   "published": "2026-12-12T20:18:37Z",
+   "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
+  },
   {
    "title": "Government shutdown averted as Trump signs short-term funding bill",
    "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
@@ -249,13 +256,6 @@
    "source": "NBC News",
    "published": "2026-12-12T00:34:10Z",
    "summary": ""
-  },
-  {
-   "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2FLZTRDQ1dfUFBCMk1HQklta3NSazNDQjkwUWpTZFFBY1poeEFBMVFjLUsxOExLcWlzb2xBd21jb3BRcVRJbS1tYzM3UWFJTEVUSXdaNzR6TGQxekdnSGxITGczS3hvR1loblBqaWp1NURZQWFrZndLTHBCWm1CMGJuYmt6SHlCMHczVG4yakxqLTcy",
-   "source": "Politico",
-   "published": "2026-12-12T00:13:00Z",
-   "summary": ""
   }
  ],
  "iran": [
@@ -309,13 +309,6 @@
    "summary": ""
   },
   {
-   "title": "Iran said to reject US offer to deliver medicine to curb flu outbreak",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0JueE9lbC1YSy1kNDFRcGx5YzliMHYxOXYwaGdyb29femVwWUctdUVwVkJNZWNjM3R5REtLYTlsRzFpemdsdHNIZV9mTWNjRGFENGVEX2hfbzJqX0V6WXZTQm9MWG1BdDV0Y0R4ZXo2MUV6cl9RWndlaHRiY0dxVHhFbllVSUNTZjFFNnpNZkJkaEpBRV9FckJXUkM3MHRjQXRiYTVMeGlPN08zQWV3YloxVlRzQQ",
-   "source": "Times of Israel",
-   "published": "2026-12-11T20:21:00Z",
-   "summary": ""
-  },
-  {
    "title": "Iran orders second nationwide shutdown in a week",
    "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/",
    "source": "CBS News",
@@ -333,7 +326,7 @@
    "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran | CNN Politics",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nSXlnVzhlVDNUaWUwaTVKczJVNnJXd1FEcVNRTjdTdzdodTAzZGNFVTlLTFV0RmZnX1JzOVpFTG8wVXg1UUJtYlVUQjJrSEZjb0RZaUJLa0RObE96eXlwclZhU0tOTFNwZllYUEVaYm1rSTJCbWJqU203NmhSUQ",
    "source": "CNN",
-   "published": "2026-12-10T23:11:58Z",
+   "published": "2026-12-10T23:10:37Z",
    "summary": ""
   },
   {
@@ -342,6 +335,13 @@
    "source": "NPR",
    "published": "2026-12-10T23:03:18Z",
    "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait."
+  },
+  {
+   "title": "Thune readies vote on House funding patch amid Iran stalemate",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU",
+   "source": "Politico",
+   "published": "2026-12-10T00:48:00Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -441,6 +441,13 @@
  ],
  "ruchina": [
   {
+   "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+   "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+   "source": "CBS News",
+   "published": "2026-12-12T20:18:37Z",
+   "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
+  },
+  {
    "title": "Trump accuses Zelensky of obstructing peace, urges Moscow trip in tense call",
    "url": "https://www.jpost.com/international/article-917950",
    "source": "Jerusalem Post",
@@ -462,18 +469,11 @@
    "summary": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin."
   },
   {
-   "title": "Putin or not, Ukraine overshadows G20",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFFYUjh3RlBLd01ucExsa1AyYXJPako5YlBfdWcxeEU3emJFeGJjdHR5TVhuaXl5TElKN0tlclU0R0U4Q1RFLW41SVBkVUdQbU9Ba0FXdDh4amRBV0Y1WTlVXzJRNURyd1hMQXRpZ1pVWGhGNlFlenBZVXQxVEJpOVpvYTh3WDBZelM3Nlpxc1Q",
-   "source": "Politico",
-   "published": "2026-12-12T12:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3A0QVBLLUpPLWFaQWdvZ2RjUm1sRVNLcHpWMnJTSlYySVB1UzJTWGlxN2lfY0JHUl9tRTV1MWp3aFdlN3JkUDhZa2otUHdoMlNpVWw0YUU0QnpDUU4wOEl5clhMZWxGLTlYc3Y2azRRbGhVSUp6VTdNQi1QbDlSb054cWd0SHpzSnhCdTYzbw",
-   "source": "AP News",
-   "published": "2026-12-12T09:02:00Z",
-   "summary": ""
+   "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
+   "url": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925",
+   "source": "ABC News",
+   "published": "2026-12-12T11:42:22Z",
+   "summary": "Malaysian Prime Minister Anwar Ibrahim has praised China's \"fairer\" trade approach, contrasting it with U.S. restrictions that he says threaten developing economies"
   },
   {
    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -497,11 +497,11 @@
    "summary": ""
   },
   {
-   "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-   "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-   "source": "Fox News",
-   "published": "2026-12-11T20:36:30Z",
-   "summary": "Kira Rudik told Fox News Digital Friday explosions rang out near her Kyiv home as air raid sirens sounded, forcing her to seek shelter in a bunker."
+   "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF",
+   "source": "AP News",
+   "published": "2026-12-11T21:01:00Z",
+   "summary": ""
   },
   {
    "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil",
@@ -1432,5 +1432,5 @@
  ],
  "hazardsAt": "2026-12-12T19:39:38Z",
  "warnings": [],
- "checked": "2026-12-12T20:11:37Z"
+ "checked": "2026-12-12T20:27:20Z"
 }
