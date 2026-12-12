@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:26:22Z",
+ "updated": "2026-12-12T09:42:32Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -490,13 +490,6 @@
    "summary": ""
   },
   {
-   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-   "source": "ABC News",
-   "published": "2026-12-10T19:15:22Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
-  },
-  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -509,6 +502,13 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
+  },
+  {
+   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
+   "source": "CBC News",
+   "published": "2026-12-09T23:09:54Z",
+   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1047,33 +1047,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1089,7 +1063,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1219,7 +1223,69 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001348",
@@ -1336,7 +1402,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T09:26:22Z",
+ "hazardsAt": "2026-12-12T09:42:32Z",
  "warnings": [],
- "checked": "2026-12-12T09:26:22Z"
+ "checked": "2026-12-12T09:42:32Z"
 }
