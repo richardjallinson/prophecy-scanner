@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:52:33Z",
+ "updated": "2026-12-12T16:08:27Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-12T11:07:15Z",
    "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel."
+  },
+  {
+   "title": "Ex-MK hints Likud lawmakers could join Eisenkot government after Barkat urges Netanyahu to quit",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917939",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T16:04:36Z",
+   "summary": "Former Yesh Atid MK Naor Shiri hinted that five or six sitting Likud MKs agree with Nir Barkat's call for Netanyahu to step down as party leader."
   },
   {
    "title": "Palestinians relieved at Netanyahu's exit but skeptical of Eisenkot, defense establishment finds",
@@ -65,13 +72,6 @@
    "summary": ""
   },
   {
-   "title": "Liberman reveals plans to expand Eisenkot's coalition, bring Shas into government - interview",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917929",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T12:31:23Z",
-   "summary": "After bringing UTJ into Eisenkot's coalition, Liberman discusses recruiting Shas, potential defections from Likud, and compromises over haredi military conscription."
-  },
-  {
    "title": "Syria’s sole Christian and only woman cabinet minister replaced in government reshuffle",
    "url": "https://www.jpost.com/middle-east/article-917928",
    "source": "Jerusalem Post",
@@ -88,17 +88,31 @@
  ],
  "world": [
   {
-   "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3pyYS1RdFNiLU1nSGNybTNFbm9paGdscFU5c3VreEh2VXpHVHNCOUtoMVJuRVhUanZUeWh0MHk4YWhLRjg3NG5maFh4NXNQY2JKa1lQVDhnWlV4T09yTHA0RllQcGlWam9FNnFMT3RhZW1rc2ctVFZ3Ym5vNVdnbVpfa0ROQ2NNbVpQOVQ4WWFWRGFBN0xCeUV3d3IwVlZ3NVR5Nw",
+   "title": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg",
    "source": "AP News",
-   "published": "2026-12-12T15:04:00Z",
+   "published": "2026-12-12T15:47:00Z",
    "summary": ""
   },
   {
-   "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ",
+   "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
+   "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072",
+   "source": "CBC News",
+   "published": "2026-12-12T15:40:11Z",
+   "summary": "British supercentenarian Ethel Caterham, the world's oldest person, has died at the age of 117. Asked last year about the secret to her longevity, Caterham said: \"Never arguing with anyone. I listen and I do what I like.\""
+  },
+  {
+   "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+   "source": "BBC News",
+   "published": "2026-12-12T15:35:50Z",
+   "summary": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say."
+  },
+  {
+   "title": "Inter Milan’s Yann Bisseck escapes high-speed Lamborghini crash with bruises, report says",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUFxY3lRbUkzby1KTXh1QkVDSEtGVlptS3d2WW5ZOE5vR3lwTTA2RHRXUlpIc0Z1ZWJuMk5iUmFfX3lwSHFGa2lGNDlEelp4MjZnVHdlcTJScTIydkZtY3BRbUw5dWw5NmRiZzlGVVRIY0szXy1RUFJpai10MTNQRHNRZHJMSHpPRDV2QmN2czFMbTVQcl8tVGN2ZUNDZnctTDBLMHF3",
    "source": "AP News",
-   "published": "2026-12-12T15:04:00Z",
+   "published": "2026-12-12T15:33:47Z",
    "summary": ""
   },
   {
@@ -137,6 +151,13 @@
    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
   },
   {
+   "title": "At least 11 dead, more than 1,600 injured in explosives factory blast",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "source": "CBS News",
+   "published": "2026-12-12T14:20:39Z",
+   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
+  },
+  {
    "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
    "url": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
    "source": "CBS News",
@@ -149,27 +170,6 @@
    "source": "NPR",
    "published": "2026-12-12T14:05:15Z",
    "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional."
-  },
-  {
-   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-   "source": "BBC News",
-   "published": "2026-12-12T13:56:31Z",
-   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
-  },
-  {
-   "title": "Tearful fans pray at Japanese zoo after Punch the monkey dies suddenly",
-   "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
-   "source": "ABC News",
-   "published": "2026-12-12T12:53:17Z",
-   "summary": "Dozens of fans gathered at the Ichikawa City Zoological and Botanical Gardens to mourn Punch, a beloved orphaned monkey who died at 16 months old"
-  },
-  {
-   "title": "Will the UN enter the new year without a secretary-general?",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-   "source": "NPR",
-   "published": "2026-12-12T12:40:41Z",
-   "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days"
   }
  ],
  "trump": [
@@ -641,7 +641,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=41&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     92.26,
+     -5.4
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.82,
+     -5.54
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.89,
+     -5.0
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.5,
+     -4.57
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     82.21,
+     -6.18
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.82,
+     -7.23
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.96,
+     -8.27
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     74.22,
+     -10.7
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.22,
+     -12.63
+    ],
+    [
+     69.57,
+     -13.89
+    ],
+    [
+     67.5,
+     -16.68
+    ],
+    [
+     67.14,
+     -18.61
+    ],
+    [
+     67.52,
+     -20.62
+    ],
+    [
+     68.67,
+     -22.47
+    ],
+    [
+     70.47,
+     -23.84
+    ],
+    [
+     73.28,
+     -24.57
+    ],
+    [
+     76.69,
+     -25.13
+    ],
+    [
+     80.75,
+     -26.49
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001356",
@@ -657,49 +851,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=2&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.8,
-     -8.2
-    ],
-    [
-     -167.4,
-     -8.9
-    ],
-    [
-     -166.5,
-     -9.7
-    ],
-    [
-     -166.0,
-     -10.3
-    ],
-    [
-     -165.9,
-     -10.9
-    ],
-    [
-     -165.9,
-     -11.5
-    ],
-    [
-     -165.8,
-     -12.1
-    ],
-    [
-     -165.7,
-     -12.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-TC-1001355",
@@ -715,65 +867,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -887,37 +981,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -933,105 +997,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     -158.9,
-     -8.4
-    ],
-    [
-     -160.1,
-     -8.1
-    ],
-    [
-     -161.0,
-     -8.5
-    ],
-    [
-     -162.6,
-     -8.9
-    ],
-    [
-     -163.5,
-     -9.1
-    ],
-    [
-     -163.8,
-     -9.6
-    ],
-    [
-     -164.0,
-     -10.2
-    ],
-    [
-     -163.8,
-     -10.3
-    ],
-    [
-     -163.2,
-     -10.6
-    ],
-    [
-     -162.8,
-     -10.7
-    ],
-    [
-     -162.6,
-     -11.1
-    ],
-    [
-     -162.8,
-     -11.0
-    ],
-    [
-     -163.5,
-     -11.4
-    ],
-    [
-     -163.9,
-     -11.3
-    ],
-    [
-     -164.2,
-     -11.5
-    ],
-    [
-     -164.7,
-     -11.6
-    ],
-    [
-     -165.2,
-     -11.8
-    ],
-    [
-     -165.6,
-     -11.9
-    ],
-    [
-     -166.8,
-     -11.9
-    ],
-    [
-     -167.6,
-     -11.6
-    ],
-    [
-     -167.9,
-     -11.7
-    ],
-    [
-     -168.4,
-     -11.8
-    ],
-    [
-     -168.8,
-     -11.8
-    ],
-    [
-     -169.6,
-     -11.9
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001351",
@@ -1047,69 +1013,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   },
   {
    "id": "gdacs-TC-1001348",
@@ -1125,108 +1029,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001348&episodeid=24&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "PENA-26",
-   "track": [
-    [
-     -150.1,
-     11.3
-    ],
-    [
-     -151.1,
-     11.2
-    ],
-    [
-     -152.4,
-     11.4
-    ],
-    [
-     -153.3,
-     11.4
-    ],
-    [
-     -153.9,
-     11.5
-    ],
-    [
-     -154.5,
-     11.4
-    ],
-    [
-     -155.0,
-     11.5
-    ],
-    [
-     -156.1,
-     11.6
-    ],
-    [
-     -157.2,
-     11.6
-    ],
-    [
-     -157.6,
-     11.4
-    ],
-    [
-     -158.4,
-     11.3
-    ],
-    [
-     -159.5,
-     11.4
-    ],
-    [
-     -161.4,
-     11.5
-    ],
-    [
-     -162.7,
-     11.7
-    ],
-    [
-     -163.9,
-     11.7
-    ],
-    [
-     -164.7,
-     11.1
-    ],
-    [
-     -165.2,
-     10.8
-    ],
-    [
-     -166.0,
-     10.5
-    ],
-    [
-     -166.7,
-     10.1
-    ],
-    [
-     -167.7,
-     9.9
-    ],
-    [
-     -169.4,
-     9.9
-    ],
-    [
-     -170.6,
-     9.8
-    ],
-    [
-     -172.0,
-     9.8
-    ],
-    [
-     -173.4,
-     9.8
-    ]
-   ]
+   "name": "PENA-26"
   }
  ],
- "hazardsAt": "2026-12-12T15:52:33Z",
+ "hazardsAt": "2026-12-12T16:08:27Z",
  "warnings": [],
- "checked": "2026-12-12T15:52:33Z"
+ "checked": "2026-12-12T16:08:27Z"
 }
