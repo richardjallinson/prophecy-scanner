@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:40:22Z",
+ "updated": "2026-12-12T23:56:03Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -13,7 +13,7 @@
    "url": "https://www.jpost.com/israel-news/article-917956",
    "source": "Jerusalem Post",
    "published": "2026-12-12T22:39:06Z",
-   "summary": "As the evening wore on, Border Police and the Special Patrol Unit (Yasam) joined police officers in taking control of the situation and clearing the area."
+   "summary": "Police used a water cannon, stun grenades, and mounted officers to disperse the protesters. Five officers were wounded, one of them by a thrown rock."
   },
   {
    "title": "UK's Miliband congratulates FM Lapid, urges end to Gaza suffering, West Bank settler violence",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+   "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+   "source": "Fox News",
+   "published": "2026-12-12T23:47:36Z",
+   "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster."
+  },
+  {
    "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ",
    "source": "AP News",
@@ -100,6 +107,13 @@
    "source": "ABC News",
    "published": "2026-12-12T23:19:20Z",
    "summary": "Haiti is evacuating thousands from Carrefour, a city near Port-au-Prince, as international forces battle local gangs there"
+  },
+  {
+   "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUpKQjU0YzZhYjVJNk1jaU41ak5RaGpDRWh2YUFkamZ6RFduV1lydmNlUlcwSGJ3ZGI3YlZNZ3UwLVB3NDBWdDBlMmJLcHVhQW05OXJ3RUxWaVMtNXhWVlZTeDZGWU9ZSHBkem1BdS1tMkp6VUxNYVJseXo3Mlh3VTRtQ1VFZVFhTU1ITDJWWTJGMXRrMUVtYlE0TlVBTDg",
+   "source": "AP News",
+   "published": "2026-12-12T23:19:00Z",
+   "summary": ""
   },
   {
    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -137,20 +151,6 @@
    "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks."
   },
   {
-   "title": "Protest against Israel’s new government leads to arrests, and more Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg",
-   "source": "AP News",
-   "published": "2026-12-12T22:11:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
-   "source": "NBC Sports",
-   "published": "2026-12-12T21:14:49Z",
-   "summary": ""
-  },
-  {
    "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
    "url": "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237",
    "source": "CBC News",
@@ -173,6 +173,13 @@
   }
  ],
  "trump": [
+  {
+   "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUpKQjU0YzZhYjVJNk1jaU41ak5RaGpDRWh2YUFkamZ6RFduV1lydmNlUlcwSGJ3ZGI3YlZNZ3UwLVB3NDBWdDBlMmJLcHVhQW05OXJ3RUxWaVMtNXhWVlZTeDZGWU9ZSHBkem1BdS1tMkp6VUxNYVJseXo3Mlh3VTRtQ1VFZVFhTU1ITDJWWTJGMXRrMUVtYlE0TlVBTDg",
+   "source": "AP News",
+   "published": "2026-12-12T23:19:00Z",
+   "summary": ""
+  },
   {
    "title": "Trump signs short-term funding bill, averting a government shutdown",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaHk0dUt2OXBZM28tYnFlSHhBOHVaRmhUTnpTbVdoeTBWZkJQaG5SOXQ5cDhiUlFZT3U2NHJleTkzRDl3MGsyOC15SjNiSHRSdUZISFR2TDhjZFNQWWlCQ096SHZQRmVfTG55a29TTVlESm4tSWJrMnd3TzZBdVhfVjdhQ0RZeXdVUFh4X05nYmVlRUxCWXRISzV5RUw0MzFMR1psQlZhXy1zOXY3ejJTQjNn",
@@ -200,13 +207,6 @@
    "source": "CBS News",
    "published": "2026-12-12T20:18:37Z",
    "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
-  },
-  {
-   "title": "Vance to tell Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUpKQjU0YzZhYjVJNk1jaU41ak5RaGpDRWh2YUFkamZ6RFduV1lydmNlUlcwSGJ3ZGI3YlZNZ3UwLVB3NDBWdDBlMmJLcHVhQW05OXJ3RUxWaVMtNXhWVlZTeDZGWU9ZSHBkem1BdS1tMkp6VUxNYVJseXo3Mlh3VTRtQ1VFZVFhTU1ITDJWWTJGMXRrMUVtYlE0TlVBTDg",
-   "source": "AP News",
-   "published": "2026-12-12T19:10:00Z",
-   "summary": ""
   },
   {
    "title": "Outgoing GOP senators jeopardize key Trump diplomatic picks as Dem majority looms",
@@ -441,6 +441,13 @@
  ],
  "ruchina": [
   {
+   "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM",
+   "source": "CBS News",
+   "published": "2026-12-12T23:43:48Z",
+   "summary": ""
+  },
+  {
    "title": "500 applications and no luck: A top student's battle to find a job in China",
    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
    "source": "BBC News",
@@ -469,13 +476,6 @@
    "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
   },
   {
-   "title": "Trump says war in Ukraine needs to end, confident Putin will stop escalations",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM",
-   "source": "CBS News",
-   "published": "2026-12-12T20:18:37Z",
-   "summary": ""
-  },
-  {
    "title": "Trump to host China's Xi Jinping at Mar-a-Lago",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5a284Mkg1a0U3bkROeU1QcHlSeWIzcmdNWmZCTFZDeWVNc3N1VF9WdHhudFBZaGlua1NEZlBrYlpCMmVEWGFUbFRBR3hYME5NUS1QaVNn",
    "source": "Fox News",
@@ -498,7 +498,7 @@
   },
   {
    "title": "Why you can’t say no to a ‘cup of tea’ with a spy in China",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lfWGdkcFIwajkwQURlY2JnckZtU2RET3dGX1VZT1FrTV9SX1BFaVNwLWhVQzRBelQ4ZHBBbUZmNjc4VW9BSzZFalA1TjlXdHV0OWtsTlpQaUhmSDZHWlpZZFU3U1ZOQ1YwUHBzbERnb0J1NWVoNE1pNFNKSEVzZW9SZmJGNndKbUYwS3BXc2ptYnM",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNm05Y1BEMlJjQXo4ZnlteWtIZkpCbUpkNXJQV05STVZDNzdrSjV0RDQ4ZUhpbzd3WG1kVFF2UzR0M1hsZFloN2liaUM1el85ei14U3RGRDQ4TGRocjlHX01ZaXVueHZqOGtwUHBxQXY5YkpZNjZwanA0djE0UDBaVnFlMVFzZEY0UzdNQWhkS1VlQ3RSaUlVLQ",
    "source": "CNN",
    "published": "2026-12-12T05:01:21Z",
    "summary": ""
@@ -1438,7 +1438,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T23:40:22Z",
+ "hazardsAt": "2026-12-12T23:56:03Z",
  "warnings": [],
- "checked": "2026-12-12T23:40:22Z"
+ "checked": "2026-12-12T23:56:03Z"
 }
