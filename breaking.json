@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:32:01Z",
+ "updated": "2026-12-12T21:48:20Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -597,18 +597,18 @@
    "summary": ""
   },
   {
-   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0",
-   "source": "AP News",
-   "published": "2026-12-11T21:47:00Z",
-   "summary": ""
-  },
-  {
    "title": "White House weighs new industry-backed AI safety group",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE",
    "source": "Politico",
    "published": "2026-12-11T20:47:00Z",
    "summary": ""
+  },
+  {
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "source": "BBC News",
+   "published": "2026-12-11T11:15:53Z",
+   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
   }
  ],
  "notes": {
@@ -640,6 +640,9 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027\nIsraeli coalition talks turned toward 2027, and Iran moved from toward 2028 to mixed under the new fighting rule.\n\nBiggest stories\n• Gadi Eisenkot was sworn in as Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Eisenkot's coalition deal commits the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• AI-driven attacks hit unemployment systems in at least 17 states; Maryland declared an emergency. ([NBC Washington](https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/))\n• Houthi attacks on Saudi Arabia escalated, and the crown prince is skipping the G20 in Florida. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n\nProphetic markers\n• King of the north (Russia): Trump says Putin agreed to holiday truces with Ukraine and a prisoner exchange. ([CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• Kings of the east (China): documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1246,5 +1249,5 @@
  ],
  "hazardsAt": "2026-12-12T21:32:01Z",
  "warnings": [],
- "checked": "2026-12-12T21:32:01Z"
+ "checked": "2026-12-12T21:48:20Z"
 }
