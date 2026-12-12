@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:28:05Z",
+ "updated": "2026-12-12T02:43:49Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -88,11 +88,11 @@
  ],
  "world": [
   {
-   "title": "Members of Cuban regime turn to Trump for 'safe passage,' official says, amid US intervention threat",
+   "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
    "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
    "source": "Fox News",
    "published": "2026-12-12T02:07:09Z",
-   "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, per a U.S. official."
+   "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official."
   },
   {
    "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
@@ -205,7 +205,14 @@
    "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star | CNN Business",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw",
    "source": "CNN",
-   "published": "2026-12-12T00:10:47Z",
+   "published": "2026-12-12T00:10:48Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump administration’s new warning to Cuban regime",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRzcFBoTHRiSEpBZG1TTk9sbzdKVzhTa3MyenhDZW9wSl95U0hhRWhHQjliM1VSUjAyanNaVmU5c25yZU5ncVpFOWRWYVNNc3VCN2I0TERVbXZaX1JlcXdKRVRfZGZmcGtjVzJuYkZVbkZJaGNwMi15ZkRGV1JSdEZJcC1KSWxjTlN5NnlhMzRUakdOUDlfTk5ua0ozT21vandMNmwtZWlKdw",
+   "source": "NBC News",
+   "published": "2026-12-12T00:09:23Z",
    "summary": ""
   },
   {
@@ -249,13 +256,6 @@
    "source": "Fox News",
    "published": "2026-12-11T19:00:54Z",
    "summary": "An ex-Commerce export control chief says the 17-month delay in blacklisting China-linked Megaspeed may have sought to appease Nvidia CEO Jensen Huang."
-  },
-  {
-   "title": "Midterm losses spark a challenge for Trump’s RNC chair",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkE0WW12VjBuQjdjTE9HZVIwOVRyaXlpU1lkYzFkRUpOeWRGbmVnRTIzcVNCazY2UTBGcWh2YVFXc01FRFdCbUtlYTBPdjFFUWdXVUxHSER2WF93SUhEZDFBdmdnTDlfWjItZmpwSGY5ZEY3RkJTR1BsdmFCMUE1MkQwek1KbTk5WlZBN1dzN2JwbVZTTXlRaVdnbnFxNWtEWmpTeERrVDQ",
-   "source": "NBC News",
-   "published": "2026-12-11T18:33:34Z",
-   "summary": ""
   }
  ],
  "iran": [
@@ -476,6 +476,13 @@
    "summary": ""
   },
   {
+   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+   "source": "ABC News",
+   "published": "2026-12-10T19:15:22Z",
+   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
+  },
+  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -488,13 +495,6 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
-  },
-  {
-   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
-   "source": "CBC News",
-   "published": "2026-12-09T23:09:54Z",
-   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T02:28:05Z",
+ "hazardsAt": "2026-12-12T02:43:49Z",
  "warnings": [],
- "checked": "2026-12-12T02:28:05Z"
+ "checked": "2026-12-12T02:43:49Z"
 }
