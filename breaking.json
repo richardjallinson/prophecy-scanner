@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:24:00Z",
+ "updated": "2026-12-12T01:24:53Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -476,6 +476,13 @@
    "summary": ""
   },
   {
+   "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+   "source": "ABC News",
+   "published": "2026-12-10T19:15:22Z",
+   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave"
+  },
+  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493",
    "source": "CBC News",
@@ -488,13 +495,6 @@
    "source": "NPR",
    "published": "2026-12-10T13:18:59Z",
    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
-  },
-  {
-   "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024",
-   "source": "CBC News",
-   "published": "2026-12-09T23:09:54Z",
-   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country."
   }
  ],
  "ai": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T01:24:00Z",
+ "hazardsAt": "2026-12-12T01:24:53Z",
  "warnings": [],
- "checked": "2026-12-12T01:24:00Z"
+ "checked": "2026-12-12T01:24:53Z"
 }
