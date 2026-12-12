@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:25:11Z",
+ "updated": "2026-12-12T16:40:59Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-12T11:07:15Z",
    "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel."
+  },
+  {
+   "title": "Eisenkot holds first meetings with Mossad, Shin Bet chiefs, remains mum on their futures",
+   "url": "https://www.jpost.com/israel-news/article-917943",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T16:34:14Z",
+   "summary": "Pressed by The Jerusalem Post, a spokesman said that Eisenkot has not made up his mind on the issue and will grade both officials based on their actions from this point onward."
   },
   {
    "title": "PM’s office confirms Eisenkot’s first meetings with Shin Bet, Mossad chiefs",
@@ -77,16 +84,16 @@
    "source": "Times of Israel",
    "published": "2026-12-12T13:17:15Z",
    "summary": ""
-  },
-  {
-   "title": "In 1st public comments on Eisenkot government, Egypt's Sissi reaffirms commitment to peace with Israel",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
-   "source": "Times of Israel",
-   "published": "2026-12-12T12:35:09Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+   "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+   "source": "CBS News",
+   "published": "2026-12-12T16:34:15Z",
+   "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart."
+  },
   {
    "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ",
@@ -123,6 +130,13 @@
    "summary": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say."
   },
   {
+   "title": "‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQlBGbHNKLXFEQWRPalVEYkxZc05rQ1dTa3M1Rm9PRkNKQkFicjB4RUF0VU0zMnkwSzdpQ1ZYbWlTQ3BoSzdGMm1mSzQ1VHZ0V2l4UG9uOElZU0ZMQ2R4YUR5c01KTlFOc1lGNmt5V1N3VUZXd2hz",
+   "source": "CNN",
+   "published": "2026-12-12T15:22:39Z",
+   "summary": ""
+  },
+  {
    "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
    "url": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
    "source": "Fox News",
@@ -144,20 +158,6 @@
    "summary": "Protesters are gathering in 40 locations across Germany after Tuesday’s election of the first governor from a far-right party since the Nazi era, organizers say"
   },
   {
-   "title": "Massive factory blasts kill at least 11, injure more than 1,600 as officials refuse to rule out 'sabotage'",
-   "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
-   "source": "Fox News",
-   "published": "2026-12-12T14:52:57Z",
-   "summary": "The Prva Iskra Baric factory explosion killed 11 and injured more than 1,600, with the defense minister not ruling out sabotage as a possible cause."
-  },
-  {
-   "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
-   "url": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
-   "source": "CBS News",
-   "published": "2026-12-12T14:17:35Z",
-   "summary": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin."
-  },
-  {
    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
    "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
    "source": "NPR",
@@ -173,6 +173,13 @@
   }
  ],
  "trump": [
+  {
+   "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMC0yQkVwamVZUDB2RUZMWnVydWRJbnBkUDh6QkladmhjTElWZmtlVmR0dThYZlVjRHg4VU9zbWxReWxyZWhsX0gwYXUtZmlCM3RMSkdiWFNjWTdrczZ4Tlg0WURSbFhxZXhDTDF4dnlLVUdxeXlwaUR1VTR5YnJpWXItYW9UcFhwX1dHY09QcGhKRjRQeDR5bmMtcmEzbzZqYlJyQTFHUUEyMThPVGFrVnIyQWhiaGJj",
+   "source": "AP News",
+   "published": "2026-12-12T15:58:25Z",
+   "summary": ""
+  },
   {
    "title": "Trump invited world leaders to his Doral resort. Many said no.",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUMycm9SX1I1b3FNckp2alpHSjRUSjEzN0tWRWh4R0JZTHgtM2llbzVWbFE3eVZxWWNOcE1xaHZ3STNSQk0tZGNPX2pjQ0FRSDNWNmV0eHZwWk9hZnNLSmxkRENOQVp5a1dDN1Vma2FuVGo1QllSYkFrOUR5RG4xdnVqS1lkc2VkM0xzZU5aWQ",
@@ -230,6 +237,13 @@
    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
   },
   {
+   "title": "Trump appointee in State Dept. charged with stealing government data",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
+   "source": "Politico",
+   "published": "2026-12-12T02:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Behind the scenes with Kaitlan Collins: Trump administration raises national intelligence tensions as shutdown looms",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc2xmc2FLNU9iaWZGR1JfTXhwbl9jeGNBYVlRRTNsWFVCRHRTU1hwWWNTcVlKMXhzV0FaUTRPR1RpbTl3eVZLMGNmbGVTU2MwaHBpXzZnWXkwbERtcEpmRUlTTDZUYS1fbDdkV1YxYnlEdVhHZ0V6VTZxTVNOYWdEaEtDb0pCTW5QTmwxY2JvR3NrcEtOdGozbVI0bm9aSWhVRUdVaGpxbm5mMG1FNFo2VFhOMWFSOFY3U0xPMGs4cFphY3RHTWRJc2dNWXl3UnNURVVURmJzMS1EdTFJZW5wVk95R2Z6VkxHb1VlU3pLdnE",
    "source": "CNN",
@@ -241,20 +255,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF",
    "source": "NBC News",
    "published": "2026-12-12T00:34:10Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2FLZTRDQ1dfUFBCMk1HQklta3NSazNDQjkwUWpTZFFBY1poeEFBMVFjLUsxOExLcWlzb2xBd21jb3BRcVRJbS1tYzM3UWFJTEVUSXdaNzR6TGQxekdnSGxITGczS3hvR1loblBqaWp1NURZQWFrZndLTHBCWm1CMGJuYmt6SHlCMHczVG4yakxqLTcy",
-   "source": "Politico",
-   "published": "2026-12-12T00:13:00Z",
-   "summary": ""
-  },
-  {
-   "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1hvalZsY0dIRWV4bnd3cVpMZUFNY25lMEs2Z2k4akVlN1N5STU0MEVWcFkzQmpTd3oyOG9fd3hkR09IZTFTdDNUcmRYdzljQ2dfTnA4QkdSM0I0VTQyQlgtSEN3UXRua01lVlR2N2RsdUtja2s0S3lmNGdVTEs3NURPVC1Fdw",
-   "source": "CNN",
-   "published": "2026-12-12T00:09:00Z",
    "summary": ""
   }
  ],
@@ -367,18 +367,18 @@
    "summary": ""
   },
   {
+   "title": "Houthi authorities say 55 people killed in Saudi strike on north Yemen prison",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
+   "source": "Times of Israel",
+   "published": "2026-12-12T00:34:39Z",
+   "summary": ""
+  },
+  {
    "title": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt",
    "source": "CBS News",
    "published": "2026-12-11T17:09:57Z",
    "summary": ""
-  },
-  {
-   "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
-   "source": "Jerusalem Post",
-   "published": "2026-12-11T15:07:37Z",
-   "summary": "Shortly after the warnings, the Saudi-led military coalition fighting the Houthis said its air defenses had intercepted and destroyed a Houthi drone launched towards the kingdom's western region."
   },
   {
    "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
@@ -434,7 +434,7 @@
    "summary": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin."
   },
   {
-   "title": "Putin absent but still looms over G20",
+   "title": "Putin or not, Ukraine overshadows G20",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFFYUjh3RlBLd01ucExsa1AyYXJPako5YlBfdWcxeEU3emJFeGJjdHR5TVhuaXl5TElKN0tlclU0R0U4Q1RFLW41SVBkVUdQbU9Ba0FXdDh4amRBV0Y1WTlVXzJRNURyd1hMQXRpZ1pVWGhGNlFlenBZVXQxVEJpOVpvYTh3WDBZelM3Nlpxc1Q",
    "source": "Politico",
    "published": "2026-12-12T12:00:00Z",
@@ -490,18 +490,18 @@
    "summary": "Chinese officials sidestepped extending the U.S.-China trade truce expiring Jan. 10, even as Donald Trump vows renewal and big soybean purchases."
   },
   {
+   "title": "Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg",
+   "source": "NBC News",
+   "published": "2026-12-11T18:00:41Z",
+   "summary": ""
+  },
+  {
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlVfUXd5a2Z6dFJTNWx6Q0cwYnk3LUtka3FHVTFsc2VOM2ZRSlNaTEd1U1E0RzZmSW4yakZIeWRzbThQbU1XZ3BlVVhzU0didzFwZUxWaVk4Y25LZFBWeE00MFZVSUFrcUdfek5rdzZHM3RLek53R29wd1c3bE5lalY2Y2Z6SGdhbFE",
    "source": "CBC News",
    "published": "2026-12-10T14:46:10Z",
    "summary": ""
-  },
-  {
-   "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-   "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-   "source": "NPR",
-   "published": "2026-12-10T13:18:59Z",
-   "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
   },
   {
    "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
@@ -1037,5 +1037,5 @@
  ],
  "hazardsAt": "2026-12-12T16:08:27Z",
  "warnings": [],
- "checked": "2026-12-12T16:25:11Z"
+ "checked": "2026-12-12T16:40:59Z"
 }
