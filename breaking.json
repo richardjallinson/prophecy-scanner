@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:12:22Z",
+ "updated": "2026-12-12T02:28:05Z",
  "items": [
   {
    "title": "Ousted Netanyahu calls 'save our country' protest for Saturday, at same time as pro-Eisenkot rally",
@@ -7,6 +7,13 @@
    "source": "Times of Israel",
    "published": "2026-12-11T23:51:00Z",
    "summary": "Netanyahu urged supporters to rally Saturday night at the hour set for a rally backing the new government, and changed his X bio to 'the next prime minister of Israel'."
+  },
+  {
+   "title": "US Senate passes stopgap funding bill 82–14 to avoid government shutdown, sending it to Trump",
+   "url": "https://www.jpost.com/international/article-917906",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T02:15:24Z",
+   "summary": "The bill would fund most federal agencies through March 19, 2027, and provide full-year funding for military construction, veterans affairs, and the legislative branch."
   },
   {
    "title": "New York City Mayor Zohran Mamdani ‘thankful’ that Netanyahu was ousted",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-11T22:05:46Z",
    "summary": "According to police, the suspect confessed to making the posts during questioning and was released after the interview to house arrest until Monday."
-  },
-  {
-   "title": "‘The next prime minister of Israel’: Netanyahu updates X bio",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGNERkZ4aHZPdlkwZTduX2N4SnlEQjRTX3pyODF3NW1wSm9nNzF0TXFYeGppUnpCX1hxa3ZCZGlLaHdhb3ZuckkwNnBoR2VOMm9WSnIxX2luUHYwSFQta0RlZ0dBQTlRYXRMOGhtOF9BbGJxaG81U182OTFBZWhkWnk5TWZUdUF4cGFBcEFHWldZTzFFbUVlTUROYjF2a1VGNEdWX21n",
-   "source": "Times of Israel",
-   "published": "2026-12-11T21:46:00Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -93,6 +93,13 @@
    "source": "Fox News",
    "published": "2026-12-12T02:07:09Z",
    "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, per a U.S. official."
+  },
+  {
+   "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk",
+   "source": "AP News",
+   "published": "2026-12-12T01:58:00Z",
+   "summary": ""
   },
   {
    "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
@@ -128,13 +135,6 @@
    "source": "Fox News",
    "published": "2026-12-12T00:53:12Z",
    "summary": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\""
-  },
-  {
-   "title": "Judge declines to release girl accused in NYC subway clash that led to Chinese chef’s beating death",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWpMSjJvMEtNa2Zld2VxaU9Gb2JJS1FSMF9FdW16Qk5SMUNZTGVaRTJpTmlEa3FCalRkcXRhTVdoMnI0WkpMdk8yTHA4MXpjSktfOEZLeGd6S2lwdndMQmRhWUJ4UFltWGRDeDV3LTN6TDZaSjljd0FXdThfZGtPOHZqWi1Jc3pXNVpXUXJnTnZlanVEQmx3SnFqWWthQQ",
-   "source": "AP News",
-   "published": "2026-12-12T00:52:00Z",
-   "summary": ""
   },
   {
    "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles",
@@ -173,6 +173,20 @@
   }
  ],
  "trump": [
+  {
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "source": "BBC News",
+   "published": "2026-12-12T02:16:56Z",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+  },
+  {
+   "title": "Senate passes House-approved spending bill to avoid government shutdown",
+   "url": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/",
+   "source": "CBS News",
+   "published": "2026-12-12T02:12:59Z",
+   "summary": "The Senate on Friday passed a House-approved government funding bill before the shutdown deadline. The legislation now goes to President Trump for signature. Caitlin Huey-Burns reports."
+  },
   {
    "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
    "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
@@ -216,13 +230,6 @@
    "summary": ""
   },
   {
-   "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXdhaGVFUW0zQmpGSGNqTTFIRUt5ajFyRTY0bWdzd3huTHQ3THQxcXRUVW5OeWF3c3NzRVp1MW41bTdrWTg5TlM2aEc4RkVrOUlnUWFpYUtRNzJwcHV5MnlQdVVCQWNkRVVhR01jWVE2cU1ELVYwMU1sdDlJclFBYTJ0LVVsU2lmMGpRZTF4TXVRelF3WGVYRW4yYm1nOHpEeVE3NWtDNU1ldw",
-   "source": "AP News",
-   "published": "2026-12-11T21:56:00Z",
-   "summary": ""
-  },
-  {
    "title": "What does Israel's new leader mean for the US and Trump?",
    "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o",
    "source": "BBC News",
@@ -230,11 +237,11 @@
    "summary": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next."
   },
   {
-   "title": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-   "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
-   "source": "CBS News",
-   "published": "2026-12-11T21:29:51Z",
-   "summary": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada."
+   "title": "Supreme Court to decide if Trump’s top prosecutors can serve without Senate confirmation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjloU2EwU2l2OGkyamRvQ3ZkTUUtQjJlMmkxQUJWQTFUVk5hNFkwOWtPYnhvWGdtREhBamYyd3JLUHZhSXJVaEZlMHQzTDRzMnVTd1BKd0swLVNKd3k1VDBRVm9kR3lSMlo3UkZtOXVNamdvVVgtall6Q0tHN2FIUVMycTZjM1l5cXNkbXQyYlg5VklXUFAtMWtqSXhmQXhkMlQxdl9Idw",
+   "source": "CNN",
+   "published": "2026-12-11T21:06:49Z",
+   "summary": ""
   },
   {
    "title": "Top Trump advisor under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
@@ -249,13 +256,6 @@
    "source": "NBC News",
    "published": "2026-12-11T18:33:34Z",
    "summary": ""
-  },
-  {
-   "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
-   "url": "https://abcnews.com/Politics/wireStory/trump-mixes-properties-presidency-g20-decry-bad-optics-138844829",
-   "source": "ABC News",
-   "published": "2026-12-11T14:24:48Z",
-   "summary": "President Donald Trump is hosting world leaders at his Miami-area golf course next week, and it shows how the former real estate mogul has mixed his personal properties with the trappings of the presidency"
   }
  ],
  "iran": [
@@ -1414,7 +1414,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T02:12:22Z",
+ "hazardsAt": "2026-12-12T02:28:05Z",
  "warnings": [],
- "checked": "2026-12-12T02:12:22Z"
+ "checked": "2026-12-12T02:28:05Z"
 }
