@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:07:51Z",
+ "updated": "2026-12-12T19:23:43Z",
  "items": [
   {
    "title": "Egypt's president Sissi reaffirms commitment to 1979 peace with Israel after Eisenkot becomes PM",
@@ -7,6 +7,20 @@
    "source": "Times of Israel",
    "published": "2026-12-12T11:07:15Z",
    "summary": "In his first public comments on Israel's new government, Egypt's president said Cairo remains committed to the peace treaty with Israel."
+  },
+  {
+   "title": "WATCH: Netanyahu's camp protests at Kaplan as bereaved families rally for Eisenkot gov't nearby",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T19:08:37Z",
+   "summary": "Netanyahu called his supporters to Kaplan Street, long a symbol of protests against him, as bereaved families rallied for the new government hundreds of meters away."
+  },
+  {
+   "title": "Thousands take part in separate pro- and anti-government rallies in central Tel Aviv",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITldNcFpqbE5sczZ2Z3h4QTV0Q1JjX3RLS3pwb2ctd0tGVTZ3elZCNlpzNzZGMW9yWDYxdzkxTUgzYkEzWUZyTjh6VG1kU3M1azVVOFU3SFFwSmUyRXVyWWJmNi1UTEk",
+   "source": "Times of Israel",
+   "published": "2026-12-12T19:00:19Z",
+   "summary": ""
   },
   {
    "title": "Strikes in Gaza said to kill 15, including girl; IDF says terror operatives targeted",
@@ -21,13 +35,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T18:12:57Z",
    "summary": "Huckabee told Newsmax the Israelis behind attacks are a \"tiny, tiny fraction\" of West Bank residents, but that the violence is \"a huge problem.\""
-  },
-  {
-   "title": "Hundreds begin gathering in Tel Aviv for pro-Eisenkot government rally",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdGw5M2tXaXQ1cjRsY2tJSFZjX2pnNERwa1pNbFppYVZpSWhjQmVzR1J5M09fbkRtWXQ5bGpKSGpiMWVKVkFjNmZtLW9YMDFseWlCX0xlYTdEX3IxUjg3UTF6YXRCVEZWUnVlbGxiX2hzMkRLdzVxbEJwYzB1c0g3Y2NCWUN5YWozQWFwVmc2YzNMU3NFR3pyeGFyR240Q0cxVUN6VENFQ1lhdXJHQ3FWN2pGSGhOWnM",
-   "source": "Times of Israel",
-   "published": "2026-12-12T18:12:15Z",
-   "summary": ""
   },
   {
    "title": "US reaffirms Saudi nuclear deal hinges on Abraham Accords, no date set for Trump-Eisenkot meeting",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T16:34:14Z",
    "summary": "Pressed by The Post, a spokesman said the prime minister has not yet made a decision and will assess both officials' fitness to remain in office based on their actions going forward."
-  },
-  {
-   "title": "Pro- and anti-government rallies set to converge tonight in central Tel Aviv",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEVjU09HRlluUU42Y29iZktNZDVsaG1Zd3lfekhyQ3Q1SFRPLS12cG5YNk80NjI3dzZQcUh3T29HNnItb2JLMnctdm5FYjZOcTc3R1JPalFKRDBPV2NhRXI1dnpyUDhWcHQ2UXJxdVdxXzdaMC1BVDV2bTdJYldkTzJGQzMtWGI5X1loN1hjQXFwTFVZRndqejItU0hUUlhCVnlja3N5b1ZnNVlTQVktZXBHZmtCLWVYaVNKY0FB",
-   "source": "Times of Israel",
-   "published": "2026-12-12T16:17:15Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -174,18 +174,18 @@
  ],
  "trump": [
   {
+   "title": "Government shutdown averted as Trump signs short-term funding bill",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "source": "CBS News",
+   "published": "2026-12-12T19:21:21Z",
+   "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown."
+  },
+  {
    "title": "Senate passes funding bill to avert US government shutdown",
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
    "source": "BBC News",
    "published": "2026-12-12T18:35:31Z",
    "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
-  },
-  {
-   "title": "Government shutdown averted as Trump signs short-term funding bill",
-   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-   "source": "CBS News",
-   "published": "2026-12-12T18:02:33Z",
-   "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown."
   },
   {
    "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
@@ -237,13 +237,6 @@
    "summary": "For 20 years, the U.S. National Oceanic and Atmospheric Administration funded the Arctic Report Card, an annual deep-dive on the impacts of climate change in the North. This year, however, that came to a sudden and screeching halt.…"
   },
   {
-   "title": "Trump appointee in State Dept. charged with stealing government data",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRhY25qbVE2bHQ4TmlZVTlfNENGQS1UTEtBN1FtdUt3ZDlYZVNtWlA0eVl5SndPdGdWc0F1cE5FQzMySE8zXy1iN3VFLVZWT3J1eHloX2pIcjZxdkRpeE5vZklmdm0tY1ZHeDQ2ZGZ0eGc3bFBFOUliSUs1X2V6OUt3",
-   "source": "Politico",
-   "published": "2026-12-12T02:34:00Z",
-   "summary": ""
-  },
-  {
    "title": "Behind the scenes with Kaitlan Collins: Trump administration raises national intelligence tensions as shutdown looms",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc2xmc2FLNU9iaWZGR1JfTXhwbl9jeGNBYVlRRTNsWFVCRHRTU1hwWWNTcVlKMXhzV0FaUTRPR1RpbTl3eVZLMGNmbGVTU2MwaHBpXzZnWXkwbERtcEpmRUlTTDZUYS1fbDdkV1YxYnlEdVhHZ0V6VTZxTVNOYWdEaEtDb0pCTW5QTmwxY2JvR3NrcEtOdGozbVI0bm9aSWhVRUdVaGpxbm5mMG1FNFo2VFhOMWFSOFY3U0xPMGs4cFphY3RHTWRJc2dNWXl3UnNURVVURmJzMS1EdTFJZW5wVk95R2Z6VkxHb1VlU3pLdnE",
    "source": "CNN",
@@ -255,6 +248,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF",
    "source": "NBC News",
    "published": "2026-12-12T00:34:10Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2FLZTRDQ1dfUFBCMk1HQklta3NSazNDQjkwUWpTZFFBY1poeEFBMVFjLUsxOExLcWlzb2xBd21jb3BRcVRJbS1tYzM3UWFJTEVUSXdaNzR6TGQxekdnSGxITGczS3hvR1loblBqaWp1NURZQWFrZndLTHBCWm1CMGJuYmt6SHlCMHczVG4yakxqLTcy",
+   "source": "Politico",
+   "published": "2026-12-12T00:13:00Z",
    "summary": ""
   }
  ],
@@ -626,12 +626,12 @@
    "headline": "Tropical Cyclone BERTRAND-27",
    "summary": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
    "place": "",
-   "lon": 71.22,
-   "lat": -12.63,
-   "at": "2026-12-12T12:00:00Z",
+   "lon": 70.44,
+   "lat": -13.14,
+   "at": "2026-12-12T18:00:00Z",
    "from": "2026-12-03T06:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=41&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=42&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
    "name": "BERTRAND-27",
@@ -661,12 +661,12 @@
      -5.8
     ],
     [
-     88.46,
-     -5.82
-    ],
-    [
      87.82,
      -5.54
+    ],
+    [
+     87.52,
+     -5.41
     ],
     [
      87.28,
@@ -709,10 +709,6 @@
      -4.44
     ],
     [
-     83.36,
-     -4.71
-    ],
-    [
      83.25,
      -5.06
     ],
@@ -731,6 +727,10 @@
     [
      80.74,
      -6.57
+    ],
+    [
+     80.41,
+     -6.68
     ],
     [
      80.14,
@@ -755,10 +755,6 @@
     [
      78.57,
      -8.06
-    ],
-    [
-     77.96,
-     -8.27
     ],
     [
      77.42,
@@ -789,44 +785,48 @@
      -11.94
     ],
     [
-     71.22,
-     -12.63
+     71.31,
+     -12.53
     ],
     [
-     69.57,
-     -13.89
+     70.44,
+     -13.14
     ],
     [
-     67.5,
-     -16.68
+     68.88,
+     -14.45
     ],
     [
-     67.14,
-     -18.61
+     67.83,
+     -15.9
     ],
     [
-     67.52,
-     -20.62
+     67.26,
+     -17.54
     ],
     [
-     68.67,
-     -22.47
+     68.06,
+     -21.55
     ],
     [
-     70.47,
-     -23.84
+     69.49,
+     -23.18
     ],
     [
-     73.28,
-     -24.57
+     71.68,
+     -24.23
     ],
     [
-     76.69,
-     -25.13
+     74.97,
+     -24.81
     ],
     [
-     80.75,
-     -26.49
+     78.53,
+     -25.66
+    ],
+    [
+     83.13,
+     -27.38
     ]
    ]
   },
@@ -1413,7 +1413,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-12T19:07:51Z",
+ "hazardsAt": "2026-12-12T19:23:43Z",
  "warnings": [],
- "checked": "2026-12-12T19:07:51Z"
+ "checked": "2026-12-12T19:23:43Z"
 }
