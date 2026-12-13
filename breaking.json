@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:27:30Z",
+ "updated": "2026-12-13T00:43:07Z",
  "items": [
   {
    "title": "24 arrested as police work to clear right-wing protesters on Tel Aviv highway; 5 officers injured",
@@ -9,6 +9,13 @@
    "summary": "Police used a water cannon to clear protesters from the Ayalon Highway in what they called a riot; five officers were hurt. Netanyahu said he was 'proud' and 'we are just getting started.'"
   },
   {
+   "title": "Inside Jenin: How the former terrorism capital of the West Bank is changing after IDF intervention",
+   "url": "https://www.jpost.com/middle-east/article-917960",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T00:32:54Z",
+   "summary": "Since Israel's political leadership ordered the closure of the Seam Line crossings, Jenin Governor Kamal Abu al-Rub has been grappling with several economic blows, including skyrocketing unemployment."
+  },
+  {
    "title": "In video played at protest, Netanyahu urges supporters to 'rise up and make your voices heard' against 'government of deception'",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXAyem5Uc0FmZEF6dFZ4ZWNWa2xhandwOUx0Vnp4bTluTkNwSU9XOEo4cEp0clFtMEZHZ3hnUDhWUkdHWnN2WE9JbHJyMWdZQUpHaDVqbWt2NjVTTHNPUm9KeFo5NGNrQlIzVWFCeG5iZXF3bmV0Rm0teXdIUTJta2xTUFBXQUNKdGlEUktVUjlVR0pycndJZWNVWm5xM2NPekx1SU9ENF9ZYXhfT0w2Y01kNVY4VHJVQUJvT0FKRG4",
    "source": "Times of Israel",
@@ -16,11 +23,11 @@
    "summary": ""
   },
   {
-   "title": "WATCH: Sixteen arrested as pro-Netanyahu protests turn violent on Tel Aviv's Ayalon Highway",
+   "title": "WATCH: Thirty arrested as pro-Netanyahu protests turn violent on Tel Aviv's Ayalon Highway",
    "url": "https://www.jpost.com/israel-news/article-917956",
    "source": "Jerusalem Post",
    "published": "2026-12-12T22:39:06Z",
-   "summary": "Police used a water cannon, stun grenades, and mounted officers to disperse the protesters. Five officers were wounded, one of them by a thrown rock."
+   "summary": "Police used a water cannon, stun grenades, and mounted officers to disperse the protesters. Five officers were wounded, one of them by a thrown rock. At 2:30 a.m. on Sunday, the Ayalon was cleared."
   },
   {
    "title": "UK's Miliband congratulates FM Lapid, urges end to Gaza suffering, West Bank settler violence",
@@ -34,13 +41,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n",
    "source": "Times of Israel",
    "published": "2026-12-12T22:18:45Z",
-   "summary": ""
-  },
-  {
-   "title": "Strikes in Gaza said to kill 15, including girl; IDF says terror operatives targeted",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNajBveVdFTzlra1BZZmtIZzNVOVdKMld6YnU3WmpFak1sdlpZOXhfclJCaGpXQkFJMExUbHhnNkRGMFlJMVZyOFhodjZhUk5Eem1nQ3lIYmxLOWM1UmxLOGNYZUFsVUxNX0s5Ym9hM05CSFBpdTVEaDBXUE9NdGJCU3dCZmZGZ3dUb294WXlKQzg2QXFNX3dwb3p4OUI0UGJmd2JqUU1OR1ZhWnpmVXF6dGU2OA",
-   "source": "Times of Israel",
-   "published": "2026-12-12T21:23:00Z",
    "summary": ""
   },
   {
@@ -260,18 +260,18 @@
  ],
  "iran": [
   {
-   "title": "Voices from the Arab press: Neo-Zionism, US-Iran blockades, and Hezbollah's clash with the state",
-   "url": "https://www.jpost.com/middle-east/article-917718",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T09:01:02Z",
-   "summary": "A weekly selection of opinions and analyses from the Arab media around the world."
-  },
-  {
    "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
    "url": "https://www.jpost.com/middle-east/article-917911",
    "source": "Jerusalem Post",
    "published": "2026-12-12T06:16:08Z",
    "summary": "US President Donald Trump said that the US had control over the Strait of Hormuz, adding that the naval blockade had denied Tehran of over $30 billion in oil revenue."
+  },
+  {
+   "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-917910",
+   "source": "Jerusalem Post",
+   "published": "2026-12-12T04:36:14Z",
+   "summary": "US President Donald Trump’s administration offered to deliver roughly $300 million in American-made pharmaceuticals to Iran, with the UAE funding up to $200 million."
   },
   {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
@@ -514,7 +514,7 @@
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw",
    "source": "AP News",
-   "published": "2026-12-10T16:55:00Z",
+   "published": "2026-12-10T15:13:54Z",
    "summary": ""
   }
  ],
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-13T00:27:30Z",
+ "hazardsAt": "2026-12-13T00:43:07Z",
  "warnings": [],
- "checked": "2026-12-13T00:27:30Z"
+ "checked": "2026-12-13T00:43:07Z"
 }
