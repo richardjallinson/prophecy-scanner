@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:28:23Z",
+ "updated": "2026-12-13T23:44:06Z",
  "items": [
   {
    "title": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
@@ -116,6 +116,13 @@
    "summary": ""
   },
   {
+   "title": "Pope Leo announces first batch of cardinals",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0Z1WVoyZjVDclBwMTZrZG5nN0k0RXFiYWFJOGtrc2lLVzZMbzBRdGdrLVpySkp3QXZjdThMRGMtbktRY0h1eTgxYU5uQ2k4T29VUlB0cE50dHBUOWk2RE1qcmMydXVYT0VraFRLUHpGVXZpaTN2RGtCQ0xhdmlEa1NUTVJEREhoNTJj",
+   "source": "CNN",
+   "published": "2026-12-13T22:49:00Z",
+   "summary": ""
+  },
+  {
    "title": "What to know as Trump prepares to host G20 summit at Doral resort",
    "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
    "source": "CBS News",
@@ -151,25 +158,18 @@
    "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope."
   },
   {
+   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
+   "source": "NBC Sports",
+   "published": "2026-12-13T21:58:10Z",
+   "summary": ""
+  },
+  {
    "title": "DNC chooses Philadelphia for 2028 convention",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s",
    "source": "CNN",
    "published": "2026-12-13T21:53:13Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures",
-   "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055",
-   "source": "CBC News",
-   "published": "2026-12-13T21:26:02Z",
-   "summary": "Israeli Prime Minister Gadi Eisenkot says his new government will launch a long-sought inquiry this week into the security failures that preceded the Hamas-led attack on Oct. 7, 2023, the deadliest day in Israel's history."
-  },
-  {
-   "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-   "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
-   "source": "Fox News",
-   "published": "2026-12-13T21:15:05Z",
-   "summary": "Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems."
   }
  ],
  "trump": [
@@ -1259,72 +1259,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-13T23:28:23Z",
+ "hazardsAt": "2026-12-13T23:44:06Z",
  "warnings": [],
- "checked": "2026-12-13T23:28:23Z"
+ "checked": "2026-12-13T23:44:06Z"
 }
