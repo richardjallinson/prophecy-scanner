@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:23:09Z",
+ "updated": "2026-12-13T10:38:51Z",
  "items": [
   {
    "title": "24 arrested as police work to clear right-wing protesters on Tel Aviv highway; 5 officers injured",
@@ -7,6 +7,20 @@
    "source": "Times of Israel",
    "published": "2026-12-12T22:56:00Z",
    "summary": "Police used a water cannon to clear protesters from the Ayalon Highway in what they called a riot; five officers were hurt. Netanyahu said he was 'proud' and 'we are just getting started.'"
+  },
+  {
+   "title": "Iranian-born deputy FM outlines Eisenkot's Iran priorities, calls for downfall of Islamic Republic",
+   "url": "https://www.jpost.com/israel-news/article-918000",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T10:38:06Z",
+   "summary": "Deborah Sharifian Bachar, born Nazanin Sharifian in Tehran in 1982 to Iranian Jewish parents, moved to Israel with her family at the age of seven after they were smuggled out."
+  },
+  {
+   "title": "'A racist, hate-filled campaign': Ben Ari condemns protests against Eisenkot's government",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918001",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T10:30:28Z",
+   "summary": "Ben Ari rejected comparisons with judicial overhaul protests, criticized Ben-Gvir's conduct, and welcomed plans to establish an October 7 state commission of inquiry."
   },
   {
    "title": "Rahat man arrested in Gaza with drugs he smuggled into Strip — police",
@@ -70,23 +84,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-13T08:35:49Z",
    "summary": "The move allows the three ministers to retain their cabinet positions while enabling the next candidates on their respective party lists to enter the Knesset."
-  },
-  {
-   "title": "State workers launch general strike over wage dispute, disrupting border crossings, tax services",
-   "url": "https://www.jpost.com/israel-news/article-917983",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T08:13:23Z",
-   "summary": "The Histadrut accused the Finance Ministry of abandoning previous agreements, while hoteliers warned that the strike could paralyze Eilat's tourism industry."
-  },
-  {
-   "title": "'You have friends in Europe': Lawmakers confront growing hostility toward Israel",
-   "url": "https://www.jpost.com/israel-news/article-917982",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T08:10:44Z",
-   "summary": "One Dutch lawmaker arrived angry with his own government. Yair Lapid used the same gathering to argue that Israeli policy was responsible for much of the damage."
   }
  ],
  "world": [
+  {
+   "title": "At least 13 dead, more than 1,700 injured in blasts at explosives factory",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "source": "CBS News",
+   "published": "2026-12-13T10:27:18Z",
+   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
+  },
   {
    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
    "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
@@ -107,6 +114,13 @@
    "source": "ABC News",
    "published": "2026-12-13T09:33:54Z",
    "summary": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state"
+  },
+  {
+   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
+   "source": "NBC Sports",
+   "published": "2026-12-13T09:12:52Z",
+   "summary": ""
   },
   {
    "title": "New law bans Japanese princess from becoming empress, prompting protests",
@@ -156,20 +170,6 @@
    "source": "CNN",
    "published": "2026-12-13T05:50:10Z",
    "summary": ""
-  },
-  {
-   "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
-   "source": "BBC News",
-   "published": "2026-12-13T04:13:21Z",
-   "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
-  },
-  {
-   "title": "At least 11 dead, more than 1,700 injured in blasts at explosives factory",
-   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-   "source": "CBS News",
-   "published": "2026-12-13T03:20:37Z",
-   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
   }
  ],
  "trump": [
@@ -260,6 +260,13 @@
  ],
  "iran": [
   {
+   "title": "Iranian-born deputy FM outlines Eisenkot's Iran priorities, calls for downfall of Islamic Republic",
+   "url": "https://www.jpost.com/israel-news/article-918000",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T10:38:06Z",
+   "summary": "Deborah Sharifian Bachar, born Nazanin Sharifian in Tehran in 1982 to Iranian Jewish parents, moved to Israel with her family at the age of seven after they were smuggled out."
+  },
+  {
    "title": "Iran says three tankers hit naval mines in Strait of Hormuz",
    "url": "https://www.jpost.com/middle-east/article-917989",
    "source": "Jerusalem Post",
@@ -274,11 +281,11 @@
    "summary": ""
   },
   {
-   "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
-   "url": "https://www.jpost.com/middle-east/article-917911",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T06:16:08Z",
-   "summary": "US President Donald Trump said that the US had control over the Strait of Hormuz, adding that the naval blockade had denied Tehran of over $30 billion in oil revenue."
+   "title": "Houthis say at least 41 killed in Saudi strike on prison run by the Iran-backed rebels in north Yemen",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcndrSmNocmFQSXpzbnpGWURvLXpOX2lsWWM3MUppVi05enhFMnd0Q2VTQzVhbUc2VWhqc3pGaE5HMzFLei1SMWt3eUtFajRfTzRrSHBYVDVHNDZQcmhCNVhZS3hxQzl0Y3BaWkQySEVGVEFVVkFVNXpRdnY2RjU4WFlFWHI1MkpJajdHbFhFMGdyUF9NdTc0X0R0Ui04Z0wwWkhqSFoxc0xrUDIzdDdtbHZTQ1lRZmVLNld5TmFsMUpvSzhMeE0xRmVuTERRQzZielBwVw",
+   "source": "Times of Israel",
+   "published": "2026-12-12T10:49:19Z",
+   "summary": ""
   },
   {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
@@ -335,13 +342,6 @@
    "source": "Fox News",
    "published": "2026-12-10T11:00:11Z",
    "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
-  },
-  {
-   "title": "Thune readies vote on House funding patch amid Iran stalemate",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU",
-   "source": "Politico",
-   "published": "2026-12-10T00:48:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -365,6 +365,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T19:44:39Z",
    "summary": "Yemen’s Houthi-run Saba news agency reported Saturday that at least 55 people were killed and 27 injured in Friday Saudi airstrikes on a security detention facility in northern Saada."
+  },
+  {
+   "title": "Saudi source denies report Trump holding up nuclear deal until kingdom normalizes ties with Israel",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdjJtRHZaRUhsZkd0eGcxcUxmWWJrVUI0WC1MQmw1Q1dLY0Z4bjlBc1lDTEhHRVFvWFZxNUVtSkdBRXg2SlFxTGdhNFVpQ1BfWG5Lc0J5MXBkRnE4ZlYzNUROTHNzYXo5S1FtdGNaQjEtYmU0aGl0M1JRVVkxa2FTVmtINS1vcUpxaGx3T0JkS0NPM0lFSVE1MmtBNURWOWlkMWQtcHlVTktTZ1dJaVJNYlhRcUx2RzdTck50ZFNkWGljMFFhSWhJUFhDdFdlaUoyUzFYSl9lem1NUVRl",
+   "source": "Times of Israel",
+   "published": "2026-12-12T13:42:15Z",
+   "summary": ""
   },
   {
    "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
@@ -625,9 +632,6 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027\nIsraeli coalition talks turned toward 2027, and Iran moved from toward 2028 to mixed under the new fighting rule.\n\nBiggest stories\n• Gadi Eisenkot was sworn in as Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Eisenkot's coalition deal commits the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• AI-driven attacks hit unemployment systems in at least 17 states; Maryland declared an emergency. ([NBC Washington](https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/))\n• Houthi attacks on Saudi Arabia escalated, and the crown prince is skipping the G20 in Florida. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n\nProphetic markers\n• King of the north (Russia): Trump says Putin agreed to holiday truces with Ukraine and a prisoner exchange. ([CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• Kings of the east (China): documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -643,201 +647,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=44&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     92.26,
-     -5.4
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.82,
-     -5.54
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.89,
-     -5.0
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.5,
-     -4.57
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     82.21,
-     -6.18
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     79.82,
-     -7.23
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.96,
-     -8.27
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     74.22,
-     -10.7
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.29,
-     -12.53
-    ],
-    [
-     70.47,
-     -13.12
-    ],
-    [
-     69.6,
-     -13.82
-    ],
-    [
-     68.68,
-     -14.07
-    ],
-    [
-     67.86,
-     -15.18
-    ],
-    [
-     67.31,
-     -16.7
-    ],
-    [
-     67.24,
-     -18.66
-    ],
-    [
-     68.82,
-     -22.52
-    ],
-    [
-     70.02,
-     -23.38
-    ],
-    [
-     72.21,
-     -23.73
-    ],
-    [
-     74.9,
-     -24.02
-    ],
-    [
-     79.36,
-     -24.47
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001356",
@@ -853,57 +663,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -166.2,
-     -9.6
-    ],
-    [
-     -166.0,
-     -10.4
-    ],
-    [
-     -166.0,
-     -11.1
-    ],
-    [
-     -166.2,
-     -11.8
-    ],
-    [
-     -166.2,
-     -12.3
-    ],
-    [
-     -166.1,
-     -12.5
-    ],
-    [
-     -166.3,
-     -12.4
-    ],
-    [
-     -166.9,
-     -12.0
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -975,65 +735,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1049,33 +751,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1091,7 +767,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1188,7 +894,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-13T10:06:53Z",
+ "hazardsAt": "2026-12-13T10:38:51Z",
  "warnings": [],
- "checked": "2026-12-13T10:23:09Z"
+ "checked": "2026-12-13T10:38:51Z"
 }
