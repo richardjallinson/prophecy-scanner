@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:13:30Z",
+ "updated": "2026-12-13T08:29:18Z",
  "items": [
   {
    "title": "24 arrested as police work to clear right-wing protesters on Tel Aviv highway; 5 officers injured",
@@ -9,7 +9,14 @@
    "summary": "Police used a water cannon to clear protesters from the Ayalon Highway in what they called a riot; five officers were hurt. Netanyahu said he was 'proud' and 'we are just getting started.'"
   },
   {
-   "title": "‘It Is a Policy Crisis’: Israel’s strained European ties draw competing diagnoses",
+   "title": "State workers launch general strike over wage dispute, disrupting border crossings, tax services",
+   "url": "https://www.jpost.com/israel-news/article-917983",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T08:13:23Z",
+   "summary": "The Histadrut accused the Finance Ministry of abandoning previous agreements, while hoteliers warned that the strike could paralyze Eilat's tourism industry."
+  },
+  {
+   "title": "'You have friends in Europe': Lawmakers confront growing hostility toward Israel",
    "url": "https://www.jpost.com/israel-news/article-917982",
    "source": "Jerusalem Post",
    "published": "2026-12-13T08:10:44Z",
@@ -42,13 +49,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-13T06:32:57Z",
    "summary": "Israel has won key military battles but is losing ground diplomatically. Here are the first 10 steps an Eisenkot government could take to restore alliances, legitimacy, and long-term security."
-  },
-  {
-   "title": "Judge deals blow to Trump's Washington golf course project",
-   "url": "https://www.jpost.com/international/article-917975",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T06:22:17Z",
-   "summary": "US District Judge Ana Reyes ordered the administration to keep East Potomac Park, which includes a public golf course and a popular recreation loop, open to the public while litigation is pending."
   },
   {
    "title": "Arab lawmakers urge Eisenkot to combat incitement following racist chants at pro-Netanyahu protest",
@@ -87,6 +87,13 @@
   }
  ],
  "world": [
+  {
+   "title": "For 120 runners, a spin through an IKEA store in London becomes a real marathon",
+   "url": "https://abcnews.com/International/wireStory/120-runners-spin-ikea-store-london-real-marathon-138882883",
+   "source": "ABC News",
+   "published": "2026-12-13T08:13:05Z",
+   "summary": "A unique marathon is taking place at an IKEA store in London"
+  },
   {
    "title": "Belgian museum celebrates cats past and present for a purr-fect weekend getaway",
    "url": "https://abcnews.com/International/wireStory/belgian-museum-celebrates-cats-past-present-purr-fect-138882782",
@@ -130,13 +137,6 @@
    "summary": ""
   },
   {
-   "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
-   "url": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-   "source": "ABC News",
-   "published": "2026-12-13T05:05:05Z",
-   "summary": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state"
-  },
-  {
    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
    "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
    "source": "BBC News",
@@ -158,10 +158,10 @@
    "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
   },
   {
-   "title": "Nationwide rallies call for justice for Jacky Liang",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTXdCY0Q5V2l3eGszb1A5NWExYlRkbzg4azhXSmF0Q1BQc0F6LTkyRXc4MExNRTlNVVFTRnNLQWJXaDFDREdVWnNmSU00VFBLclowVXZNZDZBMGxZTDZqUGlUQnpmRjBnUWtmY3pLRVZLYThnWUpRWmxuS3h5MTU5akk0bHdUOTBlSGhnWWhaMndBWll1OGotQl9Xb3haZjhWVS1J",
+   "title": "Dec. 12: Guard hailed as hero, Serbian explosives blast",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZTZDUG8yUjlWbGI4WmxfeEpyWS1XX0N6TlM1NjlZSXVDcXVBVjduVkNFWHcyVXlPOEZpUk1zUmtTeFJVLURiZmpMd1NzcUVOS0VMaXRRZTRUcENGS1ZLY0hORWRPbW5TRUdJQUc5U3RSdlFTVy1wZ1gxR0JBZVh1U3BGU2RfVV9yYnRLd2VLRHZvLVo1ajNyTWFWdkZobk9YWnc",
    "source": "NBC News",
-   "published": "2026-12-13T02:32:09Z",
+   "published": "2026-12-13T02:37:36Z",
    "summary": ""
   },
   {
@@ -513,6 +513,13 @@
    "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI."
   },
   {
+   "title": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+   "url": "https://www.jpost.com/diaspora/antisemitism/article-917981",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T07:53:49Z",
+   "summary": "Anthropic reported the threatening messages to federal authorities, renewing questions over AI companies' responsibility to identify and report potential threats."
+  },
+  {
    "title": "Cyberattacks are ravaging the world. And AI is just getting started",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c",
    "source": "CNN",
@@ -581,13 +588,6 @@
    "source": "Politico",
    "published": "2026-12-11T20:47:00Z",
    "summary": ""
-  },
-  {
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "source": "BBC News",
-   "published": "2026-12-11T11:15:53Z",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
   }
  ],
  "notes": {
@@ -625,9 +625,6 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027\nIsraeli coalition talks turned toward 2027, and Iran moved from toward 2028 to mixed under the new fighting rule.\n\nBiggest stories\n• Gadi Eisenkot was sworn in as Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Eisenkot's coalition deal commits the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• AI-driven attacks hit unemployment systems in at least 17 states; Maryland declared an emergency. ([NBC Washington](https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/))\n• Houthi attacks on Saudi Arabia escalated, and the crown prince is skipping the G20 in Florida. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n\nProphetic markers\n• King of the north (Russia): Trump says Putin agreed to holiday truces with Ukraine and a prisoner exchange. ([CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• Kings of the east (China): documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -853,53 +850,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=3&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.5,
-     -8.7
-    ],
-    [
-     -166.6,
-     -9.5
-    ],
-    [
-     -166.4,
-     -10.3
-    ],
-    [
-     -166.3,
-     -10.9
-    ],
-    [
-     -166.3,
-     -11.4
-    ],
-    [
-     -166.3,
-     -11.8
-    ],
-    [
-     -166.5,
-     -12.1
-    ],
-    [
-     -166.9,
-     -12.1
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -971,65 +922,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1045,33 +938,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1087,37 +954,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1133,105 +970,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     -158.9,
-     -8.4
-    ],
-    [
-     -160.1,
-     -8.1
-    ],
-    [
-     -161.0,
-     -8.5
-    ],
-    [
-     -162.6,
-     -8.9
-    ],
-    [
-     -163.5,
-     -9.1
-    ],
-    [
-     -163.8,
-     -9.6
-    ],
-    [
-     -164.0,
-     -10.2
-    ],
-    [
-     -163.8,
-     -10.3
-    ],
-    [
-     -163.2,
-     -10.6
-    ],
-    [
-     -162.8,
-     -10.7
-    ],
-    [
-     -162.6,
-     -11.1
-    ],
-    [
-     -162.8,
-     -11.0
-    ],
-    [
-     -163.5,
-     -11.4
-    ],
-    [
-     -163.9,
-     -11.3
-    ],
-    [
-     -164.2,
-     -11.5
-    ],
-    [
-     -164.7,
-     -11.6
-    ],
-    [
-     -165.2,
-     -11.8
-    ],
-    [
-     -165.6,
-     -11.9
-    ],
-    [
-     -166.8,
-     -11.9
-    ],
-    [
-     -167.6,
-     -11.6
-    ],
-    [
-     -167.9,
-     -11.7
-    ],
-    [
-     -168.4,
-     -11.8
-    ],
-    [
-     -168.8,
-     -11.8
-    ],
-    [
-     -169.6,
-     -11.9
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001351",
@@ -1247,72 +986,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-13T07:57:34Z",
+ "hazardsAt": "2026-12-13T08:29:18Z",
  "warnings": [],
- "checked": "2026-12-13T08:13:30Z"
+ "checked": "2026-12-13T08:29:18Z"
 }
