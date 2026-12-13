@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:56:49+00:00",
+ "updated": "2026-12-13T23:52:30+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1631,6 +1631,59 @@
     "why": "Russia has added a new heavy nuclear missile to its forces."
    },
    "id": "2026-12-13-0652"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "change": 0,
+   "day": "Dec 13",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sun Dec 13, 6:51 PM EST",
+   "reading": 65,
+   "reason": "Trump is expected to host Eisenkot in Florida, and a Board of Peace adviser says the new government will keep the Gaza commitments made under Netanyahu. Saudi Arabia's defense minister is set to press Trump to calm the Iran war, an unconfirmed Axios report says. A first meeting is not a covenant, and the kingdom still stands outside the Accords. The meter holds at 65%: no factor clearly moved, and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Amos 3:3",
+    "story": "Trump expected to meet with new Israeli prime minister, sources say",
+    "text": "Can two walk together, except they be agreed?",
+    "why": "The US president and Israel's new prime minister are arranging their first meeting."
+   },
+   "id": "2026-12-13-1851"
   }
  ],
  "headlines": [
@@ -4823,6 +4876,194 @@
    "url": "https://www.jpost.com/israel-news/article-918000",
    "watch": [],
    "id": "2026-12-13-0652-9"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Trump expected to meet with new Israeli prime minister, sources say",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida",
+   "published": "2026-12-13T22:07:45Z",
+   "rank": 1,
+   "source": "CBS News",
+   "summary": "CBS News, citing sources, reports Trump is expected to host Prime Minister Gadi Eisenkot in Florida; AP, NBC and Fox report the same plan.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+   "watch": [],
+   "id": "2026-12-13-1851-1"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "9 arrested as settlers attack security forces demolishing illegal West Bank outposts",
+   "lat": 31.95,
+   "lon": 35.25,
+   "markers": [],
+   "place": "West Bank",
+   "published": "2026-12-13T21:35:02Z",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "Nine people were arrested after settlers attacked security forces who were demolishing illegal outposts in the West Bank, the Times of Israel reports.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/9-arrested-as-settlers-attack-security-forces-demolishing-illegal-west-bank-outposts",
+   "watch": [],
+   "id": "2026-12-13-1851-10"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-13T21:39:24Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "A Board of Peace adviser told the Jerusalem Post that the new government will keep the commitments Israel made under Trump's Gaza plan.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918076",
+   "watch": [],
+   "id": "2026-12-13-1851-2"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Saudi defense minister to meet Trump, urge de-escalation in Iran",
+   "markers": [],
+   "rank": 3,
+   "source": "Axios",
+   "summary": "Axios reports, citing unnamed sources, that Saudi Defense Minister Khalid bin Salman will meet Trump and press him to de-escalate the war with Iran.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+   "watch": [],
+   "id": "2026-12-13-1851-3"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Duckworth says \"a deal can be made\" on Iran war funding curbs",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [],
+   "place": "Washington, DC",
+   "published": "2026-12-13T19:02:34Z",
+   "rank": 4,
+   "source": "CBS News",
+   "summary": "Sen. Tammy Duckworth told CBS a deal can be made in Congress to bar Pentagon funding for offensive operations in Iran.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/",
+   "watch": [],
+   "id": "2026-12-13-1851-4"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Putin warns Europe, touts 'Satan 2' nuclear missile on 'combat duty' as leaders arrive for G20",
+   "lat": 55.76,
+   "lon": 37.62,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Moscow, Russia",
+   "published": "2026-12-13T21:15:05Z",
+   "rank": 5,
+   "source": "Fox News",
+   "summary": "Fox News reports Putin issued a warning to Europe while touting the Sarmat missile as world leaders arrived in Florida for the G20, which Russia attends through Lavrov.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+   "watch": [],
+   "id": "2026-12-13-1851-5"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "War, trade, and the AI threat: What to expect from this week's G20 summit",
+   "lat": 25.82,
+   "lon": -80.36,
+   "markers": [],
+   "place": "Doral, Florida",
+   "published": "2026-12-13T22:09:46Z",
+   "rank": 6,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post previews the G20 leaders' summit at Doral on Dec 14–15, where AI is set beside war and trade on the agenda.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918077",
+   "watch": [],
+   "id": "2026-12-13-1851-6"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Eisenkot and Trump working on first meeting next week, to be held at Mar-a-Lago",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida",
+   "published": "2026-12-13T20:50:15Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "The Times of Israel reports the two sides are arranging a first meeting at Mar-a-Lago next week; Trump had reportedly invited Eisenkot to this week's G20, but the PM said it was too soon.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-and-trump-working-on-first-meeting-next-week-to-be-held-at-mar-a-lago/",
+   "watch": [],
+   "id": "2026-12-13-1851-7"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Lapid meets Board of Peace representative in Jerusalem",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-13T21:40:41Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "New Foreign Minister Yair Lapid met a Board of Peace representative in Jerusalem, the Times of Israel reports.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/lapid-meets-board-of-peace-representative-in-jerusalem",
+   "watch": [],
+   "id": "2026-12-13-1851-8"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "Iran dominates Eisenkot's first four-hour security assessment as prime minister",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-13T18:07:08Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Eisenkot held his first security assessment with the IDF, Mossad and Shin Bet chiefs, focused on Iran; a separate report says a drone the IDF downed over Syria last week was Iranian.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918058",
+   "watch": [],
+   "id": "2026-12-13-1851-9"
   }
  ],
  "signs": [
@@ -5569,6 +5810,27 @@
    "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
    "watch": [],
    "id": "2026-12-13-0652-s2"
+  },
+  {
+   "at": "2026-12-13T23:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-13-1851",
+   "digestLabel": "Sun Dec 13, 6:51 PM EST · Evening",
+   "headline": "2 reported dead in Israeli strike in Jabalia area of northern Gaza",
+   "kind": "sign",
+   "lat": 31.53,
+   "lon": 34.48,
+   "markers": [],
+   "place": "Jabalia, Gaza",
+   "published": "2026-12-13T20:50:41Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Two people were reported killed in an Israeli strike in the Jabalia area of northern Gaza.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/2-reported-dead-in-israeli-strike-in-jabalia-area-of-northern-gaza",
+   "watch": [],
+   "id": "2026-12-13-1851-s1"
   }
  ],
  "topics": [
