@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:53:44+00:00",
+ "updated": "2026-12-13T12:56:49+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -5762,6 +5762,15 @@
    "title": "Weekly summary",
    "weekOf": "Week ending Sun Dec 6, 2026",
    "id": "2026-12-06"
+  },
+  {
+   "at": "2026-12-13T12:58:00Z",
+   "endReading": 65,
+   "startReading": 52,
+   "text": "Meter: 52% → 65% toward 2027. Israeli coalition talks moved from Toward 2028 to Mixed (Dec 6), then to Toward 2027 (Dec 9); Iran moved to Mixed (Dec 8). The big jump (+8, Dec 10) came from a government formed (+5) and the Knesset confidence-vote checkpoint met (+3). Abraham Accords and G7 toward ten were added as factors (both Mixed).\n\nBiggest stories\n• Eisenkot sworn in as Israel's prime minister after a 58–50 Knesset vote; Netanyahu is out. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Yashar–UTJ coalition deal binds the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Senate lets Trump's Saudi nuclear deal stand, 50–49; the US says it hinges on the Abraham Accords. ([PBS NewsHour](https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia))\n• Lapid takes over the Foreign Ministry and vows to expand the Abraham Accords — a promise, not a covenant. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008))\n• Houthi projectile hits Riyadh's Kingdom Tower, 13 hurt. ([Fox News](https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation))\n\nMarkers\n• Mystery Babylon (EU): EU institutions reach a deal on a digital euro. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• King of the north (Russia): Putin says the Sarmat nuclear missile is now in operational service; Trump says Putin agreed to two holiday ceasefires. ([TimesLive](https://www.timeslive.co.za/news/world/2026-12-13-putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service/))\n• Kings of the east (China): Documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n\nWatch-word alerts\n• \"Eisenkot sworn in\" — Dec 10. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• \"Temple Mount\" — Muslim Zionist detained at Al Aqsa over a hostage pin returns a year later. ([Jerusalem Post](https://www.jpost.com/israel-news/article-917998))\n\nComing up\n• Mon Dec 14: US–Saudi civil nuclear deal set to take effect (unconfirmed report that Trump asked Riyadh to join the Abraham Accords first).\n• Dec 14–15: G20 summit in Florida (Lavrov, not Putin).\n• Jan 1, 2027: US takes the G7 presidency.",
+   "title": "Weekly summary",
+   "weekOf": "Week ending Sun Dec 13, 2026",
+   "id": "2026-12-13"
   }
  ]
 }
