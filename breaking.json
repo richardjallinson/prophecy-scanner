@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:29:18Z",
+ "updated": "2026-12-13T08:46:56Z",
  "items": [
   {
    "title": "24 arrested as police work to clear right-wing protesters on Tel Aviv highway; 5 officers injured",
@@ -7,6 +7,20 @@
    "source": "Times of Israel",
    "published": "2026-12-12T22:56:00Z",
    "summary": "Police used a water cannon to clear protesters from the Ayalon Highway in what they called a riot; five officers were hurt. Netanyahu said he was 'proud' and 'we are just getting started.'"
+  },
+  {
+   "title": "Iran says three tankers hit naval mines in Strait of Hormuz",
+   "url": "https://www.jpost.com/middle-east/article-917989",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T08:42:04Z",
+   "summary": "The Guards said one tanker was hit in the eastern part of the strait and two others north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Iran considers unauthorized."
+  },
+  {
+   "title": "Newly-appointed ministers Lapid, Tibon, Altshuler resign from Knesset under Norwegian Law",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917987",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T08:35:49Z",
+   "summary": "The move allows the three ministers to retain their cabinet positions while enabling the next candidates on their respective party lists to enter the Knesset."
   },
   {
    "title": "State workers launch general strike over wage dispute, disrupting border crossings, tax services",
@@ -70,20 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-13T05:35:44Z",
    "summary": "The cabinet is expected to approve the inquiry on Monday, fulfilling a key coalition commitment, as Eisenkot continues consultations with senior defense officials."
-  },
-  {
-   "title": "Cost of living tops Israelis' civilian concerns, followed by personal security - Knesset survey",
-   "url": "https://www.jpost.com/israel-news/article-917966",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T04:25:24Z",
-   "summary": "The survey, conducted days after the elections, found that 65% of respondents ranked the cost of living among the three most urgent civilian issues. Personal security and crime came second."
-  },
-  {
-   "title": "RSF chief Dagalo denies involvement in El-Fasher atrocities, blames Sudanese army - report",
-   "url": "https://www.jpost.com/international/article-917964",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T03:36:49Z",
-   "summary": "Mohammed Hamdan Dagalo told AP the Sudanese army caused most El-Fasher deaths. The UN and rights groups say the RSF killed more than 6,000 there, and survivors described mass graves."
   }
  ],
  "world": [
@@ -260,11 +260,11 @@
  ],
  "iran": [
   {
-   "title": "In Persian interview, Israel’s new Tehran-born deputy FM tells Iranians ‘good days lie ahead’",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVRvaEROX29vRWc0bE1nZ1pZTHZ6RHh0X0U1SjczTGhWbk9OSGtkdWZIdG5OenpvQmFnSnYtSUN6S0lRUW9obUVIQ1lsa2NILWJqVXNjSkY1eHRsNnZCYUQ2Q3NZcTVlZTlPWWVhX2hreUF2QzB6bW1EdEVka3NncEFqV2RCMWMyR0RBelRWM2tTQjBGbWVpeFNFOGRtOHY5WVp3bEozOURHbkZKVkVENWg3UU5wSDVv",
-   "source": "Times of Israel",
-   "published": "2026-12-12T12:39:00Z",
-   "summary": ""
+   "title": "Iran says three tankers hit naval mines in Strait of Hormuz",
+   "url": "https://www.jpost.com/middle-east/article-917989",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T08:42:04Z",
+   "summary": "The Guards said one tanker was hit in the eastern part of the strait and two others north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Iran considers unauthorized."
   },
   {
    "title": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
@@ -272,13 +272,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-12T06:16:08Z",
    "summary": "US President Donald Trump said that the US had control over the Strait of Hormuz, adding that the naval blockade had denied Tehran of over $30 billion in oil revenue."
-  },
-  {
-   "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-917910",
-   "source": "Jerusalem Post",
-   "published": "2026-12-12T04:36:14Z",
-   "summary": "US President Donald Trump’s administration offered to deliver roughly $300 million in American-made pharmaceuticals to Iran, with the UAE funding up to $200 million."
   },
   {
    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
@@ -342,6 +335,13 @@
    "source": "Fox News",
    "published": "2026-12-10T11:00:11Z",
    "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war."
+  },
+  {
+   "title": "Thune readies vote on House funding patch amid Iran stalemate",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU",
+   "source": "Politico",
+   "published": "2026-12-10T00:48:00Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -625,6 +625,9 @@
   "title": "This week so far",
   "text": "Meter: 55% → 65% toward 2027\nIsraeli coalition talks turned toward 2027, and Iran moved from toward 2028 to mixed under the new fighting rule.\n\nBiggest stories\n• Gadi Eisenkot was sworn in as Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure. ([PBS NewsHour](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament))\n• Eisenkot's coalition deal commits the new government to stopping a nuclear Iran, disarming Hamas and backing the Board of Peace. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/))\n• Trump called Eisenkot and invited him to the White House. ([Axios](https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit))\n• AI-driven attacks hit unemployment systems in at least 17 states; Maryland declared an emergency. ([NBC Washington](https://www.nbcwashington.com/news/local/gov-moore-declares-state-of-emergency-over-unemployment-portal-hack/4195311/))\n• Houthi attacks on Saudi Arabia escalated, and the crown prince is skipping the G20 in Florida. ([ABC News](https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083))\n\nProphetic markers\n• King of the north (Russia): Trump says Putin agreed to holiday truces with Ukraine and a prisoner exchange. ([CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/))\n• Mystery Babylon (EU): EU institutions agreed the law for a digital euro, with a pilot planned for 2027. ([CoinDesk](https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments))\n• Kings of the east (China): documents suggest Chinese experts helped Iran rebuild missile and drone production. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/chinese-experts-traveled-to-iran-to-help-rebuild-missile-drone-production-documents-suggest/))\n• Image of the beast (AI): Microsoft's president warned AI is \"slipping beyond our control.\" ([ABC News](https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -991,5 +994,5 @@
  ],
  "hazardsAt": "2026-12-13T08:29:18Z",
  "warnings": [],
- "checked": "2026-12-13T08:29:18Z"
+ "checked": "2026-12-13T08:46:56Z"
 }
