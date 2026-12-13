@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:55:38+00:00",
+ "updated": "2026-12-13T11:53:44+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1578,6 +1578,59 @@
     "why": "Israelis clashed in the streets over the new government."
    },
    "id": "2026-12-12-1854"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "change": 0,
+   "day": "Dec 13",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sun Dec 13, 6:52 AM EST",
+   "reading": 65,
+   "reason": "Israel's cabinet meets Monday to approve a state inquiry into October 7, and Lapid took over the foreign ministry promising to widen the Abraham Accords. A promise to widen them is a road toward a covenant, not one. Putin says the Sarmat is now on combat duty, and the Houthis claim strikes on Saudi oil sites. The meter holds at 65%: no factor clearly moved, and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Joel 3:9",
+    "story": "Putin says Russia has put Sarmat nuclear missile into operational service",
+    "text": "Proclaim ye this among the Gentiles; Prepare war, wake up the mighty men, let all the men of war draw near; let them come up:",
+    "why": "Russia has added a new heavy nuclear missile to its forces."
+   },
+   "id": "2026-12-13-0652"
   }
  ],
  "headlines": [
@@ -4580,6 +4633,196 @@
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
    "watch": [],
    "id": "2026-12-12-1854-9"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Eisenkot cabinet to approve October 7 state commission of inquiry on Monday",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Ynet",
+   "summary": "Israel's new government says it will establish a state commission of inquiry into the October 7 failures at Monday's cabinet meeting.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.ynetnews.com/article/hksv00fsexe",
+   "watch": [],
+   "id": "2026-12-13-0652-1"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Vance tells US executives at G20 'era of globalism is over'",
+   "lat": 25.82,
+   "lon": -80.36,
+   "markers": [],
+   "place": "Doral, Florida",
+   "published": "2026-12-13T01:19:00Z",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "At the G20 business leaders' summit in Doral, Florida, Vance urged executives to hire American workers, AFP reports, ahead of the leaders' summit on Dec 14–15.",
+   "topic": "G7 and EU",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/vance-tells-us-executives-at-g20-era-of-globalism-is-over",
+   "watch": [],
+   "id": "2026-12-13-0652-10"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Lapid takes over Foreign Ministry, ends diplomatic boycotts and vows to expand Abraham Accords",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-13T11:29:00Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "Yair Lapid took over from Gideon Sa'ar, declared that \"all boycott policies end today,\" and pledged to expand the Abraham Accords and return Israel's ambassador to Spain.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008",
+   "watch": [],
+   "id": "2026-12-13-0652-2"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
+   "lat": 21.49,
+   "lon": 39.19,
+   "markers": [],
+   "place": "Jeddah, Saudi Arabia",
+   "published": "2026-12-12T22:14:00Z",
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "The Houthis claimed five operations against Saudi targets, including Jeddah port and an East-West pipeline pumping station, with no Saudi comment. It followed Houthi media reports that Saudi strikes on a Saada detention site killed 55.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
+   "watch": [],
+   "id": "2026-12-13-0652-3"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Putin says Russia has put Sarmat nuclear missile into operational service",
+   "lat": 55.76,
+   "lon": 37.62,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Moscow, Russia",
+   "rank": 4,
+   "source": "TimesLive",
+   "summary": "Putin says Russia's heavy Sarmat intercontinental ballistic missile has entered operational service.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.timeslive.co.za/news/world/2026-12-13-putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service/",
+   "watch": [],
+   "id": "2026-12-13-0652-4"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Texas man arrested after Claude AI chatbot flagged threats to massacre Jews at synagogue",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "published": "2026-12-13T07:53:49Z",
+   "rank": 5,
+   "source": "Jerusalem Post",
+   "summary": "Threats against a synagogue flagged by the Claude AI chatbot led to a man's arrest in Texas, the Jerusalem Post reports.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/diaspora/antisemitism/article-917981",
+   "watch": [],
+   "id": "2026-12-13-0652-5"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Shin Bet uncovers major gun-smuggling ring from Syria involving IDF soldiers",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "rank": 6,
+   "source": "Times of Israel",
+   "summary": "Police and the Shin Bet said dozens of suspects, including soldiers, were arrested; seizures included guns, grenades, about 10,000 rounds and 12 RPG projectiles.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/shin-bet-says-it-uncovered-major-gun-smuggling-ring-involving-idf-soldiers-syrians",
+   "watch": [],
+   "id": "2026-12-13-0652-6"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Abbas adviser: PA ready to discuss security understandings with new Israeli government",
+   "lat": 31.9,
+   "lon": 35.2,
+   "markers": [],
+   "place": "Ramallah",
+   "published": "2026-12-13T07:15:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "An adviser to PA President Abbas said the Palestinian Authority is ready to discuss security understandings with Eisenkot's government.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/abbas-adviser-pa-ready-to-discuss-security-understandings-with-new-israeli-government/",
+   "watch": [],
+   "id": "2026-12-13-0652-7"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Muslim Zionist detained at Al Aqsa over hostage pin returns a year later in show of solidarity",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Temple Mount, Jerusalem",
+   "published": "2026-12-13T09:53:51Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "A Muslim Zionist who was detained on the Temple Mount a year ago for wearing a hostage pin returned to the site.",
+   "topic": "Temple Mount / Third Temple",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-917998",
+   "watch": [
+    "Temple Mount"
+   ],
+   "id": "2026-12-13-0652-8"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Iranian-born deputy FM outlines Eisenkot's Iran priorities, calls for downfall of Islamic Republic",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-13T10:38:06Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Israel's new Tehran-born deputy foreign minister set out the government's Iran priorities and called for the fall of the Islamic Republic.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918000",
+   "watch": [],
+   "id": "2026-12-13-0652-9"
   }
  ],
  "signs": [
@@ -5285,6 +5528,47 @@
    "url": "https://english.alarabiya.net/News/world/2026/12/12/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports",
    "watch": [],
    "id": "2026-12-12-1854-s3"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "category": "Other",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Serbia begins national mourning after explosives factory blasts; death toll 13",
+   "kind": "sign",
+   "lat": 44,
+   "lon": 20.9,
+   "markers": [],
+   "place": "Serbia",
+   "rank": 1,
+   "source": "Euronews",
+   "summary": "Rescuers found more bodies after the explosives factory blasts, raising the toll to 13 dead and more than 1,700 injured; Serbia began three days of national mourning.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+   "watch": [],
+   "id": "2026-12-13-0652-s1"
+  },
+  {
+   "at": "2026-12-13T11:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-13-0652",
+   "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
+   "headline": "Houthis claim strikes on Jeddah port and Saudi East-West pipeline",
+   "kind": "sign",
+   "lat": 21.49,
+   "lon": 39.19,
+   "markers": [],
+   "place": "Jeddah, Saudi Arabia",
+   "published": "2026-12-12T22:14:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "The Houthis claimed five operations against Saudi targets after Saudi strikes on a Saada detention site; there was no Saudi comment.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
+   "watch": [],
+   "id": "2026-12-13-0652-s2"
   }
  ],
  "topics": [
