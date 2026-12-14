@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:18:07Z",
+ "updated": "2026-12-14T18:33:55Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T10:25:01Z",
    "summary": "A Jerusalem Post analysis says Iran will dominate Eisenkot's first meeting with Trump in Florida, with Gaza and Saudi ties also testing the new government."
+  },
+  {
+   "title": "Days before cabinet vote, Shaked urged Amit to let Sohlberg appoint October 7 inquiry panel",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918189",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T18:27:18Z",
+   "summary": "The cabinet unanimously approved the establishment of the five-member commission on Monday, recommending that Amit consult both Sohlberg and President Isaac Herzog."
   },
   {
    "title": "IDF chief Zamir rejects all attempts to 'drag' the military into politics",
@@ -21,13 +28,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T18:03:28Z",
    "summary": "All officials involved, including both Eisenkot and Netanyahu, will need to be \"put on the stand' to defend their actions and explain some of their complex and embarrassing decisions."
-  },
-  {
-   "title": "Eisenkot meets October 7 victims' families after government approves state commission of inquiry",
-   "url": "https://www.jpost.com/israel-news/article-918183",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T17:52:26Z",
-   "summary": "Eisenkot told bereaved families he felt \"not a shred of joy\" over the approval of a state commission of inquiry into October 7, as one father demanded Netanyahu be the first witness."
   },
   {
    "title": "US finalizes deal allowing Saudi Arabia to purchase up to 48 F-35 jets for the first time - report",
@@ -65,7 +65,14 @@
    "summary": ""
   },
   {
-   "title": "'Now is the time' to renew Israel-Syria dialogue, US envoy Tom Barrack tells 'Post' - interview",
+   "title": "'Iran cannot have a nuclear weapon': Trump addresses world leaders at Florida G20 summit",
+   "url": "https://www.jpost.com/international/article-918180",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T16:44:32Z",
+   "summary": "Opening the summit in Florida, the US president reiterated his opposition to a nuclear-armed Iran, floated a deal to send American oil to China for refining, and took aim at the Federal Reserve."
+  },
+  {
+   "title": "Barrack to 'Post': Israel's security goals, Syria's desire for peace are compatible - interview",
    "url": "https://www.jpost.com/middle-east/article-918179",
    "source": "Jerusalem Post",
    "published": "2026-12-14T16:38:11Z",
@@ -77,13 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-14T16:25:39Z",
    "summary": ""
-  },
-  {
-   "title": "EU's Kallas, France's Barrot to visit Israel this week as Europe eyes reset under Eisenkot gov't",
-   "url": "https://www.jpost.com/israel-news/article-918176",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T16:21:04Z",
-   "summary": "The new government \"gives a chance for a change in the region,\" Kallas told reporters ahead of a gathering of EU foreign ministers in Brussels, where Israel and the Middle East were on the agenda."
   }
  ],
  "world": [
@@ -137,6 +137,13 @@
    "summary": "Updated euro banknotes will have birds from across Europe on them but no human faces"
   },
   {
+   "title": "Kyle Shanahan followed up an impressive coaching performance with an even better job this season",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmRZNklicnlyMHNsU1prMklTdEp6Uk1vZjlsbmh3Ty1CQncyWV9HMFVJU3JncllpTTVMNjVSaW5CTWZMdmNXZTBFWmZzTjN5ckthZjVnT2JtSmVtWUVrTGtKUzlRM19rdERNMGlRSzhqVDVVSnNmaUhHdG44dTlDbXdBbmxPd2FfVXc",
+   "source": "AP News",
+   "published": "2026-12-14T17:33:00Z",
+   "summary": ""
+  },
+  {
    "title": "Gunmen kill at least 13 in attack in southwestern Colombia",
    "url": "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
    "source": "ABC News",
@@ -149,13 +156,6 @@
    "source": "CBS News",
    "published": "2026-12-14T17:15:25Z",
    "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
-  },
-  {
-   "title": "Billionaire Warren Buffett’s will sets aside money for all the longtime employees at his HQ",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0",
-   "source": "AP News",
-   "published": "2026-12-14T17:15:00Z",
-   "summary": ""
   },
   {
    "title": "Recovery starts and questions swirl in Serbia after munitions factory blasts kill 14",
@@ -173,6 +173,20 @@
   }
  ],
  "trump": [
+  {
+   "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln",
+   "source": "AP News",
+   "published": "2026-12-14T18:28:48Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw",
+   "source": "NBC News",
+   "published": "2026-12-14T18:21:47Z",
+   "summary": ""
+  },
   {
    "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
@@ -223,25 +237,11 @@
    "summary": ""
   },
   {
-   "title": "Trump praises 'brave' security guard at Milwaukee mosque attack",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw",
-   "source": "NBC News",
-   "published": "2026-12-14T15:21:47Z",
-   "summary": ""
-  },
-  {
    "title": "Trump-created panel says no active criminal probe of Lisa Cook",
    "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
    "source": "CBS News",
    "published": "2026-12-14T14:45:44Z",
    "summary": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on whether there is cause to oust her from the Fed board."
-  },
-  {
-   "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB",
-   "source": "AP News",
-   "published": "2026-12-14T13:32:00Z",
-   "summary": ""
   },
   {
    "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
@@ -260,11 +260,11 @@
  ],
  "iran": [
   {
-   "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+   "title": "Iran claims a drone attack on Kuwait's Ali Al Salem airbase used by the US military",
    "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
    "source": "ABC News",
-   "published": "2026-12-14T08:50:17Z",
-   "summary": "Kuwait came under drone attack early Monday"
+   "published": "2026-12-14T07:42:15Z",
+   "summary": "Iran's Revolutionary Guard claimed a drone attack on the Kuwaiti air base used by US forces; the claim was not independently confirmed."
   },
   {
    "title": "Liberman discusses Iran, Gaza and region with US envoy Steve Witkoff",
@@ -279,6 +279,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T17:04:35Z",
    "summary": "The sides committed to regular calls and periodic in-person meetings, starting as soon as possible."
+  },
+  {
+   "title": "'Iran cannot have a nuclear weapon': Trump addresses world leaders at Florida G20 summit",
+   "url": "https://www.jpost.com/international/article-918180",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T16:44:32Z",
+   "summary": "Opening the summit in Florida, the US president reiterated his opposition to a nuclear-armed Iran, floated a deal to send American oil to China for refining, and took aim at the Federal Reserve."
   },
   {
    "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news",
@@ -300,13 +307,6 @@
    "source": "CNN",
    "published": "2026-12-14T13:06:56Z",
    "summary": ""
-  },
-  {
-   "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918143",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T12:06:19Z",
-   "summary": "Hackers raised the temperature of refrigerators and freezers at hundreds of French supermarkets to as high as 50 degrees Celsius (122 degrees Fahrenheit), causing fires and spoiling food."
   },
   {
    "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
@@ -395,6 +395,13 @@
    "summary": ""
   },
   {
+   "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+   "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+   "source": "ABC News",
+   "published": "2026-12-13T10:49:40Z",
+   "summary": "The Iran-backed Houthi rebels say nine people, including six children, were killed in airstrikes they blamed on Saudi Arabia"
+  },
+  {
    "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
    "url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627",
    "source": "CBC News",
@@ -414,13 +421,6 @@
    "source": "Fox News",
    "published": "2026-12-11T03:23:06Z",
    "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13."
-  },
-  {
-   "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQampWcFpqMjNiNTRRbW1lR2RaWUlqTmFDNVAteWplc1lBVk9OdTNSVVgxbmZJMjNRS1ppamtCMXlhQmwwdkxXYUZxYXRIc1I2NmRpV0pfZlhnTUx0SGItNXp4ZnR2X1d2REp0bGQ2T2ZISV83WkI4eC0yVXREWTBaT2hjYUtDd3o2",
-   "source": "CBC News",
-   "published": "2026-12-09T15:27:05Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -441,6 +441,13 @@
    "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
   },
   {
+   "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln",
+   "source": "AP News",
+   "published": "2026-12-14T18:28:48Z",
+   "summary": ""
+  },
+  {
    "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
    "source": "AP News",
@@ -453,20 +460,6 @@
    "source": "BBC News",
    "published": "2026-12-14T16:23:19Z",
    "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
-  },
-  {
-   "title": "US Treasury allows select transactions with Russia's Sakhalin-2, nuclear energy through 2027",
-   "url": "https://www.jpost.com/international/article-918177",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T16:20:47Z",
-   "summary": "US Treasury Department said it moved to allow certain transactions involving Russia's Sakhalin-2 project and those tied to its civil nuclear energy through 2027."
-  },
-  {
-   "title": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnd2ZEk3X0JlOU4xQzRMNGtQcnluZVV1bDlZWmF5MlViOTBicEZEOHBIUXYxTG03a0JPTWQ3NzdfbWJQeVc1YUQxZkFkWWMwUFVXbVZOTWsxa3ZGdWd1b3otcFpkUkV1TEJsSnNUUjBXc1JrZUNPVllkYklzTUNPSzktVGtlRHJqRjNwU0xYZ3VwWVoyUDUwbmFWZ1ZVa0J0dVJ2VnhfWmR0d1dxRUE",
-   "source": "AP News",
-   "published": "2026-12-14T16:02:00Z",
-   "summary": ""
   },
   {
    "title": "Russia says it is on board with Trump's Christmas ceasefire plan",
@@ -516,6 +509,13 @@
    "source": "Politico",
    "published": "2026-12-14T11:00:00Z",
    "summary": ""
+  },
+  {
+   "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+   "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+   "source": "Fox News",
+   "published": "2026-12-14T10:15:09Z",
+   "summary": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China."
   }
  ],
  "ai": [
@@ -525,6 +525,13 @@
    "source": "BBC News",
    "published": "2026-12-14T04:45:19Z",
    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+  },
+  {
+   "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln",
+   "source": "AP News",
+   "published": "2026-12-14T18:28:48Z",
+   "summary": ""
   },
   {
    "title": "Why even AI's creators don't fully understand it",
@@ -594,13 +601,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3VfTHQ1UzJ3em1qUHVwcTdOd1hfQk4zZXZNb3dlOU0yTUMyNmRKa3lBbDUzNnhrZG1oSnp2UlVkZWpXNC02cVkyQl80V0szVzdfdF9BUVlSWUpFRzBDejZzb2pNTzNJc1lqVmREZ0VEZVJ6LW9UYU5xYmtYZDNlTWxnc2tINnduU2t6U2JHR3NwM3BZWm56NUcySlJWMGxRM1BkMGFORGVuallUdFo3YnFZUHZ5U3Fs",
    "source": "NBC News",
    "published": "2026-12-13T15:02:23Z",
-   "summary": ""
-  },
-  {
-   "title": "New AI training helps Winnipeg first responders learn to deliver tough news to grieving families",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWJpVTNNSG00V1F0N2x5Y2wxVkEzSkdXZERSLTNLd2p2aVNqSlpqd2xGbTVlTGg5SnpzVEJCN2hjd1Rucmt1Rk1OaE5hUi1ISjFfSF95YTMzZG1hM3FpUnoycUJibGQ3TnNVOXNmMVdXbGE5dnBUSzU1YUVjWThNYWRvSW1fdzdIUWdYa09hbUpnbldQcG43Vlh4ZzZKZ3M",
-   "source": "CBC News",
-   "published": "2026-12-13T11:05:39Z",
    "summary": ""
   }
  ],
@@ -1341,22 +1341,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T18:18:07Z",
- "warnings": [
-  {
-   "id": "nws-95e9a37b15f0c65f9ae00d17323ded6230.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Hernando, FL",
-   "summary": "Tornado Warning issued December 14 at 1:08PM EST until December 14 at 1:45PM EST by NWS Tampa Bay Ruskin FL",
-   "place": "Hernando, FL, United States",
-   "lon": -82.568,
-   "lat": 28.52,
-   "at": "2026-12-14T13:08:00-05:00",
-   "until": "2026-12-14T13:45:00-05:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-14T18:18:07Z"
+ "hazardsAt": "2026-12-14T18:33:55Z",
+ "warnings": [],
+ "checked": "2026-12-14T18:33:55Z"
 }
