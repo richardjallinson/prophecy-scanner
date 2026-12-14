@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:25:07Z",
+ "updated": "2026-12-14T12:40:52Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
@@ -88,11 +88,32 @@
  ],
  "world": [
   {
+   "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "published": "2026-12-14T12:38:15Z",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
+  },
+  {
+   "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+   "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+   "source": "ABC News",
+   "published": "2026-12-14T12:34:27Z",
+   "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
+  },
+  {
    "title": "Japanese court hands 'Luffy' robbery ringleader a death sentence",
    "url": "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
    "source": "ABC News",
-   "published": "2026-12-14T12:02:37Z",
+   "published": "2026-12-14T12:34:24Z",
    "summary": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies"
+  },
+  {
+   "title": "Man who remotely orchestrated robberies sentenced to death",
+   "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+   "source": "CBS News",
+   "published": "2026-12-14T12:29:57Z",
+   "summary": "It was the first time the death sentence had been imposed for robberies resulting in one death, rather than multiple fatalities, NHK reported."
   },
   {
    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
@@ -100,27 +121,6 @@
    "source": "NPR",
    "published": "2026-12-14T12:02:02Z",
    "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations."
-  },
-  {
-   "title": "New Israeli foreign minister vows government will change",
-   "url": "https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/",
-   "source": "CBS News",
-   "published": "2026-12-14T11:59:42Z",
-   "summary": "Israeli Foreign Minister Yair Lapid said \"human tragedy\" in Gaza contributes nothing to Israel's security."
-  },
-  {
-   "title": "Man who remotely orchestrated robberies sentenced to death",
-   "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
-   "source": "CBS News",
-   "published": "2026-12-14T11:54:36Z",
-   "summary": "It was the first time the death sentence had been imposed for robberies resulting in one death, rather than multiple fatalities, NHK reported."
-  },
-  {
-   "title": "BP agrees to sell its North Sea operations for $3.6 billion",
-   "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575",
-   "source": "ABC News",
-   "published": "2026-12-14T11:54:20Z",
-   "summary": "Energy giant BP has announced it is ending its oil and gas operations in the North Sea after more than six decades"
   },
   {
    "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
@@ -174,6 +174,13 @@
  ],
  "trump": [
   {
+   "title": "What to know as G20 summit kicks off at Trump's Doral resort",
+   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "published": "2026-12-14T12:38:15Z",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
+  },
+  {
    "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
    "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
    "source": "Fox News",
@@ -202,6 +209,13 @@
    "summary": "The U.S. Department of Education’s announcement that it is dropping federal recognition of the American Bar Association’s accrediting arm angered Democratic lawmakers, although law schools said students are likely to see few immediate…"
   },
   {
+   "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTNFRk80dGd3c3hxMmRRT01zU2RJYzJYTG9YOUFfenpZaUlNbXNWamRmbmViZTQtUVdUUm9iNWN5aVNSNVQzZE80cTNHUTBTaHgwSEVISFNLalByZC1CZERETjBGbXRkWXN4Vm9zU0l6RGZLRGJ1X2hWckRtcFpuNHllaUZYc2JidGdkUjU3NFVuRmFEc01MeGtaLV90M19zSFZEWU9fLW5WeUNseHVzWDBCMGp1QQ",
+   "source": "NBC News",
+   "published": "2026-12-14T11:23:53Z",
+   "summary": ""
+  },
+  {
    "title": "Carney heads to Mar-a-Lago, where Trump first floated a 51st state",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwLUdzY084MTRfREJsRll6Wk1rb0NWMmhLNGxDVmtRU0tXVFFsYlpmTFhyc09JRTRsYWFUUGE1Q1o3aEVORDUwSnZxWU9kWnl1bDQtOFlpSGNLc0IzbWxXaFF3Uk1raHNNQXRNeFVOa0VJdHV2bE1FZktfUU9uZw",
    "source": "Politico",
@@ -223,13 +237,6 @@
    "summary": "Millions of Americans have turned to Medicaid after life-altering medical diagnoses or job loss. But work rules included in President Trump's signature tax-and-domestic-policy law are starting to have an impact."
   },
   {
-   "title": "What Trump wants from the G20 summit",
-   "url": "https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745",
-   "source": "CBC News",
-   "published": "2026-12-14T09:00:00Z",
-   "summary": "U.S. President Donald Trump will play host this week to the leaders of the G20, the nations that account for the vast bulk of the world's population and economic output."
-  },
-  {
    "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjE5ZjJoV2ljZkZxLXp2czh2VGQ4S2FZLVp1ZU9XUGtqTE9VRGMwYVRka2dNZC11VDVQM0NiUDJreWtJZEx6em5sVVlTd1BkZG80S1g2eC15NGRYSUxIZUszdnFpbV9YY1ppTUJ4WVMxQW1JSzlfakNpQXIyMVJhSXBwTkFER0tOMkpwOGZ0WWgwTFZCTk5GMEVNX19MYXVQSnRmcnE1R2d3Zw",
    "source": "CNN",
@@ -248,13 +255,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E",
    "source": "CNN",
    "published": "2026-12-14T05:19:22Z",
-   "summary": ""
-  },
-  {
-   "title": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVZWei1ETzJhR25PSnRMWGZYZnVEMXZ3ZlRTWVdEUlN3QklOd0F5elQzR1BZWHZSRFlIQ2R1NTdObkFUNnpyMld2akNsc0FpNHBqZWMyZHEtemRXb3JxZUI5eGRla09kYV9peGZNQklnQ1pOT01XY0tsb3doMF9vY0NiNXRnLWl2RFJRWktDcGlOUVY0XzNFSjFwRmFyXzdTWmc5X0N3",
-   "source": "NBC News",
-   "published": "2026-12-14T01:00:00Z",
    "summary": ""
   }
  ],
@@ -421,13 +421,6 @@
    "source": "Fox News",
    "published": "2026-12-11T03:23:06Z",
    "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13."
-  },
-  {
-   "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn",
-   "source": "NBC News",
-   "published": "2026-12-09T01:50:00Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -444,8 +437,15 @@
    "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
    "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
    "source": "ABC News",
-   "published": "2026-12-14T11:54:17Z",
+   "published": "2026-12-14T12:34:27Z",
    "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
+  },
+  {
+   "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+   "source": "ABC News",
+   "published": "2026-12-14T12:34:15Z",
+   "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures"
   },
   {
    "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
@@ -455,18 +455,18 @@
    "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology."
   },
   {
-   "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-   "source": "ABC News",
-   "published": "2026-12-14T11:54:13Z",
-   "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures"
-  },
-  {
    "title": "At least 62 killed in strong earthquake in China",
    "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
    "source": "CBS News",
    "published": "2026-12-14T11:27:51Z",
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
+  },
+  {
+   "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTNFRk80dGd3c3hxMmRRT01zU2RJYzJYTG9YOUFfenpZaUlNbXNWamRmbmViZTQtUVdUUm9iNWN5aVNSNVQzZE80cTNHUTBTaHgwSEVISFNLalByZC1CZERETjBGbXRkWXN4Vm9zU0l6RGZLRGJ1X2hWckRtcFpuNHllaUZYc2JidGdkUjU3NFVuRmFEc01MeGtaLV90M19zSFZEWU9fLW5WeUNseHVzWDBCMGp1QQ",
+   "source": "NBC News",
+   "published": "2026-12-14T11:23:53Z",
+   "summary": ""
   },
   {
    "title": "The world stops waiting for a US-China AI deal",
@@ -509,13 +509,6 @@
    "source": "BBC News",
    "published": "2026-12-14T09:15:49Z",
    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
-  },
-  {
-   "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-   "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-   "source": "Fox News",
-   "published": "2026-12-14T02:56:14Z",
-   "summary": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely."
   },
   {
    "title": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
@@ -652,6 +645,9 @@
   "title": "This week so far",
   "text": "Meter: 65% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Israel's cabinet unanimously approved a state commission of inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump says Eisenkot's government boosts the chances of Saudi Arabia joining the Abraham Accords. ([Times of Israel](https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords))\n• Iran claims a drone attack on a Kuwaiti air base used by US forces; unconfirmed. ([ABC News](https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360))\n• Iran tops the agenda for Eisenkot's first meeting with Trump at Mar-a-Lago. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107))\n\nProphetic markers\n• Image of the beast (AI): Anthropic's CEO said \"we don't know how\" AI models work. ([BBC News](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo))\n• Kings of the east (China): Sen. Hawley moved to ban US AI technology exports and diversions to China. ([CBS News](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1350,5 +1346,5 @@
  ],
  "hazardsAt": "2026-12-14T12:25:07Z",
  "warnings": [],
- "checked": "2026-12-14T12:25:07Z"
+ "checked": "2026-12-14T12:40:52Z"
 }
