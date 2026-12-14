@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:27:13Z",
+ "updated": "2026-12-14T09:43:00Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-13T21:39:24Z",
    "summary": "A Board of Peace adviser told the Jerusalem Post that the new government will keep the commitments Israel made under Trump's Gaza plan."
+  },
+  {
+   "title": "US intelligence had monitored alleged Iran attack plot on UK base for weeks – report",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJHUU5zbTVoNzJQTXJVYXF2SmFfUEhXQnNRYllTclhnT2d2Q2pxWGN1WmM3MHN1ZjhKUjFQVEEyelVKNXB5TV9DUmVoWkY5a0kwbm9tOENsZFNwc2JwUFZjTVJHQTBWYnlmeGFIdEVIdFZaaHVUMEtBV3dNRmZpcGtpS3NZcE44eENQLVNDN3Z2czNIU012QW5zM1NOQWdOM2dKNnNrQV9pN0xCcURCMVhfaw",
+   "source": "Times of Israel",
+   "published": "2026-12-14T09:30:41Z",
+   "summary": ""
   },
   {
    "title": "Eisenkot holds first meeting with attorney general",
@@ -65,11 +72,11 @@
    "summary": "US Secretary of State Marco Rubio attended events on Sunday with the leaders of Kazakhstan and Uzbekistan as the Trump administration expands its influence in new regions."
   },
   {
-   "title": "Vote on October 7 commission spanning decade of decision-making set to occur as cabinet convenes",
+   "title": "Gov’t unanimously approves state commission of inquiry into October 7, 1,164 days since massacre",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093",
    "source": "Jerusalem Post",
    "published": "2026-12-14T06:39:07Z",
-   "summary": "Prime Minister Gadi Eisenkot is seeking an October 7 inquiry whose mandate would encompass his own four years as IDF chief of staff and Israel’s conduct in Gaza."
+   "summary": "The commission will investigate from August 2014 until January 2026, which includes PM Eisenkot's entire tenure as IDF chief (2015-2019)."
   },
   {
    "title": "Three tankers ablaze after hitting naval mines in Strait of Hormuz, Iran's navy says",
@@ -77,16 +84,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T06:33:50Z",
    "summary": "Three tankers caught fire and halted after striking naval mines in a restricted area in the eastern Strait of Hormuz on Monday, Iran's navy said, according to the semi-official Tasnim news agency."
-  },
-  {
-   "title": "Suspects in Paris Torah scroll theft ordered to remain in custody by French court",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918089",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T04:42:00Z",
-   "summary": "French prosecutors have yet to announce that they have identified an antisemitic motive for the theft. The whereabouts of the Torah scrolls remain unclear."
   }
  ],
  "world": [
+  {
+   "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+   "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+   "source": "ABC News",
+   "published": "2026-12-14T09:27:03Z",
+   "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
+  },
   {
    "title": "Japanese man jailed by China for spying arrives home after serving his sentence",
    "url": "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
@@ -137,6 +144,13 @@
    "summary": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack on U.K. infrastructure, according to Andy Burnham."
   },
   {
+   "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+   "source": "BBC News",
+   "published": "2026-12-14T07:54:07Z",
+   "summary": "IndiGo said its systems had been restored and operations were returning to normal."
+  },
+  {
    "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj",
    "source": "AP News",
@@ -144,25 +158,11 @@
    "summary": ""
   },
   {
-   "title": "Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
-   "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
-   "source": "ABC News",
-   "published": "2026-12-14T07:42:15Z",
-   "summary": "Kuwait came under drone attack early Monday"
-  },
-  {
-   "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjE5ZjJoV2ljZkZxLXp2czh2VGQ4S2FZLVp1ZU9XUGtqTE9VRGMwYVRka2dNZC11VDVQM0NiUDJreWtJZEx6em5sVVlTd1BkZG80S1g2eC15NGRYSUxIZUszdnFpbV9YY1ppTUJ4WVMxQW1JSzlfakNpQXIyMVJhSXBwTkFER0tOMkpwOGZ0WWgwTFZCTk5GMEVNX19MYXVQSnRmcnE1R2d3Zw",
-   "source": "CNN",
-   "published": "2026-12-14T07:26:05Z",
+   "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
+   "source": "AP News",
+   "published": "2026-12-14T07:40:00Z",
    "summary": ""
-  },
-  {
-   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-   "source": "BBC News",
-   "published": "2026-12-14T06:38:01Z",
-   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
   },
   {
    "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
@@ -260,6 +260,13 @@
  ],
  "iran": [
   {
+   "title": "US intelligence had monitored alleged Iran attack plot on UK base for weeks – report",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJHUU5zbTVoNzJQTXJVYXF2SmFfUEhXQnNRYllTclhnT2d2Q2pxWGN1WmM3MHN1ZjhKUjFQVEEyelVKNXB5TV9DUmVoWkY5a0kwbm9tOENsZFNwc2JwUFZjTVJHQTBWYnlmeGFIdEVIdFZaaHVUMEtBV3dNRmZpcGtpS3NZcE44eENQLVNDN3Z2czNIU012QW5zM1NOQWdOM2dKNnNrQV9pN0xCcURCMVhfaw",
+   "source": "Times of Israel",
+   "published": "2026-12-14T09:30:41Z",
+   "summary": ""
+  },
+  {
    "title": "Iranian lawmaker calls Azerbaijan 'half a country' as Iran bans nationals over alleged Israel ties",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918108",
    "source": "Jerusalem Post",
@@ -299,13 +306,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0V0TjYxdUMwRzNILUtGWldyWWVlZVkzMjFsMTc4QjVuM284eFF2UUpMOFc5emtrbHoyUmlhOGRCeWVFQVNXUzB0VkY2VnVDZ0paYW9uYmxoeDNyYnQzRmEtSFhsdEI4ek9Va0VkMzZGc2VNS2luV1YwRnhIaEJ3UzJXOUx4RnJqdVRLZm8tUjZqX3NBTkw1UnBSazNIaEREVEdLNVI2NDFmQVktVXlEbXFOQTFBamxmd05KVQ",
    "source": "Times of Israel",
    "published": "2026-12-13T20:30:41Z",
-   "summary": ""
-  },
-  {
-   "title": "Defense officials suspect drone shot down last week over Syria was fired by Iran",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1o5RHItZkpSd3h6am9WM285YlVwQ1VraXhub0tHNXNQYVhHM18teFZ6OFFSbXpuZnF2Y19OZy1hMVFJYmZ6eFhteFhqMWhRaGFvdjc3QVo3NmhIWi1jOWRBSWY5ZEk3b3p1T2hRQVQ0UEJlWFZtVmFoUXFuZnJVTWZTNjNNMFhnX1p5aE5leDQ3Si1KdnpxQ1F0N2xkMXVLakdEWTNnYUFrZmRWV3FNNlpBMjZ5N09LLTFzUXJLZ2NhX1Vw",
-   "source": "Times of Israel",
-   "published": "2026-12-13T19:35:42Z",
    "summary": ""
   },
   {
@@ -441,6 +441,13 @@
  ],
  "ruchina": [
   {
+   "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+   "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+   "source": "ABC News",
+   "published": "2026-12-14T09:27:03Z",
+   "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
+  },
+  {
    "title": "Japanese man jailed by China for spying arrives home after serving his sentence",
    "url": "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
    "source": "ABC News",
@@ -469,13 +476,6 @@
    "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures."
   },
   {
-   "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-   "source": "ABC News",
-   "published": "2026-12-14T06:34:14Z",
-   "summary": "Chinese state media reports that a strong earthquake that hit northwestern China’s Gansu province has killed at least 61 people and injured 116"
-  },
-  {
    "title": "At least 61 killed in strong earthquake in China",
    "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
    "source": "CBS News",
@@ -483,11 +483,11 @@
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   },
   {
-   "title": "Powerful quake in northwest China kills dozens, state media report",
-   "url": "https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279",
-   "source": "CBC News",
-   "published": "2026-12-14T02:37:33Z",
-   "summary": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 37 people and injuring 88 others, according to state media."
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "source": "BBC News",
+   "published": "2026-12-14T05:33:36Z",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
   },
   {
    "title": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
@@ -1336,7 +1336,22 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T09:27:13Z",
- "warnings": [],
- "checked": "2026-12-14T09:27:13Z"
+ "hazardsAt": "2026-12-14T09:43:00Z",
+ "warnings": [
+  {
+   "id": "nws-12b2c9ba666d0310a483be5deca4b915f2.001.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Tornado Warning · Dixie, FL",
+   "summary": "Tornado Warning issued December 14 at 4:42AM EST until December 14 at 5:45AM EST by NWS Tallahassee FL",
+   "place": "Dixie, FL, United States",
+   "lon": -83.014,
+   "lat": 29.902,
+   "at": "2026-12-14T04:42:00-05:00",
+   "until": "2026-12-14T05:45:00-05:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  }
+ ],
+ "checked": "2026-12-14T09:43:00Z"
 }
