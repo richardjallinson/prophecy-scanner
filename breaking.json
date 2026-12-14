@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:35:09Z",
+ "updated": "2026-12-14T06:50:36Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-13T21:39:24Z",
    "summary": "A Board of Peace adviser told the Jerusalem Post that the new government will keep the commitments Israel made under Trump's Gaza plan."
+  },
+  {
+   "title": "Government set to vote on October 7 commission spanning over a decade of Israeli decision-making",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T06:39:07Z",
+   "summary": "Prime Minister Gadi Eisenkot is seeking an October 7 inquiry whose mandate would encompass his own four years as IDF chief of staff and Israel’s conduct in Gaza."
   },
   {
    "title": "Three tankers ablaze after hitting naval mines in Strait of Hormuz, Iran's navy says",
@@ -77,22 +84,22 @@
    "source": "Times of Israel",
    "published": "2026-12-14T01:49:24Z",
    "summary": ""
-  },
-  {
-   "title": "Trump says choice on Iran strikes is up to Israel, sees hope for Abraham Accords under Eisenkot",
-   "url": "https://www.jpost.com/international/article-918082",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T01:01:46Z",
-   "summary": "Trump did not say whether Washington would back renewed strikes on Iran, Jared Kushner linked further normalization to progress in Gaza, and Trump urged Saudi Arabia to join the Abraham Accords."
   }
  ],
  "world": [
   {
-   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-   "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
+   "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+   "url": "https://abcnews.com/International/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896585",
    "source": "ABC News",
-   "published": "2026-12-14T05:58:24Z",
-   "summary": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home"
+   "published": "2026-12-14T06:42:00Z",
+   "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi"
+  },
+  {
+   "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+   "url": "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091",
+   "source": "ABC News",
+   "published": "2026-12-14T06:41:55Z",
+   "summary": "Serbia has increased security at military and defense facilities after explosions at an explosives factory killed 14 people and injured over 1,700"
   },
   {
    "title": "At least 61 killed in strong earthquake in China",
@@ -102,11 +109,11 @@
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   },
   {
-   "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR",
-   "source": "CNN",
-   "published": "2026-12-14T05:29:49Z",
-   "summary": ""
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "source": "BBC News",
+   "published": "2026-12-14T05:33:36Z",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
   },
   {
    "title": "Merriam-Webster declares ‘agency’ its word of the year",
@@ -123,10 +130,17 @@
    "summary": ""
   },
   {
-   "title": "Brian Thompson’s family, in emotional letters, urges life sentence for Luigi Mangione ahead of sentencing",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNek9vTmRadmhYc3pSX3BMdXRsb2hkQ3VJWjhqZUIwMzBwSGNudWJSOGUySE50VHZZeENPdWF4bG5ITjlrbzI3Tjd5OEdtQWpQb05iOTJEVlJ6Q3BMUm5KbzlWRlhmcjhyZGswUURlcGZyOUNwTDZUVmp1b3U0Y003d3RiZkxzUTNtSXZsNld4UQ",
+   "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
+   "source": "AP News",
+   "published": "2026-12-14T05:01:00Z",
+   "summary": ""
+  },
+  {
+   "title": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ",
    "source": "CNN",
-   "published": "2026-12-14T04:02:00Z",
+   "published": "2026-12-14T05:00:20Z",
    "summary": ""
   },
   {
@@ -137,20 +151,6 @@
    "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations."
   },
   {
-   "title": "Strong earthquake in northwest China kills at least 39",
-   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-   "source": "ABC News",
-   "published": "2026-12-14T03:23:17Z",
-   "summary": "Chinese state media reports that a strong earthquake that hit northwestern China’s Gansu province has killed at least 39 people and injured 88 others"
-  },
-  {
-   "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-   "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-   "source": "Fox News",
-   "published": "2026-12-14T02:56:14Z",
-   "summary": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely."
-  },
-  {
    "title": "Powerful quake in northwest China kills dozens, state media report",
    "url": "https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279",
    "source": "CBC News",
@@ -158,18 +158,18 @@
    "summary": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 37 people and injuring 88 others, according to state media."
   },
   {
+   "title": "Paul Martin, the deficit-slaying Canadian prime minister, dies at 88",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDUyVUdZZEExQVY4OUxTNThKNkM1MFl3SF9fYU8tdHY1aklTZmF4THFPV29hUXlfYjhHMjc2VGdlWG53Q25Hbmt1LXpBTmkzWGVoY1pYWVduLXZTS0doOHNiNDEwR1VWTVF5YVdoQ2NUVk5WUXZ2VTZ6b19FOVZVME9faGJxbktTbFg0eXBmbDBkQQ",
+   "source": "Politico",
+   "published": "2026-12-14T02:29:00Z",
+   "summary": ""
+  },
+  {
    "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
    "source": "NBC Sports",
    "published": "2026-12-14T02:26:41Z",
    "summary": ""
-  },
-  {
-   "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-   "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
-   "source": "BBC News",
-   "published": "2026-12-14T01:45:17Z",
-   "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month."
   }
  ],
  "trump": [
@@ -188,17 +188,17 @@
    "summary": ""
   },
   {
-   "title": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXloc0x0UUhSNHJIekxpWnh4eVpDZ2FnMWdFZkZtRGpaVlJKQWZ1SFVWNkdCOXdrV0JQZzkxUUdDbzJybjMzMzlrcFJKMDkydEhBM1V4Q1JBSGhKdVlmUzFRa0hJQVVfMkEyNlFHUFZYSG16RjIxMUJtSEtCcWtYUWFvY3hsUkIzdmFxdmw3MFNqcE5oQXp5NTE4S21yU0tFVGl3bEJ3YXNwQQ",
-   "source": "AP News",
-   "published": "2026-12-14T05:01:00Z",
-   "summary": ""
-  },
-  {
    "title": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ",
    "source": "CNN",
    "published": "2026-12-14T05:00:20Z",
+   "summary": ""
+  },
+  {
+   "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB",
+   "source": "AP News",
+   "published": "2026-12-14T04:31:00Z",
    "summary": ""
   },
   {
@@ -356,7 +356,7 @@
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
    "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
    "source": "ABC News",
-   "published": "2026-12-14T05:58:24Z",
+   "published": "2026-12-14T06:34:20Z",
    "summary": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home"
   },
   {
@@ -441,6 +441,13 @@
  ],
  "ruchina": [
   {
+   "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures",
+   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+   "source": "ABC News",
+   "published": "2026-12-14T06:34:14Z",
+   "summary": "Chinese state media reports that a strong earthquake that hit northwestern China’s Gansu province has killed at least 61 people and injured 116"
+  },
+  {
    "title": "At least 61 killed in strong earthquake in China",
    "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
    "source": "CBS News",
@@ -448,18 +455,11 @@
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   },
   {
-   "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR",
-   "source": "CNN",
-   "published": "2026-12-14T05:29:49Z",
-   "summary": ""
-  },
-  {
-   "title": "Strong earthquake in northwest China kills at least 39",
-   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-   "source": "ABC News",
-   "published": "2026-12-14T03:23:17Z",
-   "summary": "Chinese state media reports that a strong earthquake that hit northwestern China’s Gansu province has killed at least 39 people and injured 88 others"
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "source": "BBC News",
+   "published": "2026-12-14T05:33:36Z",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
   },
   {
    "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
@@ -1332,7 +1332,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T06:35:09Z",
+ "hazardsAt": "2026-12-14T06:50:36Z",
  "warnings": [],
- "checked": "2026-12-14T06:35:09Z"
+ "checked": "2026-12-14T06:50:36Z"
 }
