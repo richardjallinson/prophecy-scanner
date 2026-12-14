@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:52:30+00:00",
+ "updated": "2026-12-14T11:52:28+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1684,6 +1684,59 @@
     "why": "The US president and Israel's new prime minister are arranging their first meeting."
    },
    "id": "2026-12-13-1851"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "change": 0,
+   "day": "Dec 14",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Mon Dec 14, 6:51 AM EST",
+   "reading": 65,
+   "reason": "Israel's cabinet voted unanimously for a state inquiry into October 7, and Eisenkot heads to Mar-a-Lago with Iran first on the agenda. Trump says the new government makes Saudi entry into the Abraham Accords more likely. Hope is not a signature. Iran claims a drone strike on a US-used base in Kuwait. The meter holds at 65%: no factor clearly moved, no checkpoint was met or missed, and no time drift applies after last week's moves toward 2027.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Luke 12:2",
+    "story": "Eisenkot cabinet unanimously approves establishment of Oct. 7 state inquiry",
+    "text": "For there is nothing covered, that shall not be revealed; neither hid, that shall not be known.",
+    "why": "Israel's new government has ordered a full state inquiry into the failures of October 7."
+   },
+   "id": "2026-12-14-0651"
   }
  ],
  "headlines": [
@@ -5064,6 +5117,195 @@
    "url": "https://www.jpost.com/israel-news/article-918058",
    "watch": [],
    "id": "2026-12-13-1851-9"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Eisenkot cabinet unanimously approves Oct. 7 state commission of inquiry",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "In its first regular meeting, Israel's new cabinet unanimously approved a state commission of inquiry into the October 7, 2023 attack; bereaved families welcomed it, and Ben-Gvir vowed to probe 'crimes of the left'.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry",
+   "watch": [],
+   "id": "2026-12-14-0651-1"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Iran bans MPs over alleged Israel ties; lawmaker calls Azerbaijan 'half a country'",
+   "lat": 35.69,
+   "lon": 51.39,
+   "markers": [],
+   "place": "Tehran, Iran",
+   "published": "2026-12-14T08:25:27Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Iran barred lawmakers over alleged ties to Israel, and an Iranian MP disparaged Azerbaijan, the Jerusalem Post reports.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918108",
+   "watch": [],
+   "id": "2026-12-14-0651-10"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Trump says Eisenkot government boosts chances of Saudis joining Abraham Accords",
+   "markers": [],
+   "published": "2026-12-14T08:26:26Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Trump said he believes Saudi Arabia will join the Abraham Accords, 'hopefully soon', and that Israel's new government improves the chances; Riyadh announced no talks.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords",
+   "watch": [],
+   "id": "2026-12-14-0651-2"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Iran claims drone attack on Kuwait's Ali Al Salem air base used by US military",
+   "lat": 29.35,
+   "lon": 47.52,
+   "markers": [],
+   "place": "Ali Al Salem, Kuwait",
+   "published": "2026-12-14T07:42:15Z",
+   "rank": 3,
+   "source": "ABC News",
+   "summary": "Iran's Revolutionary Guard claimed a drone attack on the Kuwaiti air base used by US forces; the claim was not independently confirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+   "watch": [],
+   "id": "2026-12-14-0651-3"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida",
+   "published": "2026-12-14T10:25:01Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "A Jerusalem Post analysis says Iran will dominate Eisenkot's first meeting with Trump in Florida, with Gaza and Saudi ties also testing the new government.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107",
+   "watch": [],
+   "id": "2026-12-14-0651-4"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Anthropic boss says 'we don't know how' AI models work",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "published": "2026-12-14T04:45:19Z",
+   "rank": 5,
+   "source": "BBC News",
+   "summary": "Anthropic CEO Dario Amodei told 60 Minutes the company does not fully understand how its AI models work, the BBC reports.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "watch": [],
+   "id": "2026-12-14-0651-5"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Hawley moves to ban US AI tech exports and diversions to China",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Washington, DC",
+   "published": "2026-12-14T11:12:18Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "Sen. Josh Hawley introduced a bill to ban exports of US AI technology to China and its diversion there, CBS News reports, amid the Nvidia chip controversy.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+   "watch": [],
+   "id": "2026-12-14-0651-6"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Ben-Gvir vows to probe 'crimes of the left' after Eisenkot establishes October 7 inquiry",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-14T11:05:16Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Opposition figure Itamar Ben-Gvir responded to the state inquiry by vowing to investigate what he called crimes of the left.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918131",
+   "watch": [],
+   "id": "2026-12-14-0651-7"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "UK 'almost certain' Russia behind June cyberattack, Burnham says; Kremlin denies",
+   "lat": 51.51,
+   "lon": -0.13,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "London, UK",
+   "published": "2026-12-14T10:50:40Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "British officials say Russia was almost certainly behind a June cyberattack; Moscow denies it.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918129",
+   "watch": [],
+   "id": "2026-12-14-0651-8"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "IDF holds conference to analyze major decisions from three years of war",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-14T10:59:44Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "The IDF opened a multi-day debriefing of key decisions and moments of the war since October 7.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918121",
+   "watch": [],
+   "id": "2026-12-14-0651-9"
   }
  ],
  "signs": [
@@ -5831,6 +6073,48 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/2-reported-dead-in-israeli-strike-in-jabalia-area-of-northern-gaza",
    "watch": [],
    "id": "2026-12-13-1851-s1"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Iran claims drone attack on Kuwaiti air base used by US forces",
+   "kind": "sign",
+   "lat": 29.35,
+   "lon": 47.52,
+   "markers": [],
+   "place": "Ali Al Salem, Kuwait",
+   "published": "2026-12-14T07:42:15Z",
+   "rank": 1,
+   "source": "ABC News",
+   "summary": "Iran's Revolutionary Guard claimed a drone strike on Ali Al Salem air base; the claim is unconfirmed.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+   "watch": [],
+   "id": "2026-12-14-0651-s1"
+  },
+  {
+   "at": "2026-12-14T11:51:00Z",
+   "category": "Other",
+   "digest": "2026-12-14-0651",
+   "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
+   "headline": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
+   "kind": "sign",
+   "lat": 30.4,
+   "lon": 69.3,
+   "markers": [],
+   "place": "Pakistan",
+   "published": "2026-12-14T11:24:48Z",
+   "rank": 2,
+   "source": "ABC News",
+   "summary": "Gunmen killed two health workers taking part in a polio vaccination drive in Pakistan.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/gunmen-kill-2-pakistani-health-workers-polio-vaccination-138900405",
+   "watch": [],
+   "id": "2026-12-14-0651-s2"
   }
  ],
  "topics": [

@@ -1,30 +1,17 @@
-{
- "at": "2026-12-13T23:52:17Z",
- "tabs": {
-  "israel": "A Board of Peace adviser told the Post the new government will keep Israel's commitments under Trump's Gaza plan. The change of prime minister leaves the structure standing. That structure is the frame for a deal, not the deal itself.",
-  "world": "",
-  "trump": "Trump is expected to host Israel's new prime minister in Florida, sources told CBS. Eisenkot reportedly turned down a seat at the G20 as too soon. A first meeting is a visit, not a signing.",
-  "iran": "",
-  "saudi": "Riyadh's defense minister is set to press Trump to calm the Iran war, Axios reports from unnamed sources, so it stays unconfirmed. With Houthi drones still striking the kingdom, normalization waits behind its own security.",
-  "temple": "",
-  "ruchina": "",
-  "ai": ""
- },
- "links": {
-  "israel": {
-   "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918076"
-  },
-  "trump": {
-   "title": "Trump expected to meet with new Israeli prime minister, sources say",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/"
-  },
-  "saudi": {
-   "title": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
-  }
- }
-}
+{"at": "2026-12-14T11:51:00Z", "tabs": {
+"israel": "Iran will lead the agenda when Eisenkot first sits with Trump at Mar-a-Lago, the Post's analysis says, with Gaza and Saudi ties close behind. A first visit builds trust between two leaders. It signs nothing.",
+"world": "",
+"trump": "",
+"iran": "Iran's Revolutionary Guard claims a drone strike on a Kuwaiti air base used by US forces, ABC reports, and the claim is unconfirmed. The war keeps pressing on the very Gulf states any regional deal would need.",
+"saudi": "Trump says Israel's new government makes it more likely the Saudis join the Abraham Accords, and he hopes it is soon. Riyadh has announced no talks. Hope from Washington is the pathway, not a signature.",
+"temple": "",
+"ruchina": "UK intelligence expects Russia to step up its attacks on Ukraine while steering clear of war with NATO, ABC reports. Daniel 11:40 pictures the king of the north coming \"like a whirlwind\".",
+"ai": "Anthropic's chief told 60 Minutes that \"we don't know how\" its AI models work, the BBC reports. The builders cannot fully explain what they have made. Revelation 13:15 speaks of an image given life to speak."
+},
+"links": {
+"israel": {"title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis", "source": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107"},
+"iran": {"title": "Iran claims a drone attack on Kuwait's Ali Al Salem airbase used by the US military", "source": "ABC News", "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360"},
+"saudi": {"title": "Trump says Eisenkot government boosts chances of Saudis joining Abraham Accords", "source": "Times of Israel", "url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords"},
+"ruchina": {"title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence", "source": "ABC News", "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979"},
+"ai": {"title": "Anthropic boss says 'we don't know how' AI models work", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"}
+}}
