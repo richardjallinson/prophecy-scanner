@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-14T12:40:52Z",
+ "updated": "2026-12-14T12:56:32Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107",
    "source": "Jerusalem Post",
    "published": "2026-12-14T10:25:01Z",
-   "summary": "PM Gadi Eisenkot is expected to meet US President Donald Trump at Mar-a-Lago, where differing approaches to Iran, postwar Gaza, Saudi normalization, and West Bank policy will be put to the test."
+   "summary": "A Jerusalem Post analysis says Iran will dominate Eisenkot's first meeting with Trump in Florida, with Gaza and Saudi ties also testing the new government."
+  },
+  {
+   "title": "IDF kills Hamas anti-tank cell leader, two other terror commanders involved in October 7 massacre",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918147",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T12:48:45Z",
+   "summary": "The strikes are the latest in a series of Israeli operations against Hamas members since the ceasefire took effect in October 2025 under US President Donald Trump’s 20-point plan."
   },
   {
    "title": "Economy Minister Shaul Meridor: Israel intends to mend its international image, trade ties",
@@ -44,6 +51,13 @@
    "summary": "The Jerusalem District Court granted prosecutors four more days to review the judges' recommendation to drop Case 4000 and reconsider Case 2000 against opposition leader Benjamin Netanyahu."
   },
   {
+   "title": "Eisenkot holds first meeting with AG, who had bitter ties with last government",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzF6dVBvVEhRM2Q3ZWlFQXR5UlRFWW0xTnBCVGlIWEdRbk1VcV94NmgzeDVPWldwT0hwLWM0cWpkMTJpWWZWeGZxZzlGb1ZPSFdVejlzSmNDb3pJNVpFQzFERk5ZWmx2ZUJpWDNERGUzOW5WeG1oWlBqMVZCUEs1Z1NJSUhYc213dWJZWXM5NmNDSU9LZ2wwVWFpLTdOWk5sT1VGNjd3TG9oZWdZblFQTXp3",
+   "source": "Times of Israel",
+   "published": "2026-12-14T11:28:59Z",
+   "summary": ""
+  },
+  {
    "title": "Ministers hail establishment of October 7 state inquiry; Bennett welcomes decision",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnVGM2hyN2RNNDJzNWhpRTdQY3JueVBhUE5VR3ZIVVRrdlh1eHB3dktmN3RkZjd1ZjFMQlZCdTVqOFFaMExPeHZ2QnJxY0xDOW1iNERGc3ppT0FsY0t4YWlGRGV1SnhDNnZKNEVUUUJnOHRDaWp6WUUzMnVObGo3WG9hTkpBd1N5Q3M5VUp6RzYwRTR1QmxDdzlWSTFCSkxuQi0xSGVlN2EtSVdmU2xpdmJrSjZYN0UwY3ExWWZnYmFSS1VHSnc",
    "source": "Times of Israel",
@@ -70,29 +84,43 @@
    "source": "Times of Israel",
    "published": "2026-12-14T10:55:41Z",
    "summary": ""
-  },
-  {
-   "title": "Israel competition watchdog appeals for urgent stop to Meta crackdown of outside AI in WhatsApp",
-   "url": "https://www.jpost.com/business-and-innovation/all-news/article-918117",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T10:51:06Z",
-   "summary": "As Meta rolled out its own AI assistant, Muse, it began restricting access to outside AIs within WhatsApp in every country it could, blocked only in the EU, Turkey, and Brazil."
-  },
-  {
-   "title": "UK 'almost certain' Russia behind June cyberattack, Burnham says, Kremlin denies allegations",
-   "url": "https://www.jpost.com/international/article-918129",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T10:50:40Z",
-   "summary": "UK prime minister described the June cyberattacks on the country as the first Russian state-inspired attack on British energy infrastructure, while the Kremlin denied all allegations."
   }
  ],
  "world": [
+  {
+   "title": "U.K. accuses Russia of energy sector cyberattack",
+   "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+   "source": "CBS News",
+   "published": "2026-12-14T12:44:34Z",
+   "summary": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack\" on U.K. infrastructure, according to Andy Burnham, who has vowed to \"call out\" Vladimir Putin at the G20."
+  },
+  {
+   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "source": "NPR",
+   "published": "2026-12-14T12:42:40Z",
+   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new prime minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures"
+  },
   {
    "title": "What to know as G20 summit kicks off at Trump's Doral resort",
    "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
    "source": "CBS News",
    "published": "2026-12-14T12:38:15Z",
    "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
+  },
+  {
+   "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+   "source": "BBC News",
+   "published": "2026-12-14T12:38:03Z",
+   "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week."
+  },
+  {
+   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
+   "source": "BBC News",
+   "published": "2026-12-14T12:36:25Z",
+   "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato."
   },
   {
    "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
@@ -109,13 +137,6 @@
    "summary": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies"
   },
   {
-   "title": "Man who remotely orchestrated robberies sentenced to death",
-   "url": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
-   "source": "CBS News",
-   "published": "2026-12-14T12:29:57Z",
-   "summary": "It was the first time the death sentence had been imposed for robberies resulting in one death, rather than multiple fatalities, NHK reported."
-  },
-  {
    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
    "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
    "source": "NPR",
@@ -123,53 +144,18 @@
    "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations."
   },
   {
-   "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ",
-   "source": "AP News",
-   "published": "2026-12-14T11:52:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Americans’ frustration with elevated prices hits a year-end high, a new AP-NORC poll finds",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVVCMmxSRG9NX0NCTnV5YUhNN2N0YVFZY29YcjQ3Mm5MX2dUb1JvOGliQnhDSzFCWHhCQVprQjFtN2thNGIxQ2VIWGtPQVNGWDU2RUZmekpScjc3MVMwVC1DUlhfM0w2bmxUNUd0NFhQay1lLUQ4c1NYX0xYd2ZGYzJkUFVwZEhHZFBwMXdWSE1MYmNSMmhPVWxsSGRzWkFKQ3F1N1E0YUR4UQ",
-   "source": "AP News",
-   "published": "2026-12-14T11:32:00Z",
-   "summary": ""
-  },
-  {
-   "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-   "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o",
-   "source": "BBC News",
-   "published": "2026-12-14T11:12:55Z",
-   "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa."
-  },
-  {
-   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-   "source": "BBC News",
-   "published": "2026-12-14T11:03:53Z",
-   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-  },
-  {
-   "title": "The world stops waiting for a US-China AI deal",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzcUdtV3hkc0Vpb0ZITHVUbi1FUGdfX2dpMTJ3Vm1zeFRka2F3VTdHNmVmQ3c1c1ZILTVGT0s0eXRNdXVtUk5CeGVHeXluUkVqU0std24xVjNfQzdLSTU1eFUwMkFCY1Y0ZWc5SmtzUnBvRDZTTm5XZ2d5YlVFUQ",
-   "source": "Politico",
-   "published": "2026-12-14T11:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
-   "source": "NBC Sports",
-   "published": "2026-12-14T10:38:19Z",
-   "summary": ""
-  },
-  {
    "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
    "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
    "source": "Fox News",
    "published": "2026-12-14T10:15:09Z",
    "summary": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China."
+  },
+  {
+   "title": "Is UN head António Guterres responsible for its decline during his tenure? We asked him",
+   "url": "https://www.cbc.ca/news/world/un-decline-antonio-guterres-9.7460081",
+   "source": "CBC News",
+   "published": "2026-12-14T09:05:49Z",
+   "summary": "As Guterres leaves office, there are more conflicts, disasters, polarization and less co-operation than when he first took the role — but he insists the the UN during his tenure did all it could."
   }
  ],
  "trump": [
@@ -186,6 +172,13 @@
    "source": "Fox News",
    "published": "2026-12-14T12:15:31Z",
    "summary": "Ivanka Trump says she is not considering the U.N. ambassador role after President Donald Trump floated her name, citing family life in Miami."
+  },
+  {
+   "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E",
+   "source": "NBC News",
+   "published": "2026-12-14T12:07:59Z",
+   "summary": ""
   },
   {
    "title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
@@ -216,6 +209,13 @@
    "summary": ""
   },
   {
+   "title": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUXduUTNVUmpySllsa2ZaeUhwNlBVVlNFS1pVTmw3RjB6Z3NmdHNJdm1OdGFXZzdTYjE0SGdmMkMxSWJWVjRXLXFueWttVW5Ecy1JVnZiLTNraUlvcFAyTGpVaExJbjFGRTBkcDhMSjNZZw",
+   "source": "CNN",
+   "published": "2026-12-14T11:00:20Z",
+   "summary": ""
+  },
+  {
    "title": "Carney heads to Mar-a-Lago, where Trump first floated a 51st state",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwLUdzY084MTRfREJsRll6Wk1rb0NWMmhLNGxDVmtRU0tXVFFsYlpmTFhyc09JRTRsYWFUUGE1Q1o3aEVORDUwSnZxWU9kWnl1bDQtOFlpSGNLc0IzbWxXaFF3Uk1raHNNQXRNeFVOa0VJdHV2bE1FZktfUU9uZw",
    "source": "Politico",
@@ -238,23 +238,9 @@
   },
   {
    "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjE5ZjJoV2ljZkZxLXp2czh2VGQ4S2FZLVp1ZU9XUGtqTE9VRGMwYVRka2dNZC11VDVQM0NiUDJreWtJZEx6em5sVVlTd1BkZG80S1g2eC15NGRYSUxIZUszdnFpbV9YY1ppTUJ4WVMxQW1JSzlfakNpQXIyMVJhSXBwTkFER0tOMkpwOGZ0WWgwTFZCTk5GMEVNX19MYXVQSnRmcnE1R2d3Zw",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX05mSUtLZFdQVTNLektuRXpRY1RySzFlaFU1RlN1WmkxYnpQNUxfLW5DMEdWTlRQZWhMTHJubE9MYm5HbldtSjZUR0JXVk5BMHlfOWZFd1EtRzFtNmNsTDF1UW5Rb1NpMWpUS3FhMzNRQ3JvTURTRkQ0N3d1UmpSU2M3bWV6U2dCT2x0VWpkdU1GQTBxNjVXc0pB",
    "source": "CNN",
    "published": "2026-12-14T07:26:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB",
-   "source": "AP News",
-   "published": "2026-12-14T06:51:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E",
-   "source": "CNN",
-   "published": "2026-12-14T05:19:22Z",
    "summary": ""
   }
  ],
@@ -441,6 +427,20 @@
    "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine"
   },
   {
+   "title": "U.K. accuses Russia of energy sector cyberattack",
+   "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+   "source": "CBS News",
+   "published": "2026-12-14T12:44:34Z",
+   "summary": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack\" on U.K. infrastructure, according to Andy Burnham, who has vowed to \"call out\" Vladimir Putin at the G20."
+  },
+  {
+   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
+   "source": "BBC News",
+   "published": "2026-12-14T12:36:25Z",
+   "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato."
+  },
+  {
    "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
    "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
    "source": "ABC News",
@@ -448,18 +448,18 @@
    "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures"
   },
   {
+   "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E",
+   "source": "NBC News",
+   "published": "2026-12-14T12:07:59Z",
+   "summary": ""
+  },
+  {
    "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
    "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
    "source": "CBS News",
    "published": "2026-12-14T11:54:21Z",
    "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology."
-  },
-  {
-   "title": "At least 62 killed in strong earthquake in China",
-   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-   "source": "CBS News",
-   "published": "2026-12-14T11:27:51Z",
-   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   },
   {
    "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
@@ -483,13 +483,6 @@
    "summary": "UK prime minister described the June cyberattacks on the country as the first Russian state-inspired attack on British energy infrastructure, while the Kremlin denied all allegations."
   },
   {
-   "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ",
-   "source": "AP News",
-   "published": "2026-12-14T10:16:00Z",
-   "summary": ""
-  },
-  {
    "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
    "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
    "source": "Fox News",
@@ -504,17 +497,10 @@
    "summary": ""
   },
   {
-   "title": "Burnham says he will call out Putin if he joins G20 via video",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-   "source": "BBC News",
-   "published": "2026-12-14T09:15:49Z",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
-  },
-  {
-   "title": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVZWei1ETzJhR25PSnRMWGZYZnVEMXZ3ZlRTWVdEUlN3QklOd0F5elQzR1BZWHZSRFlIQ2R1NTdObkFUNnpyMld2akNsc0FpNHBqZWMyZHEtemRXb3JxZUI5eGRla09kYV9peGZNQklnQ1pOT01XY0tsb3doMF9vY0NiNXRnLWl2RFJRWktDcGlOUVY0XzNFSjFwRmFyXzdTWmc5X0N3",
-   "source": "NBC News",
-   "published": "2026-12-14T01:00:00Z",
+   "title": "Russia pitches joint fund for Ukraine rebuild with US",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVBqd0J4QzJldl9GU1dwRnlnTEtSQ2lERnFpNTRYd3dEU0U3b1hPTzBOOVczcVg0OEw1bExfeWpVazZCLWZtZkozaGFwZHRGUmptS21zN2RMNHlWYlIxc0stNmxnZHdKTkdkRzcxMkI5OEk5bjU2dWNLc2xIVW1ySTJTZWRmREFFOFZ6RmRTbw",
+   "source": "Politico",
+   "published": "2026-12-13T23:29:00Z",
    "summary": ""
   }
  ],
@@ -525,6 +511,13 @@
    "source": "BBC News",
    "published": "2026-12-14T04:45:19Z",
    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+  },
+  {
+   "title": "US space, energy, patent agencies hit by new AI hacking wave using Microsoft vulnerability",
+   "url": "https://www.jpost.com/business-and-innovation/article-918139",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T11:56:38Z",
+   "summary": "The hack took advantage of a recently revealed vulnerability in Microsoft's widely used Internet Information Services software, or IIS, which runs ​websites and other online services."
   },
   {
    "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
@@ -539,13 +532,6 @@
    "source": "Politico",
    "published": "2026-12-14T11:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Israel competition watchdog appeals for urgent stop to Meta crackdown of outside AI in WhatsApp",
-   "url": "https://www.jpost.com/business-and-innovation/all-news/article-918117",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T10:51:06Z",
-   "summary": "As Meta rolled out its own AI assistant, Muse, it began restricting access to outside AIs within WhatsApp in every country it could, blocked only in the EU, Turkey, and Brazil."
   },
   {
    "title": "How AI program Artex is supercharging cyberattacks around the world",
@@ -645,9 +631,6 @@
   "title": "This week so far",
   "text": "Meter: 65% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Israel's cabinet unanimously approved a state commission of inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump says Eisenkot's government boosts the chances of Saudi Arabia joining the Abraham Accords. ([Times of Israel](https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords))\n• Iran claims a drone attack on a Kuwaiti air base used by US forces; unconfirmed. ([ABC News](https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360))\n• Iran tops the agenda for Eisenkot's first meeting with Trump at Mar-a-Lago. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107))\n\nProphetic markers\n• Image of the beast (AI): Anthropic's CEO said \"we don't know how\" AI models work. ([BBC News](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo))\n• Kings of the east (China): Sen. Hawley moved to ban US AI technology exports and diversions to China. ([CBS News](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1344,7 +1327,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T12:25:07Z",
+ "hazardsAt": "2026-12-14T12:56:32Z",
  "warnings": [],
- "checked": "2026-12-14T12:40:52Z"
+ "checked": "2026-12-14T12:56:32Z"
 }
