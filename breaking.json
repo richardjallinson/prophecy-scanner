@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:56:04Z",
+ "updated": "2026-12-14T09:11:37Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -88,6 +88,27 @@
  ],
  "world": [
   {
+   "title": "Is UN head António Guterres responsible for its decline during his tenure? We asked him",
+   "url": "https://www.cbc.ca/news/world/un-decline-antonio-guterres-9.7460081",
+   "source": "CBC News",
+   "published": "2026-12-14T09:05:49Z",
+   "summary": "As Guterres leaves office, there are more conflicts, disasters, polarization and less co-operation than when he first took the role — but he insists the the UN during his tenure did all it could."
+  },
+  {
+   "title": "Former chief economist on key issues at the G20 summit",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit",
+   "source": "NPR",
+   "published": "2026-12-14T09:04:32Z",
+   "summary": "NPR's Michel Martin speaks to Heidi Crebo-Rediker of the Council on Foreign Relations about the G20 economic summit that President Trump hosts this week at his Miami golf course."
+  },
+  {
+   "title": "Trump to host G20 global summit in Doral",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-to-host-g20-global-summit-in-doral",
+   "source": "NPR",
+   "published": "2026-12-14T09:03:21Z",
+   "summary": "President Trump is set to host the G20 global gathering at his Doral resort, where he will also meet for the fourth and final time this year with Chinese leader Xi Jinping {shee jeen peeng}."
+  },
+  {
    "title": "Russia likely behind energy hack, British prime minister says",
    "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
    "source": "CBS News",
@@ -130,13 +151,6 @@
    "summary": ""
   },
   {
-   "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-   "source": "NPR",
-   "published": "2026-12-14T06:46:24Z",
-   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures."
-  },
-  {
    "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
    "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
    "source": "BBC News",
@@ -151,25 +165,11 @@
    "summary": ""
   },
   {
-   "title": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU",
-   "source": "CNN",
-   "published": "2026-12-14T06:33:18Z",
-   "summary": ""
-  },
-  {
    "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnJJWWhQazdyd0ltc0ZFUmx1UVRiRy1vX1QzZUZYOU1xN3QzZDFvRVZYOER5OGoyODNXbVJ4STZ4RE93VmFRTmNyWXdBNEhTYmpfOUlnaEdMUGh0MTEza1FSMnlYckozR2RzR1I4MkZWS2VmaXYwWncyaFA0Zjl5UTFOVDNsUGhGZVZjYkV3aVNidw",
    "source": "CNN",
    "published": "2026-12-14T06:00:28Z",
    "summary": ""
-  },
-  {
-   "title": "At least 61 killed in strong earthquake in China",
-   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-   "source": "CBS News",
-   "published": "2026-12-14T05:52:11Z",
-   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   }
  ],
  "trump": [
@@ -179,6 +179,13 @@
    "source": "CBS News",
    "published": "2026-12-13T22:07:45Z",
    "summary": "CBS News, citing sources, reports Trump is expected to host Prime Minister Gadi Eisenkot in Florida; AP, NBC and Fox report the same plan."
+  },
+  {
+   "title": "What Trump wants from the G20 summit",
+   "url": "https://www.cbc.ca/news/world/trump-g20-summit-preview-9.7457745",
+   "source": "CBC News",
+   "published": "2026-12-14T09:00:00Z",
+   "summary": "U.S. President Donald Trump will play host this week to the leaders of the G20, the nations that account for the vast bulk of the world's population and economic output."
   },
   {
    "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
@@ -249,13 +256,6 @@
    "source": "Politico",
    "published": "2026-12-13T17:43:00Z",
    "summary": ""
-  },
-  {
-   "title": "Judge blocks Trump's Washington golf course renovation until trial can be held",
-   "url": "https://www.cbc.ca/news/world/judge-blocks-trump-washington-golf-course-revamp-9.7459629",
-   "source": "CBC News",
-   "published": "2026-12-13T13:40:55Z",
-   "summary": "A federal judge on Saturday issued a preliminary injunction blocking President Donald Trump's planned renovation of one of Washington's historic public golf courses, in the latest legal setback for the president's vision to remake the…"
   }
  ],
  "iran": [
@@ -1336,22 +1336,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T08:56:04Z",
- "warnings": [
-  {
-   "id": "nws-c47f482ecc1d58316e108c79469808bf77.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Charlton, GA",
-   "summary": "Tornado Warning issued December 14 at 3:44AM EST until December 14 at 4:15AM EST by NWS Jacksonville FL",
-   "place": "Charlton, GA, United States",
-   "lon": -82.252,
-   "lat": 30.687,
-   "at": "2026-12-14T03:44:00-05:00",
-   "until": "2026-12-14T04:15:00-05:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-14T08:56:04Z"
+ "hazardsAt": "2026-12-14T09:11:37Z",
+ "warnings": [],
+ "checked": "2026-12-14T09:11:37Z"
 }
