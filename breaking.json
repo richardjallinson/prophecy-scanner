@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:08:55Z",
+ "updated": "2026-12-14T23:24:39Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
@@ -260,11 +260,11 @@
  ],
  "iran": [
   {
-   "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+   "title": "Iran claims a drone attack on Kuwait's Ali Al Salem airbase used by the US military",
    "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
    "source": "ABC News",
-   "published": "2026-12-14T08:50:17Z",
-   "summary": "Kuwait came under drone attack early Monday"
+   "published": "2026-12-14T07:42:15Z",
+   "summary": "Iran's Revolutionary Guard claimed a drone attack on the Kuwaiti air base used by US forces; the claim was not independently confirmed."
   },
   {
    "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
@@ -388,6 +388,13 @@
    "summary": ""
   },
   {
+   "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+   "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+   "source": "ABC News",
+   "published": "2026-12-13T10:49:40Z",
+   "summary": "The Iran-backed Houthi rebels say nine people, including six children, were killed in airstrikes they blamed on Saudi Arabia"
+  },
+  {
    "title": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt",
    "source": "CBS News",
@@ -399,13 +406,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw",
    "source": "AP News",
    "published": "2026-12-11T00:05:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw",
-   "source": "NBC News",
-   "published": "2026-12-09T09:59:00Z",
    "summary": ""
   }
  ],
@@ -490,18 +490,18 @@
    "summary": ""
   },
   {
-   "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-   "source": "ABC News",
-   "published": "2026-12-14T12:34:15Z",
-   "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures"
-  },
-  {
    "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ",
    "source": "CNN",
    "published": "2026-12-14T12:17:14Z",
    "summary": ""
+  },
+  {
+   "title": "Japanese man jailed by China for spying arrives home after serving his sentence",
+   "url": "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
+   "source": "ABC News",
+   "published": "2026-12-14T09:25:08Z",
+   "summary": "Japan's ambassador to China says a Japanese man who was convicted of espionage in China has been released and returned to his country"
   }
  ],
  "ai": [
@@ -538,6 +538,13 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkU4aU5YNFBBYTEtVlBweGItYXBxUkh1MnluQzJLVjBPaWZmZUpFbFdTVFZsanl3VGZIeGdQejIxVkhyS1pzSG5tYl9CLVZvMGlDaE9PVkpMUUNXLXQ4dVUxQ1liSzlNbnFJa003SDlwMk5vQjl6OVlBSFhNTlZxTnZ4SE5tcFljbzItdmdZTjVzWkVhUzRwOUZ4Yw",
    "source": "CBC News",
    "published": "2026-12-14T19:57:22Z",
+   "summary": ""
+  },
+  {
+   "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE",
+   "source": "AP News",
+   "published": "2026-12-14T19:25:00Z",
    "summary": ""
   },
   {
@@ -581,13 +588,6 @@
    "source": "CNN",
    "published": "2026-12-14T05:00:20Z",
    "summary": ""
-  },
-  {
-   "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
-   "url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
-   "source": "Fox News",
-   "published": "2026-12-14T02:18:10Z",
-   "summary": "Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act."
   }
  ],
  "notes": {
@@ -1327,7 +1327,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T23:08:55Z",
+ "hazardsAt": "2026-12-14T23:24:39Z",
  "warnings": [],
- "checked": "2026-12-14T23:08:55Z"
+ "checked": "2026-12-14T23:24:39Z"
 }
