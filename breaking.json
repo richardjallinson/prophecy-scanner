@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:40:29Z",
+ "updated": "2026-12-14T08:56:04Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -151,6 +151,13 @@
    "summary": ""
   },
   {
+   "title": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU",
+   "source": "CNN",
+   "published": "2026-12-14T06:33:18Z",
+   "summary": ""
+  },
+  {
    "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnJJWWhQazdyd0ltc0ZFUmx1UVRiRy1vX1QzZUZYOU1xN3QzZDFvRVZYOER5OGoyODNXbVJ4STZ4RE93VmFRTmNyWXdBNEhTYmpfOUlnaEdMUGh0MTEza1FSMnlYckozR2RzR1I4MkZWS2VmaXYwWncyaFA0Zjl5UTFOVDNsUGhGZVZjYkV3aVNidw",
    "source": "CNN",
@@ -163,13 +170,6 @@
    "source": "CBS News",
    "published": "2026-12-14T05:52:11Z",
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
-  },
-  {
-   "title": "9 things to watch at the G20 summit",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUZHY3NaVGp3TVdPbzRjYTdKV0UyMFFoVUpFNzVSeUVuR2RUNkxTTTJDU1NkcWREUW54NmhMWWlkUWlZUUxVanMycThaX2wzalZUdWtwV2VnTHFkLW1tM2JUeFNJTlc3dU9YZ3hrRnFzZ1JTdThaSHVscEFiNUtvcEF3aU9hZlNIMkFPenhB",
-   "source": "Politico",
-   "published": "2026-12-14T05:01:00Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -1336,22 +1336,22 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T08:40:29Z",
+ "hazardsAt": "2026-12-14T08:56:04Z",
  "warnings": [
   {
-   "id": "nws-a58fef7dcbc0e023fb82097ae72e25b833.001.1",
+   "id": "nws-c47f482ecc1d58316e108c79469808bf77.001.1",
    "category": "Weather",
    "warning": true,
-   "headline": "Tornado Warning · Baker, FL",
-   "summary": "Tornado Warning issued December 14 at 3:28AM EST until December 14 at 3:45AM EST by NWS Jacksonville FL",
-   "place": "Baker, FL, United States",
-   "lon": -82.37,
-   "lat": 30.484,
-   "at": "2026-12-14T03:28:00-05:00",
-   "until": "2026-12-14T03:45:00-05:00",
+   "headline": "Tornado Warning · Charlton, GA",
+   "summary": "Tornado Warning issued December 14 at 3:44AM EST until December 14 at 4:15AM EST by NWS Jacksonville FL",
+   "place": "Charlton, GA, United States",
+   "lon": -82.252,
+   "lat": 30.687,
+   "at": "2026-12-14T03:44:00-05:00",
+   "until": "2026-12-14T04:15:00-05:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-14T08:40:29Z"
+ "checked": "2026-12-14T08:56:04Z"
 }
