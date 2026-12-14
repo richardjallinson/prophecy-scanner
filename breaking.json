@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:38:38Z",
+ "updated": "2026-12-14T19:55:25Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
@@ -165,14 +165,21 @@
    "summary": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts there that killed 14 people and ruined hundreds of homes, with authorities not ruling out sabotage."
   },
   {
-   "title": "‘Never seen this before’: Cyberattacks expected to get worse",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVER1V1IwZWdLMC03Z0U5Z2pRQktseENDaFFkeHhaZm1BaG5kZTJUVVZ4NS1SWDl5d25Xenh0R1ZFTU9HSFlrQ01hdG9BalE1dVB4MC1nQU40ZVhrZ2ptYk1GcjhXOE9WRnFHQVp2RTJWOHM4dVJLaVdrTzZISGVHa2w4MEJYcXJUUjE3a2EwbXJFN1VmTGlzR1llbFBEZWdKS3YwUjlHQQ",
-   "source": "NBC News",
-   "published": "2026-12-14T17:54:00Z",
-   "summary": ""
+   "title": "Europe's birds featured on redesigned euro banknotes",
+   "url": "https://abcnews.com/International/wireStory/europes-birds-featured-redesigned-euro-banknotes-beethoven-cervantes-138912554",
+   "source": "ABC News",
+   "published": "2026-12-14T17:36:39Z",
+   "summary": "Updated euro banknotes will have birds from across Europe on them but no human faces"
   }
  ],
  "trump": [
+  {
+   "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+   "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+   "source": "Fox News",
+   "published": "2026-12-14T19:40:03Z",
+   "summary": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20."
+  },
   {
    "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
@@ -209,25 +216,11 @@
    "summary": ""
   },
   {
-   "title": "Ivanka Trump says she’s not interested in UN ambassador role after her father floats her",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlRsYXgyV0pSemJxbUZsSkVZN3RWV3ljcmRCamV6Mzl0WGc0RzFka3plUk1rWXpfWWU5VDRQTm5oYmF0WThMTzN5LWhWc1hJWWRDeV9fMTdzaHE3N2o2ZGRoLTRER1FvWkJlVXBlYWh0b1hW",
-   "source": "CNN",
-   "published": "2026-12-14T18:13:31Z",
-   "summary": ""
-  },
-  {
    "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
    "url": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
    "source": "Fox News",
    "published": "2026-12-14T17:34:03Z",
    "summary": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef."
-  },
-  {
-   "title": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
-   "url": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students",
-   "source": "Fox News",
-   "published": "2026-12-14T17:30:07Z",
-   "summary": "Melania Trump and the IAEA launch \"Atoms for the Next Generation,\" aiming to inspire 1 million young people in nuclear science and technology by 2030."
   },
   {
    "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
@@ -256,6 +249,13 @@
    "source": "CBS News",
    "published": "2026-12-14T14:45:44Z",
    "summary": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on whether there is cause to oust her from the Fed board."
+  },
+  {
+   "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
+   "url": "https://abcnews.com/Politics/wireStory/despite-trumps-move-law-schools-predict-american-bar-138897611",
+   "source": "ABC News",
+   "published": "2026-12-14T11:38:22Z",
+   "summary": "The U.S. Department of Education’s announcement that it is dropping federal recognition of the American Bar Association’s accrediting arm angered Democratic lawmakers, although law schools said students are likely to see few immediate…"
   }
  ],
  "iran": [
@@ -441,6 +441,13 @@
    "summary": ""
   },
   {
+   "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+   "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+   "source": "Fox News",
+   "published": "2026-12-14T19:40:03Z",
+   "summary": "President Donald Trump's Christmas ceasefire in Ukraine runs Dec. 24-26, drawing praise from Jared Kushner and skepticism from Friedrich Merz at the G20."
+  },
+  {
    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
    "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
    "source": "BBC News",
@@ -462,24 +469,10 @@
    "summary": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict."
   },
   {
-   "title": "Putin tells G20 his war against Ukraine is not an invasion",
-   "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020",
-   "source": "CBC News",
-   "published": "2026-12-14T19:12:28Z",
-   "summary": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
-  },
-  {
-   "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY",
-   "source": "AP News",
-   "published": "2026-12-14T18:55:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia says it is on board with Trump's Christmas ceasefire plan",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd2anZTZWtMVkZXejVjc3lDNllaQ2o5a2p0OHpQU3dGNUZUNmRxaUJoQjQwUVdiazZVX1YzckZQZXV6cUxPN1Nya1h0ZWhNYlUtUTdWZXdWdzgzS2x6UnJXTk1pY1VfUU4wZ3Y2aU1kNEN0TC1KeWhIR0FTYmdyemVIeDdOMkFGNDM1SDlyWERHQmVPc0xLc3Bn",
-   "source": "Politico",
-   "published": "2026-12-14T15:50:00Z",
+   "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTNFRk80dGd3c3hxMmRRT01zU2RJYzJYTG9YOUFfenpZaUlNbXNWamRmbmViZTQtUVdUUm9iNWN5aVNSNVQzZE80cTNHUTBTaHgwSEVISFNLalByZC1CZERETjBGbXRkWXN4Vm9zU0l6RGZLRGJ1X2hWckRtcFpuNHllaUZYc2JidGdkUjU3NFVuRmFEc01MeGtaLV90M19zSFZEWU9fLW5WeUNseHVzWDBCMGp1QQ",
+   "source": "NBC News",
+   "published": "2026-12-14T16:53:12Z",
    "summary": ""
   },
   {
@@ -516,6 +509,13 @@
    "source": "Times of Israel",
    "published": "2026-12-14T09:50:43Z",
    "summary": ""
+  },
+  {
+   "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
+   "url": "https://www.cbc.ca/news/world/u-k-burnham-russia-energy-cyberattack-9.7460350",
+   "source": "CBC News",
+   "published": "2026-12-14T09:35:53Z",
+   "summary": "Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the U.K. energy sector in June, Prime Minister Andy Burnham has said, outlining new sanctions in response but cautioning against any escalation…"
   }
  ],
  "ai": [
@@ -660,7 +660,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=50&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     92.26,
+     -5.4
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.82,
+     -5.54
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.89,
+     -5.0
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     82.21,
+     -6.18
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.82,
+     -7.23
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     77.96,
+     -8.27
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     74.22,
+     -10.7
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     69.59,
+     -13.72
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.67,
+     -15.24
+    ],
+    [
+     67.53,
+     -16.05
+    ],
+    [
+     67.55,
+     -17.05
+    ],
+    [
+     67.37,
+     -17.86
+    ],
+    [
+     67.5,
+     -20.07
+    ],
+    [
+     68.3,
+     -21.53
+    ],
+    [
+     70.43,
+     -22.4
+    ],
+    [
+     71.84,
+     -22.39
+    ],
+    [
+     73.24,
+     -22.29
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001356",
@@ -676,7 +870,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=6&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.3,
+     -11.0
+    ],
+    [
+     -165.3,
+     -11.5
+    ],
+    [
+     -165.4,
+     -11.9
+    ],
+    [
+     -165.4,
+     -12.2
+    ],
+    [
+     -165.5,
+     -12.3
+    ],
+    [
+     -165.6,
+     -12.3
+    ],
+    [
+     -166.1,
+     -12.0
+    ],
+    [
+     -166.8,
+     -11.6
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -822,7 +1074,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -884,7 +1162,105 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     -158.9,
+     -8.4
+    ],
+    [
+     -160.1,
+     -8.1
+    ],
+    [
+     -161.0,
+     -8.5
+    ],
+    [
+     -162.6,
+     -8.9
+    ],
+    [
+     -163.5,
+     -9.1
+    ],
+    [
+     -163.8,
+     -9.6
+    ],
+    [
+     -164.0,
+     -10.2
+    ],
+    [
+     -163.8,
+     -10.3
+    ],
+    [
+     -163.2,
+     -10.6
+    ],
+    [
+     -162.8,
+     -10.7
+    ],
+    [
+     -162.6,
+     -11.1
+    ],
+    [
+     -162.8,
+     -11.0
+    ],
+    [
+     -163.5,
+     -11.4
+    ],
+    [
+     -163.9,
+     -11.3
+    ],
+    [
+     -164.2,
+     -11.5
+    ],
+    [
+     -164.7,
+     -11.6
+    ],
+    [
+     -165.2,
+     -11.8
+    ],
+    [
+     -165.6,
+     -11.9
+    ],
+    [
+     -166.8,
+     -11.9
+    ],
+    [
+     -167.6,
+     -11.6
+    ],
+    [
+     -167.9,
+     -11.7
+    ],
+    [
+     -168.4,
+     -11.8
+    ],
+    [
+     -168.8,
+     -11.8
+    ],
+    [
+     -169.6,
+     -11.9
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001351",
@@ -965,7 +1341,22 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T19:38:38Z",
- "warnings": [],
- "checked": "2026-12-14T19:38:38Z"
+ "hazardsAt": "2026-12-14T19:55:25Z",
+ "warnings": [
+  {
+   "id": "nws-42bb5841ebb00ae76833b57568015dcd7e.002.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Tornado Warning · Brevard, FL",
+   "summary": "Tornado Warning issued December 14 at 2:50PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+   "place": "Brevard, FL, United States",
+   "lon": -80.865,
+   "lat": 28.915,
+   "at": "2026-12-14T14:50:00-05:00",
+   "until": "2026-12-14T15:15:00-05:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  }
+ ],
+ "checked": "2026-12-14T19:55:25Z"
 }
