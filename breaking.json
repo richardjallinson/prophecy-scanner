@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:51:11Z",
+ "updated": "2026-12-14T07:06:46Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -130,6 +130,13 @@
    "summary": ""
   },
   {
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+   "source": "BBC News",
+   "published": "2026-12-14T05:17:58Z",
+   "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
+  },
+  {
    "title": "9 things to watch at the G20 summit",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUZHY3NaVGp3TVdPbzRjYTdKV0UyMFFoVUpFNzVSeUVuR2RUNkxTTTJDU1NkcWREUW54NmhMWWlkUWlZUUxVanMycThaX2wzalZUdWtwV2VnTHFkLW1tM2JUeFNJTlc3dU9YZ3hrRnFzZ1JTdThaSHVscEFiNUtvcEF3aU9hZlNIMkFPenhB",
    "source": "Politico",
@@ -163,13 +170,6 @@
    "source": "CBC News",
    "published": "2026-12-14T02:37:33Z",
    "summary": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 37 people and injuring 88 others, according to state media."
-  },
-  {
-   "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG9qeXM3dk9ueUJNa3ZJdFZMUWdrSlZVdmxoV2VXQzFBcFF0Y1lDSGEzTUFQSzF6WGNCckxFM2xWVklDbXdnNGVrd19MSE5uSjVTSlBwNURMYXpkeE1rd2RuNWtybTBBSHJfaUtBSjlIUHlubFR0ZHhqaG1rY3RoaGxUbjdoZktVZUNkNW10dTdPdTd2Y1gtdjVSOTJJTVdyVEpPcG1TU0hVamlGUktQWVlB",
-   "source": "NBC Sports",
-   "published": "2026-12-14T02:26:41Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -337,10 +337,10 @@
    "summary": ""
   },
   {
-   "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw",
-   "source": "AP News",
-   "published": "2026-12-11T07:11:00Z",
+   "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ",
+   "source": "CNN",
+   "published": "2026-12-10T23:09:29Z",
    "summary": ""
   }
  ],
@@ -647,209 +647,15 @@
    "headline": "Tropical Cyclone BERTRAND-27",
    "summary": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
    "place": "",
-   "lon": 67.67,
-   "lat": -15.27,
-   "at": "2026-12-14T00:00:00Z",
+   "lon": 67.53,
+   "lat": -16.05,
+   "at": "2026-12-14T06:00:00Z",
    "from": "2026-12-03T06:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=47&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=48&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     92.26,
-     -5.4
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.82,
-     -5.54
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.5,
-     -4.57
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     82.21,
-     -6.18
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.96,
-     -8.27
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     74.22,
-     -10.7
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.9,
-     -14.62
-    ],
-    [
-     67.67,
-     -15.27
-    ],
-    [
-     67.14,
-     -17.05
-    ],
-    [
-     67.0,
-     -19.12
-    ],
-    [
-     67.31,
-     -21.23
-    ],
-    [
-     70.0,
-     -23.39
-    ],
-    [
-     72.23,
-     -23.61
-    ],
-    [
-     75.11,
-     -23.93
-    ],
-    [
-     78.51,
-     -24.32
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001356",
@@ -1332,7 +1138,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T06:51:11Z",
+ "hazardsAt": "2026-12-14T07:06:46Z",
  "warnings": [],
- "checked": "2026-12-14T06:51:11Z"
+ "checked": "2026-12-14T07:06:46Z"
 }
