@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:52:28+00:00",
+ "updated": "2026-12-14T23:53:29+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1737,6 +1737,59 @@
     "why": "Israel's new government has ordered a full state inquiry into the failures of October 7."
    },
    "id": "2026-12-14-0651"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "change": 1,
+   "day": "Dec 14",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": true,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Mon Dec 14, 6:52 PM EST",
+   "reading": 66,
+   "reason": "Morocco has named its first ambassador to Israel now that Eisenkot is prime minister, the BBC reports. That strengthens the Abraham Accords pathway, and it is still not a covenant. At the G20 in Florida, European leaders confronted Russia while Trump announced a Christmas truce, and US forces turned back an Iranian strike in Kuwait. The meter rises 1 to 66%: the Abraham Accords factor shifts toward 2027 on Morocco's upgrade.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Psalm 122:6",
+    "story": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+    "text": "Pray for the peace of Jerusalem: they shall prosper that love thee.",
+    "why": "Another Arab kingdom is deepening its ties with Israel under the new government."
+   },
+   "id": "2026-12-14-1852"
   }
  ],
  "headlines": [
@@ -5306,6 +5359,199 @@
    "url": "https://www.jpost.com/israel-news/defense-news/article-918121",
    "watch": [],
    "id": "2026-12-14-0651-9"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+   "lat": 34.02,
+   "lon": -6.84,
+   "markers": [],
+   "place": "Rabat, Morocco",
+   "published": "2026-12-14T22:17:46Z",
+   "rank": 1,
+   "source": "BBC News",
+   "summary": "The BBC reports Morocco has named a full ambassador to Israel following Eisenkot's arrival as prime minister. Morocco joined the Abraham Accords in 2020.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+   "watch": [],
+   "id": "2026-12-14-1852-1"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Iran at least a year away from economic crisis threatening regime's survival, Western intel says",
+   "lat": 35.69,
+   "lon": 51.39,
+   "markers": [],
+   "place": "Tehran, Iran",
+   "published": "2026-12-14T19:36:39Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Western intelligence assesses that Iran is at least a year from an economic crisis that could threaten the regime, the Jerusalem Post reports.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-918197",
+   "watch": [],
+   "id": "2026-12-14-1852-10"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+   "lat": 25.82,
+   "lon": -80.35,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Doral, Florida, US",
+   "published": "2026-12-14T21:49:15Z",
+   "rank": 2,
+   "source": "CBS News",
+   "summary": "European leaders confronted Russia over its invasion of Ukraine at the Trump-hosted G20 summit in Florida, CBS reports.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+   "watch": [],
+   "id": "2026-12-14-1852-2"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+   "lat": 29.35,
+   "lon": 47.52,
+   "markers": [],
+   "place": "Kuwait",
+   "published": "2026-12-14T22:26:54Z",
+   "rank": 3,
+   "source": "Fox News",
+   "summary": "Fox News reports US forces repelled a dawn Iranian strike on American troops in Kuwait, following an attack tied to Iran's Hengam Island. Account from the US side.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+   "watch": [],
+   "id": "2026-12-14-1852-3"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+   "lat": 48.38,
+   "lon": 31.17,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Ukraine",
+   "published": "2026-12-14T19:40:03Z",
+   "rank": 4,
+   "source": "Fox News",
+   "summary": "Trump announced a holiday ceasefire in the war; Russia has confirmed Christmas and New Year truces and warned it will respond if Kyiv keeps fighting.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+   "watch": [],
+   "id": "2026-12-14-1852-4"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Parts of the Left threaten Israel's identity, says UTJ leader after joining Eisenkot's coalition",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-14T22:50:58Z",
+   "rank": 5,
+   "source": "Jerusalem Post",
+   "summary": "The leader of the Haredi party UTJ, now a partner in Eisenkot's coalition, said parts of the Left threaten Israel's identity, the Jerusalem Post reports.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918205",
+   "watch": [],
+   "id": "2026-12-14-1852-5"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Anthropic CEO Dario Amodei says risk of AI wiping out humanity is 'much lower' than 10%",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "published": "2026-12-14T21:26:10Z",
+   "rank": 6,
+   "source": "Jerusalem Post",
+   "summary": "Anthropic's chief gave an estimate of AI's extinction risk as 'much lower' than 10%, the Jerusalem Post reports, after saying builders 'don't know how' their models work.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918173",
+   "watch": [],
+   "id": "2026-12-14-1852-6"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "IAF strikes underground Hezbollah weapons storage sites in Lebanon's Beqaa",
+   "lat": 33.85,
+   "lon": 35.9,
+   "markers": [],
+   "place": "Beqaa Valley, Lebanon",
+   "published": "2026-12-14T22:07:35Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "The Israeli Air Force struck underground Hezbollah weapons storage sites in the Beqaa Valley, the IDF says.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918203",
+   "watch": [],
+   "id": "2026-12-14-1852-7"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Top Vatican cardinal holds unusual call with Iranian president, urges talks for peace",
+   "lat": 41.9,
+   "lon": 12.45,
+   "markers": [],
+   "place": "Vatican City",
+   "published": "2026-12-14T21:04:59Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "A senior Vatican cardinal spoke with Iran's president and urged talks for peace, sharing Pope Leo's concerns about the Middle East.",
+   "topic": "Vatican & interfaith moves",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918201",
+   "watch": [],
+   "id": "2026-12-14-1852-8"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Top-secret Hamas document reveals efforts to rebuild, maintain control during ceasefire",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza",
+   "published": "2026-12-14T20:25:22Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "A Hamas document reported by the Jerusalem Post describes efforts to rebuild and keep control of Gaza during the ceasefire; the source is a single report.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918200",
+   "watch": [],
+   "id": "2026-12-14-1852-9"
   }
  ],
  "signs": [
@@ -5384,7 +5630,7 @@
   },
   {
    "at": "2026-12-07T11:45:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-07-0645",
    "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
    "headline": "Coordinated attacks in Nigeria's Plateau state kill 98",
@@ -5420,7 +5666,7 @@
   },
   {
    "at": "2026-12-07T11:45:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-07-0645",
    "digestLabel": "Mon Dec 7, 6:45 AM EST · Morning",
    "headline": "Two Ebola-response workers killed in DR Congo attack",
@@ -5519,7 +5765,7 @@
   },
   {
    "at": "2026-12-09T23:51:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-09-1851",
    "digestLabel": "Wed Dec 9, 6:51 PM EST · Evening",
    "headline": "Colombian president survives suspected assassination attempt; drone strike kills one",
@@ -5785,7 +6031,7 @@
   },
   {
    "at": "2026-12-11T11:50:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-11-0650",
    "digestLabel": "Fri Dec 11, 6:50 AM EST · Morning",
    "headline": "Car explodes in central Kyiv, killing 4",
@@ -5868,7 +6114,7 @@
   },
   {
    "at": "2026-12-11T23:51:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-11-1851",
    "digestLabel": "Fri Dec 11, 6:51 PM EST · Evening",
    "headline": "Deadly shooting at Milwaukee mosque a 'targeted attack', police say",
@@ -5930,7 +6176,7 @@
   },
   {
    "at": "2026-12-12T11:52:00Z",
-   "category": "Fire",
+   "category": "Other",
    "digest": "2026-12-12-0652",
    "digestLabel": "Sat Dec 12, 6:52 AM EST · Morning",
    "headline": "Several killed, 700 injured in Serbian explosives factory blast",
@@ -6014,7 +6260,7 @@
   },
   {
    "at": "2026-12-13T11:52:00Z",
-   "category": "Fire",
+   "category": "Other",
    "digest": "2026-12-13-0652",
    "digestLabel": "Sun Dec 13, 6:52 AM EST · Morning",
    "headline": "Serbia begins national mourning after explosives factory blasts; death toll 13",
@@ -6097,7 +6343,7 @@
   },
   {
    "at": "2026-12-14T11:51:00Z",
-   "category": "Conflict",
+   "category": "Other",
    "digest": "2026-12-14-0651",
    "digestLabel": "Mon Dec 14, 6:51 AM EST · Morning",
    "headline": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
@@ -6115,6 +6361,27 @@
    "url": "https://abcnews.com/International/wireStory/gunmen-kill-2-pakistani-health-workers-polio-vaccination-138900405",
    "watch": [],
    "id": "2026-12-14-0651-s2"
+  },
+  {
+   "at": "2026-12-14T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-14-1852",
+   "digestLabel": "Mon Dec 14, 6:52 PM EST · Evening",
+   "headline": "Israeli airstrikes hit underground Hezbollah weapons sites in Lebanon's Beqaa",
+   "kind": "sign",
+   "lat": 33.85,
+   "lon": 35.9,
+   "markers": [],
+   "place": "Beqaa Valley, Lebanon",
+   "published": "2026-12-14T22:07:35Z",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "The Israeli Air Force struck underground Hezbollah weapons storage sites in east Lebanon's Beqaa Valley, the IDF says.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918203",
+   "watch": [],
+   "id": "2026-12-14-1852-s1"
   }
  ],
  "topics": [
