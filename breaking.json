@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:50:36Z",
+ "updated": "2026-12-14T06:51:11Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump's Gaza plan, BoP adviser tells 'Post'",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "source": "NPR",
+   "published": "2026-12-14T06:46:24Z",
+   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures."
+  },
+  {
    "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
    "url": "https://abcnews.com/International/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896585",
    "source": "ABC News",
@@ -156,13 +163,6 @@
    "source": "CBC News",
    "published": "2026-12-14T02:37:33Z",
    "summary": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 37 people and injuring 88 others, according to state media."
-  },
-  {
-   "title": "Paul Martin, the deficit-slaying Canadian prime minister, dies at 88",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDUyVUdZZEExQVY4OUxTNThKNkM1MFl3SF9fYU8tdHY1aklTZmF4THFPV29hUXlfYjhHMjc2VGdlWG53Q25Hbmt1LXpBTmkzWGVoY1pYWVduLXZTS0doOHNiNDEwR1VWTVF5YVdoQ2NUVk5WUXZ2VTZ6b19FOVZVME9faGJxbktTbFg0eXBmbDBkQQ",
-   "source": "Politico",
-   "published": "2026-12-14T02:29:00Z",
-   "summary": ""
   },
   {
    "title": "Soccer: News, Videos, Stats, Highlights, Results & More",
@@ -441,6 +441,13 @@
  ],
  "ruchina": [
   {
+   "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "source": "NPR",
+   "published": "2026-12-14T06:46:24Z",
+   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures."
+  },
+  {
    "title": "Strong earthquake in northwest China kills at least 61 as rescuers search in freezing temperatures",
    "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
    "source": "ABC News",
@@ -453,13 +460,6 @@
    "source": "CBS News",
    "published": "2026-12-14T05:52:11Z",
    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
-  },
-  {
-   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
-   "source": "BBC News",
-   "published": "2026-12-14T05:33:36Z",
-   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
   },
   {
    "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
@@ -1332,7 +1332,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-14T06:50:36Z",
+ "hazardsAt": "2026-12-14T06:51:11Z",
  "warnings": [],
- "checked": "2026-12-14T06:50:36Z"
+ "checked": "2026-12-14T06:51:11Z"
 }
