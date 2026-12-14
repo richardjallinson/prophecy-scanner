@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:55:25Z",
+ "updated": "2026-12-14T20:11:35Z",
  "items": [
   {
    "title": "Iran tops agenda as Eisenkot faces first diplomatic test at Mar-a-Lago - analysis",
@@ -7,6 +7,20 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T10:25:01Z",
    "summary": "A Jerusalem Post analysis says Iran will dominate Eisenkot's first meeting with Trump in Florida, with Gaza and Saudi ties also testing the new government."
+  },
+  {
+   "title": "Lando defends decision to join gov’t in first comments since greenlighting UTJ’s coalition deal",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918193",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T20:10:06Z",
+   "summary": "The Degel Hatorah leader said the decision was made \"from a Torah perspective, from a logical perspective,\" as an MK told him haredi voters feel \"as if we have betrayed them.\" ("
+  },
+  {
+   "title": "IDF to establish first centralized training school for infantry reconnaissance units",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918198",
+   "source": "Jerusalem Post",
+   "published": "2026-12-14T19:57:32Z",
+   "summary": "The appointment was agreed upon during a personnel meeting chaired by IDF Ground Forces Commander Maj.-Gen. Nadav Lotan on Sunday evening."
   },
   {
    "title": "Iran at least a year away from economic crisis threatening regime's survival, Western intel says",
@@ -70,20 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T18:27:18Z",
    "summary": "The cabinet unanimously approved the establishment of the five-member commission on Monday, recommending that Amit consult both Sohlberg and President Isaac Herzog."
-  },
-  {
-   "title": "IDF chief Zamir rejects all attempts to 'drag' the military into politics",
-   "url": "https://www.jpost.com/israel-news/article-918187",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T18:12:36Z",
-   "summary": "Speaking at an IDF conference on analyzing the lessons of three years of war, he said that he would not allow a single IDF official to bring the military into a political fight."
-  },
-  {
-   "title": "In order to be accepted, Eisenkot's October 7 probe must pull no punches toward anybody - analysis",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918186",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T18:03:28Z",
-   "summary": "All officials involved, including both Eisenkot and Netanyahu, will need to be \"put on the stand' to defend their actions and explain some of their complex and embarrassing decisions."
   }
  ],
  "world": [
@@ -102,25 +102,11 @@
    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
   },
   {
-   "title": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
-   "source": "AP News",
-   "published": "2026-12-14T19:30:00Z",
-   "summary": ""
-  },
-  {
    "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
    "source": "CBS News",
    "published": "2026-12-14T19:22:26Z",
    "summary": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict."
-  },
-  {
-   "title": "The top photos of the day by AP’s photojournalists",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbW9jUEpabzVxck9ubE9pQmdBbDZNWno1MG80cFZUUkQtT3diRmR4MnNteW5adFc5SnhwcEh6aXAtcnBGSzA3RGlZZV9xUnVwVWFZNlhNSW9HZjdERnlHekV2VHpRQ0lWamhkTThneVBkeEV3T1YzcGdRSjBQQ3d5MkMzOXN2eExUYlVPbzYtZE8zNENzZmJGWU5tOFh0LU5FMmtrbw",
-   "source": "AP News",
-   "published": "2026-12-14T19:20:00Z",
-   "summary": ""
   },
   {
    "title": "Putin tells G20 his war against Ukraine is not an invasion",
@@ -170,6 +156,20 @@
    "source": "ABC News",
    "published": "2026-12-14T17:36:39Z",
    "summary": "Updated euro banknotes will have birds from across Europe on them but no human faces"
+  },
+  {
+   "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+   "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+   "source": "Fox News",
+   "published": "2026-12-14T14:04:03Z",
+   "summary": "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas."
+  },
+  {
+   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "source": "NPR",
+   "published": "2026-12-14T12:42:40Z",
+   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
   }
  ],
  "trump": [
@@ -441,6 +441,13 @@
    "summary": ""
   },
   {
+   "title": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
+   "url": "https://www.foxnews.com/politics/former-dhs-chief-urges-feds-follow-money-china-linked-crime-rings-may-cashing-us-hemp",
+   "source": "Fox News",
+   "published": "2026-12-14T19:55:14Z",
+   "summary": "Former acting Homeland Security Secretary Chad Wolf urges investigators to \"follow the money\" behind THC gummies sold at gas stations nationwide."
+  },
+  {
    "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
    "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
    "source": "Fox News",
@@ -495,13 +502,6 @@
    "source": "CNN",
    "published": "2026-12-14T12:17:14Z",
    "summary": ""
-  },
-  {
-   "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-   "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
-   "source": "Fox News",
-   "published": "2026-12-14T10:15:09Z",
-   "summary": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China."
   },
   {
    "title": "British leader says Russia behind cyberattack on the UK energy sector in June",
@@ -645,6 +645,9 @@
   "title": "This week so far",
   "text": "Meter: 65% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Israel's cabinet unanimously approved a state commission of inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump says Eisenkot's government boosts the chances of Saudi Arabia joining the Abraham Accords. ([Times of Israel](https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords))\n• Iran claims a drone attack on a Kuwaiti air base used by US forces; unconfirmed. ([ABC News](https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360))\n• Iran tops the agenda for Eisenkot's first meeting with Trump at Mar-a-Lago. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107))\n\nProphetic markers\n• Image of the beast (AI): Anthropic's CEO said \"we don't know how\" AI models work. ([BBC News](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo))\n• Kings of the east (China): Sen. Hawley moved to ban US AI technology exports and diversions to China. ([CBS News](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1344,19 +1347,19 @@
  "hazardsAt": "2026-12-14T19:55:25Z",
  "warnings": [
   {
-   "id": "nws-42bb5841ebb00ae76833b57568015dcd7e.002.1",
+   "id": "nws-209da982b2bdd11a2bdfffff88a38711d1.001.1",
    "category": "Weather",
    "warning": true,
-   "headline": "Tornado Warning · Brevard, FL",
-   "summary": "Tornado Warning issued December 14 at 2:50PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
-   "place": "Brevard, FL, United States",
-   "lon": -80.865,
-   "lat": 28.915,
-   "at": "2026-12-14T14:50:00-05:00",
-   "until": "2026-12-14T15:15:00-05:00",
+   "headline": "Tornado Warning · Volusia, FL",
+   "summary": "Tornado Warning issued December 14 at 3:10PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+   "place": "Volusia, FL, United States",
+   "lon": -80.84,
+   "lat": 28.937,
+   "at": "2026-12-14T15:10:00-05:00",
+   "until": "2026-12-14T15:20:00-05:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-14T19:55:25Z"
+ "checked": "2026-12-14T20:11:35Z"
 }
