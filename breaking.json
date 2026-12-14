@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:35:04Z",
+ "updated": "2026-12-14T01:35:58Z",
  "items": [
   {
    "title": "Eisenkot gov't to honor Netanyahu-era commitments under Trump’s Gaza plan, BoP adviser tells 'Post'",
@@ -21,6 +21,20 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T00:11:10Z",
    "summary": "In its first poll conducted since the government was sworn in on Thursday, KAN found that less than half of coalition voters, 42%, foresee the new government falling short of completing a full term."
+  },
+  {
+   "title": "Trump says he will meet Russia’s Lavrov after landing in Miami for G20",
+   "url": "https://www.jpost.com/international/article-918080",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T23:49:58Z",
+   "summary": "The US president said the Russian foreign minister would be his first meeting ahead of the summit. He also said Washington was “getting very close” to a trade deal with India."
+  },
+  {
+   "title": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
+   "url": "https://www.jpost.com/international/article-918077",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T22:09:46Z",
+   "summary": "The meetings will unfold against an unsettled geopolitical backdrop - wars in Ukraine and Iran, a US president whose party suffered November's electoral defeats, and the widening Nvidia scandal."
   },
   {
    "title": "Hearings in Netanyahu’s corruption trial canceled again for upcoming week",
@@ -69,20 +83,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWXBCb0FGTnZGZjdUOG05NUUxU0tBRjhZSWFfOTI0MTR6ZF8wUkZmaU1EeVM5RGxjODM4UHpRV29yYm5zWVNIeDM4NDZoVnpiQUIyM3VTakdoTFE0Zmg5RVpMUTU5eFZxbGI3aDJwRFRQVHpETXFMUjh4bUFVWjVoeWRUR1JkUHR5UFY1S000WDdBRXY4M1FVTVVENmI5VFM3eWJFS1U5dU9ObFFXVjFET0ZoZWtIeHlVWkItNVlSUkk5Q2Nnbkd5aV8yZw",
    "source": "Times of Israel",
    "published": "2026-12-13T20:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Two years after Assad’s fall, Syrians still unsure about state's future, leadership",
-   "url": "https://www.jpost.com/middle-east/article-918073",
-   "source": "Jerusalem Post",
-   "published": "2026-12-13T20:45:02Z",
-   "summary": "Economic recovery, transitional justice, corruption, and civil liberties are emerging as the real tests of Syria’s new leadership as citizens weigh the promises of change against daily realities."
-  },
-  {
-   "title": "Saudi defense minister will reportedly urge Trump to de-escalate with Iran",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0V0TjYxdUMwRzNILUtGWldyWWVlZVkzMjFsMTc4QjVuM284eFF2UUpMOFc5emtrbHoyUmlhOGRCeWVFQVNXUzB0VkY2VnVDZ0paYW9uYmxoeDNyYnQzRmEtSFhsdEI4ek9Va0VkMzZGc2VNS2luV1YwRnhIaEJ3UzJXOUx4RnJqdVRLZm8tUjZqX3NBTkw1UnBSazNIaEREVEdLNVI2NDFmQVktVXlEbXFOQTFBamxmd05KVQ",
-   "source": "Times of Israel",
-   "published": "2026-12-13T20:30:41Z",
    "summary": ""
   }
  ],
@@ -434,6 +434,13 @@
  ],
  "ruchina": [
   {
+   "title": "Trump says he will meet Russia’s Lavrov after landing in Miami for G20",
+   "url": "https://www.jpost.com/international/article-918080",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T23:49:58Z",
+   "summary": "The US president said the Russian foreign minister would be his first meeting ahead of the summit. He also said Washington was “getting very close” to a trade deal with India."
+  },
+  {
    "title": "Russia pitches joint fund for Ukraine rebuild with US",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVBqd0J4QzJldl9GU1dwRnlnTEtSQ2lERnFpNTRYd3dEU0U3b1hPTzBOOVczcVg0OEw1bExfeWpVazZCLWZtZkozaGFwZHRGUmptS21zN2RMNHlWYlIxc0stNmxnZHdKTkdkRzcxMkI5OEk5bjU2dWNLc2xIVW1ySTJTZWRmREFFOFZ6RmRTbw",
    "source": "Politico",
@@ -509,13 +516,6 @@
    "source": "BBC News",
    "published": "2026-12-12T22:59:55Z",
    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
-  },
-  {
-   "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
-   "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
-   "source": "CBS News",
-   "published": "2026-12-12T20:18:37Z",
-   "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month."
   }
  ],
  "ai": [
@@ -525,6 +525,13 @@
    "source": "CBS News",
    "published": "2026-12-14T00:27:16Z",
    "summary": ""
+  },
+  {
+   "title": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
+   "url": "https://www.jpost.com/international/article-918077",
+   "source": "Jerusalem Post",
+   "published": "2026-12-13T22:09:46Z",
+   "summary": "The meetings will unfold against an unsettled geopolitical backdrop - wars in Ukraine and Iran, a US president whose party suffered November's electoral defeats, and the widening Nvidia scandal."
   },
   {
    "title": "Incoming House Intel chair vows to seek Rubio memo that kicked off Nvidia scrutiny",
@@ -595,13 +602,6 @@
    "source": "NPR",
    "published": "2026-12-12T12:40:31Z",
    "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week."
-  },
-  {
-   "title": "Wes Moore declares state of emergency in response to AI cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzVzVVpwQzBIQWdDcVRrUllZS3kzUDNUaW1NSFR3MFVWbldVSVFydlFFaFkwbGFIM01mVlI5TVN3Y0xnNnAtd2FPS3JrYzJkd1ZITGJMbjhCUDVoRmdKb0RZWV9JUUpXendjVVBhODF3STdOOENYRGpqUG1wbEx1a0RpWE9sTzMyVUdoSUxzcmVHNVNhZ3QwSDczVldyQ28yLURWNWRHRDJNcW94VTZSM21VOG1FWERRZHc",
-   "source": "Politico",
-   "published": "2026-12-11T22:09:00Z",
-   "summary": ""
   }
  ],
  "notes": {
@@ -1330,5 +1330,5 @@
  ],
  "hazardsAt": "2026-12-14T01:19:13Z",
  "warnings": [],
- "checked": "2026-12-14T01:35:04Z"
+ "checked": "2026-12-14T01:35:58Z"
 }
