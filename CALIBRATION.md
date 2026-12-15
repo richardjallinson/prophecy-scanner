@@ -1,6 +1,6 @@
 # Covenant Meter calibration rules
 
-The needle is never set by hand. Every scan sets it from the news, or the lack of news, using these rules. The reading is the % lean toward the 2027 window (Aug 14–30, 2027); 100 minus it is the lean toward 2028 (Sep 2–18, 2028). Always keep it between 0 and 100.
+The needle is never set by hand. Every scan sets it from the news, or the lack of news, using these rules. The reading is the % lean toward the 2027 window (Aug 14–30, 2027); 100 minus it is the lean toward 2028 (Sep 2–18, 2028). Always keep it between 0 and 100, and never above 95 until a covenant is signed (rule 3a).
 
 ## 1. News (every scan)
 - One factor clearly shifting: 1–2 points in that direction.
@@ -43,6 +43,11 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
   - Apr 1 – Jun 30, 2027: 2 points
   - Jul 1 – Aug 13, 2027: 3 points
 - Say so in the reason, e.g. "Time drift: no movement toward 2027 this week (−1)."
+
+## 3a. Ceiling at 95 (set by Richard, Dec 14, 2026)
+- Until a qualifying Daniel 9:27 covenant is confirmed, the reading never goes above 95, whatever the news, checkpoints or other rules add. If the points would take it past 95, set it to 95 and say so in the reason, e.g. "Held at the 95% ceiling: only a signed covenant moves it to 100."
+- 100 is reserved for a qualifying covenant confirmed and signed in the 2027 window (Aug 14–30, 2027). When that happens, set the reading to 100 and say so in the reason.
+- Moves toward 2028 (drift, missed checkpoints, negative news) still count from wherever the reading stands, including from 95.
 
 ## 4. Lock after the 2027 window
 - After Aug 30, 2027: if no qualifying covenant was confirmed in Aug 14–30, 2027, set the reading to 0 (fully toward 2028), set the "window-2027" checkpoint to "missed", and keep it at 0 from then on. Reason: "2027 window passed without a qualifying covenant; meter locked to 2028."
