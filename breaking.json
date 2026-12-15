@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:38:30Z",
+ "updated": "2026-12-15T14:54:12Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -109,6 +109,13 @@
    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol."
   },
   {
+   "title": "Children's hospital leaders' bet: Iowans sing 'Rocky Top' with loss, Tennesseans would do 'Wave'",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDZLOGVBb2RRSkhuYkp6M3JLMWpqYWgyODdUUDcwNnd4WF9jNmhBOVNnZzJycnJzV2hpb3dXcHZPbGlUT0FNT29jRVpFYTE0TC1zY2pJRWhHWTY3Q2U2bGt4T3JWdFNlX0RWeDJnS1hjSDBLSXpTa3p6V2JuSUR3LWRhRWZSU1dndHFoMTdyd0pXZHduUVE",
+   "source": "AP News",
+   "published": "2026-12-15T13:55:00Z",
+   "summary": ""
+  },
+  {
    "title": "European leaders criticize Putin at G20 over Ukraine war",
    "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/",
    "source": "CBS News",
@@ -135,13 +142,6 @@
    "source": "ABC News",
    "published": "2026-12-15T13:38:54Z",
    "summary": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters"
-  },
-  {
-   "title": "Germany’s far-right governor lays out plans on migrants, media and gender-inclusive terms",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVJ6WjBYMkxnZ2t6bEctVk1SdlB3VXdnbXlLWlZnTkhmdzFrSEdhYkZRcTRXX0d4R1BiV2RXM0VYb2xrZjg5dG1tTHNFLVd6VE40WkUxdlB1Sk9SN2kya0dOVGp4TjB0Q3QzWDBoa2Rmb0xQQmNSOEU3ZUdqcExPYWlLWmVDanhEMHBtanZRZDR3LVBld3VJWk9ibjRNNUxq",
-   "source": "AP News",
-   "published": "2026-12-15T13:18:25Z",
-   "summary": ""
   },
   {
    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
@@ -337,11 +337,11 @@
    "summary": ""
   },
   {
-   "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ",
-   "source": "AP News",
-   "published": "2026-12-14T11:52:00Z",
-   "summary": ""
+   "title": "Gold Star family wants answers on Iran attack that hit strategic U.S. position",
+   "url": "https://www.cbsnews.com/news/gold-star-family-answers-iranian-attack-hit-strategic-us-position-pentagon/",
+   "source": "CBS News",
+   "published": "2026-12-13T18:11:28Z",
+   "summary": "Sgt. Ben Pennington, 26, was killed in an Iranian attack on his unit's position at Prince Sultan Air Base, in Saudi Arabia, in the first week of the Iran war​."
   }
  ],
  "saudi": [
@@ -520,6 +520,13 @@
    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence"
   },
   {
+   "title": "Banned Nvidia chips now powering some Chinese defense projects",
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "source": "CBS News",
+   "published": "2026-12-15T14:43:32Z",
+   "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects."
+  },
+  {
    "title": "Pope Leo warns world leaders against using AI in warfare",
    "url": "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
    "source": "CBS News",
@@ -532,13 +539,6 @@
    "source": "AP News",
    "published": "2026-12-15T11:28:00Z",
    "summary": ""
-  },
-  {
-   "title": "Banned Nvidia chips now powering some Chinese defense projects",
-   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-   "source": "CBS News",
-   "published": "2026-12-15T11:14:05Z",
-   "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects."
   },
   {
    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
@@ -1332,7 +1332,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T14:38:30Z",
+ "hazardsAt": "2026-12-15T14:54:12Z",
  "warnings": [],
- "checked": "2026-12-15T14:38:30Z"
+ "checked": "2026-12-15T14:54:12Z"
 }
