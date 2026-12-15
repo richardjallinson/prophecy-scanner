@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:03:54Z",
+ "updated": "2026-12-15T21:19:33Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T11:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Zelensky says he is prepared to step down once Russia stops the war",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918341",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T20:42:41Z",
+   "summary": "Zelenskiy said US President Donald Trump had asked him last week to visit Moscow for talks with Putin, but the Ukrainian leader had ruled that out, preferring talks in a neutral venue."
   },
   {
    "title": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
@@ -35,6 +42,13 @@
    "source": "Times of Israel",
    "published": "2026-12-15T19:59:54Z",
    "summary": ""
+  },
+  {
+   "title": "Trump is 'more angry bird than lame duck,' UK ambassador said in leaked memo ahead of G20 - report",
+   "url": "https://www.jpost.com/international/article-918333",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T19:58:14Z",
+   "summary": "UK amb. Turner also wrote that Trump's “personal animus towards Iran (given assassination threats) and his ‘friendship’ with Putin remain blockers to finding a way forward.\""
   },
   {
    "title": "Lebanese Christian says Israel military action stands in Hezbollah's way, protects citizens",
@@ -70,28 +84,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T19:20:48Z",
    "summary": "Ra’am’s demands presented to Eisenkot and other party leaders in his bloc include appointing Abbas and Ra’am MK Yoav Segalovitz as ministers, according to an additional N12 report on Tuesday."
-  },
-  {
-   "title": "Ex-hostage’s father MK Tzvika Mor warns of eroding Jewish identity in maiden Knesset speech",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918319",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T18:47:38Z",
-   "summary": "In his maiden Knesset speech, MK Tzvika Mor, father of former hostage Eitan Mor, warned that Israel’s growing military and economic strength has come without a stronger Jewish identity."
-  },
-  {
-   "title": "Eisenkot's US-born wife Hannah's low profile contrasts with those of former PM spouses",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918328",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T18:39:40Z",
-   "summary": "Speaking with Israel’s Channel 12 earlier this month, Eisenkot’s friend Tal Russo insisted that “Hannah is something special” but is “not built for all the publicity.”"
   }
  ],
  "world": [
   {
-   "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTU9yR0h5U0RIdGFrc1JKTkNfR3JWaEVsNmhVRHlxUDk4WE1nMTh2dFNyZmJ6WFRFN3EzYktKd0h1LU1GU2Z4QzdDR3hSNEw4ZHVxZWlZMmY2cm5zQUlPeld3UkNudUFVR3JneUlIMGxxSGg3di11aS1JYnVlNFdNQTlPRkpBTXFWS0d3",
+   "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
    "source": "AP News",
-   "published": "2026-12-15T20:31:00Z",
+   "published": "2026-12-15T20:58:00Z",
    "summary": ""
   },
   {
@@ -174,6 +174,20 @@
  ],
  "trump": [
   {
+   "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
+   "source": "AP News",
+   "published": "2026-12-15T20:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZkSDdCNVR2Ujg5YURRY05XVlAyb3BxT0VuMF9ZdjlpYVlXX25BTEFxMVJNeXQxUnIyMTZnbG1CRDdDNl9YNUdlMU54WWI1aTdtRVBvTG9kMW9WREdyVnE4bEE2OEQtRWNnV3VLMlFBNDFjdVRURmN0RjVQTVdGU2FhQzBDQzEyc0dlbzd2R0FLNFRsd2hXY1lKQUJrRFVMVmJqWGIzLUtyZ1N0MTdScWp5VWxLRTlUQkpjaA",
+   "source": "NBC News",
+   "published": "2026-12-15T20:47:54Z",
+   "summary": ""
+  },
+  {
    "title": "Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
    "url": "https://www.cbc.ca/radio/thecurrent/sharlene-rochard-epstein-files-release-9.7462722",
    "source": "CBC News",
@@ -193,13 +207,6 @@
    "source": "CBS News",
    "published": "2026-12-15T20:11:36Z",
    "summary": "President Trump is set to hold a press conference at the conclusion of the G20 summit of world leaders in Miami."
-  },
-  {
-   "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUJtY3lRLWtkV2dHS1BNelRvSmEwVnRSNVFKWUI4dUQ3N3E4VjJlRHY5OXI0TjZoQ0Y4dUNwX1A4anJFQ2RCV1BPZHlOVXk4aUdxN0h1N0QzYnZaaVZ4bXJOOG5TU3RwZkhkdS16VFF6TXdOc2hSNTltT1pvQjJUMHhCOHNRdC0ybGJTbUJ2Y3hQdm1KQTlBREZsSHozODZNeTBpY1drV0Rudw",
-   "source": "AP News",
-   "published": "2026-12-15T19:46:00Z",
-   "summary": ""
   },
   {
    "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
@@ -249,13 +256,6 @@
    "source": "NBC News",
    "published": "2026-12-15T16:52:27Z",
    "summary": ""
-  },
-  {
-   "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
-   "url": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic",
-   "source": "Fox News",
-   "published": "2026-12-15T16:47:58Z",
-   "summary": "Kirill Dmitriev says Trump's team is driving a \"much more realistic\" peace plan, as a Christmas ceasefire and a prisoner exchange of 3,400 take shape."
   }
  ],
  "iran": [
@@ -434,6 +434,13 @@
    "summary": ""
   },
   {
+   "title": "Zelensky says he is prepared to step down once Russia stops the war",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918341",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T20:42:41Z",
+   "summary": "Zelenskiy said US President Donald Trump had asked him last week to visit Moscow for talks with Putin, but the Ukrainian leader had ruled that out, preferring talks in a neutral venue."
+  },
+  {
    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc",
    "source": "AP News",
@@ -502,13 +509,6 @@
    "source": "CBC News",
    "published": "2026-12-15T13:37:14Z",
    "summary": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
-  },
-  {
-   "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
-   "source": "NBC News",
-   "published": "2026-12-15T12:35:23Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -518,6 +518,13 @@
    "source": "ABC News",
    "published": "2026-12-15T12:50:27Z",
    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence"
+  },
+  {
+   "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
+   "source": "AP News",
+   "published": "2026-12-15T20:58:00Z",
+   "summary": ""
   },
   {
    "title": "Banned Nvidia chips now powering some Chinese defense projects",
@@ -545,13 +552,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3J2ZEItdVFyODlwNDl3SVdJWFk5bHVvTWFxc1FTSTZJeFJFOVJXNkF1VjkyM0c0Vi03NFJrd2pSMU9LQUMwSURBVG11M0R2WFYwZEpKLUxPd2hUNHlWTi1ZQ2F2RW5YZ0lMMEdQekFwb08tdXA2WnU0NjFrelZyOEM5WUJnbkRTd0wxZ0tSUEZZOVBrMk1WVG1EMTlZeDlOUFduZm5MbzRTWEdyVW5DWU1SN3dTT212eUJJXw",
    "source": "Politico",
    "published": "2026-12-15T17:54:00Z",
-   "summary": ""
-  },
-  {
-   "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw",
-   "source": "AP News",
-   "published": "2026-12-15T17:20:00Z",
    "summary": ""
   },
   {
@@ -586,7 +586,7 @@
    "title": "Tumbler Ridge shooter's family willing to fully participate in OpenAI lawsuit, court records show",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkU4aU5YNFBBYTEtVlBweGItYXBxUkh1MnluQzJLVjBPaWZmZUpFbFdTVFZsanl3VGZIeGdQejIxVkhyS1pzSG5tYl9CLVZvMGlDaE9PVkpMUUNXLXQ4dVUxQ1liSzlNbnFJa003SDlwMk5vQjl6OVlBSFhNTlZxTnZ4SE5tcFljbzItdmdZTjVzWkVhUzRwOUZ4Yw",
    "source": "CBC News",
-   "published": "2026-12-14T19:57:22Z",
+   "published": "2026-12-14T20:01:29Z",
    "summary": ""
   },
   {
@@ -644,9 +644,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1339,7 +1336,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T20:48:19Z",
+ "hazardsAt": "2026-12-15T21:19:33Z",
  "warnings": [],
- "checked": "2026-12-15T21:03:54Z"
+ "checked": "2026-12-15T21:19:33Z"
 }
