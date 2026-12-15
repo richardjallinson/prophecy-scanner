@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:51:15Z",
+ "updated": "2026-12-15T14:06:57Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -9,11 +9,25 @@
    "summary": ""
   },
   {
+   "title": "Apollo CEO Rowan wins 2027 Genesis Prize, dubbed the ‘Jewish Nobel,’ for fight against antisemitism",
+   "url": "https://www.jpost.com/diaspora/article-918283",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T13:50:15Z",
+   "summary": "Honored for his philanthropy in Israel and efforts to combat antisemitism, the Apollo Global Management CEO will decline the $1 million award to fund cross-community alliances."
+  },
+  {
    "title": "Pindrus, Ben Barak elected to head powerful Knesset panels",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGktTVFZLVlwZm9EWi16OV92eldFdHdwZXJTVXJhaHIxc1dLU0U4UDBPN1ZUUW5aQVY4U1FCSUJVLXJnSi1vcGhRRUxmTVNacVVxZ3NaNE51TjlmNzhCTVE4LUdEVEtIcGpBMU9CME9LZ2Zhc2Y1VVZ5V0h4SnBfNHVZTGdPemE5QVpiZ3VEbFFwcV9TNDNIZVBxOWpfZDlEY1dhYWRB",
    "source": "Times of Israel",
    "published": "2026-12-15T13:44:54Z",
    "summary": ""
+  },
+  {
+   "title": "After Iran losses, US Air Force Special Ops wants C-130s to rescue themselves",
+   "url": "https://www.jpost.com/defense-and-tech/article-918291",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T13:39:51Z",
+   "summary": "The USAF special ops want a portable system that lets stranded C-130s escape mud and sand without outside help, aiming to prevent costly aircraft losses during high-risk operations."
   },
   {
    "title": "IDF, COGAT complete repairs to West Bank Christian monastery targeted by extremist arson, graffiti",
@@ -51,7 +65,7 @@
    "summary": ""
   },
   {
-   "title": "Morocco-Israel relations are deepening as Israel's defense sector earns new deals - analysis",
+   "title": "As Israel-Morocco ties deepen, new doors open for defense cooperation, Abraham Accords - analysis",
    "url": "https://www.jpost.com/israel-news/article-918282",
    "source": "Jerusalem Post",
    "published": "2026-12-15T12:57:55Z",
@@ -70,23 +84,37 @@
    "source": "Times of Israel",
    "published": "2026-12-15T12:34:54Z",
    "summary": ""
-  },
-  {
-   "title": "IDF reveals next Hezbollah war will be flooded with drones, robots in warfare",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918278",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T12:13:41Z",
-   "summary": "All of these changes will affect any invasion plans, since Hezbollah is expected to use drones to better detect IDF movements in real time, negating some of the IDF's element of surprise."
-  },
-  {
-   "title": "Iran insists it’s still selling oil, contradicting Washington",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcEg0WG1VZS1kTWU0bFBaWjNyYkFVdnM5Wk9NLUhPV0tBRURVWjVYWWdOZUo3WFlqLTN0d2xhc2RKVGZDSExNUWFRWngyc0E5WlFtdWZXdERoNU1XSnoybmJmNkxjNGJjYXFUdnBNLVIxSkhIR2tHR0l5THBidWs5WE1HMGdHOFpLeUJGQ3ZQMVAxU2VoMDV5NFRRaF8zYk4tTGNUVTlhZEM",
-   "source": "Times of Israel",
-   "published": "2026-12-15T11:39:53Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
+   "source": "BBC News",
+   "published": "2026-12-15T14:05:33Z",
+   "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
+  },
+  {
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "source": "NPR",
+   "published": "2026-12-15T13:58:16Z",
+   "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol."
+  },
+  {
+   "title": "European leaders criticize Putin at G20 over Ukraine war",
+   "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/",
+   "source": "CBS News",
+   "published": "2026-12-15T13:49:40Z",
+   "summary": "European leaders gathering at President Trump's Doral, Florida, golf resort for the G20 summit lashed out at Russian President Vladimir Putin over the Ukraine war. President Trump refused to criticize the leader, saying it \"takes two to…"
+  },
+  {
+   "title": "Jaguars QB Trevor Lawrence enters the concussion protocol following a win over the Steelers",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNndtbEROd3UxaTZkVXIwX0JmZTZCQkxtSEdLYzc4VWJLS095UVpVT2xvNjJHVVM4TFJOM3E0cUhXUlp6cUloMGtVWGVJWHdJV0I2T0FZdW5fTTE0anRtU3U0cWNlVGRwc2ZULWNLT1M1dTkteTM4TFpRMl9vNE5MSWFGVG9qQVg5aGhTOFp3NDFoTWtHZ250Q1NzU3MwZzFJZmY0NWhB",
+   "source": "AP News",
+   "published": "2026-12-15T13:49:00Z",
+   "summary": ""
+  },
   {
    "title": "Pope Leo warns world leaders against using AI in warfare",
    "url": "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
@@ -109,31 +137,17 @@
    "summary": "Germany's first far-right governor since World War II has announced plans to encourage migrants to leave and require asylum-seekers to work"
   },
   {
-   "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "source": "BBC News",
-   "published": "2026-12-15T13:18:32Z",
-   "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month."
+   "title": "Ukraine prisoners en route to Belarus for what could be largest POW exchange of the war",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961",
+   "source": "CBC News",
+   "published": "2026-12-15T13:37:14Z",
+   "summary": "Ukrainian prisoners were flown to Belarus on Tuesday and headed to the border, as Moscow and Kyiv prepared for what is expected to be the biggest prisoner exchange of the nearly five-year war."
   },
   {
    "title": "House Democrats release ‘roadmap’ of how they’ll continue the Epstein investigation",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGpHMS1LVzZYZjdiU3lRWE0tQkRJczZTNEhuMkhsSmhoM1l5Zkh6a3p3NjVNeVcyWlNITzBfT2Vha1RZZlFaT2EzOU40ZXB3QlFRRXo1OXViOTVYQTdFNkw0NXBnWjVRZHBLdEowNmJ1UEJRdG5UaFF2S19vbXVuMFd5Nk0tcVgtYkZFaEFHZUV6ZmtVQ3RTdE9acUtlSXhINTIzTmpLUWF5VUFMVHlPYVJKWQ",
    "source": "NBC News",
    "published": "2026-12-15T13:00:40Z",
-   "summary": ""
-  },
-  {
-   "title": "What to know about the G20 summit at Trump's Doral resort",
-   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-   "source": "CBS News",
-   "published": "2026-12-15T12:37:55Z",
-   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
-  },
-  {
-   "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
-   "source": "NBC News",
-   "published": "2026-12-15T12:35:23Z",
    "summary": ""
   },
   {
@@ -151,25 +165,11 @@
    "summary": ""
   },
   {
-   "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
-   "source": "BBC News",
-   "published": "2026-12-15T12:17:43Z",
-   "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
-  },
-  {
-   "title": "The next Congress inherits a looming Social Security crisis. And the clock is ticking",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2hlZld2dUxTM1NONGFBNEcyRFZIUnd0SGp3S1EtTG5vMHBueDVLS0FFUW9hSEZnQlpvaF8wemxDak5kV3FNQXREeTRpdXpFRUZCN3RvbUxidDVieGYzQVJZekJsdG53RzZIYTdIQW95dnJtV2FacU9Oa2RENFpjSFhhdzJ4STBhQnMxb09FNm5WWkJvQlU2U1c5UG9ZWkR2Xy1zRDg5T0FuUQ",
-   "source": "AP News",
-   "published": "2026-12-15T12:16:00Z",
+   "title": "How Akunna Cook is shaping Africa’s next narrative",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVR1NUJFTTNvdzNKMGo2RjR5NVNCbXdVYjZBYU1Tdkt4b3hOWDdOZ2V4alBfU0ZXcEFYd0hnc3lGYkpYVUxFVi10NlZjd0VFcWNBTzJ3N1NwRF9PdmVzQTNaSGl1OC1xamVFam1zdHRYbGo4TmJNYkYtSmpDZTVrSm1hX1lVVzFDMEg0YlM1WQ",
+   "source": "CNN",
+   "published": "2026-12-15T10:09:49Z",
    "summary": ""
-  },
-  {
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "source": "NPR",
-   "published": "2026-12-15T11:11:00Z",
-   "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
   }
  ],
  "trump": [
@@ -267,6 +267,13 @@
    "summary": "Security chief Mohsen Rezaei said US ships that come within a set distance of Iranian vessels will be struck, and that Iran's seven conditions must be accepted in writing. The order could not be independently verified."
   },
   {
+   "title": "After Iran losses, US Air Force Special Ops wants C-130s to rescue themselves",
+   "url": "https://www.jpost.com/defense-and-tech/article-918291",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T13:39:51Z",
+   "summary": "The USAF special ops want a portable system that lets stranded C-130s escape mud and sand without outside help, aiming to prevent costly aircraft losses during high-risk operations."
+  },
+  {
    "title": "Iran insists it’s still selling oil, contradicting Washington",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcEg0WG1VZS1kTWU0bFBaWjNyYkFVdnM5Wk9NLUhPV0tBRURVWjVYWWdOZUo3WFlqLTN0d2xhc2RKVGZDSExNUWFRWngyc0E5WlFtdWZXdERoNU1XSnoybmJmNkxjNGJjYXFUdnBNLVIxSkhIR2tHR0l5THBidWs5WE1HMGdHOFpLeUJGQ3ZQMVAxU2VoMDV5NFRRaF8zYk4tTGNUVTlhZEM",
    "source": "Times of Israel",
@@ -288,18 +295,11 @@
    "summary": ""
   },
   {
-   "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
-   "source": "AP News",
-   "published": "2026-12-14T22:54:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Top Vatican cardinal holds unusual call with Iranian president, urges talks for peace",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918201",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T21:04:59Z",
-   "summary": "Cardinal Pietro Parolin, the Vatican's Secretary of State, reiterated the Vatican's position that only dialogue can lead to a lasting peace in the region, the Vatican said in a statement."
+   "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+   "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+   "source": "Fox News",
+   "published": "2026-12-14T22:26:54Z",
+   "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
   },
   {
    "title": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president",
@@ -353,6 +353,13 @@
    "summary": "The summit comes as the Kingdom is confronting the Iranian-backed Houthis in Yemen and seeking increased support from the US."
   },
   {
+   "title": "As Israel-Morocco ties deepen, new doors open for defense cooperation, Abraham Accords - analysis",
+   "url": "https://www.jpost.com/israel-news/article-918282",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T12:57:55Z",
+   "summary": "Abraham Accords countries see an opportunity for positive engagement that can also transform the region. Many countries have been reticent to move closer to Israel."
+  },
+  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
    "source": "ABC News",
@@ -360,11 +367,11 @@
    "summary": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh"
   },
   {
-   "title": "Blast heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-   "url": "https://www.jpost.com/middle-east/article-918214",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T01:28:01Z",
-   "summary": "Saudi civil defense earlier issued an alert warning of potential danger in Riyadh province, before saying the danger had passed."
+   "title": "Saudi-led coalition says it downed Houthi missile launched toward Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUdSSkdaSmdFVnZoQS1nWFVjWXZwTHYtY1pkeUFOM1FxTl9UYzNoRVBsMGtFX3lBSTIyczhsRUVxUE5pbl9zMF9GMlU1Z3lZbjUtSXBfa0ZIVk56Q2lrMGRIUDB2OU1vZ211RDhXN3hxRlYzTW10TFN6YnFJWTI5cHpIenJaQXA4cFN6cF9ydVRva2RCbENTQTI1QmhyaVo4TFRJS1RVV2NQWHlxTlpCQXZrcmZMVEdlaHJiaw",
+   "source": "Times of Israel",
+   "published": "2026-12-15T00:34:49Z",
+   "summary": ""
   },
   {
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
@@ -427,18 +434,18 @@
    "summary": "An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal."
   },
   {
+   "title": "European leaders criticize Putin at G20 over Ukraine war",
+   "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/",
+   "source": "CBS News",
+   "published": "2026-12-15T13:49:40Z",
+   "summary": "European leaders gathering at President Trump's Doral, Florida, golf resort for the G20 summit lashed out at Russian President Vladimir Putin over the Ukraine war. President Trump refused to criticize the leader, saying it \"takes two to…"
+  },
+  {
    "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
    "source": "BBC News",
    "published": "2026-12-15T13:18:32Z",
    "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month."
-  },
-  {
-   "title": "Biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
-   "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-   "source": "ABC News",
-   "published": "2026-12-15T12:50:27Z",
-   "summary": "Ukrainian prisoners have been flown to Belarus and are heading to the border"
   },
   {
    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
@@ -469,13 +476,6 @@
    "summary": ""
   },
   {
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "source": "NPR",
-   "published": "2026-12-15T10:16:20Z",
-   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-  },
-  {
    "title": "'Let me speak directly to President Putin': Carney condemns Russian invasion of Ukraine",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HeEN4MnNvczZHSHA3M2d0QU5TVzB5MFJlQzN5c2FDc2dWbmh4dVdlUmJockRzcVdYVHpvbjcyVmlsQmE2dG43TFlfLS00SnJsRnRLRDJpWWF6QQ",
    "source": "CBC News",
@@ -490,18 +490,25 @@
    "summary": ""
   },
   {
-   "title": "At least 62 killed in strong earthquake in China",
-   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-   "source": "CBS News",
-   "published": "2026-12-15T00:42:32Z",
-   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
-  },
-  {
    "title": "Russia's cyberwar on U.K. energy | About That",
    "url": "https://www.cbc.ca/player/play/9.7461745",
    "source": "CBC News",
    "published": "2026-12-15T00:16:42Z",
    "summary": "Andrew Chang breaks down Britain’s accusation that Russia’s FSB security service hacked its energy sector, and examines the parallels between that and a similar cyberattack in Poland to show how the hackers gained access to critical…"
+  },
+  {
+   "title": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFhwM2xBVUU2OWpQNHYweExrb1Z6cjY2ajNQOTRxdTJ1elllVmZIZG5peGFQb2c1dnBvVUJfcExMemN6RVhDNi1uNUE3TDhzR0VhaTdoYWt4QVNyQnpZMmRTNXREb3RzQm9aeTRseHZBOUozaGIwT0g5WEhzYTlmMzlaejk4S2M0c0dsSjFaOWxPQ3V3dU5uYm53OVpTazJsR05EeHZNS0hzQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-14T21:04:20Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia says it is on board with Trump's Christmas ceasefire plan",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd2anZTZWtMVkZXejVjc3lDNllaQ2o5a2p0OHpQU3dGNUZUNmRxaUJoQjQwUVdiazZVX1YzckZQZXV6cUxPN1Nya1h0ZWhNYlUtUTdWZXdWdzgzS2x6UnJXTk1pY1VfUU4wZ3Y2aU1kNEN0TC1KeWhIR0FTYmdyemVIeDdOMkFGNDM1SDlyWERHQmVPc0xLc3Bn",
+   "source": "Politico",
+   "published": "2026-12-14T15:50:00Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -541,38 +548,10 @@
    "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
   },
   {
-   "title": "‘We’re ready to go’: Frank Pallone’s plan to charge ahead on AI, health care and more",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUFla2xQZmhhS25PM0IzYkFYbkdEbEFYeWF0YWRmdmdjMDJuOXVKNG5EZGZNczFIOHJKc1lOYVZhUTl2Z2F4c0RFVjQ0ZVA5MVYtNFFnWFhCWmIwZjB0VWxxeVI1X1doLWJGb2N1V2hHcTRfLUEyRVlCejF0X1pEeDk3d2g1UlpLMXJkcE9MVEFoR2c",
-   "source": "Politico",
-   "published": "2026-12-15T09:45:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
    "source": "AP News",
    "published": "2026-12-15T08:02:00Z",
-   "summary": ""
-  },
-  {
-   "title": "‘Catastrophe’: AI was top of mind for G20 leaders",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzlvZW1idW5Hd2dKaHhObzRIUmVROG12elVwd3JlREMtS1VHbUdXMnJHQ0d1aGtjeDcwTTBodl9tSTlkdFBVUnJpelFxeWhNMk1TX2Y5TXFVWERReGh1VkdKN1Q2WjRlcGJ3elBhcGRXZjNzWEV0TEcyeE9YTGZpRW1uSE5PM3FFRzhtaEZFaTVDdjZ5X0JMMlZRNWxGdWF0cURRQy1maw",
-   "source": "CNN",
-   "published": "2026-12-15T02:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Mark Carney’s AI minister is making a play on the global stage",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUC1xWHRtZTNnQXIwcWcyZmdZLXVsSzJqMk9rTldnNnFnVHRfVmdWbVRkQUxaMzFoRDVjdGVJeV90SFB1eXQyMTBvdUNDVmhuVzRiRnluTXl3N1pVekkyaEl4OGx3LXNmbFJrRWpiVk9XQmZCUnUyOE5iSi1KMVNYdkFINEtxclp0ckk4eEdRSXBPdmM1UWlicVdPSFlmMmxYOVViaEN2Q3ZpVkppREVQSA",
-   "source": "Politico",
-   "published": "2026-12-14T20:30:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Tumbler Ridge shooter's family willing to fully participate in OpenAI lawsuit, court records show",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkU4aU5YNFBBYTEtVlBweGItYXBxUkh1MnluQzJLVjBPaWZmZUpFbFdTVFZsanl3VGZIeGdQejIxVkhyS1pzSG5tYl9CLVZvMGlDaE9PVkpMUUNXLXQ4dVUxQ1liSzlNbnFJa003SDlwMk5vQjl6OVlBSFhNTlZxTnZ4SE5tcFljbzItdmdZTjVzWkVhUzRwOUZ4Yw",
-   "source": "CBC News",
-   "published": "2026-12-14T19:57:22Z",
    "summary": ""
   },
   {
@@ -581,13 +560,6 @@
    "source": "BBC News",
    "published": "2026-12-14T17:06:29Z",
    "summary": "Anthropic CEO Dario Amodei said he doesn't fully understand how AI models work. The BBC's Chris Vallance explains why even their creators don't always know how AI makes decisions."
-  },
-  {
-   "title": "What is AI psychosis and who is vulnerable?",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5c0RMRktSc2JBcFo1aWQyM2ZpTTNWdXUxWjJMejBDSnJYZFBFLUxMb2M1V3NUTU5MeGd3SDZ6ZzFiQVB6QzRXVFpxMlNtbVEtenRRV2dBZ0lIenRvUkhpQktZUHRpQ3BNOEhoakRhWC1NMXZRWXF3bkFn",
-   "source": "CBC News",
-   "published": "2026-12-12T22:20:47Z",
-   "summary": ""
   }
  ],
  "notes": {
@@ -637,9 +609,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -865,7 +834,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.7,
+     -11.6
+    ],
+    [
+     -165.5,
+     -11.5
+    ],
+    [
+     -165.4,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.1
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -937,7 +956,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -953,7 +1030,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -969,7 +1072,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -985,7 +1118,105 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     -158.9,
+     -8.4
+    ],
+    [
+     -160.1,
+     -8.1
+    ],
+    [
+     -161.0,
+     -8.5
+    ],
+    [
+     -162.6,
+     -8.9
+    ],
+    [
+     -163.5,
+     -9.1
+    ],
+    [
+     -163.8,
+     -9.6
+    ],
+    [
+     -164.0,
+     -10.2
+    ],
+    [
+     -163.8,
+     -10.3
+    ],
+    [
+     -163.2,
+     -10.6
+    ],
+    [
+     -162.8,
+     -10.7
+    ],
+    [
+     -162.6,
+     -11.1
+    ],
+    [
+     -162.8,
+     -11.0
+    ],
+    [
+     -163.5,
+     -11.4
+    ],
+    [
+     -163.9,
+     -11.3
+    ],
+    [
+     -164.2,
+     -11.5
+    ],
+    [
+     -164.7,
+     -11.6
+    ],
+    [
+     -165.2,
+     -11.8
+    ],
+    [
+     -165.6,
+     -11.9
+    ],
+    [
+     -166.8,
+     -11.9
+    ],
+    [
+     -167.6,
+     -11.6
+    ],
+    [
+     -167.9,
+     -11.7
+    ],
+    [
+     -168.4,
+     -11.8
+    ],
+    [
+     -168.8,
+     -11.8
+    ],
+    [
+     -169.6,
+     -11.9
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001351",
@@ -1001,10 +1232,72 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-15T13:34:11Z",
+ "hazardsAt": "2026-12-15T14:06:57Z",
  "warnings": [],
- "checked": "2026-12-15T13:51:15Z"
+ "checked": "2026-12-15T14:06:57Z"
 }
