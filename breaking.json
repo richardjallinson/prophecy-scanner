@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:48:03Z",
+ "updated": "2026-12-15T06:04:40Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel’s identity, says UTJ leader after joining Eisenkot’s coalition",
@@ -9,11 +9,25 @@
    "summary": "“The Left hasn’t changed. The only thing that’s changed is that today they need us,\" said United Torah Judaism chairman MK Yaakov Asher."
   },
   {
+   "title": "Trump-appointed judge dismisses classified leak case against former FBI director James Comey",
+   "url": "https://www.jpost.com/american-politics/article-918222",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T05:42:20Z",
+   "summary": "Trump told reporters on Monday that the Justice Department would refile the case, adding that his administration does not get \"equal justice\" in the federal district court in Washington."
+  },
+  {
    "title": "Over 100,000 terror victims live in Israel, 86% recognized since October 7, data reveals",
    "url": "https://www.jpost.com/israel-news/article-918223",
    "source": "Jerusalem Post",
    "published": "2026-12-15T05:35:59Z",
    "summary": "More than 27,000 terror victims in Israel have a disability rating exceeding 20%, highlighting the long-term rehabilitation challenges facing the country since October 7."
+  },
+  {
+   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "url": "https://www.jpost.com/international/article-918221",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T05:20:37Z",
+   "summary": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity."
   },
   {
    "title": "Netanyahu received warnings before October 7, knew Qatari funds reached Hamas, Ronen Bar claims",
@@ -70,20 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-14T22:39:56Z",
    "summary": ""
-  },
-  {
-   "title": "US Central Command congratulates Syria on anti-ISIS raid",
-   "url": "https://www.jpost.com/middle-east/article-918204",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T22:37:39Z",
-   "summary": "Syria captured high-profile ISIS operative Sulayman al-Agal on December 12. He is accused of a role in murdering a Jordanian pilot and killing Americans."
-  },
-  {
-   "title": "IAF strikes underground Hezbollah weapons storage sites in Lebanon's Bekaa",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918203",
-   "source": "Jerusalem Post",
-   "published": "2026-12-14T22:07:35Z",
-   "summary": "The strikes targeted Hezbollah sites where the IDF identified activity, aiming to prevent the group from rebuilding its weapons production capabilities."
   }
  ],
  "world": [
@@ -360,6 +360,13 @@
    "summary": ""
   },
   {
+   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw",
+   "source": "NBC News",
+   "published": "2026-12-14T21:15:07Z",
+   "summary": ""
+  },
+  {
    "title": "Yemen’s Houthis issue evacuation warning for Saudi Arabia’s Jeddah port",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmhBckQxUkxFMEVQTkNha3BoUHlWT2JkR092NXdIemxubTZ1X1FtanRSSVhGblBqR2QtUkZnZndtM3RHODB5MV9sZTRYSE1TYmJhQWRKMG5BUk1HNjZyUHh2WGE3U3BxZi1CUFlIaGktYkx0bi1HZFVoV2FXbHdpSkVZa3JHVm5CcGMwTmFKb1RabG5ST3F0WGhQQ1doejBrSnhhcTZIcGJkc05VWGNMbmdNUWlWQQ",
    "source": "Times of Israel",
@@ -372,13 +379,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T13:29:02Z",
    "summary": "The incident comes two days after the Houthis said Saudi airstrikes killed at least 55 ​people at a detention facility in the northern city of Saada."
-  },
-  {
-   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-   "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
-   "source": "ABC News",
-   "published": "2026-12-14T06:58:26Z",
-   "summary": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home"
   },
   {
    "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
@@ -425,6 +425,13 @@
    "source": "CBS News",
    "published": "2026-12-15T04:27:50Z",
    "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did."
+  },
+  {
+   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "url": "https://www.jpost.com/international/article-918221",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T05:20:37Z",
+   "summary": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity."
   },
   {
    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -495,13 +502,6 @@
    "source": "ABC News",
    "published": "2026-12-14T12:34:15Z",
    "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures"
-  },
-  {
-   "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ",
-   "source": "CNN",
-   "published": "2026-12-14T12:17:14Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -511,6 +511,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T21:26:10Z",
    "summary": "However, Amodei believes that approaching these issues through the lens of probabilistic outcomes is the wrong approach; rather, it should be seen as \"a series of decisions.\""
+  },
+  {
+   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "url": "https://www.jpost.com/international/article-918221",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T05:20:37Z",
+   "summary": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity."
   },
   {
    "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
@@ -581,13 +588,6 @@
    "source": "Politico",
    "published": "2026-12-13T19:45:00Z",
    "summary": ""
-  },
-  {
-   "title": "What is AI psychosis and who is vulnerable?",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5c0RMRktSc2JBcFo1aWQyM2ZpTTNWdXUxWjJMejBDSnJYZFBFLUxMb2M1V3NUTU5MeGd3SDZ6ZzFiQVB6QzRXVFpxMlNtbVEtenRRV2dBZ0lIenRvUkhpQktZUHRpQ3BNOEhoakRhWC1NMXZRWXF3bkFn",
-   "source": "CBC News",
-   "published": "2026-12-12T22:20:47Z",
-   "summary": ""
   }
  ],
  "notes": {
@@ -637,6 +637,9 @@
   "title": "This week so far",
   "text": "Meter: 65% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Israel's cabinet unanimously approved a state commission of inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump says Eisenkot's government boosts the chances of Saudi Arabia joining the Abraham Accords. ([Times of Israel](https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords))\n• Iran claims a drone attack on a Kuwaiti air base used by US forces; unconfirmed. ([ABC News](https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360))\n• Iran tops the agenda for Eisenkot's first meeting with Trump at Mar-a-Lago. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107))\n\nProphetic markers\n• Image of the beast (AI): Anthropic's CEO said \"we don't know how\" AI models work. ([BBC News](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo))\n• Kings of the east (China): Sen. Hawley moved to ban US AI technology exports and diversions to China. ([CBS News](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1251,5 +1254,5 @@
  ],
  "hazardsAt": "2026-12-15T05:48:03Z",
  "warnings": [],
- "checked": "2026-12-15T05:48:03Z"
+ "checked": "2026-12-15T06:04:40Z"
 }
