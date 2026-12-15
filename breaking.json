@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:12:15Z",
+ "updated": "2026-12-15T08:27:58Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel's identity, says UTJ leader after joining Eisenkot's coalition",
@@ -21,6 +21,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T07:45:52Z",
    "summary": "\"I'll follow Yair Golan everywhere and remind him of what he's doing on Kaplan,\" the former minister added, referring to the police's treatment of right-wing protesters."
+  },
+  {
+   "title": "Reports claim Israeli strike in southern Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVRWQWpKelFkaFpKdzZqeWNjUWtkdnJpZHRJZjJpSUg2MmxxdVFYWHNQampZRUVVemhwcUxHUHZRY2E4bXlIVHl1XzJHTDViR2EzVV8wakVfMkdwNzRjSVNNR0RWZG5qZzA2aUZINWdwZExBM1VHSkE0LUgyaHVSd2hwWFQtWDlFZFgwSHZMQkF3VmEwV1FaSXhR",
+   "source": "Times of Israel",
+   "published": "2026-12-15T06:59:49Z",
+   "summary": ""
   },
   {
    "title": "Most Americans see US as divided as Trump's approval holds near record low at 32% - poll",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T03:32:46Z",
    "summary": "The US president did not name the leaders he was referring to. Chinese President Xi Jinping attended the Mar-a-Lago banquet and is due to meet Trump separately on Tuesday."
-  },
-  {
-   "title": "Hagari likely next public diplomacy chief after Hotovely resigns following formation of new gov't",
-   "url": "https://www.jpost.com/israel-news/article-918218",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T03:08:22Z",
-   "summary": "Tzipi Hotovely stepped down as head of the National Public Diplomacy Directorate on Monday following the formation of Prime Minister Gadi Eisenkot's government."
   }
  ],
  "world": [
@@ -109,11 +109,11 @@
    "summary": ""
   },
   {
-   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+   "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
    "source": "BBC News",
-   "published": "2026-12-15T07:53:08Z",
-   "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality."
+   "published": "2026-12-15T07:53:41Z",
+   "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
   },
   {
    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
@@ -462,6 +462,13 @@
    "summary": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity."
   },
   {
+   "title": "Alayna Treene at Day 1 of G20: Leaders clash with Russia",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHZhR2RpX1JGaDZYTE5jVk9iWWM2Qk56MGVfWW5lMHk0Wkw3cW9ZR1NKLVVOYU9oazBSV18zNENkYklvdl9sWDRqTkJ0ZWgxRF9iN1F4OWI2LXhlUUNiMmhnckZwY0VPWDVjYlFVVnRzSGw2M2ZNZG9DR1pHV05Ld1BMSE1kbmxqQ2hRNnpDVC1hZw",
+   "source": "CNN",
+   "published": "2026-12-15T04:08:00Z",
+   "summary": ""
+  },
+  {
    "title": "At least 62 killed in strong earthquake in China",
    "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
    "source": "CBS News",
@@ -495,13 +502,6 @@
    "source": "AP News",
    "published": "2026-12-14T18:55:00Z",
    "summary": ""
-  },
-  {
-   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
-   "source": "BBC News",
-   "published": "2026-12-14T16:23:19Z",
-   "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
   }
  ],
  "ai": [
@@ -854,73 +854,15 @@
    "headline": "Tropical Cyclone YANI-26",
    "summary": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
    "place": "Cook Islands",
-   "lon": -165.5,
-   "lat": -10.9,
-   "at": "2026-12-14T18:00:00Z",
+   "lon": -165.8,
+   "lat": -11.3,
+   "at": "2026-12-15T06:00:00Z",
    "from": "2026-12-11T18:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=7&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.7,
-     -11.4
-    ],
-    [
-     -165.7,
-     -11.8
-    ],
-    [
-     -165.7,
-     -12.0
-    ],
-    [
-     -165.5,
-     -12.0
-    ],
-    [
-     -165.8,
-     -11.8
-    ],
-    [
-     -166.2,
-     -11.6
-    ],
-    [
-     -166.9,
-     -11.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -1268,72 +1210,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-15T08:12:15Z",
+ "hazardsAt": "2026-12-15T08:27:58Z",
  "warnings": [],
- "checked": "2026-12-15T08:12:15Z"
+ "checked": "2026-12-15T08:27:58Z"
 }
