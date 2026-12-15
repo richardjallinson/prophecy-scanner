@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:44:09Z",
+ "updated": "2026-12-15T08:59:52Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel's identity, says UTJ leader after joining Eisenkot's coalition",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-14T22:50:58Z",
    "summary": "The leader of the Haredi party UTJ, now a partner in Eisenkot's coalition, said parts of the Left threaten Israel's identity, the Jerusalem Post reports."
+  },
+  {
+   "title": "PA says man killed after beating by Israeli troops in Nablus camp",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWhVOEFPNXpvdUUzTzdOaUZLbUMxQW5RcF9xZ3NXbXVaUHRfWjFWLWttdlNLeHdJTGRvNG8tMEY2Ny1yc1RyVzRSbmhlUjZmdW41enE0S1FrMk9QbkJnc1I0TkJDbzAyRTZQc2xCYl95OGtnY1NmeWhOV1JVbk5UZjd2UlIyYlNJcnNtSjh5bDZ1NEQxTGo5TVFXaTV4cldEc1hnZmpiMlViS21XalNzTA",
+   "source": "Times of Israel",
+   "published": "2026-12-15T08:04:50Z",
+   "summary": ""
   },
   {
    "title": "'I'll follow Yair Golan everywhere': Ben-Gvir vows to hold successor accountable over protests",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T03:08:22Z",
    "summary": "Tzipi Hotovely stepped down as head of the National Public Diplomacy Directorate on Monday following the formation of Prime Minister Gadi Eisenkot's government."
-  },
-  {
-   "title": "Eisenkot's challenge: Trying to improve Israel’s standing with US politicians, legislators",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918215",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T01:29:31Z",
-   "summary": "“Eisenkot I think will prioritize reaching out to American legislators, to the US and building or repairing relationships that after the leave of Netanyahu really need repairing,\" Conricus added."
   }
  ],
  "world": [
@@ -652,201 +652,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=52&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     92.26,
-     -5.4
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.82,
-     -5.54
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.89,
-     -5.0
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.5,
-     -4.57
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.82,
-     -7.23
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.96,
-     -8.27
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     74.22,
-     -10.7
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     69.59,
-     -13.72
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.47,
-     -16.9
-    ],
-    [
-     67.36,
-     -17.84
-    ],
-    [
-     67.46,
-     -18.94
-    ],
-    [
-     67.63,
-     -19.9
-    ],
-    [
-     67.81,
-     -21.25
-    ],
-    [
-     69.12,
-     -22.21
-    ],
-    [
-     70.3,
-     -22.24
-    ],
-    [
-     71.23,
-     -22.21
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001356",
@@ -862,57 +668,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.8,
-     -11.3
-    ],
-    [
-     -165.7,
-     -11.6
-    ],
-    [
-     -165.5,
-     -11.5
-    ],
-    [
-     -165.4,
-     -11.3
-    ],
-    [
-     -165.5,
-     -11.1
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -984,65 +740,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1058,33 +756,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1100,37 +772,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1146,105 +788,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     -158.9,
-     -8.4
-    ],
-    [
-     -160.1,
-     -8.1
-    ],
-    [
-     -161.0,
-     -8.5
-    ],
-    [
-     -162.6,
-     -8.9
-    ],
-    [
-     -163.5,
-     -9.1
-    ],
-    [
-     -163.8,
-     -9.6
-    ],
-    [
-     -164.0,
-     -10.2
-    ],
-    [
-     -163.8,
-     -10.3
-    ],
-    [
-     -163.2,
-     -10.6
-    ],
-    [
-     -162.8,
-     -10.7
-    ],
-    [
-     -162.6,
-     -11.1
-    ],
-    [
-     -162.8,
-     -11.0
-    ],
-    [
-     -163.5,
-     -11.4
-    ],
-    [
-     -163.9,
-     -11.3
-    ],
-    [
-     -164.2,
-     -11.5
-    ],
-    [
-     -164.7,
-     -11.6
-    ],
-    [
-     -165.2,
-     -11.8
-    ],
-    [
-     -165.6,
-     -11.9
-    ],
-    [
-     -166.8,
-     -11.9
-    ],
-    [
-     -167.6,
-     -11.6
-    ],
-    [
-     -167.9,
-     -11.7
-    ],
-    [
-     -168.4,
-     -11.8
-    ],
-    [
-     -168.8,
-     -11.8
-    ],
-    [
-     -169.6,
-     -11.9
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001351",
@@ -1260,72 +804,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-15T08:44:09Z",
+ "hazardsAt": "2026-12-15T08:59:52Z",
  "warnings": [],
- "checked": "2026-12-15T08:44:09Z"
+ "checked": "2026-12-15T08:59:52Z"
 }
