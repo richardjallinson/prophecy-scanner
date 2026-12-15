@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:12:01Z",
+ "updated": "2026-12-15T15:27:42Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T11:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump tells Erdogan on F-35s: ‘You’ll get them quickly’",
+   "url": "https://www.jpost.com/international/article-918308",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T15:21:29Z",
+   "summary": "Trump did not give a delivery date or say how many jets Turkey would receive. On Monday, he said Washington and Ankara were still negotiating the number of aircraft."
   },
   {
    "title": "‘Defending every civilian’: Three immigrant soldiers affirm IDF values amid media criticism",
@@ -21,6 +28,13 @@
    "source": "Times of Israel",
    "published": "2026-12-15T15:00:00Z",
    "summary": ""
+  },
+  {
+   "title": "EU to cancel high-tech sanctions on Israel after Lapid-Kallas meeting, source tells 'Post'",
+   "url": "https://www.jpost.com/international/article-918302",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T14:42:45Z",
+   "summary": "Kallas’s announcement that she would review the sanctions could pave the way for the lifting of additional EU sanctions against Israel."
   },
   {
    "title": "Eisenkot, Lapid conduct first working meeting since government formation, affirm cooperation",
@@ -70,20 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T13:30:04Z",
    "summary": "The terror group said the move came amid what it called genocide in Gaza, while Foreign Minister Yair Lapid said it offered a real opportunity to deepen relations between the two countries."
-  },
-  {
-   "title": "Live! Daily Briefing Dec. 15: New government picks off core judicial overhaul laws. What's next?",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDZQdTNWTmZWaEdZTk9wNnJ2T1FCTjZJZVNEMDRBekxEU1RsMTJvU08yMlVvRVlidlZQTU5YSGwzY1ViZW1XbUc4cEFtQmsxTHd1X0RKbHBYUVlBakhic0FmM2tyR2dRUHg0R2N2ajZ1ZGYyR1NBNWtseWoxaW1XNGllRExjVFZrTDlPVnVFRW9DOVN4UWpaUGhhLV9lYjVtdnRDZVdwR0o1ZG4tYlR2RE5NWnN1WWl5VUVoZ2VB",
-   "source": "Times of Israel",
-   "published": "2026-12-15T13:20:37Z",
-   "summary": ""
-  },
-  {
-   "title": "EU reportedly suspending efforts to boot Israel from research funding program",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDhBTmN0MVB4UkpYalItRnVQMWNyMlZXNjF2OE9VV3VoUmZaRHZKVE1MMVB3cFBXbnZwR0ZEYWlGNkw2VlEzN1d6UGxhczRzYVZwdkFxNnpxWnNrOXpBS1RSVEdDek1melBPRTdQVGhjbHJwY0xkNnloMjBleEJSOVRSekFBbnNFcjN3S3hGak83UGFUcWF0dXpsUE5aQlVOZHZyd3I2TGl2eXE2N1FxTHRHUl81WHdXSWNZQUhBY0g",
-   "source": "Times of Israel",
-   "published": "2026-12-15T13:19:54Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -644,9 +644,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -872,7 +869,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.7,
+     -11.6
+    ],
+    [
+     -165.5,
+     -11.5
+    ],
+    [
+     -165.4,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.1
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -1060,7 +1107,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1190,10 +1267,72 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-15T14:55:24Z",
+ "hazardsAt": "2026-12-15T15:27:42Z",
  "warnings": [],
- "checked": "2026-12-15T15:12:01Z"
+ "checked": "2026-12-15T15:27:42Z"
 }
