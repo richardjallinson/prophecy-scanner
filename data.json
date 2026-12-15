@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:55:57+00:00",
+ "updated": "2026-12-15T23:56:14+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1843,6 +1843,59 @@
     "why": "Elam lay in what is now southwestern Iran, and Iran's armed forces are at the centre of the news."
    },
    "id": "2026-12-15-0655"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "change": 0,
+   "day": "Dec 15",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Tue Dec 15, 6:55 PM EST",
+   "reading": 66,
+   "reason": "Trump expects Eisenkot next week, with Iran at the top of the list. He says he will strike Pickaxe Mountain if he has to, and doubts Tehran means a deal. The Board of Peace says Israel is already bound to its Gaza plan and Hamas must fully disarm. That restates terms; it adds none. The meter holds at 66%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Luke 14:31",
+    "story": "Trump expects Eisenkot next week, says Iran will top the agenda",
+    "text": "Or what king, going to make war against another king, sitteth not down first, and consulteth whether he be able with ten thousand to meet him that cometh against him with twenty thousand?",
+    "why": "Two leaders are due to sit down together over whether to go further against Iran."
+   },
+   "id": "2026-12-15-1855"
   }
  ],
  "headlines": [
@@ -3946,7 +3999,9 @@
    "topic": "Israel's government",
    "unconfirmed": false,
    "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
-   "watch": [],
+   "watch": [
+    "Eisenkot sworn in"
+   ],
    "id": "2026-12-10-1851-1"
   },
   {
@@ -5010,7 +5065,9 @@
    "topic": "Temple Mount / Third Temple",
    "unconfirmed": false,
    "url": "https://www.jpost.com/israel-news/article-917998",
-   "watch": [],
+   "watch": [
+    "Temple Mount"
+   ],
    "id": "2026-12-13-0652-8"
   },
   {
@@ -5799,8 +5856,204 @@
    "topic": "Jordan & Egypt",
    "unconfirmed": true,
    "url": "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/",
-   "watch": [],
+   "watch": [
+    "Temple Mount"
+   ],
    "id": "2026-12-15-0655-9"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Trump expects Eisenkot next week, says Iran will top the agenda",
+   "lat": 25.82,
+   "lon": -80.34,
+   "markers": [],
+   "place": "Doral, Florida, US",
+   "published": "2026-12-15T16:12:42Z",
+   "rank": 1,
+   "source": "Ynet",
+   "summary": "Trump called Israel's new prime minister a \"great warrior\" and said he would not let Iran get a nuclear weapon. No exact date has been given for the meeting.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.ynetnews.com/article/skolxjkwmx",
+   "watch": [],
+   "id": "2026-12-15-1855-1"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Protesters rally outside homes of coalition MK Tal Ohana and Minister Lazimi",
+   "lat": 30.99,
+   "lon": 34.93,
+   "markers": [],
+   "place": "Yeruham, Israel",
+   "published": "2026-12-15T21:02:00Z",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "About 150 demonstrators met Ohana, of Eisenkot's own party, who reportedly said she would weigh opposing the government.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-rally-outside-homes-of-yashar-mk-ohana-minister-lazimi/",
+   "watch": [],
+   "id": "2026-12-15-1855-10"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Board of Peace says Israel already agreed to its Gaza plan under Netanyahu",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-15T22:36:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "The board answered Likud claims that Eisenkot is \"capitulating\", and said it will work with his government. Eisenkot's office denies approving training for Gaza police.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-says-netanyahu-already-agreed-to-its-gaza-plan-after-he-accused-eisenkot-of-capitulating",
+   "watch": [],
+   "id": "2026-12-15-1855-2"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Trump says he is open to 'some regulation' on superintelligent AI",
+   "lat": 25.82,
+   "lon": -80.34,
+   "markers": [],
+   "place": "Doral, Florida, US",
+   "published": "2026-12-15T21:59:00Z",
+   "rank": 3,
+   "source": "Politico (via Yahoo)",
+   "summary": "At the G20, Trump rejected global control of AI but said some rules, possibly a \"cease and desist\" power and possibly with China, may be needed. His aides restated their opposition to international governance.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-open-regulation-ai-215926483.html",
+   "watch": [],
+   "id": "2026-12-15-1855-3"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic co-founder says",
+   "lat": 51.51,
+   "lon": -0.13,
+   "markers": [],
+   "place": "London, UK",
+   "published": "2026-12-15T18:02:43Z",
+   "rank": 4,
+   "source": "BBC News",
+   "summary": "Jack Clark told a London conference that the \"singularity\" started this summer, citing AI breakthroughs in mathematics. Outside experts were sceptical.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+   "watch": [],
+   "id": "2026-12-15-1855-4"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Government agencies face onslaught of cyberattacks fueled by 'dirt cheap' AI",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Washington, DC, US",
+   "published": "2026-12-15T21:55:07Z",
+   "rank": 5,
+   "source": "CBS News",
+   "summary": "New since last week's attacks on 17 states' unemployment systems: the US patent office reported a \"deliberate intrusion\" on Dec. 11, and NASA and the Energy Department were reportedly targeted too.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/",
+   "watch": [],
+   "id": "2026-12-15-1855-5"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Russia and Ukraine begin the largest prisoner exchange of the war",
+   "lat": 52.43,
+   "lon": 30.98,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Homel, Belarus",
+   "published": "2026-12-15T21:32:38Z",
+   "rank": 6,
+   "source": "BBC News",
+   "summary": "The first stage took place in Belarus on Tuesday, with 500 freed from each side. About 3,404 are due to be exchanged in all.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "watch": [],
+   "id": "2026-12-15-1855-6"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Trump says he will strike Iran's Pickaxe Mountain 'if necessary'",
+   "lat": 33.72,
+   "lon": 51.73,
+   "markers": [],
+   "place": "Natanz, Iran",
+   "published": "2026-12-15T21:42:14Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "After the G20, Trump said the US had disabled Iran's nuclear capability and would do it again. He also said he doubts Iran means it when it seeks a deal.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918342",
+   "watch": [],
+   "id": "2026-12-15-1855-7"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Trump tells Erdogan Turkey's F-35s are 'all set to go'",
+   "lat": 25.82,
+   "lon": -80.34,
+   "markers": [],
+   "place": "Doral, Florida, US",
+   "published": "2026-12-15T16:24:00Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Trump said Turkey has agreed to give up its Russian S-400 air defenses. Israel strongly opposes the sale.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://timesofisrael.com/liveblog_entry/your-f-35s-are-all-set-to-go-trump-tells-erdogan-reiterating-imminent-deal",
+   "watch": [],
+   "id": "2026-12-15-1855-8"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Iraq's move against Iran-backed Kataib Hezbollah could be a major blow to Iran's axis",
+   "lat": 33.31,
+   "lon": 44.37,
+   "markers": [],
+   "place": "Baghdad, Iraq",
+   "published": "2026-12-15T20:27:33Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Iraq's prime minister ordered three brigades linked to the militia disbanded and their weapons handed over. The \"major blow\" is the Post's own analysis.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-918339",
+   "watch": [],
+   "id": "2026-12-15-1855-9"
   }
  ],
  "signs": [
@@ -6753,6 +7006,88 @@
    "url": "https://www.fao.org/locust-watch/information/news/brief-detail/7-december-2026--outbreaks-develops-in-the-northwestern-africa/en",
    "watch": [],
    "id": "2026-12-15-0655-s6"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Russian ballistic missile attack on Kyiv kills four",
+   "kind": "sign",
+   "lat": 50.5,
+   "lon": 30.5,
+   "markers": [],
+   "place": "Kyiv, Ukraine",
+   "published": "2026-12-15T21:39:36Z",
+   "rank": 1,
+   "source": "Channels Television",
+   "summary": "Mayor Klitschko said four people were killed and three wounded in the Obolon district, with power and heating disrupted.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.channelstv.com/2026/12/15/russian-missile-attack-on-kyiv-kills-four/",
+   "watch": [],
+   "id": "2026-12-15-1855-s1"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "UN: at least 297 killed this month in anti-gang offensive near Haiti's capital",
+   "kind": "sign",
+   "lat": 18.53,
+   "lon": -72.41,
+   "markers": [],
+   "place": "Carrefour, Haiti",
+   "published": "2026-12-15T19:43:25Z",
+   "rank": 2,
+   "source": "ABC News",
+   "summary": "The UN rights chief denounced killings as Haitian and foreign forces pushed into Carrefour. Another 150 were injured and thousands have fled.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
+   "watch": [],
+   "id": "2026-12-15-1855-s2"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "category": "Fire",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "India coal mine explosion kills two, at least 53 trapped",
+   "kind": "sign",
+   "lat": 23.73,
+   "lon": 86.85,
+   "markers": [],
+   "place": "Kulti, West Bengal, India",
+   "rank": 3,
+   "source": "ABC News",
+   "summary": "A blast on Sunday evening, with methane suspected, trapped workers underground near Asansol. Dangerous gas slowed the rescue.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
+   "watch": [],
+   "id": "2026-12-15-1855-s3"
+  },
+  {
+   "at": "2026-12-15T23:55:00Z",
+   "category": "Fire",
+   "digest": "2026-12-15-1855",
+   "digestLabel": "Tue Dec 15, 6:55 PM EST · Evening",
+   "headline": "Jerusalem City Tower fire injures 56, two seriously",
+   "kind": "sign",
+   "lat": 31.782,
+   "lon": 35.217,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 4,
+   "source": "The Media Line",
+   "summary": "Fire swept a high-rise on Ben Yehuda Street in central Jerusalem, and firefighters rescued residents trapped inside.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://themedialine.org/headlines/4-injured-6-rescued-in-high-rise-fire-in-downtown-jerusalem/",
+   "watch": [],
+   "id": "2026-12-15-1855-s4"
   }
  ],
  "topics": [

@@ -1,45 +1,40 @@
 {
- "at": "2026-12-15T11:55:00Z",
+ "at": "2026-12-15T23:55:00Z",
  "tabs": {
-  "israel": "The Knesset has repealed the law that would have weakened the attorney general, 59 votes to 40, the Post reports. Eisenkot leads a minority government, and it can still carry a hard vote. Any agreement would need that.",
+  "israel": "The Board of Peace says Netanyahu's government already agreed to its Gaza plan, and that Hamas must fully disarm, the Post reports. It expects Eisenkot to inherit the commitment. The board governs the plan. It is not the covenant.",
   "world": "",
-  "trump": "",
-  "iran": "Iran's security chief says forces are ordered to strike US ships that come too close, The Defense Post reports. The order is unconfirmed. He wants seven conditions accepted in writing. Jeremiah 49:35 speaks of \"the bow of Elam\", part of old Persia.",
-  "saudi": "Saudi Arabia hopes the G20 will turn attention to the Houthi threat, the Post reports, and it wants more American help. A kingdom under fire has reason to look for a security deal.",
-  "temple": "Israel and Jordan are in quiet contact, the Times of Israel reports, and Amman wants the status quo on the Temple Mount restored. This is unconfirmed. Revelation 11:2 says of the outer court, \"it is given unto the Gentiles\".",
-  "ruchina": "Putin's 2027 budget puts 44% of federal spending into defense, security and policing, Fox News reports, citing an EU report, while Washington pushes a peace deal. Psalm 55:21: \"war was in his heart\".",
-  "ai": "Pope Leo XIV wants autonomous weapons banned and binding world rules on AI, ABC News reports. The worry is machines that decide who dies. Revelation 13:15 describes an image given life, and death for those who refuse it."
+  "trump": "Trump says Turkey will get F-35 fighter jets, CBS reports. Israel strongly opposes the sale. Ezekiel 38:6 names \"the house of Togarmah of the north quarters\", often tied to Turkey, among those who march with Gog.",
+  "iran": "Baghdad has ordered three brigades tied to Kataib Hezbollah disbanded, and the Post's analysis calls it a possible major blow to Iran's axis. Tehran fights through others. Each militia it loses leaves it weaker at any talks.",
+  "saudi": "",
+  "temple": "",
+  "ruchina": "Russia and Ukraine have begun the largest prisoner exchange of the war, the BBC reports. Families get their people back. The fighting itself goes on, and no settlement is signed.",
+  "ai": "Anthropic's co-founder says the point where people can no longer keep up with AI has begun, the BBC reports. Other experts doubt it. Genesis 11:6 was said of Babel: \"now nothing will be restrained from them, which they have imagined to do\"."
  },
  "links": {
   "israel": {
-   "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
+   "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918271"
+   "url": "https://www.jpost.com/israel-news/article-918346"
+  },
+  "trump": {
+   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
   },
   "iran": {
-   "title": "Iran Says It Ordered Forces to Strike US Warships to Break Blockade",
-   "source": "The Defense Post",
-   "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
-  },
-  "saudi": {
-   "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
+   "title": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-918276"
-  },
-  "temple": {
-   "title": "Report: US working to build ties with Liberman; Israel, Jordan explore improving relations",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/"
+   "url": "https://www.jpost.com/middle-east/article-918339"
   },
   "ruchina": {
-   "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
   },
   "ai": {
-   "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914"
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
   }
  }
 }
