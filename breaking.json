@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:07:35Z",
+ "updated": "2026-12-15T18:23:44Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T11:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Who are the elderly rabbis who helped make but could also break Eisenkot’s government? - explainer",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918327",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T18:15:13Z",
+   "summary": "Beyond making progress on resolving the military draft question, political commentator Israel Cohen said sensitive matters relating to religion and state could chip away at this fragile government."
   },
   {
    "title": "Netanyahu likely to demand October 7 probe testimony be broadcast live, Likud members suggest",
@@ -42,13 +49,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T17:14:36Z",
    "summary": "Though 1,000 prisoners were swapped on Tuesday, the final number of POWs involved will be announced on Wednesday, the second day of the exchange."
-  },
-  {
-   "title": "Likud slams Eisenkot government for 'capitulating' on Trump's Gaza peace plan",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918321",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T17:13:19Z",
-   "summary": "\"Eisenkot’s fraudulent government is already yielding to international pressure and dismantling the achievements of the war - achievements bought with the blood of our fighters,\" the party announced."
   },
   {
    "title": "Shas chairman confirms party will not join Eisenkot's government during Ashdod faction meeting",
@@ -88,6 +88,34 @@
  ],
  "world": [
   {
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+   "source": "BBC News",
+   "published": "2026-12-15T18:22:58Z",
+   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+  },
+  {
+   "title": "Drone attack in southwestern Colombia injures at least 52",
+   "url": "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423",
+   "source": "ABC News",
+   "published": "2026-12-15T18:08:37Z",
+   "summary": "A drone attack on the Colombian town of Inzá has injured at least 52 people"
+  },
+  {
+   "title": "King Charles will invite Chinese premier to royal castle in Scotland, Burnham says",
+   "url": "https://abcnews.com/International/wireStory/king-charles-invite-chinese-premier-royal-castle-scotland-138945025",
+   "source": "ABC News",
+   "published": "2026-12-15T18:08:03Z",
+   "summary": "British Prime Minister Andy Burnham has announced that King Charles III will invite Chinese Premier Li Qiang to Balmoral Castle in January"
+  },
+  {
+   "title": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUVxUWIwU0NNSDhYMTdQaXRjQWZQcVkwTFJQVkRwSl93ZV9pNEJlQjB5NlI5QlJWbzVBMzhicDR5Vm1tQlZwbUQ4ZU5LdnJISy1IQkJmaFZlcThtbEZ6ZkQ0T1lCaTMydnRSX1p6azJZbWdQUlJZakVBa09DeEx3MUxBaGtHZmFyV2hWalJlQVVGRHhCSXFlcXZoLXM0UQ",
+   "source": "AP News",
+   "published": "2026-12-15T18:03:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn",
    "source": "AP News",
@@ -102,25 +130,11 @@
    "summary": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over."
   },
   {
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-   "source": "BBC News",
-   "published": "2026-12-15T17:45:32Z",
-   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
-  },
-  {
    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
    "source": "BBC News",
    "published": "2026-12-15T17:38:11Z",
    "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
-  },
-  {
-   "title": "Jaguars QB Trevor Lawrence doing 'everything in his power' to play amid concussion protocol",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNndtbEROd3UxaTZkVXIwX0JmZTZCQkxtSEdLYzc4VWJLS095UVpVT2xvNjJHVVM4TFJOM3E0cUhXUlp6cUloMGtVWGVJWHdJV0I2T0FZdW5fTTE0anRtU3U0cWNlVGRwc2ZULWNLT1M1dTkteTM4TFpRMl9vNE5MSWFGVG9qQVg5aGhTOFp3NDFoTWtHZ250Q1NzU3MwZzFJZmY0NWhB",
-   "source": "AP News",
-   "published": "2026-12-15T17:35:00Z",
-   "summary": ""
   },
   {
    "title": "U.S. agrees to sell Turkey F-35s, Trump says",
@@ -151,41 +165,27 @@
    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol."
   },
   {
-   "title": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
-   "url": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
-   "source": "ABC News",
-   "published": "2026-12-15T13:38:54Z",
-   "summary": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters"
-  },
-  {
    "title": "New German far-right leader pledges sweeping deportations in first 100 days",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1h5SGUyTTRNamtkZ3RvdDUxZ3cxWktWWDh3Tko2WDNkamlfRXRjRTZIZm1DaTF2b0oza0ZoT2hPNDhMaUU2ZGRyUmljZU9zYkRjc29VTXBSUVQzT1cwbHpiTU5XNUFhZzItQl9ZZVktN0tuVlJxUVRac3VxZmEyeVBtd0dNeF9NanBzOWtsTjQ3X0FxOE5lQUpmUWNCTW1kMjlRYWJMaXFmeWs",
    "source": "NBC News",
    "published": "2026-12-15T13:13:27Z",
    "summary": ""
-  },
-  {
-   "title": "‘How many soldiers from Russia do you intend to sacrifice?’ German leader asks Lavrov",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWVybjA4THdQY1BINUVtbnp4Y2NDY3dBeVE1YVJpMU9GTmZOU1NPSF9ndS1LbGcxMnBsUjUxX24xQ2pwMW44TkV5VThlN0FlVnBKdmgxU1B0TEQ4WW9aVmNwWVBwRjhTNDFfOFhxRFBlVnFkRDFZY2xHQmplaFJ0SEduM1NsUjd4UzVQOTdFUjdudWFiYWlzNVYtMXgySnBzbzJjWW1PZUV3LU5vMUtMSk9QTDhXN1pweXZIeUprd0tuakxBbHk1VGRn",
-   "source": "CNN",
-   "published": "2026-12-15T10:47:00Z",
-   "summary": ""
   }
  ],
  "trump": [
+  {
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+   "source": "BBC News",
+   "published": "2026-12-15T18:22:58Z",
+   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+  },
   {
    "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn",
    "source": "AP News",
    "published": "2026-12-15T17:58:00Z",
    "summary": ""
-  },
-  {
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-   "source": "BBC News",
-   "published": "2026-12-15T17:45:32Z",
-   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
   },
   {
    "title": "U.S. agrees to sell Turkey F-35s, Trump says",
@@ -207,6 +207,13 @@
    "source": "NPR",
    "published": "2026-12-15T17:01:00Z",
    "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+  },
+  {
+   "title": "Prison companies race to sell private facilities for Trump’s immigration agenda",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkNBT0hEemlubmRfSHdLUW1WSDNBRlM1bW9oNU5Ec0pHRFBfdnktQlFoRi03bmdKUDZBOG5ZWk1FaXBwYktDRnZIRW9TMENGV1VoV2N0aFFGS1d6VVlrclpGVV92ckZFb1pHcnZEc1hVVEFhV2U4dV9lOHZoWTNreFJhOE91Um1Odm9XRzgydGFDanRCWVhIeXdUcHBIMkFRaWJGVTFobWsyZTVXWlU1eUt5UnpVeHVHRlE",
+   "source": "NBC News",
+   "published": "2026-12-15T16:52:27Z",
+   "summary": ""
   },
   {
    "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
@@ -235,13 +242,6 @@
    "source": "Fox News",
    "published": "2026-12-15T16:00:42Z",
    "summary": "The United States Senate passed the Fostering The Future Act, legislation that first Lady Melania Trump has been advocating in favor of."
-  },
-  {
-   "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
-   "source": "NBC News",
-   "published": "2026-12-15T12:35:23Z",
-   "summary": ""
   },
   {
    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
@@ -323,13 +323,6 @@
    "summary": ""
   },
   {
-   "title": "NFL review of league-wide communication outage looks to one company while coaches jokingly blame Iran or China",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHlBSmNwbFZIeklLYkN2NmxETEcwRmIzNXE1RHhWZ0V6VnEycGhObExPMGZUVXBSRTNqek5sV0RXR2Y1eTZ5aFZid04xNlM5eWNrSVBfVENBUzFPc1dOcHU1M01aNk5oVk9hNjFjLWVVS0NzVUVFSTVXQnpCcnJuQ3E0M3A3QXNFQ1hUMThfZldTVmw3amRaY0ZsVlJRYWd4WTVzc2IxeWFndXVocXdwbVBjNFhxLVpGQ2hxSXlLWU9zRUJQb0VpVk5vZ3Y2Vm8",
-   "source": "Fox News",
-   "published": "2026-12-14T17:31:32Z",
-   "summary": ""
-  },
-  {
    "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw",
    "source": "CNN",
@@ -342,6 +335,13 @@
    "source": "CBS News",
    "published": "2026-12-13T18:11:28Z",
    "summary": "Sgt. Ben Pennington, 26, was killed in an Iranian attack on his unit's position at Prince Sultan Air Base, in Saudi Arabia, in the first week of the Iran war​."
+  },
+  {
+   "title": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ",
+   "source": "CBS News",
+   "published": "2026-12-13T18:11:28Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -476,13 +476,6 @@
    "summary": "\"I expect, at a minimum, that our Israeli colleagues will maintain a balanced and pragmatic position,\" Anatoly Viktorov, the Kremlin's Ambassador to Israel, said."
   },
   {
-   "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
-   "source": "ABC News",
-   "published": "2026-12-15T12:50:21Z",
-   "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area"
-  },
-  {
    "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
    "source": "NBC News",
@@ -509,6 +502,13 @@
    "source": "CNN",
    "published": "2026-12-15T10:47:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+   "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
+   "source": "Fox News",
+   "published": "2026-12-15T10:31:18Z",
+   "summary": "Donald Trump and Xi Jinping meet in Miami weeks after Shenzhen, with a Jan. 10 deadline looming over China's rare earth export controls and supply chains."
   }
  ],
  "ai": [
@@ -520,10 +520,17 @@
    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence"
   },
   {
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+   "source": "BBC News",
+   "published": "2026-12-15T18:02:43Z",
+   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+  },
+  {
    "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw",
    "source": "AP News",
-   "published": "2026-12-15T15:25:00Z",
+   "published": "2026-12-15T17:20:00Z",
    "summary": ""
   },
   {
@@ -574,13 +581,6 @@
    "source": "CBC News",
    "published": "2026-12-14T19:57:22Z",
    "summary": ""
-  },
-  {
-   "title": "Why even AI's creators don't fully understand it",
-   "url": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o",
-   "source": "BBC News",
-   "published": "2026-12-14T17:06:29Z",
-   "summary": "Anthropic CEO Dario Amodei said he doesn't fully understand how AI models work. The BBC's Chris Vallance explains why even their creators don't always know how AI makes decisions."
   },
   {
    "title": "The world stops waiting for a US-China AI deal",
@@ -869,7 +869,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.7,
+     -11.6
+    ],
+    [
+     -165.5,
+     -11.5
+    ],
+    [
+     -165.4,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.1
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -941,7 +991,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1224,7 +1332,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T18:07:35Z",
+ "hazardsAt": "2026-12-15T18:23:44Z",
  "warnings": [],
- "checked": "2026-12-15T18:07:35Z"
+ "checked": "2026-12-15T18:23:44Z"
 }
