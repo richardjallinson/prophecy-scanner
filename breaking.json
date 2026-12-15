@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:27:42Z",
+ "updated": "2026-12-15T15:43:33Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
@@ -9,11 +9,18 @@
    "summary": ""
   },
   {
-   "title": "Trump tells Erdogan on F-35s: ‘You’ll get them quickly’",
+   "title": "Iran’s outreach to Libya, Sahel could be ploy to lure new proxy states, experts say",
+   "url": "https://www.jpost.com/middle-east/article-918310",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T15:39:29Z",
+   "summary": "Tehran’s new strategic partnership with three African countries and its renewed engagement with Libya raise questions about its ambitions beyond the Middle East."
+  },
+  {
+   "title": "Trump tells Erdogan Turkey’s F-35s and F-16s are ‘all set to go’: ‘You’ll get them quickly’",
    "url": "https://www.jpost.com/international/article-918308",
    "source": "Jerusalem Post",
    "published": "2026-12-15T15:21:29Z",
-   "summary": "Trump did not give a delivery date or say how many jets Turkey would receive. On Monday, he said Washington and Ankara were still negotiating the number of aircraft."
+   "summary": "Speaking at the G20 summit, Trump said Turkey met the conditions for receiving the jets. He gave no delivery date and announced no signed F-35 deal."
   },
   {
    "title": "‘Defending every civilian’: Three immigrant soldiers affirm IDF values amid media criticism",
@@ -26,7 +33,7 @@
    "title": "EU foreign policy chief says new government opens door to resetting Israel-Europe ties",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGwybGNWSWRxbThpZFhaMm5lUDNtdTBlSmU1aGxucGtQaU5lU1lNZDZUenNHWjBaLUVsMklBYi1qWElQemtwUnVHYUFEWHd1MjBwelJxUmQ5ZmplcUVNQ1pkUnJVQWJOaUdQVjI0OHp0RGFvczRkQUdrR21SMHlZQVBMaXUxWDhBUWpNMU0yNGExMXRjZ2U1S0pZY2dFTE1LNFBnYUVqc1NvYUxydnhBQW1qWTlXYndX",
    "source": "Times of Israel",
-   "published": "2026-12-15T15:00:00Z",
+   "published": "2026-12-15T15:05:45Z",
    "summary": ""
   },
   {
@@ -77,16 +84,23 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T13:37:09Z",
    "summary": "The IDF and Civil Administration led cleanup and graffiti-removal efforts in cooperation with the Binyamin Regional Council and representatives of the monastery."
-  },
-  {
-   "title": "Hamas condemns Morocco's appointment of first ambassador to Israel as 'dangerous development'",
-   "url": "https://www.jpost.com/middle-east/article-918281",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T13:30:04Z",
-   "summary": "The terror group said the move came amid what it called genocide in Gaza, while Foreign Minister Yair Lapid said it offered a real opportunity to deepen relations between the two countries."
   }
  ],
  "world": [
+  {
+   "title": "Russia and Ukraine begin U.S.-mediated prisoner swap",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+   "source": "CBS News",
+   "published": "2026-12-15T15:35:29Z",
+   "summary": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over."
+  },
+  {
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "source": "BBC News",
+   "published": "2026-12-15T15:28:02Z",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+  },
   {
    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
    "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
@@ -95,11 +109,11 @@
    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
   },
   {
-   "title": "Russia says prisoner swap with Ukraine is underway, though Kyiv has not confirmed it",
-   "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-   "source": "ABC News",
-   "published": "2026-12-15T14:36:14Z",
-   "summary": "The Russian Defense Ministry says Moscow and Kyiv are exchanging at least 500 prisoners of war each"
+   "title": "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmJSdjIzR2FSTks2cl9MU2pubWo4YkRHaHR4d2hweUdWT20yVGhlWTluUDd2MXhiTmxZZmZzTXFScnBiR0JtTkx0WS1sT24zQUJ0VDdKNmEyeUFfdS1qUFFZTGRFaF9mQjdWdG9Edm9FLWtKNmRtU2FQY3hpcVk4M3R1MzhQb2Y1M3kwNjd2cVNfZlZhbnEwajJ3",
+   "source": "AP News",
+   "published": "2026-12-15T14:31:00Z",
+   "summary": ""
   },
   {
    "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
@@ -109,25 +123,11 @@
    "summary": ""
   },
   {
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-   "source": "BBC News",
-   "published": "2026-12-15T14:06:38Z",
-   "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-  },
-  {
    "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
    "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
    "source": "NPR",
    "published": "2026-12-15T13:58:16Z",
    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol."
-  },
-  {
-   "title": "Children's hospital leaders' bet: Iowans sing 'Rocky Top' with loss, Tennesseans would do 'Wave'",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDZLOGVBb2RRSkhuYkp6M3JLMWpqYWgyODdUUDcwNnd4WF9jNmhBOVNnZzJycnJzV2hpb3dXcHZPbGlUT0FNT29jRVpFYTE0TC1zY2pJRWhHWTY3Q2U2bGt4T3JWdFNlX0RWeDJnS1hjSDBLSXpTa3p6V2JuSUR3LWRhRWZSU1dndHFoMTdyd0pXZHduUVE",
-   "source": "AP News",
-   "published": "2026-12-15T13:55:00Z",
-   "summary": ""
   },
   {
    "title": "European leaders criticize Putin at G20 over Ukraine war",
@@ -137,18 +137,25 @@
    "summary": "European leaders gathering at President Trump's Doral, Florida, golf resort for the G20 summit lashed out at Russian President Vladimir Putin over the Ukraine war. President Trump refused to criticize the leader, saying it \"takes two to…"
   },
   {
-   "title": "Pope Leo warns world leaders against using AI in warfare",
-   "url": "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
-   "source": "CBS News",
-   "published": "2026-12-15T13:44:21Z",
-   "summary": "Pope Leo warned that artificial intelligence risks in his words \"making civilization itself less human.\""
+   "title": "Germany’s far-right governor lays out plans on migrants and media",
+   "url": "https://abcnews.com/International/wireStory/germanys-governor-lays-plans-migrants-media-gender-inclusive-138937322",
+   "source": "ABC News",
+   "published": "2026-12-15T13:38:30Z",
+   "summary": "Germany's first far-right governor since World War II has announced plans to encourage migrants to leave and require asylum-seekers to work"
   },
   {
-   "title": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
-   "url": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
-   "source": "ABC News",
-   "published": "2026-12-15T13:38:54Z",
-   "summary": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters"
+   "title": "New German far-right leader pledges sweeping deportations in first 100 days",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1h5SGUyTTRNamtkZ3RvdDUxZ3cxWktWWDh3Tko2WDNkamlfRXRjRTZIZm1DaTF2b0oza0ZoT2hPNDhMaUU2ZGRyUmljZU9zYkRjc29VTXBSUVQzT1cwbHpiTU5XNUFhZzItQl9ZZVktN0tuVlJxUVRac3VxZmEyeVBtd0dNeF9NanBzOWtsTjQ3X0FxOE5lQUpmUWNCTW1kMjlRYWJMaXFmeWs",
+   "source": "NBC News",
+   "published": "2026-12-15T13:13:27Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
+   "source": "NBC News",
+   "published": "2026-12-15T12:35:23Z",
+   "summary": ""
   },
   {
    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
@@ -163,16 +170,16 @@
    "source": "CNN",
    "published": "2026-12-15T10:09:49Z",
    "summary": ""
-  },
-  {
-   "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
-   "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
-   "source": "Fox News",
-   "published": "2026-12-15T10:00:25Z",
-   "summary": "An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal."
   }
  ],
  "trump": [
+  {
+   "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFBDTjRyc0pDYnA0TmR4Si1KbmFPWU04UlZrZWxtWjM1OXJCY0poUk14OVRiQ1JJQ0UxQXF6VXNCNWZaYWc3MzFOalg3aHB0ZHg1ZnY0NVpOejUteDktV2hvWWtpdVZkbTdlOEJKd0k1QzhKWENHMHBTcjhFazQ4ZDlhNkx2RVV3RDJWVnREWFQ",
+   "source": "CNN",
+   "published": "2026-12-15T13:43:02Z",
+   "summary": ""
+  },
   {
    "title": "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake DC",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU0dSNEdNRVJEaFo1aDhtTnBYQmZGYlFGVFh2bERoV3VnZ2ZJem1ZWmtXX3hpb2hPUHZqYXdHMXRrQU5DMFVZa3diME5SdXRBc0pybWVLQndIV2NIcVYxQm5DWFFSMlEwRDhSS1pTOHFiOE05b2Nhemx5U0FzY3otX1hMa21DQ2p0aWlvS0tqVnV0cGU0UDdGMkdQcFMxb3lnQ21R",
@@ -249,13 +256,6 @@
    "source": "BBC News",
    "published": "2026-12-15T08:47:52Z",
    "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
-  },
-  {
-   "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-   "source": "NPR",
-   "published": "2026-12-15T08:38:01Z",
-   "summary": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey."
   }
  ],
  "iran": [
@@ -265,6 +265,13 @@
    "source": "The Defense Post",
    "published": "2026-12-15T10:35:23Z",
    "summary": "Security chief Mohsen Rezaei said US ships that come within a set distance of Iranian vessels will be struck, and that Iran's seven conditions must be accepted in writing. The order could not be independently verified."
+  },
+  {
+   "title": "Iran’s outreach to Libya, Sahel could be ploy to lure new proxy states, experts say",
+   "url": "https://www.jpost.com/middle-east/article-918310",
+   "source": "Jerusalem Post",
+   "published": "2026-12-15T15:39:29Z",
+   "summary": "Tehran’s new strategic partnership with three African countries and its renewed engagement with Libya raise questions about its ambitions beyond the Middle East."
   },
   {
    "title": "After Iran losses, US Air Force Special Ops. wants C-130s capable of rescuing themselves",
@@ -281,17 +288,17 @@
    "summary": ""
   },
   {
-   "title": "Iraqi PM visits Kuwait amid Iranian attacks, 36 years after Saddam Hussein’s invasion",
-   "url": "https://www.jpost.com/middle-east/article-918272",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T11:28:17Z",
-   "summary": "Iraqi Prime Minister Ali al-Zaidi met with Kuwait’s Emir to resolve lingering border disputes and coordinate security as Iranian strikes target the Gulf."
-  },
-  {
    "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
    "source": "Politico",
    "published": "2026-12-15T01:37:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
+   "source": "AP News",
+   "published": "2026-12-14T22:54:00Z",
    "summary": ""
   },
   {
@@ -313,13 +320,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw",
    "source": "AP News",
    "published": "2026-12-14T19:29:00Z",
-   "summary": ""
-  },
-  {
-   "title": "NFL review of league-wide communication outage looks to one company while coaches jokingly blame Iran or China",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHlBSmNwbFZIeklLYkN2NmxETEcwRmIzNXE1RHhWZ0V6VnEycGhObExPMGZUVXBSRTNqek5sV0RXR2Y1eTZ5aFZid04xNlM5eWNrSVBfVENBUzFPc1dOcHU1M01aNk5oVk9hNjFjLWVVS0NzVUVFSTVXQnpCcnJuQ3E0M3A3QXNFQ1hUMThfZldTVmw3amRaY0ZsVlJRYWd4WTVzc2IxeWFndXVocXdwbVBjNFhxLVpGQ2hxSXlLWU9zRUJQb0VpVk5vZ3Y2Vm8",
-   "source": "Fox News",
-   "published": "2026-12-14T17:31:32Z",
    "summary": ""
   },
   {
@@ -434,25 +434,25 @@
    "summary": "An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal."
   },
   {
+   "title": "Russia and Ukraine begin U.S.-mediated prisoner swap",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+   "source": "CBS News",
+   "published": "2026-12-15T15:35:29Z",
+   "summary": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over."
+  },
+  {
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "source": "BBC News",
+   "published": "2026-12-15T15:28:02Z",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+  },
+  {
    "title": "Russian, Israeli officials discuss bilateral ties, says Russian foreign ministry",
    "url": "https://www.jpost.com/israel-news/article-918306",
    "source": "Jerusalem Post",
    "published": "2026-12-15T15:02:52Z",
    "summary": "The nations' respective ministers met to discuss the development of bilateral relations."
-  },
-  {
-   "title": "Russia says prisoner swap with Ukraine is underway, though Kyiv has not confirmed it",
-   "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-   "source": "ABC News",
-   "published": "2026-12-15T14:36:14Z",
-   "summary": "The Russian Defense Ministry says Moscow and Kyiv are exchanging at least 500 prisoners of war each"
-  },
-  {
-   "title": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc",
-   "source": "AP News",
-   "published": "2026-12-15T13:52:00Z",
-   "summary": ""
   },
   {
    "title": "European leaders criticize Putin at G20 over Ukraine war",
@@ -483,18 +483,18 @@
    "summary": ""
   },
   {
+   "title": "'Let me speak directly to President Putin': Carney condemns Russian invasion of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HeEN4MnNvczZHSHA3M2d0QU5TVzB5MFJlQzN5c2FDc2dWbmh4dVdlUmJockRzcVdYVHpvbjcyVmlsQmE2dG43TFlfLS00SnJsRnRLRDJpWWF6QQ",
+   "source": "CBC News",
+   "published": "2026-12-15T10:38:39Z",
+   "summary": ""
+  },
+  {
    "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
    "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
    "source": "Fox News",
    "published": "2026-12-15T10:31:18Z",
    "summary": "Donald Trump and Xi Jinping meet in Miami weeks after Shenzhen, with a Jan. 10 deadline looming over China's rare earth export controls and supply chains."
-  },
-  {
-   "title": "'Let me speak directly to President Putin': Carney condemns Russian invasion of Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HeEN4MnNvczZHSHA3M2d0QU5TVzB5MFJlQzN5c2FDc2dWbmh4dVdlUmJockRzcVdYVHpvbjcyVmlsQmE2dG43TFlfLS00SnJsRnRLRDJpWWF6QQ",
-   "source": "CBC News",
-   "published": "2026-12-15T09:08:39Z",
-   "summary": ""
   },
   {
    "title": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
@@ -504,11 +504,11 @@
    "summary": ""
   },
   {
-   "title": "Russia's cyberwar on U.K. energy | About That",
-   "url": "https://www.cbc.ca/player/play/9.7461745",
-   "source": "CBC News",
-   "published": "2026-12-15T00:16:42Z",
-   "summary": "Andrew Chang breaks down Britain’s accusation that Russia’s FSB security service hacked its energy sector, and examines the parallels between that and a similar cyberattack in Poland to show how the hackers gained access to critical…"
+   "title": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFhwM2xBVUU2OWpQNHYweExrb1Z6cjY2ajNQOTRxdTJ1elllVmZIZG5peGFQb2c1dnBvVUJfcExMemN6RVhDNi1uNUE3TDhzR0VhaTdoYWt4QVNyQnpZMmRTNXREb3RzQm9aeTRseHZBOUozaGIwT0g5WEhzYTlmMzlaejk4S2M0c0dsSjFaOWxPQ3V3dU5uYm53OVpTazJsR05EeHZNS0hzQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-14T21:04:20Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1267,72 +1267,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-15T15:27:42Z",
+ "hazardsAt": "2026-12-15T15:43:33Z",
  "warnings": [],
- "checked": "2026-12-15T15:27:42Z"
+ "checked": "2026-12-15T15:43:33Z"
 }
