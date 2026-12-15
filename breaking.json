@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-15T19:59:10Z",
+ "updated": "2026-12-15T20:14:51Z",
  "items": [
   {
    "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918271",
    "source": "Jerusalem Post",
    "published": "2026-12-15T11:55:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Canadian police charge 2 suspects in US consulate shooting with attacks on Jewish bakeries",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzhyZGtpT2tNUmlBNnE4T0dFUXQ3ZV9xWEY1bVd0UGllTVpCbTg0ZlpRTEJOZ2s0SGsxdmdkeUkxWWNEZnVqRDgzOHVhTUdpZnhUcVpfYjlfaWJSOTFnV29YblJxbEh3b0l2VWcxMDhvV3N3RERnRXJkaUtwaVFHdjJCTjMzWnpZQ0JTcUhPOTJXQVdtN0RkNHBpdDlpQzMxaHJTWWRPV1BQQlZBSDAyb1NyUjVVVzJBRmJRazlKZ3NfMG02QnlaekFqb2x3NmFEblE",
+   "source": "Times of Israel",
+   "published": "2026-12-15T19:59:54Z",
    "summary": ""
   },
   {
@@ -77,16 +84,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T18:15:13Z",
    "summary": "Beyond making progress on resolving the military draft question, political commentator Israel Cohen said sensitive matters relating to religion and state could chip away at this fragile government."
-  },
-  {
-   "title": "Netanyahu likely to demand October 7 probe testimony be broadcast live, Likud members suggest",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918316",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T17:25:06Z",
-   "summary": "Former minister MK Eli Cohen (Likud) reinforced these assessments on Tuesday, dismissing claims in an interview with KAN Reshet Bet that members of his political camp intend to boycott the probe."
   }
  ],
  "world": [
+  {
+   "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+   "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
+   "source": "CBC News",
+   "published": "2026-12-15T20:09:05Z",
+   "summary": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily…"
+  },
   {
    "title": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
    "url": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/",
@@ -102,11 +109,11 @@
    "summary": "The body of Indigenous leader Raoni Metuktire was being taken Tuesday to his family’s Amazonian village for traditional funeral rites and burial, a day after he died at an estimated age of 94"
   },
   {
-   "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-   "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
+   "title": "Colombia's president expels Cuban diplomats as tensions between both countries escalate",
+   "url": "https://abcnews.com/International/wireStory/colombias-president-expels-cuban-diplomats-tensions-countries-escalate-138949943",
    "source": "ABC News",
-   "published": "2026-12-15T19:43:25Z",
-   "summary": "The U.N. said at least 297 people were killed and 150 others injured this month as Haitian and foreign forces stepped up their offensive against gangs in Carrefour, a key corridor just west of Haiti’s capital, Port-au-Prince"
+   "published": "2026-12-15T19:41:56Z",
+   "summary": "Colombian President Abelardo de la Espriella says Cuba’s ambassador and aides must leave the country by 6 p.m. local time"
   },
   {
    "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
@@ -135,13 +142,6 @@
    "source": "NPR",
    "published": "2026-12-15T19:10:20Z",
    "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity."
-  },
-  {
-   "title": "U.S. FDA approves first multi-cancer blood test",
-   "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
-   "source": "CBC News",
-   "published": "2026-12-15T18:55:00Z",
-   "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health…"
   },
   {
    "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
@@ -173,6 +173,13 @@
   }
  ],
  "trump": [
+  {
+   "title": "Trump set to hold press conference following G20",
+   "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "source": "CBS News",
+   "published": "2026-12-15T20:11:36Z",
+   "summary": "President Trump is set to hold a press conference at the conclusion of the G20 summit of world leaders in Miami."
+  },
   {
    "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
    "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546",
@@ -244,13 +251,6 @@
    "summary": "Kirill Dmitriev says Trump's team is driving a \"much more realistic\" peace plan, as a Christmas ceasefire and a prisoner exchange of 3,400 take shape."
   },
   {
-   "title": "DOJ channels Trump to warn court of \"harm and death\" without arch",
-   "url": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
-   "source": "CBS News",
-   "published": "2026-12-15T16:45:55Z",
-   "summary": "\"[I]f the Courts do not allow this Arch (a Military necessity long planned in different forms), ongoing and developing threats will subject the public to dramatic risks of harm and death,\" the filing said."
-  },
-  {
    "title": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE1mTWM3NEhXQ05kTWtTM0ZyMWlYcWtIQmd6XzRLcnIwaldORHYtRjlxY0g3WWd5MHpUSFBtNU5QOGp1MnFVLTBjaDBJOHRZVFVUckpqeWdkSnU5bW5sUFh6MG5qNmpDRFd2VkJ6eTE2VzMwRUdOY01QbHJGRlRKclI0al9ENWd2RmtwMFRpclh2Tkc5UE44N1FYeVkwb3I2LVJGMmFmc0k4Q0hWcmE2eHNwZUc1azdiRFpJ",
    "source": "NBC News",
@@ -288,13 +288,6 @@
    "summary": ""
   },
   {
-   "title": "Iran insists it’s still selling oil, contradicting Washington",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcEg0WG1VZS1kTWU0bFBaWjNyYkFVdnM5Wk9NLUhPV0tBRURVWjVYWWdOZUo3WFlqLTN0d2xhc2RKVGZDSExNUWFRWngyc0E5WlFtdWZXdERoNU1XSnoybmJmNkxjNGJjYXFUdnBNLVIxSkhIR2tHR0l5THBidWs5WE1HMGdHOFpLeUJGQ3ZQMVAxU2VoMDV5NFRRaF8zYk4tTGNUVTlhZEM",
-   "source": "Times of Israel",
-   "published": "2026-12-15T11:39:53Z",
-   "summary": ""
-  },
-  {
    "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
    "source": "Politico",
@@ -316,13 +309,6 @@
    "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
   },
   {
-   "title": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHdSZWhSczQxTmxYUlhqSk9rajF4SzBqRmhiRjgwMklld0prZlI0eTdxSjd1bFRCZ1RjUXpQQzJkVXJaaHBTQkRBNl9MbGNLSTRmdGI2NzlJazRjOWNpMVNyZFBYWHdrSlY3Z1BqcVJuTzZfOEpqU3poSHJYdzF4LUI5YmlYdXpSWFBBYS1MdmpDZDduWVd1blJLRTBzTTA2SmoxUGN6S21wdE1Ybm1ZUTQzTG4",
-   "source": "NBC News",
-   "published": "2026-12-14T20:05:20Z",
-   "summary": ""
-  },
-  {
    "title": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw",
    "source": "AP News",
@@ -342,6 +328,20 @@
    "source": "CBS News",
    "published": "2026-12-13T18:11:28Z",
    "summary": ""
+  },
+  {
+   "title": "Mom of U.S. soldier killed in Iran war: \"I just want them to be honest with me about what happened\"",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEFFaEUxbmtZc3pmSE0zQkdjSmYtMGdZblRJRmxXal9mYTdmdTZSMHFiY3NqS1dhbUk2dGhtRTBGU3NEczJSZ2JRSjB3bkNtLVBCaW5EYXNNRlBjSzJkSnZJcEU4ekxSdHRDLTBVdG5DQzQtQ0NYTjlrQVl2TW92VDRiaWdURGRtZlc2eEpPU3RGcks4VU9QNnpHS0kxeVBwbldyLVFxWXF5dlB3SmJTVTNhSVlzQkdmREtpbGM5SkxnQmM",
+   "source": "CBS News",
+   "published": "2026-12-13T16:21:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+   "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+   "source": "Fox News",
+   "published": "2026-12-12T00:53:12Z",
+   "summary": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\""
   }
  ],
  "saudi": [
@@ -444,7 +444,7 @@
    "title": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDNpNzk1WlZCS1V4WjVLS1M3LXZTaXpsSTNBMThWUW13QUNqaXNrVWZCRnRLQUlmMUk0NjZkLXA5YmhMUndjMkZpWlFpM0JvM2FndFdfcHNOSVl1Smx5S3dFejR0cUNwejR2LURELTZSLWh0QUZmMmtzYXM0aVZqR0ZuMA",
    "source": "CBS News",
-   "published": "2026-12-15T18:30:00Z",
+   "published": "2026-12-15T19:54:44Z",
    "summary": ""
   },
   {
@@ -504,11 +504,11 @@
    "summary": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
   },
   {
-   "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
-   "source": "ABC News",
-   "published": "2026-12-15T12:50:21Z",
-   "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area"
+   "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO",
+   "source": "NBC News",
+   "published": "2026-12-15T12:35:23Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1069,33 +1069,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1336,7 +1310,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T19:59:10Z",
+ "hazardsAt": "2026-12-15T20:14:51Z",
  "warnings": [],
- "checked": "2026-12-15T19:59:10Z"
+ "checked": "2026-12-15T20:14:51Z"
 }
