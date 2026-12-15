@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:38:24Z",
+ "updated": "2026-12-15T02:54:02Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel’s identity, says UTJ leader after joining Eisenkot’s coalition",
@@ -95,6 +95,13 @@
    "summary": "The BBC reports Morocco has named a full ambassador to Israel following Eisenkot's arrival as prime minister. Morocco joined the Abraham Accords in 2020."
   },
   {
+   "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+   "url": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
+   "source": "Fox News",
+   "published": "2026-12-15T02:46:04Z",
+   "summary": "Syrian forces captured senior Islamic State operative Sulayman al-Agal, a close Abu Bakr al-Baghdadi associate, in a Raqqa raid, CENTCOM confirmed Monday."
+  },
+  {
    "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
    "source": "AP News",
@@ -163,13 +170,6 @@
    "source": "Fox News",
    "published": "2026-12-15T00:25:07Z",
    "summary": "Susan Jordan watched live footage as caregiver Lesley Taylor sang while pulling cash from her 80-year-old stepfather's wallet, blurting an expletive."
-  },
-  {
-   "title": "Russia's cyberwar on U.K. energy | About That",
-   "url": "https://www.cbc.ca/player/play/9.7461745",
-   "source": "CBC News",
-   "published": "2026-12-15T00:16:42Z",
-   "summary": "Andrew Chang breaks down Britain’s accusation that Russia’s FSB security service hacked its energy sector, and examines the parallels between that and a similar cyberattack in Poland to show how the hackers gained access to critical…"
   }
  ],
  "trump": [
@@ -267,6 +267,13 @@
    "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
   },
   {
+   "title": "Stalled Iran talks threaten Congress’ year-end laundry list",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
+   "source": "Politico",
+   "published": "2026-12-15T01:37:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
    "source": "AP News",
@@ -335,13 +342,6 @@
    "source": "Fox News",
    "published": "2026-12-14T03:09:24Z",
    "summary": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation."
-  },
-  {
-   "title": "Duckworth says \"a deal can be made\" on Iran war funding curbs",
-   "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/",
-   "source": "CBS News",
-   "published": "2026-12-13T19:02:34Z",
-   "summary": "Democratic Sen. Tammy Duckworth of Illinois expressed optimism about the outlook for a deal to bar Pentagon funding from being used for offensive operations in Iran."
   }
  ],
  "saudi": [
@@ -1333,7 +1333,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T02:38:24Z",
+ "hazardsAt": "2026-12-15T02:54:02Z",
  "warnings": [],
- "checked": "2026-12-15T02:38:24Z"
+ "checked": "2026-12-15T02:54:02Z"
 }
