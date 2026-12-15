@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:29:35Z",
+ "updated": "2026-12-15T04:45:48Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel’s identity, says UTJ leader after joining Eisenkot’s coalition",
@@ -123,6 +123,13 @@
    "summary": ""
   },
   {
+   "title": "Dec. 14: NYC subway attack video, Powerful storm system",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2JfOU53TXlSWUdSUXlraG1fMk1DOTJJYlVhZS1zYkhSWnFtZ0xPUm9ZcUhheDFjd2NIR3BTU3RKMk5aY3J2X3hISmFmSTN1cW95ZlNxMnc5cDhka0R5UXZTaG9YWGRGam9lMkVqUG12dlZmY1pCVmI3VDlfVTlTY3AzbDVCR0JMZ0J3WFJIbWlsVjBmLWp0Z25fQVNRbEoycEE",
+   "source": "NBC News",
+   "published": "2026-12-15T02:55:19Z",
+   "summary": ""
+  },
+  {
    "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
    "url": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
    "source": "Fox News",
@@ -163,13 +170,6 @@
    "source": "Politico",
    "published": "2026-12-15T01:03:00Z",
    "summary": ""
-  },
-  {
-   "title": "At least 62 killed in strong earthquake in China",
-   "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-   "source": "CBS News",
-   "published": "2026-12-15T00:42:32Z",
-   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province."
   }
  ],
  "trump": [
@@ -637,6 +637,9 @@
   "title": "This week so far",
   "text": "Meter: 65% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Israel's cabinet unanimously approved a state commission of inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump says Eisenkot's government boosts the chances of Saudi Arabia joining the Abraham Accords. ([Times of Israel](https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords))\n• Iran claims a drone attack on a Kuwaiti air base used by US forces; unconfirmed. ([ABC News](https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360))\n• Iran tops the agenda for Eisenkot's first meeting with Trump at Mar-a-Lago. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107))\n\nProphetic markers\n• Image of the beast (AI): Anthropic's CEO said \"we don't know how\" AI models work. ([BBC News](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo))\n• Kings of the east (China): Sen. Hawley moved to ban US AI technology exports and diversions to China. ([CBS News](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1115,5 +1118,5 @@
  ],
  "hazardsAt": "2026-12-15T04:29:35Z",
  "warnings": [],
- "checked": "2026-12-15T04:29:35Z"
+ "checked": "2026-12-15T04:45:48Z"
 }
