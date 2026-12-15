@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:53:29+00:00",
+ "updated": "2026-12-15T11:55:57+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -1790,6 +1790,59 @@
     "why": "Another Arab kingdom is deepening its ties with Israel under the new government."
    },
    "id": "2026-12-14-1852"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "change": 0,
+   "day": "Dec 15",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Tue Dec 15, 6:55 AM EST",
+   "reading": 66,
+   "reason": "Iran says its forces have been ordered to strike American ships that come too close, to break the blockade. The order is unconfirmed. In Gaza, Hamas is balking at seeing its surrendered weapons destroyed, sources told the Times of Israel. Disarmament is the piece the Board of Peace still lacks. The meter holds at 66%: no factor moved, and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Jeremiah 49:35",
+    "story": "Iran says its forces are ordered to strike US ships to break the blockade",
+    "text": "Thus saith the LORD of hosts; Behold, I will break the bow of Elam, the chief of their might.",
+    "why": "Elam lay in what is now southwestern Iran, and Iran's armed forces are at the centre of the news."
+   },
+   "id": "2026-12-15-0655"
   }
  ],
  "headlines": [
@@ -3893,9 +3946,7 @@
    "topic": "Israel's government",
    "unconfirmed": false,
    "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
-   "watch": [
-    "Eisenkot sworn in"
-   ],
+   "watch": [],
    "id": "2026-12-10-1851-1"
   },
   {
@@ -4959,9 +5010,7 @@
    "topic": "Temple Mount / Third Temple",
    "unconfirmed": false,
    "url": "https://www.jpost.com/israel-news/article-917998",
-   "watch": [
-    "Temple Mount"
-   ],
+   "watch": [],
    "id": "2026-12-13-0652-8"
   },
   {
@@ -5552,6 +5601,206 @@
    "url": "https://www.jpost.com/israel-news/defense-news/article-918200",
    "watch": [],
    "id": "2026-12-14-1852-9"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Iran says its forces are ordered to strike US ships to break the blockade",
+   "lat": 35.69,
+   "lon": 51.39,
+   "markers": [],
+   "place": "Tehran, Iran",
+   "published": "2026-12-15T10:35:23Z",
+   "rank": 1,
+   "source": "The Defense Post",
+   "summary": "Security chief Mohsen Rezaei said US ships that come within a set distance of Iranian vessels will be struck, and that Iran's seven conditions must be accepted in writing. The order could not be independently verified.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/",
+   "watch": [],
+   "id": "2026-12-15-0655-1"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Netanyahu eyes UTJ as weakest link in Eisenkot's government",
+   "lat": 31.78,
+   "lon": 35.21,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-15T11:23:23Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Netanyahu hopes pressure on United Torah Judaism will trigger a wave of coalition defections, the Post reports.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918273",
+   "watch": [],
+   "id": "2026-12-15-0655-10"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Hamas balking at Board of Peace plan to destroy weapons it hands over",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza City, Gaza",
+   "published": "2026-12-15T00:25:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Three sources say Hamas agreed only to store its weapons, not to see them destroyed. Israeli strikes in Gaza have continued daily since Eisenkot took office.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/",
+   "watch": [],
+   "id": "2026-12-15-0655-2"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Knesset repeals law curbing the attorney general's powers, 59–40",
+   "lat": 31.78,
+   "lon": 35.21,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-15T04:48:00Z",
+   "rank": 3,
+   "source": "i24NEWS",
+   "summary": "Eisenkot's coalition won the final vote before dawn, undoing a core part of the last government's judicial overhaul. The law was due to take effect on January 1.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.i24news.tv/en/news/israel/politics/artc-knesset-repeals-law-curbing-attorney-general-s-powers-before-it-takes-effect",
+   "watch": [],
+   "id": "2026-12-15-0655-3"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Trump says 'it takes two to tango' to end Ukraine war after Putin addresses G20",
+   "lat": 25.76,
+   "lon": -80.19,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Miami, USA",
+   "published": "2026-12-15T10:24:52Z",
+   "rank": 4,
+   "source": "BBC News",
+   "summary": "Trump pushed back against European leaders' criticism of Putin at the Miami summit. Putin told the G20 by video that Russia is open to peace with Ukraine.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+   "watch": [],
+   "id": "2026-12-15-0655-4"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Pope calls for ban on autonomous weapons and binding global rules on AI",
+   "lat": 41.9,
+   "lon": 12.45,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Vatican City",
+   "published": "2026-12-15T11:36:24Z",
+   "rank": 5,
+   "source": "ABC News",
+   "summary": "Pope Leo XIV called for an outright ban on lethal autonomous weapons and for binding, verifiable international rules on AI, in his message for the January 1 World Day of Peace.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
+   "watch": [],
+   "id": "2026-12-15-0655-5"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Banned Nvidia chips now powering some Chinese defense projects, report says",
+   "lat": 39.9,
+   "lon": 116.4,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Beijing, China",
+   "published": "2026-12-15T11:14:05Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "A report shared with CBS News says Nvidia chips barred from sale to China are being used in several national defense projects. It comes as Trump and Xi are due to dine in Miami tonight, with the trade truce expiring January 10.",
+   "topic": "China",
+   "unconfirmed": true,
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "watch": [],
+   "id": "2026-12-15-0655-6"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Lapid hosts EU's Kallas in Jerusalem, says settler violence 'brings shame' on Israel",
+   "lat": 31.78,
+   "lon": 35.21,
+   "markers": [
+    "Mystery Babylon (EU)"
+   ],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-15T09:26:30Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Foreign Minister Lapid promised a crackdown on settler violence. EU foreign policy chief Kaja Kallas said Hamas must be effectively and permanently disarmed.",
+   "topic": "G7 and EU",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256",
+   "watch": [],
+   "id": "2026-12-15-0655-7"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+   "lat": 24.71,
+   "lon": 46.68,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-15T01:28:01Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "The coalition said it shot down a missile fired at Riyadh early Tuesday. AP reports three drones were also destroyed later in the morning.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-918214",
+   "watch": [],
+   "id": "2026-12-15-0655-8"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Report: Israel and Jordan in quiet contacts; Amman wants Temple Mount status quo restored",
+   "lat": 31.95,
+   "lon": 35.93,
+   "markers": [
+    "Third Temple"
+   ],
+   "place": "Amman, Jordan",
+   "published": "2026-12-14T19:29:00Z",
+   "rank": 9,
+   "source": "Times of Israel",
+   "summary": "Efforts are reportedly under way to arrange a call between Eisenkot and King Abdullah, and possibly a meeting. The same report says no date is set for Eisenkot's meeting with Trump.",
+   "topic": "Jordan & Egypt",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/",
+   "watch": [],
+   "id": "2026-12-15-0655-9"
   }
  ],
  "signs": [
@@ -6382,6 +6631,128 @@
    "url": "https://www.jpost.com/israel-news/defense-news/article-918203",
    "watch": [],
    "id": "2026-12-14-1852-s1"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Two tankers hit in the Strait of Hormuz, UK maritime agency says",
+   "kind": "sign",
+   "lat": 26.57,
+   "lon": 56.25,
+   "markers": [],
+   "place": "Strait of Hormuz",
+   "published": "2026-12-15T11:18:33Z",
+   "rank": 1,
+   "source": "CP24 (AP)",
+   "summary": "An LNG tanker was struck by an unknown projectile on Monday evening and a second tanker was also hit, UKMTO said, AP reports.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cp24.com/news/world/2026/12/15/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/",
+   "watch": [],
+   "id": "2026-12-15-0655-s1"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Russian attacks kill 5 and injure 46 across Ukraine in a day",
+   "kind": "sign",
+   "lat": 48.46,
+   "lon": 35.05,
+   "markers": [],
+   "place": "Dnipro, Ukraine",
+   "published": "2026-12-15T11:00:00Z",
+   "rank": 2,
+   "source": "Kyiv Independent",
+   "summary": "Drone strikes on railway infrastructure in Dnipro killed three. Russia launched 131 drones overnight, Ukraine's Air Force said.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-46-across-ukraine-over-past-day-as-russian-forces-launch-deadly-strike-on-railway-infrastructure-in-dnipro/",
+   "watch": [],
+   "id": "2026-12-15-0655-s2"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Gunmen kill at least 14 in attack in southwestern Colombia",
+   "kind": "sign",
+   "lat": 3.22,
+   "lon": -76.31,
+   "markers": [],
+   "place": "Padilla, Cauca, Colombia",
+   "rank": 3,
+   "source": "NBC News",
+   "summary": "At least 14 people were killed when gunmen attacked in Colombia's southwest.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.nbcnews.com/world/south-america/gunmen-kill-least-14-attack-southwestern-colombia-rcna614615",
+   "watch": [],
+   "id": "2026-12-15-0655-s3"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Drought",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "Severe drought grips Tonga; Tonga and Fiji declare disaster emergencies",
+   "kind": "sign",
+   "lat": -21.18,
+   "lon": -175.2,
+   "markers": [],
+   "place": "Tonga and Fiji",
+   "rank": 4,
+   "source": "PINA",
+   "summary": "Emergency water trucks are delivering supplies in Tonga. UNICEF says about a million people are exposed to drought across the Pacific.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://pina.com.fj/2026/12/14/severe-drought-grips-tonga-as-el-nino-takes-toll-on-south-pacific-island-nations/",
+   "watch": [],
+   "id": "2026-12-15-0655-s4"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Locusts",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "FAO reports desert locust outbreak in Mauritania",
+   "kind": "sign",
+   "lat": 20,
+   "lon": -14,
+   "markers": [],
+   "place": "Mauritania",
+   "rank": 5,
+   "source": "FAO Locust Watch",
+   "summary": "FAO says an outbreak developed in western Mauritania, with hopper groups and bands. Its December 7 brief keeps the alert level at caution.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.fao.org/locust-watch/information/news/brief-detail/7-december-2026--outbreaks-develops-in-the-northwestern-africa/en",
+   "watch": [],
+   "id": "2026-12-15-0655-s5"
+  },
+  {
+   "at": "2026-12-15T11:55:00Z",
+   "category": "Locusts",
+   "digest": "2026-12-15-0655",
+   "digestLabel": "Tue Dec 15, 6:55 AM EST · Morning",
+   "headline": "FAO reports desert locust outbreak in Western Sahara",
+   "kind": "sign",
+   "lat": 23,
+   "lon": -14.5,
+   "markers": [],
+   "place": "Western Sahara",
+   "rank": 6,
+   "source": "FAO Locust Watch",
+   "summary": "FAO says mature adult groups are laying eggs in Western Sahara, with a second breeding generation likely from December.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.fao.org/locust-watch/information/news/brief-detail/7-december-2026--outbreaks-develops-in-the-northwestern-africa/en",
+   "watch": [],
+   "id": "2026-12-15-0655-s6"
   }
  ],
  "topics": [

@@ -1,18 +1,45 @@
-{"at": "2026-12-14T23:52:00Z", "tabs": {
-"israel": "UTJ's leader, now inside Eisenkot's coalition, says parts of the Left threaten Israel's identity, the Post reports. The government is days old and its partners already pull different ways. Daniel 2:43 says of mixed kingdoms, \"they shall not cleave one to another\".",
-"world": "Morocco has named its first ambassador to Israel now that Eisenkot is prime minister, the BBC reports. Rabat already belongs to the Abraham Accords. A full embassy strengthens the pathway. It is not the covenant.",
-"trump": "Trump has announced a \"traditional Christmas\" ceasefire in the Russia–Ukraine war, Fox News reports. Moscow warns it will answer if Kyiv fights on. Daniel 8:25 speaks of one who \"by peace shall destroy many\".",
-"iran": "US forces turned back an Iranian strike on American troops in Kuwait at dawn, Fox News reports, after an attack tied to Iran's Hengam Island. Each new exchange tests whether this war ends at a table or spreads.",
-"saudi": "",
-"temple": "",
-"ruchina": "European leaders confronted Putin over the Ukraine invasion at the G20 in Florida, CBS reports, even as Moscow backs holiday truces. Daniel 11:27 pictures kings who \"shall speak lies at one table\".",
-"ai": "Anthropic's chief now puts the risk of AI wiping out humanity \"much lower\" than 10%, the Post reports. Few builders of anything put odds on it ending the world. Daniel 12:4 foretold that \"knowledge shall be increased\"."
-},
-"links": {
-"israel": {"title": "Parts of the Left threaten Israel's identity, says UTJ leader after joining Eisenkot's coalition", "source": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/article-918205"},
-"world": {"title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o"},
-"trump": {"title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war", "source": "Fox News", "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"},
-"iran": {"title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack", "source": "Fox News", "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack"},
-"ruchina": {"title": "Europeans challenge Putin on Ukraine invasion at G20 summit", "source": "CBS News", "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"},
-"ai": {"title": "Anthropic CEO Dario Amodei says risk of AI wiping out humanity is 'much lower' than 10%", "source": "Jerusalem Post", "url": "https://www.jpost.com/international/article-918173"}
-}}
+{
+ "at": "2026-12-15T11:55:00Z",
+ "tabs": {
+  "israel": "The Knesset has repealed the law that would have weakened the attorney general, 59 votes to 40, the Post reports. Eisenkot leads a minority government, and it can still carry a hard vote. Any agreement would need that.",
+  "world": "",
+  "trump": "",
+  "iran": "Iran's security chief says forces are ordered to strike US ships that come too close, The Defense Post reports. The order is unconfirmed. He wants seven conditions accepted in writing. Jeremiah 49:35 speaks of \"the bow of Elam\", part of old Persia.",
+  "saudi": "Saudi Arabia hopes the G20 will turn attention to the Houthi threat, the Post reports, and it wants more American help. A kingdom under fire has reason to look for a security deal.",
+  "temple": "Israel and Jordan are in quiet contact, the Times of Israel reports, and Amman wants the status quo on the Temple Mount restored. This is unconfirmed. Revelation 11:2 says of the outer court, \"it is given unto the Gentiles\".",
+  "ruchina": "Putin's 2027 budget puts 44% of federal spending into defense, security and policing, Fox News reports, citing an EU report, while Washington pushes a peace deal. Psalm 55:21: \"war was in his heart\".",
+  "ai": "Pope Leo XIV wants autonomous weapons banned and binding world rules on AI, ABC News reports. The worry is machines that decide who dies. Revelation 13:15 describes an image given life, and death for those who refuse it."
+ },
+ "links": {
+  "israel": {
+   "title": "Knesset repeals law weakening attorney-general in Eisenkot coalition's second overhaul rollback",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918271"
+  },
+  "iran": {
+   "title": "Iran Says It Ordered Forces to Strike US Warships to Break Blockade",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+  },
+  "saudi": {
+   "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-918276"
+  },
+  "temple": {
+   "title": "Report: US working to build ties with Liberman; Israel, Jordan explore improving relations",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/"
+  },
+  "ruchina": {
+   "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
+  },
+  "ai": {
+   "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914"
+  }
+ }
+}
