@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:33:54Z",
+ "updated": "2026-12-15T09:49:39Z",
  "items": [
   {
    "title": "Parts of the Left threaten Israel's identity, says UTJ leader after joining Eisenkot's coalition",
@@ -95,18 +95,18 @@
    "summary": "The BBC reports Morocco has named a full ambassador to Israel following Eisenkot's arrival as prime minister. Morocco joined the Abraham Accords in 2020."
   },
   {
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "source": "NPR",
+   "published": "2026-12-15T09:30:15Z",
+   "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping,…"
+  },
+  {
    "title": "Explosions in explosives factory in Serbia kill 14, displace thousands",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands",
    "source": "NPR",
    "published": "2026-12-15T09:11:17Z",
    "summary": "Thousands of people have been displaced and at least 14 are dead after a series of blasts at an explosives factory outside Serbia's capital, Belgrade."
-  },
-  {
-   "title": "Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit",
-   "source": "NPR",
-   "published": "2026-12-15T09:09:28Z",
-   "summary": "NPR's Leila Fadel speaks with Michael McFaul, former U.S. ambassador to Russia, about Russia's inclusion at the G20 and whether that shifts Moscow's hand in potential peace talks."
   },
   {
    "title": "Much remains unclear about the Canada-India trade deal",
@@ -534,13 +534,6 @@
    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
   },
   {
-   "title": "Sask. high school students say classmate created AI nudes of them, leaked images to porn sites",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVTRORFdxQVhrZElUM1FyYy1pNFlnUmNXc0ZDZnh0ZXNzaW4xZUtuWmZCdnBmUjJkOFNJdkRlM0txMmdIU0FUc0U1c2tmakJOVF9LclRaU01GNnVzMkl6OG5KcVFEdWNoVzItSGpBWW1FZ3BKdVNLTk90N2x5d0F5SlB5aGQ0dm4tVmNBMDNHaw",
-   "source": "CBC News",
-   "published": "2026-12-14T22:50:10Z",
-   "summary": ""
-  },
-  {
    "title": "Tumbler Ridge shooter's family willing to fully participate in OpenAI lawsuit, court records show",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkU4aU5YNFBBYTEtVlBweGItYXBxUkh1MnluQzJLVjBPaWZmZUpFbFdTVFZsanl3VGZIeGdQejIxVkhyS1pzSG5tYl9CLVZvMGlDaE9PVkpMUUNXLXQ4dVUxQ1liSzlNbnFJa003SDlwMk5vQjl6OVlBSFhNTlZxTnZ4SE5tcFljbzItdmdZTjVzWkVhUzRwOUZ4Yw",
    "source": "CBC News",
@@ -587,6 +580,13 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3JDU3FmRVlaOWlacXZqTXpNOERjN3NxRkN2UmtnM09iam04aEFsSlA5Q3lJLWJKNG1FRWlwVkdQb3RaZk4tX2ltOVpsWldjRkU0Y2I2TndsZDR6dDd1V3dwNXNCRG9zaVpGNWdpejVuM2ZKSkdMMmZjeGJCVlZiTW95YWc5UkZ1Y1A5NTladWpyX3FISmU2cmpjM0JLVzh1dEdYN2VjbmNKVGVOWVZwa2dB",
    "source": "CBS News",
    "published": "2026-12-14T00:53:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Incoming House Intel chair vows to seek Rubio memo that kicked off Nvidia scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWFtYVZvQlFnSTJ4dHFOVE0xQ2o0a1hMUVVRblUwdnlxQmljYW9sQ05ILVhOX3hVSXV1SGZlcm1IVFVzc00tNHJyYnJXblAxaV9BalpHTm5obDNfdmZjWFdnQW9zQlRYU1RJYmZsY2RMbDNjZHpJQzZzMVRsNDFqRVJvR0Z3R2oxWnc",
+   "source": "Politico",
+   "published": "2026-12-13T19:45:00Z",
    "summary": ""
   }
  ],
@@ -1325,7 +1325,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-15T09:33:54Z",
+ "hazardsAt": "2026-12-15T09:49:39Z",
  "warnings": [],
- "checked": "2026-12-15T09:33:54Z"
+ "checked": "2026-12-15T09:49:39Z"
 }
