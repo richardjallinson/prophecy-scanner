@@ -441,6 +441,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-sky li:first-child{padding-top:0;border-top:0}
 .cm-card.cm-sky li>b{color:#f6f0e0!important;font-size:16px;margin-top:6px}
 .cm-sky .cm-tag.tp{cursor:default}
+/* Opening the page (or a #tab link) must not hide the header or tuck a section under the tab bar. */
+[data-panel]{scroll-margin-top:120px}
+#meter{scroll-margin-top:9999px}
 </style>
 
 <div class="cm">
@@ -662,7 +665,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const last = r[r.length - 1], p = [...r].reverse().find(x => x.reading !== last.reading);
     if (!p) return {big: 'Held', since: 'no change yet'};
     const d = last.reading - p.reading;
-    return {big: (d > 0 ? '↑ ' : '↓ ') + Math.abs(d) + ' pts', since: 'toward ' + (d > 0 ? '2027' : '2028') + ', since ' + (p.day || p.label)};
+    return {big: (d > 0 ? '↑ ' : '↓ ') + Math.abs(d) + (Math.abs(d) === 1 ? ' pt' : ' pts'), since: 'toward ' + (d > 0 ? '2027' : '2028') + ', since ' + (p.day || p.label)};
   };
   const daysLeft = () => { const n = new Date(); return Math.max(0, Math.round((TARGET - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5)); };
   /* Reading shown toward whichever window it leans to (the stored reading is always % toward 2027). */
