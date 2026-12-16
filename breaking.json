@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:30:51Z",
+ "updated": "2026-12-16T11:46:39Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T23:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Iraq is trying to rein in Kataib Hezbollah, its most dangerous Iranian-backed militia",
+   "url": "https://www.jpost.com/middle-east/article-918397",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T11:45:30Z",
+   "summary": "Officially, Iraq is thanking these fighters for their service. KH played a role in fighting ISIS. It has also killed Americans in Jordan, kidnapped an American journalist, and attacked Saudi Arabia."
   },
   {
    "title": "US could mobilize international support to reduce Hezbollah’s influence in Lebanon - analysis",
@@ -77,16 +84,30 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T10:14:03Z",
    "summary": "Draftees with a profile of 70 might serve in air defense, including as guards, in the navy, in artillery units, in air force logistical units, and other combat support roles."
-  },
-  {
-   "title": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918386",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T10:02:09Z",
-   "summary": "One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory."
   }
  ],
  "world": [
+  {
+   "title": "Igor Dodik, son of the former president, elected prime minister to lead Bosnia's Serbs",
+   "url": "https://abcnews.com/International/wireStory/igor-dodik-son-former-president-elected-prime-minister-138966778",
+   "source": "ABC News",
+   "published": "2026-12-16T11:41:24Z",
+   "summary": "Lawmakers in Bosnia and Herzegovina's Serb-majority region have elected Igor Dodik as prime minister"
+  },
+  {
+   "title": "Death toll climbs after India coal mine blast",
+   "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+   "source": "ABC News",
+   "published": "2026-12-16T11:30:16Z",
+   "summary": "The death toll from a coal mine explosion in eastern India rose to 18 after rescuers found 10 more bodies"
+  },
+  {
+   "title": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3",
+   "source": "AP News",
+   "published": "2026-12-16T10:52:00Z",
+   "summary": ""
+  },
   {
    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
@@ -100,20 +121,6 @@
    "source": "CNN",
    "published": "2026-12-16T09:51:24Z",
    "summary": ""
-  },
-  {
-   "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
-   "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
-   "source": "ABC News",
-   "published": "2026-12-16T09:38:20Z",
-   "summary": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises"
-  },
-  {
-   "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
-   "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-   "source": "ABC News",
-   "published": "2026-12-16T09:38:19Z",
-   "summary": "The South Korean military says North Korea has launched a ballistic missile toward the sea"
   },
   {
    "title": "World stocks fall after losses in major technology stocks deepen on Wall St",
@@ -135,13 +142,6 @@
    "source": "CBC News",
    "published": "2026-12-16T09:00:00Z",
    "summary": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives — laying charges that could result in…"
-  },
-  {
-   "title": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3",
-   "source": "AP News",
-   "published": "2026-12-16T08:51:00Z",
-   "summary": ""
   },
   {
    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
@@ -267,18 +267,18 @@
    "summary": "Iraq's prime minister ordered three brigades linked to the militia disbanded and their weapons handed over. The \"major blow\" is the Post's own analysis."
   },
   {
+   "title": "Iraq is trying to rein in Kataib Hezbollah, its most dangerous Iranian-backed militia",
+   "url": "https://www.jpost.com/middle-east/article-918397",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T11:45:30Z",
+   "summary": "Officially, Iraq is thanking these fighters for their service. KH played a role in fighting ISIS. It has also killed Americans in Jordan, kidnapped an American journalist, and attacked Saudi Arabia."
+  },
+  {
    "title": "Iran to top agenda at first Eisenkot-Trump meeting as US eyes progress on Gaza, Syria",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918377",
    "source": "Jerusalem Post",
    "published": "2026-12-16T10:57:50Z",
    "summary": "Iran is set to top the agenda when Prime Minister Gadi Eisenkot meets US President Donald Trump next week, as Washington pushes diplomatic moves in Gaza, Syria and Lebanon."
-  },
-  {
-   "title": "Iran announces operations to break US naval blockade, Rezaei threatens American warships",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918364",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T08:14:56Z",
-   "summary": "Iran Security Council Secretary Mohsen Rezaei warned that Tehran would expand the conflict beyond the region, tying the reopening of the Strait of Hormuz to Washington’s response to seven demands."
   },
   {
    "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
@@ -631,9 +631,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -1067,10 +1064,72 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-16T11:13:55Z",
+ "hazardsAt": "2026-12-16T11:46:39Z",
  "warnings": [],
- "checked": "2026-12-16T11:30:51Z"
+ "checked": "2026-12-16T11:46:39Z"
 }
