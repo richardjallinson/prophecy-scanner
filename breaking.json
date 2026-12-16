@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:34:29Z",
+ "updated": "2026-12-16T01:35:23Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -527,13 +527,6 @@
    "summary": ""
   },
   {
-   "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1RmaEtyV2FxT01jeVVYaTlONkJ3cllBNnRjX09IYzFRUkhKRzhIdW1GandTS1pyMFRDMU9WM1pael9ra0xsNHMyVlhjNjJicEhpdnpvdEJ3QzVkOGR5cFo3OWJPTldGSjk1am9YdURYVk43TzhrZHpfUDUxR05lMnBMMG1lbmlOajhaTUN2bTgyRjA",
-   "source": "CBC News",
-   "published": "2026-12-15T22:17:43Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says he’s open to ‘some regulation’ on AI",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDZuV051OFJFeDZadnMwLVZzcUJUaUFBVjlrcURqUW1yNzhxb0JGTWlMdDNVbC1KcU1xTnBGM3JtTkViVVROQmNLc2xON3pKR1BiWGk3dEVsdmIzTzJXcGtvcUxjbzNKaXlrOUsyRWN2U0ltUGtvZ0ZnbkczaUxPaFowamFCbmZFTUk0QWdINjBuYUo3Z2pPaHhB",
    "source": "Politico",
@@ -588,6 +581,13 @@
    "source": "CNN",
    "published": "2026-12-15T02:50:00Z",
    "summary": ""
+  },
+  {
+   "title": "Tumbler Ridge shooter's family willing to fully participate in OpenAI lawsuit, court records show",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkU4aU5YNFBBYTEtVlBweGItYXBxUkh1MnluQzJLVjBPaWZmZUpFbFdTVFZsanl3VGZIeGdQejIxVkhyS1pzSG5tYl9CLVZvMGlDaE9PVkpMUUNXLXQ4dVUxQ1liSzlNbnFJa003SDlwMk5vQjl6OVlBSFhNTlZxTnZ4SE5tcFljbzItdmdZTjVzWkVhUzRwOUZ4Yw",
+   "source": "CBC News",
+   "published": "2026-12-14T20:01:29Z",
+   "summary": ""
   }
  ],
  "notes": {
@@ -632,7 +632,7 @@
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
  "feedErrors": [
-  "gdacs: The read operation timed out"
+  "gdacs: <urlopen error timed out>"
  ],
  "hazards": [
   {
@@ -1328,5 +1328,5 @@
  ],
  "hazardsAt": "2026-12-16T00:47:13Z",
  "warnings": [],
- "checked": "2026-12-16T01:34:29Z"
+ "checked": "2026-12-16T01:35:23Z"
 }
