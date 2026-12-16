@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:32:53Z",
+ "updated": "2026-12-16T08:48:38Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T23:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
+   "url": "https://www.jpost.com/middle-east/article-918376",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T08:38:53Z",
+   "summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets."
   },
   {
    "title": "Eisenkot government reviews security arrangements for Benjamin, Sara Netanyahu",
@@ -77,13 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-16T01:34:54Z",
    "summary": ""
-  },
-  {
-   "title": "Right-wing protesters target Arab citizens as Jerusalem anti-government rally turns violent",
-   "url": "https://www.jpost.com/israel-news/article-918347",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T01:13:47Z",
-   "summary": "About 300 protesters rallied against Prime Minister Gadi Eisenkot's new government at the entrance to Jerusalem, blocking roads and setting objects on fire."
   }
  ],
  "world": [
@@ -346,6 +346,13 @@
  ],
  "saudi": [
   {
+   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
+   "url": "https://www.jpost.com/middle-east/article-918376",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T08:38:53Z",
+   "summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets."
+  },
+  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
    "source": "ABC News",
@@ -358,13 +365,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T11:37:55Z",
    "summary": "The summit comes as the Kingdom is confronting the Iranian-backed Houthis in Yemen and seeking increased support from the US."
-  },
-  {
-   "title": "Blast heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-   "url": "https://www.jpost.com/middle-east/article-918214",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T01:28:01Z",
-   "summary": "Saudi civil defense earlier issued an alert warning of potential danger in Riyadh province, before saying the danger had passed."
   },
   {
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
@@ -558,7 +558,7 @@
    "title": "Trump says he’s open to ‘some regulation’ on AI",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDZuV051OFJFeDZadnMwLVZzcUJUaUFBVjlrcURqUW1yNzhxb0JGTWlMdDNVbC1KcU1xTnBGM3JtTkViVVROQmNLc2xON3pKR1BiWGk3dEVsdmIzTzJXcGtvcUxjbzNKaXlrOUsyRWN2U0ltUGtvZ0ZnbkczaUxPaFowamFCbmZFTUk0QWdINjBuYUo3Z2pPaHhB",
    "source": "Politico",
-   "published": "2026-12-15T22:39:00Z",
+   "published": "2026-12-15T21:59:00Z",
    "summary": ""
   },
   {
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T08:32:53Z",
+ "hazardsAt": "2026-12-16T08:48:38Z",
  "warnings": [],
- "checked": "2026-12-16T08:32:53Z"
+ "checked": "2026-12-16T08:48:38Z"
 }
