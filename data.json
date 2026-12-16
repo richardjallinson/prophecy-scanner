@@ -6319,7 +6319,9 @@
    "unconfirmed": false,
    "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695",
    "watch": [],
-   "id": "2026-12-05-0644-s1"
+   "id": "2026-12-05-0644-s1",
+   "lat": 54.93,
+   "lon": 43.32
   },
   {
    "at": "2026-12-05T21:45:00Z",
@@ -6337,7 +6339,9 @@
    "unconfirmed": true,
    "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/riots-over-papua-self-rule-kill-62-in-indonesia/2483955",
    "watch": [],
-   "id": "2026-12-05-1645-s1"
+   "id": "2026-12-05-1645-s1",
+   "lat": -4.27,
+   "lon": 138.08
   },
   {
    "at": "2026-12-06T11:45:00Z",
@@ -6374,7 +6378,9 @@
    "unconfirmed": false,
    "url": "https://www.malaymail.com/news/world/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities/246324",
    "watch": [],
-   "id": "2026-12-07-0645-s1"
+   "id": "2026-12-07-0645-s1",
+   "lat": -4.27,
+   "lon": 138.08
   },
   {
    "at": "2026-12-07T11:45:00Z",
@@ -6412,7 +6418,9 @@
    "unconfirmed": false,
    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
    "watch": [],
-   "id": "2026-12-07-0645-s3"
+   "id": "2026-12-07-0645-s3",
+   "lat": 33.89,
+   "lon": 35.5
   },
   {
    "at": "2026-12-07T11:45:00Z",
@@ -6450,7 +6458,9 @@
    "unconfirmed": false,
    "url": "https://ca.news.yahoo.com/ecuador-deadly-floods-leave-hundreds-100452819.html",
    "watch": [],
-   "id": "2026-12-07-1645-s1"
+   "id": "2026-12-07-1645-s1",
+   "lat": -1.05,
+   "lon": -80.45
   },
   {
    "at": "2026-12-08T11:51:00Z",
