@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:13:57Z",
+ "updated": "2026-12-16T07:29:45Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -88,18 +88,18 @@
  ],
  "world": [
   {
+   "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+   "url": "https://abcnews.com/International/wireStory/anthrax-infected-hippo-meat-kills-5-people-sends-138965933",
+   "source": "ABC News",
+   "published": "2026-12-16T07:17:22Z",
+   "summary": "Five people have died and 23 others have been hospitalized after consuming hippo meat contaminated with anthrax in Kenya’s coastal Kilifi County"
+  },
+  {
    "title": "Japan's imports soar as energy costs rise, resulting in a bigger trade deficit",
    "url": "https://abcnews.com/International/wireStory/japans-imports-soar-energy-costs-rise-resulting-bigger-138964209",
    "source": "ABC News",
    "published": "2026-12-16T07:02:12Z",
    "summary": "Japan has recorded the eighth straight month of trade deficits, logging a 1.22 trillion yen, or $7.5 billion, trade deficit in November as the soaring costs of energy imports continue to outpace exports"
-  },
-  {
-   "title": "In the Netherlands, you can find Christmas cheer deep underground",
-   "url": "https://abcnews.com/International/wireStory/netherlands-find-christmas-cheer-deep-underground-138964802",
-   "source": "ABC News",
-   "published": "2026-12-16T07:01:57Z",
-   "summary": "The Gemeentegrot in Valkenburg, Netherlands, hosts Europe's largest underground Christmas market"
   },
   {
    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
@@ -181,6 +181,13 @@
    "summary": ""
   },
   {
+   "title": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
+   "url": "https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927",
+   "source": "ABC News",
+   "published": "2026-12-16T07:22:19Z",
+   "summary": "Federal judges have ruled that Immigration and Customs Enforcement officers have provided false information in testimony or records in more than 40 instances as they pursued the Trump administration’s campaign to deport millions of people"
+  },
+  {
    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
    "source": "BBC News",
@@ -249,13 +256,6 @@
    "source": "CBC News",
    "published": "2026-12-15T23:01:39Z",
    "summary": "A U.S. federal grand jury declined to return an indictment last week against former FBI director James Comey, a prosecutor told a judge Tuesday, in the latest setback for President Donald Trump's relentless pursuit of his longtime foe."
-  },
-  {
-   "title": "BBC lawyers to question Trump under oath next month in defamation case",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-   "source": "NPR",
-   "published": "2026-12-15T22:37:17Z",
-   "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
   }
  ],
  "iran": [
@@ -497,11 +497,11 @@
    "summary": "Volodymyr Zelenskyy says he would step down and skip future elections if Vladimir Putin ends the Ukraine war and Kyiv gets security guarantees."
   },
   {
-   "title": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
-   "url": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/",
-   "source": "CBS News",
-   "published": "2026-12-15T19:54:44Z",
-   "summary": "\"I think that we'll let the politicians make the political statements,\" Jared Kushner said Tuesday."
+   "title": "World leaders at G20 denounce Russia's invasion of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LQUlXTGtWaDJhNzQtSDdZVk8wSW93azdTMVgxSWhNdlphSjVkZk9oZUkwbmhXekpSXzVjV0xqYURQc3NEaE1nTVl4Zzc4bDd5bkpKSml3S21qUQ",
+   "source": "CBC News",
+   "published": "2026-12-15T23:04:22Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -520,6 +520,13 @@
    "summary": ""
   },
   {
+   "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlo4aHRVS0JwdGpYOFFJSUUxLTlPdTNuZDRpYWQwXzE4aWY1cnB5R2hOZ1VldGNrV0tOY3gzUnFrS3ZndS1uYXVBVUs4SDhoMHNEcXRReTZDTHNKQUVVT0JJdnYtNU1CeU1hODE1MXN2cXRGYzAydkI3Sk1EbkxrYXMyQnJRc2tvRU5KNg",
+   "source": "AP News",
+   "published": "2026-12-16T05:01:00Z",
+   "summary": ""
+  },
+  {
    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
    "url": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
    "source": "Fox News",
@@ -532,13 +539,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T01:49:31Z",
    "summary": "Sources briefed on the presentation did not specify when the affairs occurred but said Huang left the impression they were not long-term and offered few details, the report said."
-  },
-  {
-   "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo",
-   "source": "AP News",
-   "published": "2026-12-16T00:22:00Z",
-   "summary": ""
   },
   {
    "title": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
@@ -569,6 +569,13 @@
    "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects."
   },
   {
+   "title": "GOP senator on what he wants to know from Secy. Lutnick: ‘How did that happen, and did Nvidia have any culpability?’",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODY5MkFfWjN4OU9KbXMzMzRNMkRCOUp0VjMxVndhZ04tSDFXc2pCbTZLMmpfdExTYU1aWlVVNFZaNF9ieGtzaHNNUTFtRHd1RzUza3hMRm9xRzdKaE9YNWFVUUZHc2dEdl9YRjFwZWZIejRkcXdIYjdaZE1ramROUzhOMEVCeTN6bE9SN19aTFgzNFpiQmVXYVE2VHBVbGszMGJFMF9KLXpKY0lnVUVUUU43eXM0b05YTFQtSnJWRmVneDR2dXRNcjRKcTI",
+   "source": "CNN",
+   "published": "2026-12-15T18:16:09Z",
+   "summary": ""
+  },
+  {
    "title": "A divide is growing in how businesses use AI, OpenAI finds",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFVNTjY5dHV5NkFpYWNkOEFCcVBBb0UtSVNfSGhBYno3U2RQWUdEOGpQMFBhb3JXM3ZXcUw5UEVMMWRHRV85UXVnbTR1bFZqOUctZ2ZxV0NzUGl4aW9EX25QblNmeGZqT2JVdE1zYnlESVJGRjJjWHUxMlRhcWQzOXAxRjlXYTF1Y0U3Sjc1cVJLMFRMVlE2RUxNMA",
    "source": "NBC News",
@@ -581,13 +588,6 @@
    "source": "ABC News",
    "published": "2026-12-15T12:50:27Z",
    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence"
-  },
-  {
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "source": "NPR",
-   "published": "2026-12-15T11:11:00Z",
-   "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
   }
  ],
  "notes": {
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T07:13:57Z",
+ "hazardsAt": "2026-12-16T07:29:45Z",
  "warnings": [],
- "checked": "2026-12-16T07:13:57Z"
+ "checked": "2026-12-16T07:29:45Z"
 }
