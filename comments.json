@@ -1,40 +1,40 @@
 {
- "at": "2026-12-15T23:55:00Z",
+ "at": "2026-12-16T11:53:00Z",
  "tabs": {
-  "israel": "The Board of Peace says Netanyahu's government already agreed to its Gaza plan, and that Hamas must fully disarm, the Post reports. It expects Eisenkot to inherit the commitment. The board governs the plan. It is not the covenant.",
+  "israel": "Eisenkot is expected to settle Israel's position on the Gaza stabilization force before he meets Trump, the Post reports, citing unnamed officials. First troops are expected near Rafah in early 2027. The force belongs to the Gaza plan. It is not the covenant.",
   "world": "",
-  "trump": "Trump says Turkey will get F-35 fighter jets, CBS reports. Israel strongly opposes the sale. Ezekiel 38:6 names \"the house of Togarmah of the north quarters\", often tied to Turkey, among those who march with Gog.",
-  "iran": "Baghdad has ordered three brigades tied to Kataib Hezbollah disbanded, and the Post's analysis calls it a possible major blow to Iran's axis. Tehran fights through others. Each militia it loses leaves it weaker at any talks.",
-  "saudi": "",
+  "trump": "",
+  "iran": "Iran's security chief says the armed forces have their orders to break the US blockade, and will act on a timetable, Fox reports. The claim comes from Tehran alone. Trouble at sea on this scale is what a settlement would be offered to end.",
+  "saudi": "Riyadh has signed an offer for up to 48 F-35 jets, Israel Hayom reports. The kingdom is being armed while normalization with Israel is still only talk. This is an arms sale, not the Abraham Accords.",
   "temple": "",
-  "ruchina": "Russia and Ukraine have begun the largest prisoner exchange of the war, the BBC reports. Families get their people back. The fighting itself goes on, and no settlement is signed.",
-  "ai": "Anthropic's co-founder says the point where people can no longer keep up with AI has begun, the BBC reports. Other experts doubt it. Genesis 11:6 was said of Babel: \"now nothing will be restrained from them, which they have imagined to do\"."
+  "ruchina": "Trump says Putin wants a deal and Zelensky does not, the BBC reports. The G20's final statement left Ukraine out, and Macron said he regrets that. No peace is signed.",
+  "ai": "Researchers say AI agents can find a person's home address and secret affairs from public sources for about $16, CBC reports. Revelation 13:16 speaks of a system reaching \"all, both small and great\". Finding anyone has become cheap."
  },
  "links": {
   "israel": {
-   "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
+   "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918346"
-  },
-  "trump": {
-   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374"
   },
   "iran": {
-   "title": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-918339"
+   "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes"
+  },
+  "saudi": {
+   "title": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+   "source": "Israel Hayom",
+   "url": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority"
   },
   "ruchina": {
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
   },
   "ai": {
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "source": "CBC News",
+   "url": "https://ca.news.yahoo.com/ai-agents-now-dig-everything-090000799.html"
   }
  }
 }
