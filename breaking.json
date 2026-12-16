@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:20:13Z",
+ "updated": "2026-12-16T09:35:59Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -12,7 +12,7 @@
    "title": "Eisenkot’s office set to reassess Netanyahu family’s security arrangements – report",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0EwMHUyNmlxVlZTM0lFbjZmRGZCdkctYWlEZmZxdlNKU1BndUNDcTFBZk44WHFULWx3NTdBV2ZRMThmTjd3dnh5b3MtbFF6UkY4MUZXUm1lbTZiTlJXc0NIY1BPc2pUa29SLXRDX0p5aGVRUnhaUlBOX1FyOWU5SDRoc2RkejRsV2ZlTkZOXzRCZU5ZRU05dERELVVMalhYc3pxRVlsZ0MxMGpTN3RZ",
    "source": "Times of Israel",
-   "published": "2026-12-16T09:09:50Z",
+   "published": "2026-12-16T09:22:30Z",
    "summary": ""
   },
   {
@@ -35,6 +35,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T08:38:53Z",
    "summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets."
+  },
+  {
+   "title": "Lockheed Martin tests swarm software that lets one operator command over 30 drones",
+   "url": "https://www.jpost.com/defense-and-tech/article-918375",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T08:38:21Z",
+   "summary": "Lion Swarm Autonomy coordinated more than 30 drones across five missions, showing how one operator can oversee reconnaissance, strike, and defensive operations"
   },
   {
    "title": "Eisenkot government reviews security arrangements for Benjamin, Sara Netanyahu",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T06:58:12Z",
    "summary": "Damascus expects any potential negotiations to be complicated and sensitive, but hopes the new government will be a contrast to the Netanyahu government, the source told KAN."
-  },
-  {
-   "title": "Eisenkot: Attacks on Arabs during protest last night crossed red line; we will not allow anarchy in the streets",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNEltcnJzQ2QydnBYdHlYbjZhMF9ncVExS0lkdS1NbzRYSlJoMWQ1QkwyMnhPYkxxRFhUT0dIQ3FDd1VFQU13eFlsSWozcnpLTzhCOTRPVldmYm1wX0VoM0MwdVpnQzBqMXg1QkxucHFkNmoyT0w2OG5QVlE0TFM3TDJRV3lQdEEzWmp4ci1nbE55UXhvdE5kcVdWQmhPdzh1czVUTHdrYWZiUFpGOWFtclJCdlZiUlpPcGkzNXY4ZTktUzBad0ZqMy1JS1hUR25mRmV1MFZNMU42V2t4SF9tUXNuMVNJSEFYYnlJ",
-   "source": "Times of Israel",
-   "published": "2026-12-16T06:39:54Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -158,7 +158,7 @@
    "summary": ""
   },
   {
-   "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
+   "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
    "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
    "source": "BBC News",
    "published": "2026-12-16T04:54:22Z",
@@ -316,13 +316,6 @@
    "summary": ""
   },
   {
-   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp",
-   "source": "CNN",
-   "published": "2026-12-15T19:18:00Z",
-   "summary": ""
-  },
-  {
    "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
    "source": "Politico",
@@ -342,6 +335,13 @@
    "source": "AP News",
    "published": "2026-12-14T22:54:00Z",
    "summary": ""
+  },
+  {
+   "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+   "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+   "source": "Fox News",
+   "published": "2026-12-14T22:26:54Z",
+   "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
   }
  ],
  "saudi": [
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T09:20:13Z",
+ "hazardsAt": "2026-12-16T09:35:59Z",
  "warnings": [],
- "checked": "2026-12-16T09:20:13Z"
+ "checked": "2026-12-16T09:35:59Z"
 }
