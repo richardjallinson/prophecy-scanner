@@ -237,7 +237,7 @@ html,body{background:#07101f}
 .cm{--color-bg:#07101f;--color-panel:#0f1d36;--color-border-line:#2b3d5e;background:radial-gradient(ellipse at 50% -10%,#163061 0%,#0a1630 45%,#07101f 100%) fixed}
 .cm-logo{background:none;box-shadow:0 3px 8px rgba(0,0,0,.6);overflow:visible}
 .cm-logo::before,.cm-logo span{display:none}
-.cm-logo svg{width:100%;height:100%;display:block}
+.cm-logo svg,.cm-logo img{width:100%;height:100%;display:block;border-radius:22%}
 .cm-head h1{color:#f5c542;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 .cm-tabs{background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0) 30%,rgba(0,0,0,.25)),linear-gradient(135deg,#d9dde1,#9aa0a7 30%,#e4e7ea 52%,#868c94 75%,#c3c8cd);border:1px solid #5a5f66;box-shadow:0 4px 10px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.8)}
 .cm-tab{color:#1c2433;text-shadow:0 1px 0 rgba(255,255,255,.6)}
@@ -444,6 +444,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 /* Opening the page (or a #tab link) must not hide the header or tuck a section under the tab bar. */
 [data-panel]{scroll-margin-top:120px}
 #meter{scroll-margin-top:9999px}
+.cm-search-top{display:block;width:100%;box-sizing:border-box;margin:0 0 10px}
 </style>
 
 <div class="cm">
@@ -463,6 +464,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <button type="button" class="cm-btn on" id="set-refresh">Refresh now</button>
       <h3>Share</h3>
       <button type="button" class="cm-btn" id="set-share">Share Prophecy Scanner</button>
+      <a class="cm-btn" href="https://apps.apple.com/app/id6844824142" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Get the iPhone and iPad app</a>
       <h3>Add to your Home Screen</h3>
       <p class="cm-muted">iPhone: open this page in Safari, tap Share, then "Add to Home Screen". Android: open the browser menu and tap "Add to Home screen" or "Install app".</p>
       <h3>Meter image for Facebook</h3>
@@ -477,7 +479,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </div>
   <div class="cm-hero">
   <header class="cm-head" id="title">
-    <div class="cm-logo" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="lgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0f2"/><stop offset=".35" stop-color="#9aa0a7"/><stop offset=".55" stop-color="#e4e7ea"/><stop offset="1" stop-color="#7d838b"/></linearGradient><radialGradient id="lgF" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fbf5df"/><stop offset="1" stop-color="#e2d2a2"/></radialGradient></defs><rect x="1" y="1" width="62" height="62" rx="13" fill="url(#lgS)"/><rect x="7" y="9" width="50" height="38" rx="5" fill="url(#lgF)" stroke="#2a2d31" stroke-width="2"/><path d="M15 40 A17 17 0 0 1 21 27" stroke="#d23a2c" stroke-width="4" fill="none"/><path d="M21 27 A17 17 0 0 1 43 27" stroke="#2e9d4f" stroke-width="4" fill="none"/><path d="M43 27 A17 17 0 0 1 49 40" stroke="#d23a2c" stroke-width="4" fill="none"/><line x1="32" y1="44" x2="29.5" y2="22" stroke="#d42a1e" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="44" r="2.5" fill="#121212"/><rect x="7" y="47" width="50" height="8" rx="2" fill="#14181e"/><circle cx="6" cy="6" r="2" fill="#5c6168"/><circle cx="58" cy="6" r="2" fill="#5c6168"/><circle cx="6" cy="58" r="2" fill="#5c6168"/><circle cx="58" cy="58" r="2" fill="#5c6168"/></svg></div>
+    <div class="cm-logo" aria-hidden="true"><img src="icon-192-v3.png" alt="" width="52" height="52"></div>
     <div>
       <h1>Prophecy Scanner</h1>
       <p class="cm-tagline">Tracking the news toward Daniel 9:27</p>
@@ -520,7 +522,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
         <div class="cm-stat"><b data-draw="days">—</b><span data-draw="days-label">days to Aug 14, 2027 (11 Av)</span></div>
       </div>
       <div class="cm-outlook" data-draw="outlook" data-source="readings"></div>
-      <p class="cm-note">Not set by hand: each scan moves the needle by fixed rules, from the news (or the lack of it) and dated checkpoints.</p>
+      <p class="cm-note">Not set by hand: each scan moves the needle by fixed rules, from the news (or the lack of it) and dated checkpoints. It stops at 95 until a covenant is signed.</p>
       <hr class="cm-rule">
       <div>
         <p class="cm-fh">Factors I'm watching</p>
@@ -547,11 +549,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="news" data-panel="news" hidden>
+    <input class="cm-search cm-search-top" id="q" type="search" placeholder="Search past scans, e.g. Saudi" aria-label="Search headlines" autocomplete="off">
     <div class="cm-chips cm-nchips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
     <details class="cm-filt cm-nmore">
-      <summary>Prophetic markers &amp; search</summary>
+      <summary>Prophetic markers</summary>
       <div class="cm-chips cm-nchips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
-      <input class="cm-search" id="q" type="search" placeholder="Search headlines, e.g. Ra'am" aria-label="Search headlines" autocomplete="off">
     </details>
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
     <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
@@ -821,6 +823,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       const [x1, y1] = pt(a, R - 11), [x2, y2] = pt(a, R - (major ? 52 : 34));
       s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1a1a1a" stroke-width="${major ? 5 : 2.5}"/>`;
     }
+    // The ceiling: the needle stops at 95 until a covenant is signed.
+    { const ca = ang(95), [cx1, cy1] = pt(ca, R + 15), [cx2, cy2] = pt(ca, R - 13), [tx, ty] = pt(ca, R + 40);
+      s += `<line x1="${cx1}" y1="${cy1}" x2="${cx2}" y2="${cy2}" stroke="#14306a" stroke-width="7" stroke-linecap="round"/><text x="${tx}" y="${ty + 8}" font-size="24" font-weight="700" fill="#14306a" text-anchor="middle" font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif">95</text>`; }
     const F = 'font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif"', SF = 'font-family="Libre Baskerville, Baskerville, Georgia, Times New Roman, serif"';
     [[100, '100'], [75, '75'], [25, '75'], [0, '100']].forEach(([p, t]) => { const [x, y] = pt(ang(p), R - 92); s += `<text x="${x}" y="${y + 13}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>${t}</text>`; });
     s += `<text x="${CX}" y="${CY - R - 24}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>50</text>
@@ -902,6 +907,25 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
         document.createTextNode(diff === 0 ? 'level at ' + last.reading + '%' : (diff > 0 ? '↑ up ' : '↓ down ') + Math.abs(diff) + (Math.abs(diff) === 1 ? ' point' : ' points') + (diff > 0 ? ' toward 2027' : ' toward 2028')));
       box.append(t);
     }
+    // Since your last visit: compare with the reading this browser saw last time, once per visit.
+    try {
+      if (!window.__since) {
+        const seen = JSON.parse(localStorage.getItem('ps-seen') || 'null');
+        window.__since = {done: true, note: null};
+        if (seen && seen.at && seen.at !== last.at) {
+          const newer = r.filter(d => String(d.at) > String(seen.at));
+          if (newer.length) {
+            const dd = Number(last.reading) - Number(seen.reading), when = seen.on ? ' (' + new Date(seen.on).toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) + ')' : '';
+            const mover = newer.filter(d => Number(d.change)).pop();
+            const why = mover ? String(mover.reason || '').split('. ').map(x => x.trim()).filter(Boolean).pop() || '' : '';
+            window.__since.note = [dd === 0 ? 'No change since your last visit' + when + ': ' : (dd > 0 ? '↑ Up ' : '↓ Down ') + Math.abs(dd) + (Math.abs(dd) === 1 ? ' point' : ' points') + (dd > 0 ? ' toward 2027' : ', toward 2028') + ' since your last visit' + when + ': ',
+              dd === 0 ? newer.length + (newer.length === 1 ? ' scan' : ' scans') + ' since then.' : (why ? why + (/[.!?]$/.test(why) ? '' : '.') : newer.length + ' scans since then.')];
+          }
+        }
+        localStorage.setItem('ps-seen', JSON.stringify({at: last.at, reading: Number(last.reading), on: Date.now()}));
+      }
+      if (window.__since.note) { const t = el('div'); t.append(el('b', '', window.__since.note[0]), document.createTextNode(window.__since.note[1])); box.prepend(t); }
+    } catch {}
     const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/Toronto'});
     const next = (CKP || []).filter(c => (c.status || 'upcoming') === 'upcoming' && String(c.due) >= today).sort((a, b) => String(a.due).localeCompare(String(b.due)))[0];
     if (next) {

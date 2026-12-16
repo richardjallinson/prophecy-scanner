@@ -8,7 +8,7 @@ const r = (data.readings || []).filter(x => x.at && !isNaN(Number(x.reading))).s
 if (!r.length) { console.error('no readings'); process.exit(1); }
 const last = r[r.length - 1], lastN = Number(last.reading);
 const prev = [...r].reverse().find(x => Number(x.reading) !== lastN);
-const delta = prev ? (lastN > Number(prev.reading) ? '↑ ' : '↓ ') + Math.abs(lastN - Number(prev.reading)) + ' pts' : 'Held';
+const delta = prev ? (lastN > Number(prev.reading) ? '↑ ' : '↓ ') + Math.abs(lastN - Number(prev.reading)) + (Math.abs(lastN - Number(prev.reading)) === 1 ? ' pt' : ' pts') : 'Held';
 const since = prev ? 'toward ' + (lastN > Number(prev.reading) ? '2027' : '2028') + ', since ' + (prev.day || prev.label) : 'no change yet';
 const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
 const lean = lastN === 50 ? {pct: '50%', label: 'even between the windows'} : lastN > 50 ? {pct: lastN + '%', label: 'lean toward August 2027'} : {pct: (100 - lastN) + '%', label: 'lean toward September 2028'};

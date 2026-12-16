@@ -11,6 +11,9 @@ function dialSVG(reading) {
       const [x1, y1] = pt(a, R - 11), [x2, y2] = pt(a, R - (major ? 52 : 34));
       s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1a1a1a" stroke-width="${major ? 5 : 2.5}"/>`;
     }
+    // The ceiling: the needle stops at 95 until a covenant is signed.
+    { const ca = ang(95), [cx1, cy1] = pt(ca, R + 15), [cx2, cy2] = pt(ca, R - 13), [tx, ty] = pt(ca, R + 40);
+      s += `<line x1="${cx1}" y1="${cy1}" x2="${cx2}" y2="${cy2}" stroke="#14306a" stroke-width="7" stroke-linecap="round"/><text x="${tx}" y="${ty + 8}" font-size="24" font-weight="700" fill="#14306a" text-anchor="middle" font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif">95</text>`; }
     const F = 'font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif"', SF = 'font-family="Libre Baskerville, Baskerville, Georgia, Times New Roman, serif"';
     [[100, '100'], [75, '75'], [25, '75'], [0, '100']].forEach(([p, t]) => { const [x, y] = pt(ang(p), R - 92); s += `<text x="${x}" y="${y + 13}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>${t}</text>`; });
     s += `<text x="${CX}" y="${CY - R - 24}" font-size="38" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>50</text>
