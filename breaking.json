@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:29:45Z",
+ "updated": "2026-12-16T07:45:38Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T22:48:37Z",
    "summary": "“The full disarmament of Hamas is a fundamental requirement of the Plan,” the board said, reaffirming its commitment to removing the group from power in Gaza."
+  },
+  {
+   "title": "Can Eisenkot mend ties with Erdogan where Netanyahu failed? - analysis",
+   "url": "https://www.jpost.com/israel-news/article-918368",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T07:37:55Z",
+   "summary": "The prevailing view in Netanyahu’s government was that October 7 had effectively marked a point of no return in relations with Turkey."
   },
   {
    "title": "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
@@ -77,13 +84,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T23:23:59Z",
    "summary": "Yashar MK Tal Ohana told protesters she was unsure whether right-wing values would be upheld under Eisenkot's government, despite voting in favor of its formation."
-  },
-  {
-   "title": "Army says it mistakenly fired interceptor at unmanned IDF ‘craft’ in southern Lebanon",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUlJLWFNfTWliMTBuX2laNWcxY1J6VlhFcXNVTVpiRE9vZmtLQWltREJkV1VNUU5ObW1LTFluSFJYcGFXcU56cERsZHpBNEJYWUpUbktvVEw5TGNXMVp0dEtOODBZQlBVekpvNE8xSVZQUWtsaHRzeDRWcjZWWTU5ZjNhNzBtREpRckJBLUg1azRaM3lMZXVPcVlKVnVmUjhwWmtSZEUxbnY4bGxQVDhwQ1A5ZFd6aGcyYmJNOFVkWFJjMWk3cHN3cA",
-   "source": "Times of Israel",
-   "published": "2026-12-15T22:34:54Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -846,14 +846,14 @@
    "id": "gdacs-TC-1001356",
    "category": "Weather",
    "headline": "Tropical Cyclone YANI-26",
-   "summary": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "summary": "Tropical Storm (maximum wind speed of 157 km/h)",
    "place": "Cook Islands",
-   "lon": -165.5,
-   "lat": -11.8,
-   "at": "2026-12-15T18:00:00Z",
+   "lon": -165.2,
+   "lat": -11.4,
+   "at": "2026-12-16T06:00:00Z",
    "from": "2026-12-11T18:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=9&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=10&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
    "name": "YANI-26",
@@ -895,20 +895,20 @@
      -11.8
     ],
     [
-     -165.1,
-     -11.7
-    ],
-    [
-     -165.0,
-     -11.3
+     -165.2,
+     -11.4
     ],
     [
      -165.0,
      -10.9
     ],
     [
-     -165.0,
+     -164.9,
      -10.6
+    ],
+    [
+     -164.9,
+     -10.3
     ]
    ]
   },
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T07:29:45Z",
+ "hazardsAt": "2026-12-16T07:45:38Z",
  "warnings": [],
- "checked": "2026-12-16T07:29:45Z"
+ "checked": "2026-12-16T07:45:38Z"
 }
