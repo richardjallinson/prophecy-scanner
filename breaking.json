@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-16T10:23:32Z",
+ "updated": "2026-12-16T10:39:56Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
    "url": "https://www.jpost.com/israel-news/article-918346",
    "source": "Jerusalem Post",
    "published": "2026-12-15T23:55:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Eisenkot slams ‘racist events’ in Jerusalem after anti-government rioters target Arabs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTXVTZ2FKNllkdUExVHlGRXdacHRHM28yMXQtTnV2Mmh2dS16MFpsdzljZ2YxVmF3dnZuTjdSRHAtZ2Y1Tk9UUERoamVPY3pjSU9yYWxSSUNSd0JPa29CRF9scy1HQjZwOU5nOXo2S0RsWW9IaDg5LTRoV2RKdE5US0htVDN4T09fOFBkalAzOGpnb0NUUENtX2FLS3E3UFFHcUFZV2Q0anJoTVBtRHkwV0d1cGRTdw",
+   "source": "Times of Israel",
+   "published": "2026-12-16T10:24:55Z",
    "summary": ""
   },
   {
@@ -63,13 +70,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T08:38:21Z",
    "summary": "Lion Swarm Autonomy coordinated more than 30 drones across five missions, showing how one operator can oversee reconnaissance, strike, and defensive operations"
-  },
-  {
-   "title": "Eisenkot government reviews security arrangements for Benjamin, Sara Netanyahu",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918373",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T08:19:17Z",
-   "summary": "It remains unclear whether the review will result in any changes to the couple’s security arrangements. The aim is to ensure that the measures in place are justified by genuine security needs."
   },
   {
    "title": "Iran announces operations to break US naval blockade, Rezaei threatens American warships",
@@ -130,10 +130,10 @@
    "summary": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives — laying charges that could result in…"
   },
   {
-   "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw",
+   "title": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3",
    "source": "AP News",
-   "published": "2026-12-16T07:04:00Z",
+   "published": "2026-12-16T08:51:00Z",
    "summary": ""
   },
   {
@@ -353,18 +353,18 @@
    "summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets."
   },
   {
+   "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB",
+   "source": "AP News",
+   "published": "2026-12-16T08:18:00Z",
+   "summary": ""
+  },
+  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
    "source": "ABC News",
    "published": "2026-12-15T12:18:26Z",
    "summary": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh"
-  },
-  {
-   "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
-   "url": "https://www.jpost.com/middle-east/article-918276",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T11:37:55Z",
-   "summary": "The summit comes as the Kingdom is confronting the Iranian-backed Houthis in Yemen and seeking increased support from the US."
   },
   {
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
@@ -506,6 +506,13 @@
    "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
   },
   {
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
+   "source": "CBC News",
+   "published": "2026-12-16T09:01:08Z",
+   "summary": ""
+  },
+  {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
    "source": "BBC News",
@@ -574,13 +581,6 @@
    "source": "NBC News",
    "published": "2026-12-15T14:00:41Z",
    "summary": ""
-  },
-  {
-   "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
-   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
-   "source": "ABC News",
-   "published": "2026-12-15T12:50:27Z",
-   "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence"
   }
  ],
  "notes": {
@@ -639,201 +639,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.39,
-     -17.03
-    ],
-    [
-     67.36,
-     -17.79
-    ],
-    [
-     67.63,
-     -18.88
-    ],
-    [
-     67.51,
-     -19.8
-    ],
-    [
-     67.7,
-     -21.02
-    ],
-    [
-     67.64,
-     -21.42
-    ],
-    [
-     67.92,
-     -21.4
-    ],
-    [
-     68.43,
-     -21.39
-    ],
-    [
-     69.5,
-     -20.68
-    ],
-    [
-     69.67,
-     -19.79
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001356",
@@ -975,65 +781,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1049,7 +797,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1065,37 +839,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1225,72 +969,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-16T10:23:32Z",
+ "hazardsAt": "2026-12-16T10:39:56Z",
  "warnings": [],
- "checked": "2026-12-16T10:23:32Z"
+ "checked": "2026-12-16T10:39:56Z"
 }
