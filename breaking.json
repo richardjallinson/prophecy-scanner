@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:19:34Z",
+ "updated": "2026-12-16T12:35:16Z",
  "items": [
   {
    "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
@@ -88,6 +88,20 @@
  ],
  "world": [
   {
+   "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
+   "source": "ABC News",
+   "published": "2026-12-16T12:34:40Z",
+   "summary": "Ukrainian President Volodymyr Zelenskyy has arrived in Paris for talks on European support for a new missile-defense system for Ukraine"
+  },
+  {
+   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+   "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "source": "NPR",
+   "published": "2026-12-16T12:21:39Z",
+   "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president."
+  },
+  {
    "title": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
    "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
    "source": "CBS News",
@@ -116,11 +130,11 @@
    "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
   },
   {
-   "title": "Death toll climbs after India coal mine blast",
-   "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
-   "source": "ABC News",
-   "published": "2026-12-16T11:30:16Z",
-   "summary": "The death toll from a coal mine explosion in eastern India rose to 18 after rescuers found 10 more bodies"
+   "title": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW",
+   "source": "NBC News",
+   "published": "2026-12-16T11:30:41Z",
+   "summary": ""
   },
   {
    "title": "Americans’ support for government-run healthcare hits a new high, a new Gallup poll finds",
@@ -156,23 +170,16 @@
    "source": "CBC News",
    "published": "2026-12-16T09:00:00Z",
    "summary": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives — laying charges that could result in…"
-  },
-  {
-   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-   "source": "NPR",
-   "published": "2026-12-16T06:48:18Z",
-   "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
-  },
-  {
-   "title": "Who came out ahead — and didn’t — at Trump’s G20",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMajBPdGRuQ1pJbDR1R1ZBU2JCanY1NVRBTmV6VG8zblQzWkVfcmNOOWhBN1gzM1RUc1d2TWNlREpLNHpVTTRmVk9OUFFsbG5wbG5sVVgzbmRablUzZVZzNW05WFRTVzBCMnhqS3F6UDJ4VnduZmduZFBIRnRIS3M",
-   "source": "Politico",
-   "published": "2026-12-16T05:17:00Z",
-   "summary": ""
   }
  ],
  "trump": [
+  {
+   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
+   "source": "NBC News",
+   "published": "2026-12-16T12:31:41Z",
+   "summary": ""
+  },
   {
    "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
    "url": "https://www.foxnews.com/politics/meloni-face-to-face-trump-months-after-brutal-restraining-order-jab",
@@ -181,10 +188,17 @@
    "summary": "Italian Prime Minister Giorgia Meloni went viral at G20 summit in Miami for staring down Mark Carney while her daughter's drawing charmed Lee Jae-myung."
   },
   {
-   "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnVwcVhqMkx0clYxdDljU1N3Tl9XUnJRSm55dHJTVU5RZlkzbWpIMzhiQjdjYlRXbEVLcjRkOTVqZUh0WG5wckpmdXlTU0JkN0Q1MUlUTzlXVEVuQW5fM1ZNb1BJVmlJVGlvaVlnZTBLSjZHMTc3TGI4V29rYXZ0WGItc1hzdG5xTHdyejhjdEh5TEVaNGpBd1U2aDJtVm8yWjdrVDRSTmlMUEY1SFJoV0V0XzFNdw",
+   "title": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW",
    "source": "NBC News",
-   "published": "2026-12-16T10:28:53Z",
+   "published": "2026-12-16T11:30:41Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw",
+   "source": "AP News",
+   "published": "2026-12-16T11:23:00Z",
    "summary": ""
   },
   {
@@ -193,13 +207,6 @@
    "source": "BBC News",
    "published": "2026-12-16T10:02:36Z",
    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
-  },
-  {
-   "title": "Trump’s student loan overhaul leaves borrowers with higher bills and grim choices",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xONEhsblJfNmt0LTM2WS02MnQ5ZmJwTHhzb2xvZ3JiVWxheGNZSlFkUmM5Q09RbFBjc3g0QnRVZ19GNnpkUGF4NUs4V0lyZVJIaGFYQ0NjR0ZOdGI4ai1HLVA0Y3lYRElsbHlwNnhwOUtZNmVqdmh0aHNsTDZUTWdMVzN6eE84T2NQaHlvc2pzUVpaOU1OVFZwcEhCVk0tbGxLSEFGTzIwMXFqNVdNUllIbjd0b2Y1LUE",
-   "source": "NBC News",
-   "published": "2026-12-16T10:00:40Z",
-   "summary": ""
   },
   {
    "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
@@ -237,17 +244,10 @@
    "summary": ""
   },
   {
-   "title": "Analysis: Trump’s legal retribution campaign has turned into a clown show | CNN Politics",
+   "title": "Trump’s retribution campaign is increasingly embarrassing",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45QU4wZHlnWnFOYnQ4TW9NVVdVYXdhZXlxcGNEczRocUlHRDhVWmlSeGlnZERnQnBzQ3RqVkptSVpLeHpnZ3ItTkpIdE5BYWxRbjVuRzY2RzJQX1pKZmg4RUVqN2hVWGJzTnJRWFA3Mmx5VUhDSi1Hbg",
    "source": "CNN",
    "published": "2026-12-16T05:01:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG",
-   "source": "AP News",
-   "published": "2026-12-16T04:55:00Z",
    "summary": ""
   },
   {
@@ -309,6 +309,13 @@
    "summary": ""
   },
   {
+   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp",
+   "source": "CNN",
+   "published": "2026-12-15T19:18:00Z",
+   "summary": ""
+  },
+  {
    "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
    "source": "Politico",
@@ -335,13 +342,6 @@
    "source": "Fox News",
    "published": "2026-12-14T22:26:54Z",
    "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
-  },
-  {
-   "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw",
-   "source": "CNN",
-   "published": "2026-12-14T13:06:56Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -434,11 +434,25 @@
    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
+   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
+   "source": "NBC News",
+   "published": "2026-12-16T12:31:41Z",
+   "summary": ""
+  },
+  {
    "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
    "source": "BBC News",
    "published": "2026-12-16T11:36:02Z",
    "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
+  },
+  {
+   "title": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW",
+   "source": "NBC News",
+   "published": "2026-12-16T11:30:41Z",
+   "summary": ""
   },
   {
    "title": "Senate panel seeks years' worth of intel on tech diversion to China",
@@ -448,20 +462,6 @@
    "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China."
   },
   {
-   "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnVwcVhqMkx0clYxdDljU1N3Tl9XUnJRSm55dHJTVU5RZlkzbWpIMzhiQjdjYlRXbEVLcjRkOTVqZUh0WG5wckpmdXlTU0JkN0Q1MUlUTzlXVEVuQW5fM1ZNb1BJVmlJVGlvaVlnZTBLSjZHMTc3TGI4V29rYXZ0WGItc1hzdG5xTHdyejhjdEh5TEVaNGpBd1U2aDJtVm8yWjdrVDRSTmlMUEY1SFJoV0V0XzFNdw",
-   "source": "NBC News",
-   "published": "2026-12-16T10:28:53Z",
-   "summary": ""
-  },
-  {
-   "title": "Witkoff and Kushner expected in Belarus for final stage of major Russia-Ukraine prisoner exchange",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw",
-   "source": "AP News",
-   "published": "2026-12-16T08:13:00Z",
-   "summary": ""
-  },
-  {
    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
    "url": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
    "source": "Fox News",
@@ -469,17 +469,17 @@
    "summary": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny."
   },
   {
-   "title": "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkVwbU9mRnRyOHV6UnFjVzRKeVZ2eGozRTctOW5EN3lrZ2xoYW1kUXZzSTFiMnh3TTZXTnBXeEswZm54NGZQTUhoLUt6Mjc3cElMWHFuc1dQRWpkUG0xS2hSc3VWczVUSXR0TmphcG1hNUJzc3JxLUtGNWVsdW5wNnQ4VGp1ZV83QU52ajI1QTdDdHllcjByUXUwc3VWeWwzdmNReHZnVnoxSFUtdXhMSVRzek9LN1pLb2dta29HLWNfaTVXbkE",
-   "source": "NBC News",
-   "published": "2026-12-16T01:30:00Z",
-   "summary": ""
-  },
-  {
    "title": "TRUMP SIDES WITH PUTIN; TOP OFFICIALS WON’T SAY RUSSIA INVADED UKRAINE",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnFrX1lNZFp4RkJUNkpkMUJxd29rZ2ZXOGttMHlEYWV5VkFtWFVKSlFxQ3dheHpFcnV2THhJdjdHVmdHNk9KUnl5QTEzX01GU0VqTzBNVWtuWGJrMk9sSzFycVpiQWtnZ1k5STFidWpENzF2eEpMQVVsUW5qM2NQRUswTTFuUlViMnZPQVJrQ1FTd29zdEdzT0J4SUtpQ29CenNBUUhTUTU",
    "source": "CNN",
    "published": "2026-12-16T01:18:12Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ",
+   "source": "CNN",
+   "published": "2026-12-16T01:02:00Z",
    "summary": ""
   },
   {
@@ -1330,7 +1330,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T12:19:34Z",
+ "hazardsAt": "2026-12-16T12:35:16Z",
  "warnings": [],
- "checked": "2026-12-16T12:19:34Z"
+ "checked": "2026-12-16T12:35:16Z"
 }
