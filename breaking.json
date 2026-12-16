@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:21:52Z",
+ "updated": "2026-12-16T20:37:36Z",
  "items": [
   {
    "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
@@ -95,13 +95,6 @@
    "summary": "Outgoing UN Secretary-General António Guterres declined to condemn Francesca Albanese over remarks the U.S. calls antisemitic, defending his own record."
   },
   {
-   "title": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
-   "url": "https://abcnews.com/International/wireStory/indigenous-leader-raoni-laid-rest-brazilian-amazon-village-138983820",
-   "source": "ABC News",
-   "published": "2026-12-16T19:28:33Z",
-   "summary": "Indigenous leader Raoni Metuktire was buried Wednesday with traditional rituals in his Amazon village"
-  },
-  {
    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
    "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
    "source": "BBC News",
@@ -121,6 +114,13 @@
    "source": "BBC News",
    "published": "2026-12-16T19:24:43Z",
    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+  },
+  {
+   "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years",
+   "url": "https://abcnews.com/International/wireStory/lone-wolf-plotted-behead-king-charles-iii-sentenced-138983228",
+   "source": "ABC News",
+   "published": "2026-12-16T19:05:26Z",
+   "summary": "A man who plotted the beheading of King Charles III and his family has been sentenced to 20 years in prison on terror charges"
   },
   {
    "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start",
@@ -237,13 +237,6 @@
    "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals."
   },
   {
-   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
-   "source": "NBC News",
-   "published": "2026-12-16T17:01:41Z",
-   "summary": ""
-  },
-  {
    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
    "source": "BBC News",
@@ -256,6 +249,13 @@
    "source": "NPR",
    "published": "2026-12-16T16:45:02Z",
    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities."
+  },
+  {
+   "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ",
+   "source": "Politico",
+   "published": "2026-12-16T16:42:00Z",
+   "summary": ""
   }
  ],
  "iran": [
@@ -375,10 +375,10 @@
   },
   {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
-   "source": "AP News",
-   "published": "2026-12-15T20:58:00Z",
-   "summary": ""
+   "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+   "source": "ABC News",
+   "published": "2026-12-15T12:18:26Z",
+   "summary": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh"
   },
   {
    "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
@@ -424,7 +424,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
    "source": "BBC News",
    "published": "2026-12-16T10:02:36Z",
-   "summary": "The final G20 declaration left out Ukraine, which Macron said he regrets. Russian missiles killed seven people in Kyiv on Tuesday evening, its mayor said."
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
    "title": "Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal",
@@ -438,13 +438,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw",
    "source": "AP News",
    "published": "2026-12-16T17:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
-   "source": "NBC News",
-   "published": "2026-12-16T17:01:41Z",
    "summary": ""
   },
   {
@@ -502,6 +495,13 @@
    "source": "BBC News",
    "published": "2026-12-16T14:22:58Z",
    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+  },
+  {
+   "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw",
+   "source": "CNN",
+   "published": "2026-12-16T13:16:23Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1236,5 +1236,5 @@
  ],
  "hazardsAt": "2026-12-16T19:49:56Z",
  "warnings": [],
- "checked": "2026-12-16T20:21:52Z"
+ "checked": "2026-12-16T20:37:36Z"
 }
