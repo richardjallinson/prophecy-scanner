@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:50:34Z",
+ "updated": "2026-12-16T17:07:09Z",
  "items": [
   {
    "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
@@ -7,6 +7,20 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T11:00:01Z",
    "summary": "Unnamed security officials say he will decide on the force's size, timing and IDF withdrawals before the meeting. First troops are expected in the Rafah area in early 2027."
+  },
+  {
+   "title": "Progress made in long-delayed 2020 Beirut blast case as Hezbollah continues to stir unrest",
+   "url": "https://www.jpost.com/middle-east/article-918439",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T16:54:09Z",
+   "summary": "The sudden developments in the case come a month after Lebanese Prime Minister Nawaf Salam insisted that “the era of impunity is over” for Hezbollah."
+  },
+  {
+   "title": "Herzog invites Pope Leo to Israel, pontiff urges 'lasting peace' for Palestinians in Christmas call",
+   "url": "https://www.jpost.com/israel-news/article-918436",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T16:51:46Z",
+   "summary": "The pope expressed concern for Palestinians in Gaza and violence against West Bank civilians, while Herzog invited him to Israel."
   },
   {
    "title": "Eisenkot, Netanyahu will continue to clash over whether Iran is imminent threat, strike possibility",
@@ -70,36 +84,22 @@
    "source": "Times of Israel",
    "published": "2026-12-16T15:35:38Z",
    "summary": ""
-  },
-  {
-   "title": "Chronicle poll results: Israel’s reputation with a new government",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1RyemprRlJxRS1JRjhoVU12Z0pKajhYRGNMOTdSRko4R0VnZW56U2xFUnlQVGtPQXpUMjV5YU1JYWhfQmQ1WUkyQjFFdTFZOWZrdEM5bEpJWEFILTRsUnpoeGJfaEswRDdZbUdTNU9uaGR1ejBpbzRkdnoxeW44dXA4ZGdRWDZoX0laR01qeFNPbGlFN0Q5NmJvX0tfVm9jZ2ZrVWRKdGRzQQ",
-   "source": "The Pittsburgh Jewish Chronicle",
-   "published": "2026-12-16T15:25:33Z",
-   "summary": ""
-  },
-  {
-   "title": "Drones strike two oil tankers near Iraq's Basra port, setting one ablaze as crews evacuate",
-   "url": "https://www.jpost.com/middle-east/article-918429",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T15:23:08Z",
-   "summary": "The Iraqi government said in a statement that unidentified drones had targeted several oil tankers in Iraqi territorial waters."
   }
  ],
  "world": [
+  {
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+   "source": "BBC News",
+   "published": "2026-12-16T16:54:50Z",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+  },
   {
    "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
    "source": "BBC News",
    "published": "2026-12-16T16:46:13Z",
    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
-  },
-  {
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-   "source": "BBC News",
-   "published": "2026-12-16T16:40:10Z",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
   },
   {
    "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
@@ -120,7 +120,7 @@
    "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794",
    "source": "CBC News",
    "published": "2026-12-16T16:15:24Z",
-   "summary": "Syria's foreign ministry says an Israeli strike on a United Nations site in the south of the country Wednesday has killed at least two people and wounded 10 others. Israeli military officials confirmed the incident, saying an artillery…"
+   "summary": "Syria's foreign ministry says an Israeli strike on a United Nations site in the south of the country Wednesday killed at least two people. Israeli military officials confirmed the incident, saying an artillery shell \"inadvertently\"…"
   },
   {
    "title": "U.K. probes leak of envoy's criticism of Trump-Putin relationship",
@@ -158,21 +158,42 @@
    "summary": "Britain's government vows to eradicate antisemitism in its National Health Service as Jewish patients report hiding their identity and medical staff describe abuse."
   },
   {
+   "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
+   "source": "CNN",
+   "published": "2026-12-16T14:54:10Z",
+   "summary": ""
+  },
+  {
    "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
    "url": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
    "source": "Fox News",
    "published": "2026-12-16T14:49:20Z",
    "summary": "Germany's AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift."
-  },
-  {
-   "title": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
-   "url": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647",
-   "source": "CBC News",
-   "published": "2026-12-16T14:32:51Z",
-   "summary": "Four U.S. states filed a lawsuit on Wednesday accusing artificial intelligence companies of knowingly working on dangerous\" high-risk AI\" and urging a court to require them to take additional safety measures before releasing new AI models."
   }
  ],
  "trump": [
+  {
+   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
+   "source": "NBC News",
+   "published": "2026-12-16T17:01:41Z",
+   "summary": ""
+  },
+  {
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+   "source": "BBC News",
+   "published": "2026-12-16T16:54:50Z",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+  },
+  {
+   "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
+   "url": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
+   "source": "Fox News",
+   "published": "2026-12-16T16:51:51Z",
+   "summary": "Mike Johnson has until Jan. 3 to revive the stalled NDAA after President Donald Trump's Iran war and China chip disputes left military pay raises in limbo."
+  },
   {
    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
@@ -186,13 +207,6 @@
    "source": "AP News",
    "published": "2026-12-16T16:22:00Z",
    "summary": ""
-  },
-  {
-   "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-   "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
-   "source": "CBS News",
-   "published": "2026-12-16T16:10:31Z",
-   "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll."
   },
   {
    "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears",
@@ -209,20 +223,6 @@
    "summary": "Ivonne Baki, vying to become the first woman to lead the United Nations, says it's plagued by bureaucracy and corruption and backs Trump's reform calls."
   },
   {
-   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
-   "source": "NBC News",
-   "published": "2026-12-16T15:31:41Z",
-   "summary": ""
-  },
-  {
-   "title": "China says Trump told Xi US is 'willing to export more chips'",
-   "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
-   "source": "Fox News",
-   "published": "2026-12-16T15:22:37Z",
-   "summary": "China claims Donald Trump offered to export more U.S. chips to Beijing during their G20 summit dinner, an assertion the White House has yet to confirm."
-  },
-  {
    "title": "Trump administration extends Obamacare enrollment period",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjN0U056c1R1R0Y4MXQyRk15MjhsNV9pWFJXSHVxVkVKT3BhNDdHcWpzeExTT3ZHRzhzR08yZmMzbFZUS0dPZUhFMmNRLTFJdk9vZk95dWVrZzhIUzAySVcwd0tIVGNMZm1GSWdFQ2hfOXViZWk4UVRZODloMlRNSlNTNmlyMWswYndDNi1vX1p2ZWVySnZkOXk4SDlMQ3lIMkF4VDljQzdlX0lTYWlV",
    "source": "NBC News",
@@ -230,10 +230,10 @@
    "summary": ""
   },
   {
-   "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw",
+   "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
    "source": "CNN",
-   "published": "2026-12-16T13:16:23Z",
+   "published": "2026-12-16T14:54:10Z",
    "summary": ""
   },
   {
@@ -375,10 +375,10 @@
   },
   {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-   "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
-   "source": "ABC News",
-   "published": "2026-12-15T12:18:26Z",
-   "summary": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh"
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
+   "source": "AP News",
+   "published": "2026-12-15T20:58:00Z",
+   "summary": ""
   },
   {
    "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
@@ -427,6 +427,20 @@
    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
+   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
+   "source": "NBC News",
+   "published": "2026-12-16T17:01:41Z",
+   "summary": ""
+  },
+  {
+   "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR",
+   "source": "AP News",
+   "published": "2026-12-16T15:58:00Z",
+   "summary": ""
+  },
+  {
    "title": "U.K. probes leak of envoy's criticism of Trump-Putin relationship",
    "url": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
    "source": "CBS News",
@@ -439,13 +453,6 @@
    "source": "CBS News",
    "published": "2026-12-16T15:41:27Z",
    "summary": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over."
-  },
-  {
-   "title": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E",
-   "source": "NBC News",
-   "published": "2026-12-16T15:31:41Z",
-   "summary": ""
   },
   {
    "title": "China says Trump told Xi US is 'willing to export more chips'",
@@ -462,17 +469,17 @@
    "summary": "The campaign targeted economically vulnerable people in as many as 20 countries with promises of large signing bonuses and monthly salaries if they agreed to non-combat roles with the Russian army."
   },
   {
+   "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
+   "source": "CNN",
+   "published": "2026-12-16T14:54:10Z",
+   "summary": ""
+  },
+  {
    "title": "Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw",
    "source": "AP News",
    "published": "2026-12-16T14:49:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0thTTc3Mk1QZEJVOWpmSE04ZXdRVllSUUhya2lwNTIzbXludlBtMDdxbU9rLTJaX1BWWnJPMDRTbEd6TXQ4Nmw4cE9GVHZPNlc0M0JoY2dKTjNOQ3hFWkgwRGtKMzg4WndRaDhQWlZWNDBialAwUG5KZ3Q4d1I4N2ptN0dKRGhZeXZzZ3FpZDBrQVE",
-   "source": "NBC News",
-   "published": "2026-12-16T14:19:19Z",
    "summary": ""
   },
   {
@@ -481,27 +488,6 @@
    "source": "Fox News",
    "published": "2026-12-16T02:58:42Z",
    "summary": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny."
-  },
-  {
-   "title": "G20 winners: Xi, Putin and … Armenia",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVlUxWkZ5a19VR2dvREZlc2FpOGRXZ2czMG44U1UzSV85QTdPOXd1MDBIUlZ1Y2VqeVNDZEZoTlYwVmJsVGw1QnpjWFpRckpKZkREMUFEN3VvdFdqYlAyN21Vc2JNcWhkeGlMYlBzOW5yT1cxMllZQkxvTGJRNUpXOTRzVE44WTItV0MyLWtyd0FQMFJjZDQ2SjloT3R3MmkxZ2FzbWZMSVBWbGxVQngtRlZJcw",
-   "source": "Politico",
-   "published": "2026-12-15T21:28:59Z",
-   "summary": ""
-  },
-  {
-   "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
-   "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
-   "source": "ABC News",
-   "published": "2026-12-15T12:50:21Z",
-   "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area"
-  },
-  {
-   "title": "Trump says Ukraine and Russia have reached holiday ceasefires after phone call with Putin",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmR2cWJTcDBBXzR6NHlCN21jQ2lQOFdlcFhINUFhdzVuc0Ftc1BIbzAxR1VEUmxLZ2F6dTB5bHQ5Nk8zSFdYY0JESTh1SE5oWnBpdVZ0MUJBa2ZkSnRlTWFsdGRBdkNxRmJ5aDBnaFlZYmtmM3dpc0swMFB0eGNoRk5zNGdQcEhhRWIyV0JwSDhsNnJGUnpkcmxiYw",
-   "source": "Politico",
-   "published": "2026-12-11T21:25:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -534,6 +520,13 @@
    "summary": "The campaign targeted economically vulnerable people in as many as 20 countries with promises of large signing bonuses and monthly salaries if they agreed to non-combat roles with the Russian army."
   },
   {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "source": "BBC News",
+   "published": "2026-12-16T14:46:00Z",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+  },
+  {
    "title": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
    "url": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647",
    "source": "CBC News",
@@ -546,13 +539,6 @@
    "source": "BBC News",
    "published": "2026-12-16T14:30:12Z",
    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
-  },
-  {
-   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjA3RVJpTWRnZGFDVDNLN3dnRUw2OFl0N1ZvUEEtLW5uMlBsUXE2TUJWZ3dPNTlUdzRFOHBPN2sxNU9Gc0ZVSFEzWVJwYkdsRmVxYjBkNGZodmRmblN5X2lMYWM5RFlSWmdhNWRLcWNHbS1TVDV5NDhaenJQelVCQXBhZHNUYU93VjYxdEtkZC1rZVZ1SFdzT3hGcF9mZG12U2xPTWVzXzBWaU9yc2tpbXFyemxvZ2NtcmJEemc4QzZZMHFablE",
-   "source": "Times of Israel",
-   "published": "2026-12-16T14:05:03Z",
-   "summary": ""
   },
   {
    "title": "Senators expected to press Lutnick on Cantor ties to AI firm in Asia",
@@ -1098,7 +1084,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1293,7 +1309,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T16:50:34Z",
+ "hazardsAt": "2026-12-16T17:07:09Z",
  "warnings": [],
- "checked": "2026-12-16T16:50:34Z"
+ "checked": "2026-12-16T17:07:09Z"
 }
