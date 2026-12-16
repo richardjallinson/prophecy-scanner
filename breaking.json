@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T12:02:36Z",
+ "updated": "2026-12-16T12:18:23Z",
  "items": [
   {
-   "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
-   "url": "https://www.jpost.com/israel-news/article-918346",
+   "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374",
    "source": "Jerusalem Post",
-   "published": "2026-12-15T23:55:00Z",
-   "summary": ""
+   "published": "2026-12-16T11:00:01Z",
+   "summary": "Prime Minister Gadi Eisenkot is finalizing Israel's position on deploying the International Stabilization Force in Gaza and IDF withdrawals ahead of his meeting with Donald Trump."
   },
   {
    "title": "Iraq is trying to rein in Kataib Hezbollah, its most dangerous Iranian-backed militia",
@@ -35,13 +35,6 @@
    "source": "Times of Israel",
    "published": "2026-12-16T11:04:56Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T11:00:01Z",
-   "summary": "Prime Minister Gadi Eisenkot is finalizing Israel's position on deploying the International Stabilization Force in Gaza and IDF withdrawals ahead of his meeting with Donald Trump."
   },
   {
    "title": "EU's Kallas condemns West Bank settler violence, calls for new PA elections",
@@ -84,6 +77,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T10:14:03Z",
    "summary": "Draftees with a profile of 70 might serve in air defense, including as guards, in the navy, in artillery units, in air force logistical units, and other combat support roles."
+  },
+  {
+   "title": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918386",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T10:02:09Z",
+   "summary": "One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory."
   }
  ],
  "world": [
@@ -109,6 +109,13 @@
    "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners."
   },
   {
+   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "source": "BBC News",
+   "published": "2026-12-16T11:36:02Z",
+   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
+  },
+  {
    "title": "Death toll climbs after India coal mine blast",
    "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
    "source": "ABC News",
@@ -128,13 +135,6 @@
    "source": "CNN",
    "published": "2026-12-16T10:55:47Z",
    "summary": ""
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T10:02:36Z",
-   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
    "title": "In the desert of country of Qatar, artists make a work of water",
@@ -174,10 +174,17 @@
  ],
  "trump": [
   {
-   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "source": "CBS News",
-   "published": "2026-12-15T23:55:00Z",
+   "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
+   "url": "https://www.foxnews.com/politics/meloni-face-to-face-trump-months-after-brutal-restraining-order-jab",
+   "source": "Fox News",
+   "published": "2026-12-16T12:09:47Z",
+   "summary": "Italian Prime Minister Giorgia Meloni went viral at G20 summit in Miami for staring down Mark Carney while her daughter's drawing charmed Lee Jae-myung."
+  },
+  {
+   "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnVwcVhqMkx0clYxdDljU1N3Tl9XUnJRSm55dHJTVU5RZlkzbWpIMzhiQjdjYlRXbEVLcjRkOTVqZUh0WG5wckpmdXlTU0JkN0Q1MUlUTzlXVEVuQW5fM1ZNb1BJVmlJVGlvaVlnZTBLSjZHMTc3TGI4V29rYXZ0WGItc1hzdG5xTHdyejhjdEh5TEVaNGpBd1U2aDJtVm8yWjdrVDRSTmlMUEY1SFJoV0V0XzFNdw",
+   "source": "NBC News",
+   "published": "2026-12-16T10:28:53Z",
    "summary": ""
   },
   {
@@ -249,22 +256,15 @@
    "source": "BBC News",
    "published": "2026-12-16T02:42:29Z",
    "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
-  },
-  {
-   "title": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
-   "url": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
-   "source": "CBS News",
-   "published": "2026-12-16T00:22:41Z",
-   "summary": "President Trump and Chinese President Xi Jinping have sat shoulder to shoulder in South Florida for two days at the G20 Summit. Ed O'Keefe has more details."
   }
  ],
  "iran": [
   {
-   "title": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
-   "url": "https://www.jpost.com/middle-east/article-918339",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T20:27:33Z",
-   "summary": "Iraq's prime minister ordered three brigades linked to the militia disbanded and their weapons handed over. The \"major blow\" is the Post's own analysis."
+   "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+   "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
+   "source": "Fox News",
+   "published": "2026-12-16T01:58:26Z",
+   "summary": "Iran claims its armed forces have orders to break the U.S. blockade of ports in the Strait of Hormuz, and Mohsen Rezaei touted new aircraft technology."
   },
   {
    "title": "Iraq is trying to rein in Kataib Hezbollah, its most dangerous Iranian-backed militia",
@@ -279,13 +279,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T10:57:50Z",
    "summary": "Iran is set to top the agenda when Prime Minister Gadi Eisenkot meets US President Donald Trump next week, as Washington pushes diplomatic moves in Gaza, Syria and Lebanon."
-  },
-  {
-   "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-   "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
-   "source": "Fox News",
-   "published": "2026-12-16T01:58:26Z",
-   "summary": "Iran claims its armed forces have orders to break the U.S. blockade of ports in the Strait of Hormuz, and Mohsen Rezaei touted new aircraft technology."
   },
   {
    "title": "U.S. government presses forward with deportations to Iran amid ongoing war",
@@ -342,9 +335,23 @@
    "source": "Fox News",
    "published": "2026-12-14T22:26:54Z",
    "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a \"heinous\" violation of sovereignty, with Saudi Arabia and the UAE in solidarity."
+  },
+  {
+   "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw",
+   "source": "CNN",
+   "published": "2026-12-14T13:06:56Z",
+   "summary": ""
   }
  ],
  "saudi": [
+  {
+   "title": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+   "url": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority",
+   "source": "Israel Hayom",
+   "published": "2026-12-16T08:51:00Z",
+   "summary": "Israel Hayom's analysis says the Saudi deal, worth up to $24.3 billion, and the planned Turkish sale complicate Israel's air superiority. The Saudi deal still has to go to contract."
+  },
   {
    "title": "Houthis claim 13 killed in Saudi attack on Bedouin tents in south-central Yemen",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVdYVzRGMGdCelBsZ3RtSVU4cUhBYndOS0RJbGgyNHgtQ1ctcmRxZ2N5em5hRHkyTUxDZ20yeW5CcDZaTnZtbmFUNzhYU3NNTWpMTjFFV3VxemVTdUVxVy0wWndSNHZkSjdoenpCSmViYk4yTzN1ZmxSeGl1OXdWdTFFUzRSc2FaWG9NZjg1bm5EXzFXNEdjaUVZV055U0JpWGNwczlwUXgyVFBWZ1FHS2xvQzRFU3UteVVwV3V3TFU3TWM",
@@ -353,7 +360,7 @@
    "summary": ""
   },
   {
-   "title": "Israel could profit from Saudi Arabi's F-35 deal, despite military edge fears - analysis",
+   "title": "Israel could profit from Saudi Arabia's F-35 deal, despite military edge fears - analysis",
    "url": "https://www.jpost.com/middle-east/article-918376",
    "source": "Jerusalem Post",
    "published": "2026-12-16T08:38:53Z",
@@ -420,11 +427,18 @@
  ],
  "ruchina": [
   {
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
    "source": "BBC News",
-   "published": "2026-12-15T21:32:38Z",
-   "summary": "The first stage took place in Belarus on Tuesday, with 500 freed from each side. About 3,404 are due to be exchanged in all."
+   "published": "2026-12-16T10:02:36Z",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+  },
+  {
+   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "source": "BBC News",
+   "published": "2026-12-16T11:36:02Z",
+   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war."
   },
   {
    "title": "Senate panel seeks years' worth of intel on tech diversion to China",
@@ -434,11 +448,11 @@
    "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China."
   },
   {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T10:02:36Z",
-   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+   "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnVwcVhqMkx0clYxdDljU1N3Tl9XUnJRSm55dHJTVU5RZlkzbWpIMzhiQjdjYlRXbEVLcjRkOTVqZUh0WG5wckpmdXlTU0JkN0Q1MUlUTzlXVEVuQW5fM1ZNb1BJVmlJVGlvaVlnZTBLSjZHMTc3TGI4V29rYXZ0WGItc1hzdG5xTHdyejhjdEh5TEVaNGpBd1U2aDJtVm8yWjdrVDRSTmlMUEY1SFJoV0V0XzFNdw",
+   "source": "NBC News",
+   "published": "2026-12-16T10:28:53Z",
+   "summary": ""
   },
   {
    "title": "Witkoff and Kushner expected in Belarus for final stage of major Russia-Ukraine prisoner exchange",
@@ -448,13 +462,6 @@
    "summary": ""
   },
   {
-   "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
-   "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-   "source": "ABC News",
-   "published": "2026-12-16T08:10:14Z",
-   "summary": "Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last month"
-  },
-  {
    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
    "url": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
    "source": "Fox News",
@@ -462,24 +469,10 @@
    "summary": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny."
   },
   {
-   "title": "G20 exposes rifts between Trump and allies on Russia",
-   "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
-   "source": "BBC News",
-   "published": "2026-12-16T01:44:27Z",
-   "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
-  },
-  {
    "title": "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkVwbU9mRnRyOHV6UnFjVzRKeVZ2eGozRTctOW5EN3lrZ2xoYW1kUXZzSTFiMnh3TTZXTnBXeEswZm54NGZQTUhoLUt6Mjc3cElMWHFuc1dQRWpkUG0xS2hSc3VWczVUSXR0TmphcG1hNUJzc3JxLUtGNWVsdW5wNnQ4VGp1ZV83QU52ajI1QTdDdHllcjByUXUwc3VWeWwzdmNReHZnVnoxSFUtdXhMSVRzek9LN1pLb2dta29HLWNfaTVXbkE",
    "source": "NBC News",
    "published": "2026-12-16T01:30:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhPV08xWGo2TlFQaVpsZ0FmcjdKeHkwRzZRSmV5VTg0Z1BTUUhiekQ1YkNrWGVvZG9yZUlTWHRmenlwSkxZNzJyVWlLM2JZV3dSOEZlZlJzZWNmZW5UalB1emE4X1dkSXpyZEhLLU5yMjg5OGdYcHlBWmlwZFB5bmNkMG5zNk5Fbko0N2M2d0U1ZWFtUHpBWVdHYTFQdGphd0hHTVRlend6RkFuNWQ3eGVwVVNPcnFVRXc",
-   "source": "NBC News",
-   "published": "2026-12-16T01:20:00Z",
    "summary": ""
   },
   {
@@ -502,15 +495,36 @@
    "source": "CBC News",
    "published": "2026-12-15T23:05:09Z",
    "summary": ""
+  },
+  {
+   "title": "Russia’s deputy FM discusses developing bilateral ties with Israeli ambassador",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkxSak54SklnT0pUa0NobU9TajctWXFENHBsM3RvYmotdFJfamRxS1RuUGdCLVY5SE82bThUX2dpNFBMRmhsQTRSYTJESjZ1S1l6N0FGaDJ2N18teTRhaDNtdVhoa003RjROUHV1Zmdra0Jucmp5dXNvcDBqOWpGSnN0dUlLVUxLalFXWkwxM1ZZbk8xRmJXaVdrXzgxSWEyN1MwODNlWDhIVm11OThWaDFaU3hXOGFkM2xka3hwWDE",
+   "source": "Times of Israel",
+   "published": "2026-12-15T16:14:39Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961",
+   "source": "CBC News",
+   "published": "2026-12-15T13:37:14Z",
+   "summary": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
   }
  ],
  "ai": [
   {
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-   "source": "BBC News",
-   "published": "2026-12-15T18:02:43Z",
-   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "url": "https://ca.news.yahoo.com/ai-agents-now-dig-everything-090000799.html",
+   "source": "CBC News",
+   "published": "2026-12-16T09:00:00Z",
+   "summary": "A pre-print study involving ETH Zürich found agents built profiles from public sources for about $16 a person in roughly four hours. Participants disputed some of the findings."
+  },
+  {
+   "title": "Israeli court bars Meta, WhatsApp from imposing further restrictions on AI agents",
+   "url": "https://www.jpost.com/israel-news/article-918405",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T12:07:45Z",
+   "summary": "The injunction followed an urgent petition filed by the Israel Competition Authority against the two companies and Facebook Israel."
   },
   {
    "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
@@ -555,6 +569,13 @@
    "summary": ""
   },
   {
+   "title": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEt5TU9KSWVWN21ySmZqRFB6b0lKR0JIQXdlQ0RBS012dE5TaGtrRENUQjMzempPWW5xUmVPbjNsamxUZVpNM1hVWlFKZ1lWY3NReDF2NjdqQllSRUUwaC1LUzRpSjNFdkhUcGJnNkRIaXJkU1JSZ3ViNm1iQ3BfX2dKVjZPQXdyZmhCd1Y2OWxUSzNzRUZaMUN0LW42QVFwWmpJN1VJQXhvTEwyazUwN29iT3NjXzZtX2c",
+   "source": "NBC News",
+   "published": "2026-12-16T00:04:40Z",
+   "summary": ""
+  },
+  {
    "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1RmaEtyV2FxT01jeVVYaTlONkJ3cllBNnRjX09IYzFRUkhKRzhIdW1GandTS1pyMFRDMU9WM1pael9ra0xsNHMyVlhjNjJicEhpdnpvdEJ3QzVkOGR5cFo3OWJPTldGSjk1am9YdURYVk43TzhrZHpfUDUxR05lMnBMMG1lbmlOajhaTUN2bTgyRjA",
    "source": "CBC News",
@@ -574,66 +595,49 @@
    "source": "CBS News",
    "published": "2026-12-15T19:07:24Z",
    "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects."
-  },
-  {
-   "title": "GOP senator on what he wants to know from Secy. Lutnick: ‘How did that happen, and did Nvidia have any culpability?’",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODY5MkFfWjN4OU9KbXMzMzRNMkRCOUp0VjMxVndhZ04tSDFXc2pCbTZLMmpfdExTYU1aWlVVNFZaNF9ieGtzaHNNUTFtRHd1RzUza3hMRm9xRzdKaE9YNWFVUUZHc2dEdl9YRjFwZWZIejRkcXdIYjdaZE1ramROUzhOMEVCeTN6bE9SN19aTFgzNFpiQmVXYVE2VHBVbGszMGJFMF9KLXpKY0lnVUVUUU43eXM0b05YTFQtSnJWRmVneDR2dXRNcjRKcTI",
-   "source": "CNN",
-   "published": "2026-12-15T18:16:09Z",
-   "summary": ""
-  },
-  {
-   "title": "A divide is growing in how businesses use AI, OpenAI finds",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFVNTjY5dHV5NkFpYWNkOEFCcVBBb0UtSVNfSGhBYno3U2RQWUdEOGpQMFBhb3JXM3ZXcUw5UEVMMWRHRV85UXVnbTR1bFZqOUctZ2ZxV0NzUGl4aW9EX25QblNmeGZqT2JVdE1zYnlESVJGRjJjWHUxMlRhcWQzOXAxRjlXYTF1Y0U3Sjc1cVJLMFRMVlE2RUxNMA",
-   "source": "NBC News",
-   "published": "2026-12-15T14:00:41Z",
-   "summary": ""
   }
  ],
  "notes": {
-  "israel": "The Board of Peace says Netanyahu's government already agreed to its Gaza plan, and that Hamas must fully disarm, the Post reports. It expects Eisenkot to inherit the commitment. The board governs the plan. It is not the covenant.",
-  "trump": "Trump says Turkey will get F-35 fighter jets, CBS reports. Israel strongly opposes the sale. Ezekiel 38:6 names \"the house of Togarmah of the north quarters\", often tied to Turkey, among those who march with Gog.",
-  "iran": "Baghdad has ordered three brigades tied to Kataib Hezbollah disbanded, and the Post's analysis calls it a possible major blow to Iran's axis. Tehran fights through others. Each militia it loses leaves it weaker at any talks.",
-  "ruchina": "Russia and Ukraine have begun the largest prisoner exchange of the war, the BBC reports. Families get their people back. The fighting itself goes on, and no settlement is signed.",
-  "ai": "Anthropic's co-founder says the point where people can no longer keep up with AI has begun, the BBC reports. Other experts doubt it. Genesis 11:6 was said of Babel: \"now nothing will be restrained from them, which they have imagined to do\"."
+  "israel": "Eisenkot is expected to settle Israel's position on the Gaza stabilization force before he meets Trump, the Post reports, citing unnamed officials. First troops are expected near Rafah in early 2027. The force belongs to the Gaza plan. It is not the covenant.",
+  "iran": "Iran's security chief says the armed forces have their orders to break the US blockade, and will act on a timetable, Fox reports. The claim comes from Tehran alone. Trouble at sea on this scale is what a settlement would be offered to end.",
+  "saudi": "Riyadh has signed an offer for up to 48 F-35 jets, Israel Hayom reports. The kingdom is being armed while normalization with Israel is still only talk. This is an arms sale, not the Abraham Accords.",
+  "ruchina": "Trump says Putin wants a deal and Zelensky does not, the BBC reports. The G20's final statement left Ukraine out, and Macron said he regrets that. No peace is signed.",
+  "ai": "Researchers say AI agents can find a person's home address and secret affairs from public sources for about $16, CBC reports. Revelation 13:16 speaks of a system reaching \"all, both small and great\". Finding anyone has become cheap."
  },
- "notesAt": "2026-12-15T23:55:00Z",
+ "notesAt": "2026-12-16T11:53:00Z",
  "noteLinks": {
   "israel": {
-   "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
+   "title": "Eisenkot to finalize Israel’s position on Gaza stabilization force ahead of Trump meeting",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918346"
-  },
-  "trump": {
-   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374"
   },
   "iran": {
-   "title": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-918339"
+   "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes"
+  },
+  "saudi": {
+   "title": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+   "source": "Israel Hayom",
+   "url": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority"
   },
   "ruchina": {
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
   },
   "ai": {
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "source": "CBC News",
+   "url": "https://ca.news.yahoo.com/ai-agents-now-dig-everything-090000799.html"
   }
  },
  "week": {
-  "at": "2026-12-15T11:55:00Z",
+  "at": "2026-12-16T11:53:00Z",
   "weekOf": "Week of Mon Dec 14, 2026",
   "title": "This week so far",
-  "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces are ordered to strike US ships to break the blockade; unconfirmed. ([The Defense Post](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/))\n• Hamas is balking at a Board of Peace plan to destroy the weapons it hands over, sources say; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Trump announced a Christmas ceasefire in the Russia–Ukraine war. ([Fox News](https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war))\n\nProphetic markers\n• King of the north (Russia): Trump said \"it takes two to tango\" after Putin addressed the G20. ([BBC News](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): The Pope called for binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
+  "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001353",
@@ -649,7 +653,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001356",
@@ -1132,7 +1330,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T11:46:39Z",
+ "hazardsAt": "2026-12-16T12:18:23Z",
  "warnings": [],
- "checked": "2026-12-16T12:02:36Z"
+ "checked": "2026-12-16T12:18:23Z"
 }
