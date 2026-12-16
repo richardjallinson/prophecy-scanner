@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:35:59Z",
+ "updated": "2026-12-16T09:51:45Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -7,6 +7,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-15T23:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Liberman to meet Blair, Mladenov as Eisenkot gov't weighs next phase of Trump's Gaza plan",
+   "url": "https://www.jpost.com/israel-news/article-918384",
+   "source": "Jerusalem Post",
+   "published": "2026-12-16T09:47:51Z",
+   "summary": "the officials stressed that the Board of Peace remained focused on fully implementing Trump’s 20-point plan, including the complete disarmament of Hamas and ensuring Israel’s long-term security."
   },
   {
    "title": "Eisenkot’s office set to reassess Netanyahu family’s security arrangements – report",
@@ -30,7 +37,7 @@
    "summary": "Days after the cabinet approved a state commission of inquiry, the State Comptroller’s Office announced plans to consolidate its October 7 and wartime findings."
   },
   {
-   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
+   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - analysis",
    "url": "https://www.jpost.com/middle-east/article-918376",
    "source": "Jerusalem Post",
    "published": "2026-12-16T08:38:53Z",
@@ -77,16 +84,30 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T07:27:19Z",
    "summary": "Swedish police uncovered the alleged terrorist plot by chance after arresting Obaidi in Gothenburg in April on suspicion of a drug offense."
-  },
-  {
-   "title": "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
-   "url": "https://www.jpost.com/middle-east/article-918362",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T06:58:12Z",
-   "summary": "Damascus expects any potential negotiations to be complicated and sensitive, but hopes the new government will be a contrast to the Netanyahu government, the source told KAN."
   }
  ],
  "world": [
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T09:49:23Z",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+  },
+  {
+   "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
+   "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+   "source": "ABC News",
+   "published": "2026-12-16T09:38:20Z",
+   "summary": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises"
+  },
+  {
+   "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
+   "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
+   "source": "ABC News",
+   "published": "2026-12-16T09:38:19Z",
+   "summary": "The South Korean military says North Korea has launched a ballistic missile toward the sea"
+  },
   {
    "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
@@ -116,20 +137,6 @@
    "summary": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives — laying charges that could result in…"
   },
   {
-   "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
-   "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-   "source": "ABC News",
-   "published": "2026-12-16T08:42:25Z",
-   "summary": "The South Korean military says North Korea has launched a projectile toward the sea"
-  },
-  {
-   "title": "Death toll climbs after India coal mine blast",
-   "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
-   "source": "ABC News",
-   "published": "2026-12-16T08:42:21Z",
-   "summary": "The death toll has climbed to 18 following a coal mine explosion in eastern India as rescuers located 10 more bodies while dozens remained trapped underground"
-  },
-  {
    "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw",
    "source": "AP News",
@@ -137,23 +144,16 @@
    "summary": ""
   },
   {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T05:53:15Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+   "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXkzajAzVG5oWGxTSzJNMkRQTUhCanB0UXNKQWJuOFpNWW1YR3dNbGxKczhSU1kyOWh3WUJJVW9zc1FiOTJxeXZTcVp4NWx2eWJYbGxXQWFOckJSYlB6OXhSZHppMmFHazBGRTVsU1JTNDFCMDJ0SG5VUmIweXJQNEVxU2IteHFRbzA0",
+   "source": "AP News",
+   "published": "2026-12-16T05:30:00Z",
+   "summary": ""
   },
   {
    "title": "Who came out ahead — and didn’t — at Trump’s G20",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMajBPdGRuQ1pJbDR1R1ZBU2JCanY1NVRBTmV6VG8zblQzWkVfcmNOOWhBN1gzM1RUc1d2TWNlREpLNHpVTTRmVk9OUFFsbG5wbG5sVVgzbmRablUzZVZzNW05WFRTVzBCMnhqS3F6UDJ4VnduZmduZFBIRnRIS3M",
    "source": "Politico",
-   "published": "2026-12-16T05:17:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
-   "source": "AP News",
    "published": "2026-12-16T05:17:00Z",
    "summary": ""
   },
@@ -179,6 +179,13 @@
    "source": "CBS News",
    "published": "2026-12-15T23:55:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T09:49:23Z",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
   },
   {
    "title": "Justice Department appeals decision to halt arch's construction",
@@ -207,13 +214,6 @@
    "source": "ABC News",
    "published": "2026-12-16T08:42:20Z",
    "summary": "Federal judges have ruled that Immigration and Customs Enforcement officers have provided false information in testimony or records in more than 40 instances as they pursued the Trump administration’s campaign to deport millions of people"
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T05:53:15Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
   },
   {
    "title": "Who came out ahead — and didn’t — at Trump’s G20",
@@ -346,7 +346,7 @@
  ],
  "saudi": [
   {
-   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
+   "title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - analysis",
    "url": "https://www.jpost.com/middle-east/article-918376",
    "source": "Jerusalem Post",
    "published": "2026-12-16T08:38:53Z",
@@ -427,6 +427,13 @@
    "summary": "The first stage took place in Belarus on Tuesday, with 500 freed from each side. About 3,404 are due to be exchanged in all."
   },
   {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T09:49:23Z",
+   "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+  },
+  {
    "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
    "source": "NPR",
@@ -446,13 +453,6 @@
    "source": "CBC News",
    "published": "2026-12-16T06:34:23Z",
    "summary": ""
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T05:53:15Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
   },
   {
    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
@@ -1323,7 +1323,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-16T09:35:59Z",
+ "hazardsAt": "2026-12-16T09:51:45Z",
  "warnings": [],
- "checked": "2026-12-16T09:35:59Z"
+ "checked": "2026-12-16T09:51:45Z"
 }
