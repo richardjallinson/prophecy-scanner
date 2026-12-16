@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:43:47Z",
+ "updated": "2026-12-16T04:59:29Z",
  "items": [
   {
    "title": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T04:49:00Z",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+  },
+  {
    "title": "Youngstown State QB Beau Brungard is among 3 repeat picks to AP's FCS All-America team",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMm5PZHRvWVZDNjA0ckwycVhxSVJFVmlBbWlVTUpjazNPLWxTTHRNSVcySUVMalJIZ3E0RS1jWjJ5RXpzbDBieF9UM0N2T1k3M2hwT3NkSWo4aXdrZG83WlFkd0prbG1rRC11RXBCSE1udExqSW9ZelFzSHFPcmRJUkZIZ29Lb1BoZ3VXNUhGcW9OVjlyQnc",
    "source": "AP News",
@@ -107,13 +114,6 @@
    "source": "Fox News",
    "published": "2026-12-16T02:47:42Z",
    "summary": "Colombia seeks to extradite four FARC-EMC suspects to the U.S. over a drone attack on President Abelardo de la Espriella's helicopter in Pasto."
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T02:34:59Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
   },
   {
    "title": "What’s next? After a 'tsunami' of explosions, Serbian village still feels vulnerable",
@@ -181,18 +181,18 @@
    "summary": ""
   },
   {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T04:49:00Z",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+  },
+  {
    "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4",
    "source": "AP News",
    "published": "2026-12-16T02:39:00Z",
    "summary": ""
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T02:34:59Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
   },
   {
    "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
@@ -427,18 +427,18 @@
    "summary": "The first stage took place in Belarus on Tuesday, with 500 freed from each side. About 3,404 are due to be exchanged in all."
   },
   {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "source": "BBC News",
+   "published": "2026-12-16T04:49:00Z",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+  },
+  {
    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
    "url": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
    "source": "Fox News",
    "published": "2026-12-16T02:58:42Z",
    "summary": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny."
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "source": "BBC News",
-   "published": "2026-12-16T02:34:59Z",
-   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
   },
   {
    "title": "Japan PM asks Trump for help securing release of journalist detained by Russia",
@@ -1327,6 +1327,21 @@
   }
  ],
  "hazardsAt": "2026-12-16T00:47:13Z",
- "warnings": [],
- "checked": "2026-12-16T04:43:47Z"
+ "warnings": [
+  {
+   "id": "nws-7af9e4a19a64e506a0096c918d44e84a3b.001.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Snow Squall Warning · Grand, CO",
+   "summary": "Snow Squall Warning issued December 15 at 9:57PM MST until December 15 at 10:00PM MST by NWS Denver CO",
+   "place": "Grand, CO, United States",
+   "lon": -106.109,
+   "lat": 39.977,
+   "at": "2026-12-15T21:57:00-07:00",
+   "until": "2026-12-15T22:07:00-07:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  }
+ ],
+ "checked": "2026-12-16T04:59:29Z"
 }
