@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:03:32Z",
+ "updated": "2026-12-17T23:19:13Z",
  "items": [
   {
    "title": "Eisenkot to meet Trump in Florida during brief Tuesday visit, fly back to Israel immediately",
@@ -14,7 +14,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-17T22:29:44Z",
    "summary": "\"If this is how they treat a Knesset member in front of the cameras, imagine what these young people go through,\" the Otzma Yehudit MK said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/698802"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3632,w_5448/751374"
   },
   {
    "title": "France submits UN draft resolution seeking four-month extension of UNIFIL presence in Lebanon",
@@ -169,18 +169,18 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
-   "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGE0NlQyc1JweUFINXhZc0pDNGRJRnZkQVdDRzlZT2dXUVh6T0ZuUU90WWdQX2o1cHRycGhnZzV0a2g3dHFJNVNYZTFHNTNoOV9VRFMwXzRwb3U0bGQwcEltQWNodFZMOTJYeWhQZWMyeThjUDlnY1NLZFNQVG9qZEFXOC1PRFlzeTRTcV9waExfYlZ0NV80OFRJckRMSS10VUIxSC1aNUNZTTFoblk3TDM0U2wwcW8",
-   "source": "NBC News",
-   "published": "2026-12-17T20:28:18Z",
-   "summary": ""
-  },
-  {
    "title": "Israeli defense minister orders crackdown on extremist settlers in West Bank",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelJhVzRrXzU4d2Vsa2oyYUVYRDVmUHU5Zk1mMjZpNkxXSHZjVWxIckZrRjdka3g2VTJvblZhUjBqcjRONjV3QmkwMEtzaDktVFhiWnhFMjhxTzg5b2N2ME96MHBfamhZZjhqdjJpU09ybkJyMUJ2Mmh0RU1BOXpHbU03QXg3OXpLNG9Ya1EtRHdfblVPXzk5Z2tjR2NtZEU",
    "source": "CNN",
    "published": "2026-12-17T20:13:02Z",
    "summary": ""
+  },
+  {
+   "title": "FBI offers $10 million for alleged cartel boss on most wanted list",
+   "url": "https://www.cbsnews.com/news/fbi-10-million-reward-cartel-boss-timeshare-scam-americans/",
+   "source": "CBS News",
+   "published": "2026-12-17T19:33:21Z",
+   "summary": "Julio Cesar Montero Pinzon is accused of running a scam targeting American timeshare owners to support Jalisco New Generation Cartel."
   }
  ],
  "trump": [
@@ -246,6 +246,13 @@
    "summary": ""
   },
   {
+   "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVNtRGJtSlpGYjRHUXE3eENBYUhSbktzZzdNQWh2YjdsNDNDbThKU0JtcWVmSzMyZm5pM1FrMHUyaXFqSTZLVXFRYnp5UE5LeXJMOHNLQngyU2l5RGdvRDZuU1AtWWg0T3FSN0E1YXhnN3pLejlVaGp0dGZlUnVjUDNGN3ZiZ1pTOWNNUnZqYS1pcV9ZWEJBcC1WYjlpUlNKd1ZHSTRn",
+   "source": "AP News",
+   "published": "2026-12-17T21:31:00Z",
+   "summary": ""
+  },
+  {
    "title": "GOP-led Congress deals Trump a defeat not seen since Carter’s presidency",
    "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
    "source": "Fox News",
@@ -266,14 +273,6 @@
    "source": "CNN",
    "published": "2026-12-17T18:34:26Z",
    "summary": ""
-  },
-  {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -1408,7 +1407,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T23:03:32Z",
+ "hazardsAt": "2026-12-17T23:19:13Z",
  "warnings": [],
- "checked": "2026-12-17T23:03:32Z"
+ "checked": "2026-12-17T23:19:13Z"
 }
