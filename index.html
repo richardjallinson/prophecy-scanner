@@ -1174,7 +1174,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
   const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', temple: '#f5c542', ruchina: '#a9b8ff'};
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  /* Richard's own photographs, shown on the Temple Mount list until a story there has its own picture. */
+  const TEMPLE_PHOTOS = [['temple-1.jpg', 'The Dome of the Rock above the rooftops of the Old City'], ['temple-2.jpg', 'The Western Wall, with the Dome of the Rock behind it'], ['temple-3.jpg', 'Jaffa Gate and the Tower of David'], ['temple-4.jpg', 'The Dome of the Rock from the Temple Mount platform'], ['temple-5.jpg', 'Across the platform to the Dome of the Rock'], ['temple-6.jpg', 'A small dome on the Temple Mount platform']];
+  let templeShot = 0; try { templeShot = (Number(localStorage.getItem('ps-temple')) || 0) % TEMPLE_PHOTOS.length; } catch {}
+  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { if (v === 'temple' && brkView !== 'temple') { templeShot = (templeShot + 1) % TEMPLE_PHOTOS.length; try { localStorage.setItem('ps-temple', String(templeShot)); } catch {} } brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { const was = JSON.stringify((BRK && BRK.images) || {}); BRK = j; if (JSON.stringify(j.images || {}) !== was) { try { dash.draw('lead'); dash.draw('news'); } catch {} } dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); dash.draw('map-space'); dash.draw('map-live'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
@@ -1209,6 +1212,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const BCOL = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', temple: '#f5c542', ruchina: '#a9b8ff'};
     const okPic = it => picsOn() && /^https:\/\//.test(String(it.image || ''));
     const top = its.find(okPic);
+    if (!top && brkView === 'temple' && picsOn()) {
+      const ph = TEMPLE_PHOTOS[templeShot % TEMPLE_PHOTOS.length], li = el('li', 'cm-leadli');
+      const card = leadEl('Temple Mount', ph[1], '', ph[0], '', BCOL.temple); card.querySelector('img').alt = 'Photograph: ' + ph[1];
+      li.append(card); box.append(li); box.dataset.photo = '1';
+    } else delete box.dataset.photo;
     if (top) {
       const li = el('li', 'cm-leadli');
       li.append(leadEl('Top story', top.title || '', (top.source || '') + (top.published ? ' · ' + fmtET(top.published) : ''), top.image, String(top.url || ''), BCOL[brkView]));
@@ -1217,7 +1225,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     }
     its.forEach(it => {
       if (it === top) return;
-      const li = el('li');
+      const li = el('li'); if (box.dataset.photo && it === its[0]) li.value = 1;
       if (okPic(it)) li.append(picEl(it.image, 'cm-thumb', true));
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
       const t = ok ? Object.assign(el('a', 'cm-art', it.title || ''), {href: url, target: '_blank', rel: 'noopener'}) : el('b', '', it.title || '');
