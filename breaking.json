@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:25:51Z",
+ "updated": "2026-12-17T05:41:26Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -14,16 +14,8 @@
    "url": "https://www.jpost.com/middle-east/article-918480",
    "source": "Jerusalem Post",
    "published": "2026-12-17T05:23:11Z",
-   "summary": "“Such attacks are utterly unacceptable and constitute a grave violation of international law and the principles of the UN Charter,” Nepal's Foreign Affairs Ministry said.",
+   "summary": "“Such attacks are utterly unacceptable and constitute a grave violation of international law and the principles of the UN Charter,” Nepal's Foreign Ministry said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5442,w_8163/751208"
-  },
-  {
-   "title": "EU leaders show support for Zelensky after Trump's G20 criticism",
-   "url": "https://www.jpost.com/international/article-918478",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T04:36:00Z",
-   "summary": "European leaders reaffirmed their support for Ukraine, rejecting Trump’s assertion that Zelensky, rather than Putin, was standing in the way of peace.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1280,w_1920/751206"
   },
   {
    "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
@@ -92,9 +84,24 @@
    "source": "Times of Israel",
    "published": "2026-12-16T22:20:03Z",
    "summary": ""
+  },
+  {
+   "title": "10 arrested as rioters block roads, target Arab drivers in north; Golan slams ‘Jewish terror’",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObVJCUnoxZEIwY2tXa0tiSDdxYnZpVUMzNi14V1VacXhzNHJaR25lanR4Wjk3a0t2MzVFdWZKTHl1dTAzZ2FZQ252cHVsRlUtZHZadXN2Z0s0R1BFd2NkU1kxRjYxM0tuSVpfRmxoRlotS25ZczczVjd0RlBSOGhrTWFxd3hhZWM1eTRfUkM5akZ6Mnh3TTlrRWJqd2cyOHJnMTdWS1VUZ0JnejEzaWpBQjZUMXNMbk9zdnpfSEVGY1Rmd1RQcXNqUFVFLU9MdzBp",
+   "source": "Times of Israel",
+   "published": "2026-12-16T21:45:03Z",
+   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Italy’s family-run Beretta marks 500 years",
+   "url": "https://abcnews.com/International/wireStory/italys-family-run-beretta-marks-500-years-venetian-138996585",
+   "source": "ABC News",
+   "published": "2026-12-17T05:32:26Z",
+   "summary": "Beretta, the world’s oldest gunmaker, celebrates its 500th anniversary this year",
+   "image": "https://s.abcnews.com/images/International/wirestory_484d31f7fb7b8e9ce1e23e9e63039728_16x9_1600.jpg"
+  },
   {
    "title": "Trump vetoes Epstein files bill minutes before deadline",
    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
@@ -138,8 +145,7 @@
    "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
    "source": "CBS News",
    "published": "2026-12-17T02:24:00Z",
-   "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/05/24/35ee9947-d014-4592-b339-b0e9f6b3e404/thumbnail/1200x630g9/f0f9177d697086c836244b5d5cbebd47/2024-05-12t102611z-1599746730-rc2to7ardj1e-rtrmadp-3-australia-usa-pilot.jpg"
+   "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said."
   },
   {
    "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
@@ -178,30 +184,24 @@
    "source": "CBS News",
    "published": "2026-12-17T00:37:15Z",
    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations."
-  },
-  {
-   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "source": "NPR",
-   "published": "2026-12-16T23:35:16Z",
-   "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats"
   }
  ],
  "trump": [
   {
-   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-   "source": "CBS News",
-   "published": "2026-12-17T05:24:23Z",
-   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg"
+   "title": "Trump vetoes second Epstein transparency bill",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "source": "NPR",
+   "published": "2026-12-17T05:26:09Z",
+   "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5211x3474+0+0/resize/5211x3474!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F8f%2F0c17239842798f45465eacae440e%2Fgettyimages-2307871555.jpg"
   },
   {
-   "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM",
-   "source": "AP News",
-   "published": "2026-12-17T04:55:00Z",
-   "summary": ""
+   "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+   "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+   "source": "Fox News",
+   "published": "2026-12-17T05:25:34Z",
+   "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/931/523/epstein-maxwell-3.jpg?ve=1&tl=1"
   },
   {
    "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
@@ -406,6 +406,34 @@
    "published": "2026-12-16T08:38:53Z",
    "summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/720980"
+  },
+  {
+   "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
+   "source": "AP News",
+   "published": "2026-12-15T20:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw",
+   "source": "NBC News",
+   "published": "2026-12-14T21:15:07Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw",
+   "source": "AP News",
+   "published": "2026-12-14T03:03:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt",
+   "source": "CBS News",
+   "published": "2026-12-11T17:09:57Z",
+   "summary": ""
   }
  ],
  "temple": [
@@ -1389,7 +1417,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T05:25:51Z",
+ "hazardsAt": "2026-12-17T05:41:26Z",
  "warnings": [],
- "checked": "2026-12-17T05:25:51Z"
+ "checked": "2026-12-17T05:41:26Z"
 }
