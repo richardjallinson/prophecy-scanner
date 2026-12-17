@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:50:21Z",
+ "updated": "2026-12-17T04:06:00Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -189,10 +189,11 @@
  "trump": [
   {
    "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGNTWVo1MmM4YjFCSmJZeU5SZHpUZF9mcm11QUktNDhhZXBQb25FM1VzNXQyUG1TTkJJbTJGVnpDcjY0UjlMWUZOVElFWTkycXZlbnpLRXp1X1dMdGdmeVJrN3M4QVNnTU1fek9mdTZRYWFKQ1ppZ2YtdGdvUHcyS0RIRk5BbzFVQ1VYZkJWRl9FdVE0RTZaZndR",
-   "source": "AP News",
-   "published": "2026-12-17T02:47:00Z",
-   "summary": ""
+   "url": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "source": "ABC News",
+   "published": "2026-12-17T03:49:38Z",
+   "summary": "President Donald Trump is kicking off his Christmas vacation at Mar-a-Lago, although the White House isn't calling it that",
+   "image": "https://s.abcnews.com/images/US/wirestory_528df4f85e9a1775124f48e6120fe65c_16x9_1600.jpg"
   },
   {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -608,17 +609,17 @@
    "summary": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has…"
   },
   {
+   "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg",
+   "source": "AP News",
+   "published": "2026-12-16T22:22:00Z",
+   "summary": ""
+  },
+  {
    "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ",
    "source": "AP News",
    "published": "2026-12-16T21:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc",
-   "source": "AP News",
-   "published": "2026-12-16T21:31:00Z",
    "summary": ""
   },
   {
@@ -1421,5 +1422,5 @@
  ],
  "hazardsAt": "2026-12-17T03:34:44Z",
  "warnings": [],
- "checked": "2026-12-17T03:50:21Z"
+ "checked": "2026-12-17T04:06:00Z"
 }
