@@ -1,40 +1,45 @@
 {
- "at": "2026-12-16T23:56:31Z",
+ "at": "2026-12-17T11:54:00Z",
  "tabs": {
-  "israel": "Israel has approved about 1,000 new homes in the West Bank, the Post reports, the first such step under Eisenkot. Riyadh's reported price for peace is a Palestinian state on that same land.",
+  "israel": "Eisenkot's first meeting with Trump is set for Tuesday in Florida, and he flies home the same day. His office speaks of working talks. Nothing is announced for signing.",
   "world": "",
-  "trump": "",
-  "iran": "Iran's Guards say four oil tankers are burning in the Strait of Hormuz, the Post reports. The claim is unconfirmed. War and oil are the kind of pressure a wider deal would be offered to relieve.",
-  "saudi": "Riyadh still wants a path to a Palestinian state before any ties with Israel, an Arabic outlet reports, but would host Eisenkot openly if he agrees. One unconfirmed report. An invitation with conditions is not a negotiation.",
+  "trump": "AmericaFest opens in Phoenix today. The AP calls it part Christian rock concert, part political rally, with pastors and politicians among the speakers. That is faith bound to a political movement, the falling away: \"except there come a falling away first\" (2 Thessalonians 2:3).",
+  "iran": "A senior Hamas official says Iran is still paying the group, the Post reports. That money works against disarming Gaza. Ezekiel 38:5 names Persia in the company that comes against Israel.",
+  "saudi": "Trump is holding out a nuclear deal to win Saudi recognition of Israel, and Riyadh is not moving on a Palestinian state, says a Reuters analysis in the Post. Pressure is not yet a negotiation.",
   "temple": "",
-  "ruchina": "Russia and Ukraine each freed 502 prisoners Wednesday, with Trump's envoys looking on. Territory is still unsettled, and Russian missiles hit Ukraine again this week. A swap is not a peace.",
-  "ai": "Four states are asking a federal court to halt high-risk AI models until an outside monitor approves them. Daniel 12:4 says \"knowledge shall be increased\". The states argue that it is now outrunning control."
+  "ruchina": "European leaders gathered around Zelenskyy in Brussels, two days after Trump said he doubts Ukraine wants a deal. The West is pulling apart over Russia. Daniel 2:43 speaks of iron and clay: \"they shall not cleave one to another\".",
+  "ai": "Microsoft and Amazon are joining Trump's AI pact, which is voluntary. Microsoft's president says the industry is \"struggling with cyber-attacks\". The companies building these systems are still the ones promising to restrain them."
  },
  "links": {
   "israel": {
-   "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
+   "title": "Eisenkot to meet Trump in Florida during brief Tuesday visit, fly back to Israel immediately",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918458"
+   "url": "https://www.jpost.com/israel-news/article-918504"
+  },
+  "trump": {
+   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/turning-point-opens-americafest-confronts-post-trump-republican-138996483"
   },
   "iran": {
-   "title": "IRGC says four oil tankers aflame in Strait of Hormuz after 'experiencing explosions'",
+   "title": "Hamas still receives Iranian funds, official confirms as Tehran looks to Arab states to pick up tab",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-918429"
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918527"
   },
   "saudi": {
-   "title": "After Trump request, Saudis said to reiterate no Israel ties without path to Palestinian state",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/after-trump-request-saudis-said-to-reiterate-no-israel-ties-without-path-to-palestinian-state/"
+   "title": "Saudi Arabia holds firm as Trump gambles on nuclear deal to win Israel normalization - analysis",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/abraham-accords/article-918523"
   },
   "ruchina": {
-   "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-   "source": "PBS NewsHour / AP",
-   "url": "https://pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+   "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864"
   },
   "ai": {
-   "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
-   "source": "PBS NewsHour / AP",
-   "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
   }
  }
 }
