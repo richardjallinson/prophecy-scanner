@@ -157,6 +157,8 @@ The website and app have a world map of signs. So that pins land in the right pl
   - doc_id "turkey-syria": {"name": "Turkey & Syria", "keywords": "Turkey, Erdogan, Syria, Damascus, al-Sharaa, Golan, Turkish forces in Syria", "on": true, "order": 13}
   - doc_id "euphrates": {"name": "Euphrates River", "keywords": "Euphrates water level, Euphrates drying, Ataturk Dam, Tabqa Dam, Iraq water crisis", "on": true, "order": 14}
   - doc_id "vatican-interfaith": {"name": "Vatican & interfaith moves", "keywords": "Vatican, Pope, interfaith, Abrahamic Family House, one world religion, ecumenical summit", "on": true, "order": 15}
+  - doc_id "trump": {"name": "Trump", "keywords": "Trump, White House, executive order, veto, Truth Social, Congress and Trump", "on": true, "order": 19}
+  - doc_id "world": {"name": "World", "keywords": "world news, international, war, disaster, United Nations, summit, election abroad", "on": true, "order": 20}
 - No duplicate readings. If the latest reading is less than 30 minutes old and this scan found nothing new (no new item, no sign, no checkpoint or drift to apply), do not write a new reading or headlines. Write status.json and end the run as a quiet run.
 
 ## Prophetic markers (applies to every scan; does not affect the meter)
@@ -172,6 +174,14 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - Say whether AI involvement is confirmed on the record or only claimed. If the claim comes from an anonymous or single source, set "unconfirmed": true.
 - Add "Image of the beast (AI)" to the markers only when the attack bears on a system of control over buying and selling, identity or surveillance (Revelation 13:16–17), such as payment, benefit, banking or digital-ID systems. Otherwise leave the markers empty.
 - Follow-ups count: when a cyber attack already reported has a real new development (states named, a federal investigation, attribution, money stolen), report it again with what is new.
+
+## Top stories of the day (applies to every scan; does not affect the meter; set by Richard, Dec 17, 2026)
+- Besides the prophecy searches, every scan finds the single most important story of the day in each of these sections and includes it as a headline, unless a headline in this scan already covers it: Trump (topic "Trump"), Israel (the Israel topic it fits, or "Israel's government"), AI (topic "AI, cyber attacks & Nvidia") and World (topic "World"). "Most important" means the story the major outlets lead with, not the most prophetic one. Use free-to-read outlets only, as for every headline.
+- Prefer an article page that carries a photo (a major outlet's own story page, not a live blog, video page or Google News link), so the picture box can show it.
+- These stories never move the Covenant Meter, add no points, tick no checkpoint and add no marker. Leave "markers" empty unless one of the eight markers truly applies under the marker rules. Say nothing about them in the reason.
+- If a section has no story of real weight today, skip it. Never pad.
+- The picture box (the lead story on the Meter and News tabs) shows the headline with rank 1 that has a picture. Give rank 1 to the most important story of the day across all sections and the prophecy searches together. On a quiet day, when nothing stands out, rank the prophecy stories first as before.
+- Comments follow the usual rules, including the hints-only rule.
 
 ## Israel topics (applies to every scan; set by Richard, Dec 10, 2026)
 - Never use "Times of Israel & Jerusalem Post" or "Jerusalem and the nations" as a headline's "topic". This replaces the scan instructions that use "Times of Israel & Jerusalem Post" for an extra item that fits none of the topics.
