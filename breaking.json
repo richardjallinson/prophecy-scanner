@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:39:14Z",
+ "updated": "2026-12-17T09:54:49Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -96,6 +96,14 @@
  ],
  "world": [
   {
+   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
+   "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
+   "source": "CBC News",
+   "published": "2026-12-17T09:37:04Z",
+   "summary": "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein, setting up a potential clash with Congress over an issue that has dogged his…",
+   "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
+  },
+  {
    "title": "Nigeria hit by nationwide blackout after power grid collapse",
    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
    "source": "BBC News",
@@ -134,14 +142,6 @@
    "published": "2026-12-17T09:00:00Z",
    "summary": "U.S. Commerce Secretary Howard Lutnick is due to testify before a Senate committee hearing on Thursday on whether his inaction allowed China to gain access to Nvidia's top-of-the-line chips that power artificial intelligence.",
    "image": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B"
-  },
-  {
-   "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
-   "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671",
-   "source": "CBC News",
-   "published": "2026-12-17T09:00:00Z",
-   "summary": "The RCMP has discontinued all structural investigations into war crimes abroad, including a scarcely advertized probe into the Israel-Hamas conflict, the national police force told CBC News. It did not clarify reasons for the decision…",
-   "image": "https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B"
   },
   {
    "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
@@ -190,6 +190,14 @@
  ],
  "trump": [
   {
+   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
+   "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
+   "source": "CBC News",
+   "published": "2026-12-17T09:37:04Z",
+   "summary": "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein, setting up a potential clash with Congress over an issue that has dogged his…",
+   "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
+  },
+  {
    "title": "Trump vetoes Epstein files bill minutes before deadline",
    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
    "source": "BBC News",
@@ -212,13 +220,6 @@
    "published": "2026-12-17T09:23:56Z",
    "summary": "The Supreme Court has revived President Trump's challenge to a multimillion-dollar jury award won by writer E. Jean Carroll.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFdELWR0TUVJVDZhVXJGUVlmWjhRMDJSUVFWN1BHc3RWbVRDOG9JakV0RzNkU3FkUjhoUTNQQ1JXdThEZkZTbjhYZEdYNk8tRjBoSTVObWQ5ZzUyS3hhdXlUbHhISFc4XzNvakUtcnpsY1dfNkpkZ3ozVTV2Tk9IRzZXVmVRaDctRDZnVWQ2dU1UdTFvdkdtT29fOEt4dGhWMjlUOU5WeFd3eGZKZ0xwVUswal9ldw",
-   "source": "NBC News",
-   "published": "2026-12-17T08:54:00Z",
-   "summary": ""
   },
   {
    "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
@@ -266,14 +267,6 @@
    "summary": ""
   },
   {
-   "title": "Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast",
-   "url": "https://www.cbc.ca/news/entertainment/jimmy-kimmel-roasts-trump-9.7464492",
-   "source": "CBC News",
-   "published": "2026-12-16T20:37:32Z",
-   "summary": "Donald Trump appeared to take a nap, mocked other world leaders and accepted \"highest state\" honours from a handful of countries over two days at the G20 summit of world leaders in Florida. You couldn't expect late-night show host Jimmy…",
-   "image": "https://i.cbc.ca/ais/4528a4ec-983f-4293-97b7-e4bf4fab3333,1797451789355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C5941%2C3341%29%3B"
-  },
-  {
    "title": "Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal",
    "url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
    "source": "Fox News",
@@ -287,24 +280,9 @@
    "title": "IRGC says four oil tankers aflame in Strait of Hormuz after 'experiencing explosions'",
    "url": "https://www.jpost.com/middle-east/article-918429",
    "source": "Jerusalem Post",
-   "published": "2026-12-16T23:56:31Z",
-   "summary": ""
-  },
-  {
-   "title": "Canada’s spy chief points to possible Iranian role in shootings at synagogues and US consulate",
-   "url": "https://abcnews.com/International/wireStory/canadas-spy-chief-points-iranian-role-shootings-synagogues-138984420",
-   "source": "ABC News",
-   "published": "2026-12-17T07:52:17Z",
-   "summary": "Canada’s spy chief is suggesting that Iran may be behind shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto that police have linked to gun-for-hire networks",
-   "image": "https://s.abcnews.com/images/US/wirestory_c6fefb7249f7239f359d621037f56e3f_16x9_1600.jpg"
-  },
-  {
-   "title": "Canada spy chief says threats rising from Russia, Iran, China, does not list India",
-   "url": "https://www.jpost.com/international/article-918466",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T23:20:31Z",
-   "summary": "Canada’s intelligence chief warned of growing threats from Russia, Iran, and China, while notably omitting India amid improving diplomatic ties between Ottawa and New Delhi.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/751187"
+   "published": "2026-12-16T15:23:08Z",
+   "summary": "Elsewhere, Drone attacks hit two oil tankers near Iraq's Basra port, setting one ablaze and prompting the evacuation of both vessels' crews.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3214,w_5500/750730"
   },
   {
    "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
@@ -371,6 +349,20 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
    "source": "Politico",
    "published": "2026-12-15T01:37:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw",
+   "source": "AP News",
+   "published": "2026-12-14T19:29:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw",
+   "source": "CNN",
+   "published": "2026-12-14T13:06:56Z",
    "summary": ""
   }
  ],
@@ -515,14 +507,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Canada spy chief says threats rising from Russia, Iran, China, does not list India",
-   "url": "https://www.jpost.com/international/article-918466",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T23:20:31Z",
-   "summary": "Canada’s intelligence chief warned of growing threats from Russia, Iran, and China, while notably omitting India amid improving diplomatic ties between Ottawa and New Delhi.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/751187"
-  },
-  {
    "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZk9Lb2x3eVg0YjJ4UFJ6WDJVTTdTbGMzX04xeUVSOFB4dm5kaHJhTFcwVkNMZHJJbnFVQUNoN3RqNUpiQ25GcDZ5ZDNJR1B4LXpzMEdOOG5ZU3RKc0F0ZTE1MDVFbXJVc2lyblozN1JYZ2JRRWlFUWpVQlFHYXVZR0N6OVBvOVluYUxwOEdRb1FwRW44UXdJ",
    "source": "AP News",
@@ -557,6 +541,13 @@
    "source": "Politico",
    "published": "2026-12-16T16:42:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
+   "source": "CNN",
+   "published": "2026-12-16T14:54:10Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -575,6 +566,13 @@
    "published": "2026-12-17T09:25:16Z",
    "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU",
+   "source": "CNN",
+   "published": "2026-12-17T09:22:45Z",
+   "summary": ""
   },
   {
    "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
@@ -608,13 +606,6 @@
    "summary": ""
   },
   {
-   "title": "Nvidia CEO’s relationships with foreign women spark security concerns",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ",
-   "source": "CNN",
-   "published": "2026-12-17T01:13:10Z",
-   "summary": ""
-  },
-  {
    "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
    "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
    "source": "CBS News",
@@ -629,10 +620,10 @@
    "summary": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has…"
   },
   {
-   "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg",
+   "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ",
    "source": "AP News",
-   "published": "2026-12-16T22:22:00Z",
+   "published": "2026-12-16T21:44:00Z",
    "summary": ""
   },
   {
@@ -1430,7 +1421,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T09:39:14Z",
+ "hazardsAt": "2026-12-17T09:54:49Z",
  "warnings": [],
- "checked": "2026-12-17T09:39:14Z"
+ "checked": "2026-12-17T09:54:49Z"
 }
