@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:57:03Z",
+ "updated": "2026-12-17T06:12:46Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -8,6 +8,14 @@
    "published": "2026-12-16T20:47:39Z",
    "summary": "The planning council's approval is the first since the new government took office. The New Arab puts it at 1,073 units in Talmon, near Ramallah.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751176"
+  },
+  {
+   "title": "Liberman names Ayelet Shaked as first female director-general of Israel's Defense Ministry",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T06:07:11Z",
+   "summary": "Shaked will be the first woman to hold the position, which is usually held by a senior military officer who has left the IDF.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3676,w_5514/751209"
   },
   {
    "title": "Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers",
@@ -52,7 +60,7 @@
    "title": "Israeli documentary ‘NAZA,’ which accuses IDF of targeting civilians, shortlisted for Oscar",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXh0R3kxTEJqVlg1RjluM092Z1ZzSm1td1RJLXUzRmhpZFI5SUlpaXI3OWp3ZHBNcmdmNjhRc2JnX09OelB2cW5xMVZtQUc1UDdqbGViVUFoMzJXSHNmNW9wWWFRNC1pQmc0MDFoZEp5cXd6Sml0TGk3dEJ1ajl0RkhSZF9VUWRMZHhod044UWlmWVRXUWl6VG5vdW03NkdlLUNTNTJwU1dUelVFVEF6dzlQa1dBNG5fbjdFWVdIWXVUMXZ1dGZqSXNB",
    "source": "The Pittsburgh Jewish Chronicle",
-   "published": "2026-12-16T23:50:34Z",
+   "published": "2026-12-16T23:50:50Z",
    "summary": ""
   },
   {
@@ -84,16 +92,17 @@
    "source": "Times of Israel",
    "published": "2026-12-16T22:20:03Z",
    "summary": ""
-  },
-  {
-   "title": "10 arrested as rioters block roads, target Arab drivers in north; Golan slams ‘Jewish terror’",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObVJCUnoxZEIwY2tXa0tiSDdxYnZpVUMzNi14V1VacXhzNHJaR25lanR4Wjk3a0t2MzVFdWZKTHl1dTAzZ2FZQ252cHVsRlUtZHZadXN2Z0s0R1BFd2NkU1kxRjYxM0tuSVpfRmxoRlotS25ZczczVjd0RlBSOGhrTWFxd3hhZWM1eTRfUkM5akZ6Mnh3TTlrRWJqd2cyOHJnMTdWS1VUZ0JnejEzaWpBQjZUMXNMbk9zdnpfSEVGY1Rmd1RQcXNqUFVFLU9MdzBp",
-   "source": "Times of Israel",
-   "published": "2026-12-16T21:45:03Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "source": "BBC News",
+   "published": "2026-12-17T06:10:50Z",
+   "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg"
+  },
   {
    "title": "Italy’s family-run Beretta marks 500 years",
    "url": "https://abcnews.com/International/wireStory/italys-family-run-beretta-marks-500-years-venetian-138996585",
@@ -101,14 +110,6 @@
    "published": "2026-12-17T05:32:26Z",
    "summary": "Beretta, the world’s oldest gunmaker, celebrates its 500th anniversary this year",
    "image": "https://s.abcnews.com/images/International/wirestory_484d31f7fb7b8e9ce1e23e9e63039728_16x9_1600.jpg"
-  },
-  {
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-   "source": "BBC News",
-   "published": "2026-12-17T05:07:15Z",
-   "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg"
   },
   {
    "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
@@ -325,6 +326,48 @@
    "published": "2026-12-16T01:58:26Z",
    "summary": "Iran claims its armed forces have orders to break the U.S. blockade of ports in the Strait of Hormuz, and Mohsen Rezaei touted new aircraft technology.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/Mohsen-Rezaei.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "U.S. government presses forward with deportations to Iran amid ongoing war",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUGM2dzVLM2FBRktFQk1GZWdrbWpFRzZSRzhKOVlFMjdEZ1JXY1Q1LV9nZ1ZWbWpWVXVEcDRXRFBZQkF2TTlReUZnSHNQYjJJdEN6SGZEMU42RnQwUGlhVkNqdVJyTHZGaUhNSW52TGFmSUppbU1SWHZ6VC10bjRTX01PbHNNZFZmZXQtTjcyaTBUY0hwUEZCUG0wSXc3enNMTXhBZWtQOW0",
+   "source": "NBC News",
+   "published": "2026-12-16T01:50:00Z",
+   "summary": ""
+  },
+  {
+   "title": "US government presses forward with deportations to Iran amid ongoing war",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ",
+   "source": "AP News",
+   "published": "2026-12-15T22:43:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp",
+   "source": "CNN",
+   "published": "2026-12-15T19:18:00Z",
+   "summary": ""
+  },
+  {
+   "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
+   "source": "Politico",
+   "published": "2026-12-15T01:37:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw",
+   "source": "AP News",
+   "published": "2026-12-14T19:29:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw",
+   "source": "CNN",
+   "published": "2026-12-14T13:06:56Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -1375,7 +1418,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T05:57:03Z",
+ "hazardsAt": "2026-12-17T06:12:46Z",
  "warnings": [],
- "checked": "2026-12-17T05:57:03Z"
+ "checked": "2026-12-17T06:12:46Z"
 }
