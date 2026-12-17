@@ -61,18 +61,31 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
 ## 4. Lock after the 2027 window
 - After Aug 30, 2027: if no qualifying covenant was confirmed in Aug 14–30, 2027, set the reading to 0 (fully toward 2028), set the "window-2027" checkpoint to "missed", and keep it at 0 from then on. Reason: "2027 window passed without a qualifying covenant; meter locked to 2028."
 
-## 5. The covenant test (set by Richard, Dec 16, 2026; criteria from Paper B, Section IX, unchanged)
+## 5. The covenant test (set by Richard, Dec 16, 2026; criteria from Paper B, Section IX; threshold of three of five set Dec 17, 2026)
 The meter decides for itself whether a signed agreement is the covenant of Daniel 9:27. No one sets this by hand, and it must keep working with no one there to check it.
 - When a scan finds reporting that a multi-party agreement involving Israel has been concluded, signed or confirmed, it tests that agreement against the five criteria in the "covenant" object of checkpoints.json (C1 Instrument, C2 Confirmer, C3 Plurality, C4 Israel, C5 Character) and records the result there. Keep the object's format.
 - A criterion is marked "met" only on reporting by more than one major outlet, with each source added to its "evidence" list as {"text", "url"}. If reporting shows a criterion is not satisfied, mark it "not met" with the source. Anything unreported stays "open". Rumours, single-source and partisan reports change nothing.
 - C2 needs Donald J. Trump to confirm it personally: his own signature or his own public act of confirmation. An envoy, the Secretary of State or an autopen does not count.
 - The date ("date", YYYY-MM-DD) is the day the agreement's completion is announced. A qualifying date falls in Aug 14–30, 2027 or Sep 2–18, 2028; set "window" to "2027" or "2028". An agreement completed outside both windows is never the covenant: record it in "note" and leave the status at "watching".
-- "status":
+- "status" (threshold set by Richard, Dec 17, 2026: three of the five criteria are enough):
   - "watching": no agreement under test (the default).
-  - "candidate": an agreement completed inside a window, with no criterion "not met" and at least one still "open" (usually C5, which may be met by a linked process up to 30 days after the window). Fill "title" and "date".
-  - "confirmed": all five criteria "met" and the date inside a window. Set "midpoint" to the date plus 1,260 days (YYYY-MM-DD).
-- On "confirmed" in the 2027 window, set the reading to 100 (rule 3a) and set the "window-2027" checkpoint to "met". On "confirmed" in the 2028 window the reading stays at 0 (fully 2028). Say so in the reason: "Covenant confirmed: all five criteria met. The count to the midpoint has begun."
-- A candidate that fails (a criterion "not met", or C5 still "open" after its deadline) goes back to "watching", with one line in "note" saying what failed.
+  - "candidate": an agreement completed inside a window with fewer than three criteria "met" so far, where three can still be reached (those "met" plus those "open" come to three or more). Fill "title" and "date".
+  - "confirmed": the date is inside a window and at least three of the five criteria are "met", one of which must be C1 (without a concluded instrument there is nothing signed and no date). Set "midpoint" to the date plus 1,260 days (YYYY-MM-DD). Do not wait for the other criteria. Keep testing them on later scans and record each as "met" or "not met" when the reporting allows, so the page shows honestly which were met and which were not. A criterion later marked "not met" does not undo the confirmation while three remain "met".
+- On "confirmed" in the 2027 window, set the reading to 100 (rule 3a) and set the "window-2027" checkpoint to "met". On "confirmed" in the 2028 window the reading stays at 0 (fully 2028). Say so in the reason, with the true count: "Covenant confirmed: four of the five criteria met. The count to the midpoint has begun."
+- A candidate goes back to "watching", with one line in "note" saying what failed, when three can no longer be reached, or when 30 days have passed since the window closed and fewer than three are "met".
+- Reading these rules (added Dec 17, 2026, after a rehearsal with invented reports showed where a scan could read them two ways):
+  - Which agreements are tested: any agreement Israel is a party to with one or more other states or governing bodies, two-party agreements included, once reporting says it is concluded inside a window.
+  - Concluded means signed, or formally announced as complete with its final text. An "agreement in principle", a framework still being negotiated, or a signing expected later is not concluded: C1 stays "open" and nothing is put under test. If C1 is ever "not met", the agreement is not a candidate.
+  - The date is the day the instrument is signed or its completion is announced, whichever the reporting gives. If both are given and differ, use the day completion is announced (Paper B).
+  - A major outlet is an established news organisation doing its own reporting (for example Reuters, AP, AFP, BBC, Times of Israel, Jerusalem Post, Ynet, Haaretz, CNN, Fox News, Bloomberg, the New York Times, the Wall Street Journal). Blogs, social posts, video channels and sites that only repeat others do not count.
+  - Each criterion needs more than one major outlet that itself states the fact that criterion needs. A second outlet that reports the same signing but does not state that fact does not count for that criterion. "Not met" needs the same standard. Begin each evidence "text" with the outlet's name.
+  - Silence is "open", not "not met". C2 is "not met" only when more than one major outlet reports that someone else signed or confirmed in his place. Welcoming, praising or announcing an agreement, or a statement from the press office, is not his personal confirmation.
+  - C5's linked process must itself be concluded (signed or announced complete) by the deadline. Talks still under way leave C5 "open".
+  - Marks can change on later reporting, in either direction, until 30 days after the window closes. After that they stand.
+  - An agreement completed outside both windows: write one line in "note" and change nothing else in the object.
+  - When the status goes back to "watching", set every criterion back to "open" with empty evidence and clear "title", "date", "window" and "midpoint", keeping the one-line "note", so a later agreement starts clean.
+  - On "confirmed", also set "met_on" on the "window-2027" checkpoint to the covenant date. This is the one checkpoint entry still written after confirmation.
+  - If a criterion changes after confirmation, update the record only. The reading does not change and no new reason is written.
 - A confirmed covenant is withdrawn only if more than one major outlet reports that the agreement was never concluded. Say so in the reason.
 
 ## 6. After the covenant
