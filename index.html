@@ -2032,7 +2032,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     var done = 0; if (steps[0] && steps[0].status === 'met') { done = 1; if (revealed) { done = 2; if (steps[2] && steps[2].status === 'met') done = 3; } }
     var unit = E('div', 'cm-unit'); unit.setAttribute('aria-label', 'Rapture Meter');
     unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + rpFace(done) + '</div><div class="cm-plate"></div></div></div>';
-    unit.querySelector('.cm-plate').textContent = RP.plate || '2 TH 2:1–3 RAPTURE METER';
+    unit.querySelector('.cm-plate').textContent = RP.plate || '2 TH 2:1 RAPTURE METER';
     var big = E('div', 'rp-read'); big.append(E('b', '', done + ' of 3'), E('span', '', done === 1 ? 'The falling away is under way. Watching for the revealing.' : done === 2 ? 'The man of sin revealed. The gathering comes next, before the wrath.' : 'steps in Paul’s order'));
     unit.append(big); rview.append(unit);
     var cxr = excerptCard('rapture'); if (cxr) rview.append(cxr);
