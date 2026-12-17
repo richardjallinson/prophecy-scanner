@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:30:29Z",
+ "updated": "2026-12-17T02:46:15Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -23,6 +23,14 @@
    "published": "2026-12-17T01:44:01Z",
    "summary": "Shortly after, Saudi Arabia issued an alert for a potential attack in the Eastern Province and removed the threat shortly after.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_6308,w_9930/751200"
+  },
+  {
+   "title": "Northwestern University-affiliated hospital denies doctor was dismissed for work in Gaza",
+   "url": "https://www.jpost.com/diaspora/article-918473",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T01:20:45Z",
+   "summary": "A hospital spokesperson said the decision wasn't based \"on where Dr. Attar conducted his personal humanitarian activities.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_824,w_1024/751198"
   },
   {
    "title": "Knesset officially repeals Shlomo Karhi's Broadcasting Law",
@@ -82,17 +90,17 @@
    "source": "Times of Israel",
    "published": "2026-12-16T21:40:00Z",
    "summary": ""
-  },
-  {
-   "title": "UN Security Council fails to break deadlock over UN chief",
-   "url": "https://www.jpost.com/international/article-918460",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T21:26:21Z",
-   "summary": "The 15-member Security Council has until December 31 to avoid becoming leaderless, which has happened only once in its 81-year history.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1280,w_1920/751179"
   }
  ],
  "world": [
+  {
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "source": "Fox News",
+   "published": "2026-12-17T02:39:07Z",
+   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire, as Donald Trump presses Volodymyr Zelenskyy to vote during wartime.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/zelenskyy-trump-russian-oil-attacks.jpg?ve=1&tl=1"
+  },
   {
    "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
    "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
@@ -168,14 +176,6 @@
    "source": "NPR",
    "published": "2026-12-16T23:35:16Z",
    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats"
-  },
-  {
-   "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
-   "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
-   "source": "Fox News",
-   "published": "2026-12-16T23:14:34Z",
-   "summary": "Mike Huckabee met Gadi Eisenkot in Jerusalem ahead of the new Israeli prime minister's first Mar-a-Lago meeting with Donald Trump later this month.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/eisenkot-huckabee.png?ve=1&tl=1"
   },
   {
    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
@@ -460,6 +460,14 @@
    "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T154115Z_1277247358_RC219PATFLSA_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x683.jpg"
   },
   {
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "source": "Fox News",
+   "published": "2026-12-17T02:39:07Z",
+   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire, as Donald Trump presses Volodymyr Zelenskyy to vote during wartime.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/zelenskyy-trump-russian-oil-attacks.jpg?ve=1&tl=1"
+  },
+  {
    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
    "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
    "source": "BBC News",
@@ -529,14 +537,6 @@
    "summary": ""
   },
   {
-   "title": "China says Trump told Xi US is 'willing to export more chips'",
-   "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
-   "source": "Fox News",
-   "published": "2026-12-16T15:22:37Z",
-   "summary": "China claims Donald Trump offered to export more U.S. chips to Beijing during their G20 summit dinner, an assertion the White House has yet to confirm.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-xi-dinner-12-16-26.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
    "source": "CNN",
@@ -593,17 +593,17 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/42230b9d-3aa8-48b7-9680-c5c281208dd4/thumbnail/1200x630/e324e763ca23a59786861e9404bc6170/cbsn-fusion-state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year-thumbnail.jpg"
   },
   {
+   "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg",
+   "source": "AP News",
+   "published": "2026-12-16T22:22:00Z",
+   "summary": ""
+  },
+  {
    "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ",
    "source": "AP News",
    "published": "2026-12-16T21:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc",
-   "source": "AP News",
-   "published": "2026-12-16T21:31:00Z",
    "summary": ""
   },
   {
@@ -645,8 +645,24 @@
   "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/Mohsen-Rezaei.jpg?ve=1&tl=1",
   "https://www.jpost.com/israel-news/article-918368": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740980",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751065",
-  "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223835Z_72420845_RC2L8PAP0295_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
+  "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223835Z_72420845_RC2L8PAP0295_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+  "https://ca.news.yahoo.com/ai-agents-now-dig-everything-090000799.html": "https://s.yimg.com/lo/mysterio/api/c188988fe2b924c98b7f186a0848dac4f6822e422230e97ce7d4c28d9d5b941b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbc.ca%2F13534eff5dd6c2d581ef98f1222c8c10.jpg",
+  "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+  "https://www.jpost.com/israel-news/article-918384": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751076",
+  "https://www.ynetnews.com/article/skolxjkwmx": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/rJeoF1kJbQe/rJeoF1kJbQe_0_837_1558_877_0_large.jpg",
+  "https://www.bbc.co.uk/news/articles/cq1436k00yvlo": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+  "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/458446db-7c3f-4d99-be6d-dae7a817ca1d/thumbnail/1200x630/ca9a28c01b3546101938dca6c490c10a/gettyimages-2277076779.jpg",
+  "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+  "https://www.jpost.com/international/article-918342": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751022",
+  "https://www.jpost.com/middle-east/article-918339": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/746999",
+  "https://thedefensepost.com/2026/12/15/iran-strike-us-warships": "https://thedefensepost.com/wp-content/uploads/2026/12/iran-strike-us-warships-blockade-0.jpg",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918273": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750194",
+  "https://www.i24news.tv/en/news/israel/politics/artc-knesset-repeals-law-curbing-attorney-general-s-powers-before-it-takes-effect": "https://cdn.i24news.tv/uploads/e5/3f/0c/c1/78/b9/5d/bf/f7/00/5a/a3/a4/0d/39/fc/e53f0cc178b95dbff7005aa3a40d39fc.jpg"
  },
+ "noImage": [
+  "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority",
+  "https://www.yahoo.com/news/politics/articles/trump-says-open-regulation-ai-215926483.html"
+ ],
  "notes": {
   "israel": "Israel has approved about 1,000 new homes in the West Bank, the Post reports, the first such step under Eisenkot. Riyadh's reported price for peace is a Palestinian state on that same land.",
   "iran": "Iran's Guards say four oil tankers are burning in the Strait of Hormuz, the Post reports. The claim is unconfirmed. War and oil are the kind of pressure a wider deal would be offered to relieve.",
@@ -688,9 +704,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -706,7 +719,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.8
+    ],
+    [
+     -165.2,
+     -11.4
+    ],
+    [
+     -165.7,
+     -10.5
+    ],
+    [
+     -165.9,
+     -10.3
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001353",
@@ -722,7 +785,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -794,7 +1051,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -810,7 +1125,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -826,7 +1167,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -842,7 +1213,105 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     -158.9,
+     -8.4
+    ],
+    [
+     -160.1,
+     -8.1
+    ],
+    [
+     -161.0,
+     -8.5
+    ],
+    [
+     -162.6,
+     -8.9
+    ],
+    [
+     -163.5,
+     -9.1
+    ],
+    [
+     -163.8,
+     -9.6
+    ],
+    [
+     -164.0,
+     -10.2
+    ],
+    [
+     -163.8,
+     -10.3
+    ],
+    [
+     -163.2,
+     -10.6
+    ],
+    [
+     -162.8,
+     -10.7
+    ],
+    [
+     -162.6,
+     -11.1
+    ],
+    [
+     -162.8,
+     -11.0
+    ],
+    [
+     -163.5,
+     -11.4
+    ],
+    [
+     -163.9,
+     -11.3
+    ],
+    [
+     -164.2,
+     -11.5
+    ],
+    [
+     -164.7,
+     -11.6
+    ],
+    [
+     -165.2,
+     -11.8
+    ],
+    [
+     -165.6,
+     -11.9
+    ],
+    [
+     -166.8,
+     -11.9
+    ],
+    [
+     -167.6,
+     -11.6
+    ],
+    [
+     -167.9,
+     -11.7
+    ],
+    [
+     -168.4,
+     -11.8
+    ],
+    [
+     -168.8,
+     -11.8
+    ],
+    [
+     -169.6,
+     -11.9
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001351",
@@ -858,10 +1327,72 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-17T02:12:58Z",
+ "hazardsAt": "2026-12-17T02:46:15Z",
  "warnings": [],
- "checked": "2026-12-17T02:30:29Z"
+ "checked": "2026-12-17T02:46:15Z"
 }
