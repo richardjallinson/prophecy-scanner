@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:22:25Z",
+ "updated": "2026-12-17T04:38:07Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -728,9 +728,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -1152,33 +1149,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1194,37 +1165,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1354,72 +1295,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-17T03:34:44Z",
+ "hazardsAt": "2026-12-17T04:38:07Z",
  "warnings": [],
- "checked": "2026-12-17T04:22:25Z"
+ "checked": "2026-12-17T04:38:07Z"
 }
