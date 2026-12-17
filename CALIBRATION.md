@@ -103,6 +103,7 @@ The meter decides for itself whether a signed agreement is the covenant of Danie
 - Once the status is "confirmed" the reading no longer moves and rules 1 to 4 stop. The website and the app change by themselves from the countdown to the window to the count of days to the midpoint, and then to the end of the seven years (2,520 days).
 - The scans keep running exactly as before: news, signs, comments and tab comments.
 - On and after the midpoint date, each scan tests the three midpoint criteria in "midpoint_criteria" (M1, M2, M3) the same way, with the same standard of evidence, and records them there.
+- On and after the midpoint date, each scan also tests the "abomination" entry in the "covenant" object (set by Richard, Dec 17, 2026): an image of Donald J. Trump set up in a rebuilt Temple (or its sanctuary) on the Temple Mount, called a desecration by the Chief Rabbinate or another recognized Jewish religious authority. Same standard of evidence: more than one major outlet, each stating it. When met, set its "status" to "met", its "date" (YYYY-MM-DD) and its "evidence". Nothing else is needed: the Antichrist Meter sits at 95 from the day the covenant is confirmed and goes to 100 by itself when this entry is "met".
 - The gospel passages on the site and the app are shown by themselves when a covenant is under test or confirmed, when a checkpoint has just been met or missed, or when the meter has moved sharply. The scans do not need to do anything for this.
 
 ## Saving

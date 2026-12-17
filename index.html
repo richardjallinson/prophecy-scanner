@@ -2110,6 +2110,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   }
   function score() {
     var sc = AC.scoring || {}, r = AC.results || {}, v = Number(sc.start || 0), parts = [];
+    // Set by Richard, Dec 17, 2026: the covenant confirmed puts the needle at 95; the image in the rebuilt Temple at the midpoint puts it at 100.
+    var covMet = (window.__cov && window.__cov.status === 'confirmed') || AC.groups.some(function (g) { return g.markers.some(function (m) { return m.id === 'covenant' && m.status === 'met'; }); });
+    var abom = window.__cov && window.__cov.abomination && window.__cov.abomination.status === 'met';
+    if (covMet) return abom ? Number(sc.abomination_set || 100) : Number(sc.covenant_set || 95);
     AC.groups.forEach(function (g) { g.markers.forEach(function (m) {
       if (m.status !== 'met') return;
       if (g.kind !== 'test') { v += Number(sc.watch_each || 0); }
