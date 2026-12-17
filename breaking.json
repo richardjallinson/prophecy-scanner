@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-17T19:19:33Z",
+ "updated": "2026-12-17T19:35:48Z",
  "items": [
   {
    "title": "Eisenkot to meet Trump in Florida during brief Tuesday visit, fly back to Israel immediately",
    "url": "https://www.jpost.com/israel-news/article-918504",
    "source": "Jerusalem Post",
    "published": "2026-12-17T11:54:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Supreme Court chief vows to ‘not be diverted’ from task of staffing Oct. 7 state inquiry",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnNLMmQ2RmFsR1FkUm0xLTB5d2EtYXljYWhsQU1mZDhWbzVzYkNmczM3Q3MtMExhajVxakRGX0lxd1NlSVhSdlNkaDE5SVU1bXdlVGQ0SENzWkFrOEFlbTZRZ3p5SlFHODh3VHhudWdGc2ljM2MxeWFuRXJVeWxrcFlmdDdTa1hkUWo2SWJDQlBrVmhvMU5JZHU5X3d5cVM4QUEwLTFQYVFVMXFEVVphYWlZQm5YN0E1STg5S3VrcjlGbUg2TUktQkozVQ",
+   "source": "Times of Israel",
+   "published": "2026-12-17T19:30:48Z",
    "summary": ""
   },
   {
@@ -53,6 +60,13 @@
    "summary": ""
   },
   {
+   "title": "Latin Patriarch of Jerusalem visits Gaza ahead of Christmas",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHNtSC1kZDYtY25mSm95bDJNLWJrNi1ZcVI5am1faXE5S2QzMVg4d2Fra2ZnS2cwamdHWkV3dTRkSUFSQ1haakxFMDVoVWE1OTh4NnBCVVNBYk9PMGNvU1A5TWowV19KZU9NTHdLNFNyOEozUHREMGVRTWY1WmMzWVNCeVUyNDJsZVJuaXB6djlqVkY3",
+   "source": "Times of Israel",
+   "published": "2026-12-17T17:16:32Z",
+   "summary": ""
+  },
+  {
    "title": "Liberman orders demolition of illegal West Bank outposts, requests list of violent settlers",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918588",
    "source": "Jerusalem Post",
@@ -74,24 +88,25 @@
    "published": "2026-12-17T16:51:59Z",
    "summary": "ITIM argued that when a candidate failed to disclose a political connection, the Religious Services Ministry never had the opportunity to consider whether they were qualified for the job.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2680,w_4020/751343"
-  },
-  {
-   "title": "France to circulate final draft resolution on UNIFIL withdrawal to UN Security Council",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVE5fd1VqS2MxOEpHTXhWRG82aHBLYXVJbzZiTGNWaEhiaHVGZ0NxWGo0ZWJPbVhSaC1ZUmRzQklXbXppdmYyV0pCcXo0N3l2a2FRZEVnYnFGQURFTl8waDRnSndkOUpUVnhHdEpULTd2X0VNTmlPbmlqQjYyQ0JKblJmNnJJZnV2OC1UQ3VfYk5NS0M2UzRodGZ4c25xQl9XaTFXZ0JXMXFqWGNqYXNoTy03Rjg4TWRLLTJBb2FvXzZ6d3hBa3BhbnA3Wlo",
-   "source": "Times of Israel",
-   "published": "2026-12-17T16:44:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Why an ambassador? Abraham Accords insider on the evolution of Israel-Morocco ties - interview",
-   "url": "https://www.jpost.com/middle-east/article-918581",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T16:40:49Z",
-   "summary": "Six years post-normalization, Morocco appointed its first ambassador to Israel. Shiri Fein Grossman explains the significance of the timing and how Morocco could become Israel’s gateway to Africa.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   }
  ],
  "world": [
+  {
+   "title": "FBI offers $10 million for alleged cartel boss on most wanted list",
+   "url": "https://www.cbsnews.com/news/fbi-10-million-reward-cartel-boss-timeshare-scam-americans/",
+   "source": "CBS News",
+   "published": "2026-12-17T19:33:21Z",
+   "summary": "Julio Cesar Montero Pinzon is accused of running a scam targeting American timeshare owners to support Jalisco New Generation Cartel.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/52c3d031-7dd5-4cd9-9f9e-4db55c237dc3/thumbnail/1200x630g8/8469757301deb9d1d725cb25bc2cf191/cartel-boss-most-wanted.jpg"
+  },
+  {
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T19:29:17Z",
+   "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+  },
   {
    "title": "Britain’s leader lays out plan to abolish the House of Lords, sparking rare intervention by King Charles",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlhsRHA1amtwVXh3OXktZTdlVnNwMUtVcy1TZmQ2aXdoMVFYb3JXbFVuc08xY0piVDNDOWxIVXVDeFRuQ093eFN4QkItVXhSa253RXlPUUtyV0NoQVA5YzV3S0thbnlWOE9ma0U3R2lWckJHUG5QUW0wV2R2QjgtZVF1QzRtblFNTWcwdFJDMUQzOWdJOXhYeTBGaDY1UGlyWFpjQk9QbUNLall2ODdDRGU1MTkyZXJBbHJMbXdUWQ",
@@ -100,26 +115,18 @@
    "summary": ""
   },
   {
+   "title": "Nigeria faces widespread electricity outage after national power grid failure",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp",
+   "source": "AP News",
+   "published": "2026-12-17T18:55:00Z",
+   "summary": ""
+  },
+  {
    "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw",
    "source": "AP News",
    "published": "2026-12-17T18:51:00Z",
    "summary": ""
-  },
-  {
-   "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g",
-   "source": "AP News",
-   "published": "2026-12-17T18:45:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-   "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
-   "source": "BBC News",
-   "published": "2026-12-17T18:36:14Z",
-   "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -154,11 +161,18 @@
    "image": "https://i.cbc.ca/ais/1.6825766,1797528517192/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3B"
   },
   {
-   "title": "House of Representatives overrides Trump veto on new Epstein bill",
+   "title": "New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUnFyQkRsUldET1FJR3NyVXdSUWhNTjE1Mk9Od1dqa3lzUVN4WUMxeE91SU02clVINkFJdE9TNzg2RnZLeHZBR1RleFRSTTRUd1lNWU5hLTBHTWpwcXhBYTBMNUFYNHFidzR6aUg3ZlpfSEhLTTRjSl91TFVoeVF2M0xVM3JKNXh4NDJCZVh6WVgtdFBlZkJqczdhSU13X1BRNnNKRkVVbjFLRG52ZlBvWnNENUdpMkE4NFVZNjhQUlVvSEU",
+   "source": "NBC News",
+   "published": "2026-12-17T17:04:57Z",
+   "summary": ""
+  },
+  {
+   "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
    "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463",
    "source": "CBC News",
    "published": "2026-12-17T16:42:54Z",
-   "summary": "The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override U.S. President Donald Trump's veto of new legislation that would force his administration to release more files related to the late sex…",
+   "summary": "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in…",
    "image": "https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3B"
   },
   {
@@ -168,21 +182,6 @@
    "published": "2026-12-17T16:18:16Z",
    "summary": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mali-military_001.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-   "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-   "source": "Fox News",
-   "published": "2026-12-17T16:10:37Z",
-   "summary": "Andy Burnham's \"Hope for Britain\" plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/andy-burnham-12-17-1.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ",
-   "source": "CNN",
-   "published": "2026-12-17T15:07:35Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -195,20 +194,26 @@
    "image": "https://s.abcnews.com/images/US/wirestory_cfddd5f48e10059fb0702b055d1d7c08_16x9_1600.jpg"
   },
   {
-   "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
-   "source": "NPR",
-   "published": "2026-12-17T19:04:18Z",
-   "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg"
-  },
-  {
    "title": "House and Senate override Trump's veto of bill to release more Epstein files",
    "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
    "source": "CBS News",
-   "published": "2026-12-17T19:03:43Z",
+   "published": "2026-12-17T19:27:36Z",
    "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/360db6c3-665d-4119-8663-aab56dd9c165/thumbnail/1200x630/fdb721d22cca4085595d22c268eb4291/gettyimages-2260273039.jpg"
+  },
+  {
+   "title": "Senate follows House in rebuffing Trump, overturning veto of Epstein disclosure bill",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWQ4cF9XUEFhVW5ueDV4UlNqSHRRVkdrSXJqSjlFSW1uVWdGVmVzNG5ESk1TaE9YRFhuTTl5NFdPV2x5Vjk1UWhZMlk2aHNZUlR5OGtHdWxwMm9GTTJsaUNoTmV3SENwTXpwWjE4Ymt5UE9LR3B0ODVPVXNlQ0NWLVRGbmdIa0hSS0VFaw",
+   "source": "Politico",
+   "published": "2026-12-17T19:05:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDRHdWRBOHF4ZTZCOUdxLTUwVUpyQXBPUlgwcnFzUkc0VjdFZmpkOS1fNnd2YzJCMFNOOXJpQ3pRRjA0cWRwVk9oSjR6cXgwUFlnOXIybEVaOExwWnktb1lsSWlfSzJtY1JGMmJoYVIxc2dtQ2xDcE9ub2duWnJadVpkbWdIUmc0UTV2bzBfQnRUcldLeWliX2xn",
+   "source": "AP News",
+   "published": "2026-12-17T18:33:00Z",
+   "summary": ""
   },
   {
    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -237,8 +242,7 @@
    "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
    "source": "CBS News",
    "published": "2026-12-17T13:45:39Z",
-   "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/0ded88de-6754-4f66-b03b-8db05dfa5f4e/thumbnail/1200x630/16c84352c10e6eff954948cd414ac1d6/ap26343396283987.jpg"
+   "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say."
   },
   {
    "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
@@ -435,6 +439,13 @@
    "image": "https://s.abcnews.com/images/International/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9_1600.jpg"
   },
   {
+   "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB",
+   "source": "NBC News",
+   "published": "2026-12-17T18:50:11Z",
+   "summary": ""
+  },
+  {
    "title": "Finland says Russian intelligence targeted government workers’ Signal accounts",
    "url": "https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921",
    "source": "ABC News",
@@ -447,13 +458,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93",
    "source": "NBC News",
    "published": "2026-12-17T13:03:17Z",
-   "summary": ""
-  },
-  {
-   "title": "U.S. and China working to extend trade truce, Beijing says",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
-   "source": "NBC News",
-   "published": "2026-12-17T10:21:32Z",
    "summary": ""
   },
   {
@@ -527,19 +531,20 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
   },
   {
-   "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-   "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-   "source": "CBS News",
-   "published": "2026-12-17T19:14:22Z",
-   "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg"
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T19:29:17Z",
+   "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
   },
   {
-   "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw",
-   "source": "AP News",
-   "published": "2026-12-17T18:51:00Z",
-   "summary": ""
+   "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "source": "CBS News",
+   "published": "2026-12-17T19:25:32Z",
+   "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/1823b850-585e-4119-9015-1f523957144d/thumbnail/1200x630/4dbc40dd54e3c376cd68c5d58e03807a/ap26351530123590.jpg"
   },
   {
    "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
@@ -549,25 +554,10 @@
    "summary": ""
   },
   {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "source": "NPR",
-   "published": "2026-12-17T18:25:13Z",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
-  },
-  {
    "title": "Key Democrat presses DOJ, FBI on impact of Nvidia’s donations to Trump projects",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDR2TzNoVkhvVG1xbGpCNEpGamplZ2RjTXV0LWdwYlVnZjRXZ0FpbmdESVVuSndYSWVQcHJXd0s4WFZwU3RpNWZqSjdSUXp5Z2FKTEtqMmplTUsxS2NaOEpYQzNXOU9pV3A4dTRhZl9icjdpeVhNN253dktIdDQ1MUJWRUx0RkVIdnVjWTVhdTBJUEVtTng3d2hLVm9WVUNWOUlOU2RpTEpreWZPdEpLMnVqVmFKS005TjdXSk53",
    "source": "NBC News",
    "published": "2026-12-17T17:04:46Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU",
-   "source": "CNN",
-   "published": "2026-12-17T09:22:45Z",
    "summary": ""
   },
   {
@@ -853,7 +843,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001355",
@@ -959,37 +1143,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1184,7 +1338,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T19:19:33Z",
+ "hazardsAt": "2026-12-17T19:35:48Z",
  "warnings": [],
- "checked": "2026-12-17T19:19:33Z"
+ "checked": "2026-12-17T19:35:48Z"
 }
