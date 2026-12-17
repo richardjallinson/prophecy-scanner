@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:25:11Z",
+ "updated": "2026-12-17T01:40:51Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -58,7 +58,7 @@
    "summary": ""
   },
   {
-   "title": "Israel greenlights new settlement construction for first time under Eisenkot government",
+   "title": "In a first under Eisenkot, Israel advances plans for over 3,000 settlement homes",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3daRWc0Q1lYUlZjc1l0S3AzR2lXbTZmMFZLUGZXZ0FVZV81YkJMNS11dmUzWWxDd1pPWU5Zal85Rm5GSkp4Z1JTS2xwWERoSVdQWVRlajdGTHR2emZMb3hMMFBpZ2RJNGJpTkt5eEZxWmFHRmVKRHBDMnpRcnY3eF92aENLMF82M2M1X29Pb1FuSTlaVXVTTERTRmlEbVp3TmlxdnU1ZWNHTDJFVWVTSlBvQ0hIRlBkSmc",
    "source": "Times of Israel",
    "published": "2026-12-16T21:40:00Z",
@@ -88,6 +88,13 @@
  ],
  "world": [
   {
+   "title": "Young Africans hired to play video games for Chinese players",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+   "source": "BBC News",
+   "published": "2026-12-17T01:28:36Z",
+   "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game."
+  },
+  {
    "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
    "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914",
    "source": "CBC News",
@@ -95,11 +102,11 @@
    "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war."
   },
   {
-   "title": "Trump Turkey F-35 deal faces years of delays as expert warns over Israel’s military edge",
+   "title": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
    "url": "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
    "source": "Fox News",
    "published": "2026-12-17T01:07:48Z",
-   "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert says, warning it could erode Israel's military edge."
+   "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge."
   },
   {
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -130,13 +137,6 @@
    "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there."
   },
   {
-   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
-   "source": "BBC News",
-   "published": "2026-12-17T00:30:57Z",
-   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
-  },
-  {
    "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGNTWVo1MmM4YjFCSmJZeU5SZHpUZF9mcm11QUktNDhhZXBQb25FM1VzNXQyUG1TTkJJbTJGVnpDcjY0UjlMWUZOVElFWTkycXZlbnpLRXp1X1dMdGdmeVJrN3M4QVNnTU1fek9mdTZRYWFKQ1ppZ2YtdGdvUHcyS0RIRk5BbzFVQ1VYZkJWRl9FdVE0RTZaZndR",
    "source": "AP News",
@@ -165,11 +165,11 @@
    "summary": ""
   },
   {
-   "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
-   "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
-   "source": "CBC News",
-   "published": "2026-12-16T21:00:00Z",
-   "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late…"
+   "title": "How Edible Arrangements is dealing with the cost of tariffs",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR",
+   "source": "NBC News",
+   "published": "2026-12-16T21:08:25Z",
+   "summary": ""
   }
  ],
  "trump": [
@@ -638,9 +638,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -1104,7 +1101,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1299,7 +1326,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T00:52:59Z",
+ "hazardsAt": "2026-12-17T01:40:51Z",
  "warnings": [],
- "checked": "2026-12-17T01:25:11Z"
+ "checked": "2026-12-17T01:40:51Z"
 }
