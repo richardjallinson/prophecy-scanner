@@ -471,6 +471,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-chips" id="set-font" role="group" aria-label="Font"></div>
       <h3>Open the app on</h3>
       <div class="cm-chips" id="set-start" role="group" aria-label="Opening tab"></div>
+      <h3 id="set-meter-h" style="display:none">Open the meter on</h3>
+      <div class="cm-chips" id="set-meter" role="group" aria-label="Opening meter" style="display:none"></div>
       <h3>News pictures</h3>
       <div class="cm-chips" id="set-pics" role="group" aria-label="News pictures"></div>
       <h3>Updates</h3>
@@ -765,7 +767,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   document.querySelectorAll('.cm-tab').forEach(b => b.addEventListener('click', () => { show(b.getAttribute('data-tab')); }));
 
   /* ---------- settings, refresh ---------- */
-  const PREF_KEY = 'ps-settings', PREF_DEF = {size: 'm', font: 'sans', start: 'meter', auto: 'on', pics: 'on'};
+  const PREF_KEY = 'ps-settings', PREF_DEF = {size: 'm', font: 'sans', start: 'meter', auto: 'on', pics: 'on', meter: 'covenant'};
   let PREF = {...PREF_DEF};
   try { Object.assign(PREF, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch {}
   const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(PREF)); } catch {} };
@@ -789,6 +791,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     chipRow('set-size', 'size', [['s', 'Small'], ['m', 'Normal'], ['l', 'Large'], ['xl', 'Extra large']]);
     chipRow('set-font', 'font', [['sans', 'Standard'], ['serif', 'Serif (book style)']]);
     chipRow('set-start', 'start', [['meter', 'Meter'], ['breaking', 'Breaking'], ['news', 'News'], ['signs', 'Signs']]);
+    chipRow('set-meter', 'meter', [['covenant', 'Covenant Meter'], ['antichrist', 'Antichrist Meter']]);
     chipRow('set-pics', 'pics', [['on', 'Show pictures'], ['off', 'Text only']]);
     chipRow('set-auto', 'auto', [['on', 'Refresh every 5 minutes'], ['off', 'Only when I tap refresh']]);
   }
@@ -1903,7 +1906,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     view.replaceChildren();
     var val = score();
     var unit = E('div', 'cm-unit'); unit.setAttribute('aria-label', 'Antichrist Meter');
-    unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + dial(val) + '</div><div class="cm-plate">THE ANTICHRIST</div></div></div>';
+    unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + dial(val) + '</div><div class="cm-plate">2 TH 2:9 ANTICHRIST METER</div></div></div>';
     var big = E('div', 'ac-read');
     big.append(E('b', val > 0 ? 'pos' : val < 0 ? 'neg' : '', val === 0 ? '0' : Math.abs(val) + (val > 0 ? ' ✓' : ' ✗')), E('span', '', val > 0 ? 'toward the green check' : val < 0 ? 'toward the red X' : 'in the middle'));
     unit.append(big);
@@ -1945,7 +1948,12 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   }
   fetch('antichrist.json?t=' + Date.now(), {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (j) {
     AC = j; if (!(j.public || preview)) return;
+    // Opens on the Covenant Meter unless Settings says otherwise.
+    var want = 'covenant';
+    try { want = (JSON.parse(localStorage.getItem('ps-settings') || '{}').meter) || 'covenant'; } catch (e) {}
+    ['set-meter-h', 'set-meter'].forEach(function (id) { var e = document.getElementById(id); if (e) e.style.display = ''; });
     sw.style.display = ''; chips(); draw();
+    if (want === 'antichrist') { cur = 'antichrist'; sec.classList.add('ac'); view.style.display = ''; chips(); }
   }).catch(function () {});
 })();
 </script>
