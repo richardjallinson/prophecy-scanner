@@ -380,6 +380,12 @@ body::before{background:#020f25}
 @media (prefers-reduced-motion:reduce){.cov-alert{animation:none}}
 .tb-plate{background:linear-gradient(180deg,#5a1410,#2a0806)!important;color:#ffe3df!important}
 .tb-verse{margin-top:12px}
+.eoa-plate{background:linear-gradient(180deg,#3a2a06,#1a1203)!important;color:#ffe9a8!important}
+.eoa-cp{padding:10px 0;border-top:1px solid #22324f}.eoa-cp:first-of-type{border-top:0}
+.eoa-cp h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin:0;font-size:16px;color:#f3ede0}
+.eoa-cp p{margin:3px 0 0;font-size:13px;color:#c9ccd1}
+.eoa-cp q{display:block;font-family:Georgia,serif;font-style:italic;color:#e4e7ec;font-size:14px;margin:4px 0;quotes:"\201C" "\201D"}
+.eoa-cp q+b{display:block;color:#e8857a;font-size:12px}
 .rp-alert{background:linear-gradient(180deg,#8f1d17,#4d0c08);border-color:#f5c542;animation-duration:1.8s}.rp-alert b{color:#ffd76a}.rp-alert i{font-style:italic;font-weight:600}
 .cov-c{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px solid #22324f;font-size:14px;color:#c9ccd1}
 .cov-c b{flex:none;width:22px;height:22px;border-radius:50%;text-align:center;line-height:22px;font-size:13px;background:#22324f;color:#b3b9c2}
@@ -575,6 +581,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     <div class="cm-chips" id="meter-switch" role="group" aria-label="Choose a meter" style="display:none"></div>
     <div id="ac-view" style="display:none"></div>
     <div id="rp-view" style="display:none"></div>
+    <div id="end-view" style="display:none"></div>
     <div id="tb-view" style="display:none"></div>
     <div class="cm-unit" aria-label="Daniel 9:27 Covenant Meter">
       <div class="cm-bezel">
@@ -1019,20 +1026,94 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     s += `<g class="cm-needle" transform="rotate(${deg} ${CX} ${CY})"><line x1="${CX}" y1="${CY}" x2="${CX}" y2="${CY - R + 115}" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="${CX}" y1="${CY - R + 115}" x2="${CX}" y2="${CY - R + 8}" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="${CX}" cy="${CY}" r="10" fill="#121212"/></g>`;
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Tribulation Meter: day ${day} of 2,520">${s}</svg>`;
   }
+  const EOA = [[1260, 'End of the seven years', 'Revelation 12:6', 'And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.'],
+    [1290, 'The 1,290 days', 'Daniel 12:11', 'And from the time that the daily sacrifice shall be taken away, and the abomination that maketh desolate set up, there shall be a thousand two hundred and ninety days.'],
+    [1335, 'Blessed is he that waiteth', 'Daniel 12:12', 'Blessed is he that waiteth, and cometh to the thousand three hundred and five and thirty days.']];
+  /* The End of the Age count: from the day the scans record the abomination in the Temple ("abomination" in checkpoints.json). */
+  function eoaClock() {
+    const ab = COV && COV.abomination; if (!covOn() || !ab || ab.status !== 'met' || covDay(ab.date) == null) return null;
+    const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), A = covDay(ab.date);
+    const e = Math.max(0, Math.round((t - A) / 864e5)), next = EOA.find(c => c[0] >= e) || null;
+    const off = Math.round((A - (covDay(COV.date) + 1260 * 864e5)) / 864e5);
+    return {A, e, next, off, toNext: next ? next[0] - e : null};
+  }
+  function eoaSVG(e) {
+    const xs = [110, 330, 570, 790], y = 222, F = 'font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif"', nodes = [0, 1260, 1290, 1335];
+    let s = `<text x="450" y="70" font-size="40" font-weight="800" fill="#14306a" text-anchor="middle" letter-spacing="1" ${F}>DANIEL 12:11–12</text>`;
+    s += `<line x1="${xs[0]}" y1="${y}" x2="${xs[3]}" y2="${y}" stroke="#b9ad8a" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 26"/>`;
+    let px = xs[3];
+    for (let i = 0; i < 3; i++) { if (e <= nodes[i + 1]) { px = xs[i] + (xs[i + 1] - xs[i]) * (e - nodes[i]) / (nodes[i + 1] - nodes[i]); break; } }
+    s += `<line x1="${xs[0]}" y1="${y}" x2="${px}" y2="${y}" stroke="#b3261e" stroke-width="14" stroke-linecap="round"/>`;
+    const lab = [['ABOMINATION', 'Day 0'], ['1,260', 'Rev 12:6'], ['1,290', 'Dan 12:11'], ['1,335', 'Dan 12:12']];
+    const nextI = nodes.findIndex(n => n > e);
+    xs.forEach((x, i) => {
+      const met = e >= nodes[i], nx = i === nextI;
+      const fill = i === 0 ? '#b3261e' : met ? '#2e9d4f' : '#fbf5df', ring = i === 0 ? '#7a1410' : met ? '#1f7a3b' : nx ? '#c9a24a' : '#8a8577';
+      s += `<circle cx="${x}" cy="${y}" r="58" fill="${fill}" stroke="${ring}" stroke-width="${nx ? 10 : 6}"/>`;
+      if (i === 0) s += `<text x="${x}" y="${y + 20}" font-size="56" font-weight="800" fill="#fff" text-anchor="middle" ${F}>!</text>`;
+      else if (met) s += `<polyline points="${x - 27},${y + 2} ${x - 7},${y + 24} ${x + 30},${y - 22}" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`;
+      else s += `<text x="${x}" y="${y + 20}" font-size="56" font-weight="800" fill="${nx ? '#a8801f' : '#8a8577'}" text-anchor="middle" ${F}>${i}</text>`;
+      s += `<text x="${x}" y="${y + 108}" font-size="${i === 0 ? 25 : 31}" font-weight="800" fill="#1a1a1a" text-anchor="middle" ${F}>${lab[i][0]}</text>`;
+      s += `<text x="${x}" y="${y + 146}" font-size="26" font-weight="600" fill="#5a5146" text-anchor="middle" ${F}>${lab[i][1]}</text>`;
+    });
+    return `<svg viewBox="0 0 900 470" role="img" aria-label="End of the Age Meter: day ${e} since the abomination">${s}</svg>`;
+  }
+  function drawEnd() {
+    const ev = document.getElementById('end-view'), k = eoaClock(); if (!ev) return;
+    ev.replaceChildren(); if (!k) { ev.style.display = 'none'; return; }
+    const unit = el('div', 'cm-unit'); unit.setAttribute('aria-label', 'End of the Age Meter');
+    unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + eoaSVG(k.e) + '</div><div class="cm-plate eoa-plate">DANIEL 12:12 END OF THE AGE METER</div></div></div>';
+    const st = el('div', 'cm-stats'), stat = (big, lab) => { const d = el('div', 'cm-stat'); d.append(el('b', '', big), el('span', '', lab)); st.append(d); };
+    stat(nf(Math.min(k.e, 1335)), 'days since the abomination');
+    if (k.next) { stat(k.toNext === 0 ? 'Today' : nf(k.toNext), k.toNext === 0 ? 'day ' + nf(k.next[0]) : 'days to day ' + nf(k.next[0])); const gd = new Date(k.A + k.next[0] * 864e5); stat(gd.toLocaleDateString('en-US', {timeZone: 'UTC', month: 'short', day: 'numeric'}), gd.getUTCFullYear() + ' · ' + k.next[2]); }
+    else { stat('All', 'checkpoints reached'); stat('1,335', 'Daniel 12:12'); }
+    unit.append(st);
+    const lead = 'Counted from ' + covPretty(k.A) + ', the day the abomination of desolation was recorded in the Temple. ';
+    unit.append(el('p', 'cm-note', lead + (k.off === 0 ? 'That is day 1,260 counted from the signing, as expected.' : 'That is ' + nf(Math.abs(k.off)) + (Math.abs(k.off) === 1 ? ' day ' : ' days ') + (k.off < 0 ? 'before' : 'after') + ' day 1,260 counted from the signing (' + covPretty(covDay(COV.date) + 1260 * 864e5) + ').')));
+    const card = el('div', 'cm-card'); card.append(el('h2', '', 'To the end of the age'));
+    EOA.forEach(c => {
+      const d = el('div', 'eoa-cp'), h = el('h3'), left = c[0] - k.e;
+      h.append(el('span', '', 'Day ' + nf(c[0]) + ' · ' + c[1]), el('span', 'rp-pill' + (left <= 0 ? ' met' : (k.next && k.next[0] === c[0]) ? ' watch' : ''), left < 0 ? '✓ Reached' : left === 0 ? 'Today' : 'In ' + nf(left) + (left === 1 ? ' day' : ' days')));
+      d.append(h, el('p', '', covPretty(k.A + c[0] * 864e5)), el('q', '', c[3]), el('b', '', c[2] + ' (KJV)'));
+      card.append(d);
+    });
+    ev.append(unit, card); ev.style.display = '';
+  }
+  /* What to watch for as the midpoint approaches: the count from the signing is the guide, the events decide. */
+  function midGuide(k) {
+    const card = el('div', 'cm-card'); card.append(el('h2', '', 'Watching toward the midpoint'));
+    card.append(el('p', 'cm-muted', 'Counted from the signing, day 1,260 falls on ' + covPretty(k.mid) + '. The count is the guide; the events themselves decide. The scans watch for these:'));
+    const ab = COV.abomination || {};
+    (COV.midpoint_criteria || []).concat([{id: '', name: ab.name || 'Image in the rebuilt Temple', test: ab.test || '', status: ab.status, date: ab.date}]).forEach(c => {
+      const row = el('div', 'cov-c' + (c.status === 'met' ? ' met' : c.status === 'not met' ? ' no' : ''));
+      const tx = el('span'); tx.append(el('i', '', (c.id ? c.id + ' ' : '') + (c.name || '') + (c.status === 'met' && covDay(c.date) != null ? ' · ' + covPretty(covDay(c.date)) : '')), document.createTextNode(c.test || ''));
+      row.append(el('b', '', c.status === 'met' ? '✓' : c.status === 'not met' ? '✗' : '·'), tx); card.append(row);
+    });
+    return card;
+  }
   function drawTrib() {
     const al = document.getElementById('cov-alert'), tv = document.getElementById('tb-view'), k = covClock();
     if (!al || !tv) return;
-    if (!k) { al.style.display = 'none'; tv.style.display = 'none'; tv.replaceChildren(); return; }
+    if (!k) { al.style.display = 'none'; tv.style.display = 'none'; tv.replaceChildren(); try { drawEnd(); } catch (e) {} return; }
     const when = k.day <= 0 ? 'Confirmed today' : k.day > 2520 ? 'Day 2,520 has passed' : 'Day ' + nf(k.day) + ' of 2,520';
     const next = k.toMid > 0 ? nf(k.toMid) + (k.toMid === 1 ? ' day' : ' days') + ' to the midpoint, ' + covPretty(k.mid)
       : k.toMid === 0 ? 'Today is the midpoint of the seven years'
       : k.toEnd > 0 ? 'Midpoint passed. ' + nf(k.toEnd) + ' days to the end, ' + covPretty(k.end)
       : 'The seven years have run';
+    const ek = eoaClock();
+    if (ek) {
+      al.replaceChildren(el('b', '', '⚠ THE ABOMINATION OF DESOLATION · DANIEL 12:11'));
+      al.append(el('span', '', 'Recorded in the Temple on ' + covPretty(ek.A) + '. The covenant was confirmed by Donald Trump on ' + covPretty(k.a) + '.'));
+      const e2 = el('span'); e2.append(el('i', '', 'Day ' + nf(Math.min(ek.e, 1335)) + ' since the abomination'), document.createTextNode(ek.next ? ' · ' + (ek.toNext === 0 ? 'Today is day ' + nf(ek.next[0]) : nf(ek.toNext) + ' days to day ' + nf(ek.next[0]) + ', ' + covPretty(ek.A + ek.next[0] * 864e5)) + ' (' + ek.next[2] + ')' : ' · Day 1,335 has come (Daniel 12:12)'));
+      al.append(e2); al.style.display = '';
+      al.onclick = () => { show('meter'); const m = document.getElementById('meter'); if (m) window.scrollTo({top: Math.max(0, m.offsetTop - 80), behavior: 'smooth'}); };
+    } else {
     al.replaceChildren(el('b', '', '⚠ COVENANT CONFIRMED · DANIEL 9:27'));
     const l1 = el('span'); l1.append(document.createTextNode((COV.title ? COV.title + ', ' : '') + 'confirmed by Donald Trump on ' + covPretty(k.a) + '.'));
     const l2 = el('span'); l2.append(el('i', '', when), document.createTextNode(' · ' + next));
     al.append(l1, l2); al.style.display = '';
     al.onclick = () => { show('meter'); const m = document.getElementById('meter'); if (m) window.scrollTo({top: Math.max(0, m.offsetTop - 80), behavior: 'smooth'}); };
+    }
     tv.replaceChildren();
     const unit = el('div', 'cm-unit'); unit.setAttribute('aria-label', 'Tribulation Meter');
     unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + tribSVG(k.day) + '</div><div class="cm-plate tb-plate">DANIEL 9:27 TRIBULATION METER</div></div></div>';
@@ -1048,7 +1129,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     unit.append(el('p', 'cm-note', 'Runs by itself from the day Donald Trump confirmed the covenant. Nobody moves this needle; it advances one day at a time to the midpoint (day 1,260) and on to the end (day 2,520).'));
     const v = el('div', 'cx-verse tb-verse'); v.append(el('q', '', 'When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)'), el('b', '', 'Matthew 24:15 (KJV)'));
     unit.append(v);
-    tv.append(unit); tv.style.display = '';
+    tv.append(unit, midGuide(k)); tv.style.display = '';
+    try { drawEnd(); } catch (e) {}
   }
   /* The gathering (Rapture Meter step 3): the red alert shows by itself once the scans record it in checkpoints.json. */
   function drawGather() {

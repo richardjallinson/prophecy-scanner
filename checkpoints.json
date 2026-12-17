@@ -118,26 +118,29 @@
         "name": "Worship stopped",
         "test": "Cessation of an arrangement for Jewish worship or prayer on the Temple Mount.",
         "status": "open",
-        "evidence": []
+        "evidence": [],
+        "date": null
       },
       {
         "id": "M2",
         "name": "By Trump personally",
         "test": "Ordered or decreed by Trump personally.",
         "status": "open",
-        "evidence": []
+        "evidence": [],
+        "date": null
       },
       {
         "id": "M3",
         "name": "Desecration",
         "test": "Desecration at the site (an image or symbol, or a claim of divine authority), identified as such by the Chief Rabbinate or another recognized Jewish religious authority.",
         "status": "open",
-        "evidence": []
+        "evidence": [],
+        "date": null
       }
     ],
     "abomination": {
       "name": "Image in the rebuilt Temple",
-      "test": "On or after the midpoint, an image of Donald J. Trump is set up in a rebuilt Temple (or its sanctuary) on the Temple Mount, and the Chief Rabbinate or another recognized Jewish religious authority calls it a desecration (Daniel 9:27; Matthew 24:15; Revelation 13:14–15).",
+      "test": "An image of Donald J. Trump is set up in a rebuilt Temple (or its sanctuary) on the Temple Mount, and the Chief Rabbinate or another recognized Jewish religious authority calls it a desecration (Daniel 9:27; Matthew 24:15; Revelation 13:14–15).",
       "status": "open",
       "date": null,
       "evidence": []
