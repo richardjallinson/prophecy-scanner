@@ -61,6 +61,26 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
 ## 4. Lock after the 2027 window
 - After Aug 30, 2027: if no qualifying covenant was confirmed in Aug 14–30, 2027, set the reading to 0 (fully toward 2028), set the "window-2027" checkpoint to "missed", and keep it at 0 from then on. Reason: "2027 window passed without a qualifying covenant; meter locked to 2028."
 
+## 5. The covenant test (set by Richard, Dec 16, 2026; criteria from Paper B, Section IX, unchanged)
+The meter decides for itself whether a signed agreement is the covenant of Daniel 9:27. No one sets this by hand, and it must keep working with no one there to check it.
+- When a scan finds reporting that a multi-party agreement involving Israel has been concluded, signed or confirmed, it tests that agreement against the five criteria in the "covenant" object of checkpoints.json (C1 Instrument, C2 Confirmer, C3 Plurality, C4 Israel, C5 Character) and records the result there. Keep the object's format.
+- A criterion is marked "met" only on reporting by more than one major outlet, with each source added to its "evidence" list as {"text", "url"}. If reporting shows a criterion is not satisfied, mark it "not met" with the source. Anything unreported stays "open". Rumours, single-source and partisan reports change nothing.
+- C2 needs Donald J. Trump to confirm it personally: his own signature or his own public act of confirmation. An envoy, the Secretary of State or an autopen does not count.
+- The date ("date", YYYY-MM-DD) is the day the agreement's completion is announced. A qualifying date falls in Aug 14–30, 2027 or Sep 2–18, 2028; set "window" to "2027" or "2028". An agreement completed outside both windows is never the covenant: record it in "note" and leave the status at "watching".
+- "status":
+  - "watching": no agreement under test (the default).
+  - "candidate": an agreement completed inside a window, with no criterion "not met" and at least one still "open" (usually C5, which may be met by a linked process up to 30 days after the window). Fill "title" and "date".
+  - "confirmed": all five criteria "met" and the date inside a window. Set "midpoint" to the date plus 1,260 days (YYYY-MM-DD).
+- On "confirmed" in the 2027 window, set the reading to 100 (rule 3a) and set the "window-2027" checkpoint to "met". On "confirmed" in the 2028 window the reading stays at 0 (fully 2028). Say so in the reason: "Covenant confirmed: all five criteria met. The count to the midpoint has begun."
+- A candidate that fails (a criterion "not met", or C5 still "open" after its deadline) goes back to "watching", with one line in "note" saying what failed.
+- A confirmed covenant is withdrawn only if more than one major outlet reports that the agreement was never concluded. Say so in the reason.
+
+## 6. After the covenant
+- Once the status is "confirmed" the reading no longer moves and rules 1 to 4 stop. The website and the app change by themselves from the countdown to the window to the count of days to the midpoint, and then to the end of the seven years (2,520 days).
+- The scans keep running exactly as before: news, signs, comments and tab comments.
+- On and after the midpoint date, each scan tests the three midpoint criteria in "midpoint_criteria" (M1, M2, M3) the same way, with the same standard of evidence, and records them there.
+- The gospel passages on the site and the app are shown by themselves when a covenant is under test or confirmed, when a checkpoint has just been met or missed, or when the meter has moved sharply. The scans do not need to do anything for this.
+
 ## Saving
 - Any scan that changes checkpoints.json commits it along with its other files.
 

@@ -67,5 +67,73 @@
       "lock": true,
       "met_if": "A qualifying Daniel 9:27-type covenant is confirmed between Aug 14 and Aug 30, 2027. If not, the meter locks to 2028."
     }
-  ]
+  ],
+  "covenant": {
+    "status": "watching",
+    "date": null,
+    "title": "",
+    "window": "",
+    "midpoint": null,
+    "note": "",
+    "criteria": [
+      {
+        "id": "C1",
+        "name": "Instrument",
+        "test": "A concluded or confirmed covenant, treaty, accord or formal arrangement with identified parties. It counts by the date its completion is announced.",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "C2",
+        "name": "Confirmer",
+        "test": "Confirmed by Donald J. Trump personally (not an envoy or the Secretary of State; no autopen).",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "C3",
+        "name": "Plurality",
+        "test": "Israel plus at least three further states or governing entities (the Board of Peace may count).",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "C4",
+        "name": "Israel",
+        "test": "Israel is a party, the named beneficiary or the subject.",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "C5",
+        "name": "Character",
+        "test": "A security or peace settlement with Jerusalem or Temple Mount terms, in the instrument or in a linked companion process within 30 days after the window (through Sept 29, 2027, or Oct 18, 2028).",
+        "status": "open",
+        "evidence": []
+      }
+    ],
+    "midpoint_criteria": [
+      {
+        "id": "M1",
+        "name": "Worship stopped",
+        "test": "Cessation of an arrangement for Jewish worship or prayer on the Temple Mount.",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "M2",
+        "name": "By Trump personally",
+        "test": "Ordered or decreed by Trump personally.",
+        "status": "open",
+        "evidence": []
+      },
+      {
+        "id": "M3",
+        "name": "Desecration",
+        "test": "Desecration at the site (an image or symbol, or a claim of divine authority), identified as such by the Chief Rabbinate or another recognized Jewish religious authority.",
+        "status": "open",
+        "evidence": []
+      }
+    ]
+  }
 }

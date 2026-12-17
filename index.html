@@ -368,6 +368,19 @@ body::before{background:#020f25}
 
 /* ---- meter switch + Antichrist Meter ---- */
 #meter.ac>:not(#meter-switch):not(#ac-view),#meter.rp>:not(#meter-switch):not(#rp-view){display:none!important}
+.cov-card{border:2px solid #5fd08a!important}.cov-card.cand{border-color:#f5c542!important}
+.cov-card h2{margin:0 0 4px;color:#5fd08a}.cov-card.cand h2{color:#f5c542}
+.cov-big{font-size:34px;font-weight:800;color:#f3ede0;line-height:1.1;margin:8px 0 2px}
+.cov-c{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px solid #22324f;font-size:14px;color:#c9ccd1}
+.cov-c b{flex:none;width:22px;height:22px;border-radius:50%;text-align:center;line-height:22px;font-size:13px;background:#22324f;color:#b3b9c2}
+.cov-c.met b{background:#2e9d4f;color:#fff}.cov-c.no b{background:#c62f22;color:#fff}
+.cov-c span i{display:block;font-style:normal;color:#f3ede0;font-weight:700}
+.gos-card{border:1.5px solid #c9a24a!important}
+.gos-card summary{cursor:pointer;color:#f5c542;font-weight:800;font-size:16px}
+.gos-card ol{margin:8px 0;padding-left:22px;color:#f3ede0}.gos-card ol li{margin:4px 0;font-weight:600}
+.gos-pray{margin:10px 0;padding:12px;border-radius:10px;background:#0c1830;border:1px solid #2b3d5e;font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#f3ede0}
+.gos-pray span,.gos-lines span{display:block}
+.gos-why{font-size:12px;color:#b3b9c2;margin:8px 0 0}
 .cx-card{border:1.5px solid #c9a24a!important}
 .cx-kick{font-size:11px;font-weight:800;letter-spacing:.14em;color:#f5c542;text-transform:uppercase;margin:0 0 8px}
 .cx-text{font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.45;color:#f3ede0;margin:0}
@@ -574,6 +587,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-foot"><b>THE FINAL SEVEN YEARS</b><span data-draw="updated">—</span></div>
     </div>
 
+    <div class="cm-card cov-card" id="cov-banner" style="display:none"></div>
+    <div class="cm-card gos-card" id="gospel" style="display:none"></div>
+
     <div class="cm-card" id="lead" data-draw="lead" data-source="headlines" style="display:none"></div>
 
     <div class="cm-card cm-verse" id="verse" data-draw="verse" data-source="readings" style="display:none"></div>
@@ -717,8 +733,20 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   /* Reading shown toward whichever window it leans to (the stored reading is always % toward 2027). */
   const leanInfo = r => { r = Number(r); if (isNaN(r)) return {pct: '—', label: 'lean toward August 2027'}; return r === 50 ? {pct: '50%', label: 'even between the windows'} : r > 50 ? {pct: r + '%', label: 'lean toward August 2027'} : {pct: (100 - r) + '%', label: 'lean toward September 2028'}; };
   /* Countdown in civil days (Toronto date); each window opens at sunset the evening before in Jerusalem. */
+  /* The covenant record (checkpoints.json "covenant"), written only by the scans under CALIBRATION.md rule 5. */
+  var COV = null, GOS = null;
+  const covDay = iso => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || '')); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null; };
+  const covOn = () => !!(COV && COV.status === 'confirmed' && covDay(COV.date) != null);
+  const covPretty = t => new Date(t).toLocaleDateString('en-US', {timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric'});
   const countInfo = () => {
     const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), D = (y, m, d) => Date.UTC(y, m - 1, d);
+    if (covOn()) {
+      const a = covDay(COV.date), mid = a + 1260 * 864e5, end = a + 2520 * 864e5;
+      if (t < mid) return {big: String(Math.round((mid - t) / 864e5)), label: 'days to the midpoint, ' + covPretty(mid)};
+      if (t === mid) return {big: 'Today', label: 'the midpoint of the seven years'};
+      if (t <= end) return {big: String(Math.round((end - t) / 864e5)), label: 'days to the end of the seven years, ' + covPretty(end)};
+      return {big: 'Ended', label: 'the seven years have run'};
+    }
     const W = [[D(2027, 8, 14), D(2027, 8, 30), 'Aug 14, 2027 (11 Av)', '2027 window (11–27 Av)'], [D(2028, 9, 2), D(2028, 9, 18), 'Sep 2, 2028 (11 Elul)', '2028 window (11–27 Elul)']];
     for (const [a, b, lbl, name] of W) {
       if (t < a) return {big: String(Math.round((a - t) / 864e5)), label: 'days to ' + lbl};
@@ -839,7 +867,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (refreshing) return; refreshing = true;
     const btn = document.getElementById('btn-refresh'); if (!quiet) btn.classList.add('spin');
     const before = window.__updated;
-    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {})];
+    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; COV = j.covenant || null; try { drawCov(); } catch (e) {} dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {})];
     try { loadBrk(); } catch {}
     Promise.all(jobs).then(([ok]) => {
       refreshing = false; btn.classList.remove('spin');
@@ -927,6 +955,77 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('delta', e => { const d = deltaInfo(); e.textContent = d ? d.big : '—'; });
   dash.draw('delta-since', e => { const d = deltaInfo(); e.textContent = d ? d.since : '—'; });
   dash.draw('days', e => { e.textContent = countInfo().big; });
+  /* Why the gospel passage is showing now (worked out from the published data; nothing is set by hand). */
+  function gospelReasons() {
+    const out = [], now = Date.now();
+    if (COV && COV.status === 'confirmed') out.push('A covenant has been confirmed.');
+    else if (COV && COV.status === 'candidate') out.push('An agreement is being tested against the covenant criteria.');
+    (CKP || []).forEach(c => { const d = covDay(c.met_on || c.missed_on); if (d != null && now - d < 4 * 864e5 && now - d > -864e5) out.push('Checkpoint ' + (c.met_on ? 'met' : 'missed') + ': ' + c.label + '.'); });
+    const rs = rowsOf('readings') || [];
+    if (rs.length) {
+      const last = rs.reduce((m, r) => !m || String(r.at) > String(m.at) ? r : m, null);
+      const moved = rs.filter(r => now - new Date(r.at).getTime() < 26 * 36e5).reduce((n, r) => n + Math.abs(Number(r.change) || 0), 0);
+      if (moved >= 2) out.push('The meter moved ' + moved + ' points in a day.');
+      if (Number(last.reading) >= 85 && !covOn()) out.push('The meter is near its ceiling.');
+    }
+    return out;
+  }
+  function drawCov() {
+    window.__cov = COV;
+    try { dash.draw('days'); dash.draw('days-label'); } catch (e) {}
+    const lines = (t, cls) => { const p = el('p', cls || ''); String(t || '').split('\n').forEach(l => p.append(el('span', '', l))); return p; };
+    const b = document.getElementById('cov-banner');
+    if (b) {
+      b.replaceChildren(); b.style.display = 'none';
+      if (COV && (COV.status === 'confirmed' || COV.status === 'candidate')) {
+        const ok = COV.status === 'confirmed'; b.classList.toggle('cand', !ok);
+        b.append(el('h2', '', ok ? 'Covenant confirmed' : 'An agreement is under test'));
+        if (COV.title) b.append(el('p', '', COV.title + (COV.date ? ' · ' + covPretty(covDay(COV.date)) : '')));
+        if (ok) {
+          const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), day = Math.round((t - covDay(COV.date)) / 864e5) + 1;
+          b.append(el('div', 'cov-big', day > 2520 ? 'Day 2,520 has passed' : 'Day ' + day.toLocaleString('en-US') + ' of 2,520'));
+          b.append(el('p', 'cm-muted', 'Midpoint: ' + covPretty(covDay(COV.date) + 1260 * 864e5) + ' (day 1,260). “And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease” (Daniel 9:27).'));
+        } else b.append(el('p', 'cm-muted', 'It becomes the covenant of Daniel 9:27 only if all five criteria are met. The scans test it; no one sets this by hand.'));
+        (COV.criteria || []).forEach(c => {
+          const row = el('div', 'cov-c' + (c.status === 'met' ? ' met' : c.status === 'not met' ? ' no' : ''));
+          const tx = el('span'); tx.append(el('i', '', c.id + ' ' + (c.name || '')), document.createTextNode(c.test || ''));
+          (c.evidence || []).forEach(ev => { if (/^https:\/\//.test(ev.url || '')) { const a = el('a', '', ' ' + (ev.text || 'source') + ' ›'); a.href = ev.url; a.target = '_blank'; a.rel = 'noopener'; a.style.color = '#6ea8ff'; tx.append(a); } });
+          row.append(el('b', '', c.status === 'met' ? '✓' : c.status === 'not met' ? '✗' : '·'), tx); b.append(row);
+        });
+        if (COV.note) b.append(el('p', 'cm-muted', COV.note));
+        b.style.display = '';
+      }
+    }
+    const g = document.getElementById('gospel');
+    if (g && GOS) {
+      g.replaceChildren();
+      const why = gospelReasons(), vs = GOS.verses || [];
+      let n = 0; try { n = Number(localStorage.getItem('ps-gos')) || 0; if (!window.__gosCounted) { window.__gosCounted = true; n++; localStorage.setItem('ps-gos', String(n)); } } catch (e) { n = new Date().getDate(); }
+      const way = () => {
+        const w = document.createDocumentFragment();
+        if (GOS.intro) w.append(el('p', '', GOS.intro));
+        w.append(el('h3', '', GOS.question || 'What must I do to be saved?'));
+        const ol = el('ol'); (GOS.steps || []).forEach(x => ol.append(el('li', '', x))); w.append(ol);
+        if (GOS.prayer_lead) w.append(lines(GOS.prayer_lead, 'gos-lines cm-muted'));
+        if (GOS.prayer) w.append(lines(GOS.prayer, 'gos-pray'));
+        if (GOS.promise) { const v = el('div', 'cx-verse'); v.append(el('q', '', GOS.promise.text), el('b', '', GOS.promise.ref + ' (KJV)')); w.append(v); }
+        if (GOS.source) w.append(el('p', 'cx-src', '— Richard Allinson, ' + GOS.source));
+        return w;
+      };
+      const det = el('details'), sum = el('summary', '', why.length ? (GOS.question || 'What must I do to be saved?') : (GOS.title || 'The Way Into the Kingdom'));
+      det.append(sum, way());
+      if (why.length && vs.length) {
+        const v = vs[n % vs.length];
+        g.append(el('p', 'cx-kick', GOS.title || 'The Way Into the Kingdom'));
+        const q = el('div', 'cx-verse'); q.append(el('q', '', v.text), el('b', '', v.ref + ' (KJV)')); g.append(q);
+        if (GOS.line) { const l = lines(GOS.line, 'cx-text gos-lines'); l.style.marginTop = '12px'; g.append(l); }
+        det.style.marginTop = '12px'; g.append(det);
+        g.append(el('p', 'gos-why', why[0]));
+      } else g.append(det);
+      g.style.display = '';
+    }
+    try { if (window.__meterRedraw) window.__meterRedraw(); } catch (e) {}
+  }
   dash.draw('days-label', e => { e.textContent = countInfo().label; });
   dash.draw('factors', box => {
     box.replaceChildren(); const l = cm.last(); if (!l) return;
@@ -941,6 +1040,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   dash.draw('why', e => { const l = cm.last(); e.replaceChildren(); if (!l) { e.textContent = '—'; return; } e.append(document.createTextNode(l.reason || '')); if (cm.manual(l)) e.append(el('span', 'cm-own', 'Set by hand')); });
   dash.draw('updated', e => { const l = cm.last(); e.textContent = l ? 'Update ' + (l.label || '') : '—'; });
   let STATUS = null, CKP = null;
+  fetch('commentaries.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && j.gospel) { GOS = j.gospel; drawCov(); } }).catch(() => {});
   dash.draw('outlook', box => {
     const r = cm.rows(); box.replaceChildren(); if (!r || !r.length) return;
     // 30-day trend: the latest reading against the last reading from 30 or more days ago
@@ -981,7 +1081,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     }
   });
 
-  fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {});
+  fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; COV = j.covenant || null; try { drawCov(); } catch (e) {} dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {});
   const loadStatus = () => fetch('status.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j) { STATUS = j; dash.draw('last-scan'); } }).catch(() => {});
   loadStatus(); setInterval(loadStatus, 5 * 60 * 1000);
   dash.draw('last-scan', e => {
@@ -1937,6 +2037,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       else if (m.id === 'covenant') { v += Number(sc.covenant || 0); parts.push('covenant +' + (sc.covenant || 0)); }
       else { v += Number(sc.midpoint_each || 0); }
     }); });
+    if (window.__cov && window.__cov.status === 'confirmed' && !AC.groups.some(function (g) { return g.markers.some(function (m) { return m.id === 'covenant' && m.status === 'met'; }); })) v += Number(sc.covenant || 0);
     if (r.miss_2027) v += Number(sc.miss_2027 || 0);
     if (r.miss_final) v = -100;
     return Math.max(-100, Math.min(100, v));
@@ -2029,7 +2130,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   function drawRP() {
     rview.replaceChildren();
     var steps = RP.steps || [], cov = latestCovenant();
-    var revealed = steps[1] && (steps[1].status === 'met' || (cov && Number(cov.reading) >= 100));
+    var revealed = steps[1] && (steps[1].status === 'met' || (cov && Number(cov.reading) >= 100) || (window.__cov && window.__cov.status === 'confirmed'));
     var done = 0; if (steps[0] && steps[0].status === 'met') { done = 1; if (revealed) { done = 2; if (steps[2] && steps[2].status === 'met') done = 3; } }
     var unit = E('div', 'cm-unit'); unit.setAttribute('aria-label', 'Rapture Meter');
     unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + rpFace(done) + '</div><div class="cm-plate"></div></div></div>';
@@ -2066,6 +2167,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (RP.updated) card.append(E('p', 'cm-muted', 'Updated ' + fmt(RP.updated)));
     rview.append(card);
   }
+  window.__meterRedraw = function () { if (cur === 'antichrist' && AC) draw(); if (cur === 'rapture' && RP) drawRP(); };
   var get = function (f) { return fetch(f + '?t=' + Date.now(), {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
   Promise.all([get('antichrist.json'), get('rapture.json'), get('commentaries.json')]).then(function (res) {
     AC = res[0]; RP = res[1]; CX = res[2];
