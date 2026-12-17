@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:34:47Z",
+ "updated": "2026-12-17T08:50:30Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -8,6 +8,13 @@
    "published": "2026-12-16T20:47:39Z",
    "summary": "The planning council's approval is the first since the new government took office. The New Arab puts it at 1,073 units in Talmon, near Ramallah.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751176"
+  },
+  {
+   "title": "Attacked bus driver says police made him wait for help as rioters came after him",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDM3cFBpVXRJS01tLU1aekVEZTduSS1YeGk3aW50OHJONlJINHNMek14NDA4NC1HY0JLWW92b2hqaWdvWHBnalZVaXF3MHhUbHlXZW1hS1JKSnU4X2d5MnUwMlJmUmdkdWFDeldKN1o4T0JOY0d2U19tTWs0TC1HT0Y0YjYyekRJUzNjWGlkd2NDUC0wRGtyYnB0TTJ0SUl4Q2NZM0JPb0FvZm1OR1dfejYwQklUM3huQmxPZ21KVWsyTnBW",
+   "source": "Times of Israel",
+   "published": "2026-12-17T08:35:44Z",
+   "summary": ""
   },
   {
    "title": "Haredi party head vows to stick with Eisenkot, admits draft exemption is not guaranteed",
@@ -81,29 +88,38 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_788,w_1200/751203"
   },
   {
-   "title": "Anti-government rioters target Arab drivers in north; Golan slams ‘Jewish terror’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckRyLXRBcEUyWklXd3RhVzBSc2tIelNBQkFfbW55RXZyVFhxcWVQSGE2Mkw2TkVOQ3Q5SF96bmNzRU0tMHZOeFV3WDRHNlI5TmpuVkMtbmFRVTMxVG1La1FnQU9GWEFqaFRmbDIwbldyQVNPT1JnT1ZmYWYyVFpKTUw1MFFMMEw4VFF3QkVQdGl1TVVrNHdzMlJjM0JJUVJsX1RoWEFqUXV4Wm9wSWc",
-   "source": "Times of Israel",
-   "published": "2026-12-17T02:05:17Z",
-   "summary": ""
-  },
-  {
-   "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
-   "url": "https://www.jpost.com/middle-east/article-918474",
+   "title": "Police arrest driver suspected of running over protester, 18 detained over northern protests",
+   "url": "https://www.jpost.com/israel-news/article-918456",
    "source": "Jerusalem Post",
-   "published": "2026-12-17T01:44:01Z",
-   "summary": "Shortly after, Saudi Arabia issued an alert for a potential attack in the Eastern Province and removed the threat shortly after.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_6308,w_9930/751200"
+   "published": "2026-12-17T03:54:25Z",
+   "summary": "Police arrested 18 suspects following protests in northern Israel, while MK Ahmad Tibi condemned an attack on an Arab bus driver in Kiryat Ata.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751174"
   }
  ],
  "world": [
   {
-   "title": "Nigeria hit by nationwide blackout after power grid collapse",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "source": "ABC News",
+   "published": "2026-12-17T08:42:44Z",
+   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
+   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
    "source": "BBC News",
-   "published": "2026-12-17T08:13:32Z",
-   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg"
+   "published": "2026-12-17T08:39:29Z",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+   "source": "BBC News",
+   "published": "2026-12-17T08:37:35Z",
+   "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg"
   },
   {
    "title": "Police make arrests over death of Japan military officer linked to hazing",
@@ -114,20 +130,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_4c927c05565b763cd57193a81fd2a8a3_16x9_1600.jpg"
   },
   {
-   "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it",
-   "url": "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179",
-   "source": "ABC News",
-   "published": "2026-12-17T08:09:03Z",
-   "summary": "British Prime Minister Andy Burnham is unveiling a 10-year plan to make the U_K_ \"fairer, more secure, and more hopeful.\"",
-   "image": "https://s.abcnews.com/images/International/wirestory_9ff71433bbf3421710e0b4bc1d016329_16x9_1600.jpg"
-  },
-  {
-   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-   "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
-   "source": "BBC News",
-   "published": "2026-12-17T07:58:48Z",
-   "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
+   "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw",
+   "source": "AP News",
+   "published": "2026-12-17T07:48:31Z",
+   "summary": ""
   },
   {
    "title": "Man who plotted to behead King Charles sentenced to 20 years",
@@ -138,17 +145,10 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/94d2e5e4-1524-4251-8c80-88d52d6e9d8a/thumbnail/1200x630/f7987798fc199d09013e25b48954ba2b/ilyas-akhtariktar.jpg"
   },
   {
-   "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM",
+   "title": "Police arrest former and serving members of Japan's military in officer's death linked to hazing",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3",
    "source": "AP News",
-   "published": "2026-12-17T05:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk9nWkJVSnE3aVFoSDZycHFqRDBqNlZkUTFBOGtWUzV5WTk5TTNGb1Y4X19oMG9IMVEtVmR3QTZ0VTI2b1B1QTFGNDhUbHA0SlAwd20wd0ZsSS0tdmhaQnhSSXJTd3hPYzMydWZrTXNmOUE1NDJ2Yml1b0dHVWdKSFk0Sl81RnNmMEExZmgxcW9IZ3g3",
-   "source": "AP News",
-   "published": "2026-12-17T05:42:07Z",
+   "published": "2026-12-17T06:18:00Z",
    "summary": ""
   },
   {
@@ -156,13 +156,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c",
    "source": "CNN",
    "published": "2026-12-17T05:26:18Z",
-   "summary": ""
-  },
-  {
-   "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTFlQTVhRU5ubUVXTDg5U1BCUkpyZGpycHFVTWpiQTYwSVBKcWJtUjJ1dk1jaDREak9hajhKekV4OXVXc2NnYldhQUVDeG1vZWZscFhDTGJ6S0xLN3haVlVxMXJ3WjBOU0xjRDVKTHFXUm4xS0R3alpvM1RXR2xGTzduWVBvUENQTm1nTW92UElOTGI3YmJqSEVPcnk",
-   "source": "CNN",
-   "published": "2026-12-17T05:01:21Z",
    "summary": ""
   },
   {
@@ -186,9 +179,25 @@
    "source": "NBC News",
    "published": "2026-12-17T01:35:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914",
+   "source": "CBC News",
+   "published": "2026-12-17T01:19:40Z",
+   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war.",
+   "image": "https://i.cbc.ca/ais/a5f1061b-6ece-4456-ae3c-853eb621c3cc,1797469177386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B"
   }
  ],
  "trump": [
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "source": "BBC News",
+   "published": "2026-12-17T08:39:29Z",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+  },
   {
    "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
    "url": "https://abcnews.com/Politics/wireStory/turning-point-opens-americafest-confronts-post-trump-republican-138996483",
@@ -214,13 +223,6 @@
    "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   },
   {
-   "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVNhcTBpUG55SXpmem1ZaWgtSGZCQUZhV2VkNDRSRTVrOVdhS0Q2Z0lFWEV5eTJtY1NsaGpzUWh0V2JBUmN6dzNBUC1mN3dIWC1uYk5Ra09KbDBYTjJHREdhTm5wWWdEVW5OZndTMDVhWnBTd0todlQ4anZWZWc5NWtyZw",
-   "source": "CNN",
-   "published": "2026-12-17T06:00:23Z",
-   "summary": ""
-  },
-  {
    "title": "Trump vetoes second Epstein transparency bill",
    "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
    "source": "NPR",
@@ -234,14 +236,6 @@
    "source": "AP News",
    "published": "2026-12-17T04:50:00Z",
    "summary": ""
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "source": "BBC News",
-   "published": "2026-12-17T02:23:09Z",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
   },
   {
    "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
@@ -278,6 +272,14 @@
    "source": "NBC News",
    "published": "2026-12-16T23:11:35Z",
    "summary": ""
+  },
+  {
+   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+   "source": "NPR",
+   "published": "2026-12-16T22:57:06Z",
+   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg"
   }
  ],
  "iran": [
@@ -303,6 +305,14 @@
    "published": "2026-12-16T23:20:31Z",
    "summary": "Canada’s intelligence chief warned of growing threats from Russia, Iran, and China, while notably omitting India amid improving diplomatic ties between Ottawa and New Delhi.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/751187"
+  },
+  {
+   "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyw0ye0e1do",
+   "source": "BBC News",
+   "published": "2026-12-16T21:26:27Z",
+   "summary": "In his year-end remarks, Prime Minister Mark Carney vowed to hold Iran accountable and praised his government's handling of challenges to Canada's sovereignty, including US tariffs.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/27f2/live/c50bae80-f990-11f1-ba92-a32f1d1e953b.jpg"
   },
   {
    "title": "Is Iran an imminent threat? Eisenkot, Netanyahu will continue to clash over Iran",
@@ -362,13 +372,6 @@
    "source": "Politico",
    "published": "2026-12-15T01:37:00Z",
    "summary": ""
-  },
-  {
-   "title": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw",
-   "source": "AP News",
-   "published": "2026-12-14T19:29:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -378,6 +381,14 @@
    "source": "Times of Israel",
    "published": "2026-12-16T23:56:31Z",
    "summary": ""
+  },
+  {
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "source": "ABC News",
+   "published": "2026-12-17T08:42:44Z",
+   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
+   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
   },
   {
    "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
@@ -565,20 +576,20 @@
    "summary": ""
   },
   {
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+   "source": "BBC News",
+   "published": "2026-12-17T03:28:01Z",
+   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
+  },
+  {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
    "source": "BBC News",
    "published": "2026-12-17T02:23:09Z",
    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
-  },
-  {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-   "source": "BBC News",
-   "published": "2026-12-17T01:19:32Z",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg"
   },
   {
    "title": "Top Dem on Oversight Cmte: Huang should not be running Nvidia; “national security crisis”",
@@ -730,9 +741,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -1080,7 +1088,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1298,10 +1364,72 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-17T08:18:19Z",
+ "hazardsAt": "2026-12-17T08:50:30Z",
  "warnings": [],
- "checked": "2026-12-17T08:34:47Z"
+ "checked": "2026-12-17T08:50:30Z"
 }
