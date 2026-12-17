@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:59:48Z",
+ "updated": "2026-12-17T07:15:41Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -26,12 +26,28 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751214"
   },
   {
+   "title": "Ukraine’s game changer: Rapid decision-making, breaking records on the battlefield - opinion",
+   "url": "https://www.jpost.com/defense-and-tech/article-918485",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T06:28:27Z",
+   "summary": "Ukraine is rewriting the rules of warfare. From drone swarms to robotic rescues, battlefield breakthroughs prove that speed, ingenuity and bold decisions can outweigh military might",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746475"
+  },
+  {
    "title": "'I am ready': Ayelet Shaked named Israel's first female Defense Ministry director-general",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
    "source": "Jerusalem Post",
    "published": "2026-12-17T06:07:11Z",
    "summary": "Shaked, who completed her compulsory military service as a sergeant, will become the first woman to hold a position traditionally occupied by former senior IDF commanders.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_862,w_1280/751211"
+  },
+  {
+   "title": "Trump vetoes Epstein files legislation, argues it would not increase public transparency",
+   "url": "https://www.jpost.com/international/article-918481",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T05:27:39Z",
+   "summary": "\"I will not sign legislation that punishes witnesses who did the right thing by assisting Law Enforcement,\" Trump said in a statement.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/750599"
   },
   {
    "title": "Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers",
@@ -78,22 +94,6 @@
    "source": "The Pittsburgh Jewish Chronicle",
    "published": "2026-12-16T23:50:50Z",
    "summary": ""
-  },
-  {
-   "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
-   "url": "https://www.jpost.com/american-politics/article-918467",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T23:28:07Z",
-   "summary": "Incoming Senate Intelligence Committee chairman Mark Warner plans to scrutinize Kushner and Witkoff’s foreign business dealings and the security risks posed by Trump’s gifted jet from Qatar.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/751189"
-  },
-  {
-   "title": "Canada spy chief says threats rising from Russia, Iran and China, does not list India",
-   "url": "https://www.jpost.com/international/article-918466",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T23:20:31Z",
-   "summary": "Canada’s intelligence chief warned of growing threats from Russia, Iran, and China, while notably omitting India amid improving diplomatic ties between Ottawa and New Delhi.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/751187"
   }
  ],
  "world": [
@@ -119,13 +119,6 @@
    "published": "2026-12-17T05:32:26Z",
    "summary": "Beretta, the world’s oldest gunmaker, celebrates its 500th anniversary this year",
    "image": "https://s.abcnews.com/images/International/wirestory_484d31f7fb7b8e9ce1e23e9e63039728_16x9_1600.jpg"
-  },
-  {
-   "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c",
-   "source": "CNN",
-   "published": "2026-12-17T05:26:18Z",
-   "summary": ""
   },
   {
    "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
@@ -187,6 +180,13 @@
    "published": "2026-12-17T01:07:48Z",
    "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/israeli-f-35-2023.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+   "source": "CBS News",
+   "published": "2026-12-17T00:37:15Z",
+   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations."
   }
  ],
  "trump": [
@@ -1419,7 +1419,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T06:59:48Z",
+ "hazardsAt": "2026-12-17T07:15:41Z",
  "warnings": [],
- "checked": "2026-12-17T06:59:48Z"
+ "checked": "2026-12-17T07:15:41Z"
 }
