@@ -117,8 +117,20 @@ The meter decides this for itself, like the covenant test, and must keep working
 - A recorded gathering is withdrawn only if more than one major outlet reports that the disappearances did not happen or have a known ordinary cause.
 - The scans keep running exactly as before after it.
 
+## 8. Antichrist Meter markers (set by Richard, Dec 17, 2026)
+The markers in antichrist.json are kept up to date by the scans, so the meter runs with no one there to tick them.
+- Every scan reads antichrist.json and tests each marker whose "status" is not "met" against its own "test", exactly as written, using the news it has gathered in this scan. A marker with a date in its test (for example the G7 presidency on January 1, 2027) is tested on and after that date.
+- A marker is "met" only on reporting by more than one major outlet (as defined in rule 5), each stating the fact the test needs, or on an official government source that shows it directly. Rumour, forecast, opinion and single reports change nothing; keep a single report in "evidence" and leave the status as it is.
+- When met, set "status" to "met", "met_on" to the day the event happened (YYYY-MM-DD), and "evidence" to a list of {"text", "url"}, each "text" beginning with the outlet's name and date. Set the file's top-level "updated" to today's date.
+- A met marker is set back to "watching" only if more than one major outlet reports that the event did not happen. Say why in its evidence.
+- Change nothing else in the file: never "public", "scoring", "results", titles, tests or the order of markers. The needle is worked out by the website and the app from the markers; a scan never writes a needle value.
+- The "covenant" and "m1" to "m3" test markers follow the "covenant" object in checkpoints.json (rules 5 and 6): mark one "met" here only when it is "met" there, with the same date and evidence.
+- The wording rule above still holds: a marker names the passage, never a person as the Antichrist. Evidence lines state what was reported, nothing more.
+- This is quiet bookkeeping. It never moves the Covenant Meter, is not mentioned in the scan's reason, and sends no notification.
+
 ## Saving
 - Any scan that changes checkpoints.json commits it along with its other files.
+- Any scan that changes antichrist.json commits it along with its other files.
 
 ## Map and signs (applies to every scan; does not affect the meter)
 The website and app have a world map of signs. So that pins land in the right place:
