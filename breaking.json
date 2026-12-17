@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:09:28Z",
+ "updated": "2026-12-17T01:25:11Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -88,11 +88,32 @@
  ],
  "world": [
   {
+   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914",
+   "source": "CBC News",
+   "published": "2026-12-17T01:19:40Z",
+   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war."
+  },
+  {
+   "title": "Trump Turkey F-35 deal faces years of delays as expert warns over Israel’s military edge",
+   "url": "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
+   "source": "Fox News",
+   "published": "2026-12-17T01:07:48Z",
+   "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert says, warning it could erode Israel's military edge."
+  },
+  {
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
    "source": "BBC News",
    "published": "2026-12-17T01:00:52Z",
    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+  },
+  {
+   "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDIyY0RWSldGQ0Z5eGVqbFdXMkVQdUhYUm5XYmxlODF0bTJqWmp4TEdkLUszQU82enFPdlFFWFVoRGlpZ01SbHVybFhLYjgtdVRMM25fR3dMUTk5V2hqR251NHRqcUNiQlRPMUtvX0xNMFVMSVRLYkFFbmpDd2tISngxd09qSy00dElhVUF5YTJ5b0RLNk0zOHhFTkl6YUtNb3lubEJseHQ",
+   "source": "AP News",
+   "published": "2026-12-17T00:40:00Z",
+   "summary": ""
   },
   {
    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
@@ -130,13 +151,6 @@
    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats"
   },
   {
-   "title": "Texas Tech will forfeit its playoff game if QB Castellanos plays while ineligible, CFP says",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlFxNHVqVm5tSUNsWUtqSk1Eak10QVlLLXIwSVE0TEhfM3pyb1Nhdl9JOG01OXBfcTBwZ1hUU1BoNDcwZmxlSkZoaDVKOW9uTlVKZmwwWWppUFQybHZiUzFfNXZEVzJTaDhoTXd2Z1lvZmhmZ1V4ZkZOQXpyNVc0RXZ0TDNUVUdJcUE",
-   "source": "AP News",
-   "published": "2026-12-16T23:28:00Z",
-   "summary": ""
-  },
-  {
    "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
    "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
    "source": "Fox News",
@@ -151,28 +165,28 @@
    "summary": ""
   },
   {
-   "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
-   "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
-   "source": "Fox News",
-   "published": "2026-12-16T22:36:49Z",
-   "summary": "Four Nepalese U.N. peacekeepers died when an Israeli artillery shell hit a U.N. outpost near Mount Hermon in the Golan Heights, prompting a military probe."
-  },
-  {
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
    "source": "CBC News",
    "published": "2026-12-16T21:00:00Z",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late…"
-  },
-  {
-   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-   "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-   "source": "NPR",
-   "published": "2026-12-16T20:51:51Z",
-   "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen."
   }
  ],
  "trump": [
+  {
+   "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+   "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914",
+   "source": "CBC News",
+   "published": "2026-12-17T01:19:40Z",
+   "summary": "The Trump administration has announced plans to end a temporary status that protects about 1,800 Sudanese nationals in the U.S. from being deported to their home country, which remains in the grips of a deadly, years-long civil war."
+  },
+  {
+   "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second term agenda",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c",
+   "source": "NBC News",
+   "published": "2026-12-17T00:37:00Z",
+   "summary": ""
+  },
   {
    "title": "Details on the Pentagon's plans to send troops to Guantanamo Bay",
    "url": "https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/",
@@ -223,13 +237,6 @@
    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities."
   },
   {
-   "title": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXg0RWhsSHNsQ0JQVWhyTjh2d0VucDNBTzd6N0RLWnp0bWg1VlIzYzVKQ01obWxTX1M0TG12Z0FuMTZ3VHdDdGRCaGpuYXZCOG1wX1JpdUZLVUpLSDdxSldCa3lzcUxWbGZDUkdzUlRhWGhzbjV5QXA5V3UwVHloRHRudi1zRThFa25OUVVwaDIxTEZpa2plOFlXVjc0NmlsZVRsTEdCaW40aFZUeG5xV1NScGRKUlNnSUNQOGNjQVhVNGg4LVdtZHRDOTY",
-   "source": "NBC News",
-   "published": "2026-12-16T22:00:40Z",
-   "summary": ""
-  },
-  {
    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
    "source": "BBC News",
@@ -249,13 +256,6 @@
    "source": "AP News",
    "published": "2026-12-16T21:01:00Z",
    "summary": ""
-  },
-  {
-   "title": "Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast",
-   "url": "https://www.cbc.ca/news/entertainment/jimmy-kimmel-roasts-trump-9.7464492",
-   "source": "CBC News",
-   "published": "2026-12-16T20:37:32Z",
-   "summary": "Donald Trump appeared to take a nap, mocked other world leaders and accepted \"highest state\" honours from a handful of countries over two days at the G20 summit of world leaders in Florida. You couldn't expect late-night show host Jimmy…"
   }
  ],
  "iran": [
@@ -520,6 +520,20 @@
    "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and four Chinese firms. They want deployment halted until a monitor approves; the claims are allegations."
   },
   {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "source": "BBC News",
+   "published": "2026-12-17T01:19:32Z",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+  },
+  {
+   "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second term agenda",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c",
+   "source": "NBC News",
+   "published": "2026-12-17T00:37:00Z",
+   "summary": ""
+  },
+  {
    "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
    "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
    "source": "CBS News",
@@ -555,13 +569,6 @@
    "summary": ""
   },
   {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-   "source": "BBC News",
-   "published": "2026-12-16T21:15:58Z",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
-  },
-  {
    "title": "Jim Banks is the Republican to watch as the tide turns against AI",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVA2QVVaVnI4NkVMV2p6NXhQTmtNbm9OMTNhOFFoY3BUY3ktR1F3Y3Q4QkJBS0xvcU5rWlhieEFwQWZjQUlGMHExOWFIUFZRU29TcFVWNlBPWGIwbXdmUTNVcWdKNHlLcHpCeW5FeVBzY2tfWFZUeFpxTzJsb29YemNxX01fRm90",
    "source": "Politico",
@@ -580,13 +587,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
    "source": "Politico",
    "published": "2026-12-16T20:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Fed’s bank regulator says preventing AI cyberattacks is ‘top of our focus’",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmJKTTZhV0JrWU5RRmdFbGM0Z20zV3pGWHNPT2JCVEg2RGhkUzc1S0hjSjdhSjVXU21QNlZzdWlDTVFMUW52dmhMY0oyLTlhekhBQkRWX3FkamFHZ1hqQjRQcFM1ak5SRU5ZVDl1TU9iVXpBZnJ4djF4Z28zN3BSeXZrcUdFbDlzQ25QbXljYUFaNjFHUy0zbmJyenUtbjNNZkE",
-   "source": "NBC News",
-   "published": "2026-12-16T19:45:23Z",
    "summary": ""
   },
   {
@@ -1301,5 +1301,5 @@
  ],
  "hazardsAt": "2026-12-17T00:52:59Z",
  "warnings": [],
- "checked": "2026-12-17T01:09:28Z"
+ "checked": "2026-12-17T01:25:11Z"
 }
