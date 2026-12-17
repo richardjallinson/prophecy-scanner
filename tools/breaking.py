@@ -96,6 +96,77 @@ TOPICS = {
 # Skip sections that are not news (lifestyle, food, travel, sport, opinion columns etc.)
 SKIP = re.compile(r"/(food|recipes|travel|lifestyle|sport|sports|health-and-wellness|culture|fashion|blogs?|opinion|podcast|jewish-holidays|archaeology|jpost-tech|brandblend|special-content)/", re.I)
 
+
+# ---- story pictures: the outlet's own picture, when its feed supplies one (shown from the outlet's server; never stored) ----
+_MEDIA = "{http://search.yahoo.com/mrss/}"
+_CONTENT = "{http://purl.org/rss/1.0/modules/content/}encoded"
+_IMG_EXT = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
+_BAD_IMG = re.compile(r"(logo|favicon|sprite|pixel|1x1|spacer|blank|avatar|gravatar|feedburner|doubleclick|googleusercontent\.com/.*=s0-w\d{1,2}-)", re.I)
+
+def _ok_image(u):
+    u = html.unescape(str(u or "").strip())
+    if u.startswith("//"):
+        u = "https:" + u
+    if u.startswith("http://"):
+        u = "https://" + u[7:]
+    if not u.startswith("https://") or len(u) > 600 or " " in u or _BAD_IMG.search(u):
+        return ""
+    return u
+
+def feed_image(it):
+    """The picture an RSS item carries: media:content / media:thumbnail (the widest), an image enclosure,
+    or the first <img> in its description. Empty when it has none."""
+    best, best_w = "", -1
+    for el in list(it.iter(_MEDIA + "content")) + list(it.iter(_MEDIA + "thumbnail")):
+        u = el.get("url") or ""
+        typ = (el.get("type") or el.get("medium") or "").lower()
+        if typ and "image" not in typ and not _IMG_EXT.search(u):
+            continue
+        u = _ok_image(u)
+        if not u:
+            continue
+        try:
+            w = int(float(el.get("width") or 0))
+        except Exception:
+            w = 0
+        if w > best_w:
+            best, best_w = u, w
+    if best:
+        return best
+    for el in it.iter("enclosure"):
+        u = el.get("url") or ""
+        if "image" in (el.get("type") or "").lower() or _IMG_EXT.search(u):
+            u = _ok_image(u)
+            if u:
+                return u
+    for tag in ("description", _CONTENT):
+        x = it.find(tag)
+        m = re.search(r"<img[^>]+src=[\"']([^\"']+)[\"']", (x.text or "") if x is not None else "", re.I)
+        if m:
+            u = _ok_image(m.group(1))
+            if u:
+                return u
+    return ""
+
+_OG = re.compile(r"<meta[^>]+(?:property|name)=[\"'](?:og:image(?::secure_url)?|twitter:image)[\"'][^>]*content=[\"']([^\"']+)[\"']"
+                 r"|<meta[^>]+content=[\"']([^\"']+)[\"'][^>]*(?:property|name)=[\"'](?:og:image(?::secure_url)?|twitter:image)[\"']", re.I)
+
+def page_image(url):
+    """The article's own share picture (og:image), read from the top of its page. Empty on any failure."""
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            head = r.read(300000).decode("utf-8", "replace")
+        m = _OG.search(head)
+        return _ok_image(m.group(1) or m.group(2)) if m else ""
+    except Exception:
+        return ""
+
+def _ukey(u):
+    return str(u or "").split("?")[0].rstrip("/").lower()
+
 _CACHE = {}
 def fetch(url):
     if url in _CACHE:
@@ -189,9 +260,13 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
                 continue
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
-            items.append({"title": title, "url": link, "source": src,
-                          "published": t.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                          "summary": summary})
+            entry = {"title": title, "url": link, "source": src,
+                     "published": t.astimezone(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                     "summary": summary}
+            img = "" if gnews else feed_image(it)
+            if img:
+                entry["image"] = img
+            items.append(entry)
 
     if max_days:  # search feeds can return stories that are months old; leave those out
         cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=max_days)).isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -217,6 +292,58 @@ LISTS = ("items", "world", "trump") + tuple(TOPICS)
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
+
+# ---- fill in pictures the feeds did not carry, a few per run, remembering what earlier runs found ----
+try:
+    _old = json.load(open("breaking.json"))
+except Exception:
+    _old = {}
+_known = {}   # article address -> picture ("" = looked and found none)
+for k in LISTS:
+    for it in _old.get(k) or []:
+        if it.get("image"):
+            _known[_ukey(it.get("url"))] = it["image"]
+for u, v in (_old.get("images") or {}).items():
+    _known[_ukey(u)] = v
+for u in _old.get("noImage") or []:
+    _known.setdefault(_ukey(u), "")
+_budget = [14]   # page look-ups per run, so a run stays quick
+def _picture_for(url):
+    key = _ukey(url)
+    if key in _known:
+        return _known[key]
+    if _budget[0] <= 0 or "news.google.com" in url or "timesofisrael.com" in url:  # Google links are redirects; ToI blocks GitHub
+        return None
+    _budget[0] -= 1
+    _known[key] = page_image(url)
+    return _known[key]
+_miss = set()
+for k in LISTS:   # the first few stories of each list matter most
+    for it in out[k][:6]:
+        if not it.get("image"):
+            img = _picture_for(it["url"])
+            if img:
+                it["image"] = img
+            elif img == "":
+                _miss.add(_ukey(it["url"]))
+try:   # pictures for the scans' own stories (data.json), newest first, matched by article address
+    heads = [h for h in json.load(open("data.json")).get("headlines", []) if str(h.get("url") or "").startswith("https://")]
+    heads.sort(key=lambda h: str(h.get("at") or ""), reverse=True)
+    feed_pics = {_ukey(it["url"]): it["image"] for k in LISTS for it in out[k] if it.get("image")}
+    pics = {}
+    for h in heads[:60]:
+        key = _ukey(h["url"])
+        img = feed_pics.get(key) or _picture_for(h["url"])
+        if img:
+            pics[key] = img
+        elif img == "":
+            _miss.add(key)
+    if pics:
+        out["images"] = pics
+except Exception as e:
+    print("scan pictures: %s" % e, file=sys.stderr)
+if _miss:
+    out["noImage"] = sorted(_miss)[:200]
 try:  # keep the old "updated" time when nothing changed, so the file only changes with the news
     old = json.load(open("breaking.json"))
     for k in LISTS:  # a list whose feeds all failed keeps its old stories
@@ -258,6 +385,8 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
                                                 "source": l["source"] or str(h.get("source") or ""),
                                                 "published": h.get("published") or h.get("at") or c.get("at"),
                                                 "summary": str(h.get("summary") or "")[:240]}
+                    if not top.get("image") and (out.get("images") or {}).get(_ukey(top["url"])):
+                        top["image"] = out["images"][_ukey(top["url"])]
                     out[lk] = ([top] + rest)[:KEEP]
 except Exception:
     pass
