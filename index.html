@@ -985,7 +985,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
           const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), day = Math.round((t - covDay(COV.date)) / 864e5) + 1;
           b.append(el('div', 'cov-big', day > 2520 ? 'Day 2,520 has passed' : 'Day ' + day.toLocaleString('en-US') + ' of 2,520'));
           b.append(el('p', 'cm-muted', 'Midpoint: ' + covPretty(covDay(COV.date) + 1260 * 864e5) + ' (day 1,260). “And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease” (Daniel 9:27).'));
-        } else b.append(el('p', 'cm-muted', 'It becomes the covenant of Daniel 9:27 when Donald Trump confirms it personally and at least three of the five criteria are met inside a window. The scans test it; no one sets this by hand.'));
+        } else b.append(el('p', 'cm-muted', 'It becomes the covenant of Daniel 9:27 when Donald Trump confirms it personally and at least three of the five criteria are met inside a window. A two-country signing counts only if it is Israel and Saudi Arabia under the Abraham Accords. The scans test it; no one sets this by hand.'));
         if (ok) { const cr = COV.criteria || [], m = cr.filter(c => c.status === 'met').length; if (cr.length) b.append(el('p', 'cm-muted', m + ' of the ' + cr.length + ' criteria met. Three are enough when Trump\u2019s own confirmation is one of them.')); }
         (COV.criteria || []).forEach(c => {
           const row = el('div', 'cov-c' + (c.status === 'met' ? ' met' : c.status === 'not met' ? ' no' : ''));
