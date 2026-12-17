@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-17T01:40:51Z",
+ "updated": "2026-12-17T01:56:40Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
    "url": "https://www.jpost.com/israel-news/article-918458",
    "source": "Jerusalem Post",
    "published": "2026-12-16T20:47:39Z",
-   "summary": "Notably, the current construction list was put forward during the previous government's term. The current government will have to submit the next list to the Higher Planning Council."
+   "summary": "The planning council's approval is the first since the new government took office. The New Arab puts it at 1,073 units in Talmon, near Ramallah."
+  },
+  {
+   "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
+   "url": "https://www.jpost.com/middle-east/article-918474",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T01:44:01Z",
+   "summary": "Shortly after, Saudi Arabia issued an alert for a potential attack in the Eastern Province and removed the threat shortly after."
   },
   {
    "title": "Knesset officially repeals Shlomo Karhi's Broadcasting Law",
@@ -77,16 +84,16 @@
    "source": "Times of Israel",
    "published": "2026-12-16T20:49:52Z",
    "summary": ""
-  },
-  {
-   "title": "Replacing Ben Gvir, Golan vows to review detention policies for Palestinian prisoners",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQam4yRFhlUnF3WGh5Q01QUGh1WThLeHU5VTFSTlFsWHFBSV9LWFRGS2tYQ0RYZldkY2xkWFMya011RmZZSzM3SGFkU3FZQ2p0cTdwR09ybVhUem12M01ONjE2cDFBZEhvdVNRMU8yLXFxVWlMRWI3T1gwS09PMWczSnVTVUFFRHY5VzhGSi1lWXhHS1ZQb3R0dW9uXzJzWFNJcEdycVhUZXR1VnYyMHg5d3V0VmtQQQ",
-   "source": "Times of Israel",
-   "published": "2026-12-16T20:49:52Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko",
+   "source": "BBC News",
+   "published": "2026-12-17T01:42:43Z",
+   "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read."
+  },
   {
    "title": "Young Africans hired to play video games for Chinese players",
    "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
@@ -107,13 +114,6 @@
    "source": "Fox News",
    "published": "2026-12-17T01:07:48Z",
    "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge."
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-   "source": "BBC News",
-   "published": "2026-12-17T01:00:52Z",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
   },
   {
    "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
@@ -165,14 +165,21 @@
    "summary": ""
   },
   {
-   "title": "How Edible Arrangements is dealing with the cost of tariffs",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR",
-   "source": "NBC News",
-   "published": "2026-12-16T21:08:25Z",
-   "summary": ""
+   "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
+   "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
+   "source": "CBC News",
+   "published": "2026-12-16T21:00:00Z",
+   "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late…"
   }
  ],
  "trump": [
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "source": "BBC News",
+   "published": "2026-12-17T01:55:34Z",
+   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+  },
   {
    "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
    "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914",
@@ -248,13 +255,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ",
    "source": "CNN",
    "published": "2026-12-16T21:01:50Z",
-   "summary": ""
-  },
-  {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmtYQnhiVzM3RHY0cmpZSzlycmJ3elR1aG85S2xFX2U3V3FCN21jOVFFek5SNkNCRU4wV3VQZmRrTmxydjVRbV9vSUZoMHZnOWJNajE3bmdxQlM3V194TC1ES1oyMGhiblBmemtmc3FHdDdsVU5kREs1dGt0YXFtdnBVR0xLZFlFYzRZdV9MbjdVMnhVZDd2TDZybEZFX2xCeWc",
-   "source": "AP News",
-   "published": "2026-12-16T21:01:00Z",
    "summary": ""
   }
  ],
@@ -353,6 +353,13 @@
    "summary": ""
   },
   {
+   "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
+   "url": "https://www.jpost.com/middle-east/article-918474",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T01:44:01Z",
+   "summary": "Shortly after, Saudi Arabia issued an alert for a potential attack in the Eastern Province and removed the threat shortly after."
+  },
+  {
    "title": "Saudi Arabia says electricity disrupted but no casualties in attack on Jazan power plant",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTVGSFk4azhjS2lGQUhZTjVsUGxZb19XVV9ndE1GbXZLUDhNMXppOEhrRmNlbWZINjg0dTZ1WkhETXREZ3FOdG5OZGl3QjhIMm54Y0pjZnk3ZEhxQWRwcjNUbGlORDZNY3hHR0hyeXdBd3Z6ekpfVmRLcUphcFU5cjdTbndNcWJXckpLMlRwTThfcmRQcUFVc3F1TVFLaUlHWnRSUHM5VW9FeURveEpnc1NQcUhyMGRXOVU2dDBENlV2SUkxMUM1Q24xTVN3UTg",
    "source": "Times of Israel",
@@ -379,13 +386,6 @@
    "source": "AP News",
    "published": "2026-12-15T20:58:00Z",
    "summary": ""
-  },
-  {
-   "title": "Saudi Arabia hopes to use G20 summit to bring attention to Houthi threats - analysis",
-   "url": "https://www.jpost.com/middle-east/article-918276",
-   "source": "Jerusalem Post",
-   "published": "2026-12-15T11:37:55Z",
-   "summary": "The summit comes as the Kingdom is confronting the Iranian-backed Houthis in Yemen and seeking increased support from the US."
   },
   {
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
@@ -434,6 +434,13 @@
    "summary": "Each side freed 502 prisoners Wednesday, taking the two-day total past 2,000. Witkoff and Kushner attended; territory and other core disputes remain unresolved."
   },
   {
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+   "source": "BBC News",
+   "published": "2026-12-17T00:59:09Z",
+   "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
+  },
+  {
    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
    "source": "CBS News",
@@ -460,13 +467,6 @@
    "source": "Jerusalem Post",
    "published": "2026-12-16T23:20:31Z",
    "summary": "Canada’s intelligence chief warned of growing threats from Russia, Iran, and China, while notably omitting India amid improving diplomatic ties between Ottawa and New Delhi."
-  },
-  {
-   "title": "Latvian security guard jailed for spying for Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-   "source": "BBC News",
-   "published": "2026-12-16T22:15:30Z",
-   "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
   },
   {
    "title": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war",
@@ -520,6 +520,13 @@
    "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and four Chinese firms. They want deployment halted until a monitor approves; the claims are allegations."
   },
   {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "source": "BBC News",
+   "published": "2026-12-17T01:55:34Z",
+   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+  },
+  {
    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
    "source": "BBC News",
@@ -539,13 +546,6 @@
    "source": "CBS News",
    "published": "2026-12-17T00:32:09Z",
    "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday."
-  },
-  {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-   "source": "BBC News",
-   "published": "2026-12-17T00:18:13Z",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
   },
   {
    "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
@@ -576,6 +576,13 @@
    "summary": ""
   },
   {
+   "title": "‘The Daily Stoic’ author on what ancient philosophy can teach us about artificial intelligence",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTk13TUFPaWJDdGJNZUQzTkZHa3ZxWFB0OWNRRXhENFdwMWxocTRvTjR1TFVEY202REhLN0FWSGs2dXRIM3YzSGY2NnhWSHJoZ1NNZFUzVnhxdk93TTNWbG9zdjc1cXVzb25JMW95Wmw5RXdacDFyaDBqVURaMXA1R3Y5b0RRSXFWR3I4dDJyRDFpdTdSM3c",
+   "source": "CNN",
+   "published": "2026-12-16T20:44:02Z",
+   "summary": ""
+  },
+  {
    "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
    "source": "NBC News",
@@ -587,13 +594,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
    "source": "Politico",
    "published": "2026-12-16T20:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
    "summary": ""
   }
  ],
@@ -1261,72 +1261,10 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26",
-   "track": [
-    [
-     86.7,
-     11.3
-    ],
-    [
-     87.2,
-     11.6
-    ],
-    [
-     87.3,
-     12.0
-    ],
-    [
-     87.3,
-     12.2
-    ],
-    [
-     87.3,
-     13.1
-    ],
-    [
-     86.9,
-     13.0
-    ],
-    [
-     86.9,
-     13.1
-    ],
-    [
-     86.5,
-     13.6
-    ],
-    [
-     86.4,
-     13.8
-    ],
-    [
-     86.2,
-     14.6
-    ],
-    [
-     85.4,
-     15.1
-    ],
-    [
-     85.3,
-     16.0
-    ],
-    [
-     84.7,
-     17.2
-    ],
-    [
-     84.4,
-     19.3
-    ],
-    [
-     84.7,
-     21.0
-    ]
-   ]
+   "name": "AKVAN-26"
   }
  ],
- "hazardsAt": "2026-12-17T01:40:51Z",
+ "hazardsAt": "2026-12-17T01:56:40Z",
  "warnings": [],
- "checked": "2026-12-17T01:40:51Z"
+ "checked": "2026-12-17T01:56:40Z"
 }
