@@ -1,0 +1,27 @@
+Prophecy Scanner
+Copyright (c) 2026 Richard J. Allinson. All rights reserved.
+
+This repository is public only so that the Prophecy Scanner website and
+apps can be served from it. It is not open source.
+
+The Covenant Meter, its scoring rules and checkpoints, the commentary and
+written summaries, the photographs, the icons and artwork, the page design
+and the source code in this repository are the work of Richard J. Allinson
+and are protected by copyright.
+
+You may view the website and read these files. Without written permission
+from the author you may not copy, republish, redistribute, modify, sell, or
+build other products or services from them, in whole or in part.
+
+Not covered by this notice:
+- d3.min.js, which is distributed under its own licence (see d3-LICENSE.txt);
+- headlines, summaries and links that point to news outlets, and any
+  pictures shown from those outlets' own servers, which belong to them;
+- public data from the US Geological Survey, GDACS, NOAA and the national
+  weather services shown on the map.
+
+The published meter images (meter.png and meter-og.png) may be shared
+unaltered, with credit to "Prophecy Scanner - The Final Seven Years".
+
+Permission requests: contact the author through THE FINAL SEVEN YEARS page
+on Facebook.

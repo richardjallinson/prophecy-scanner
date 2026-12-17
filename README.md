@@ -3,6 +3,8 @@
 The Daniel 9:27 Covenant Meter and prophetic news, scanned every morning and evening.
 By Richard J. Allinson · THE FINAL SEVEN YEARS.
 
+**Copyright © 2026 Richard J. Allinson. All rights reserved.** This repository is public only so the website and apps can be served from it; it is not open source. See [LICENSE](LICENSE).
+
 Live site (after GitHub Pages is on): https://richardjallinson.github.io/prophecy-scanner/
 
 ## What's here
