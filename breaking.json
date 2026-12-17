@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:19:13Z",
+ "updated": "2026-12-17T23:34:49Z",
  "items": [
   {
    "title": "Eisenkot to meet Trump in Florida during brief Tuesday visit, fly back to Israel immediately",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-17T11:54:00Z",
    "summary": ""
+  },
+  {
+   "title": "Ynet reporter spat at, kicked at right-wing rally in Beersheba before police escort her out",
+   "url": "https://www.jpost.com/israel-news/article-918612",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T23:27:35Z",
+   "summary": "The attack came as more than 20 people were arrested at right-wing protests across Israel, with Ben-Gvir promising \"Kaplan on steroids.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751375"
   },
   {
    "title": "Otzma Yehudit MK says police attacked her at Jerusalem protest, blames Golan for violence",
@@ -71,7 +79,7 @@
    "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMy1qNWZROFJJUmc1ZzhVOGRqSm93OUFoaC1ZcXoxcDlJakhBZjZHa0I4czA0ejh1RHZuRnVwclQzU01ZenpQY0RPR3g4TmY4QjY0NmsyWXZuaV9wV19OeS0xUjg2ZjFnLTBaVFVhZThzVG1pUUM1bkdjT3ZPS2V6UEMybzRfZTU3OC1ESVBieE1tMTNqQWp4WGc5NlZFY1FqODhMQlhKSW51TGM2ekY5QTAyV2E0N2t3b1JpY25Cc25sSUl3eEE",
    "source": "Times of Israel",
-   "published": "2026-12-17T19:50:48Z",
+   "published": "2026-12-17T19:42:00Z",
    "summary": ""
   },
   {
@@ -81,16 +89,24 @@
    "published": "2026-12-17T19:39:08Z",
    "summary": "The case focused on Sadeghi's alleged efforts to illegally obtain and export technology, particularly sensors, from Analog Devices to an Iran-based company.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/670327"
-  },
-  {
-   "title": "Supreme Court chief vows to ‘not be diverted’ from task of staffing Oct. 7 state inquiry",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnNLMmQ2RmFsR1FkUm0xLTB5d2EtYXljYWhsQU1mZDhWbzVzYkNmczM3Q3MtMExhajVxakRGX0lxd1NlSVhSdlNkaDE5SVU1bXdlVGQ0SENzWkFrOEFlbTZRZ3p5SlFHODh3VHhudWdGc2ljM2MxeWFuRXJVeWxrcFlmdDdTa1hkUWo2SWJDQlBrVmhvMU5JZHU5X3d5cVM4QUEwLTFQYVFVMXFEVVphYWlZQm5YN0E1STg5S3VrcjlGbUg2TUktQkozVQ",
-   "source": "Times of Israel",
-   "published": "2026-12-17T19:26:00Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T23:22:33Z",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
+   "title": "Texas Tech QB files lawsuit calling on court to restore eligibility, NCAA blasts 'forum shopping'",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8",
+   "source": "AP News",
+   "published": "2026-12-17T22:40:00Z",
+   "summary": ""
+  },
   {
    "title": "Israeli police blast protesters with water cannons as Netanyahu calls to 'bring down' government",
    "url": "https://www.foxnews.com/world/israeli-police-blast-protesters-water-cannons-netanyahu-calls-bring-down-government",
@@ -122,27 +138,12 @@
    "summary": ""
   },
   {
-   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
-   "source": "BBC News",
-   "published": "2026-12-17T22:13:02Z",
-   "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
    "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
    "source": "NPR",
    "published": "2026-12-17T22:09:22Z",
    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg"
-  },
-  {
-   "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR",
-   "source": "AP News",
-   "published": "2026-12-17T22:06:00Z",
-   "summary": ""
   },
   {
    "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
@@ -231,6 +232,13 @@
    "summary": ""
   },
   {
+   "title": "Trump’s pick for top White House cybersecurity job amplified QAnon content",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb01UUDNnMWs3cUpVRkc5UW9USzl0ZzFSRTZBaEZ4YWRnMllDTzNIWUJwNm9VSG4yaHFNa3E2XzFFQ01CNHdOVnJZeDM1UUdpMDJJMy1nd3M2aWFsN0RxRGhBS3dvS01MQm5qcHZVWTVOR1RaQ0thRzB2a0dYWk8tdmxYWVFOWWxIbGpWMTZfS2E0aGVFUXhMb08zcF84QQ",
+   "source": "CNN",
+   "published": "2026-12-17T22:00:21Z",
+   "summary": ""
+  },
+  {
    "title": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
    "url": "https://www.foxnews.com/politics/ilhan-omar-puzzling-deflection-turns-tables-trump-admin-pressed-sealed-docs-case",
    "source": "Fox News",
@@ -265,13 +273,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZlM3Mk05aWVQMDh0WmlkaG9Tcmw0MGUtY1VjSnN6NlJDS3RBbldYTTdHcTVicV9rUk1TbnMwZU12cXE4dUMxLWlZRGtLVkk2NjNCUU9sdVFjdkdKUi1PT3pid3JTZVpmald4T0pNN3BLbm1wdE4wUFVHdGU5a2VpVFFKNUZZazQyQW53",
    "source": "Politico",
    "published": "2026-12-17T20:42:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump administration extends Obamacare enrollment after complaints about new ID requirements",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HeEptYzhoY3VpWTBpZ2JVN3VyVlVGczRyMGlIOW1iMHlqOURJMDJYem5mZFpwamxEN0VFREw4c0UtS2hjd19zamZPckxyU3pNNnRpbkozQng3UXAyUFB4OW9aRzJyRnBtc3U3ZkpvU0p2OU9nZ0lFVA",
-   "source": "CNN",
-   "published": "2026-12-17T18:34:26Z",
    "summary": ""
   }
  ],
@@ -446,19 +447,19 @@
    "image": "https://s.abcnews.com/images/International/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9_1600.jpg"
   },
   {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T23:22:33Z",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
    "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB",
    "source": "NBC News",
    "published": "2026-12-17T21:31:22Z",
    "summary": ""
-  },
-  {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T21:20:29Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
   },
   {
    "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
@@ -480,7 +481,7 @@
    "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMy1qNWZROFJJUmc1ZzhVOGRqSm93OUFoaC1ZcXoxcDlJakhBZjZHa0I4czA0ejh1RHZuRnVwclQzU01ZenpQY0RPR3g4TmY4QjY0NmsyWXZuaV9wV19OeS0xUjg2ZjFnLTBaVFVhZThzVG1pUUM1bkdjT3ZPS2V6UEMybzRfZTU3OC1ESVBieE1tMTNqQWp4WGc5NlZFY1FqODhMQlhKSW51TGM2ekY5QTAyV2E0N2t3b1JpY25Cc25sSUl3eEE",
    "source": "Times of Israel",
-   "published": "2026-12-17T19:50:48Z",
+   "published": "2026-12-17T19:42:00Z",
    "summary": ""
   },
   {
@@ -538,6 +539,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
   },
   {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T23:22:33Z",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
    "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn",
    "source": "CBS News",
@@ -552,18 +561,10 @@
    "summary": ""
   },
   {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T21:20:29Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-  },
-  {
-   "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw",
-   "source": "AP News",
-   "published": "2026-12-17T20:35:00Z",
+   "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB",
+   "source": "NBC News",
+   "published": "2026-12-17T21:31:22Z",
    "summary": ""
   },
   {
@@ -1407,7 +1408,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T23:19:13Z",
+ "hazardsAt": "2026-12-17T23:34:49Z",
  "warnings": [],
- "checked": "2026-12-17T23:19:13Z"
+ "checked": "2026-12-17T23:34:49Z"
 }
