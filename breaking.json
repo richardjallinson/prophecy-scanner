@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:28:24Z",
+ "updated": "2026-12-17T06:44:06Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -14,7 +14,7 @@
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
    "source": "Jerusalem Post",
    "published": "2026-12-17T06:07:11Z",
-   "summary": "Shaked will be the first woman to hold the position, which is usually held by a senior military officer who has left the IDF.",
+   "summary": "Shaked, who completed her compulsory military service as a sergeant, will become the first woman to hold a position traditionally occupied by former senior IDF commanders.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_862,w_1280/751211"
   },
   {
@@ -126,19 +126,19 @@
    "summary": ""
   },
   {
+   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktkU3lqS0xaTW03U00xNXdOZTQ4RWx6c2RNdEJUVTRnZWN6OXVaZTdrWGUwZXlVREw2MFBWN2p6aG4yZmdwSFdrWjEtRWhDdUNnNmpCdlF4T2F4NnpOMWVXeFJUbFRMSmFCbWZ4cU1KczRkTTc5Q0VGcDdlM1V4bWJNa2N5R3U0Z29IcGFoS0c4SlVWS29meURyeTlrWjBwTUlpZWt2dy1Cd2h3SUhYaF85YzE",
+   "source": "AP News",
+   "published": "2026-12-17T05:05:00Z",
+   "summary": ""
+  },
+  {
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
    "source": "BBC News",
    "published": "2026-12-17T04:43:02Z",
    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2luVHhKR0lfbEhxY3VZU3dpeEtYblhHOGNsWlFLQUFiSW5VZl9GXzJHSHNxM2ROUU9wNWJEbnczR0R4VERHQU9HTXg4UUJ4NFpMVjNQTkR2ejNEWFUxN2gwb00xeE5yWnk1TmNERUZ3RndjeEpUZWJXWFREVUpBOGJzc3ZVa1VsQVpqNTJ2eV9BbFJScy1FcG9QZm5zWWtNdEZEU3hrVExncTUxblE",
-   "source": "AP News",
-   "published": "2026-12-17T03:50:22Z",
-   "summary": ""
   },
   {
    "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
@@ -204,10 +204,10 @@
    "summary": ""
   },
   {
-   "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2luVHhKR0lfbEhxY3VZU3dpeEtYblhHOGNsWlFLQUFiSW5VZl9GXzJHSHNxM2ROUU9wNWJEbnczR0R4VERHQU9HTXg4UUJ4NFpMVjNQTkR2ejNEWFUxN2gwb00xeE5yWnk1TmNERUZ3RndjeEpUZWJXWFREVUpBOGJzc3ZVa1VsQVpqNTJ2eV9BbFJScy1FcG9QZm5zWWtNdEZEU3hrVExncTUxblE",
+   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktkU3lqS0xaTW03U00xNXdOZTQ4RWx6c2RNdEJUVTRnZWN6OXVaZTdrWGUwZXlVREw2MFBWN2p6aG4yZmdwSFdrWjEtRWhDdUNnNmpCdlF4T2F4NnpOMWVXeFJUbFRMSmFCbWZ4cU1KczRkTTc5Q0VGcDdlM1V4bWJNa2N5R3U0Z29IcGFoS0c4SlVWS29meURyeTlrWjBwTUlpZWt2dy1Cd2h3SUhYaF85YzE",
    "source": "AP News",
-   "published": "2026-12-17T03:50:22Z",
+   "published": "2026-12-17T05:05:00Z",
    "summary": ""
   },
   {
@@ -532,17 +532,17 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/trump-f-35.jpg?ve=1&tl=1"
   },
   {
+   "title": "Turkey in talks with Indonesia to offload Russian missiles, Erdogan says",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFFDa1laQzB4Yi1xOU5PUEFmVWZFWTNVZjY5QjIzM0dQVkdkeWREVmdyZmF3R0Etb0N3WUdVMGpfeTlJTUhUc1NWSDNuN2ZxV2VJLTM3YVNxaWtzRjVhSGhVbW42YnROaEg3ODdBczZiWjZNTDUzcnJuOHdSZ0YtV20zMDdraFBPVWl6QkVWUk1ldlhqbDk5QjhwTk9WVXc",
+   "source": "AP News",
+   "published": "2026-12-16T17:11:52Z",
+   "summary": ""
+  },
+  {
    "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ",
    "source": "Politico",
    "published": "2026-12-16T16:42:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump’s embrace of Putin at the G20 is a wakeup call for Europe",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
-   "source": "CNN",
-   "published": "2026-12-16T14:54:10Z",
    "summary": ""
   }
  ],
@@ -729,6 +729,9 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -1419,5 +1422,5 @@
  ],
  "hazardsAt": "2026-12-17T06:28:24Z",
  "warnings": [],
- "checked": "2026-12-17T06:28:24Z"
+ "checked": "2026-12-17T06:44:06Z"
 }
