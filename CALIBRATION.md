@@ -30,6 +30,15 @@ These refine rule 1. Points are toward 2027 (+) or toward 2028 (−).
   - A formal step toward a ten-member body (the G7 chair or members announcing an expansion, or standing invitations that would make ten): + (1–2; 5 or more if a ten-member group is formally announced).
   - Talk, speculation or guest invitations to a single summit: no move.
   - A formal decision against expansion: − (1).
+- Palestinian state pathway (added Dec 16, 2026 — the Saudi price for normalization):
+  - Israel's government formally accepts a pathway, framework or timetable toward a Palestinian state (a cabinet decision, a signed statement, or the prime minister publicly committing to it): + (2–3).
+  - Israel's government formally rules one out (a cabinet decision or Knesset vote against it): − (1–2).
+  - Settlement approvals, statehood talk by others, and campaign-style remarks: no move. Report them as news.
+  - Not one of the seven factor rows; score it under "Saudi talks" and name it in the reason.
+- Israeli prime minister in Saudi Arabia (added Dec 16, 2026):
+  - A public visit by Israel's prime minister to Saudi Arabia, confirmed by more than one major outlet: + 3, counted once. Score it under "Saudi talks".
+  - Reports of a planned or secret visit: no move until it happens in public.
+  - The visit alone does not meet the "saudi-talks" checkpoint; formal negotiations must also be reported.
 - Temple Institute: report anything significant (red heifer, altar, priestly preparations, building plans) as news under the Third Temple marker. It moves the needle only if it is tied to an actual negotiation or government decision about the Mount (+1).
 
 ## 2. Dated checkpoints (checkpoints.json)

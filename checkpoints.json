@@ -19,6 +19,14 @@
       "met_if": "The United States formally holds the 2027 G7 presidency by this date."
     },
     {
+      "id": "israel-budget",
+      "due": "2027-03-31",
+      "label": "Israel's 2027 state budget passes the Knesset",
+      "points": 2,
+      "status": "upcoming",
+      "met_if": "The Knesset gives final approval (third reading) to Israel's 2027 state budget, as reported by a major outlet, by this date. If the legal deadline is formally extended past March 31 (for example because the government was formed late in the fiscal year), use the extended date instead and note it here before marking it missed."
+    },
+    {
       "id": "saudi-talks",
       "due": "2027-03-31",
       "label": "Saudi–Israel normalization in formal negotiation",
