@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:55:13+00:00",
+ "updated": "2026-12-17T23:55:15+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2055,6 +2055,59 @@
     "why": "Israel's new prime minister is about to sit down for the first time with the leader of its chief ally."
    },
    "id": "2026-12-17-0654"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "change": 1,
+   "day": "Dec 17",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Thu Dec 17, 6:54 PM EST",
+   "reading": 67,
+   "reason": "The Board of Peace signed a memorandum with Egypt on Thursday to train a new Palestinian police force for Gaza, with training to start in mid-January as part of the plan to disarm Hamas. Thousands of recruits still need the Eisenkot government's approval to leave Gaza and come back. A police force is one piece of the security structure, not the covenant. Ezekiel 38:11 pictures a people who \"dwell safely\" without walls. The meter moves up one point to 67%: an agreement reached through the Board of Peace (+1). No checkpoint was met or missed.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Ezekiel 38:11",
+    "story": "Board of Peace signs deal with Egypt to train new Gaza police force",
+    "text": "And thou shalt say, I will go up to the land of unwalled villages; I will go to them that are at rest, that dwell safely, all of them dwelling without walls, and having neither bars nor gates,",
+    "why": "A new security force for Gaza is being trained as Israel's borders are slowly reorganised."
+   },
+   "id": "2026-12-17-1854"
   }
  ],
  "headlines": [
@@ -6784,6 +6837,174 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday",
    "watch": [],
    "id": "2026-12-17-0654-9"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Epstein files bill becomes law as Congress overrides Trump's veto",
+   "lat": 38.89,
+   "lon": -77.01,
+   "markers": [],
+   "place": "Washington, D.C., USA",
+   "published": "2026-12-17T19:22:50Z",
+   "rank": 1,
+   "source": "PBS NewsHour",
+   "summary": "The Senate voted 98-1 and the House 415-5 on Thursday to override President Trump's veto, so the bill forcing release of more Jeffrey Epstein records is now law. Attorney General Todd Blanche signalled the Justice Department may challenge parts of it in court.",
+   "topic": "Trump",
+   "unconfirmed": false,
+   "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "watch": [],
+   "id": "2026-12-17-1854-1"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Board of Peace signs deal with Egypt to train new Gaza police force",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza Strip",
+   "published": "2026-12-17T21:35:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "The Board of Peace signed a memorandum with Egypt on Thursday for Cairo to train a new Palestinian police force to secure postwar Gaza and help disarm Hamas, starting mid-January with 400 recruits already in Egypt. About 5,000 vetted applicants, mostly still in Gaza, await exit and re-entry approval from Eisenkot's government.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/",
+   "watch": [],
+   "id": "2026-12-17-1854-2"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Lapid makes unannounced UAE visit, agrees to revive Negev Forum and I2U2",
+   "lat": 24.45,
+   "lon": 54.38,
+   "markers": [],
+   "place": "Abu Dhabi, UAE",
+   "published": "2026-12-17T17:16:00Z",
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "Foreign Minister Yair Lapid met UAE counterpart Sheikh Abdullah bin Zayed in the Emirates on Thursday, a visit Lapid said the UAE initiated. They agreed to work to renew the Negev Forum and the I2U2 forum.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart/",
+   "watch": [],
+   "id": "2026-12-17-1854-3"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Netanyahu devoting hours a day to toppling Eisenkot government, Likud source says",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-17T14:15:00Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "A senior Likud source told Walla that Netanyahu aims first to split UTJ from the coalition and hopes for defections, with the 2027 budget, due by May 9, 2027, as a key test. Single-source report.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918567",
+   "watch": [],
+   "id": "2026-12-17-1854-4"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Family sues Musk, xAI and SpaceX, claiming Grok's advice led to a man's death",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "rank": 5,
+   "source": "CNBC",
+   "summary": "A lawsuit claims xAI's Grok chatbot pushed a Maryland man into gambling debt before his death. The claims are untested in court.",
+   "topic": "Musk & Project Meridian",
+   "unconfirmed": true,
+   "url": "https://cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "watch": [],
+   "id": "2026-12-17-1854-5"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Two Iranian spies jailed in UK for targeting London-based journalists",
+   "lat": 51.51,
+   "lon": -0.13,
+   "markers": [],
+   "place": "London, UK",
+   "rank": 6,
+   "source": "ABC News (AP)",
+   "summary": "A UK court sentenced two men to nine and four years for acting for Iran's Revolutionary Guards; their targets included Iran International journalists and a pro-Israel lawyer. A third defendant was acquitted.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "watch": [],
+   "id": "2026-12-17-1854-6"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Liberman meets CENTCOM chief Cooper on Iran, Lebanon and Gaza plan",
+   "lat": 32.08,
+   "lon": 34.78,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-17T17:42:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Defense Minister Avigdor Liberman met US Central Command chief Adm. Brad Cooper on Thursday evening. They discussed the Iranian threat, Lebanon and carrying out Trump's 20-point Gaza plan with emphasis on disarming Hamas.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper/",
+   "watch": [],
+   "id": "2026-12-17-1854-7"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "Liberman orders demolition of illegal outposts, seeks list of violent settler suspects",
+   "lat": 31.95,
+   "lon": 35.2,
+   "markers": [],
+   "place": "West Bank",
+   "published": "2026-12-17T16:45:00Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Defense Minister Liberman ordered illegal West Bank outposts demolished and asked for a list of suspected violent settlers to detain, the Times of Israel reports.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/liberman-orders-demolition-of-illegal-outposts-seeks-list-of-suspected-violent-settlers-to-detain/",
+   "watch": [],
+   "id": "2026-12-17-1854-8"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "French FM Barrot expected to visit Israel as Paris seeks to reset ties",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-17T17:27:00Z",
+   "rank": 9,
+   "source": "Times of Israel",
+   "summary": "A French official said Foreign Minister Jean-Noel Barrot is expected to visit Israel and meet Lapid in the coming weeks, on the West Bank, Gaza, Lebanon and Iran. The official denied a report that the visit is next week.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/french-fm-barrot-expected-to-visit-israel-in-coming-weeks-as-paris-seeks-to-reset-ties/",
+   "watch": [],
+   "id": "2026-12-17-1854-9"
   }
  ],
  "signs": [
@@ -8148,6 +8369,26 @@
    "url": "https://www.wsls.com/business/2026/12/17/death-toll-in-coal-mine-explosion-in-india-rises-to-33-as-rescuers-search-for-more-survivors/",
    "watch": [],
    "id": "2026-12-17-0654-s4"
+  },
+  {
+   "at": "2026-12-17T23:54:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-17-1854",
+   "digestLabel": "Thu Dec 17, 6:54 PM EST · Evening",
+   "headline": "At least 25 arrested as right-wing rioters block roads, attack reporters across Israel",
+   "kind": "sign",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Right-wing protesters blocked roads and attacked reporters at protests around Israel, with at least 25 arrests, the Times of Israel reports.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-17-2026/",
+   "watch": [],
+   "id": "2026-12-17-1854-s1"
   }
  ],
  "topics": [
