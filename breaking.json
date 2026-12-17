@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:22:43Z",
+ "updated": "2026-12-17T09:38:24Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -96,12 +96,36 @@
  ],
  "world": [
   {
-   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
    "source": "BBC News",
-   "published": "2026-12-17T09:14:43Z",
-   "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg"
+   "published": "2026-12-17T09:33:39Z",
+   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "source": "BBC News",
+   "published": "2026-12-17T09:31:08Z",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "U.N. Secretary-General Guterres warns of escalating conflicts in farewell speech",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081512/u-n-secretary-general-guterres-warns-of-escalating-conflicts-in-farewell-speech",
+   "source": "NPR",
+   "published": "2026-12-17T09:21:28Z",
+   "summary": "The race to succeed outgoing U.N. Secretary-General António Guterres remains deadlocked, as he warns in his final news conference about escalating conflicts and disregard for international law.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+   "source": "NPR",
+   "published": "2026-12-17T09:21:11Z",
+   "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Why Howard Lutnick's testimony to Congress about Nvidia will be worth watching",
@@ -128,14 +152,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
   },
   {
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-   "source": "BBC News",
-   "published": "2026-12-17T08:39:29Z",
-   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
    "title": "Police make arrests over death of Japan military officer linked to hazing",
    "url": "https://abcnews.com/International/wireStory/police-arrest-former-serving-members-japans-military-officers-138995570",
    "source": "ABC News",
@@ -144,10 +160,17 @@
    "image": "https://s.abcnews.com/images/International/wirestory_4c927c05565b763cd57193a81fd2a8a3_16x9_1600.jpg"
   },
   {
-   "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw",
+   "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g",
    "source": "AP News",
-   "published": "2026-12-17T07:48:31Z",
+   "published": "2026-12-17T07:53:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Thailand holds royal cremation ceremonies for Queen Mother Sirikit, in photos",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0gxd2ZiWVVpZ3VWR3h3SWpOTGxiLXlwamFCNUVGaW5RQVExSG85b3hHak1adF9icWJGSWU0U1B0T3JOb290Z1pHZ3dteDN1VEhZaFh5SEFobGFtTE04S1RhSnNQNEM2QXRVT2tKYXh0OFJCOGxGRkp3S0cyd1ZLaVR4NjNUX3o1Tk81aFJ5TjFnakRERm80MDJEZUhXQUt2RnJHZ2VpVnFqVm9DTlFfaUtmNE1pRldqT2FjSFN4YnJORU91SnlPcnRoSzdBaWZQ",
+   "source": "AP News",
+   "published": "2026-12-17T07:33:00Z",
    "summary": ""
   },
   {
@@ -158,50 +181,44 @@
    "summary": "Ilyas Akhtar was convicted of multiple terrorism offenses after setting fires at public sites and plotting to kill members of the royal family."
   },
   {
-   "title": "Police arrest former and serving members of Japan's military in officer's death linked to hazing",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3",
-   "source": "AP News",
-   "published": "2026-12-17T06:18:00Z",
-   "summary": ""
-  },
-  {
    "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c",
    "source": "CNN",
    "published": "2026-12-17T05:26:18Z",
    "summary": ""
-  },
-  {
-   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
-   "source": "Fox News",
-   "published": "2026-12-17T02:39:07Z",
-   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/zelenskyy-trump-russian-oil-attacks.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
-   "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
-   "source": "CBS News",
-   "published": "2026-12-17T02:24:00Z",
-   "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said."
   }
  ],
  "trump": [
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "source": "BBC News",
+   "published": "2026-12-17T09:31:08Z",
+   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Author Sarah Isgur discusses SCOTUS decision to review E. Jean Carroll's case",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081329/author-sarah-isgur-discusses-scotus-decision-to-review-e-jean-carrolls-case",
+   "source": "NPR",
+   "published": "2026-12-17T09:24:09Z",
+   "summary": "NPR's Michel Martin asks SCOTUSblog editor Sarah Isgur about a Supreme Court review of the Justice Department's appeal of E. Jean Carroll's $83 million defamation verdict against President Trump.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
+   "source": "NPR",
+   "published": "2026-12-17T09:23:56Z",
+   "summary": "The Supreme Court has revived President Trump's challenge to a multimillion-dollar jury award won by writer E. Jean Carroll.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
   {
    "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFdELWR0TUVJVDZhVXJGUVlmWjhRMDJSUVFWN1BHc3RWbVRDOG9JakV0RzNkU3FkUjhoUTNQQ1JXdThEZkZTbjhYZEdYNk8tRjBoSTVObWQ5ZzUyS3hhdXlUbHhISFc4XzNvakUtcnpsY1dfNkpkZ3ozVTV2Tk9IRzZXVmVRaDctRDZnVWQ2dU1UdTFvdkdtT29fOEt4dGhWMjlUOU5WeFd3eGZKZ0xwVUswal9ldw",
    "source": "NBC News",
    "published": "2026-12-17T08:54:00Z",
    "summary": ""
-  },
-  {
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-   "source": "BBC News",
-   "published": "2026-12-17T08:39:29Z",
-   "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
@@ -247,14 +264,6 @@
    "source": "Politico",
    "published": "2026-12-16T23:46:00Z",
    "summary": ""
-  },
-  {
-   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "source": "NPR",
-   "published": "2026-12-16T22:57:06Z",
-   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg"
   },
   {
    "title": "Jimmy Kimmel takes jabs at snoozing Donald Trump in latest roast",
@@ -560,19 +569,28 @@
    "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T191148Z_173377260_RC2B6OAC9OYW_RTRMADP_3_FRANCE-TECH-ORBITAL-DATA-CENTER-1024x683.jpg"
   },
   {
+   "title": "Swing voters weigh in on Nvidia scandal",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+   "source": "NPR",
+   "published": "2026-12-17T09:25:16Z",
+   "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+   "source": "NPR",
+   "published": "2026-12-17T09:20:14Z",
+   "summary": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
    "title": "Why Howard Lutnick's testimony to Congress about Nvidia will be worth watching",
    "url": "https://www.cbc.ca/news/world/howard-lutnick-senate-hearing-nvidia-chips-export-controls-9.7460987",
    "source": "CBC News",
    "published": "2026-12-17T09:00:00Z",
    "summary": "U.S. Commerce Secretary Howard Lutnick is due to testify before a Senate committee hearing on Thursday on whether his inaction allowed China to gain access to Nvidia's top-of-the-line chips that power artificial intelligence.",
    "image": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B"
-  },
-  {
-   "title": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw",
-   "source": "AP News",
-   "published": "2026-12-17T05:02:00Z",
-   "summary": ""
   },
   {
    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -601,8 +619,7 @@
    "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
    "source": "CBS News",
    "published": "2026-12-17T00:32:09Z",
-   "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg"
+   "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday."
   },
   {
    "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
@@ -630,13 +647,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
    "source": "NBC News",
    "published": "2026-12-16T20:31:09Z",
-   "summary": ""
-  },
-  {
-   "title": "Google to allow schools to turn off AI tools in $1B FTC settlement",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
-   "source": "Politico",
-   "published": "2026-12-16T20:08:00Z",
    "summary": ""
   }
  ],
@@ -732,9 +742,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Trump expects Eisenkot next week, with Iran at the top of the agenda. ([Ynet](https://www.ynetnews.com/article/skolxjkwmx))\n• Eisenkot is to settle Israel's position on the Gaza stabilization force before that meeting; unconfirmed. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374))\n• Israel's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n\nProphetic markers\n• King of the north (Russia): Trump said Putin wants a deal and Zelensky does not. ([BBC News](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po))\n• Kings of the east (China): Banned Nvidia chips are reportedly in Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): The EU's foreign policy chief met Lapid in Jerusalem. ([Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -750,7 +757,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.8
+    ],
+    [
+     -165.2,
+     -11.4
+    ],
+    [
+     -165.7,
+     -10.5
+    ],
+    [
+     -165.9,
+     -10.3
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001353",
@@ -766,7 +823,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -912,7 +1163,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -974,7 +1251,105 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     -158.9,
+     -8.4
+    ],
+    [
+     -160.1,
+     -8.1
+    ],
+    [
+     -161.0,
+     -8.5
+    ],
+    [
+     -162.6,
+     -8.9
+    ],
+    [
+     -163.5,
+     -9.1
+    ],
+    [
+     -163.8,
+     -9.6
+    ],
+    [
+     -164.0,
+     -10.2
+    ],
+    [
+     -163.8,
+     -10.3
+    ],
+    [
+     -163.2,
+     -10.6
+    ],
+    [
+     -162.8,
+     -10.7
+    ],
+    [
+     -162.6,
+     -11.1
+    ],
+    [
+     -162.8,
+     -11.0
+    ],
+    [
+     -163.5,
+     -11.4
+    ],
+    [
+     -163.9,
+     -11.3
+    ],
+    [
+     -164.2,
+     -11.5
+    ],
+    [
+     -164.7,
+     -11.6
+    ],
+    [
+     -165.2,
+     -11.8
+    ],
+    [
+     -165.6,
+     -11.9
+    ],
+    [
+     -166.8,
+     -11.9
+    ],
+    [
+     -167.6,
+     -11.6
+    ],
+    [
+     -167.9,
+     -11.7
+    ],
+    [
+     -168.4,
+     -11.8
+    ],
+    [
+     -168.8,
+     -11.8
+    ],
+    [
+     -169.6,
+     -11.9
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001351",
@@ -1055,7 +1430,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T09:06:08Z",
+ "hazardsAt": "2026-12-17T09:38:24Z",
  "warnings": [],
- "checked": "2026-12-17T09:22:43Z"
+ "checked": "2026-12-17T09:38:24Z"
 }
