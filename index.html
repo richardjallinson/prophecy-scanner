@@ -371,6 +371,15 @@ body::before{background:#020f25}
 .cov-card{border:2px solid #5fd08a!important}.cov-card.cand{border-color:#f5c542!important}
 .cov-card h2{margin:0 0 4px;color:#5fd08a}.cov-card.cand h2{color:#f5c542}
 .cov-big{font-size:34px;font-weight:800;color:#f3ede0;line-height:1.1;margin:8px 0 2px}
+.cov-card.ok{border-color:#e5372d!important;background:linear-gradient(180deg,#2a0d0d,#160909)!important}.cov-card.ok h2{color:#ff6b5e;text-transform:uppercase;letter-spacing:.06em}
+.cov-alert{display:block;width:100%;margin:8px 0 10px;padding:12px 14px;border:2px solid #ff6b5e;border-radius:12px;background:linear-gradient(180deg,#b3261e,#7a1410);color:#fff;text-align:left;font:inherit;cursor:pointer;box-shadow:0 0 0 0 rgba(229,55,45,.7);animation:covpulse 2.4s ease-out infinite}
+.cov-alert b{display:block;font-size:19px;font-weight:800;letter-spacing:.08em}
+.cov-alert span{display:block;font-size:14px;line-height:1.35;margin-top:3px;color:#ffe3df}
+.cov-alert i{font-style:normal;font-weight:800;color:#fff}
+@keyframes covpulse{0%{box-shadow:0 0 0 0 rgba(229,55,45,.7)}70%{box-shadow:0 0 0 12px rgba(229,55,45,0)}100%{box-shadow:0 0 0 0 rgba(229,55,45,0)}}
+@media (prefers-reduced-motion:reduce){.cov-alert{animation:none}}
+.tb-plate{background:linear-gradient(180deg,#5a1410,#2a0806)!important;color:#ffe3df!important}
+.tb-verse{margin-top:12px}
 .cov-c{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px solid #22324f;font-size:14px;color:#c9ccd1}
 .cov-c b{flex:none;width:22px;height:22px;border-radius:50%;text-align:center;line-height:22px;font-size:13px;background:#22324f;color:#b3b9c2}
 .cov-c.met b{background:#2e9d4f;color:#fff}.cov-c.no b{background:#c62f22;color:#fff}
@@ -547,6 +556,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   <button type="button" class="cm-hebline" data-draw="heb-date" aria-label="Hebrew date. Open the calendar">—</button>
   </div>
 
+  <button type="button" class="cov-alert" id="cov-alert" role="alert" style="display:none"></button>
+
   <nav class="cm-tabs" role="tablist" aria-label="Sections">
     <button type="button" class="cm-tab" role="tab" data-tab="meter" aria-selected="true">Meter</button>
     <button type="button" class="cm-tab" role="tab" data-tab="breaking" aria-selected="false">Breaking</button>
@@ -562,6 +573,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     <div class="cm-chips" id="meter-switch" role="group" aria-label="Choose a meter" style="display:none"></div>
     <div id="ac-view" style="display:none"></div>
     <div id="rp-view" style="display:none"></div>
+    <div id="tb-view" style="display:none"></div>
     <div class="cm-unit" aria-label="Daniel 9:27 Covenant Meter">
       <div class="cm-bezel">
         <span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span>
@@ -970,19 +982,85 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     }
     return out;
   }
+  /* ---------- Tribulation Meter and the red alert: run by themselves from the covenant date (checkpoints.json) ---------- */
+  function covClock() {
+    if (!covOn()) return null;
+    const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), a = covDay(COV.date);
+    const day = Math.round((t - a) / 864e5), mid = a + 1260 * 864e5, end = a + 2520 * 864e5;
+    return {a, t, day, mid, end, toMid: Math.round((mid - t) / 864e5), toEnd: Math.round((end - t) / 864e5)};
+  }
+  const nf = v => Number(v).toLocaleString('en-US');
+  function tribSVG(day) {
+    const W = 900, H = 470, CX = 450, CY = 470, R = 330, A = 62 * Math.PI / 180;
+    const ang = d => -A + Math.max(0, Math.min(2520, d)) / 2520 * 2 * A;
+    const pt = (a, r) => [CX + r * Math.sin(a), CY - r * Math.cos(a)];
+    const F = 'font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif"', SF = 'font-family="Libre Baskerville, Baskerville, Georgia, Times New Roman, serif"';
+    const arc = (d0, d1, r, c, w) => { const [x0, y0] = pt(ang(d0), r), [x1, y1] = pt(ang(d1), r); return `<path d="M${x0},${y0} A${r},${r} 0 0 1 ${x1},${y1}" stroke="${c}" stroke-width="${w}" fill="none"/>`; };
+    let s = arc(0, 1260, R, '#e3b21c', 20) + arc(1260, 2520, R, '#d23a2c', 20) + arc(0, 2520, R - 11, '#2a2a2a', 2.5);
+    if (day > 0) s += arc(0, Math.min(day, 2520), R + 16, '#14306a', 6);
+    for (let d = 0; d <= 2520; d += 126) {
+      const a = ang(d), major = d % 630 === 0, midp = d === 1260;
+      const [x1, y1] = pt(a, R - 11), [x2, y2] = pt(a, R - (midp ? 70 : major ? 52 : 34));
+      s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${midp ? '#b3261e' : '#1a1a1a'}" stroke-width="${midp ? 9 : major ? 5 : 2.5}"/>`;
+    }
+    [[630, '630'], [1890, '1,890']].forEach(([d, t]) => { const [x, y] = pt(ang(d), R - 92); s += `<text x="${x}" y="${y + 13}" font-size="36" font-weight="500" fill="#1a1a1a" text-anchor="middle" ${F}>${t}</text>`; });
+    s += `<text x="${CX}" y="${CY - R - 74}" font-size="30" font-weight="800" fill="#b3261e" text-anchor="middle" letter-spacing="2" ${F}>MIDPOINT</text>
+      <text x="${CX}" y="${CY - R - 32}" font-size="36" font-weight="600" fill="#1a1a1a" text-anchor="middle" ${F}>1,260</text>
+      <text x="64" y="94" font-size="52" font-weight="700" fill="#14306a" ${SF}>Day 0</text>
+      <text x="64" y="134" font-size="27" font-weight="600" fill="#2b2620" ${F}>${covPretty(covDay(COV.date))}</text>
+      <text x="64" y="166" font-size="23" font-weight="500" fill="#5a5146" ${F}>Covenant</text>
+      <text x="836" y="94" font-size="52" font-weight="700" fill="#14306a" text-anchor="end" ${SF}>2,520</text>
+      <text x="836" y="134" font-size="27" font-weight="600" fill="#2b2620" text-anchor="end" ${F}>${covPretty(covDay(COV.date) + 2520 * 864e5)}</text>
+      <text x="836" y="166" font-size="23" font-weight="500" fill="#5a5146" text-anchor="end" ${F}>The end</text>`;
+    const deg = ang(day) * 180 / Math.PI;
+    s += `<g class="cm-needle" transform="rotate(${deg} ${CX} ${CY})"><line x1="${CX}" y1="${CY}" x2="${CX}" y2="${CY - R + 115}" stroke="#121212" stroke-width="5" stroke-linecap="round"/><line x1="${CX}" y1="${CY - R + 115}" x2="${CX}" y2="${CY - R + 8}" stroke="#d42a1e" stroke-width="6" stroke-linecap="round"/><circle cx="${CX}" cy="${CY}" r="10" fill="#121212"/></g>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Tribulation Meter: day ${day} of 2,520">${s}</svg>`;
+  }
+  function drawTrib() {
+    const al = document.getElementById('cov-alert'), tv = document.getElementById('tb-view'), k = covClock();
+    if (!al || !tv) return;
+    if (!k) { al.style.display = 'none'; tv.style.display = 'none'; tv.replaceChildren(); return; }
+    const when = k.day <= 0 ? 'Confirmed today' : k.day > 2520 ? 'Day 2,520 has passed' : 'Day ' + nf(k.day) + ' of 2,520';
+    const next = k.toMid > 0 ? nf(k.toMid) + (k.toMid === 1 ? ' day' : ' days') + ' to the midpoint, ' + covPretty(k.mid)
+      : k.toMid === 0 ? 'Today is the midpoint of the seven years'
+      : k.toEnd > 0 ? 'Midpoint passed. ' + nf(k.toEnd) + ' days to the end, ' + covPretty(k.end)
+      : 'The seven years have run';
+    al.replaceChildren(el('b', '', '⚠ COVENANT CONFIRMED · DANIEL 9:27'));
+    const l1 = el('span'); l1.append(document.createTextNode((COV.title ? COV.title + ', ' : '') + 'confirmed by Donald Trump on ' + covPretty(k.a) + '.'));
+    const l2 = el('span'); l2.append(el('i', '', when), document.createTextNode(' · ' + next));
+    al.append(l1, l2); al.style.display = '';
+    al.onclick = () => { show('meter'); const m = document.getElementById('meter'); if (m) window.scrollTo({top: Math.max(0, m.offsetTop - 80), behavior: 'smooth'}); };
+    tv.replaceChildren();
+    const unit = el('div', 'cm-unit'); unit.setAttribute('aria-label', 'Tribulation Meter');
+    unit.innerHTML = '<div class="cm-bezel"><span class="cm-screw a"></span><span class="cm-screw b"></span><span class="cm-screw c"></span><span class="cm-screw d"></span><div class="cm-frame"><div class="cm-face">' + tribSVG(k.day) + '</div><div class="cm-plate tb-plate">DANIEL 9:27 TRIBULATION METER</div></div></div>';
+    const st = el('div', 'cm-stats');
+    const stat = (big, lab) => { const d = el('div', 'cm-stat'); d.append(el('b', '', big), el('span', '', lab)); st.append(d); };
+    stat(nf(Math.max(0, Math.min(k.day, 2520))), 'days since the covenant, of 2,520');
+    if (k.toMid > 0) stat(nf(k.toMid), 'days to the midpoint');
+    else if (k.toMid === 0) stat('Today', 'the midpoint');
+    else stat(k.toEnd > 0 ? nf(k.toEnd) : 'Ended', k.toEnd > 0 ? 'days to the end' : 'the seven years have run');
+    const goal = k.toMid >= 0 ? k.mid : k.end, gd = new Date(goal);
+    stat(gd.toLocaleDateString('en-US', {timeZone: 'UTC', month: 'short', day: 'numeric'}), gd.getUTCFullYear() + (k.toMid >= 0 ? ' · the midpoint' : ' · the end'));
+    unit.append(st);
+    unit.append(el('p', 'cm-note', 'Runs by itself from the day Donald Trump confirmed the covenant. Nobody moves this needle; it advances one day at a time to the midpoint (day 1,260) and on to the end (day 2,520).'));
+    const v = el('div', 'cx-verse tb-verse'); v.append(el('q', '', 'When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)'), el('b', '', 'Matthew 24:15 (KJV)'));
+    unit.append(v);
+    tv.append(unit); tv.style.display = '';
+  }
   function drawCov() {
     window.__cov = COV;
+    try { drawTrib(); } catch (e) {}
     try { dash.draw('days'); dash.draw('days-label'); } catch (e) {}
     const lines = (t, cls) => { const p = el('p', cls || ''); String(t || '').split('\n').forEach(l => p.append(el('span', '', l))); return p; };
     const b = document.getElementById('cov-banner');
     if (b) {
       b.replaceChildren(); b.style.display = 'none';
       if (COV && (COV.status === 'confirmed' || COV.status === 'candidate')) {
-        const ok = COV.status === 'confirmed'; b.classList.toggle('cand', !ok);
+        const ok = COV.status === 'confirmed'; b.classList.toggle('cand', !ok); b.classList.toggle('ok', ok);
         b.append(el('h2', '', ok ? 'Covenant confirmed' : 'An agreement is under test'));
         if (COV.title) b.append(el('p', '', COV.title + (COV.date ? ' · ' + covPretty(covDay(COV.date)) : '')));
         if (ok) {
-          const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), day = Math.round((t - covDay(COV.date)) / 864e5) + 1;
+          const n = new Date(), t = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()), day = Math.max(0, Math.round((t - covDay(COV.date)) / 864e5));
           b.append(el('div', 'cov-big', day > 2520 ? 'Day 2,520 has passed' : 'Day ' + day.toLocaleString('en-US') + ' of 2,520'));
           b.append(el('p', 'cm-muted', 'Midpoint: ' + covPretty(covDay(COV.date) + 1260 * 864e5) + ' (day 1,260). “And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease” (Daniel 9:27).'));
         } else b.append(el('p', 'cm-muted', 'It becomes the covenant of Daniel 9:27 when Donald Trump confirms it personally and at least three of the five criteria are met inside a window. A two-country signing counts only if it is Israel and Saudi Arabia under the Abraham Accords. The scans test it; no one sets this by hand.'));
