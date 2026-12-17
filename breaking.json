@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:37:17Z",
+ "updated": "2026-12-17T00:52:59Z",
  "items": [
   {
    "title": "Israeli gov't approves construction of approximately 1,000 homes in West Bank",
@@ -88,18 +88,25 @@
  ],
  "world": [
   {
-   "title": "Details on the Pentagon's plans to send troops to Guantanamo Bay",
-   "url": "https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/",
-   "source": "CBS News",
-   "published": "2026-12-17T00:27:23Z",
-   "summary": "President Trump has repeatedly suggested possible U.S. military action against Cuba, saying something could happen there soon. Now, sources say the Pentagon is planning to move hundreds of American troops to Guantanamo Bay. Charlie…"
-  },
-  {
    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
    "source": "CBS News",
-   "published": "2026-12-17T00:19:01Z",
+   "published": "2026-12-17T00:37:15Z",
    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations."
+  },
+  {
+   "title": "Inside largest Ukraine-Russia prisoner swap since war began",
+   "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
+   "source": "CBS News",
+   "published": "2026-12-17T00:32:31Z",
+   "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there."
+  },
+  {
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+   "source": "BBC News",
+   "published": "2026-12-17T00:30:57Z",
+   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
   },
   {
    "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
@@ -151,25 +158,18 @@
    "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
   },
   {
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-   "source": "BBC News",
-   "published": "2026-12-16T21:50:42Z",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
-  },
-  {
-   "title": "How Edible Arrangements is dealing with the cost of tariffs",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR",
-   "source": "NBC News",
-   "published": "2026-12-16T21:08:25Z",
-   "summary": ""
-  },
-  {
    "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
    "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
    "source": "CBC News",
    "published": "2026-12-16T21:00:00Z",
    "summary": "An independent review panel has rejected upgrading any of the 20 Stars of Military Valour awarded to Canadian soldiers during the Afghanistan war to the Victoria Cross. The decision follows a grassroots campaign to recognize the late…"
+  },
+  {
+   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+   "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+   "source": "NPR",
+   "published": "2026-12-16T20:51:51Z",
+   "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen."
   }
  ],
  "trump": [
@@ -434,6 +434,13 @@
    "summary": "Each side freed 502 prisoners Wednesday, taking the two-day total past 2,000. Witkoff and Kushner attended; territory and other core disputes remain unresolved."
   },
   {
+   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+   "source": "CBS News",
+   "published": "2026-12-17T00:37:15Z",
+   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations."
+  },
+  {
    "title": "Inside largest Ukraine-Russia prisoner swap since war began",
    "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
    "source": "CBS News",
@@ -441,11 +448,11 @@
    "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there."
   },
   {
-   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
-   "source": "CBS News",
-   "published": "2026-12-17T00:19:01Z",
-   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations."
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+   "source": "BBC News",
+   "published": "2026-12-17T00:30:57Z",
+   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
   },
   {
    "title": "Canada spy chief says threats rising from Russia, Iran and China, does not list India",
@@ -501,13 +508,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMWtsRTVYdENLM3JHa0NSYkJYV0lMa2lnWjdlM1hiVE9ZRVo5M3FhVU1Ramx3UDcwa3AtdU9qcUZ0VFdIcHM1cFllTVhscXFQZWpQN2QwRWhkQTdQMW9yMHE2MFpZM2lWTlRWZ2RqYVQtZXVkdFJTamh1LXo",
    "source": "CNN",
    "published": "2026-12-16T14:54:10Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw",
-   "source": "CNN",
-   "published": "2026-12-16T13:16:23Z",
    "summary": ""
   }
  ],
@@ -1101,37 +1101,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1326,7 +1296,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-17T00:37:17Z",
+ "hazardsAt": "2026-12-17T00:52:59Z",
  "warnings": [],
- "checked": "2026-12-17T00:37:17Z"
+ "checked": "2026-12-17T00:52:59Z"
 }
