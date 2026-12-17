@@ -2231,7 +2231,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (window.__cov && window.__cov.status === 'confirmed' && !AC.groups.some(function (g) { return g.markers.some(function (m) { return m.id === 'covenant' && m.status === 'met'; }); })) v += Number(sc.covenant || 0);
     if (r.miss_2027) v += Number(sc.miss_2027 || 0);
     if (r.miss_final) v = -100;
-    return Math.max(-100, Math.min(100, v));
+    // Held at 90 at most until the covenant is signed (Richard, Dec 17, 2026).
+    return Math.max(-100, Math.min(Number(sc.pre_covenant_cap || 90), v));
   }
   function dial(val) {
     var W = 900, H = 470, CX = 450, CY = 470, R = 330, A = 62 * Math.PI / 180;

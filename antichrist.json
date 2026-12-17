@@ -189,14 +189,15 @@
   ],
   "scoring": {
     "start": 0,
-    "watch_each": 3,
+    "watch_each": 6,
     "covenant": 50,
     "midpoint_each": 10,
     "miss_2027": -25,
     "miss_final": -100,
-    "explain": "The needle starts in the middle (0). Each watching marker met moves it 3 points toward the green check. If the 2027 window passes with no covenant, it moves 25 points toward the red X; a final MISS verdict (both windows) sends it to the red X at 100. When Donald J. Trump confirms the Daniel 9:27 covenant, the needle goes by itself to 95. At the midpoint, if an image of him is set up in the rebuilt Temple and a recognized Jewish religious authority calls it a desecration, it goes to 100. The needle is never set by hand.",
+    "explain": "The needle starts in the middle (0). Each watching marker met moves it 6 points toward the green check. It is held at 90 at most until the Daniel 9:27 covenant is signed. If the 2027 window passes with no covenant, it moves 25 points toward the red X; a final MISS verdict (both windows) sends it to the red X at 100. When Donald J. Trump confirms the covenant, the needle goes by itself to 95. At the midpoint, if an image of him is set up in the rebuilt Temple and a recognized Jewish religious authority calls it a desecration, it goes to 100. The needle is never set by hand.",
     "covenant_set": 95,
-    "abomination_set": 100
+    "abomination_set": 100,
+    "pre_covenant_cap": 90
   },
   "results": {
     "miss_2027": false,
