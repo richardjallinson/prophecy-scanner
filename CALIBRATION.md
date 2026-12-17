@@ -106,6 +106,15 @@ The meter decides for itself whether a signed agreement is the covenant of Danie
 - On and after the midpoint date, each scan also tests the "abomination" entry in the "covenant" object (set by Richard, Dec 17, 2026): an image of Donald J. Trump set up in a rebuilt Temple (or its sanctuary) on the Temple Mount, called a desecration by the Chief Rabbinate or another recognized Jewish religious authority. Same standard of evidence: more than one major outlet, each stating it. When met, set its "status" to "met", its "date" (YYYY-MM-DD) and its "evidence". Nothing else is needed: the Antichrist Meter sits at 95 from the day the covenant is confirmed and goes to 100 by itself when this entry is "met".
 - The gospel passages on the site and the app are shown by themselves when a covenant is under test or confirmed, when a checkpoint has just been met or missed, or when the meter has moved sharply. The scans do not need to do anything for this.
 
+## 7. The gathering: Rapture Meter step 3 (set by Richard, Dec 17, 2026)
+The meter decides this for itself, like the covenant test, and must keep working with no one there to check it.
+- Every scan checks the news for reports that thousands of people have gone missing at the same moment, in more than one place, with no disaster, war, attack or other known cause, and that the reporting about it uses the word "rapture". Record the result in the "gathering" object of checkpoints.json. Keep the object's format.
+- "met" needs more than one major outlet (as defined in rule 5) each reporting that thousands of people are missing in this way, and at least one major outlet's report on those disappearances using the word "rapture". Begin each evidence "text" with the outlet's name. Single reports are kept in "evidence" while the status stays "watching".
+- These do not count: satire, fiction, films, books or games (for example "Left Behind"); opinion pieces, sermons or social posts asking whether the rapture has happened without such reports; people missing after a disaster, war, attack, flood or earthquake; mass abductions; an outage or a hoax that is explained.
+- When met, set "status" to "met", "date" (YYYY-MM-DD, the day the disappearances happened) and "evidence", and write one line in "note" saying what was reported. The website and the app then show a red alert that the rapture has occurred, tick step 3 of the Rapture Meter and open the Rapture Meter, by themselves. The scans do nothing else for this.
+- A recorded gathering is withdrawn only if more than one major outlet reports that the disappearances did not happen or have a known ordinary cause.
+- The scans keep running exactly as before after it.
+
 ## Saving
 - Any scan that changes checkpoints.json commits it along with its other files.
 
