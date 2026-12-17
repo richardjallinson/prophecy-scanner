@@ -86,6 +86,14 @@ The meter decides for itself whether a signed agreement is the covenant of Danie
   - An agreement completed outside both windows: write one line in "note" and change nothing else in the object.
   - When the status goes back to "watching", set every criterion back to "open" with empty evidence and clear "title", "date", "window" and "midpoint", keeping the one-line "note", so a later agreement starts clean.
   - An agreement that fails on its first test (C1 or C2 "not met", or three cannot be reached) is handled like a failed candidate: status "watching", one line in "note" naming the agreement and what failed, everything else reset. If later reporting changes that (for example Trump then signs it himself), a later scan tests it afresh; the date is still the day it was first concluded, and it must fall inside a window.
+  - Fixes from the third rehearsal (Dec 17, 2026):
+    - Keep single reports. A criterion that has only one major outlet so far stays "open", but its source is still added to "evidence", so a later scan can count it as the first of the two it needs.
+    - The two-country rule applies only when C3 is "not met". While C3 is "open" (the parties are not yet clearly reported), an agreement can still be a candidate.
+    - When an agreement goes back to "watching", the "note" line must give its name and the day it was concluded (YYYY-MM-DD), so a retest can use that date.
+    - A retest is allowed only up to 30 days after the window closes (Sept 29, 2027 or Oct 18, 2028). After that, an agreement that failed stays failed.
+    - If rule 4 has already locked the reading to 2028 and a retest then confirms an agreement dated inside the 2027 window, the confirmation wins: reading 100, "window-2027" set to "met".
+    - When the two-country rule confirms, use its reason sentence alone.
+    - On confirmation, rewrite "note" as one accurate line; drop any earlier failure line about the same agreement.
   - While a candidate is under test, rule 4 waits: the reading is not locked to 2028 and "window-2027" is not marked missed until the candidate is confirmed or fails. If it fails after the window has closed, rule 4 applies then.
   - On "confirmed", also set "met_on" on the "window-2027" checkpoint to the covenant date. This is the one checkpoint entry still written after confirmation.
   - If a criterion changes after confirmation, update the record only. The reading does not change and no new reason is written.
