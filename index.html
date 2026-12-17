@@ -1214,7 +1214,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const top = its.find(okPic);
     if (!top && brkView === 'temple' && picsOn()) {
       const ph = TEMPLE_PHOTOS[templeShot % TEMPLE_PHOTOS.length], li = el('li', 'cm-leadli');
-      const card = leadEl('Temple Mount', ph[1], '', ph[0], '', BCOL.temple); card.querySelector('img').alt = 'Photograph: ' + ph[1];
+      const card = leadEl(ph[0] === 'temple-3.jpg' ? 'Jerusalem' : 'Temple Mount', ph[1], '', ph[0], '', BCOL.temple); card.querySelector('img').alt = 'Photograph: ' + ph[1];
       li.append(card); box.append(li); box.dataset.photo = '1';
     } else delete box.dataset.photo;
     if (top) {

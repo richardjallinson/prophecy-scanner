@@ -103,6 +103,10 @@ _CONTENT = "{http://purl.org/rss/1.0/modules/content/}encoded"
 _IMG_EXT = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
 _BAD_IMG = re.compile(r"(logo|favicon|sprite|pixel|1x1|spacer|blank|avatar|gravatar|feedburner|doubleclick|googleusercontent\.com/.*=s0-w\d{1,2}-)", re.I)
 
+def _sharp(u):
+    """The BBC's feed gives a 240-pixel picture; the same address with 976 is the full-width one."""
+    return re.sub(r"^(https://ichef\.bbci\.co\.uk/(?:ace/(?:standard|ws)|news))/\d{2,3}/", r"\1/976/", u)
+
 def _ok_image(u):
     u = html.unescape(str(u or "").strip())
     if u.startswith("//"):
@@ -111,7 +115,7 @@ def _ok_image(u):
         u = "https://" + u[7:]
     if not u.startswith("https://") or len(u) > 600 or " " in u or _BAD_IMG.search(u):
         return ""
-    return u
+    return _sharp(u)
 
 def feed_image(it):
     """The picture an RSS item carries: media:content / media:thumbnail (the widest), an image enclosure,
@@ -302,9 +306,9 @@ _known = {}   # article address -> picture ("" = looked and found none)
 for k in LISTS:
     for it in _old.get(k) or []:
         if it.get("image"):
-            _known[_ukey(it.get("url"))] = it["image"]
+            _known[_ukey(it.get("url"))] = _sharp(it["image"])
 for u, v in (_old.get("images") or {}).items():
-    _known[_ukey(u)] = v
+    _known[_ukey(u)] = _sharp(str(v))
 for u in _old.get("noImage") or []:
     _known.setdefault(_ukey(u), "")
 _budget = [14]   # page look-ups per run, so a run stays quick
