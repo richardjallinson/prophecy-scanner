@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:05:21Z",
+ "updated": "2026-12-18T08:21:57Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-17T21:35:00Z",
    "summary": "The Board of Peace signed a memorandum with Egypt on Thursday for Cairo to train a new Palestinian police force to secure postwar Gaza and help disarm Hamas, starting mid-January with 400 recruits already in Egypt. About 5,000 vetted applic"
+  },
+  {
+   "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
+   "url": "https://www.jpost.com/international/article-918627",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T06:32:04Z",
+   "summary": "\"Stop killing innocent civilians and peace troops,\" read one of the placards carried by protesters seated on a street near the embassy in the capital.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3418,w_4986/751391",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
@@ -34,17 +45,6 @@
    "published": "2026-12-18T07:00:55Z",
    "summary": "Pigott said actors around the world were trying to breach government and business systems, and that the department was \"constantly adapting to new threats.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750689"
-  },
-  {
-   "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
-   "url": "https://www.jpost.com/international/article-918627",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T06:32:04Z",
-   "summary": "\"Stop killing innocent civilians and peace troops,\" read one of the placards carried by protesters seated on a street near the embassy in the capital.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3418,w_4986/751391",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Netanyahu's familiar playbook faces a new political reality under Eisenkot - analysis",
@@ -413,6 +413,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   },
   {
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "source": "ABC News",
+   "published": "2026-12-17T08:42:44Z",
+   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
+   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
+  },
+  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
@@ -446,17 +454,6 @@
  ],
  "turkey": [
   {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
    "url": "https://www.jpost.com/international/article-918627",
    "source": "Jerusalem Post",
@@ -467,6 +464,14 @@
     "Times of Israel",
     "CBC News"
    ]
+  },
+  {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Otzma Yehudit MK breaks arm in clash with police at Jerusalem protest, blames Golan for violence",
@@ -580,10 +585,7 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
    "source": "NBC News",
    "published": "2026-12-17T10:21:32Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
+   "summary": ""
   },
   {
    "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
@@ -665,9 +667,9 @@
   },
   {
    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTUzMEtmSFNzX3l1SXNLTlNxWld4dzU2YTRWeGo0ZWplRWpsbWtXTlkxWVFfenMxNUp4M1ZsZ0ZxVWxNMUYwM2ZWMldhaVRFbWJQT2p4b3BwdU1jSk05WWZGNmFlT3phMGlRdnBjSFRHVGh4MDZsMWljNmtIbE1iTU00d0JKSzY1dEd5ZVRkYVJQSjViZjZXZmJOOEItenZfN2U1RVhhRVZ4QQ",
    "source": "CNN",
-   "published": "2026-12-17T22:23:24Z",
+   "published": "2026-12-17T22:25:58Z",
    "summary": ""
   },
   {
@@ -784,6 +786,9 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Eisenkot meets Trump in Florida on Tuesday, his office says. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• Morocco appointed its first ambassador to Israel after Eisenkot took office. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Riyadh would host Eisenkot if he accepts its Palestinian-state terms, a report says; unconfirmed. ([Ynet](https://www.ynetnews.com/article/skfgs11gwmg))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Four states sued AI companies to demand safety checks on high-risk models. ([PBS NewsHour / AP](https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released))\n\nProphetic markers\n• King of the north (Russia): Russia and Ukraine completed their biggest prisoner swap. ([PBS NewsHour / AP](https://pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch))\n• Kings of the east (China): Banned Nvidia chips reportedly power some Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy in Brussels. ([ABC News (AP)](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -1408,7 +1413,7 @@
  ],
  "hazardsAt": "2026-12-18T08:05:21Z",
  "warnings": [],
- "checked": "2026-12-18T08:05:21Z",
+ "checked": "2026-12-18T08:21:57Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
