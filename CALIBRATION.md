@@ -175,6 +175,9 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - Add "Image of the beast (AI)" to the markers only when the attack bears on a system of control over buying and selling, identity or surveillance (Revelation 13:16–17), such as payment, benefit, banking or digital-ID systems. Otherwise leave the markers empty.
 - Follow-ups count: when a cyber attack already reported has a real new development (states named, a federal investigation, attribution, money stolen), report it again with what is new.
 
+## The author's name (applies to every scan; set by Richard, Dec 17, 2026)
+- Never write Richard's name (Richard J. Allinson, Richard Allinson or Allinson) in anything a scan publishes: reasons, comments, headlines, summaries, notes or evidence. Readers know whose app this is. Where a source is needed, say "the framework", "Paper B" or name the book, The Final Seven Years.
+
 ## Saying why the meter moved (applies to every scan; set by Richard, Dec 17, 2026)
 - When a scan moves the reading (a non-zero "change"), its "verse" object's "story" must be the exact headline, word for word, of the headline in this same scan that moved it, so the app and the website can link to it. That headline must have a working article URL.
 - The reason must include one sentence saying the move and its cause in the form already used: "The meter moves up one point to 67%: an agreement reached through the Board of Peace (+1)." If more than one story moved it, name the largest in "story".

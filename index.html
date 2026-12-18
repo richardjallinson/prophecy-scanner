@@ -542,7 +542,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-row" style="margin-top:10px"><button type="button" class="cm-btn" id="share-save" hidden>Save image</button></div>
       <p class="cm-err" id="share-err" hidden>Saving isn't available here. Press and hold the image instead.</p>
       <h3>About</h3>
-      <p class="cm-muted">Prophecy Scanner by Richard J. Allinson · THE FINAL SEVEN YEARS. The Covenant Meter is a scoring index within Richard Allinson's research framework. It is not a statistical probability or a prediction. <a href="privacy.html">Privacy</a></p>
+      <p class="cm-muted">Prophecy Scanner · THE FINAL SEVEN YEARS. The Covenant Meter is a scoring index within the research framework of The Final Seven Years. It is not a statistical probability or a prediction. <a href="privacy.html">Privacy</a></p>
       <button type="button" class="cm-btn" id="set-reset">Reset settings</button>
     </div>
   </div>
@@ -707,7 +707,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <footer class="cm-pfoot">
-    <p>Prophecy Scanner by Richard J. Allinson · <b>THE FINAL SEVEN YEARS</b></p>
+    <p>Prophecy Scanner · <b>THE FINAL SEVEN YEARS</b></p>
     <p class="cm-muted">© 2026 Richard J. Allinson. All rights reserved.</p>
     <p><a href="https://a.co/d/0cahgXG0" target="_blank" rel="noopener" style="color:#6ea8ff;font-weight:700">The Final Seven Years: the book on Amazon ›</a></p>
     <p class="cm-muted">Headlines are short summaries of published reporting, with links to the original sources. The Covenant Meter is not set by hand. Each scan scores the news (or the lack of it) against fixed criteria: the news on each factor, dated checkpoints that must be met in time for the 2027 window, and a weekly time drift toward 2028 when nothing moves. It is not a prediction. <span data-draw="site-updated"></span></p>
@@ -1195,7 +1195,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
         if (GOS.prayer_lead) w.append(lines(GOS.prayer_lead, 'gos-lines cm-muted'));
         if (GOS.prayer) w.append(lines(GOS.prayer, 'gos-pray'));
         if (GOS.promise) { const v = el('div', 'cx-verse'); v.append(el('q', '', GOS.promise.text), el('b', '', GOS.promise.ref + ' (KJV)')); w.append(v); }
-        if (GOS.source) w.append(el('p', 'cx-src', '— Richard Allinson, ' + GOS.source));
+        if (GOS.source) w.append(el('p', 'cx-src', '— ' + GOS.source));
         return w;
       };
       const det = el('details'), sum = el('summary', '', why.length ? (GOS.question || 'What must I do to be saved?') : (GOS.title || 'The Way Into the Kingdom'));
@@ -2217,7 +2217,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       card.append(E('p', 'cx-kick', 'From the commentaries'));
       var t = E('p', 'cx-text'); String(x.text || '').split('\n').forEach(function (l) { t.append(E('span', '', l)); }); card.append(t);
       var v = E('div', 'cx-verse'); v.append(E('q', '', x.verse || ''), E('b', '', (x.ref || '') + ' (KJV)')); card.append(v);
-      var src = E('p', 'cx-src'); src.append(document.createTextNode('— Richard Allinson, '));
+      var src = E('p', 'cx-src'); src.append(document.createTextNode(/^The Final Seven Years/.test(x.title || '') ? '— ' : '— Commentary: '));
       if (/^https:\/\//.test(x.url || '')) { var a = E('a', '', x.title || 'Commentary'); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; src.append(a); } else src.append(document.createTextNode(x.title || ''));
       if (x.chapter) src.append(document.createTextNode(' · The Final Seven Years, ' + x.chapter));
       card.append(src);
