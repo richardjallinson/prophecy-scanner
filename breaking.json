@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:16:50Z",
+ "updated": "2026-12-18T15:32:53Z",
  "items": [
   {
    "title": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
@@ -10,12 +10,31 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741703"
   },
   {
+   "title": "Eisenkot’s political pledge to topple Hamas could topple his coalition - analysis",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918661",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T15:27:28Z",
+   "summary": "Eisenkot declared that the IDF might go back to full-scale war with Hamas if it does not start to disarm within months, with an 18-month deadline.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2370,w_3555/751067"
+  },
+  {
    "title": "Sderot mayor questions if Eisenkot's partners will support PM amid mounting US pressure on Gaza",
    "url": "https://www.jpost.com/israel-news/article-918660",
    "source": "Jerusalem Post",
    "published": "2026-12-18T15:11:48Z",
    "summary": "“I’m very, very, very worried. I told him I was deeply uneasy, very, very uneasy,” Sderot Mayor Alon Davidi said following the meeting with the prime minister.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751439"
+  },
+  {
+   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T07:25:29Z",
+   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5760,w_8640/751394",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose",
@@ -56,17 +75,6 @@
    "summary": ""
   },
   {
-   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T07:25:29Z",
-   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5760,w_8640/751394",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Britain wants its consul-general back in Jerusalem after move to Jordan",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918653",
    "source": "Jerusalem Post",
@@ -89,14 +97,6 @@
    "published": "2026-12-18T12:14:46Z",
    "summary": "“How did the country move to the Right and Likud lose power?” Barkat asked as fellow MKs challenged him over his absence from the Knesset vote.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/750194"
-  },
-  {
-   "title": "Who will pay for Israel’s F-15s? Eisenkot seeks US aid deal with Trump",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918650",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T12:13:56Z",
-   "summary": "Trump said in November that Benjamin Netanyahu had agreed to end US military aid to Israel this year. Eisenkot wants at least five more years.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/719058"
   }
  ],
  "world": [
@@ -114,7 +114,11 @@
    "source": "BBC News",
    "published": "2026-12-18T15:16:26Z",
    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "also": [
+    "CBS News",
+    "AP News"
+   ]
   },
   {
    "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
@@ -129,12 +133,20 @@
    ]
   },
   {
-   "title": "China-Japan row escalating over Tokyo-Taipei trade deal",
-   "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067",
+   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
    "source": "DW",
    "published": "2026-12-18T14:51:00Z",
-   "summary": "Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.",
+   "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
    "image": "https://static.dw.com/image/80229722_6.jpg"
+  },
+  {
+   "title": "US man who faced nine execution dates told by judge he can walk free from court",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+   "source": "BBC News",
+   "published": "2026-12-18T14:43:54Z",
+   "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d31a/live/3a0677b0-f38f-11ef-9e61-71ee71f26eb1.jpg"
   },
   {
    "title": "Luigi Mangione is set to be sentenced in the killing of UnitedHealthcare’s CEO",
@@ -142,25 +154,6 @@
    "source": "AP News",
    "published": "2026-12-18T15:07:00Z",
    "summary": ""
-  },
-  {
-   "title": "14 migrants, including 6 children, dead in shipwreck off Italian island",
-   "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-   "source": "CBS News",
-   "published": "2026-12-18T12:05:11Z",
-   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/18/f2414fa2-9cfb-4be8-99dd-7f009839ba97/thumbnail/1200x630/3c467e72a91fcf35effec17eeb411238/gettyimages-2229336449.jpg"
-  },
-  {
-   "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-   "source": "BBC News",
-   "published": "2026-12-18T14:21:37Z",
-   "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
@@ -204,9 +197,25 @@
    "published": "2026-12-18T11:00:00Z",
    "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg"
+  },
+  {
+   "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "source": "NPR",
+   "published": "2026-12-18T10:00:00Z",
+   "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+   "source": "NPR",
+   "published": "2026-12-18T15:26:52Z",
+   "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
+  },
   {
    "title": "Senate and House Override Trump’s Veto of Epstein Files Bill",
    "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514",
@@ -216,9 +225,9 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797596676867_tdy_news_7a_odonnell_senate_epstein_veto_261218_S3_1920x1080-pu85es.jpg",
    "also": [
     "CBS News",
-    "NPR",
     "BBC News",
-    "ABC News"
+    "ABC News",
+    "CBC News"
    ]
   },
   {
@@ -497,12 +506,19 @@
    ]
   },
   {
-   "title": "China-Japan row escalating over Tokyo-Taipei trade deal",
-   "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067",
+   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
    "source": "DW",
    "published": "2026-12-18T14:51:00Z",
-   "summary": "Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.",
+   "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
    "image": "https://static.dw.com/image/80229722_6.jpg"
+  },
+  {
+   "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGI2TEFEajJMTFdIOTVzU2pLMm1mVjJUTm5aVHdjUlpnM3FtcTJ4c3NwNVQ4M0g3WGMyS3YxY3VhZDlMRnIyZXloV1hSel9vaHBWekhxQlpJd0FPV2YwcC1YS1FiV3hJNkMzQ0w1cWFUbkV5RUlHb1dMYmhEeXBETV82WGE1bkFLNmhOMWlOMzRNM1gyRVpfLWFucEFEV0tidHFmdTBpdkVrQ2VJT1E",
+   "source": "AP News",
+   "published": "2026-12-18T13:29:00Z",
+   "summary": ""
   },
   {
    "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
@@ -513,14 +529,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg"
   },
   {
-   "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-   "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-   "source": "NBC News",
-   "published": "2026-12-17T13:03:17Z",
-   "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
-  },
-  {
    "title": "Taiwan receives 3 more delayed US fighter jets",
    "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
    "source": "ABC News",
@@ -529,12 +537,15 @@
    "image": "https://s.abcnews.com/images/US/wirestory_7a740e7bca3bac19d2c911d248d4cd9e_16x9_1600.jpg"
   },
   {
-   "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-   "url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+   "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
    "source": "ABC News",
-   "published": "2026-12-17T20:08:01Z",
-   "summary": "Romania’s Ministry of National Defense says it has foiled several sabotage attempts allegedly coordinated by Russia",
-   "image": "https://s.abcnews.com/images/International/wirestory_ec2f0acd870f67cf66fbd701319b942f_16x9_1600.jpg"
+   "published": "2026-12-18T07:29:04Z",
+   "summary": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of…",
+   "image": "https://s.abcnews.com/images/International/wirestory_2c52f1d89756bfb9d8859519dd86d9f8_16x9_1600.jpg",
+   "also": [
+    "CBC News"
+   ]
   },
   {
    "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
@@ -559,6 +570,14 @@
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   },
   {
+   "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
+   "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+   "source": "NBC News",
+   "published": "2026-12-17T13:03:17Z",
+   "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
+  },
+  {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
    "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710",
    "source": "DW",
@@ -573,14 +592,6 @@
    "published": "2026-12-17T08:05:00Z",
    "summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
-  },
-  {
-   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
-   "source": "CBS News",
-   "published": "2026-12-17T00:37:15Z",
-   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/16/fc2df0e0-b972-47fc-984e-9319cce99b23/thumbnail/1200x630/6460deb89ac355e3a8c7921913ca6934/gettyimages-2309502808.jpg"
   }
  ],
  "ai": [
@@ -657,10 +668,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
+   "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1DbmIxZ0VEbl9oTm1VVWVNdmduY2NENTZSaEcwVkxVVmQ5Wk1EdTdlNW1HTm1CVzczWHlJSV8xNW1pbjJ0T0JRNWJPYW9NektCNHotVXhNNElpMmozMmd2dFpYZC1BcU5qZ1dXcVlWRXgxOWszTGFseWptR0ZaMVc4YWNwTk9kS2VMajhNQXFSdnh5eEFQX3A1UlJRaHcxeUtjWnpmMll0U2ZfY0E5N3F3",
    "source": "AP News",
-   "published": "2026-12-18T05:30:23Z",
+   "published": "2026-12-18T05:01:00Z",
    "summary": ""
   },
   {
@@ -841,201 +852,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.39,
-     -17.03
-    ],
-    [
-     67.36,
-     -17.79
-    ],
-    [
-     67.63,
-     -18.88
-    ],
-    [
-     67.51,
-     -19.8
-    ],
-    [
-     67.7,
-     -21.02
-    ],
-    [
-     67.64,
-     -21.42
-    ],
-    [
-     67.92,
-     -21.4
-    ],
-    [
-     68.43,
-     -21.39
-    ],
-    [
-     69.5,
-     -20.68
-    ],
-    [
-     69.67,
-     -19.79
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-DR-1023877",
@@ -1462,9 +1279,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T15:16:50Z",
+ "hazardsAt": "2026-12-18T15:32:53Z",
  "warnings": [],
- "checked": "2026-12-18T15:16:50Z",
+ "checked": "2026-12-18T15:32:53Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
