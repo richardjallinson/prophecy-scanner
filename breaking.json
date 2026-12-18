@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:48:42Z",
+ "updated": "2026-12-18T12:04:33Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-17T21:35:00Z",
    "summary": "The Board of Peace signed a memorandum with Egypt on Thursday for Cairo to train a new Palestinian police force to secure postwar Gaza and help disarm Hamas, starting mid-January with 400 recruits already in Egypt. About 5,000 vetted applic"
+  },
+  {
+   "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T11:49:16Z",
+   "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751350"
   },
   {
    "title": "IDF revamps training exercises for regional divisions using lessons learned on Oct. 7",
@@ -98,24 +106,27 @@
    "published": "2026-12-18T07:05:39Z",
    "summary": "Across Iran, shops remain stocked, and factories continue to produce despite mounting disruptions. Yet runaway inflation is devouring wages and savings, and businesses are struggling to stay afloat.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/751393"
-  },
-  {
-   "title": "Netanyahu's familiar playbook faces a new political reality under Eisenkot - analysis",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918626",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T05:56:42Z",
-   "summary": "Less than half an hour after Eisenkot was sworn into power last Thursday, Netanyahu’s Likud party declared in a statement: “We will fight you and bring you down.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2701,w_4052/751322"
   }
  ],
  "world": [
   {
-   "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
-   "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
-   "source": "ABC News",
-   "published": "2026-12-18T11:06:51Z",
-   "summary": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "source": "BBC News",
+   "published": "2026-12-18T11:56:13Z",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "source": "BBC News",
+   "published": "2026-12-18T10:55:10Z",
+   "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Are Serbia and the EU turning a new page?",
@@ -134,20 +145,11 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg"
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-   "source": "BBC News",
-   "published": "2026-12-18T10:55:10Z",
-   "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-  },
-  {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T10:44:25Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+   "title": "He spent 23 years in jail. He's one of dozens who say a Chicago police detective framed them",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzJzTWdkSlhIbm1nZFlod2RSMjNOaXZhRkxrdXpPa2ZGWW96ZlVpOEZoS21VSGItZDRENUoyRjJ5Z19MUkFCYmNxa3hVNGluYy1JLVVaLTZqYW4tT3hBQVo1TDF0Qy0zcUxYWDdnR3BuTzlwY2p6NENlWmI5NDByWnhfbTBrN09GaGRsY21SWVZIWWtzTHZQNHhwOER2TXViTXJPNDVPWQ",
+   "source": "AP News",
+   "published": "2026-12-18T11:00:00Z",
+   "summary": ""
   },
   {
    "title": "India mine explosion deaths rise as hopes fade of finding survivors",
@@ -167,13 +169,6 @@
    "published": "2026-12-18T10:00:00Z",
    "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg"
-  },
-  {
-   "title": "Why cartels are gunning down social media influencers in Mexico",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUZtdU5ZZnUyX0hNcTR3Q3F5RkVVTUc3djN3ajlIYXhGT0xjZDN5Rzl1Q09WbDNxRkJMM2hTNEkyUE9CVGxqWU55emJfQmZjenZROHJMY3pzUHZTRUxCSTJrRG5Ra3RoNWFVcXg2bFBkb05IV2dHWmtpMXJrUjNGMVJiMW1RMVItdVdKZDVtN2phTTZ6VmNoaUU0OVJHY2U5V0lGM05Kc3g1cUFMM01N",
-   "source": "AP News",
-   "published": "2026-12-18T10:03:00Z",
-   "summary": ""
   },
   {
    "title": "How we stopped a global crypto scam powered by AI code",
@@ -206,6 +201,14 @@
    "published": "2026-12-18T08:29:00Z",
    "summary": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?",
    "image": "https://static.dw.com/image/80245812_6.jpg"
+  },
+  {
+   "title": "Taiwan receives 3 more delayed US fighter jets",
+   "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
+   "source": "ABC News",
+   "published": "2026-12-18T07:36:08Z",
+   "summary": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon",
+   "image": "https://s.abcnews.com/images/US/wirestory_7a740e7bca3bac19d2c911d248d4cd9e_16x9_1600.jpg"
   }
  ],
  "trump": [
@@ -408,6 +411,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   },
   {
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "source": "ABC News",
+   "published": "2026-12-17T08:42:44Z",
+   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
+   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
+  },
+  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
@@ -441,12 +452,12 @@
  ],
  "turkey": [
   {
-   "title": "Otzma Yehudit MK breaks arm in clash with police at Jerusalem protest, blames Golan for violence",
-   "url": "https://www.jpost.com/israel-news/article-918610",
+   "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
    "source": "Jerusalem Post",
-   "published": "2026-12-17T22:29:44Z",
-   "summary": "\"If this is how they treat a Knesset member in front of the cameras, imagine what these young people go through,\" the Otzma Yehudit MK said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3632,w_5448/751374",
+   "published": "2026-12-18T11:49:16Z",
+   "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751350",
    "also": [
     "Times of Israel"
    ]
@@ -512,6 +523,7 @@
    "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
    "also": [
+    "CBS News",
     "AP News"
    ]
   },
@@ -613,6 +625,13 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
+   "title": "The OG AI safety group siding with OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c",
+   "source": "Politico",
+   "published": "2026-12-18T11:55:00Z",
+   "summary": ""
+  },
+  {
    "title": "Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda",
    "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
    "source": "NBC News",
@@ -662,7 +681,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
    "also": [
     "CBS News",
-    "Politico",
     "NPR"
    ]
   },
@@ -695,13 +713,6 @@
    "published": "2026-12-17T09:26:44Z",
    "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg"
-  },
-  {
-   "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
-   "source": "NBC News",
-   "published": "2026-12-16T20:31:09Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1479,9 +1490,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T11:48:42Z",
+ "hazardsAt": "2026-12-18T12:04:33Z",
  "warnings": [],
- "checked": "2026-12-18T11:48:42Z",
+ "checked": "2026-12-18T12:04:33Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
