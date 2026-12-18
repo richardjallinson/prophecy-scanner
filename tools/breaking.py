@@ -110,13 +110,11 @@ FEEDS = [
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
     # More free Israeli outlets with photos (added Dec 17, 2026); a feed that fails is listed in "feedsFailed".
     ("Ynet", "https://www.ynetnews.com/Integration/StoryRss3089.xml"),
-    ("Israel Hayom", "https://www.israelhayom.com/feed/"),
-    ("i24NEWS", "https://www.i24news.tv/en/rss"),
 ]
 # Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
 FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
               "news.sky.com", "ctvnews.ca", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
-              "ynetnews.com", "i24news.tv", "france24.com", "dw.com", "arabnews.com", "english.alarabiya.net")
+              "ynetnews.com", "i24news.tv", "france24.com", "dw.com", "arabnews.com", "english.alarabiya.net", "israelhayom.com")
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
 # AP, Yahoo and CTV's feeds refuse GitHub's servers (403/404), so AP and CTV come only through Google News.
@@ -149,11 +147,10 @@ GN_SITES = _sites(*FREE_SITES)
 def gnews(q, days=1):
     return ("Google News", "https://news.google.com/rss/search?q=" + q + GN_SITES + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
 # Gulf outlets, free with photos; they often report Saudi and Abraham Accords moves first (added Dec 17, 2026).
-# Read for the topic lists only, not for the World or Trump lists.
+# Read for the topic lists only, not for the World or Trump lists. Al Arabiya, Israel Hayom and i24 refuse
+# GitHub's servers or send a broken feed, so they come through the Google News searches instead (Dec 18, 2026).
 GULF_FEEDS = [
     ("Arab News", "https://www.arabnews.com/rss.xml"),
-    ("Arab News", "https://www.arabnews.com/cat/1/rss.xml"),
-    ("Al Arabiya", "https://english.alarabiya.net/feed/rss2/en.xml"),
 ]
 ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS + GULF_FEEDS
 TOPICS = {
