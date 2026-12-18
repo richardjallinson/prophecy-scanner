@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:37:19Z",
+ "updated": "2026-12-18T12:53:06Z",
  "items": [
   {
    "title": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
@@ -8,6 +8,14 @@
    "published": "2026-12-18T08:58:36Z",
    "summary": "Citing the New York Times, the Post says Britain wants the October closure of its east Jerusalem consulate and the expulsion of 20 diplomats reversed. Miliband and Lapid have held cordial first talks.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741703"
+  },
+  {
+   "title": "Beirut's luxury hospitality industry must quickly switch from paradise to chaos in unstable region",
+   "url": "https://www.jpost.com/middle-east/article-918656",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T12:47:03Z",
+   "summary": "Emirati billionaire Khalaf Ahmad Al Habtoor, one of Dubai’s leading hospitality investors, announced he would sell all his assets in Lebanon, including the two luxury hotels in Beirut.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1414,w_2000/751433"
   },
   {
    "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
@@ -97,14 +105,6 @@
    "published": "2026-12-18T11:39:22Z",
    "summary": "Iraqi Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in his drive to assert more central control following an oil smuggling case which raised questions over his authority.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3333,w_5000/751427"
-  },
-  {
-   "title": "A diplomatic breeze is blowing through Israel, but there's no change in the weather",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918599",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T09:56:52Z",
-   "summary": "DIPLOMATIC AFFAIRS: Lapid has reopened doors, but warmth toward the new government should not be mistaken for greater understanding of its predicaments or acceptance of its policies.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751354"
   }
  ],
  "world": [
@@ -117,6 +117,22 @@
    "image": "https://live-production.wcms.abc-cdn.net.au/3facc7b6296517c6e75fe4a0bd851025?impolicy=wcms_watermark_news&cropH=3510&cropW=6240&xPos=0&yPos=1&width=862&height=485&imformat=generic"
   },
   {
+   "title": "German states back commission to assess possible AfD ban",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+   "source": "BBC News",
+   "published": "2026-12-18T12:44:35Z",
+   "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
+  },
+  {
+   "title": "Eight people die as floods hit Tanzanian capital",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+   "source": "BBC News",
+   "published": "2026-12-18T12:34:50Z",
+   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg"
+  },
+  {
    "title": "Germany hosts European and regional powers to discuss maritime security",
    "url": "https://abcnews.com/International/wireStory/germany-hosts-european-regional-powers-discuss-maritime-security-139032251",
    "source": "ABC News",
@@ -125,24 +141,15 @@
    "image": "https://s.abcnews.com/images/International/wirestory_3b9c8cabeea340f2e2840462fc15b3e0_16x9_1600.jpg"
   },
   {
-   "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-   "source": "BBC News",
-   "published": "2026-12-18T11:57:00Z",
-   "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
+   "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+   "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+   "source": "ABC News",
+   "published": "2026-12-18T11:06:51Z",
+   "summary": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
-    "CBS News",
-    "ABC News"
+    "CBS News"
    ]
-  },
-  {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "source": "BBC News",
-   "published": "2026-12-18T11:56:13Z",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
   },
   {
    "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
@@ -201,28 +208,28 @@
    "published": "2026-12-18T09:00:00Z",
    "summary": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
    "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-  },
-  {
-   "title": "Ryan Wedding's network linked to more than 100 murders, court told",
-   "url": "https://www.cbc.ca/news/world/ryan-wedding-100-murders-9.7466312",
-   "source": "CBC News",
-   "published": "2026-12-18T09:00:00Z",
-   "summary": "The cocaine smuggling network allegedly led by Canadian Ryan Wedding carried out more than 100 killings before it was dismantled, a prosecutor has told a U.S. federal court. It's the first time the staggering estimate has been revealed…",
-   "image": "https://i.cbc.ca/ais/0e044394-c6e1-4acb-a593-4226ed0746f7,1797542742695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C666%2C374%29%3B"
   }
  ],
  "trump": [
   {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T10:44:25Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
+   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
+   "source": "NBC News",
+   "published": "2026-12-18T12:33:56Z",
+   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg"
+  },
+  {
+   "title": "Senate and House Override Trump’s Veto of Epstein Files Bill",
+   "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514",
+   "source": "NBC News",
+   "published": "2026-12-18T12:24:42Z",
+   "summary": "The Republican-led House and Senate voted Thursday to override President Donald Trump’s veto of the Epstein Files bill, with the measure now officially a law. The scale of the rebuke stands out as the largest override of a presidential…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797596676867_tdy_news_7a_odonnell_senate_epstein_veto_261218_S3_1920x1080-pu85es.jpg",
    "also": [
     "NPR",
+    "BBC News",
     "ABC News",
-    "NBC News",
     "CBC News"
    ]
   },
@@ -235,10 +242,10 @@
    "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/656cda5d-a770-434d-9e30-95ecddc6d236/e4e26ebb-6193-48e9-9410-80a098b7fdb5/1280x720/match/image.jpg"
   },
   {
-   "title": "Trump’s top aide set up special units in Europe to deny visa applications",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVJka000V1BFSzNXc1VNVHpUdHF3TldwaWxycGtaUzRBdHdVMXRqVW1lZ2RmOEE3V3FUMzRVeHNPMGFUNEdUa0JKS1hNcjNNUzdaOTdpdERQeGpzMTlCamlrX0tLV19VMVRaUmFlNEpmT3BLaWxNNzlYdlpFWGRaeVBGVHlTTmRsNHRnSUhERDZPd3FkS1UwaFYxRjhUR0E4cllDWTdjcWFJcV91dk9PSldxMA",
+   "title": "The long tail of Trump’s veto",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZvZFZ3UjJEdTlKTlNQY1R3NmtPZ2ExZkRLVnZuNHZMeTBLRFhRY3R5VzNmTWtlS1ZQTW1jajB1alFtNm56azNJMjZCdkNGMWVHbVh6SVpnUkc0blJod0d5SkNqcXA0dlNGa2Zzdk1CUnY4Wkt5dWc2cGFGOEZ5ZklrUVlxdnlvTUozOG9HSXFMenptcV9DQkx3",
    "source": "Politico",
-   "published": "2026-12-18T10:01:00Z",
+   "published": "2026-12-18T11:05:02Z",
    "summary": ""
   },
   {
@@ -277,28 +284,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
   },
   {
-   "title": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
-   "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
-   "source": "NBC News",
-   "published": "2026-12-18T01:52:51Z",
-   "summary": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-trump-arch-rs-39db62.jpg"
-  },
-  {
    "title": "Alleged China spy Alice Huang 'to be charged soon'",
    "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
    "source": "Sky News",
    "published": "2026-12-17T14:34:00Z",
    "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
-  },
-  {
-   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
-   "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
-   "source": "CBC News",
-   "published": "2026-12-17T09:37:04Z",
-   "summary": "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an…",
-   "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
   },
   {
    "title": "Supreme Court agrees to hear Trump's appeal against $83m E Jean Carroll verdict over sex assault claim",
@@ -498,6 +489,14 @@
  ],
  "ruchina": [
   {
+   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
+   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
+   "source": "NBC News",
+   "published": "2026-12-18T12:33:56Z",
+   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg"
+  },
+  {
    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
    "source": "BBC News",
@@ -574,13 +573,6 @@
    "image": "https://static.dw.com/image/79568114_6.jpg"
   },
   {
-   "title": "U.S. and China working to extend trade truce, Beijing says",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
-   "source": "NBC News",
-   "published": "2026-12-17T10:21:32Z",
-   "summary": ""
-  },
-  {
    "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
    "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
    "source": "Sky News",
@@ -604,6 +596,19 @@
    "source": "Cybernews",
    "published": "2026-12-18T11:53:00Z",
    "summary": "A viral test claims OpenAI's GPT-6.3 Astra worked out hidden phone PINs from video of thumb movements; other tests gave mixed results."
+  },
+  {
+   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
+   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
+   "source": "NBC News",
+   "published": "2026-12-18T12:33:56Z",
+   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg",
+   "also": [
+    "AP News",
+    "CBS News",
+    "BBC News"
+   ]
   },
   {
    "title": "The OG AI safety group siding with OpenAI",
@@ -640,19 +645,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T23:22:33Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-   "also": [
-    "CBS News",
-    "AP News",
-    "NPR"
-   ]
-  },
-  {
    "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
    "source": "AP News",
@@ -674,6 +666,14 @@
    "summary": ""
   },
   {
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "source": "NPR",
+   "published": "2026-12-17T18:25:13Z",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+  },
+  {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
    "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710",
    "source": "DW",
@@ -688,13 +688,6 @@
    "published": "2026-12-17T09:26:44Z",
    "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg"
-  },
-  {
-   "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
-   "source": "NBC News",
-   "published": "2026-12-16T20:31:09Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1472,9 +1465,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T12:37:19Z",
+ "hazardsAt": "2026-12-18T12:53:06Z",
  "warnings": [],
- "checked": "2026-12-18T12:37:19Z",
+ "checked": "2026-12-18T12:53:06Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
