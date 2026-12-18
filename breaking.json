@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:17:12Z",
+ "updated": "2026-12-18T07:33:33Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-17T21:35:00Z",
    "summary": "The Board of Peace signed a memorandum with Egypt on Thursday for Cairo to train a new Palestinian police force to secure postwar Gaza and help disarm Hamas, starting mid-January with 400 recruits already in Egypt. About 5,000 vetted applic"
+  },
+  {
+   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T07:25:29Z",
+   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751394"
   },
   {
    "title": "Iran's economy is under siege, but resisting collapse for now - analysis",
@@ -99,17 +107,41 @@
    "published": "2026-12-18T00:50:12Z",
    "summary": "Congress has approved the annual defense policy bill for 65 straight years, and a failure to pass it would force the next Congress to start over.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2160/751379"
-  },
-  {
-   "title": "Likud officials surprised by Shaked appointment, say she eyed leadership after Netanyahu - report",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918613",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T00:26:20Z",
-   "summary": "Liberman said the incoming director-general will focus on replenishing munitions stockpiles and building up the IDF after three years of multi-front war.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3676,w_5514/751209"
   }
  ],
  "world": [
+  {
+   "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+   "source": "ABC News",
+   "published": "2026-12-18T07:29:04Z",
+   "summary": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of…",
+   "image": "https://s.abcnews.com/images/International/wirestory_2c52f1d89756bfb9d8859519dd86d9f8_16x9_1600.jpg"
+  },
+  {
+   "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+   "url": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:52Z",
+   "summary": "Mali's military says it has rescued 18 Chinese mining workers who were abducted by an armed group in the country's south",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "source": "BBC News",
+   "published": "2026-12-18T07:06:04Z",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg"
+  },
+  {
+   "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+   "source": "BBC News",
+   "published": "2026-12-18T07:05:36Z",
+   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg"
+  },
   {
    "title": "A reset of diplomatic ties between the EU and the AES?",
    "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135",
@@ -117,17 +149,6 @@
    "published": "2026-12-18T06:39:00Z",
    "summary": "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?",
    "image": "https://static.dw.com/image/56909238_6.jpg"
-  },
-  {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T05:44:39Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-   "also": [
-    "CBC News"
-   ]
   },
   {
    "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
@@ -144,28 +165,12 @@
    "summary": ""
   },
   {
-   "title": "Ex-death row prisoner who faced nine execution dates walks free from court",
+   "title": "Ex-death row inmate who was served three last meals leaves court a free man",
    "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-served-three-last-meals-is-a-free-man-13625172",
    "source": "Sky News",
    "published": "2026-12-18T03:00:00Z",
    "summary": "A former death row prisoner who faced nine execution dates and was served three last meals is walking free - and won't return to prison.",
    "image": "https://e3.365dm.com/23/05/1920x1080/skynews-oklahoma-richard-glossip_6140491.jpg?20230502000527"
-  },
-  {
-   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-   "source": "BBC News",
-   "published": "2026-12-18T02:38:57Z",
-   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-  },
-  {
-   "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-   "url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
-   "source": "ABC News",
-   "published": "2026-12-18T01:40:22Z",
-   "summary": "A major independent inquiry into antisemitism in Australia says in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kept them the deadly 2025 shooting at a…",
-   "image": "https://s.abcnews.com/images/International/wirestory_32432c6c351a032c64bc467e364ac6a0_16x9_1600.jpg"
   },
   {
    "title": "12/17: CBS Evening News",
@@ -198,37 +203,31 @@
    "published": "2026-12-17T21:33:41Z",
    "summary": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potential political implications.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797543216668_now_daily_a_sanchez_burnham_lords_261217_S3_1920x1080-wl4yti.jpg"
-  },
-  {
-   "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
-   "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
-   "source": "Sky News",
-   "published": "2026-12-17T21:20:00Z",
-   "summary": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-west-bank-kfar-roeim_7436095.jpg?20261217212824"
   }
  ],
  "trump": [
   {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T05:44:39Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+   "source": "ABC News",
+   "published": "2026-12-18T07:31:59Z",
+   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+   "image": "https://s.abcnews.com/images/US/wirestory_7648c0393a30265e0c6651bf985632c0_16x9_1600.jpg",
    "also": [
-    "NBC News",
-    "NPR",
-    "CBC News"
+    "AP News"
    ]
   },
   {
-   "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
-   "source": "NPR",
-   "published": "2026-12-17T16:08:21Z",
-   "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+   "url": "https://abcnews.com/Politics/wireStory/former-intelligence-official-tulsi-gabbard-breaks-trump-veto-139025680",
+   "source": "ABC News",
+   "published": "2026-12-18T07:21:37Z",
+   "summary": "Tulsi Gabbard, who served as President Donald Trump's director of national intelligence until May, says Congress “did the right thing” by overriding Trump's veto of a bill to release more Jeffrey Epstein files",
+   "image": "https://s.abcnews.com/images/US/wirestory_8dd3e1cf96de94199d6a488930cc2796_16x9_1600.jpg",
+   "also": [
+    "BBC News",
+    "NBC News"
+   ]
   },
   {
    "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
@@ -286,22 +285,6 @@
    "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
   },
   {
-   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
-   "url": "https://abcnews.com/Politics/wireStory/turning-point-opens-americafest-confronts-post-trump-republican-138996483",
-   "source": "ABC News",
-   "published": "2026-12-17T07:59:57Z",
-   "summary": "Turning Point USA, cofounded by Charlie Kirk, faces a critical moment as it navigates a Republican Party grappling with a post-Trump future",
-   "image": "https://s.abcnews.com/images/US/wirestory_cfddd5f48e10059fb0702b055d1d7c08_16x9_1600.jpg"
-  },
-  {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
-  },
-  {
    "title": "Supreme Court agrees to hear Trump's appeal against $83m E Jean Carroll verdict over sex assault claim",
    "url": "https://news.sky.com/story/supreme-court-agrees-to-hear-trumps-appeal-against-83m-e-jean-carroll-verdict-13624485",
    "source": "Sky News",
@@ -346,9 +329,9 @@
    "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
    "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
    "source": "ABC News",
-   "published": "2026-12-17T20:08:50Z",
+   "published": "2026-12-17T20:42:57Z",
    "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg",
    "also": [
     "NBC News",
     "Times of Israel"
@@ -427,14 +410,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   },
   {
-   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
-   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
-   "source": "ABC News",
-   "published": "2026-12-17T08:42:44Z",
-   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
-   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
-  },
-  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
@@ -468,6 +443,18 @@
  ],
  "turkey": [
   {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg",
+   "also": [
+    "Times of Israel",
+    "Jerusalem Post"
+   ]
+  },
+  {
    "title": "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
    "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794",
    "source": "CBC News",
@@ -493,14 +480,6 @@
    "published": "2026-12-17T19:32:00Z",
    "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
    "image": "https://static.dw.com/image/80245772_6.jpg"
-  },
-  {
-   "title": "Syria UN deaths incident caused by human error, environmental conditions, IDF probe finds",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918591",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T18:06:21Z",
-   "summary": "The artillery team was not firing at any particular enemy, but only at an area in which they suspected an enemy might hide, given the poor visibility.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2432,w_3648/751157"
   },
   {
    "title": "U.S. agrees to sell Turkey F-35s, Trump says",
@@ -529,11 +508,23 @@
  ],
  "ruchina": [
   {
+   "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+   "source": "ABC News",
+   "published": "2026-12-18T07:29:04Z",
+   "summary": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of…",
+   "image": "https://s.abcnews.com/images/International/wirestory_2c52f1d89756bfb9d8859519dd86d9f8_16x9_1600.jpg",
+   "also": [
+    "CBC News"
+   ]
+  },
+  {
    "title": "Taiwan receives 3 more delayed US fighter jets",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0",
-   "source": "AP News",
-   "published": "2026-12-18T05:00:05Z",
-   "summary": ""
+   "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
+   "source": "ABC News",
+   "published": "2026-12-18T07:19:19Z",
+   "summary": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon",
+   "image": "https://s.abcnews.com/images/US/wirestory_7a740e7bca3bac19d2c911d248d4cd9e_16x9_1600.jpg"
   },
   {
    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
@@ -542,14 +533,6 @@
    "published": "2026-12-17T23:22:33Z",
    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-  },
-  {
-   "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-   "url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
-   "source": "ABC News",
-   "published": "2026-12-17T20:08:01Z",
-   "summary": "Romania’s Ministry of National Defense says it has foiled several sabotage attempts allegedly coordinated by Russia",
-   "image": "https://s.abcnews.com/images/International/wirestory_ec2f0acd870f67cf66fbd701319b942f_16x9_1600.jpg"
   },
   {
    "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
@@ -564,24 +547,6 @@
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
-  },
-  {
-   "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04",
-   "source": "AP News",
-   "published": "2026-12-17T17:59:00Z",
-   "summary": "",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
-   "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-   "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
-   "source": "ABC News",
-   "published": "2026-12-17T14:42:26Z",
-   "summary": "European Union leaders are showing strong support for Ukrainian President Volodymyr Zelenskyy",
-   "image": "https://s.abcnews.com/images/International/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9_1600.jpg"
   },
   {
    "title": "Alleged China spy Alice Huang 'to be charged soon'",
@@ -612,7 +577,10 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
    "source": "NBC News",
    "published": "2026-12-17T10:21:32Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
@@ -621,6 +589,22 @@
    "published": "2026-12-17T08:05:00Z",
    "summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
+  },
+  {
+   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+   "source": "CBS News",
+   "published": "2026-12-17T00:37:15Z",
+   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/16/fc2df0e0-b972-47fc-984e-9319cce99b23/thumbnail/1200x630/6460deb89ac355e3a8c7921913ca6934/gettyimages-2309502808.jpg"
+  },
+  {
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+   "source": "BBC News",
+   "published": "2026-12-17T00:30:57Z",
+   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg"
   }
  ],
  "ai": [
@@ -633,6 +617,14 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "source": "BBC News",
+   "published": "2026-12-18T07:06:04Z",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg"
+  },
+  {
    "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
    "source": "AP News",
@@ -640,15 +632,16 @@
    "summary": ""
   },
   {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T23:22:33Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "source": "NPR",
+   "published": "2026-12-17T18:25:13Z",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
    "also": [
     "CBS News",
-    "NPR"
+    "AP News",
+    "Politico"
    ]
   },
   {
@@ -661,9 +654,9 @@
   },
   {
    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTUzMEtmSFNzX3l1SXNLTlNxWld4dzU2YTRWeGo0ZWplRWpsbWtXTlkxWVFfenMxNUp4M1ZsZ0ZxVWxNMUYwM2ZWMldhaVRFbWJQT2p4b3BwdU1jSk05WWZGNmFlT3phMGlRdnBjSFRHVGh4MDZsMWljNmtIbE1iTU00d0JKSzY1dEd5ZVRkYVJQSjViZjZXZmJOOEItenZfN2U1RVhhRVZ4QQ",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA",
    "source": "CNN",
-   "published": "2026-12-17T22:25:58Z",
+   "published": "2026-12-17T22:23:24Z",
    "summary": ""
   },
   {
@@ -674,19 +667,15 @@
    "summary": ""
   },
   {
-   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g",
-   "source": "AP News",
-   "published": "2026-12-17T21:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "source": "NPR",
-   "published": "2026-12-17T18:25:13Z",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+   "published": "2026-12-17T10:00:00Z",
+   "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7587x5058+0+0/resize/7587x5058!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F80%2Fe4%2F21d9274b4a9cbc5f40e1f67c0e98%2Fgettyimages-2309642087.jpg",
+   "also": [
+    "NBC News"
+   ]
   },
   {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
@@ -695,14 +684,6 @@
    "published": "2026-12-17T11:07:00Z",
    "summary": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
    "image": "https://static.dw.com/image/79568114_6.jpg"
-  },
-  {
-   "title": "Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda",
-   "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
-   "source": "NBC News",
-   "published": "2026-12-17T00:37:34Z",
-   "summary": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg"
   },
   {
    "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
@@ -717,13 +698,20 @@
    "source": "CBC News",
    "published": "2026-12-16T19:33:07Z",
    "summary": ""
+  },
+  {
+   "title": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96NHhLbE5ySFlSZnVQZjVzRno0TEo4ZjBkU3huY1l6d1g0RXR3b3ROd1BuY1pWc2FwNjRiQ3hqcElWTXViTzcyWEt1UlZ2ajdGVndTNU5xa2JVbjdYdVAzNHl1WlhJRlE",
+   "source": "CBC News",
+   "published": "2026-12-16T17:58:38Z",
+   "summary": ""
   }
  ],
  "images": {
   "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918567": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751321",
   "https://cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080",
-  "https://abcnews.com/international/wirestory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+  "https://abcnews.com/international/wirestory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg",
   "https://www.jpost.com/middle-east/abraham-accords/article-918523": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/690262",
   "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate": "https://www.ctvnews.ca/resizer/v2/IAQO5C64VRDAJPSFHYVE6RTFJI.JPG?smart=true&auth=2e5d71ea5d51dba164818d7e6cc0b0a654199bc7cca455a6585b23c9824ac788&width=1200&height=630",
   "https://www.aol.com/articles/us-justice-department-targeted-ai-184705000.html": "https://hermes.media.transform.aol.com/3415fa0427393774240cede7173b0044c6a211f9/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/16/3cea8562-1d10-39cc-8c3c-2eab473460fa/9a9f4110-67a5-46cc-95a0-882aa4285164.jpg",
@@ -807,7 +795,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.8
+    ],
+    [
+     -165.2,
+     -11.4
+    ],
+    [
+     -165.7,
+     -10.5
+    ],
+    [
+     -165.9,
+     -10.3
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001353",
@@ -823,7 +861,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-DR-1023877",
@@ -1250,9 +1482,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T07:17:12Z",
+ "hazardsAt": "2026-12-18T07:33:33Z",
  "warnings": [],
- "checked": "2026-12-18T07:17:12Z",
+ "checked": "2026-12-18T07:33:33Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
