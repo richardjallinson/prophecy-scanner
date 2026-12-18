@@ -269,13 +269,17 @@ BLOCKED = re.compile(r"foxnews\.com|foxbusiness\.com|aljazeera\.com|theguardian\
 BLOCKED_NAMES = {"fox news", "fox business", "al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
                  "the new york times", "new york times", "the wall street journal", "wall street journal", "bloomberg", "haaretz"}
 
-def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None, max_days=None):
+FAILED = {}   # feed address -> why it could not be read (written to breaking.json as "feedsFailed")
+def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None, max_days=None, max_gnews=None):
     items, seen = [], set()
     for source, url in feeds:
         try:
             root = ET.fromstring(fetch(url))
+            if not any(True for _ in root.iter("item")):
+                FAILED[url] = source + ": no items"
         except Exception as e:
             print(f"feed failed: {url}: {e}", file=sys.stderr)
+            FAILED[url] = source + ": " + str(e)[:80]
             continue
         for it in root.iter("item"):
             link = text(it, "link").split("?")[0]
@@ -339,10 +343,19 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
             n[it["source"]] = n.get(it["source"], 0) + 1
             out.append(it)
         items = out
+    if max_gnews is not None:  # Google News links carry no photo: keep only the newest few in this list
+        out, n = [], 0
+        for it in items:
+            if "news.google.com" in it["url"]:
+                if n >= max_gnews:
+                    continue
+                n += 1
+            out.append(it)
+        items = out
     return limit_stories(items)
 
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2)}
+out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2, max_gnews=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2, max_gnews=2)}
 for k, (rx, extra) in TOPICS.items():
     out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT, title_only=True,
                      drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2,
@@ -377,8 +390,9 @@ def _picture_for(url):
     _known[key] = page_image(url)
     return _known[key]
 _miss = set()
-for k in LISTS:   # the first few stories of each list matter most
-    for it in out[k][:6]:
+for n in (6, KEEP):   # the first few stories of each list matter most; then the rest, while look-ups remain
+  for k in LISTS:
+    for it in out[k][:n]:
         if not it.get("image"):
             img = _picture_for(it["url"])
             if img:
@@ -740,4 +754,6 @@ except Exception as e:
     print("space weather: %s" % e, file=sys.stderr)
     out.setdefault("feedErrors", []).append("space: %s" % str(e)[:200])
 out["checked"] = now  # when this check ran, shown as "updated X min ago"
+if FAILED:   # which feeds could not be read this run (for checking the feed list; the pages ignore it)
+    out["feedsFailed"] = [k + " | " + v for k, v in sorted(FAILED.items())][:40]
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
