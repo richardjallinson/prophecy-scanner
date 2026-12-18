@@ -176,7 +176,7 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - Follow-ups count: when a cyber attack already reported has a real new development (states named, a federal investigation, attribution, money stolen), report it again with what is new.
 
 ## The author's name (applies to every scan; set by Richard, Dec 17, 2026)
-- Never write Richard's name (Richard J. Allinson, Richard Allinson or Allinson) in anything a scan publishes: reasons, comments, headlines, summaries, notes or evidence. Readers know whose app this is. Where a source is needed, say "the framework", "Paper B" or name the book, The Final Seven Years.
+- Never write Richard's name (Richard J. Allinson, Richard Allinson or Allinson) in anything a scan publishes: reasons, comments, headlines, summaries, notes or evidence. Readers know whose app this is. Where a source is needed, say "the framework" or "Paper B". Do not name the book either; it appears only in the app's More menu.
 
 ## Saying why the meter moved (applies to every scan; set by Richard, Dec 17, 2026)
 - When a scan moves the reading (a non-zero "change"), its "verse" object's "story" must be the exact headline, word for word, of the headline in this same scan that moved it, so the app and the website can link to it. That headline must have a working article URL.
