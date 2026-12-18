@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:25:42Z",
+ "updated": "2026-12-18T13:41:32Z",
  "items": [
   {
    "title": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
@@ -116,6 +116,22 @@
    "image": "https://live-production.wcms.abc-cdn.net.au/3facc7b6296517c6e75fe4a0bd851025?impolicy=wcms_watermark_news&cropH=3510&cropW=6240&xPos=0&yPos=1&width=862&height=485&imformat=generic"
   },
   {
+   "title": "Japan adopts security strategy calling for record spending and more military buildup",
+   "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
+   "source": "ABC News",
+   "published": "2026-12-18T13:36:05Z",
+   "summary": "Japan on Friday adopted a new national security and defense strategy documents stressing the need to mobilize all resources, including manufacturing, technology and investment, to bolster weapons production and supply capability to help…",
+   "image": "https://s.abcnews.com/images/International/wirestory_21a2c3c076ff168d44835b94b8f86406_16x9_1600.jpg"
+  },
+  {
+   "title": "Germany approves sweeping intelligence overhaul",
+   "url": "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
+   "source": "ABC News",
+   "published": "2026-12-18T13:31:14Z",
+   "summary": "Germany's parliament has approved a measure to strengthen its intelligence services with new tools to counter terrorism, hacking attacks, and sabotage",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
    "source": "BBC News",
@@ -141,14 +157,6 @@
    "published": "2026-12-18T12:53:47Z",
    "summary": "Two prisoners escape Belgian jail using bed sheets after sawing through the bars of their cell, in the second high-profile evasion in weeks.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/755ff792-c797-408c-81c1-679e7513d84e/thumbnail/1200x630/dd726f83dc17c9307254d523cf17af8b/gettyimages-2161430493.jpg"
-  },
-  {
-   "title": "Germany hosts European and regional powers to discuss maritime security",
-   "url": "https://abcnews.com/International/wireStory/germany-hosts-european-regional-powers-discuss-maritime-security-139032251",
-   "source": "ABC News",
-   "published": "2026-12-18T12:24:07Z",
-   "summary": "Germany's foreign minister is hosting talks to discuss freedom of navigation and maritime trade protection in the Middle East and Black Sea",
-   "image": "https://s.abcnews.com/images/International/wirestory_3b9c8cabeea340f2e2840462fc15b3e0_16x9_1600.jpg"
   },
   {
    "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
@@ -196,14 +204,6 @@
    "published": "2026-12-18T09:00:00Z",
    "summary": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
    "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-  },
-  {
-   "title": "Ryan Wedding's network linked to more than 100 murders, court told",
-   "url": "https://www.cbc.ca/news/world/ryan-wedding-100-murders-9.7466312",
-   "source": "CBC News",
-   "published": "2026-12-18T09:00:00Z",
-   "summary": "The cocaine smuggling network allegedly led by Canadian Ryan Wedding carried out more than 100 killings before it was dismantled, a prosecutor has told a U.S. federal court. It's the first time the staggering estimate has been revealed…",
-   "image": "https://i.cbc.ca/ais/0e044394-c6e1-4acb-a593-4226ed0746f7,1797542742695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C666%2C374%29%3B"
   }
  ],
  "trump": [
@@ -386,6 +386,13 @@
  ],
  "saudi": [
   {
+   "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4",
+   "source": "AP News",
+   "published": "2026-12-18T10:12:00Z",
+   "summary": ""
+  },
+  {
    "title": "FM Lapid concludes first diplomatic visit to UAE after meeting with Emirati counterpart",
    "url": "https://www.jpost.com/israel-news/article-918587",
    "source": "Jerusalem Post",
@@ -402,14 +409,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   },
   {
-   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
-   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
-   "source": "ABC News",
-   "published": "2026-12-17T08:42:44Z",
-   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
-   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
-  },
-  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
@@ -424,13 +423,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw",
    "source": "NBC News",
    "published": "2026-12-14T21:15:07Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw",
-   "source": "AP News",
-   "published": "2026-12-14T03:03:00Z",
    "summary": ""
   },
   {
@@ -1483,9 +1475,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T13:25:42Z",
+ "hazardsAt": "2026-12-18T13:41:32Z",
  "warnings": [],
- "checked": "2026-12-18T13:25:42Z",
+ "checked": "2026-12-18T13:41:32Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
