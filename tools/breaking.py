@@ -6,7 +6,7 @@
   trump  = stories that name Trump (NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
 Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
 Times of Israel live-blog entry, and a pictured story moves ahead of an unpictured one about as new.
-  iran, saudi, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
+  iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
@@ -116,7 +116,7 @@ FEEDS = [
 # Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
 FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
               "news.sky.com", "ctvnews.ca", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
-              "ynetnews.com", "i24news.tv", "france24.com", "dw.com")
+              "ynetnews.com", "i24news.tv", "france24.com", "dw.com", "arabnews.com", "english.alarabiya.net")
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
 # AP, Yahoo and CTV's feeds refuse GitHub's servers (403/404), so AP and CTV come only through Google News.
@@ -148,12 +148,22 @@ TRUMP = re.compile(r"\bTrump", re.I)
 GN_SITES = _sites(*FREE_SITES)
 def gnews(q, days=1):
     return ("Google News", "https://news.google.com/rss/search?q=" + q + GN_SITES + f"+when:{days}d&hl=en-US&gl=US&ceid=US:en")
-ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS
+# Gulf outlets, free with photos; they often report Saudi and Abraham Accords moves first (added Dec 17, 2026).
+# Read for the topic lists only, not for the World or Trump lists.
+GULF_FEEDS = [
+    ("Arab News", "https://www.arabnews.com/rss.xml"),
+    ("Arab News", "https://www.arabnews.com/cat/1/rss.xml"),
+    ("Al Arabiya", "https://english.alarabiya.net/feed/rss2/en.xml"),
+]
+ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS + GULF_FEEDS
 TOPICS = {
     "iran": (re.compile(r"\b(Iran\w*|Tehran|Hormuz|IRGC|Khamenei|Pezeshkian|Araghchi)\b", re.I),
              [gnews("Iran+war+OR+Hormuz+OR+Tehran")]),
-    "saudi": (re.compile(r"\b(Saudi\w*|Riyadh|bin Salman|MBS|Abraham Accords|normali[sz]\w*)\b", re.I),
-              [gnews("Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh", 2)]),
+    # Saudi / Gulf: Saudi Arabia and the Gulf states tied to the Abraham Accords and normalization.
+    "saudi": (re.compile(r"\b(Saudi\w*|Riyadh|bin Salman|MBS|Abraham Accords|normali[sz]\w*|UAE|Emirat\w*|Abu Dhabi|Dubai|Qatar\w*|Doha|Bahrain\w*|Manama|Kuwait\w*|Oman\w*|Muscat|Gulf Cooperation Council|GCC|Gulf states?)\b", re.I),
+              [gnews("Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain", 2)]),
+    "turkey": (re.compile(r"\b(Turkey|T[uü]rkiye|Turkish|Ankara|Erdo[gğ]an|Fidan|Syria\w*|Damascus|al-Sharaa|Sharaa|Kurd\w*|SDF|PKK|Idlib|Aleppo|Golan)\b", re.I),
+               [gnews("Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa", 2)]),
     "temple": (re.compile(r"\b(Temple Mount|Temple Institute|Third Temple|Al-Aqsa|Aqsa|Haram al-Sharif|red heifers?|Western Wall)\b", re.I),
                [gnews("%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22", 7)]),
     "ruchina": (re.compile(r"\b(Russia\w*|Kremlin|Putin|Moscow|Lavrov|China|Beijing|Xi Jinping|Taiwan)\b", re.I),
@@ -278,7 +288,7 @@ NON_LATIN = re.compile(r"[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u4E00-\u9FFF]"
 SOURCE_NAMES = {"the jerusalem post": "Jerusalem Post", "the times of israel": "Times of Israel",
                 "associated press": "AP News", "ap": "AP News", "ap news": "AP News", "cnn": "CNN",
                 "politico": "Politico", "nbc news": "NBC News", "cbs news": "CBS News", "abc news": "ABC News",
-                "sky news": "Sky News", "dw": "DW", "dw news": "DW", "deutsche welle": "DW", "ctv news": "CTV News",
+                "arab news": "Arab News", "al arabiya": "Al Arabiya", "al arabiya english": "Al Arabiya", "sky news": "Sky News", "dw": "DW", "dw news": "DW", "deutsche welle": "DW", "ctv news": "CTV News",
                 "yahoo news": "Yahoo News", "cbc": "CBC News", "cbc news": "CBC News", "bbc": "BBC News", "bbc news": "BBC News"}
 BLOCKED = re.compile(r"foxnews\.com|foxbusiness\.com|aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
 BLOCKED_NAMES = {"fox news", "fox business", "al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
@@ -454,7 +464,7 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
     if (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 30 * 3600:
-        tabs = ("israel", "world", "trump", "iran", "saudi", "temple", "ruchina", "ai")
+        tabs = ("israel", "world", "trump", "iran", "saudi", "turkey", "temple", "ruchina", "ai")
         notes = {k: str((c.get("tabs") or {}).get(k) or "").strip()[:700] for k in tabs}
         notes = {k: v for k, v in notes.items() if v}
         if notes:
