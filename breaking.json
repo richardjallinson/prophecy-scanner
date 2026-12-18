@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:29:03Z",
+ "updated": "2026-12-18T10:45:06Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -113,6 +113,14 @@
  ],
  "world": [
   {
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "source": "BBC News",
+   "published": "2026-12-18T10:44:25Z",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+  },
+  {
    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
    "source": "NPR",
@@ -121,20 +129,15 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg"
   },
   {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T09:47:36Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
-  },
-  {
    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
    "source": "BBC News",
    "published": "2026-12-18T09:30:56Z",
    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "British Prime Minister proposes abolishing the unelected House of Lords",
@@ -159,6 +162,21 @@
    "published": "2026-12-18T09:00:00Z",
    "summary": "The cocaine smuggling network allegedly led by Canadian Ryan Wedding carried out more than 100 killings before it was dismantled, a prosecutor has told a U.S. federal court. It's the first time the staggering estimate has been revealed…",
    "image": "https://i.cbc.ca/ais/0e044394-c6e1-4acb-a593-4226ed0746f7,1797542742695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C666%2C374%29%3B"
+  },
+  {
+   "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+   "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
+   "source": "Sky News",
+   "published": "2026-12-18T08:56:00Z",
+   "summary": "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it.",
+   "image": "https://e3.365dm.com/25/12/1920x1080/skynews-bondi-beach-shooting_7109666.jpg?20261218101213"
+  },
+  {
+   "title": "National power grid failure plunges much of Nigeria into darkness",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp",
+   "source": "AP News",
+   "published": "2026-12-18T09:16:00Z",
+   "summary": ""
   },
   {
    "title": "Why UN's search for a new leader has proven to be so difficult",
@@ -191,20 +209,6 @@
    "published": "2026-12-18T07:09:00Z",
    "summary": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-india-mine_7436284.jpg?20261218072041"
-  },
-  {
-   "title": "Italy’s $208 billion pandemic recovery plan marks a breakthrough in public spending",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeklBTVRlMUFkc1RpZ1ZnYlBOVUxwaDNoR1pxRWRhVmNGQmx2OGRZTGUteWVyQmJGNW5VVXBPZDRibUV2OVlSSm9Ecm1lQ0oxVzlIa1k5YktLUVZvRlRxTy05b1FfbFlNS3hKZ2ZsbnNPRXV5bGFycWNkRnJkUG5hR2NXRzlPcXlVMEw5QVktQ0ViampwTnBnQzdlZW9wNHF6R2NLbl80LUpjcFVpRzln",
-   "source": "AP News",
-   "published": "2026-12-18T07:51:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Japan’s central bank raises its benchmark interest rate to around 1.5%",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw",
-   "source": "AP News",
-   "published": "2026-12-18T07:43:00Z",
-   "summary": ""
   }
  ],
  "trump": [
@@ -212,7 +216,7 @@
    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
    "source": "BBC News",
-   "published": "2026-12-18T09:47:36Z",
+   "published": "2026-12-18T10:44:25Z",
    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
    "also": [
@@ -221,6 +225,13 @@
     "NPR",
     "CBC News"
    ]
+  },
+  {
+   "title": "Trump’s top aide set up special units in Europe to deny visa applications",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVJka000V1BFSzNXc1VNVHpUdHF3TldwaWxycGtaUzRBdHdVMXRqVW1lZ2RmOEE3V3FUMzRVeHNPMGFUNEdUa0JKS1hNcjNNUzdaOTdpdERQeGpzMTlCamlrX0tLV19VMVRaUmFlNEpmT3BLaWxNNzlYdlpFWGRaeVBGVHlTTmRsNHRnSUhERDZPd3FkS1UwaFYxRjhUR0E4cllDWTdjcWFJcV91dk9PSldxMA",
+   "source": "Politico",
+   "published": "2026-12-18T10:01:00Z",
+   "summary": ""
   },
   {
    "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
@@ -240,13 +251,6 @@
    "published": "2026-12-18T04:38:45Z",
    "summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/1bcaa816-eea7-4ccd-8700-c4096250606d/thumbnail/1200x630/6f2eb1c1f1b1f82c1ad1d9434d813fc4/boat-strike.jpg"
-  },
-  {
-   "title": "Trump’s authority in the GOP splinters as scandals consume his presidency",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVko3aVJySW5waXE2RFZhWXN5dWtnTGRvR04xOTR0ZUZFMmN0ZDJBRkE4NFd6c1Q5SDVpMXJkUkZFamdiYjJLNDNMNHMzTW53UDByTE10RDJPNVNuTmdaZnM5QkpJQnJkaHdhckNQMG45MW1GekJDY2JRcFdUUQ",
-   "source": "CNN",
-   "published": "2026-12-18T05:01:20Z",
-   "summary": ""
   },
   {
    "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
@@ -432,6 +436,17 @@
  ],
  "turkey": [
   {
+   "title": "Otzma Yehudit MK breaks arm in clash with police at Jerusalem protest, blames Golan for violence",
+   "url": "https://www.jpost.com/israel-news/article-918610",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T22:29:44Z",
+   "summary": "\"If this is how they treat a Knesset member in front of the cameras, imagine what these young people go through,\" the Otzma Yehudit MK said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3632,w_5448/751374",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
    "url": "https://www.jpost.com/international/article-918627",
    "source": "Jerusalem Post",
@@ -449,14 +464,6 @@
    "published": "2026-12-18T07:27:03Z",
    "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
    "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
-  },
-  {
-   "title": "Otzma Yehudit MK breaks arm in clash with police at Jerusalem protest, blames Golan for violence",
-   "url": "https://www.jpost.com/israel-news/article-918610",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T22:29:44Z",
-   "summary": "\"If this is how they treat a Knesset member in front of the cameras, imagine what these young people go through,\" the Otzma Yehudit MK said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3632,w_5448/751374"
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -498,7 +505,10 @@
    "source": "BBC News",
    "published": "2026-12-18T09:30:56Z",
    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Taiwan receives 3 more delayed US fighter jets",
@@ -518,13 +528,6 @@
    "also": [
     "CBC News"
    ]
-  },
-  {
-   "title": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSGdYb3IybnI2Y2NIQXJGQUFFcTVPdEF4VmY2ZjZQSzNTcHhnRmdLam9iYnB5NUl1V1NyMFhTeF85QTBSY3l5RjRCUl9JeldXLVBaSndua2l3MG9qbU5nR3FOaDdYeHNyUUc0amswYTY2dF9UUTYtbjVjcnBIdTUzUHVBbmt4S3dDSjktUnZzd2NhdHU5YTRpSjZPaGtEaUh5Wi1xYVRNY3RaLWdTWWdPRU04TVlXLW5DSkFtZXBtMmtHVTg4S0hxVDhLMElhcl80eG9vbVQzTDgtS0ZVYUFySXhLVUI1R29DbXA1LXdwbEhwSnVfMndnVDN4Mnc",
-   "source": "AP News",
-   "published": "2026-12-18T05:37:00Z",
-   "summary": ""
   },
   {
    "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
@@ -586,6 +589,14 @@
    "published": "2026-12-17T00:37:15Z",
    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/16/fc2df0e0-b972-47fc-984e-9319cce99b23/thumbnail/1200x630/6460deb89ac355e3a8c7921913ca6934/gettyimages-2309502808.jpg"
+  },
+  {
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+   "source": "BBC News",
+   "published": "2026-12-17T00:30:57Z",
+   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg"
   }
  ],
  "ai": [
@@ -625,6 +636,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE",
+   "source": "AP News",
+   "published": "2026-12-18T04:23:00Z",
+   "summary": ""
+  },
+  {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
    "source": "BBC News",
@@ -633,17 +651,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
    "also": [
     "CBS News",
-    "AP News",
     "Politico",
     "NPR"
    ]
-  },
-  {
-   "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE",
-   "source": "AP News",
-   "published": "2026-12-18T04:23:00Z",
-   "summary": ""
   },
   {
    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
@@ -657,6 +667,13 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn",
    "source": "CBS News",
    "published": "2026-12-17T22:11:00Z",
+   "summary": ""
+  },
+  {
+   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g",
+   "source": "AP News",
+   "published": "2026-12-17T21:46:00Z",
    "summary": ""
   },
   {
@@ -680,13 +697,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
    "source": "NBC News",
    "published": "2026-12-16T20:31:09Z",
-   "summary": ""
-  },
-  {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
    "summary": ""
   }
  ],
@@ -1198,33 +1208,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1465,9 +1449,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T10:29:03Z",
+ "hazardsAt": "2026-12-18T10:45:06Z",
  "warnings": [],
- "checked": "2026-12-18T10:29:03Z",
+ "checked": "2026-12-18T10:45:06Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
