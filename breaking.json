@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:53:58Z",
+ "updated": "2026-12-18T05:10:30Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -14,10 +14,13 @@
    "source": "Jerusalem Post",
    "published": "2026-12-18T04:23:46Z",
    "summary": "\"The rumors and speculation published from time to time in the media will not divert me from the task,\" the Supreme Court president said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751387"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751387",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
-   "title": "After flydubai attack, transportation minister strips ministry of foreign flight security role",
+   "title": "After flydubai attack, Transport Minister Terner strips ministry of foreign flight security role",
    "url": "https://www.jpost.com/israel-news/article-918619",
    "source": "Jerusalem Post",
    "published": "2026-12-18T03:18:53Z",
@@ -30,15 +33,21 @@
    "source": "Jerusalem Post",
    "published": "2026-12-18T03:16:13Z",
    "summary": "\"I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure,\" Commissioner Virginia Bell said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4259,w_6385/750210"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4259,w_6385/750210",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
-   "title": "Democrats slam Eisenkot government for advancing over 3,000 West Bank settlement homes",
+   "title": "US Democrats slam Eisenkot government for advancing over 3,000 West Bank settlement homes",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918621",
    "source": "Jerusalem Post",
    "published": "2026-12-18T03:06:35Z",
    "summary": "The plans include over 1,000 homes in Talmon and 30 units in each of three settlements established this year in the northern West Bank.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751386"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751386",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israeli lawmakers in new gov't roll back Netanyahu-era judiciary, media overhauls",
@@ -54,7 +63,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-18T01:50:18Z",
    "summary": "Weeks before October 7, Saleh al-Arouri told Kitawi to hold off on a hunger strike because \"something big is about to happen soon.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "House sinks $1.15 trillion NDAA for third time over Iran war, threatening Israel defense programs",
@@ -94,7 +106,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-17T23:27:35Z",
    "summary": "The attack came as more than 20 people were arrested at right-wing protests across Israel, with Ben-Gvir promising \"Kaplan on steroids.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751375"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751375",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -203,14 +218,6 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/1bcaa816-eea7-4ccd-8700-c4096250606d/thumbnail/1200x630/6f2eb1c1f1b1f82c1ad1d9434d813fc4/boat-strike.jpg"
   },
   {
-   "title": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
-   "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
-   "source": "NBC News",
-   "published": "2026-12-18T01:52:51Z",
-   "summary": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-trump-arch-rs-39db62.jpg"
-  },
-  {
    "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
    "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
    "source": "CBS News",
@@ -227,23 +234,36 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
   },
   {
+   "title": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
+   "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
+   "source": "NBC News",
+   "published": "2026-12-18T01:52:51Z",
+   "summary": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-trump-arch-rs-39db62.jpg"
+  },
+  {
    "title": "Congress overrides Trump’s veto of Epstein files bill",
    "url": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
    "source": "NBC News",
    "published": "2026-12-18T00:32:50Z",
    "summary": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797553965554_nn_hjs_EpsteinVeto_261217_S3_1920x1080-rcq4ub.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797553965554_nn_hjs_EpsteinVeto_261217_S3_1920x1080-rcq4ub.jpg",
+   "also": [
+    "BBC News",
+    "NPR",
+    "CBC News"
+   ]
   },
   {
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-17T23:57:19Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+   "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+   "source": "NPR",
+   "published": "2026-12-17T16:08:21Z",
+   "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Alleged China spy Alice Huang to be charged soon, says Trump's commerce secretary",
+   "title": "Alleged China spy Alice Huang 'to be charged soon'",
    "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
    "source": "Sky News",
    "published": "2026-12-17T14:34:00Z",
@@ -313,7 +333,10 @@
    "source": "ABC News",
    "published": "2026-12-17T20:08:50Z",
    "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours",
@@ -328,6 +351,9 @@
    "source": "DW",
    "published": "2026-12-17T14:54:00Z",
    "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+   "also": [
+    "AP News"
+   ],
    "image": "https://static.dw.com/image/80255143_6.jpg"
   },
   {
@@ -343,6 +369,20 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ",
    "source": "AP News",
    "published": "2026-12-15T22:43:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp",
+   "source": "CNN",
+   "published": "2026-12-15T19:18:00Z",
+   "summary": ""
+  },
+  {
+   "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
+   "source": "Politico",
+   "published": "2026-12-15T01:37:00Z",
    "summary": ""
   }
  ],
@@ -383,7 +423,10 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
    "published": "2026-12-15T20:58:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "CBC News"
+   ]
   },
   {
    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
@@ -397,13 +440,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw",
    "source": "AP News",
    "published": "2026-12-14T03:03:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTlJ0MWRyMnF5UC1kVU1QaG1TS1k2a1dYVWl1NVJvTWJxTlFoQVF4aVozOXk2eTRQTzdTbTJmSnhxZWF2RUhFUXZITGV6RkVXMGxZSWlJOUFuaGdubzQyNlh3cjdST0pSUGV6SnhMdVdmN1FmeW1iaVFhdDBrcXlIM0N0VFZJbFlxOHlid0ZDZw",
-   "source": "CBC News",
-   "published": "2026-12-12T09:04:58Z",
    "summary": ""
   },
   {
@@ -485,7 +521,7 @@
    "image": "https://s.abcnews.com/images/International/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9_1600.jpg"
   },
   {
-   "title": "Alleged China spy Alice Huang to be charged soon, says Trump's commerce secretary",
+   "title": "Alleged China spy Alice Huang 'to be charged soon'",
    "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
    "source": "Sky News",
    "published": "2026-12-17T14:34:00Z",
@@ -513,14 +549,18 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
    "source": "NBC News",
    "published": "2026-12-17T10:21:32Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
-   "title": "Beijing says it’s working on extending trade truce with the US",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTRveGNkNTcxeE9OSlJZUGM4NXFIYUFnRkJfanRQVk8wZFlqUlZGLVkzYWRxY3lWdDdjUFlzWktmbllPVEhqWFQ3NFExdTJUeWpsZU9UaGdqd0tLZVZwcXRvRk9namJXQkhZZWh3UG44emJydGNVRVJaTWY0cW5SMEJMVWh5Nkk",
-   "source": "AP News",
-   "published": "2026-12-17T10:05:00Z",
-   "summary": ""
+   "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
+   "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+   "source": "Sky News",
+   "published": "2026-12-17T08:05:00Z",
+   "summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
   }
  ],
  "ai": [
@@ -533,12 +573,17 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "source": "NPR",
-   "published": "2026-12-17T18:25:13Z",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "source": "BBC News",
+   "published": "2026-12-17T23:22:33Z",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+   "also": [
+    "CBS News",
+    "AP News",
+    "NPR"
+   ]
   },
   {
    "title": "'Hurting the country': Republicans join Democrats to pressure Lutnick for answers on Nvidia, China",
@@ -557,14 +602,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
   },
   {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T23:22:33Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-  },
-  {
    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA",
    "source": "CNN",
@@ -577,6 +614,21 @@
    "source": "CBS News",
    "published": "2026-12-17T22:11:00Z",
    "summary": ""
+  },
+  {
+   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g",
+   "source": "AP News",
+   "published": "2026-12-17T21:46:00Z",
+   "summary": ""
+  },
+  {
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "source": "NPR",
+   "published": "2026-12-17T18:25:13Z",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
   },
   {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
@@ -607,14 +659,6 @@
    "source": "CBC News",
    "published": "2026-12-16T19:33:07Z",
    "summary": ""
-  },
-  {
-   "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
-   "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
-   "source": "Sky News",
-   "published": "2026-12-16T14:00:00Z",
-   "summary": "Police have recovered $200m worth of stolen Nvidia chips in the US.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-chips_7434653.jpg?20261216142107"
   }
  ],
  "images": {
@@ -692,76 +736,6 @@
  },
  "hazards": [
   {
-   "id": "gdacs-DR-1027450",
-   "category": "Drought",
-   "headline": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-   "summary": "Medium impact for agricultural drought in 1394167 km2",
-   "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, ",
-   "lon": 30.392,
-   "lat": 8.791,
-   "at": "2026-12-17T16:03:47Z",
-   "from": "2026-05-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1027449",
-   "category": "Drought",
-   "headline": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-   "summary": "Medium impact for agricultural drought in 433400 km2",
-   "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-   "lon": -93.728,
-   "lat": 17.245,
-   "at": "2026-12-17T16:03:45Z",
-   "from": "2026-05-11T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1023877",
-   "category": "Drought",
-   "headline": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-   "summary": "Medium impact for agricultural drought in 1704569 km2",
-   "place": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-   "lon": -69.478,
-   "lat": 8.506,
-   "at": "2026-12-17T16:03:42Z",
-   "from": "2022-09-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1018545",
-   "category": "Drought",
-   "headline": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-   "summary": "Medium impact for agricultural drought in 1594788 km2",
-   "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-   "lon": 107.999,
-   "lat": 13.746,
-   "at": "2026-12-17T16:03:31Z",
-   "from": "2026-03-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1018332",
-   "category": "Drought",
-   "headline": "Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein",
-   "summary": "Medium impact for agricultural drought in 1308351 km2",
-   "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain",
-   "lon": 14.173,
-   "lat": 47.239,
-   "at": "2026-12-17T16:02:52Z",
-   "from": "2025-12-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
    "id": "gdacs-TC-1001356",
    "category": "Weather",
    "headline": "Tropical Cyclone YANI-26",
@@ -775,7 +749,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.8
+    ],
+    [
+     -165.2,
+     -11.4
+    ],
+    [
+     -165.7,
+     -10.5
+    ],
+    [
+     -165.9,
+     -10.3
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001353",
@@ -988,6 +1012,76 @@
    ]
   },
   {
+   "id": "gdacs-DR-1023877",
+   "category": "Drought",
+   "headline": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "summary": "Medium impact for agricultural drought in 1704569 km2",
+   "place": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "lon": -69.478,
+   "lat": 8.506,
+   "at": "2026-12-16T00:00:00Z",
+   "from": "2022-09-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-DR-1018332",
+   "category": "Drought",
+   "headline": "Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein",
+   "summary": "Medium impact for agricultural drought in 1308351 km2",
+   "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain",
+   "lon": 14.173,
+   "lat": 47.239,
+   "at": "2026-12-16T00:00:00Z",
+   "from": "2025-12-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-DR-1018545",
+   "category": "Drought",
+   "headline": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "summary": "Medium impact for agricultural drought in 1594788 km2",
+   "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "lon": 107.999,
+   "lat": 13.746,
+   "at": "2026-12-16T00:00:00Z",
+   "from": "2026-03-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-DR-1027449",
+   "category": "Drought",
+   "headline": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+   "summary": "Medium impact for agricultural drought in 433400 km2",
+   "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+   "lon": -93.728,
+   "lat": 17.245,
+   "at": "2026-12-16T00:00:00Z",
+   "from": "2026-05-11T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-DR-1027450",
+   "category": "Drought",
+   "headline": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+   "summary": "Medium impact for agricultural drought in 1394167 km2",
+   "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, ",
+   "lon": 30.392,
+   "lat": 8.791,
+   "at": "2026-12-16T00:00:00Z",
+   "from": "2026-05-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
    "id": "gdacs-TC-1001355",
    "category": "Weather",
    "headline": "Tropical Cyclone KAANI-26",
@@ -1001,7 +1095,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1017,7 +1169,33 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     175.4,
+     -10.2
+    ],
+    [
+     174.0,
+     -10.7
+    ],
+    [
+     171.5,
+     -11.2
+    ],
+    [
+     169.0,
+     -11.0
+    ],
+    [
+     167.0,
+     -11.1
+    ],
+    [
+     165.3,
+     -11.2
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1193,16 +1371,78 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001351&episodeid=13&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "AKVAN-26"
+   "name": "AKVAN-26",
+   "track": [
+    [
+     86.7,
+     11.3
+    ],
+    [
+     87.2,
+     11.6
+    ],
+    [
+     87.3,
+     12.0
+    ],
+    [
+     87.3,
+     12.2
+    ],
+    [
+     87.3,
+     13.1
+    ],
+    [
+     86.9,
+     13.0
+    ],
+    [
+     86.9,
+     13.1
+    ],
+    [
+     86.5,
+     13.6
+    ],
+    [
+     86.4,
+     13.8
+    ],
+    [
+     86.2,
+     14.6
+    ],
+    [
+     85.4,
+     15.1
+    ],
+    [
+     85.3,
+     16.0
+    ],
+    [
+     84.7,
+     17.2
+    ],
+    [
+     84.4,
+     19.3
+    ],
+    [
+     84.7,
+     21.0
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-18T04:53:58Z",
+ "hazardsAt": "2026-12-18T05:10:30Z",
  "warnings": [],
- "checked": "2026-12-18T04:53:58Z",
+ "checked": "2026-12-18T05:10:30Z",
  "feedsFailed": [
-  "https://www.ctvnews.ca/rss/ctvnews-ca-world-public-rss-1.822289 | CTV News: HTTP Error 404: Not Found",
+  "https://www.i24news.tv/en/rss | i24NEWS: not well-formed (invalid token): line 1, column 2148",
+  "https://www.israelhayom.com/feed/ | Israel Hayom: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
-  "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden",
-  "https://www.yahoo.com/news/rss | Yahoo News: HTTP Error 403: Forbidden"
+  "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
  ]
 }
