@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:54:36+00:00",
+ "updated": "2026-12-18T23:55:58+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2161,6 +2161,59 @@
     "why": "An official inquiry has found that the threat to Jews in Australia is serious and continuing."
    },
    "id": "2026-12-18-0653"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "change": 0,
+   "day": "Dec 18",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Fri Dec 18, 6:54 PM EST",
+   "reading": 67,
+   "reason": "Eisenkot told the Gaza Division that only the IDF can take Hamas's weapons, and said he doubts the Gaza police being trained in Egypt will succeed. A Channel 12 report, not yet confirmed, says Hamas will get four months before another offensive. In Florida, Trump asked Congress for a defense bill to \"finish the job\" with Iran. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Zechariah 12:6",
+    "story": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
+    "text": "In that day will I make the governors of Judah like an hearth of fire among the wood, and like a torch of fire in a sheaf; and they shall devour all the people round about, on the right hand and on the left: and Jerusalem shall be inhabited again in her own place, even in Jerusalem.",
+    "why": "Israel's new leader is vowing to defeat Hamas on the country's border."
+   },
+   "id": "2026-12-18-1854"
   }
  ],
  "headlines": [
@@ -7222,6 +7275,197 @@
    "url": "https://www.jpost.com/international/article-918627",
    "watch": [],
    "id": "2026-12-18-0653-9"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
+   "lat": 31.4,
+   "lon": 34.42,
+   "markers": [],
+   "place": "Gaza border, Israel",
+   "published": "2026-12-18T15:58:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "At the IDF's Gaza Division, Eisenkot confirmed the Board of Peace police course in Egypt but said he does not expect it to succeed. He repeated his pledge to dismantle Hamas's military and governing wings within 18 months.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-confirms-hundreds-of-gazans-to-undergo-police-training-in-egypt-but-doubts-theyll-succeed/",
+   "watch": [],
+   "id": "2026-12-18-1854-1"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "After UN site strike in Syria, Zamir restricts artillery shelling to 'confirmed enemy' targets on all fronts",
+   "lat": 33.4,
+   "lon": 35.86,
+   "markers": [],
+   "place": "Mount Hermon, Syria",
+   "published": "2026-12-18T13:54:00Z",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "IDF chief Zamir halted artillery and mortar fire except at confirmed enemies after a shell killed four Nepalese peacekeepers near Mount Hermon; a probe blamed a data-entry error.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/",
+   "watch": [],
+   "id": "2026-12-18-1854-10"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Trump says US needs defense bill to 'finish the job' with Iran, plans to meet Kim Jong Un in 2027",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida, USA",
+   "published": "2026-12-18T22:12:12Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "Speaking at Mar-a-Lago, Trump called Iran a \"failed nation\" and urged Congress to pass a defense bill that lets the US finish the war. He meets Israel's PM Eisenkot there on Dec 22.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918672",
+   "watch": [],
+   "id": "2026-12-18-1854-2"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Cuba's National Assembly discusses US reported plans for possible military action, as South Florida's Cuban community reacts",
+   "lat": 23.11,
+   "lon": -82.37,
+   "markers": [],
+   "place": "Havana, Cuba",
+   "rank": 3,
+   "source": "WSVN 7News",
+   "summary": "CNN reports high-level US planning for a possible operation in Cuba, focused on special forces; Cuba's National Assembly made it its first priority. The Pentagon declined to comment.",
+   "topic": "Cuba",
+   "unconfirmed": true,
+   "url": "https://wsvn.com/news/politics/trump-plans-cuba-military-action/",
+   "watch": [],
+   "id": "2026-12-18-1854-3"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Catherine Pollard floated as interim UN chief after 11 inconclusive Security Council polls",
+   "lat": 40.75,
+   "lon": -73.97,
+   "markers": [],
+   "place": "New York, USA",
+   "published": "2026-12-18T22:36:41Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "After 11 Security Council polls failed to agree on a new secretary-general, an interim chief is being discussed.",
+   "topic": "World",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918673",
+   "watch": [],
+   "id": "2026-12-18-1854-4"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "The Nvidia scandal is coming for the Trump administration",
+   "lat": 38.89,
+   "lon": -77.03,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Washington, D.C., USA",
+   "published": "2026-12-18T23:07:39Z",
+   "rank": 5,
+   "source": "NPR",
+   "summary": "The scandal over Nvidia AI chips reaching China is pressing on the administration, as Commerce Secretary Howard Lutnick says alleged spy Alice Huang will be indicted soon.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "watch": [],
+   "id": "2026-12-18-1854-5"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "First lawsuits filed seeking more Epstein records under new law",
+   "lat": 38.89,
+   "lon": -77.03,
+   "markers": [],
+   "place": "Washington, D.C., USA",
+   "published": "2026-12-18T20:48:00Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "Lawsuits seeking more Epstein records were filed under the law Congress passed over President Trump's veto.",
+   "topic": "Trump",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+   "watch": [],
+   "id": "2026-12-18-1854-6"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Report: Eisenkot plans to give Hamas 4 months to disarm or face another IDF op in Gaza",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza City, Gaza",
+   "published": "2026-12-18T19:51:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "According to Channel 12, Hamas would get four months to carry out the Board of Peace disarmament plan before a new IDF campaign that could include retaking Gaza City.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-plans-to-give-hamas-4-months-to-disarm-or-face-another-idf-op-in-gaza",
+   "watch": [],
+   "id": "2026-12-18-1854-7"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Eisenkot condemns 'violent witch hunt' against Arabs, warns efforts 'to set streets ablaze' could lead to bloodshed",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-18T17:49:00Z",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "In his pre-Shabbat post, Eisenkot condemned attacks on Arab citizens at anti-government protests and said the right to protest does not include terrorizing citizens.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/",
+   "watch": [],
+   "id": "2026-12-18-1854-8"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-18T21:58:23Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "The Shin Bet is weighing whether Netanyahu should be kept from Saturday night's right-wing rally against the Eisenkot government.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918670",
+   "watch": [],
+   "id": "2026-12-18-1854-9"
   }
  ],
  "signs": [
@@ -8689,6 +8933,27 @@
    "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
    "watch": [],
    "id": "2026-12-18-0653-s4"
+  },
+  {
+   "at": "2026-12-18T23:54:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-18-1854",
+   "digestLabel": "Fri Dec 18, 6:54 PM EST · Evening",
+   "headline": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children",
+   "kind": "sign",
+   "lat": 13.58,
+   "lon": 44.02,
+   "markers": [],
+   "place": "Taiz, Yemen",
+   "published": "2026-12-18T19:04:00Z",
+   "rank": 1,
+   "source": "CP24 (AP)",
+   "summary": "The Houthi-run health ministry says an airstrike in Taiz province killed two children and blamed Saudi Arabia; the claim could not be independently verified.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.cp24.com/news/world/2026/12/18/iran-backed-houthi-rebels-say-an-airstrike-in-yemen-killed-2-children-and-other-mideast-news/",
+   "watch": [],
+   "id": "2026-12-18-1854-s1"
   }
  ],
  "topics": [
@@ -8709,6 +8974,12 @@
    "on": true,
    "order": 6,
    "id": "china"
+  },
+  {
+   "name": "Cuba",
+   "on": true,
+   "order": 21,
+   "id": "cuba"
   },
   {
    "name": "Digital currency & digital ID",
