@@ -514,7 +514,13 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 /* ---------- the four styles (set by Richard, Dec 17, 2026): Classic, Covenant, Lamplight, Morning Star ---------- */
 .cm{--ac:#f5a524;--ac2:#e39a1f;--ac3:#ffc35a;--acd:#2a3548;--cream:#fff;--tx:#d5dae3;--mu:#98a2b3;--pn:#141d2c;--pn2:#172132;--inset:#1c2739;--bgd:#0a111e;--ln:#2a3548;--lk:#7fb2ff;--src:#f0465a;--ink:#1a1205;--title:#fff;--cb:#2a3548;--red:#f0465a;--hfont:inherit;
   --color-fg:#fff;--color-fg-muted:#98a2b3;--color-bg:#0a111e;--color-panel:#141d2c;--color-border-line:#2a3548}
-.cm.st-covenant{--src:#f5a524;--hfont:"Avenir Next Condensed","Roboto Condensed","Arial Narrow",-apple-system,sans-serif}
+.cm.st-covenant{--src:#f5b731;--red:#ff4560;--cb:#2c3850}
+.cm.st-covenant .cm-dig ol>li::before{box-shadow:0 0 6px var(--bar,transparent),0 0 12px color-mix(in srgb,var(--bar,transparent) 50%,transparent)}
+.cm.st-covenant .cm-dig a.cm-art{font-weight:600!important;font-size:18px}
+.cm.st-covenant .cm-lbl::before{display:none}
+.cm.st-covenant .cm-lbl::after{content:" ]"}
+.cm.st-covenant .cm-lbl{box-shadow:0 0 6px color-mix(in srgb,var(--lc) 55%,transparent);border-radius:6px}
+.cm.st-covenant .cm-livebadge{box-shadow:0 0 10px color-mix(in srgb,var(--red) 70%,transparent)}
 .cm.st-lamplight{--ac:#d9b45a;--ac2:#c9a24a;--ac3:#e6c678;--acd:#6f5a26;--tx:#d9d6ce;--mu:#a39e91;--pn:#121316;--pn2:#17181c;--inset:#1e1f24;--bgd:#08080a;--ln:#3a3320;--lk:#e6c678;--src:#d9b45a;--title:#d9b45a;--cb:#9c7f3a;--red:#e5413f;--hfont:"DIN Alternate","Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;
   --color-fg:#fff;--color-fg-muted:#a39e91;--color-bg:#08080a;--color-panel:#121316;--color-border-line:#3a3320}
 .cm.st-morningStar{--ac:#a06a00;--ac2:#c9942a;--ac3:#a06a00;--acd:#d2d7df;--cream:#0f1b33;--tx:#2a3242;--mu:#5b6472;--pn:#f6f7f9;--pn2:#fafbfc;--inset:#e8ebf0;--bgd:#e4e7ec;--ln:#cbd1da;--lk:#1561c4;--src:#0f1b33;--ink:#fff;--title:#0f1b33;--cb:#d2d7df;--red:#d0202e;
@@ -550,7 +556,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm.st-covenant .cm-dig ol>li::before,.cm.st-lamplight .cm-dig ol>li::before,.cm.st-morningStar .cm-dig ol>li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--bar,var(--cb))}
 .cm.st-morningStar .cm-dig ol>li{box-shadow:0 2px 6px rgba(0,0,0,.07)}
 .cm-dig a.cm-art,.cm-dig li>b{color:var(--cream)!important;font-family:var(--hfont)!important}
-.cm.st-covenant .cm-dig a.cm-art,.cm.st-lamplight .cm-dig a.cm-art{font-size:20px}
+.cm.st-lamplight .cm-dig a.cm-art{font-size:20px}
 .cm-lblrow{display:flex;align-items:center;gap:8px;margin:0 0 2px;flex-wrap:wrap}
 .cm-lbl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;color:var(--lc);border:1px solid var(--lc);background:color-mix(in srgb,var(--lc) 16%,transparent)}
 .cm-lbl::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lc)}
@@ -570,7 +576,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-sheet-h"><h2 id="set-title">Settings</h2><button type="button" class="cm-btn" id="set-close">Done</button></div>
       <h3>Style</h3>
       <div class="cm-chips" id="set-style" role="group" aria-label="Style"></div>
-      <p class="cm-muted" style="margin:6px 0 0">Classic: navy, plain and clean. Covenant: navy, with coloured labels. Lamplight: black and gold. Morning Star: silver and white.</p>
+      <p class="cm-muted" style="margin:6px 0 0">Classic: navy, plain and clean. Covenant: navy, with glowing coloured wires. Lamplight: black and gold. Morning Star: silver and white.</p>
       <h3>Text size</h3>
       <div class="cm-chips" id="set-size" role="group" aria-label="Text size"></div>
       <h3>Font</h3>
@@ -917,7 +923,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   }
   function chipRow(id, key, opts) {
     const box = document.getElementById(id); box.replaceChildren();
-    opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(PREF[key] === v)); b.onclick = () => { PREF[key] = v; savePref(); applyPref(); drawSettings(); if (key === 'pics' || key === 'style') ['breaking', 'news', 'lead'].forEach(n => { try { dash.draw(n); } catch {} }); }; box.append(b); });
+    opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(PREF[key] === v)); b.onclick = () => { PREF[key] = v; savePref(); applyPref(); drawSettings(); if (key === 'pics' || key === 'style') ['breaking', 'news', 'lead', 'brk-title'].forEach(n => { try { dash.draw(n); } catch {} }); }; box.append(b); });
   }
   function drawSettings() {
     chipRow('set-style', 'style', STYLES);
@@ -1560,7 +1566,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     ruchina: ['Russia / China', 'The latest 12 stories about Russia and China (Putin, Xi, Ukraine, Taiwan), from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.']};
   const BRK_LBL = {israel: 'Israel', world: 'World News', trump: 'Trump', iran: 'Iran', saudi: 'Saudi', temple: 'Temple Mount', ruchina: 'Russia / China', ai: 'AI'};
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
-  dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; e.append(el('span', 'cm-livebadge', 'Live')); });
+  dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; e.append(el('span', 'cm-livebadge', PREF.style === 'covenant' ? 'Live wire' : 'Live')); });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
   const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', temple: '#f5c542', ruchina: '#a9b8ff'};
   /* Richard's own photographs, shown on the Temple Mount list until a story there has its own picture. */
@@ -1619,10 +1625,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
       const t = ok ? Object.assign(el('a', 'cm-art', it.title || ''), {href: url, target: '_blank', rel: 'noopener'}) : el('b', '', it.title || '');
       const age = it.published ? Date.now() - new Date(it.published).getTime() : -1, hot = age >= 0 && age < 3600000;
-      const lc = hot ? 'var(--red)' : PREF.style === 'lamplight' ? 'var(--ac)' : PREF.style === 'morningStar' ? '#1479c9' : BCOL[brkView];
+      const lc = hot ? 'var(--red)' : PREF.style === 'lamplight' ? 'var(--ac)' : PREF.style === 'morningStar' ? '#1479c9' : (PREF.style === 'covenant' && brkView === 'world') ? '#2ec8f0' : BCOL[brkView];
       li.style.setProperty('--bar', lc);
       if (labelsOn()) {
-        const row = el('p', 'cm-lblrow'), lb = el('span', 'cm-lbl', hot ? 'Breaking' : (BRK_LBL[brkView] || 'News')); lb.style.setProperty('--lc', lc);
+        const row = el('p', 'cm-lblrow'), lb = el('span', 'cm-lbl', (PREF.style === 'covenant' ? '[ ' : '') + (hot ? 'Breaking' : (BRK_LBL[brkView] || 'News'))); lb.style.setProperty('--lc', lc);
         row.append(lb, el('span', 'cm-lblsrc', it.source || ''));
         li.append(row); if (it.published) li.append(el('p', 'cm-muted cm-meta', fmtET(it.published)));
         li.append(t);
