@@ -557,6 +557,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm.st-morningStar .cm-dig ol>li{box-shadow:0 2px 6px rgba(0,0,0,.07)}
 .cm-dig a.cm-art,.cm-dig li>b{color:var(--cream)!important;font-family:var(--hfont)!important}
 .cm.st-lamplight .cm-dig a.cm-art{font-size:20px}
+.cm-also{font-size:13px;margin:4px 0 0!important;font-style:italic}
 .cm-lblrow{display:flex;align-items:center;gap:8px;margin:0 0 2px;flex-wrap:wrap}
 .cm-lbl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;color:var(--lc);border:1px solid var(--lc);background:color-mix(in srgb,var(--lc) 16%,transparent)}
 .cm-lbl::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lc)}
@@ -576,7 +577,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-sheet-h"><h2 id="set-title">Settings</h2><button type="button" class="cm-btn" id="set-close">Done</button></div>
       <h3>Style</h3>
       <div class="cm-chips" id="set-style" role="group" aria-label="Style"></div>
-      <p class="cm-muted" style="margin:6px 0 0">Classic: navy, plain and clean. Covenant: navy, with glowing coloured wires. Lamplight: black and gold. Morning Star: silver and white.</p>
+      <p class="cm-muted" style="margin:6px 0 0">Automatic: Morning Star by day and Classic at night, following your device. Classic: navy, plain and clean. Covenant: navy, with glowing coloured wires. Lamplight: black and gold. Morning Star: silver and white.</p>
       <h3>Text size</h3>
       <div class="cm-chips" id="set-size" role="group" aria-label="Text size"></div>
       <h3>Font</h3>
@@ -591,6 +592,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       <div class="cm-chips" id="set-auto" role="group" aria-label="Automatic refresh"></div>
       <p class="cm-muted">Refresh loads the newest published scan and breaking news. Scans themselves run twice a day, at 6:43 AM and 6:43 PM Eastern; breaking news is checked about every 15 minutes.</p>
       <button type="button" class="cm-btn on" id="set-refresh">Refresh now</button>
+      <h3>News feeds</h3>
+      <p class="cm-muted" id="set-feeds" style="margin:0">Checking…</p>
       <h3>Share</h3>
       <button type="button" class="cm-btn" id="set-share">Share Prophecy Scanner</button>
       <a class="cm-btn" href="https://apps.apple.com/app/id6844824142" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Get the iPhone and iPad app</a>
@@ -905,8 +908,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   try { Object.assign(PREF, JSON.parse(localStorage.getItem(PREF_KEY) || '{}')); } catch {}
   const savePref = () => { try { localStorage.setItem(PREF_KEY, JSON.stringify(PREF)); } catch {} };
   const SIZES = {s: 0.9, m: 1, l: 1.15, xl: 1.3};
-  const STYLES = [['classic', 'Classic'], ['covenant', 'Covenant'], ['lamplight', 'Lamplight'], ['morningStar', 'Morning Star']];
-  const labelsOn = () => PREF.style !== 'classic';
+  const STYLES = [['auto', 'Automatic'], ['classic', 'Classic'], ['covenant', 'Covenant'], ['lamplight', 'Lamplight'], ['morningStar', 'Morning Star']];
+  const DAY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+  const styleNow = () => PREF.style === 'auto' ? (DAY && DAY.matches ? 'morningStar' : 'classic') : PREF.style;
+  const labelsOn = () => styleNow() !== 'classic';
   const root = document.querySelector('.cm');
   function applyPref() {
     // Enlarge the reading content only. The header, tab bar, dial and the three big figures keep
@@ -918,14 +923,21 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     root.classList.toggle('z-big', z > 1.05);
     root.classList.toggle('f-serif', PREF.font === 'serif');
     if (!STYLES.some(x => x[0] === PREF.style)) PREF.style = 'classic';
-    STYLES.forEach(x => root.classList.toggle('st-' + x[0], PREF.style === x[0]));
-    { const light = PREF.style === 'morningStar', bgc = light ? '#e4e7ec' : PREF.style === 'lamplight' ? '#08080a' : '#0a111e'; document.documentElement.style.background = bgc; document.body.style.background = bgc; const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = bgc; }
+    STYLES.forEach(x => root.classList.toggle('st-' + x[0], styleNow() === x[0]));
+    { const light = styleNow() === 'morningStar', bgc = light ? '#e4e7ec' : styleNow() === 'lamplight' ? '#08080a' : '#0a111e'; document.documentElement.style.background = bgc; document.body.style.background = bgc; const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = bgc; }
   }
   function chipRow(id, key, opts) {
     const box = document.getElementById(id); box.replaceChildren();
     opts.forEach(([v, l]) => { const b = el('button', 'cm-chip', l); b.type = 'button'; b.setAttribute('aria-pressed', String(PREF[key] === v)); b.onclick = () => { PREF[key] = v; savePref(); applyPref(); drawSettings(); if (key === 'pics' || key === 'style') ['breaking', 'news', 'lead', 'brk-title'].forEach(n => { try { dash.draw(n); } catch {} }); }; box.append(b); });
   }
+  function drawFeeds() {
+    const e = document.getElementById('set-feeds'); if (!e) return;
+    if (!BRK || BRK.failed) { e.textContent = 'Breaking news has not loaded yet.'; return; }
+    const bad = [...new Set((BRK.feedsFailed || []).map(x => String(x).split(' | ')[1] || '').map(x => x.split(':')[0].trim()).filter(Boolean))];
+    e.textContent = bad.length ? 'Not reached at the last check: ' + bad.join(', ') + '. Their stories come through Google News instead, without pictures.' : 'All news feeds were reached at the last check.';
+  }
   function drawSettings() {
+    try { drawFeeds(); } catch {}
     chipRow('set-style', 'style', STYLES);
     chipRow('set-size', 'size', [['s', 'Small'], ['m', 'Normal'], ['l', 'Large'], ['xl', 'Extra large']]);
     chipRow('set-font', 'font', [['sans', 'Standard'], ['serif', 'Serif (book style)']]);
@@ -935,6 +947,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     chipRow('set-auto', 'auto', [['on', 'Refresh every 5 minutes'], ['off', 'Only when I tap refresh']]);
   }
   applyPref();
+  if (DAY && DAY.addEventListener) DAY.addEventListener('change', () => { if (PREF.style === 'auto') { applyPref(); ['breaking', 'news', 'lead', 'brk-title'].forEach(n => { try { dash.draw(n); } catch {} }); } });
   const sheet = document.getElementById('settings');
   const openSettings = on => { sheet.style.display = on ? '' : 'none'; document.body.style.overflow = on ? 'hidden' : ''; if (on) { drawSettings(); document.getElementById('set-close').focus(); } };
   document.getElementById('btn-settings').onclick = () => openSettings(true);
@@ -1566,7 +1579,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     ruchina: ['Russia / China', 'The latest 12 stories about Russia and China (Putin, Xi, Ukraine, Taiwan), from free-to-read outlets (AP, CNN, CBC, Politico, BBC, Times of Israel, Jerusalem Post and others), newest first. Checked about every 15 minutes.']};
   const BRK_LBL = {israel: 'Israel', world: 'World News', trump: 'Trump', iran: 'Iran', saudi: 'Saudi', temple: 'Temple Mount', ruchina: 'Russia / China', ai: 'AI'};
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
-  dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; e.append(el('span', 'cm-livebadge', PREF.style === 'covenant' ? 'Live wire' : 'Live')); });
+  dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; e.append(el('span', 'cm-livebadge', styleNow() === 'covenant' ? 'Live wire' : 'Live')); });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
   const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', temple: '#f5c542', ruchina: '#a9b8ff'};
   /* Richard's own photographs, shown on the Temple Mount list until a story there has its own picture. */
@@ -1625,10 +1638,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       const url = String(it.url || ''), ok = /^https?:\/\//.test(url);
       const t = ok ? Object.assign(el('a', 'cm-art', it.title || ''), {href: url, target: '_blank', rel: 'noopener'}) : el('b', '', it.title || '');
       const age = it.published ? Date.now() - new Date(it.published).getTime() : -1, hot = age >= 0 && age < 3600000;
-      const lc = hot ? 'var(--red)' : PREF.style === 'lamplight' ? 'var(--ac)' : PREF.style === 'morningStar' ? '#1479c9' : (PREF.style === 'covenant' && brkView === 'world') ? '#2ec8f0' : BCOL[brkView];
+      const lc = hot ? 'var(--red)' : styleNow() === 'lamplight' ? 'var(--ac)' : styleNow() === 'morningStar' ? '#1479c9' : (styleNow() === 'covenant' && brkView === 'world') ? '#2ec8f0' : BCOL[brkView];
       li.style.setProperty('--bar', lc);
       if (labelsOn()) {
-        const row = el('p', 'cm-lblrow'), lb = el('span', 'cm-lbl', (PREF.style === 'covenant' ? '[ ' : '') + (hot ? 'Breaking' : (BRK_LBL[brkView] || 'News'))); lb.style.setProperty('--lc', lc);
+        const row = el('p', 'cm-lblrow'), lb = el('span', 'cm-lbl', (styleNow() === 'covenant' ? '[ ' : '') + (hot ? 'Breaking' : (BRK_LBL[brkView] || 'News'))); lb.style.setProperty('--lc', lc);
         row.append(lb, el('span', 'cm-lblsrc', it.source || ''));
         li.append(row); if (it.published) li.append(el('p', 'cm-muted cm-meta', fmtET(it.published)));
         li.append(t);
@@ -1639,6 +1652,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
         li.append(t, meta);
       }
       if (it.summary) li.append(el('p', '', it.summary));
+      if (Array.isArray(it.also) && it.also.length) li.append(el('p', 'cm-muted cm-also', 'Also in ' + it.also.join(', ')));
       box.append(li);
     });
   });
@@ -1665,7 +1679,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       const card = el('div', 'cm-card cm-dig'); card.append(el('h3', '', g.v[0].digestLabel || g.k));
       const ol = el('ol');
       g.v.forEach(it => {
-        const li = el('li'); li.style.setProperty('--bar', PREF.style === 'lamplight' ? 'var(--ac)' : PREF.style === 'morningStar' ? '#1479c9' : (it.topic ? tColor(it.topic) : 'var(--cb)')); li.setAttribute('data-source', 'headlines'); li.setAttribute('data-field', 'headline'); li.setAttribute('data-where', 'id=' + encodeURIComponent(it.id));
+        const li = el('li'); li.style.setProperty('--bar', styleNow() === 'lamplight' ? 'var(--ac)' : styleNow() === 'morningStar' ? '#1479c9' : (it.topic ? tColor(it.topic) : 'var(--cb)')); li.setAttribute('data-source', 'headlines'); li.setAttribute('data-field', 'headline'); li.setAttribute('data-where', 'id=' + encodeURIComponent(it.id));
         const tags = el('div', 'cm-tags');
         list(it.watch).forEach(w => tags.append(el('span', 'cm-tag watch', 'Watch: ' + w)));
         if (it.topic) { const t = el('button', 'cm-tag tp', it.topic); t.type = 'button'; t.style.setProperty('--tc', tColor(it.topic)); t.title = 'Show every story on ' + it.topic; t.setAttribute('aria-pressed', String(pickT === it.topic)); t.onclick = () => pickTopic(it.topic); tags.append(t); }

@@ -130,6 +130,7 @@ The markers in antichrist.json are kept up to date by the scans, so the meter ru
 
 ## Saving
 - Any scan that changes checkpoints.json commits it along with its other files.
+- Any scan that changes pics.json commits it along with its other files.
 - Any scan that changes antichrist.json commits it along with its other files.
 
 ## Map and signs (applies to every scan; does not affect the meter)
@@ -205,6 +206,13 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - AP counts as a major outlet for every evidence rule. A Yahoo News repost counts as the outlet that wrote it (for example AP or Reuters), not as a separate outlet.
 - The free-to-read rule still holds: no Al Jazeera, Guardian or paywalled outlets.
 - Fox News is dropped (set by Richard, Dec 17, 2026): never use foxnews.com as a headline's link or as evidence. When Fox is the only outlet reporting a story, find another free outlet that reports it, or leave the story out.
+
+## Missing pictures (applies to every scan; does not affect the meter; set by Richard, Dec 17, 2026)
+- The 15-minute breaking job runs on GitHub, which the Times of Israel and AP refuse, and Google News links carry no picture. The scans can reach those pages, so each scan fills in what the job cannot.
+- Read breaking.json. In each list ("items", "world", "trump", "iran", "saudi", "temple", "ruchina", "ai"), look at the first six stories. For each one with no "image" whose source is the Times of Israel or AP News, or whose "url" is a news.google.com link: open the outlet's own article page for that headline and read its share picture (the og:image address). Do the same for this scan's own headlines from the Times of Israel or AP.
+- Write the results to pics.json: {"at": "<now, ISO>", "pics": {"<the story's url exactly as it appears in breaking.json or in the headline>": "<the picture's https address>"}}. Keep the entries already there, drop any whose story is in neither breaking.json nor the last three scans' headlines, and keep no more than 150.
+- Record only the outlet's own picture address for that article. Never download, copy or store a picture, never use a picture from another site or another story, and never use a logo. If the page has no picture or cannot be opened, leave that story out.
+- No more than 15 look-ups per scan, the leading stories of each list first. This never delays or changes the reading, the headlines or the comments; if it fails, skip it and say nothing.
 
 ## Israel topics (applies to every scan; set by Richard, Dec 10, 2026)
 - Never use "Times of Israel & Jerusalem Post" or "Jerusalem and the nations" as a headline's "topic". This replaces the scan instructions that use "Times of Israel & Jerusalem Post" for an extra item that fits none of the topics.

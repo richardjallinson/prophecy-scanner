@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build breaking.json: the latest breaking-news items, in two lists:
   items  = Israel (Times of Israel, Jerusalem Post)
-  world  = World (BBC, NBC, Sky News, DW, CBC, CTV, NPR, CBS, ABC, Yahoo News, plus AP, CNN and Politico via Google News);
+  world  = World (BBC, NBC, Sky News, DW, CBC, NPR, CBS, ABC, plus AP, CNN, CTV and Politico via Google News);
            free-to-read outlets only, at most 2 per outlet. Fox News is not used (set by Richard, Dec 17, 2026).
   trump  = stories that name Trump (NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
 Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
@@ -44,6 +44,21 @@ def limit_stories(items):
     kept = []
     for it in items:
         w = story_words(it["title"])
+        # The same story from another outlet (three or more key words shared) becomes one card:
+        # the better item is shown, and the other outlets are listed in "also".
+        twin = next((i for i, (k, kw) in enumerate(kept) if len(w & kw) >= 3 and k["source"] != it["source"]), None)
+        if twin is not None:
+            old = kept[twin][0]
+            names = [n for n in (old.get("also") or [])]
+            if quality(it) > quality(old):
+                names = [old["source"]] + names
+                it = dict(it); kept[twin] = (it, w)
+            else:
+                names.append(it["source"]); it = old
+            names = [n for i, n in enumerate(names) if n and n != it["source"] and n not in names[:i]][:4]
+            if names:
+                it["also"] = names
+            continue
         same = [i for i, (_, kw) in enumerate(kept) if len(w & kw) >= 2]
         if len(same) >= SAME_STORY:
             worst = min(same, key=lambda i: quality(kept[i][0]))
@@ -93,6 +108,10 @@ FEEDS = [
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"),   # JPost breaking news
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
     ("Jerusalem Post", "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"),
+    # More free Israeli outlets with photos (added Dec 17, 2026); a feed that fails is listed in "feedsFailed".
+    ("Ynet", "https://www.ynetnews.com/Integration/StoryRss3089.xml"),
+    ("Israel Hayom", "https://www.israelhayom.com/feed/"),
+    ("i24NEWS", "https://www.i24news.tv/en/rss"),
 ]
 # Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
 FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
@@ -100,18 +119,16 @@ FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", 
               "ynetnews.com", "i24news.tv", "france24.com", "dw.com")
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
-# AP blocks GitHub's servers (403), so AP comes only through Google News.
+# AP, Yahoo and CTV's feeds refuse GitHub's servers (403/404), so AP and CTV come only through Google News.
 WORLD_FEEDS = [
     ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/world"),
     ("Sky News", "https://feeds.skynews.com/feeds/rss/world.xml"),
     ("DW", "https://rss.dw.com/xml/rss-en-world"),
-    ("CTV News", "https://www.ctvnews.ca/rss/ctvnews-ca-world-public-rss-1.822289"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml"),
     ("CBS News", "https://www.cbsnews.com/latest/rss/world"),
     ("ABC News", "https://abcnews.go.com/abcnews/internationalheadlines"),
-    ("Yahoo News", "https://www.yahoo.com/news/rss"),
     ("Google News", "https://news.google.com/rss/search?q=world" + _sites("apnews.com", "cnn.com", "politico.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP_FEEDS = [
@@ -377,6 +394,13 @@ for u, v in (_old.get("images") or {}).items():
     _known[_ukey(u)] = _sharp(str(v))
 for u in _old.get("noImage") or []:
     _known.setdefault(_ukey(u), "")
+try:   # pictures the scans looked up for stories this job cannot reach (Times of Israel, AP, Google News links)
+    for u, v in (json.load(open("pics.json")).get("pics") or {}).items():
+        v = _ok_image(v)
+        if v:
+            _known[_ukey(u)] = v
+except Exception:
+    pass
 _budget = [20]   # page look-ups per run, so a run stays quick
 def _picture_for(url):
     key = _ukey(url)
