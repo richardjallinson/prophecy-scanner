@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Build breaking.json: the latest breaking-news items, in two lists:
   items  = Israel (Times of Israel, Jerusalem Post)
-  world  = World (BBC, CBC, NPR, CBS, ABC, Fox, plus AP, CNN, Politico and NBC via Google News); free-to-read outlets only, at most 2 per outlet
-  trump  = stories that name Trump (NPR, CBS, ABC, Fox, Politico, BBC, CBC, plus AP, CNN and NBC via Google News)
+  world  = World (AP, BBC, NBC, Sky News, DW, CBC, CTV, NPR, CBS, ABC, Yahoo News, plus AP, CNN and Politico via Google News);
+           free-to-read outlets only, at most 2 per outlet. Fox News is not used (set by Richard, Dec 17, 2026).
+  trump  = stories that name Trump (AP, NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
+Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
+Times of Israel live-blog entry, and a pictured story moves ahead of an unpictured one about as new.
   iran, saudi, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
@@ -27,18 +30,61 @@ def story_words(title):
             out.add(w)
     return out
 
+def quality(it):
+    """How well an item can be shown: a photo counts most; Google News links and Times of Israel
+    live-blog entries (which carry no photo) count least."""
+    u = str(it.get("url") or "")
+    return (2 if it.get("image") else 0) + (0 if "news.google.com" in u else 1) + (0 if "/liveblog_entry/" in u else 1)
+
 def limit_stories(items):
     """Keep the newest KEEP items, with no more than SAME_STORY on one story
-    (two headlines sharing two or more key words count as the same story)."""
+    (two headlines sharing two or more key words count as the same story).
+    When a story is already full, a better item on it (one with a photo, or a full article rather than
+    a Google News link or a live-blog entry) takes the place of the weakest one kept."""
     kept = []
     for it in items:
         w = story_words(it["title"])
-        if sum(1 for _, kw in kept if len(w & kw) >= 2) >= SAME_STORY:
+        same = [i for i, (_, kw) in enumerate(kept) if len(w & kw) >= 2]
+        if len(same) >= SAME_STORY:
+            worst = min(same, key=lambda i: quality(kept[i][0]))
+            if quality(it) > quality(kept[worst][0]):
+                kept[worst] = (it, w)
+            continue
+        if len(kept) >= KEEP:
             continue
         kept.append((it, w))
-        if len(kept) >= KEEP:
+    out = [it for it, _ in kept]
+    # a live-blog entry or Google News link goes when a full article on the same story is in the list
+    words = [story_words(it["title"]) for it in out]
+    drop = set()
+    for i, a in enumerate(out):
+        if quality(a) >= 2 and "news.google.com" not in a["url"] and "/liveblog_entry/" not in a["url"]:
+            continue
+        for j, b in enumerate(out):
+            if j != i and j not in drop and len(words[i] & words[j]) >= 2 and quality(b) > quality(a):
+                drop.add(i)
+                break
+    return [it for i, it in enumerate(out) if i not in drop]
+
+def pictures_first(items, window_min=45):
+    """Move a story with a photo ahead of an unpictured one published no more than window_min minutes later."""
+    items = list(items)
+    def t(it):
+        try:
+            return datetime.datetime.fromisoformat(it["published"].replace("Z", "+00:00"))
+        except Exception:
+            return None
+    for _ in range(len(items)):
+        moved = False
+        for i in range(len(items) - 1):
+            a, b = items[i], items[i + 1]
+            ta, tb = t(a), t(b)
+            if not a.get("image") and b.get("image") and ta and tb and (ta - tb).total_seconds() <= window_min * 60:
+                items[i], items[i + 1] = b, a
+                moved = True
+        if not moved:
             break
-    return [it for it, _ in kept]
+    return items
 FEEDS = [
     ("Times of Israel", "https://www.timesofisrael.com/liveblog/feed/"),
     ("Times of Israel", "https://www.timesofisrael.com/feed/"),
@@ -50,28 +96,36 @@ FEEDS = [
 ]
 # Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
 FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
-              "foxnews.com", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
+              "news.sky.com", "ctvnews.ca", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
               "ynetnews.com", "i24news.tv", "france24.com", "dw.com")
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
 WORLD_FEEDS = [
+    ("AP News", "https://apnews.com/world-news.rss"),
+    ("AP News", "https://apnews.com/index.rss"),
     ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/world"),
+    ("Sky News", "https://feeds.skynews.com/feeds/rss/world.xml"),
+    ("DW", "https://rss.dw.com/xml/rss-en-world"),
+    ("CTV News", "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml"),
     ("CBS News", "https://www.cbsnews.com/latest/rss/world"),
     ("ABC News", "https://abcnews.go.com/abcnews/internationalheadlines"),
-    ("Fox News", "https://moxie.foxnews.com/google-publisher/world.xml"),
-    ("Google News", "https://news.google.com/rss/search?q=world" + _sites("apnews.com", "cnn.com", "politico.com", "nbcnews.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Yahoo News", "https://news.yahoo.com/rss/world"),
+    ("Google News", "https://news.google.com/rss/search?q=world" + _sites("apnews.com", "cnn.com", "politico.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP_FEEDS = [
+    ("AP News", "https://apnews.com/politics.rss"),
+    ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/politics"),
+    ("Sky News", "https://feeds.skynews.com/feeds/rss/us.xml"),
     ("NPR", "https://feeds.npr.org/1014/rss.xml"),
     ("CBS News", "https://www.cbsnews.com/latest/rss/politics"),
     ("ABC News", "https://abcnews.go.com/abcnews/politicsheadlines"),
-    ("Fox News", "https://moxie.foxnews.com/google-publisher/politics.xml"),
     ("Politico", "https://rss.politico.com/politics-news.xml"),
     ("BBC News", "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
-    ("Google News", "https://news.google.com/rss/search?q=Trump" + _sites("apnews.com", "cnn.com", "politico.com", "nbcnews.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "https://news.google.com/rss/search?q=Trump" + _sites("apnews.com", "cnn.com", "politico.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP = re.compile(r"\bTrump", re.I)
 
@@ -209,9 +263,10 @@ NON_LATIN = re.compile(r"[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u4E00-\u9FFF]"
 SOURCE_NAMES = {"the jerusalem post": "Jerusalem Post", "the times of israel": "Times of Israel",
                 "associated press": "AP News", "ap": "AP News", "ap news": "AP News", "cnn": "CNN",
                 "politico": "Politico", "nbc news": "NBC News", "cbs news": "CBS News", "abc news": "ABC News",
-                "fox news": "Fox News", "cbc": "CBC News", "cbc news": "CBC News", "bbc": "BBC News", "bbc news": "BBC News"}
-BLOCKED = re.compile(r"aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
-BLOCKED_NAMES = {"al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
+                "sky news": "Sky News", "dw": "DW", "dw news": "DW", "deutsche welle": "DW", "ctv news": "CTV News",
+                "yahoo news": "Yahoo News", "cbc": "CBC News", "cbc news": "CBC News", "bbc": "BBC News", "bbc news": "BBC News"}
+BLOCKED = re.compile(r"foxnews\.com|foxbusiness\.com|aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
+BLOCKED_NAMES = {"fox news", "fox business", "al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
                  "the new york times", "new york times", "the wall street journal", "wall street journal", "bloomberg", "haaretz"}
 
 def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source=None, max_days=None):
@@ -311,7 +366,7 @@ for u, v in (_old.get("images") or {}).items():
     _known[_ukey(u)] = _sharp(str(v))
 for u in _old.get("noImage") or []:
     _known.setdefault(_ukey(u), "")
-_budget = [14]   # page look-ups per run, so a run stays quick
+_budget = [20]   # page look-ups per run, so a run stays quick
 def _picture_for(url):
     key = _ukey(url)
     if key in _known:
@@ -348,6 +403,8 @@ except Exception as e:
     print("scan pictures: %s" % e, file=sys.stderr)
 if _miss:
     out["noImage"] = sorted(_miss)[:200]
+for k in LISTS:   # a story with a picture goes ahead of an unpictured one about as new
+    out[k] = pictures_first(out[k])
 try:  # keep the old "updated" time when nothing changed, so the file only changes with the news
     old = json.load(open("breaking.json"))
     for k in LISTS:  # a list whose feeds all failed keeps its old stories
