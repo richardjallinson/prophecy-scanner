@@ -190,6 +190,13 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - The picture box (the lead story on the Meter and News tabs) shows the headline with rank 1 that has a picture. Give rank 1 to the most important story of the day across all sections and the prophecy searches together. On a quiet day, when nothing stands out, rank the prophecy stories first as before.
 - Comments follow the usual rules, including the hints-only rule.
 
+## Cuba watch (applies to every scan; does not affect the Covenant Meter; set by Richard, Dec 17, 2026)
+- Richard expects Donald Trump to move against Cuba in some way, and reads it as a prelude to Revelation 6:2 ("he went forth conquering, and to conquer"). Besides the other searches, every scan runs one more search of its own for the same window: US military moves on Cuba or around Guantanamo Bay (troop deployments, exercises, warships, a blockade, strikes, a raid, an invasion), the reported ultimatum that Cuba's leaders go into exile (Turkey) or face a Maduro-style operation, its year-end deadline, and anything Trump himself says about Cuba.
+- Background as of Dec 17, 2026: NBC, CBS and ABC report the Pentagon plans to send hundreds of troops, Special Operations and National Guard among them, to Guantanamo Bay for training exercises in the coming weeks; the Pentagon will not confirm or deny it. The New York Times and ABC report Cuba's leaders were told to act before the year is out or risk US military intervention. Cuba's deputy foreign minister called an invasion a "heinous international crime".
+- When there is a real development, include it as a headline under the topic "Trump". A US strike, raid or invasion of Cuba, or the removal of its leaders, gets rank 1 that day. Model case: Dec 17, 2026, Fox News, "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure".
+- It never moves the Covenant Meter, adds no points and ticks no checkpoint; say nothing about it in the reason. Markers: none, unless one of the marker rules truly applies. Comments may point to Revelation 6:2 as a hint, and follow the hints-only rule.
+- If nothing new happened in the window, skip it. Never pad.
+
 ## Israel topics (applies to every scan; set by Richard, Dec 10, 2026)
 - Never use "Times of Israel & Jerusalem Post" or "Jerusalem and the nations" as a headline's "topic". This replaces the scan instructions that use "Times of Israel & Jerusalem Post" for an extra item that fits none of the topics.
 - File every Times of Israel / Jerusalem Post item under the topic it fits (for example "Iran war" or "Board of Peace / Gaza"). If it fits none, or it is about Israel generally, use "Israel's government".
