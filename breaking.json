@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:38:46Z",
+ "updated": "2026-12-18T00:54:32Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -93,19 +93,27 @@
  ],
  "world": [
   {
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+   "source": "BBC News",
+   "published": "2026-12-18T00:42:48Z",
+   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+  },
+  {
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+   "source": "BBC News",
+   "published": "2026-12-18T00:34:48Z",
+   "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg"
+  },
+  {
    "title": "Oklahoma’s Richard Glossip won’t return to prison over killing that put him close to execution",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3",
    "source": "AP News",
    "published": "2026-12-18T00:12:00Z",
    "summary": ""
-  },
-  {
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-17T23:57:19Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
   },
   {
    "title": "Texas Tech QB asks new judge to restore eligibility for playoff game as NCAA blasts 'forum shopping'",
@@ -121,14 +129,6 @@
    "published": "2026-12-17T23:43:47Z",
    "summary": "The Pentagon is sending hundreds of U.S. troops to Guantánamo Bay for training exercises as Donald Trump pressures Cuba's leadership, officials say.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/naval-station-guantanamo-bay.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "source": "BBC News",
-   "published": "2026-12-17T23:22:33Z",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
   },
   {
    "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
@@ -161,6 +161,13 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg"
   },
   {
+   "title": "12/17: The Takeout with Major Garrett",
+   "url": "https://www.cbsnews.com/video/121726-the-takeout-with-major-garrett/",
+   "source": "CBS News",
+   "published": "2026-12-17T22:00:00Z",
+   "summary": "Congress overrides President Trump's veto of a new Epstein files bill; Commerce Secretary Howard Lutnick testifies about Nvidia before Senate."
+  },
+  {
    "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
    "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
    "source": "ABC News",
@@ -175,16 +182,25 @@
    "published": "2026-12-17T20:49:44Z",
    "summary": "Haiti’s National Police says it is pushing to retain control of communities where gangs have been ousted following recent attacks that the U.N. says have forced more than 30,000 people to flee",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Israeli defense minister orders crackdown on extremist settlers in West Bank",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelJhVzRrXzU4d2Vsa2oyYUVYRDVmUHU5Zk1mMjZpNkxXSHZjVWxIckZrRjdka3g2VTJvblZhUjBqcjRONjV3QmkwMEtzaDktVFhiWnhFMjhxTzg5b2N2ME96MHBfamhZZjhqdjJpU09ybkJyMUJ2Mmh0RU1BOXpHbU03QXg3OXpLNG9Ya1EtRHdfblVPXzk5Z2tjR2NtZEU",
-   "source": "CNN",
-   "published": "2026-12-17T20:13:02Z",
-   "summary": ""
   }
  ],
  "trump": [
+  {
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+   "source": "BBC News",
+   "published": "2026-12-18T00:42:48Z",
+   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+  },
+  {
+   "title": "Lutnick struggles to answer why Commerce Department did not ban Megaspeed from buying chips earlier",
+   "url": "https://www.cbsnews.com/video/lutnick-struggles-to-answer-why-commerce-department-did-not-ban-megaspeed-from-buying-chips-earlier/",
+   "source": "CBS News",
+   "published": "2026-12-18T00:35:40Z",
+   "summary": "President Trump’s Commerce Secretary Howard Lutnick was in the Senate hot seat on Thursday, deflecting blame for how Nvidia got hold of high-tech Nvidia AI chips. Weijia Jiang has more.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/72766f94-785e-492e-ba77-021418590be8/thumbnail/1200x630/624e31d1f07019319caf2bb6bd7c44e2/a5ad5527-7c2f-4a8d-977b-95b59b3ff47c.png"
+  },
   {
    "title": "Republican-controlled Congress rejects Trump's veto on Epstein files release",
    "url": "https://www.cbsnews.com/video/republican-controlled-congress-rejects-trumps-veto-epstein-files-release/",
@@ -209,6 +225,13 @@
    "summary": ""
   },
   {
+   "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR",
+   "source": "AP News",
+   "published": "2026-12-17T23:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Federal judge refuses to shut down effort to unmask online critics of President Trump",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHRPY1paNGM2MkhZQU5oZkQzRVlBZU9FV2lxcnYyUWdWYTdKUG9FYUhuLWZLSTNlcXkySU5tNllEQ0RaU1dzSTFzWU0tdjJHbVFIMVZxeEhDREk1dENhYTlDRldBTzB0Z3JDLVEyQ0l4MmhjMDlVZ1JvYUpvRXJWNlduYXJ0b0wwcEVYZ1FVUEJ5c3dNVFEycWJ4c2lTLVNha1dKUEtVVXN0SXNvRG5uU19vdmFuVXF3aXl3d1lBZFpweGIzcUh1Z2dyRWVHeHNi",
    "source": "Politico",
@@ -216,25 +239,10 @@
    "summary": ""
   },
   {
-   "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
-   "url": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
-   "source": "CBS News",
-   "published": "2026-12-17T22:29:34Z",
-   "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/07d078b2-3c91-45cc-a4c5-b41de7f2222c/thumbnail/1200x630g3/7e4cbeb558275afdb8ff2365dba0f462/screenshot-2026-12-17-at-4-40-54-pm.png"
-  },
-  {
    "title": "Republicans break with Trump in historic fashion: From the Politics Desk",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZG4wRWNLeVhUUWFjMWpPWVBUdDhmaVlBSFRjb1hJdWlpTEpGT1ZxbE9iRGFGY0lGdXJEdlFUQjR0SVlVb1U0dE44Z3RUcjFGeWlKTDlYYmtFTXBZNEY1cHJ6cXVWQXpOeDl5NktpVEI5ZHllU0VBS05hMkJHa0NLUUVwY1ZWdUtUWnhBVUpLLS1aMUtPekhncmVKdW9FLTRuLWs5ZDVlZDlFWURLOV9ncGZ3",
    "source": "NBC News",
    "published": "2026-12-17T22:06:17Z",
-   "summary": ""
-  },
-  {
-   "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR",
-   "source": "AP News",
-   "published": "2026-12-17T22:06:00Z",
    "summary": ""
   },
   {
@@ -266,14 +274,6 @@
    "published": "2026-12-17T21:22:30Z",
    "summary": "Congress voted 415-5 to override Donald Trump's veto of the Epstein Files Transparency Act II, only the third override since 2008, defying the White House.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/jimmy-carter-donald-trump-split.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
-   "url": "https://abcnews.com/Politics/wireStory/turning-point-opens-americafest-confronts-post-trump-republican-138996483",
-   "source": "ABC News",
-   "published": "2026-12-17T07:59:57Z",
-   "summary": "Turning Point USA, cofounded by Charlie Kirk, faces a critical moment as it navigates a Republican Party grappling with a post-Trump future",
-   "image": "https://s.abcnews.com/images/US/wirestory_cfddd5f48e10059fb0702b055d1d7c08_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -360,10 +360,10 @@
    "summary": ""
   },
   {
-   "title": "Duckworth blasts Trump and Hegseth after talks collapse on Iran war restrictions | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlV1c01NMXRpT1JzWWl6ckYzNm9pZ3RYb1M4cDlWNFJYdFVHbFNpNUk3Q1F4UldpYkdCQm41TkdVTjYtSmgzTldxc1cydVBkSVdXUTBsR00zZ3l0T0prcWZZWHZrdHo1bFBWN21kN1Z3M202a0NFaWI4YlRqZTZSZUpuLVhzZGU5Y1JQTk5n",
-   "source": "CNN",
-   "published": "2026-12-11T21:29:42Z",
+   "title": "‘He’s going to veto it anyway’: Hopes for year-end legislating fade as Iran talks falter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yc2tvaXJva3h4YUlxTzI4Y29vYWpQNDQxNDQxbGh4WGhzRzFFNmtNZEhUd2lpV1lZVU1PTkhtMG9BMVFYT21RNDgzSWY3dEJDWHpRRmRfQllad0lMRnAyM1hRazdSeFh0SWRPTG5Ub0taeUxnVW94bDZR",
+   "source": "Politico",
+   "published": "2026-12-15T01:37:00Z",
    "summary": ""
   }
  ],
@@ -553,6 +553,14 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "source": "BBC News",
+   "published": "2026-12-18T00:32:48Z",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
    "source": "BBC News",
@@ -601,14 +609,6 @@
    "source": "CNN",
    "published": "2026-12-17T09:22:45Z",
    "summary": ""
-  },
-  {
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-   "source": "BBC News",
-   "published": "2026-12-17T03:28:01Z",
-   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
   },
   {
    "title": "Jim Banks is the Republican to watch as the tide turns against AI",
@@ -1407,7 +1407,7 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T00:38:46Z",
+ "hazardsAt": "2026-12-18T00:54:32Z",
  "warnings": [],
- "checked": "2026-12-18T00:38:46Z"
+ "checked": "2026-12-18T00:54:32Z"
 }
