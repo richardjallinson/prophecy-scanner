@@ -197,6 +197,13 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - It never moves the Covenant Meter, adds no points and ticks no checkpoint; say nothing about it in the reason. Markers: none, unless one of the marker rules truly applies. Comments may point to Revelation 6:2 as a hint, and follow the hints-only rule.
 - If nothing new happened in the window, skip it. Never pad.
 
+## AP and Yahoo News (applies to every scan; set by Richard, Dec 17, 2026)
+- Add the Associated Press (apnews.com) and Yahoo News (news.yahoo.com, yahoo.com/news) to the outlets every scan searches. Both are free to read and carry a photo on nearly every story.
+- When two outlets cover the same story, prefer the one whose own article page has a photo, in this order: AP, then the Jerusalem Post, BBC, Fox News, ABC News, CBS News, PBS, then Yahoo News. A full Times of Israel article (not a live-blog entry) is fine when it is the best report.
+- Avoid Times of Israel live-blog entries (URLs containing "/liveblog_entry/") and Google News links (news.google.com) as a headline's link when a full article with a photo covers the same story; they carry no picture.
+- AP counts as a major outlet for every evidence rule. A Yahoo News repost counts as the outlet that wrote it (for example AP or Reuters), not as a separate outlet.
+- The free-to-read rule still holds: no Al Jazeera, Guardian or paywalled outlets.
+
 ## Israel topics (applies to every scan; set by Richard, Dec 10, 2026)
 - Never use "Times of Israel & Jerusalem Post" or "Jerusalem and the nations" as a headline's "topic". This replaces the scan instructions that use "Times of Israel & Jerusalem Post" for an extra item that fits none of the topics.
 - File every Times of Israel / Jerusalem Post item under the topic it fits (for example "Iran war" or "Board of Peace / Gaza"). If it fits none, or it is about Israel generally, use "Israel's government".
