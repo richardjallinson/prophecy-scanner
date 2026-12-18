@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:19:37Z",
+ "updated": "2026-12-18T23:39:13Z",
  "items": [
   {
    "title": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
@@ -108,6 +108,14 @@
    "image": "https://live-production.wcms.abc-cdn.net.au/3facc7b6296517c6e75fe4a0bd851025?impolicy=wcms_watermark_news&cropH=3510&cropW=6240&xPos=0&yPos=1&width=862&height=485&imformat=generic"
   },
   {
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+   "source": "BBC News",
+   "published": "2026-12-18T23:17:49Z",
+   "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+  },
+  {
    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
    "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
    "source": "BBC News",
@@ -116,23 +124,20 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
   },
   {
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-   "source": "BBC News",
-   "published": "2026-12-18T22:41:40Z",
-   "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
    "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
    "url": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725",
    "source": "CBC News",
    "published": "2026-12-18T21:40:10Z",
    "summary": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex…",
    "image": "https://i.cbc.ca/ais/1a8b537f-9052-403c-afb3-439338cc4690,1797551849579/full/max/0/default.jpg?im=Crop%2Crect%3D%2823%2C296%2C4640%2C2610%29%3B"
+  },
+  {
+   "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+   "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993",
+   "source": "CBC News",
+   "published": "2026-12-18T21:25:34Z",
+   "summary": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said ​he hoped…",
+   "image": "https://i.cbc.ca/ais/e12a9233-c8a0-46b0-b966-d82457f34b08,1797598956293/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C7776%2C4374%29%3B"
   },
   {
    "title": "What will happen to Epstein files after Congress overrides Trump veto?",
@@ -189,14 +194,6 @@
    "published": "2026-12-18T16:35:53Z",
    "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/18/f2414fa2-9cfb-4be8-99dd-7f009839ba97/thumbnail/1200x630/3c467e72a91fcf35effec17eeb411238/gettyimages-2229336449.jpg"
-  },
-  {
-   "title": "German states back motion which could lead to ban of far-right AfD party",
-   "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-   "source": "Sky News",
-   "published": "2026-12-18T15:46:00Z",
-   "summary": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551"
   }
  ],
  "trump": [
@@ -1394,7 +1391,7 @@
  ],
  "hazardsAt": "2026-12-18T17:40:40Z",
  "warnings": [],
- "checked": "2026-12-18T23:19:37Z",
+ "checked": "2026-12-18T23:39:13Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
