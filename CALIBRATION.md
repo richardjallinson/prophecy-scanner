@@ -197,9 +197,10 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - It never moves the Covenant Meter, adds no points and ticks no checkpoint; say nothing about it in the reason. Markers: none, unless one of the marker rules truly applies. Comments may point to Revelation 6:2 as a hint, and follow the hints-only rule.
 - If nothing new happened in the window, skip it. Never pad.
 
-## AP and Yahoo News (applies to every scan; set by Richard, Dec 17, 2026)
+## AP, Yahoo News, NBC, CTV, Sky News and DW (applies to every scan; set by Richard, Dec 17, 2026)
 - Add the Associated Press (apnews.com) and Yahoo News (news.yahoo.com, yahoo.com/news) to the outlets every scan searches. Both are free to read and carry a photo on nearly every story.
-- When two outlets cover the same story, prefer the one whose own article page has a photo, in this order: AP, then the Jerusalem Post, BBC, ABC News, CBS News, PBS, then Yahoo News. A full Times of Israel article (not a live-blog entry) is fine when it is the best report.
+- Also add NBC News (nbcnews.com), CTV News (ctvnews.ca), Sky News (news.sky.com) and DW (dw.com, English) (set by Richard, Dec 17, 2026). All are free to read with a photo on nearly every story. Link NBC's own page, not a Google News link.
+- When two outlets cover the same story, prefer the one whose own article page has a photo, in this order: AP, then the Jerusalem Post, BBC, NBC News, ABC News, CBS News, Sky News, DW, CTV News, PBS, then Yahoo News. A full Times of Israel article (not a live-blog entry) is fine when it is the best report.
 - Avoid Times of Israel live-blog entries (URLs containing "/liveblog_entry/") and Google News links (news.google.com) as a headline's link when a full article with a photo covers the same story; they carry no picture.
 - AP counts as a major outlet for every evidence rule. A Yahoo News repost counts as the outlet that wrote it (for example AP or Reuters), not as a separate outlet.
 - The free-to-read rule still holds: no Al Jazeera, Guardian or paywalled outlets.
