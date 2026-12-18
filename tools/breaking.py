@@ -6,7 +6,7 @@
   trump  = stories that name Trump (NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
 Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
 Times of Israel live-blog entry, and a pictured story moves ahead of an unpictured one about as new.
-  iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
+  iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), cuba, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, sys, urllib.request, datetime, email.utils, re, html
@@ -162,6 +162,9 @@ TOPICS = {
     # Saudi / Gulf: Saudi Arabia and the Gulf states tied to the Abraham Accords and normalization.
     "saudi": (re.compile(r"\b(Saudi\w*|Riyadh|bin Salman|MBS|Abraham Accords|normali[sz]\w*|UAE|Emirat\w*|Abu Dhabi|Dubai|Qatar\w*|Doha|Bahrain\w*|Manama|Kuwait\w*|Oman\w*|Muscat|Gulf Cooperation Council|GCC|Gulf states?)\b", re.I),
               [gnews("Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain", 2)]),
+    # Cuba (added Dec 18, 2026): US pressure on Cuba, Guantanamo, the blockade and the exile ultimatum.
+    "cuba": (re.compile(r"\b(Cuba\w*|Havana|Guant[aá]namo|D[ií]az-Canel|Ra[uú]l Castro)\b", re.I),
+             [gnews("Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22", 2)]),
     "turkey": (re.compile(r"\b(Turkey|T[uü]rkiye|Turkish|Ankara|Erdo[gğ]an|Fidan|Syria\w*|Damascus|al-Sharaa|Sharaa|Kurd\w*|SDF|PKK|Idlib|Aleppo|Golan)\b", re.I),
                [gnews("Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa", 2)]),
     "temple": (re.compile(r"\b(Temple Mount|Temple Institute|Third Temple|Al-Aqsa|Aqsa|Haram al-Sharif|red heifers?|Western Wall)\b", re.I),
@@ -464,7 +467,7 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
     if (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 30 * 3600:
-        tabs = ("israel", "world", "trump", "iran", "saudi", "turkey", "temple", "ruchina", "ai")
+        tabs = ("israel", "world", "trump", "iran", "saudi", "turkey", "cuba", "temple", "ruchina", "ai")
         notes = {k: str((c.get("tabs") or {}).get(k) or "").strip()[:700] for k in tabs}
         notes = {k: v for k, v in notes.items() if v}
         if notes:
