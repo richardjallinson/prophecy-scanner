@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:20:26Z",
+ "updated": "2026-12-18T12:21:30Z",
  "items": [
   {
    "title": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
@@ -24,6 +24,17 @@
    "published": "2026-12-18T12:13:56Z",
    "summary": "Trump said in November that Benjamin Netanyahu had agreed to end US military aid to Israel this year. Eisenkot wants at least five more years.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/719058"
+  },
+  {
+   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T07:25:29Z",
+   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751394",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "In Lebanon, Hezbollah unrest casts shadow over festive season",
@@ -55,7 +66,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-18T11:40:59Z",
    "summary": "“When I was at the police station, I saw photographs on the wall of the people who did this. I see them all the time in the settlements, but nothing is being done about them,\" Levine said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/742517"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/742517",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Iraqi security forces deploy at Kataib Hezbollah bastion ahead of deadline to disarm",
@@ -74,28 +88,11 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751354"
   },
   {
-   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T07:25:29Z",
-   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751394"
-  },
-  {
-   "title": "Iran's economy is under siege, but resisting collapse for now - analysis",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918630",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T07:05:39Z",
-   "summary": "Across Iran, shops remain stocked, and factories continue to produce despite mounting disruptions. Yet runaway inflation is devouring wages and savings, and businesses are struggling to stay afloat.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/751393"
-  },
-  {
-   "title": "Netanyahu's familiar playbook faces a new political reality under Eisenkot - analysis",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918626",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T05:56:42Z",
-   "summary": "Less than half an hour after Eisenkot was sworn into power last Thursday, Netanyahu’s Likud party declared in a statement: “We will fight you and bring you down.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2701,w_4052/751322"
+   "title": "Grenade thrown at home of Arab family in northern Israel; Shin Bet, police suspect nationalist crime",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkZQem1pVFQzSmZyYzNOUzU5eTk0eFJFQ1RaZ0ljQzN3M1RENElHeUFfQk54d0hSZThEY25fRjZmdWVwcFVVTExYRWRhVm1adndhbzNJUk11WWtaN08zUU5VNVB1RGpsVVJoYnQwRDBNdGd6bUwzUEtrSWRCUVJfenlOYmM3MFNBa1FaZ1J1MTZ2SVdTZVRkT3p1N3AxUkxmRlpNRzhQZTZ3VGt1Szk0Ym9TbkpBTXU4RFNMWlNBVkJXM0daWTR5MGgzdDFrci03SGZUaUoxcFpmT3Zw",
+   "source": "Times of Israel",
+   "published": "2026-12-18T09:10:48Z",
+   "summary": ""
   }
  ],
  "world": [
@@ -1461,12 +1458,11 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T12:20:26Z",
+ "hazardsAt": "2026-12-18T12:21:30Z",
  "warnings": [],
- "checked": "2026-12-18T12:20:26Z",
+ "checked": "2026-12-18T12:21:30Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
-  "https://news.google.com/rss/search?q=site:timesofisrael.com+-site:blogs.timesofisrael.com+-inurl:blogs+-site:fr.timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en | Times of Israel: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.i24news.tv/en/rss | i24NEWS: not well-formed (invalid token): line 1, column 2148",
