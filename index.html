@@ -1249,14 +1249,27 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
           if (newer.length) {
             const dd = Number(last.reading) - Number(seen.reading), when = seen.on ? ' (' + new Date(seen.on).toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) + ')' : '';
             const mover = newer.filter(d => Number(d.change)).pop();
-            const why = mover ? String(mover.reason || '').split('. ').map(x => x.trim()).filter(Boolean).pop() || '' : '';
+            const sents = mover ? String(mover.reason || '').split('. ').map(x => x.trim()).filter(Boolean) : [];
+            const why = sents.filter(x => /meter (moves|falls|rises|drops)|moves (up|down)|\([+\-\u2212]\d/i.test(x)).pop() || sents.pop() || '';
+            let story = null;
+            try {
+              const vs = mover && mover.verse ? (typeof mover.verse === 'string' ? JSON.parse(mover.verse) : mover.verse) : null;
+              const st = vs && vs.story ? String(vs.story) : '';
+              if (st) { const hd = (dash.data('headlines').data || []); const m = hd.find(h => String(h.digest) === String(mover.id) && h.headline === st) || hd.find(h => h.headline === st); story = {title: st, url: m ? String(m.url || '') : '', source: m ? String(m.source || '') : ''}; }
+            } catch (e) {}
+            window.__since.story = dd === 0 ? null : story;
             window.__since.note = [dd === 0 ? 'No change since your last visit' + when + ': ' : (dd > 0 ? '↑ Up ' : '↓ Down ') + Math.abs(dd) + (Math.abs(dd) === 1 ? ' point' : ' points') + (dd > 0 ? ' toward 2027' : ', toward 2028') + ' since your last visit' + when + ': ',
               dd === 0 ? newer.length + (newer.length === 1 ? ' scan' : ' scans') + ' since then.' : (why ? why + (/[.!?]$/.test(why) ? '' : '.') : newer.length + ' scans since then.')];
           }
         }
         localStorage.setItem('ps-seen', JSON.stringify({at: last.at, reading: Number(last.reading), on: Date.now()}));
       }
-      if (window.__since.note) { const t = el('div'); t.append(el('b', '', window.__since.note[0]), document.createTextNode(window.__since.note[1])); box.prepend(t); }
+      if (window.__since.note) {
+        const t = el('div'); t.append(el('b', '', window.__since.note[0]), document.createTextNode(window.__since.note[1]));
+        const S = window.__since.story;
+        if (S && S.title) { t.append(document.createTextNode(' ')); if (/^https?:\/\//.test(S.url)) { const a = el('a', '', '\u2192 ' + S.title + (S.source ? ' (' + S.source + ')' : '')); a.href = S.url; a.target = '_blank'; a.rel = 'noopener'; a.style.fontWeight = '700'; t.append(a); } else t.append(el('b', '', 'Story: ' + S.title)); }
+        box.prepend(t);
+      }
     } catch {}
     const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/Toronto'});
     const next = (CKP || []).filter(c => (c.status || 'upcoming') === 'upcoming' && String(c.due) >= today).sort((a, b) => String(a.due).localeCompare(String(b.due)))[0];
