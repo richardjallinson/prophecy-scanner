@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:49:28Z",
+ "updated": "2026-12-18T08:05:21Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -14,7 +14,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-18T07:25:29Z",
    "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751394"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751394",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Iran's economy is under siege, but resisting collapse for now - analysis",
@@ -33,7 +36,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750689"
   },
   {
-   "title": "Dozens of Nepalis protest at Israeli embassy against strike that killed UN peacekeepers",
+   "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
    "url": "https://www.jpost.com/international/article-918627",
    "source": "Jerusalem Post",
    "published": "2026-12-18T06:32:04Z",
@@ -410,14 +413,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738101"
   },
   {
-   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
-   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
-   "source": "ABC News",
-   "published": "2026-12-17T08:42:44Z",
-   "summary": "Djibouti’s presidency says seven people are missing after the oil tanker Lilac sank in the Gulf of Aden",
-   "image": "https://s.abcnews.com/images/International/wirestory_c2cf5500fe2f465c4c482bcc134e4cfc_16x9_1600.jpg"
-  },
-  {
    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
    "source": "AP News",
@@ -458,19 +453,19 @@
    "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
    "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg",
    "also": [
-    "Times of Israel",
-    "Jerusalem Post"
+    "Times of Israel"
    ]
   },
   {
-   "title": "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
-   "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794",
-   "source": "CBC News",
-   "published": "2026-12-16T16:15:24Z",
-   "summary": "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said. Israel called the strike inadvertent…",
-   "image": "https://i.cbc.ca/ais/de12a381-eb51-4912-98a9-3074f87fb5bf,1797443209188/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C843%2C8256%2C4644%29%3B",
+   "title": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
+   "url": "https://www.jpost.com/international/article-918627",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T06:32:04Z",
+   "summary": "\"Stop killing innocent civilians and peace troops,\" read one of the placards carried by protesters seated on a street near the embassy in the capital.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3418,w_4986/751391",
    "also": [
-    "Times of Israel"
+    "Times of Israel",
+    "CBC News"
    ]
   },
   {
@@ -625,6 +620,14 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
+   "title": "Huawei targets over two million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "url": "https://www.jpost.com/business-and-innovation/article-918632",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T07:34:31Z",
+   "summary": "Eric Xu, Huawei's chairman, said in a letter published on the company's employee forum last week that shipments of its Ascend AI chips had grown exponentially and exceeded 1 million units in 2026.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/737044"
+  },
+  {
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
    "source": "BBC News",
@@ -706,13 +709,6 @@
    "source": "CBC News",
    "published": "2026-12-16T19:33:07Z",
    "summary": ""
-  },
-  {
-   "title": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96NHhLbE5ySFlSZnVQZjVzRno0TEo4ZjBkU3huY1l6d1g0RXR3b3ROd1BuY1pWc2FwNjRiQ3hqcElWTXViTzcyWEt1UlZ2ajdGVndTNU5xa2JVbjdYdVAzNHl1WlhJRlE",
-   "source": "CBC News",
-   "published": "2026-12-16T17:58:38Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -788,9 +784,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 66% toward 2027\nThe Abraham Accords factor turned toward 2027 this week.\n\nBiggest stories\n• Eisenkot meets Trump in Florida on Tuesday, his office says. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• Morocco appointed its first ambassador to Israel after Eisenkot took office. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• Riyadh would host Eisenkot if he accepts its Palestinian-state terms, a report says; unconfirmed. ([Ynet](https://www.ynetnews.com/article/skfgs11gwmg))\n• Iran says its forces have orders to break the US blockade; unconfirmed. ([Fox News](https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes))\n• Four states sued AI companies to demand safety checks on high-risk models. ([PBS NewsHour / AP](https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released))\n\nProphetic markers\n• King of the north (Russia): Russia and Ukraine completed their biggest prisoner swap. ([PBS NewsHour / AP](https://pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch))\n• Kings of the east (China): Banned Nvidia chips reportedly power some Chinese defense projects; unconfirmed. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy in Brussels. ([ABC News (AP)](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Third Temple: Jordan reportedly wants the Temple Mount status quo restored; unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• Image of the beast (AI): Trump rejected a global AI regime at the G20. ([PBS NewsHour (AP)](https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-TC-1001356",
@@ -806,57 +799,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.8,
-     -11.3
-    ],
-    [
-     -165.5,
-     -11.8
-    ],
-    [
-     -165.2,
-     -11.4
-    ],
-    [
-     -165.7,
-     -10.5
-    ],
-    [
-     -165.9,
-     -10.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-TC-1001353",
@@ -1268,37 +1211,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1493,9 +1406,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T07:33:33Z",
+ "hazardsAt": "2026-12-18T08:05:21Z",
  "warnings": [],
- "checked": "2026-12-18T07:49:28Z",
+ "checked": "2026-12-18T08:05:21Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
