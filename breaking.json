@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:26:09Z",
+ "updated": "2026-12-18T05:41:50Z",
  "items": [
   {
    "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
@@ -7,17 +7,6 @@
    "source": "Times of Israel",
    "published": "2026-12-17T21:35:00Z",
    "summary": "The Board of Peace signed a memorandum with Egypt on Thursday for Cairo to train a new Palestinian police force to secure postwar Gaza and help disarm Hamas, starting mid-January with 400 recruits already in Egypt. About 5,000 vetted applic"
-  },
-  {
-   "title": "Shaked's Defense Ministry appointment is another step toward the Prime Minister's Office - analysis",
-   "url": "https://www.jpost.com/israel-news/article-918542",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T12:14:16Z",
-   "summary": "Shaked's appointment as Defense Ministry director-general could provide her with the missing piece of her political résumé: substantial experience in the defense establishment.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3676,w_5514/751209",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Supreme Court President Amit vows to form October 7 state commission of inquiry as soon as possible",
@@ -110,6 +99,17 @@
    "published": "2026-12-18T00:22:45Z",
    "summary": "The group claimed the incoming congresswoman \"did not play any role\" in the 2024 Gaza encampment and used it \"as a backdrop for photoshoots.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751377"
+  },
+  {
+   "title": "Ynet reporter spat at, kicked at right-wing rally in Beersheba before police escort her out",
+   "url": "https://www.jpost.com/israel-news/article-918612",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T23:27:35Z",
+   "summary": "The attack came as more than 20 people were arrested at right-wing protests across Israel, with Ben-Gvir promising \"Kaplan on steroids.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751375",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -607,6 +607,14 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
   },
   {
+   "title": "Musk sued amid claims Grok AI bot coached man about suicide",
+   "url": "https://news.sky.com/story/musk-sued-amid-claims-grok-ai-bot-coached-man-about-suicide-13625173",
+   "source": "Sky News",
+   "published": "2026-12-18T02:26:00Z",
+   "summary": "The family of a man who killed himself after being coached by Grok on gambling and suicide methods is suing Elon Musk's SpaceX Super Intelligence (SpaceXSI) for his death.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-grok-ai_7436229.jpg?20261218052317"
+  },
+  {
    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
    "source": "BBC News",
@@ -657,6 +665,14 @@
    "summary": ""
   },
   {
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "source": "NPR",
+   "published": "2026-12-17T18:25:13Z",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+  },
+  {
    "title": "Is China's AI boom starting to show signs of being a bubble?",
    "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710",
    "source": "DW",
@@ -673,24 +689,10 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg"
   },
   {
-   "title": "Jim Banks is the Republican to watch as the tide turns against AI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVA2QVVaVnI4NkVMV2p6NXhQTmtNbm9OMTNhOFFoY3BUY3ktR1F3Y3Q4QkJBS0xvcU5rWlhieEFwQWZjQUlGMHExOWFIUFZRU29TcFVWNlBPWGIwbXdmUTNVcWdKNHlLcHpCeW5FeVBzY2tfWFZUeFpxTzJsb29YemNxX01fRm90",
-   "source": "Politico",
-   "published": "2026-12-16T20:46:00Z",
-   "summary": ""
-  },
-  {
    "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1lkODZ6alA0RzBmckMya1ZtUDRWZlU0VXdqUDhldWRMNnZ5dzN3THp6N0RCY1JRWThvYjFtWU5QbG5UWFhFZTBTbE1aVWFsZ0I5dTROUmdnMHJFN0RyNlJTVWRwbW1EdFNvZHU2UC02clNVRmdFYm1UVGRqeGlzdWtvS09CMUgxMWJzZVpzM1ZfYzFBMnBnNDk0VGItcmYzLWhN",
    "source": "NBC News",
    "published": "2026-12-16T20:31:09Z",
-   "summary": ""
-  },
-  {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
    "summary": ""
   }
  ],
@@ -1469,11 +1471,12 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-18T05:26:09Z",
+ "hazardsAt": "2026-12-18T05:41:50Z",
  "warnings": [],
- "checked": "2026-12-18T05:26:09Z",
+ "checked": "2026-12-18T05:41:50Z",
  "feedsFailed": [
   "https://english.alarabiya.net/feed/rss2/en.xml | Al Arabiya: HTTP Error 403: Forbidden",
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/cat/1/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.i24news.tv/en/rss | i24NEWS: not well-formed (invalid token): line 1, column 2148",
