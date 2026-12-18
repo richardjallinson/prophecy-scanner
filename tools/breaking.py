@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build breaking.json: the latest breaking-news items, in two lists:
   items  = Israel (Times of Israel, Jerusalem Post)
-  world  = World (AP, BBC, NBC, Sky News, DW, CBC, CTV, NPR, CBS, ABC, Yahoo News, plus AP, CNN and Politico via Google News);
+  world  = World (BBC, NBC, Sky News, DW, CBC, CTV, NPR, CBS, ABC, Yahoo News, plus AP, CNN and Politico via Google News);
            free-to-read outlets only, at most 2 per outlet. Fox News is not used (set by Richard, Dec 17, 2026).
-  trump  = stories that name Trump (AP, NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
+  trump  = stories that name Trump (NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
 Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
 Times of Israel live-blog entry, and a pictured story moves ahead of an unpictured one about as new.
   iran, saudi, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
@@ -100,23 +100,21 @@ FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", 
               "ynetnews.com", "i24news.tv", "france24.com", "dw.com")
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
+# AP blocks GitHub's servers (403), so AP comes only through Google News.
 WORLD_FEEDS = [
-    ("AP News", "https://apnews.com/world-news.rss"),
-    ("AP News", "https://apnews.com/index.rss"),
     ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/world"),
     ("Sky News", "https://feeds.skynews.com/feeds/rss/world.xml"),
     ("DW", "https://rss.dw.com/xml/rss-en-world"),
-    ("CTV News", "https://www.ctvnews.ca/rss/world/ctvnews-ca-world-public-rss-1.822289"),
+    ("CTV News", "https://www.ctvnews.ca/rss/ctvnews-ca-world-public-rss-1.822289"),
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-world"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml"),
     ("CBS News", "https://www.cbsnews.com/latest/rss/world"),
     ("ABC News", "https://abcnews.go.com/abcnews/internationalheadlines"),
-    ("Yahoo News", "https://news.yahoo.com/rss/world"),
+    ("Yahoo News", "https://www.yahoo.com/news/rss"),
     ("Google News", "https://news.google.com/rss/search?q=world" + _sites("apnews.com", "cnn.com", "politico.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 TRUMP_FEEDS = [
-    ("AP News", "https://apnews.com/politics.rss"),
     ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/politics"),
     ("Sky News", "https://feeds.skynews.com/feeds/rss/us.xml"),
     ("NPR", "https://feeds.npr.org/1014/rss.xml"),
