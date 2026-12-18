@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:55:15+00:00",
+ "updated": "2026-12-18T11:54:36+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2108,6 +2108,59 @@
     "why": "A new security force for Gaza is being trained as Israel's borders are slowly reorganised."
    },
    "id": "2026-12-17-1854"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "change": 0,
+   "day": "Dec 18",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Fri Dec 18, 6:53 AM EST",
+   "reading": 67,
+   "reason": "Britain is asking Israel's new government to reopen its consulate in east Jerusalem, a report says. In Australia, an antisemitism inquiry warns of a continuing threat to Jews there. Zechariah 12:2 says Jerusalem will be \"a cup of trembling unto all the people round about\". Netanyahu takes to the street in Tel Aviv on Saturday. The meter holds at 67%: no factor moved and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Psalm 83:4",
+    "story": "Australia's antisemitism inquiry finds Jews face a 'significant and continuing threat'",
+    "text": "They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.",
+    "why": "An official inquiry has found that the threat to Jews in Australia is serious and continuing."
+   },
+   "id": "2026-12-18-0653"
   }
  ],
  "headlines": [
@@ -7005,6 +7058,170 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/french-fm-barrot-expected-to-visit-israel-in-coming-weeks-as-paris-seeks-to-reset-ties/",
    "watch": [],
    "id": "2026-12-17-1854-9"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Australia's antisemitism inquiry finds Jews face a 'significant and continuing threat'",
+   "lat": -35.28,
+   "lon": 149.13,
+   "markers": [],
+   "place": "Canberra, Australia",
+   "rank": 1,
+   "source": "ABC News (Australia)",
+   "summary": "Commissioner Virginia Bell's final report, ordered after the Bondi Hanukkah attack that killed 15, makes more than 70 recommendations. PM Albanese says the government will adopt them in principle.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
+   "watch": [],
+   "id": "2026-12-18-0653-1"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Police brace for violence as Netanyahu set to appear at right-wing rally Saturday night",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "About 1,000 officers will deploy in Tel Aviv, where some 20,000 are expected at a protest against the Eisenkot government. Thursday's protests ended with at least 25 arrests.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/police-brace-for-violence-as-netanyahu-set-to-appear-at-right-wing-rally-saturday-night",
+   "watch": [],
+   "id": "2026-12-18-0653-2"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "UK to press Eisenkot for diplomatic reset, seeks reopening of east Jerusalem consulate - report",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-18T08:58:36Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Citing the New York Times, the Post says Britain wants the October closure of its east Jerusalem consulate and the expulsion of 20 diplomats reversed. Miliband and Lapid have held cordial first talks.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918637",
+   "watch": [],
+   "id": "2026-12-18-0653-3"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "lat": 38.89,
+   "lon": -77.01,
+   "markers": [],
+   "place": "Washington, D.C., USA",
+   "published": "2026-12-18T10:44:25Z",
+   "rank": 4,
+   "source": "BBC News",
+   "summary": "President Trump responded after Congress overrode his veto, making the Epstein files bill law.",
+   "topic": "Trump",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "watch": [],
+   "id": "2026-12-18-0653-4"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "GPT-6.3 Astra can guess a phone's password from a video, a viral test claims",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "rank": 5,
+   "source": "Cybernews",
+   "summary": "A viral test claims OpenAI's GPT-6.3 Astra worked out hidden phone PINs from video of thumb movements; other tests gave mixed results.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": true,
+   "url": "https://cybernews.com/ai-news/astra-guess-phone-password/",
+   "watch": [],
+   "id": "2026-12-18-0653-5"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "lat": 45.31,
+   "lon": 36.51,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Kerch Strait, Crimea",
+   "published": "2026-12-18T10:55:10Z",
+   "rank": 6,
+   "source": "BBC News",
+   "summary": "A Moscow-installed official says Ukraine struck the bridge linking Russia to occupied Crimea.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "watch": [],
+   "id": "2026-12-18-0653-6"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Israel greenlights new settlement construction for first time under Eisenkot government",
+   "lat": 31.95,
+   "lon": 35.2,
+   "markers": [],
+   "place": "West Bank",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Israel approved some 3,000 new settler homes in the West Bank, the first new settlement construction under the Eisenkot government, monitors say.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+   "watch": [],
+   "id": "2026-12-18-0653-7"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Most Israelis support right-wing protests, but only 7% justify protest violence - poll",
+   "lat": 31.4,
+   "lon": 35,
+   "markers": [],
+   "place": "Israel",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "A Maariv poll finds 53% support the right-wing protests and 38% oppose them; 60% back a state inquiry into October 7.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918628",
+   "watch": [],
+   "id": "2026-12-18-0653-8"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Nepal's foreign minister to visit Syria, Israel amid protests over peacekeeper deaths",
+   "markers": [],
+   "published": "2026-12-18T06:32:04Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Nepal's foreign minister will visit Syria and Israel after UN peacekeepers were killed in what Israel calls an inadvertent IDF strike in southern Syria.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-918627",
+   "watch": [],
+   "id": "2026-12-18-0653-9"
   }
  ],
  "signs": [
@@ -8389,6 +8606,89 @@
    "url": "https://www.timesofisrael.com/liveblog-december-17-2026/",
    "watch": [],
    "id": "2026-12-17-1854-s1"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Rioters torch bus stops, trash cans on Jerusalem's Bar-Ilan Street, throw stones at police",
+   "kind": "sign",
+   "lat": 31.795,
+   "lon": 35.215,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "Haredi rioters protesting the Jerusalem light rail set fires at stations, overturned a vehicle and threw stones at police, police say.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/2026-12-18/live-updates-918623",
+   "watch": [],
+   "id": "2026-12-18-0653-s1"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "kind": "sign",
+   "lat": 45.31,
+   "lon": 36.51,
+   "markers": [],
+   "place": "Kerch Strait, Crimea",
+   "published": "2026-12-18T10:55:10Z",
+   "rank": 2,
+   "source": "BBC News",
+   "summary": "A Moscow-installed official says Ukraine struck the Crimean bridge.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "watch": [],
+   "id": "2026-12-18-0653-s2"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "category": "Fire",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "India mine explosion deaths rise as hopes fade of finding survivors",
+   "kind": "sign",
+   "lat": 23.73,
+   "lon": 86.85,
+   "markers": [],
+   "place": "Kulti, West Bengal, India",
+   "published": "2026-12-18T07:09:00Z",
+   "rank": 3,
+   "source": "Sky News",
+   "summary": "The death toll from Sunday's coal-mine explosion in West Bengal has risen to 42 as hopes fade for survivors.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+   "watch": [],
+   "id": "2026-12-18-0653-s3"
+  },
+  {
+   "at": "2026-12-18T11:53:00Z",
+   "category": "Other",
+   "digest": "2026-12-18-0653",
+   "digestLabel": "Fri Dec 18, 6:53 AM EST · Morning",
+   "headline": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+   "kind": "sign",
+   "lat": 35.5,
+   "lon": 12.6,
+   "markers": [],
+   "place": "Lampedusa, Italy",
+   "published": "2026-12-18T11:06:51Z",
+   "rank": 4,
+   "source": "ABC News (AP)",
+   "summary": "At least 14 migrants died when their dinghy struck rocks off Lampedusa.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+   "watch": [],
+   "id": "2026-12-18-0653-s4"
   }
  ],
  "topics": [
@@ -8483,6 +8783,12 @@
    "id": "trump-israel-security"
   },
   {
+   "name": "Trump",
+   "on": true,
+   "order": 19,
+   "id": "trump"
+  },
+  {
    "name": "Turkey & Syria",
    "on": true,
    "order": 13,
@@ -8493,6 +8799,12 @@
    "on": true,
    "order": 15,
    "id": "vatican-interfaith"
+  },
+  {
+   "name": "World",
+   "on": true,
+   "order": 20,
+   "id": "world"
   }
  ],
  "dates": [
