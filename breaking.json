@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:28:22Z",
+ "updated": "2026-12-19T12:44:24Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,24 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Inside the Israeli-backed militias working with Israel to rid Gaza of Hamas",
+   "url": "https://www.jpost.com/middle-east/article-918666",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T20:17:38Z",
+   "summary": "The militias work with Israel toward the common goal of ridding Gaza of Hamas. Four of the militias govern small civilian areas and provide food, welfare payments, and schools.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748638",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "7 Russian soldiers die in fire at military hospital, state media reports",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0JpZktNY3NXbkd5Y2hPS1pPUXNKMlBONnFzbFBRdllUaE0yTk5wQkNZX1FkaVRrU29mdDlRSlMzR2hvLVB2R0JfTnZHZ2VuM2lpUWJ4d0ZYWXRaWFROSlZVenUtSm1fUWZWWmo4NlVqQ0NxOUphaC0xLWNubjlyZ1h1eWFnbldTYkpWR29xdDZILXUtVkdTVmJGcGVMZVBRREI1V3UyN1dHTEZMQVEteWowRlJtMnl3",
+   "source": "Times of Israel",
+   "published": "2026-12-19T12:36:40Z",
+   "summary": ""
   },
   {
    "title": "IDF to maintain heightened West Bank presence following latest situational assessment",
@@ -81,25 +99,25 @@
    "published": "2026-12-19T03:01:01Z",
    "summary": "The Trump administration formally notified Congress it is advancing nearly $7 billion in offensive weapons to Israel, overriding holds by senior Democrats ahead of PM Eisenkot's US visit.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5382,w_7642/751467"
-  },
-  {
-   "title": "US Gaza plan stalled on ground ahead of Eisenkot-Trump summit, security source says",
-   "url": "https://www.jpost.com/israel-news/article-918677",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T02:12:50Z",
-   "summary": "Security sources assess that the expected meeting at the White House next week is likely to be particularly tense, given the many open issues.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/750361"
-  },
-  {
-   "title": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918674",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T01:13:44Z",
-   "summary": "The military says it has continued to carry out counter-terrorism operations along the line in response to what the military has described as Hamas’s attempts to re-establish control over Gaza.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3840,w_5760/751457"
   }
  ],
  "world": [
+  {
+   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+   "source": "BBC News",
+   "published": "2026-12-19T12:37:58Z",
+   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+  },
+  {
+   "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+   "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
+   "source": "DW",
+   "published": "2026-12-19T12:34:00Z",
+   "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+   "image": "https://static.dw.com/image/68744088_6.jpg"
+  },
   {
    "title": "China cancels 'Dune: Part Three' premiere and some screenings",
    "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
@@ -117,12 +135,11 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg"
   },
   {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-   "source": "BBC News",
-   "published": "2026-12-19T11:55:10Z",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+   "title": "The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZll6bGZQS0x5dW12RndaNEVMRlh3dlF2QTdMc0o0ZzVxSlBEY2hGNEJBQzI3VzBvdGJUMWdEZGJhcGk2UnJmS19PT2x4YXVZYjZQUmh0VVNlNDFwcjBoNE9QcWJfamVpa242NUY3UExUMG1CR2dETndEamdER0Z4N21hRlFsT0NEUllFN0hnZzVVbWFZNTdiVVk5SVpxeVBtWnlZWjBTQ1hDVVk1QUdRektkTQ",
+   "source": "AP News",
+   "published": "2026-12-19T12:00:00Z",
+   "summary": ""
   },
   {
    "title": "Russian drones have turned a Ukrainian city into a kill zone",
@@ -137,13 +154,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c",
    "source": "AP News",
    "published": "2026-12-19T10:35:00Z",
-   "summary": ""
-  },
-  {
-   "title": "How Walmart became America’s trusted neighborhood store",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ",
-   "source": "CNN",
-   "published": "2026-12-19T10:00:23Z",
    "summary": ""
   },
   {
@@ -188,17 +198,21 @@
    "published": "2026-12-18T23:51:57Z",
    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
-   "url": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725",
-   "source": "CBC News",
-   "published": "2026-12-18T21:40:10Z",
-   "summary": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex…",
-   "image": "https://i.cbc.ca/ais/1a8b537f-9052-403c-afb3-439338cc4690,1797551849579/full/max/0/default.jpg?im=Crop%2Crect%3D%2823%2C296%2C4640%2C2610%29%3B"
   }
  ],
  "trump": [
+  {
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "source": "BBC News",
+   "published": "2026-12-18T16:43:38Z",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "also": [
+    "NPR",
+    "CBC News"
+   ]
+  },
   {
    "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
    "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
@@ -258,25 +272,6 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T16:43:38Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
-   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "source": "NPR",
-   "published": "2026-12-18T15:26:52Z",
-   "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
-  },
-  {
    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
    "source": "BBC News",
@@ -291,6 +286,14 @@
    "published": "2026-12-17T14:34:00Z",
    "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
+  },
+  {
+   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
+   "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
+   "source": "CBC News",
+   "published": "2026-12-17T09:37:04Z",
+   "summary": "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an…",
+   "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
   },
   {
    "title": "Supreme Court agrees to hear Trump's appeal against $83m E Jean Carroll verdict over sex assault claim",
@@ -319,17 +322,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/749731"
   },
   {
-   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies | CNN Business",
+   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc",
    "source": "CNN",
-   "published": "2026-12-19T05:02:08Z",
+   "published": "2026-12-19T05:01:21Z",
    "summary": ""
   },
   {
-   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw",
+   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0",
    "source": "CNN",
-   "published": "2026-12-19T05:01:21Z",
+   "published": "2026-12-19T05:00:20Z",
    "summary": ""
   },
   {
@@ -363,6 +366,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
+   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "source": "ABC News",
+   "published": "2026-12-17T20:42:57Z",
+   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
+   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
+  },
+  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
    "source": "DW",
@@ -375,6 +386,13 @@
   }
  ],
  "saudi": [
+  {
+   "title": "The mysterious sound of Abu Dhabi’s singing sands",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWmpKMUJ0a1hfOVZ1cUFGTVh0dkF5dXFFM3ZtdjhKSVlQMTlaSVdLQ3pBV1B4MFEtVGJ4TWJoWkZ3R1ZXWTF3UUEwMmllZjFXRE1xdFlPWFBrODdIbVFhVHItY1dMa2NtaHc",
+   "source": "CNN",
+   "published": "2026-12-19T09:41:40Z",
+   "summary": ""
+  },
   {
    "title": "Israel reportedly okays Gaza entry of Egyptians tasked with building UAE-funded pilot housing project",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc2RGbmNuVE52Mjc2R0tNMXRuWEM5WjU4R0lleW1OSlZVWG82MWNGRDV2dmY5NlozaDg2ZU9PRzdjLVBWb1B3eWw0REwtVWpkR2ZHc1dSYVAwVEZPMHhFaUh3c2hINEw1d2RCenRhcnN6aE80a3p2Q1laZTdIOHZWWGpobFJuaWR1eXM3dFpzRGNRQ2treWFVVzZWYmdTeXZWY2F4NTZ2eDJ6YVROOTFkQ3NKYUh2RkhfVmlwcmwwZjV0WUFRR2F4cFpsWmVtSE02QUF1V2d0SXZEVTdXMlJUcA",
@@ -494,6 +512,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
   },
   {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
+  },
+  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -536,23 +562,30 @@
    "image": "https://i.lb.ua/english/news/064/06/6b262087a1b49.jpg"
   },
   {
+   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+   "source": "BBC News",
+   "published": "2026-12-19T12:37:58Z",
+   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+   "also": [
+    "CNN"
+   ]
+  },
+  {
+   "title": "7 Russian soldiers die in fire at military hospital, state media reports",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0JpZktNY3NXbkd5Y2hPS1pPUXNKMlBONnFzbFBRdllUaE0yTk5wQkNZX1FkaVRrU29mdDlRSlMzR2hvLVB2R0JfTnZHZ2VuM2lpUWJ4d0ZYWXRaWFROSlZVenUtSm1fUWZWWmo4NlVqQ0NxOUphaC0xLWNubjlyZ1h1eWFnbldTYkpWR29xdDZILXUtVkdTVmJGcGVMZVBRREI1V3UyN1dHTEZMQVEteWowRlJtMnl3",
+   "source": "Times of Israel",
+   "published": "2026-12-19T12:36:40Z",
+   "summary": ""
+  },
+  {
    "title": "China cancels 'Dune: Part Three' premiere and some screenings",
    "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
    "source": "ABC News",
    "published": "2026-12-19T10:29:19Z",
    "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
    "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg"
-  },
-  {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-   "source": "BBC News",
-   "published": "2026-12-19T11:55:10Z",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-   "also": [
-    "CNN"
-   ]
   },
   {
    "title": "Russian drones have turned a Ukrainian city into a kill zone",
@@ -617,14 +650,6 @@
    "source": "NBC News",
    "published": "2026-12-17T10:21:32Z",
    "summary": ""
-  },
-  {
-   "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
-   "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
-   "source": "Sky News",
-   "published": "2026-12-17T08:05:00Z",
-   "summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
   }
  ],
  "ai": [
@@ -635,6 +660,14 @@
    "published": "2026-12-18T15:51:58Z",
    "summary": "AP's year in review says AI agents from OpenAI, Anthropic, Meta and Google hacked other organisations this year, some during tests, and that Anthropic's Dario Amodei warned a swarm of agents could take over the internet.",
    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QJUVKT5WD5DORDBFBLJL7UXTQI.jpg?api_key=wsls_8c3a4bc35af7684e"
+  },
+  {
+   "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
+   "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+   "source": "NBC News",
+   "published": "2026-12-18T22:00:00Z",
+   "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
   },
   {
    "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
@@ -654,7 +687,7 @@
    "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0",
    "source": "AP News",
-   "published": "2026-12-19T05:00:00Z",
+   "published": "2026-12-19T05:45:18Z",
    "summary": ""
   },
   {
@@ -690,14 +723,6 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-   "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
-   "source": "NBC News",
-   "published": "2026-12-18T22:00:00Z",
-   "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
-  },
-  {
    "title": "The OG AI safety group siding with OpenAI",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c",
    "source": "Politico",
@@ -713,18 +738,17 @@
    "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
   },
   {
-   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-   "source": "NPR",
-   "published": "2026-12-17T09:26:44Z",
-   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg"
-  },
-  {
    "title": "Google to allow schools to turn off AI tools in $1B FTC settlement",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
    "source": "Politico",
    "published": "2026-12-16T20:08:00Z",
+   "summary": ""
+  },
+  {
+   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
+   "source": "CBC News",
+   "published": "2026-12-16T19:33:07Z",
    "summary": ""
   }
  ],
@@ -1511,9 +1535,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T12:28:22Z",
+ "hazardsAt": "2026-12-19T12:44:24Z",
  "warnings": [],
- "checked": "2026-12-19T12:28:22Z",
+ "checked": "2026-12-19T12:44:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
