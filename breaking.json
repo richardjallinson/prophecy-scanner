@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:35:52Z",
+ "updated": "2026-12-19T18:51:40Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -17,7 +17,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4759,w_7138/742283"
   },
   {
-   "title": "WATCH: Knesset Speaker Matan Kahana trapped in relatives' home by protesters",
+   "title": "WATCH: Police called to extract Knesset Speaker Kahana as protesters block his car",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
    "source": "Jerusalem Post",
    "published": "2026-12-19T18:07:37Z",
@@ -62,7 +62,7 @@
    "summary": ""
   },
   {
-   "title": "Florida man arrested for threatening mass shooting of Jews, Black people in neo-Nazi Telegram group",
+   "title": "Florida man arrested over threats to kill Jews, Black people in neo-Nazi Telegram group",
    "url": "https://www.jpost.com/diaspora/antisemitism/article-918693",
    "source": "Jerusalem Post",
    "published": "2026-12-19T16:24:36Z",
@@ -76,7 +76,7 @@
    "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGFhT2dsTTB5M1NJZ01JXzRFV0h3WjNPMUtSRVZjWmI1WHdiMkJTdWR6OWRkaHJxUUZFaDBHWmgxc3A5WmxaeXo4eC0tMjh2cFlkSWVDcXJEZ1N3WGRrZ2xRbHE4YU9EWnZhVHJ6U01qb0NwdGpnY2N2S0hsMFAxV1RVeGE3QWxrdDg2SHhTUE9qa245bGl5cklOQ3NDeTgtMG96UnI3VkhPZw",
    "source": "Times of Israel",
-   "published": "2026-12-19T16:21:01Z",
+   "published": "2026-12-19T16:25:21Z",
    "summary": ""
   },
   {
@@ -112,6 +112,28 @@
  ],
  "world": [
   {
+   "title": "Suspect charged in Kyiv car bombing that killed a military commander",
+   "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
+   "source": "ABC News",
+   "published": "2026-12-19T18:41:19Z",
+   "summary": "A bombing in Kyiv killed a decorated Ukrainian commander and three others.",
+   "image": "https://s.abcnews.com/images/International/wirestory_7008cb5ffaadd9a67defa278f8451f43_16x9_1600.jpg",
+   "also": [
+    "BBC News"
+   ]
+  },
+  {
+   "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
+   "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+   "source": "Sky News",
+   "published": "2026-12-19T18:37:00Z",
+   "summary": "French police have arrested 370 people nationwide after protesters defied bans to participate in demonstrations over the cost of living.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Rubio says Somalis without permanent residence can be deported",
    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
    "source": "CBS News",
@@ -123,9 +145,16 @@
    "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
    "url": "https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389",
    "source": "ABC News",
-   "published": "2026-12-19T18:01:54Z",
+   "published": "2026-12-19T18:10:21Z",
    "summary": "Rescuers are searching for survivors in Ecuador after heavy rains fueled by a powerful El Niño battered a coastal town",
    "image": "https://s.abcnews.com/images/International/wirestory_f1d18667e016db512d30bfd39027476e_16x9_1600.jpg"
+  },
+  {
+   "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o",
+   "source": "AP News",
+   "published": "2026-12-19T18:45:00Z",
+   "summary": ""
   },
   {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -144,42 +173,12 @@
    "image": "https://static.dw.com/image/80230274_6.jpg"
   },
   {
-   "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg",
-   "source": "AP News",
-   "published": "2026-12-19T17:17:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
-   "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
-   "source": "ABC News",
-   "published": "2026-12-19T16:20:36Z",
-   "summary": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said",
-   "image": "https://s.abcnews.com/images/International/wirestory_5b3e5547f3d5e8538276685fca181c6f_16x9_1600.jpg"
-  },
-  {
-   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG",
-   "source": "AP News",
-   "published": "2026-12-19T16:55:00Z",
-   "summary": ""
-  },
-  {
    "title": "Another wartime Christmas in Ukraine",
    "url": "https://www.cbsnews.com/video/another-wartime-christmas-in-ukraine/",
    "source": "CBS News",
    "published": "2026-12-19T16:05:11Z",
    "summary": "It has been nearly five years since Russia's invasion of Ukraine began. Aidan Stretch spoke with citizens of Kyiv about wartime conditions as a temporary holiday ceasefire nears.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/24c1e317-080e-4a3f-b7a7-980a2c70457b/thumbnail/1200x630/c046197bfede20e81c3dd5011b9bc1cc/cbsn-fusion-another-wartime-christmas-in-ukraine-thumbnail.jpg"
-  },
-  {
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-   "source": "BBC News",
-   "published": "2026-12-19T15:59:59Z",
-   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
   },
   {
    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
@@ -204,6 +203,14 @@
    "published": "2026-12-19T11:58:09Z",
    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg"
+  },
+  {
+   "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
+   "url": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
+   "source": "CBC News",
+   "published": "2026-12-19T09:00:00Z",
+   "summary": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like…",
+   "image": "https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
   }
  ],
  "trump": [
@@ -325,7 +332,7 @@
    "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGFhT2dsTTB5M1NJZ01JXzRFV0h3WjNPMUtSRVZjWmI1WHdiMkJTdWR6OWRkaHJxUUZFaDBHWmgxc3A5WmxaeXo4eC0tMjh2cFlkSWVDcXJEZ1N3WGRrZ2xRbHE4YU9EWnZhVHJ6U01qb0NwdGpnY2N2S0hsMFAxV1RVeGE3QWxrdDg2SHhTUE9qa245bGl5cklOQ3NDeTgtMG96UnI3VkhPZw",
    "source": "Times of Israel",
-   "published": "2026-12-19T16:21:01Z",
+   "published": "2026-12-19T16:25:21Z",
    "summary": ""
   },
   {
@@ -582,23 +589,20 @@
    "image": "https://i.lb.ua/english/news/064/06/6b262087a1b49.jpg"
   },
   {
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+   "source": "ABC News",
+   "published": "2026-12-19T18:02:27Z",
+   "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
+   "image": "https://s.abcnews.com/images/International/wirestory_1f1bd3bebc6cd421f1bbafe7d17d3b2b_16x9_1600.jpg"
+  },
+  {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
    "source": "BBC News",
    "published": "2026-12-19T17:22:40Z",
    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-  },
-  {
-   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-   "source": "ABC News",
-   "published": "2026-12-19T16:20:05Z",
-   "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
-   "image": "https://s.abcnews.com/images/International/wirestory_1f1bd3bebc6cd421f1bbafe7d17d3b2b_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
   },
   {
    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
@@ -626,6 +630,13 @@
    "published": "2026-12-19T10:29:19Z",
    "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
    "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg"
+  },
+  {
+   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB",
+   "source": "AP News",
+   "published": "2026-12-19T09:50:00Z",
+   "summary": ""
   },
   {
    "title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
@@ -665,13 +676,6 @@
    "published": "2026-12-17T13:03:17Z",
    "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
-  },
-  {
-   "title": "U.S. and China working to extend trade truce, Beijing says",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
-   "source": "NBC News",
-   "published": "2026-12-17T10:21:32Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -687,7 +691,7 @@
    "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0",
    "source": "CBC News",
-   "published": "2026-12-19T17:09:39Z",
+   "published": "2026-12-19T17:10:24Z",
    "summary": "",
    "also": [
     "Times of Israel",
@@ -1555,9 +1559,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T18:35:52Z",
+ "hazardsAt": "2026-12-19T18:51:40Z",
  "warnings": [],
- "checked": "2026-12-19T18:35:52Z",
+ "checked": "2026-12-19T18:51:40Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
