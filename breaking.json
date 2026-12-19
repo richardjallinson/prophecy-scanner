@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:39:50Z",
+ "updated": "2026-12-19T19:55:35Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
+   "url": "https://www.jpost.com/israel-news/article-918670",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T21:58:23Z",
+   "summary": "The Shin Bet has not yet decided whether to allow Netanyahu to arrive at the focal point of the protest and speak before his supporters, due to the complexity of the security arrangements there.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
@@ -17,7 +28,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381"
   },
   {
-   "title": "Netanyahu to address Kaplan protest live as right-wing rallies against Eisenkot return",
+   "title": "Inside the Israeli-backed militias working with Israel to rid Gaza of Hamas",
+   "url": "https://www.jpost.com/middle-east/article-918666",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T20:17:38Z",
+   "summary": "The militias work with Israel toward the common goal of ridding Gaza of Hamas. Four of the militias govern small civilian areas and provide food, welfare payments, and schools.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748638",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Netanyahu addresses Kaplan protest live as right-wing rallies against Eisenkot return",
    "url": "https://www.jpost.com/israel-news/article-918694",
    "source": "Jerusalem Post",
    "published": "2026-12-19T15:53:49Z",
@@ -41,17 +63,6 @@
    "source": "Times of Israel",
    "published": "2026-12-19T18:56:15Z",
    "summary": ""
-  },
-  {
-   "title": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
-   "url": "https://www.jpost.com/israel-news/article-918670",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T21:58:23Z",
-   "summary": "The Shin Bet has not yet decided whether to allow Netanyahu to arrive at the focal point of the protest and speak before his supporters, due to the complexity of the security arrangements there.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
@@ -85,14 +96,6 @@
    "summary": ""
   },
   {
-   "title": "Florida man arrested over threats to kill Jews, Black people in neo-Nazi Telegram group",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918693",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T16:24:36Z",
-   "summary": "Police recovered the AK-style rifle pictured in his posts, and the suspect admitted he planned to carry out the attack within four to six months.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_906,w_1356/751484"
-  },
-  {
    "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGFhT2dsTTB5M1NJZ01JXzRFV0h3WjNPMUtSRVZjWmI1WHdiMkJTdWR6OWRkaHJxUUZFaDBHWmgxc3A5WmxaeXo4eC0tMjh2cFlkSWVDcXJEZ1N3WGRrZ2xRbHE4YU9EWnZhVHJ6U01qb0NwdGpnY2N2S0hsMFAxV1RVeGE3QWxrdDg2SHhTUE9qa245bGl5cklOQ3NDeTgtMG96UnI3VkhPZw",
    "source": "Times of Israel",
@@ -101,6 +104,14 @@
   }
  ],
  "world": [
+  {
+   "title": "Thousands are expected in Israel's biggest protest yet since Eisenkot took office",
+   "url": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
+   "source": "ABC News",
+   "published": "2026-12-19T19:39:51Z",
+   "summary": "Thousands of anti-government protesters are expected to gather in Israel for the largest rally since Prime Minister Gadi Eisenkot took office earlier this month",
+   "image": "https://s.abcnews.com/images/International/wirestory_e297850b3e5ef2697bd247180a929dd9_16x9_1600.jpg"
+  },
   {
    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
    "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
@@ -126,6 +137,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08",
+   "source": "AP News",
+   "published": "2026-12-19T19:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Suspect charged in Kyiv car bombing that killed a military commander",
    "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
    "source": "ABC News",
@@ -138,7 +156,7 @@
    "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
    "source": "Sky News",
    "published": "2026-12-19T18:37:00Z",
-   "summary": "French police have arrested 370 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.",
+   "summary": "French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816"
   },
   {
@@ -150,25 +168,10 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
   },
   {
-   "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-   "url": "https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389",
-   "source": "ABC News",
-   "published": "2026-12-19T18:10:21Z",
-   "summary": "Rescuers are searching for survivors in Ecuador after heavy rains fueled by a powerful El Niño battered a coastal town",
-   "image": "https://s.abcnews.com/images/International/wirestory_f1d18667e016db512d30bfd39027476e_16x9_1600.jpg"
-  },
-  {
    "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B",
    "source": "AP News",
    "published": "2026-12-19T18:51:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o",
-   "source": "AP News",
-   "published": "2026-12-19T18:45:00Z",
    "summary": ""
   },
   {
@@ -507,7 +510,7 @@
    "title": "'Lynching innocent Arab citizens is not protest': Golan meets with authorities amid fears of violence at anti-government rallies",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMmFnTDB3ZDNRYlExeTEyOTJMRjdFWlhVTldKdHh0OHZuaXg4aDRHMmc0Zjk4UFZNaFFzeV9MTmFmSDAwNGN5bUNwV2I0a0kyZlNGT3BPYkVoRkE1YUNRQlFwR0E5cXFCUmUyeS1GZzhDNzZYcVNtQlVVVThCWE5WemVXSEtxZmduVlI3NHVlVEFrSy1qQ2FFVUcyVXo3Q1pSQ3RHb0p1ZkJ3b2R5YUtnSWJnTHBvWmNNZnhrVk5pdG1OeElGRFltMHdLLWRORlk5cnp3bW1uemc5YjdId1huUTJWcnE",
    "source": "Times of Israel",
-   "published": "2026-12-19T17:15:00Z",
+   "published": "2026-12-19T17:21:40Z",
    "summary": ""
   },
   {
@@ -524,14 +527,6 @@
    "published": "2026-12-18T11:49:16Z",
    "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
-  },
-  {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -1546,9 +1541,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T19:39:50Z",
+ "hazardsAt": "2026-12-19T19:55:35Z",
  "warnings": [],
- "checked": "2026-12-19T19:39:50Z",
+ "checked": "2026-12-19T19:55:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
