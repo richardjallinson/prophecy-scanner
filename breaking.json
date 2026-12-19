@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:20:10Z",
+ "updated": "2026-12-19T10:36:00Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -26,11 +26,19 @@
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
   },
   {
-   "title": "Residents of West Bank's Kedumim warned to stay home following terror threat warning - report",
+   "title": "Foreign photojournalist says Israel Police did not fully investigate West Bank settler attack",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918639",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T11:40:59Z",
+   "summary": "“When I was at the police station, I saw photographs on the wall of the people who did this. I see them all the time in the settlements, but nothing is being done about them,\" Levine said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3541,w_5312/742517"
+  },
+  {
+   "title": "West Bank communities return to routine after terror threat warning causes closures - report",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918684",
    "source": "Jerusalem Post",
    "published": "2026-12-19T06:32:35Z",
-   "summary": "The IDF disputed the claim that any specific instructions were given and asked the public to refrain from sharing unofficial reports that could undermine its efforts in the area.",
+   "summary": "Proactive counterterror operations are being conducted across the West Bank, the IDF stated, with local Palestinian reports noting an increased presence of Israeli soldiers in the area.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556",
    "also": [
     "Times of Israel"
@@ -81,14 +89,6 @@
    "source": "Times of Israel",
    "published": "2026-12-18T23:51:13Z",
    "summary": ""
-  },
-  {
-   "title": "Catherine Pollard floated as interim UN chief after 11 inconclusive Security Council polls",
-   "url": "https://www.jpost.com/international/article-918673",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T22:36:41Z",
-   "summary": "Israel is following the possibility of Pollard’s appointment as António Guterres’s term ends on December 31 with no successor agreed.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455"
   }
  ],
  "world": [
@@ -101,20 +101,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455"
   },
   {
+   "title": "China cancels 'Dune: Part Three' premiere and some screenings",
+   "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
+   "source": "ABC News",
+   "published": "2026-12-19T10:29:19Z",
+   "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
+   "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg",
+   "also": [
+    "BBC News"
+   ]
+  },
+  {
    "title": "Russian drones have turned a Ukrainian city into a kill zone",
    "url": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
    "source": "ABC News",
    "published": "2026-12-19T09:50:15Z",
    "summary": "The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding kill zone where drones fire on anything that moves, leaving its few remaining residents in peril",
    "image": "https://s.abcnews.com/images/International/wirestory_9b87764335c5c5020e77283813c752ee_16x9_1600.jpg"
-  },
-  {
-   "title": "Chinese premiere of Dune: Part Three cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-   "source": "BBC News",
-   "published": "2026-12-19T08:04:25Z",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
   },
   {
    "title": "US says thousands of Somali refugees could be deported",
@@ -174,23 +177,31 @@
    ]
   },
   {
-   "title": "Hundreds in Gambia mark International Migrants Day",
-   "url": "https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184",
-   "source": "ABC News",
-   "published": "2026-12-19T01:04:32Z",
-   "summary": "Hundreds gathered in Gambia on Friday to commemorate International Migrants Day, honoring African migrants who died trying to reach Europe by sea",
-   "image": "https://s.abcnews.com/images/International/wirestory_2ed6d1613f23b38b2bb9eed94dae3b4f_16x9_1600.jpg"
-  },
-  {
    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
    "source": "NPR",
    "published": "2026-12-18T23:51:57Z",
    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
+   "url": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725",
+   "source": "CBC News",
+   "published": "2026-12-18T21:40:10Z",
+   "summary": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex…",
+   "image": "https://i.cbc.ca/ais/1a8b537f-9052-403c-afb3-439338cc4690,1797551849579/full/max/0/default.jpg?im=Crop%2Crect%3D%2823%2C296%2C4640%2C2610%29%3B"
   }
  ],
  "trump": [
+  {
+   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+   "source": "ABC News",
+   "published": "2026-12-18T13:08:51Z",
+   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
+  },
   {
    "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0",
@@ -234,13 +245,6 @@
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
   },
   {
-   "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXFhX1pZcFljYXB5RzFhQi1DWWRRZzEzZEo1RVU4Y0xvanlQcjlJelV5d0RZeHBFNloyam0yYXRFaGg1d1paZzROTGhQVjljU01zb1ZfV0RoOEdpdjQ3aE1OWWNzQ21QUWdZdlhKOGVnNFlPdXMyemh5MUhUNy05bDlnLXBPM2dfNjIw",
-   "source": "CNN",
-   "published": "2026-12-19T01:14:00Z",
-   "summary": ""
-  },
-  {
    "title": "The Nvidia scandal is coming for the Trump administration",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
    "source": "NPR",
@@ -268,14 +272,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
   },
   {
-   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-   "source": "ABC News",
-   "published": "2026-12-18T13:08:51Z",
-   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
-  },
-  {
    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
    "source": "BBC News",
@@ -290,6 +286,14 @@
    "published": "2026-12-17T14:34:00Z",
    "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
+  },
+  {
+   "title": "Supreme Court agrees to hear Trump's appeal against $83m E Jean Carroll verdict over sex assault claim",
+   "url": "https://news.sky.com/story/supreme-court-agrees-to-hear-trumps-appeal-against-83m-e-jean-carroll-verdict-13624485",
+   "source": "Sky News",
+   "published": "2026-12-16T14:05:00Z",
+   "summary": "The Supreme Court has agreed to hear an appeal of an $83m (£65m) defamation verdict won by writer E Jean Carroll after she accused Donald Trump of sexually assaulting her decades ago.",
+   "image": "https://e3.365dm.com/26/07/1920x1080/skynews-carroll-trump_7297628.jpg?20260714180422"
   }
  ],
  "iran": [
@@ -352,14 +356,6 @@
    "published": "2026-12-18T02:44:00Z",
    "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
-  },
-  {
-   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
-   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
-   "source": "ABC News",
-   "published": "2026-12-17T20:42:57Z",
-   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
-   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
   },
   {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
@@ -504,14 +500,6 @@
    ]
   },
   {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
-  },
-  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -545,6 +533,14 @@
   }
  ],
  "ruchina": [
+  {
+   "title": "China cancels 'Dune: Part Three' premiere and some screenings",
+   "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
+   "source": "ABC News",
+   "published": "2026-12-19T10:29:19Z",
+   "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
+   "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg"
+  },
   {
    "title": "Russian drones have turned a Ukrainian city into a kill zone",
    "url": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
@@ -581,14 +577,6 @@
    "published": "2026-12-18T14:51:00Z",
    "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
    "image": "https://static.dw.com/image/80229722_6.jpg"
-  },
-  {
-   "title": "Taiwan receives 3 more delayed US fighter jets",
-   "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
-   "source": "ABC News",
-   "published": "2026-12-18T07:36:08Z",
-   "summary": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon",
-   "image": "https://s.abcnews.com/images/US/wirestory_7a740e7bca3bac19d2c911d248d4cd9e_16x9_1600.jpg"
   },
   {
    "title": "Alleged China spy Alice Huang 'to be charged soon'",
@@ -723,11 +711,12 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg"
   },
   {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
-   "summary": ""
+   "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
+   "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
+   "source": "Sky News",
+   "published": "2026-12-16T14:00:00Z",
+   "summary": "Police have recovered $200m worth of stolen Nvidia chips in the US.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-chips_7434653.jpg?20261216142107"
   }
  ],
  "images": {
@@ -1513,10 +1502,11 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T10:20:10Z",
+ "hazardsAt": "2026-12-19T10:36:00Z",
  "warnings": [],
- "checked": "2026-12-19T10:20:10Z",
+ "checked": "2026-12-19T10:36:00Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
