@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:44:29Z",
+ "updated": "2026-12-19T21:00:18Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
+   "source": "Jerusalem Post",
+   "published": "2026-12-19T18:07:37Z",
+   "summary": "Worshipers left the synagogue when Kahana arrived for morning prayers, and he reportedly could not find anyone willing to pray with him.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_478,w_848/751488",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report",
@@ -42,15 +53,12 @@
    "summary": ""
   },
   {
-   "title": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
+   "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
    "source": "Jerusalem Post",
-   "published": "2026-12-19T18:07:37Z",
-   "summary": "Worshipers left the synagogue when Kahana arrived for morning prayers, and he reportedly could not find anyone willing to pray with him.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_478,w_848/751488",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-18T11:49:16Z",
+   "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
   },
   {
    "title": "Just before Oct. 7, Sinwar said Qatari funds helped prevent Hamas collapse – report",
@@ -95,27 +103,27 @@
    "source": "Times of Israel",
    "published": "2026-12-19T18:56:15Z",
    "summary": ""
-  },
-  {
-   "title": "IDF seeks to turn next Merkava tank into drone 'mothership' to counter Hezbollah missile threats",
-   "url": "https://www.jpost.com/defense-and-tech/article-918698",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T18:04:10Z",
-   "summary": "The Armored Corps is weighing lasers and microwave weapons to protect troops from the explosive drones they faced in Lebanon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/559968",
-   "also": [
-    "Ynet"
-   ]
   }
  ],
  "world": [
   {
-   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-   "source": "BBC News",
-   "published": "2026-12-19T20:38:17Z",
-   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
+   "source": "DW",
+   "published": "2026-12-19T20:47:00Z",
+   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+   "image": "https://static.dw.com/image/80225282_6.jpg"
+  },
+  {
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+   "source": "CBC News",
+   "published": "2026-12-19T20:41:30Z",
+   "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+   "image": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B",
+   "also": [
+    "BBC News"
+   ]
   },
   {
    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -160,17 +168,10 @@
    "summary": ""
   },
   {
-   "title": "Second Google engineer resigns publicly amid AI concerns",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy",
-   "source": "AP News",
-   "published": "2026-12-19T19:26:00Z",
-   "summary": ""
-  },
-  {
    "title": "Rubio says Somalis without permanent residence can be deported",
    "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
    "source": "CBS News",
-   "published": "2026-12-19T18:28:13Z",
+   "published": "2026-12-19T18:28:00Z",
    "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
   },
@@ -191,14 +192,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-gaza-nd-72d48d.jpg"
   },
   {
-   "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-   "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
-   "source": "DW",
-   "published": "2026-12-19T12:34:00Z",
-   "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
-   "image": "https://static.dw.com/image/68744088_6.jpg"
-  },
-  {
    "title": "As in-laws take their property, these widows have no time to mourn",
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
@@ -209,22 +202,27 @@
  ],
  "trump": [
   {
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+   "source": "CBC News",
+   "published": "2026-12-19T20:41:30Z",
+   "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+   "image": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+   "source": "CBS News",
+   "published": "2026-12-19T13:18:24Z",
+   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg"
+  },
+  {
    "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDViNy1EUHpodjZJNFF2THQ5RzVfTWQ4Qll6WGFNYmRWWnFIYWJNd0RsUnVIb3lUYXNsX2dJVHlkWW9BbnhIU3dYSndUUTVNVDJIVFg0YWxONEZWRmlkeXdFQUpoOXRVVFFYUDU1X003bDE3dzh2VDVhZHJZUWkzd3VDZHp1ajZEOXFSTlUyMkdicWVsWU1GcUZFQjc3ZU9qVFhGYUFjUWxOc2JWUlZ2bA",
    "source": "AP News",
    "published": "2026-12-19T13:52:47Z",
    "summary": ""
-  },
-  {
-   "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
-   "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
-   "source": "CBC News",
-   "published": "2026-12-17T09:37:04Z",
-   "summary": "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an…",
-   "image": "https://i.cbc.ca/ais/aa5ca796-ee35-47dc-8cc7-7e9efeebc377,1797483923678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B",
-   "also": [
-    "CBS News"
-   ]
   },
   {
    "title": "Trump's DC National Guard mission is poised to rely on fewer Republican-run states for troops",
@@ -303,14 +301,6 @@
    "published": "2026-12-18T02:38:57Z",
    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-  },
-  {
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "source": "Sky News",
-   "published": "2026-12-17T14:34:00Z",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -382,15 +372,11 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
-   "title": "ECB raises interest rates again amid Iran war energy inflation",
-   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-   "source": "DW",
-   "published": "2026-12-17T14:54:00Z",
-   "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://static.dw.com/image/80255143_6.jpg"
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU",
+   "source": "AP News",
+   "published": "2026-12-17T14:48:00Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -534,6 +520,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
   },
   {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
+  },
+  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -566,6 +560,14 @@
    "published": "2026-12-19T11:54:00Z",
    "summary": "Ukraine's air force says Russia launched three ballistic missiles and 155 drones overnight; most drones were reported downed, and an energy facility in Novovolynsk, Volyn region, was hit.",
    "image": "https://i.lb.ua/english/news/064/06/6b262087a1b49.jpg"
+  },
+  {
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
+   "source": "DW",
+   "published": "2026-12-19T20:47:00Z",
+   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+   "image": "https://static.dw.com/image/80225282_6.jpg"
   },
   {
    "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
@@ -647,14 +649,6 @@
    "published": "2026-12-17T14:34:00Z",
    "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
-  },
-  {
-   "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-   "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-   "source": "NBC News",
-   "published": "2026-12-17T13:03:17Z",
-   "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
   }
  ],
  "ai": [
@@ -834,6 +828,10 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): AP's year review lists AI agents hacking other organisations. ([AP](https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out",
+  "nws_warnings: HTTP Error 502: Bad Gateway"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -1538,7 +1536,7 @@
  ],
  "hazardsAt": "2026-12-19T20:44:29Z",
  "warnings": [],
- "checked": "2026-12-19T20:44:29Z",
+ "checked": "2026-12-19T21:00:18Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
