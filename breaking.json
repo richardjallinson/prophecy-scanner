@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:07:44Z",
+ "updated": "2026-12-19T15:08:44Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -117,6 +117,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Ukraine charges suspect for car bomb that killed military commander",
+   "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
+   "source": "CBS News",
+   "published": "2026-12-19T15:02:51Z",
+   "summary": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
+  },
+  {
    "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
    "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
    "source": "CBS News",
@@ -131,13 +142,6 @@
    "published": "2026-12-19T13:17:43Z",
    "summary": "Pope Leo’s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-gaza-nd-72d48d.jpg"
-  },
-  {
-   "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c",
-   "source": "AP News",
-   "published": "2026-12-19T14:01:00Z",
-   "summary": ""
   },
   {
    "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
@@ -171,14 +175,6 @@
    "image": "https://static.dw.com/image/68744088_6.jpg"
   },
   {
-   "title": "\"Dune\" screening cancellations in China linked to Dalai Lama comments",
-   "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/",
-   "source": "CBS News",
-   "published": "2026-12-19T12:24:57Z",
-   "summary": "The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/deb35d86-2766-4dba-ba48-3304f959637e/thumbnail/1200x630/a9be16e9df1e4102548e04bf6032271b/gettyimages-2309849477.jpg"
-  },
-  {
    "title": "These widows lost nearly everything. They want to ensure that never happens to others",
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
@@ -201,6 +197,14 @@
    "published": "2026-12-19T09:00:00Z",
    "summary": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like…",
    "image": "https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+  },
+  {
+   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
+   "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
+   "source": "CBC News",
+   "published": "2026-12-19T09:00:00Z",
+   "summary": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence…",
+   "image": "https://i.cbc.ca/ais/fd56514a-502a-4d4c-82ab-6a0e4fc0ce95,1797630720691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
   }
  ],
  "trump": [
@@ -1557,7 +1561,7 @@
  ],
  "hazardsAt": "2026-12-19T14:51:56Z",
  "warnings": [],
- "checked": "2026-12-19T15:07:44Z",
+ "checked": "2026-12-19T15:08:44Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
