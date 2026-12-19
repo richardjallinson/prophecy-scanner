@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:12:31Z",
+ "updated": "2026-12-19T08:28:18Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -8,6 +8,14 @@
    "published": "2026-12-18T15:58:00Z",
    "summary": "At the IDF's Gaza Division, Eisenkot confirmed the Board of Peace police course in Egypt but said he does not expect it to succeed. He repeated his pledge to dismantle Hamas's military and governing wings within 18 months.",
    "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg"
+  },
+  {
+   "title": "Nine reported killed in southern Lebanon as IDF retaliates for Hezbollah drone launches",
+   "url": "https://www.ynetnews.com/article/bykok7noze",
+   "source": "Ynet",
+   "published": "2026-09-07T12:32:57Z",
+   "summary": "A least killed in IDF strikes village of Kfar Reman, including terrorists identified as transporting weapons, according to the IDF; \"Steps were taken to minimize harm to bystanders",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
   },
   {
    "title": "Residents of West Bank's Kedumim warned to stay home following terror threat warning - report",
@@ -19,13 +27,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Two said killed by IDF in central Gaza’s Maghazi; no immediate comment from IDF",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLW5lQXVScTFmZWlJWlo0R3B4LU95b3oyc1JncThBSGZzYmF6T1pQa1ZXdkxOUWFNblNKRktxeGtrbkM4QzBGdXVmTTRIMDBVYmowMmVNU185eG1BUks2RzZ6aVlmeTZDbGJkT2xndlZTODFDTEVoQ2JtR0tjS3BEQkFBR1o0QVFLdFJMNVRWdFBLTkhaT0wtejE2ZlBhWjZJMHlEZmdwTnh3QUpfOWl4MDdjaWR3Y29pYlI2WF90ZkM",
-   "source": "Times of Israel",
-   "published": "2026-12-19T06:01:22Z",
-   "summary": ""
   },
   {
    "title": "Defense officials: Israel will reoccupy Gaza if needed to disarm Hamas - report",
@@ -80,14 +81,6 @@
    "source": "Times of Israel",
    "published": "2026-12-18T23:51:13Z",
    "summary": ""
-  },
-  {
-   "title": "Catherine Pollard floated as interim UN chief after 11 inconclusive Security Council polls",
-   "url": "https://www.jpost.com/international/article-918673",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T22:36:41Z",
-   "summary": "Israel is following the possibility of Pollard’s appointment as António Guterres’s term ends on December 31 with no successor agreed.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455"
   }
  ],
  "world": [
@@ -498,13 +491,6 @@
    ]
   },
   {
-   "title": "Nepal’s foreign minister to visit Israel, Syria after fatal IDF strike on UN peacekeepers",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnJMbXM5Y3ZqRGlsUTV3dmd4eE52U052TW9NMWZFNTVmNHFUbU5UaGtlNzNOZmZhQzlFTGNJODNtc3FET2pBQUdYWTFjWmRubG43YndfbU01R0VEWWZkU29qM2FvYzFwOTJwSVkwQUNnbUtkNE50VFUzMmdlNzJENWZSRjhfZWt3UGxpUEJwZHBFZkoybTRKR1VYZHI3S1Q5RHZZNjFqTWd1cGU0TWJ0eE9nbUo0Yk5UbjZ3SWJYTFNTZ3JfbzZ2em5JXzFkZw",
-   "source": "Times of Israel",
-   "published": "2026-12-18T08:15:48Z",
-   "summary": ""
-  },
-  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -544,7 +530,10 @@
    "source": "ABC News",
    "published": "2026-12-19T06:33:55Z",
    "summary": "The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding kill zone where drones fire on anything that moves, leaving its few remaining residents in peril",
-   "image": "https://s.abcnews.com/images/International/wirestory_9b87764335c5c5020e77283813c752ee_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/International/wirestory_9b87764335c5c5020e77283813c752ee_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -562,13 +551,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3M4UDl0WDlfVnE5NU9NN1pTY3IyVEFRUEFYNkZJVjE5dG5OamdTYlkyaWpPU1ZmcTJDalpOVDQwcXhsUFQ0NmFBdlJ0dEdEcDZHS2ZSTmp0VWdKVVBuNjA5MmhFVWpTd015YXdlOEREcDd2Z3pldXVBS2lHTHExQnVqS0tabXFYTG05Umdn",
    "source": "CNN",
    "published": "2026-12-19T05:00:21Z",
-   "summary": ""
-  },
-  {
-   "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw",
-   "source": "AP News",
-   "published": "2026-12-18T15:51:00Z",
    "summary": ""
   },
   {
@@ -625,6 +607,13 @@
    "published": "2026-12-17T00:37:15Z",
    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/16/fc2df0e0-b972-47fc-984e-9319cce99b23/thumbnail/1200x630/6460deb89ac355e3a8c7921913ca6934/gettyimages-2309502808.jpg"
+  },
+  {
+   "title": "Little clarity on whether China and US will cooperate on AI ‘guardrails’ following Trump and Xi’s dinner",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtblNjTjR2bEt5RTh3SWo3SW9KUWZ5T0xHaXYwaFFpQ2xRWUN4Nm4zU0ZTT1RxQ0dtWWQ0TWpUMFRVQ3BPazVfOTJjdWIxMWNwRmVWVXBuaGRmQlpoQkVkdHpacFVxakFpbmgzZVFrT0NTVm8yT0hZ",
+   "source": "CNN",
+   "published": "2026-12-16T13:16:23Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1491,11 +1480,10 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T08:12:31Z",
+ "hazardsAt": "2026-12-19T08:28:18Z",
  "warnings": [],
- "checked": "2026-12-19T08:12:31Z",
+ "checked": "2026-12-19T08:28:18Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
