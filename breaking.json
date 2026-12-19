@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:00:17Z",
+ "updated": "2026-12-19T17:16:14Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -164,9 +164,15 @@
    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
    "also": [
-    "CBS News",
-    "AP News"
+    "CBS News"
    ]
+  },
+  {
+   "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg",
+   "source": "AP News",
+   "published": "2026-12-19T16:44:00Z",
+   "summary": ""
   },
   {
    "title": "France deploys 70,000 police and imposes restrictions on cost of living protests",
@@ -206,14 +212,6 @@
    "published": "2026-12-19T09:00:00Z",
    "summary": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like…",
    "image": "https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-  },
-  {
-   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-   "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
-   "source": "CBC News",
-   "published": "2026-12-19T09:00:00Z",
-   "summary": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence…",
-   "image": "https://i.cbc.ca/ais/fd56514a-502a-4d4c-82ab-6a0e4fc0ce95,1797630720691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
   }
  ],
  "trump": [
@@ -517,11 +515,14 @@
  ],
  "turkey": [
   {
-   "title": "Syria, Nepal push for independent UN probe of errant Israeli fire that killed 4 peacekeepers",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yTTRsZklzMHZmZkQ2QmxYZ3BSczFja2JqQ1R0dFRKbnM1UHNCeHdwdURkVzFSMmV6bFZ4NHFkeVc5WFVIbTQtLVhWdmVacWhWeHRlQmpjaXJ5ZVdUT2NtNFdTOWtGbzQ",
-   "source": "Times of Israel",
-   "published": "2026-12-19T01:03:55Z",
-   "summary": ""
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzFzSnZjOGhWT1hzN010NnBmbTNOMU0zVTYybVZxT1VNX3Q2TklJTE14VTBid2kyWWtEay1qbFdEbHFLRTROZ3hnMGhXblg4QTBmYkVIeEVzMEdwODFVdGliTy1hU24wNEFVNHJtR1pwUE1WMktlSU9sa2lzSGhRa21XVDUxdw",
+   "source": "CNN",
+   "published": "2026-12-19T14:51:20Z",
+   "summary": "",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
@@ -530,6 +531,14 @@
    "published": "2026-12-18T11:49:16Z",
    "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
+  },
+  {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -1554,7 +1563,7 @@
  ],
  "hazardsAt": "2026-12-19T16:44:25Z",
  "warnings": [],
- "checked": "2026-12-19T17:00:17Z",
+ "checked": "2026-12-19T17:16:14Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
