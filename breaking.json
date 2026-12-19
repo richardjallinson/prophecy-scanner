@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:36:41Z",
+ "updated": "2026-12-19T00:56:02Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -198,6 +198,14 @@
  ],
  "trump": [
   {
+   "title": "'Broligarchy' of tech billionaires wielding power gets pushback from public and Congress",
+   "url": "https://www.nbcnews.com/video/-broligarchy-of-tech-billionaires-wielding-power-gets-pushback-from-public-and-congress-275558981691",
+   "source": "NBC News",
+   "published": "2026-12-19T00:42:06Z",
+   "summary": "Tech billionaires who backed President Trump have hit setbacks, with Jensen Huang's scandal being the latest blow to the group. Now, Democrats promise checks on the \"broligarchy\" when they return to power in Congress. NBC News' Yasmin…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797640920022_now_hallie_broligarchy_rech_billionaires_261218_S3_1920x1080-hxmy31.jpg"
+  },
+  {
    "title": "Trump administration claims Jack Smith needs DOJ permission to publish book",
    "url": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
    "source": "NBC News",
@@ -212,14 +220,6 @@
    "published": "2026-12-18T23:07:39Z",
    "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-   "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
-   "source": "NBC News",
-   "published": "2026-12-18T22:00:00Z",
-   "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
   },
   {
    "title": "First lawsuits filed seeking more Epstein records under new law",
@@ -487,14 +487,6 @@
    "image": "https://static.dw.com/image/80229722_6.jpg"
   },
   {
-   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
-   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
-   "source": "NBC News",
-   "published": "2026-12-18T12:33:56Z",
-   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg"
-  },
-  {
    "title": "Taiwan receives 3 more delayed US fighter jets",
    "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
    "source": "ABC News",
@@ -535,6 +527,14 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
   },
   {
+   "title": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
+   "url": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
+   "source": "NBC News",
+   "published": "2026-12-17T00:43:28Z",
+   "summary": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg"
+  },
+  {
    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
    "source": "CBS News",
@@ -545,12 +545,12 @@
  ],
  "ai": [
   {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "source": "BBC News",
-   "published": "2026-12-17T02:23:09Z",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
+   "title": "The Nvidia scandal is coming for the Trump administration",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "source": "NPR",
+   "published": "2026-12-18T23:07:39Z",
+   "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
@@ -561,14 +561,15 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
   },
   {
-   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
-   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
-   "source": "NBC News",
-   "published": "2026-12-18T12:33:56Z",
-   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797597231544_tdy_news_7a_nobles_lutnik_huang_nvidia_261218_S3_1920x1080-2250ds.jpg",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "source": "BBC News",
+   "published": "2026-12-17T02:23:09Z",
+   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
    "also": [
-    "CBS News"
+    "CBS News",
+    "NBC News"
    ]
   },
   {
@@ -1384,7 +1385,7 @@
  ],
  "hazardsAt": "2026-12-18T17:40:40Z",
  "warnings": [],
- "checked": "2026-12-19T00:36:41Z",
+ "checked": "2026-12-19T00:56:02Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
