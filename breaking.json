@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:23:22Z",
+ "updated": "2026-12-19T23:39:12Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -704,9 +704,6 @@
    "source": "CBS News",
    "published": "2026-12-19T01:06:18Z",
    "summary": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
-   "also": [
-    "CNN"
-   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/cb2b422b-0f08-4adf-8916-0635693ea700/thumbnail/1200x630/213b04dd692fa64054dc406518d8fc59/cbsn-fusion-trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal-thumbnail.jpg"
   },
   {
@@ -821,9 +818,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): AP's year review lists AI agents hacking other organisations. ([AP](https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -1526,9 +1520,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T22:51:36Z",
+ "hazardsAt": "2026-12-19T23:39:12Z",
  "warnings": [],
- "checked": "2026-12-19T23:23:22Z",
+ "checked": "2026-12-19T23:39:12Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
