@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:24:24Z",
+ "updated": "2026-12-19T15:40:07Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Israeli Arab leaders demand urgent international protection amid wave of racist attacks",
+   "url": "https://www.jpost.com/israel-news/article-918669",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T20:10:47Z",
+   "summary": "“We have reached a point where we are a community in danger, and we demand international protection,” committee chairman and former Balad MK Dr. Jamal Zahalka said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_768,w_1024/751449",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Eisenkot supports southern Lebanon withdrawal in parallel with Hezbollah disarmament - report",
@@ -101,14 +112,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "'The French Intifada': Israeli journalist goes undercover to explore radical Islam in France",
-   "url": "https://www.jpost.com/diaspora/article-918601",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T10:30:45Z",
-   "summary": "DIASPORA AFFAIRS: Veteran Israeli journalist Zvi Yehezkeli provides a glimpse into the complexities of antisemitism, radical Islam, and Jewish life in contemporary France.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1313,w_1969/751355"
   }
  ],
  "world": [
@@ -126,9 +129,6 @@
    "source": "CBS News",
    "published": "2026-12-19T15:02:51Z",
    "summary": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
   },
   {
@@ -146,13 +146,6 @@
    "published": "2026-12-19T13:17:43Z",
    "summary": "Pope Leo’s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-gaza-nd-72d48d.jpg"
-  },
-  {
-   "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVlJdXZvTTduRjNOa3dzWW91TzNuZnVuZE1oc3J4cWZfX0NSdnk4NUZTc0s0SWFqYzVZaGpKbURLX1lqa2NNa0VvQVJ1Y2NFdERLSElGOUZpaF9rQWhISXZZc3J6dEFianhWUDVic0FrdFRHTDFla3E1MHV0OTNndXpDVFpEZWdScldwRmozenBqZENxeGJlbERESzVnb1R4azlmSmhJTEc4dHFa",
-   "source": "AP News",
-   "published": "2026-12-19T13:57:05Z",
-   "summary": ""
   },
   {
    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -209,6 +202,14 @@
    "published": "2026-12-19T09:00:00Z",
    "summary": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence…",
    "image": "https://i.cbc.ca/ais/fd56514a-502a-4d4c-82ab-6a0e4fc0ce95,1797630720691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+  },
+  {
+   "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+   "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390",
+   "source": "DW",
+   "published": "2026-12-19T07:24:00Z",
+   "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+   "image": "https://static.dw.com/image/76757339_6.jpg"
   }
  ],
  "trump": [
@@ -366,7 +367,7 @@
    "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783",
    "source": "DW",
    "published": "2026-12-18T17:33:00Z",
-   "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+   "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
    "image": "https://static.dw.com/image/80264812_6.jpg"
   },
   {
@@ -398,6 +399,9 @@
    "source": "DW",
    "published": "2026-12-17T14:54:00Z",
    "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+   "also": [
+    "AP News"
+   ],
    "image": "https://static.dw.com/image/80255143_6.jpg"
   }
  ],
@@ -543,14 +547,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
   },
   {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
-  },
-  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -593,6 +589,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG",
+   "source": "AP News",
+   "published": "2026-12-19T14:04:00Z",
+   "summary": ""
+  },
+  {
    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
    "source": "BBC News",
@@ -625,10 +628,7 @@
    "source": "ABC News",
    "published": "2026-12-19T09:50:15Z",
    "summary": "The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding kill zone where drones fire on anything that moves, leaving its few remaining residents in peril",
-   "image": "https://s.abcnews.com/images/International/wirestory_9b87764335c5c5020e77283813c752ee_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_9b87764335c5c5020e77283813c752ee_16x9_1600.jpg"
   },
   {
    "title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
@@ -668,13 +668,6 @@
    "published": "2026-12-17T13:03:17Z",
    "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
-  },
-  {
-   "title": "U.S. and China working to extend trade truce, Beijing says",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
-   "source": "NBC News",
-   "published": "2026-12-17T10:21:32Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -1560,10 +1553,11 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T15:24:24Z",
+ "hazardsAt": "2026-12-19T15:40:07Z",
  "warnings": [],
- "checked": "2026-12-19T15:24:24Z",
+ "checked": "2026-12-19T15:40:07Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
