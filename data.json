@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:55:23+00:00",
+ "updated": "2026-12-19T23:53:06+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2267,6 +2267,59 @@
     "why": "Military planners are reported reviewing options against Cuba as pressure on its leaders grows."
    },
    "id": "2026-12-19-0654"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "change": 0,
+   "day": "Dec 19",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sat Dec 19, 6:52 PM EST",
+   "reading": 67,
+   "reason": "Thousands rallied in Tel Aviv against the Eisenkot government. Netanyahu, speaking from a nearby spot for security reasons, vowed to fight it everywhere. A Jerusalem Post report, not yet confirmed, says Trump pressed for Tuesday's Mar-a-Lago meeting, with Saudi normalization on the agenda. A government under siege at home is still the one that would have to sign. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Matthew 12:25",
+    "story": "Thousands of anti-government protesters rally in Tel Aviv",
+    "text": "Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand",
+    "why": "Israel's streets are split over the new government, and the former prime minister vows to fight it everywhere."
+   },
+   "id": "2026-12-19-1852"
   }
  ],
  "headlines": [
@@ -7634,6 +7687,190 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/shin-bet-said-to-oppose-netanyahu-addressing-saturday-night-tel-aviv-rally-from-main-stage-due-to-security-concerns/",
    "watch": [],
    "id": "2026-12-19-0654-7"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Thousands of anti-government protesters rally in Tel Aviv",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-19T23:09:39Z",
+   "rank": 1,
+   "source": "CBS News",
+   "summary": "Right-wing protesters held their largest rally yet against Prime Minister Gadi Eisenkot's new government on Saturday night in central Tel Aviv, as authorities stepped up security.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+   "watch": [],
+   "id": "2026-12-19-1852-1"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Liberman seeks to expand Israel's missile capabilities amid concerns over future wars with Iran",
+   "markers": [],
+   "published": "2026-12-19T16:02:31Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "A German deal worth some €7 billion for Elbit rockets gives a glimpse of the cost, as critics question why the IDF needs a third missile framework.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918695",
+   "watch": [],
+   "id": "2026-12-19-1852-10"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Trump pushed for early Eisenkot meeting as Iran, Gaza, Saudi normalization top agenda - report",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida",
+   "published": "2026-12-19T12:48:55Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "According to a report cited by the Jerusalem Post, Eisenkot wanted a January meeting but Trump pressed for sooner, so they meet Tuesday at Mar-a-Lago with Iran, Gaza and Saudi normalization on the agenda.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918690",
+   "watch": [],
+   "id": "2026-12-19-1852-2"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "lat": 16.89,
+   "lon": 42.55,
+   "markers": [],
+   "place": "Jazan, Saudi Arabia",
+   "published": "2026-12-19T15:59:54Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "The Iran-aligned Houthis claimed strikes on power stations in Jazan, including one in Al Madaya they said they hit for a second time. The claim has not been independently confirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-918696",
+   "watch": [],
+   "id": "2026-12-19-1852-3"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Second Google engineer quits and warns of 'AI Chernobyl'",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "rank": 4,
+   "source": "Yahoo News",
+   "summary": "A second Google AI engineer has resigned publicly this month, warning the industry's pace risks an 'AI Chernobyl'; an earlier Google veteran quit over the pace of AI and military work.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://tech.yahoo.com/ai/articles/second-google-engineer-quits-warns-170820458.html",
+   "watch": [],
+   "id": "2026-12-19-1852-4"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+   "lat": 44.2,
+   "lon": 29,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Black Sea, off Romania",
+   "published": "2026-12-19T21:43:58Z",
+   "rank": 5,
+   "source": "CBC News",
+   "summary": "Romanian President Nicusor Dan said Russia was responsible for drone attacks on three commercial vessels in the Black Sea, amid concern Moscow may seek escalation with Europe.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
+   "watch": [],
+   "id": "2026-12-19-1852-5"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+   "lat": 23.11,
+   "lon": -82.37,
+   "markers": [],
+   "place": "Havana, Cuba",
+   "published": "2026-12-19T22:20:01Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "UN Ambassador Mike Waltz said Cubans would be better off if the US intervened, adding \"it's not just military action\" and pointing to the charges against Raúl Castro.",
+   "topic": "Cuba",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+   "watch": [],
+   "id": "2026-12-19-1852-6"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-19T20:22:28Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and vowed to fight the new government everywhere.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
+   "watch": [],
+   "id": "2026-12-19-1852-7"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
+   "markers": [],
+   "published": "2026-12-19T18:07:37Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Riot police freed the Knesset speaker after protesters surrounded his relatives' home; worshipers reportedly left a synagogue when he arrived for morning prayers.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
+   "watch": [],
+   "id": "2026-12-19-1852-8"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Israeli intel fed US assessment of Iranian dirty bomb, chemical threat to Washington - report",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [],
+   "place": "Washington, DC",
+   "published": "2026-12-19T20:28:17Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "A report says Israeli intelligence fed a US assessment of an Iranian dirty-bomb and chemical threat; the Pentagon pressed the FBI on Iran-linked suspects and the Secret Service changed protocols.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/international/article-918708",
+   "watch": [],
+   "id": "2026-12-19-1852-9"
   }
  ],
  "signs": [
@@ -9185,6 +9422,69 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/",
    "watch": [],
    "id": "2026-12-19-0654-s3"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "kind": "sign",
+   "lat": 16.89,
+   "lon": 42.55,
+   "markers": [],
+   "place": "Jazan, Saudi Arabia",
+   "published": "2026-12-19T15:59:54Z",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "The Houthis claimed strikes on power stations in Saudi Arabia's Jazan region; not independently confirmed.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-918696",
+   "watch": [],
+   "id": "2026-12-19-1852-s1"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+   "kind": "sign",
+   "lat": 44.2,
+   "lon": 29,
+   "markers": [],
+   "place": "Black Sea, off Romania",
+   "published": "2026-12-19T21:43:58Z",
+   "rank": 2,
+   "source": "CBC News",
+   "summary": "Romania's president blamed Russia for drone attacks on three commercial vessels in the Black Sea.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
+   "watch": [],
+   "id": "2026-12-19-1852-s2"
+  },
+  {
+   "at": "2026-12-19T23:52:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-19-1852",
+   "digestLabel": "Sat Dec 19, 6:52 PM EST · Evening",
+   "headline": "Twenty right-wing rioters arrested in violent pro-Netanyahu protests, dozens of police injured",
+   "kind": "sign",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-19T15:53:49Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Twenty rioters were arrested and at least 10 officers injured; police used a water cannon, stun grenades and mounted units.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918694",
+   "watch": [],
+   "id": "2026-12-19-1852-s3"
   }
  ],
  "topics": [
