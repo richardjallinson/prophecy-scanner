@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:52:49Z",
+ "updated": "2026-12-19T03:12:22Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -148,6 +148,14 @@
    "image": "https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B"
   },
   {
+   "title": "12/18: CBS Evening News",
+   "url": "https://www.cbsnews.com/video/121826-cbs-evening-news/",
+   "source": "CBS News",
+   "published": "2026-12-18T23:30:00Z",
+   "summary": "Mangione sentenced to 35 years in prison; 3 arrests made in camping trip fatal shooting.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/a3713cc0-0beb-4036-bf35-6ab59ecc9dce/thumbnail/1200x630/3f8543c4ba425011ed6749316c03f6db/en-thumb-1218.jpg"
+  },
+  {
    "title": "12/18: The Takeout with Major Garrett",
    "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
    "source": "CBS News",
@@ -186,14 +194,6 @@
    "published": "2026-12-18T18:38:47Z",
    "summary": "Bangkok firefighter Pinyo Pukpinyo has caught snakes for 23 years and now takes about 250 calls a day. He also teaches residents how to stay safe and releases the snakes far from the city. NBC News' Janis Mackey Frayer reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797619121798_now_daily_a_frayer_thailand_snakes_261218_S3_1920x1080-g37sfd.jpg"
-  },
-  {
-   "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-   "source": "CBS News",
-   "published": "2026-12-18T18:12:00Z",
-   "summary": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/653d5599-a253-4543-b2db-7b16ae38e330/thumbnail/1200x630/cb622b027dcff5046e97567bdc9a1f8f/gettyimages-2305348672.jpg"
   }
  ],
  "trump": [
@@ -442,14 +442,6 @@
    "published": "2026-12-17T19:32:00Z",
    "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
    "image": "https://static.dw.com/image/80245772_6.jpg"
-  },
-  {
-   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "source": "CBS News",
-   "published": "2026-12-15T17:30:29Z",
-   "summary": "Turkey has been banned from the F-35 program since 2019.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/c41d5c2b-190b-4e9b-aa47-391629c241c0/thumbnail/1200x630g2/b60ec68fc5077e7a7598d8efba66e951/ap26349095176393.jpg"
   }
  ],
  "temple": [
@@ -1397,7 +1389,7 @@
  ],
  "hazardsAt": "2026-12-18T17:40:40Z",
  "warnings": [],
- "checked": "2026-12-19T02:52:49Z",
+ "checked": "2026-12-19T03:12:22Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
