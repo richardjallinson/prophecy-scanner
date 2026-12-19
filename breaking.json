@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:35:59Z",
+ "updated": "2026-12-19T06:51:59Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -10,12 +10,15 @@
    "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg"
   },
   {
-   "title": "Kedumim West Bank residents warned to stay home after warning of planned terror attack - report",
+   "title": "Residents of West Bank's Kedumim warned to stay home following terror attack warning - report",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918684",
    "source": "Jerusalem Post",
    "published": "2026-12-19T06:32:35Z",
-   "summary": "The IDF later announced that proactive operations are being conducted across the region in an effort to prevent terror activity from targeting Israeli civilians.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556"
+   "summary": "The IDF disputed the claim that any specific instructions were given and asked the public to refrain from sharing unofficial reports that could undermine its efforts in the area.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Two said killed by IDF in central Gaza’s Maghazi; no immediate comment from IDF",
@@ -23,14 +26,6 @@
    "source": "Times of Israel",
    "published": "2026-12-19T06:01:22Z",
    "summary": ""
-  },
-  {
-   "title": "Foreign photojournalist says Israel Police did not fully investigate West Bank settler attack",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918639",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T11:40:59Z",
-   "summary": "“When I was at the police station, I saw photographs on the wall of the people who did this. I see them all the time in the settlements, but nothing is being done about them,\" Levine said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3541,w_5312/742517"
   },
   {
    "title": "Defense officials: Israel will reoccupy Gaza if needed to disarm Hamas - report",
@@ -92,6 +87,14 @@
    "source": "Times of Israel",
    "published": "2026-12-18T23:51:13Z",
    "summary": ""
+  },
+  {
+   "title": "Catherine Pollard floated as interim UN chief after 11 inconclusive Security Council polls",
+   "url": "https://www.jpost.com/international/article-918673",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T22:36:41Z",
+   "summary": "Israel is following the possibility of Pollard’s appointment as António Guterres’s term ends on December 31 with no successor agreed.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455"
   }
  ],
  "world": [
@@ -195,13 +198,6 @@
  ],
  "trump": [
   {
-   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0",
-   "source": "CNN",
-   "published": "2026-12-19T05:00:20Z",
-   "summary": ""
-  },
-  {
    "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
    "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
    "source": "NBC News",
@@ -241,6 +237,13 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXFhX1pZcFljYXB5RzFhQi1DWWRRZzEzZEo1RVU4Y0xvanlQcjlJelV5d0RZeHBFNloyam0yYXRFaGg1d1paZzROTGhQVjljU01zb1ZfV0RoOEdpdjQ3aE1OWWNzQ21QUWdZdlhKOGVnNFlPdXMyemh5MUhUNy05bDlnLXBPM2dfNjIw",
    "source": "CNN",
    "published": "2026-12-19T01:14:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ",
+   "source": "Politico",
+   "published": "2026-12-19T00:15:00Z",
    "summary": ""
   },
   {
@@ -312,13 +315,6 @@
    "summary": ""
   },
   {
-   "title": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0",
-   "source": "CNN",
-   "published": "2026-12-19T05:00:20Z",
-   "summary": ""
-  },
-  {
    "title": "Iran-backed militia rejects weapons confiscations, defying Iraqi prime minister",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORzNZcklTZERNbDI0SVFGeDhNaXl6RmdlMmRvWl93dnA3SzRGYWFSTGE5bmptS0NENE0wb0N0RkpuVU5Pa2RSMnRHWTR4MjFIVGJqRC1sdWt3bWtSTzBZUTNSdlRYV2o1ZHZpUEEzWWY3cDhHNzFGeFNXVEpqOV8xdlp4X051dExVNm5lekxIN09fRlkxQi13SEZPdk4tMEFXQ0xzMXViZENEU1hUYU1zUmlCTzNTUVE3NmV3Sl8xaWFKdw",
    "source": "Times of Israel",
@@ -357,12 +353,11 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
-   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
-   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
-   "source": "ABC News",
-   "published": "2026-12-17T20:42:57Z",
-   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
-   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
+   "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ",
+   "source": "CNN",
+   "published": "2026-12-18T00:02:32Z",
+   "summary": ""
   },
   {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
@@ -510,12 +505,11 @@
    ]
   },
   {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
+   "title": "Nepal’s foreign minister to visit Israel, Syria after fatal IDF strike on UN peacekeepers",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnJMbXM5Y3ZqRGlsUTV3dmd4eE52U052TW9NMWZFNTVmNHFUbU5UaGtlNzNOZmZhQzlFTGNJODNtc3FET2pBQUdYWTFjWmRubG43YndfbU01R0VEWWZkU29qM2FvYzFwOTJwSVkwQUNnbUtkNE50VFUzMmdlNzJENWZSRjhfZWt3UGxpUEJwZHBFZkoybTRKR1VYZHI3S1Q5RHZZNjFqTWd1cGU0TWJ0eE9nbUo0Yk5UbjZ3SWJYTFNTZ3JfbzZ2em5JXzFkZw",
+   "source": "Times of Israel",
+   "published": "2026-12-18T08:15:48Z",
+   "summary": ""
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -887,57 +881,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.8,
-     -11.3
-    ],
-    [
-     -165.5,
-     -11.8
-    ],
-    [
-     -165.2,
-     -11.4
-    ],
-    [
-     -165.7,
-     -10.5
-    ],
-    [
-     -165.9,
-     -10.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-TC-1001353",
@@ -1504,9 +1448,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T06:35:59Z",
+ "hazardsAt": "2026-12-19T06:51:59Z",
  "warnings": [],
- "checked": "2026-12-19T06:35:59Z",
+ "checked": "2026-12-19T06:51:59Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
