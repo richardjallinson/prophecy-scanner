@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:47:32Z",
+ "updated": "2026-12-19T09:48:39Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -353,6 +353,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
+   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "source": "ABC News",
+   "published": "2026-12-17T20:42:57Z",
+   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
+   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
+  },
+  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
    "source": "DW",
@@ -493,6 +501,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -1497,9 +1513,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T09:47:32Z",
+ "hazardsAt": "2026-12-19T09:48:39Z",
  "warnings": [],
- "checked": "2026-12-19T09:47:32Z",
+ "checked": "2026-12-19T09:48:39Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
