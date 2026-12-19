@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:28:09Z",
+ "updated": "2026-12-19T16:44:25Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T07:25:29Z",
+   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5760,w_8640/751394"
   },
   {
    "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says",
@@ -51,7 +59,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-19T15:53:49Z",
    "summary": "Organizers requested a permit for 15,000 people, but police expect a larger crowd and will close major roads from 6:30 p.m.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3583,w_5374/751362"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3583,w_5374/751362",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israeli Arab leaders demand urgent international protection amid wave of racist attacks",
@@ -105,14 +116,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Trump pushed for early Eisenkot meeting as Iran, Gaza, Saudi normalization top agenda - report",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918690",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T12:48:55Z",
-   "summary": "Eisenkot initially sought a January meeting, according to the report, while Trump pushed for a more urgent timeframe, so the meeting was scheduled for Tuesday at Mar-a-Lago in Florida.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1289/751260"
   }
  ],
  "world": [
@@ -255,6 +258,14 @@
    ]
   },
   {
+   "title": "Vance’s 2028 audition comes to a head today",
+   "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+   "source": "Politico",
+   "published": "2026-12-19T12:00:00Z",
+   "summary": "He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest.",
+   "image": "https://static.politico.com/fb/1a/2976fb0744d1b15f26a4d66058b8/vance-192-9.jpg"
+  },
+  {
    "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
    "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
    "source": "NBC News",
@@ -312,14 +323,6 @@
    "published": "2026-12-17T14:34:00Z",
    "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
-  },
-  {
-   "title": "Supreme Court agrees to hear Trump's appeal against $83m E Jean Carroll verdict over sex assault claim",
-   "url": "https://news.sky.com/story/supreme-court-agrees-to-hear-trumps-appeal-against-83m-e-jean-carroll-verdict-13624485",
-   "source": "Sky News",
-   "published": "2026-12-16T14:05:00Z",
-   "summary": "The Supreme Court has agreed to hear an appeal of an $83m (£65m) defamation verdict won by writer E Jean Carroll after she accused Donald Trump of sexually assaulting her decades ago.",
-   "image": "https://e3.365dm.com/26/07/1920x1080/skynews-carroll-trump_7297628.jpg?20260714180422"
   }
  ],
  "iran": [
@@ -991,7 +994,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001355",
@@ -1007,7 +1204,65 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26"
+   "name": "KAANI-26",
+   "track": [
+    [
+     80.8,
+     3.6
+    ],
+    [
+     80.1,
+     3.4
+    ],
+    [
+     79.6,
+     3.3
+    ],
+    [
+     79.1,
+     2.8
+    ],
+    [
+     78.9,
+     1.4
+    ],
+    [
+     78.1,
+     1.4
+    ],
+    [
+     77.3,
+     1.4
+    ],
+    [
+     76.5,
+     1.5
+    ],
+    [
+     75.4,
+     1.5
+    ],
+    [
+     74.3,
+     1.5
+    ],
+    [
+     73.7,
+     1.9
+    ],
+    [
+     72.8,
+     2.1
+    ],
+    [
+     71.3,
+     2.4
+    ],
+    [
+     69.7,
+     2.8
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1290,9 +1545,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T16:28:09Z",
+ "hazardsAt": "2026-12-19T16:44:25Z",
  "warnings": [],
- "checked": "2026-12-19T16:28:09Z",
+ "checked": "2026-12-19T16:44:25Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
