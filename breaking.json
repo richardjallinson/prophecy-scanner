@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:15:10Z",
+ "updated": "2026-12-19T05:31:04Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -25,7 +25,7 @@
    "summary": ""
   },
   {
-   "title": "Trump admin advances nearly $7b. in offensive arms to Israel over Democratic pushback",
+   "title": "Trump admin advances nearly $7b. in offensive arms to Israel over Democratic pushback - report",
    "url": "https://www.jpost.com/international/article-918679",
    "source": "Jerusalem Post",
    "published": "2026-12-19T03:01:01Z",
@@ -140,13 +140,6 @@
    "summary": ""
   },
   {
-   "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw",
-   "source": "AP News",
-   "published": "2026-12-19T03:46:00Z",
-   "summary": ""
-  },
-  {
    "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
    "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
    "source": "Sky News",
@@ -156,6 +149,13 @@
    "also": [
     "CBC News"
    ]
+  },
+  {
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy",
+   "source": "AP News",
+   "published": "2026-12-19T01:56:00Z",
+   "summary": ""
   },
   {
    "title": "Hundreds in Gambia mark International Migrants Day",
@@ -192,15 +192,20 @@
  ],
  "trump": [
   {
-   "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-   "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+   "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+   "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
    "source": "NBC News",
-   "published": "2026-12-19T00:56:54Z",
-   "summary": "Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-   "also": [
-    "CBS News"
-   ]
+   "published": "2026-12-19T05:11:39Z",
+   "summary": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797657094136_now_mtp_short_dem_voters_survey_261218_S3_1920x1080-nh2i21.jpg"
+  },
+  {
+   "title": "Nvidia board offers Congress new details on why Huang was rehired",
+   "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+   "source": "CBS News",
+   "published": "2026-12-19T01:42:28Z",
+   "summary": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg"
   },
   {
    "title": "Judge orders Trump administration to reinstate grants targeting blue state",
@@ -282,14 +287,6 @@
    "published": "2026-12-18T02:38:57Z",
    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-  },
-  {
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "source": "Sky News",
-   "published": "2026-12-17T14:34:00Z",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -340,37 +337,12 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
-   "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ",
-   "source": "CNN",
-   "published": "2026-12-18T00:02:32Z",
-   "summary": ""
-  },
-  {
-   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
-   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
-   "source": "ABC News",
-   "published": "2026-12-17T20:42:57Z",
-   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
-   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
-  },
-  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
    "source": "DW",
    "published": "2026-12-17T14:54:00Z",
    "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://static.dw.com/image/80255143_6.jpg"
-  },
-  {
-   "title": "Trump says he’s ‘proud’ of Iran war, despite effect on oil prices",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVRtV1NQM3d3QXlyeHd6SVhSQkVnY01jSmhxUzU4UmVwYnRKaVhMd1QwNDNYNVpfbDZNOFdFMzNPS0JtQTZtdzJuUW53cFVCMXJfcTE4a1RxUHVpbWhlTUtrS2trZEJZUzdtRFNUeWJMaVVOLXVjQUd6bld4RkJGZWtXdE5CaDRzVlNqZnVod0RGS0Vp",
-   "source": "CNN",
-   "published": "2026-12-15T19:18:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -440,6 +412,13 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/b8b95efa-cb98-4d0a-840b-2d7e4b678b3c/thumbnail/1200x630/bc3af006cae736b510921bf613e078c8/screenshot-2026-12-18-at-10-27-06-pm.png"
   },
   {
+   "title": "Could the US military target Cuba?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkFzX3RfSTV1YnA5SjZ6SjhDZFBpcWJ1a0NPSC1iaGM5bUVxRUhPOGJHaFBlSF93UEZfcEFKNmdGM3dDbGFhdVdvbEY1SWpOZ1ZkdEY0NHp2VXpNWVhkUWt1TnBXbVBQZkpYNmhpblE5QzJvVFVuLTJ5RDBRWXdTRllNdjEzcHI2cHFhdlNLckdBVWpQVjJhaw",
+   "source": "CNN",
+   "published": "2026-12-18T23:58:00Z",
+   "summary": ""
+  },
+  {
    "title": "Why a US operation in Cuba may not be as clean as the Venezuela raid",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5va2VYTE9JUG9ac1VYZF84TjA4ME83b0F1aTZYQVVRU3JOdnZ4ekRTQ0NBb0JxSVdWTWx5R010X1o1a1FOWmExcFF6aTYwWXpVM0hCZUxiSXI1c3pScXducG5wOFM1VV9XenpDMHZhRnFJdjVnR0psek9n",
    "source": "CNN",
@@ -447,21 +426,15 @@
    "summary": ""
   },
   {
-   "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k",
-   "source": "AP News",
-   "published": "2026-12-18T21:31:37Z",
-   "summary": ""
-  },
-  {
-   "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
-   "source": "Politico",
-   "published": "2026-12-18T19:05:00Z",
-   "summary": "",
+   "title": "Judge rules holding ICE detainees at Guantanamo is illegal",
+   "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
+   "source": "CBS News",
+   "published": "2026-12-18T18:35:36Z",
+   "summary": "A federal judge on Friday ruled that the Trump administration's effort to hold ICE detainees at the naval base in Guantanamo Bay, Cuba, is illegal.",
    "also": [
-    "CNN"
-   ]
+    "AP News"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/07/08/d41d5ed0-5c0e-4b25-919e-169315bb34bd/thumbnail/1200x630g4/c5bc9f693e6b8b4a49f45b4272b9b82e/ap25029711132301.jpg"
   },
   {
    "title": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -478,20 +451,6 @@
    "published": "2026-12-17T09:21:11Z",
    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7640x5093+0+0/resize/7640x5093!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F93%2F81ef1d0441ebabade33bc4a2cee5%2Fgettyimages-2276690657.jpg"
-  },
-  {
-   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2VQeFd6QnZmNjI1YlNSY054X1hSWXJXbDROUVZLV0JpZXlFNWZRU3VrLWt3c1VRbUVteW9Senh4NG5KdXNEX2s4TFhEemtOdTFmUlRRbXRvQ2tmbFF3bURyVlhUS2l4NkRGZFZhellEOUd1akl4UEp6OU1uandPeFFwMGx4enZ4THpLcDBNV05MaTV1aUhOTg",
-   "source": "AP News",
-   "published": "2026-12-16T17:11:00Z",
-   "summary": ""
-  },
-  {
-   "title": "U.S. military plans to send troops to Guantanamo Bay in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbTRCdWVFb2JQMW8yR2UxVnZ2cFdOZnBMTXMzRy1VZjI3anhBczFUVzFDVFlKeUk5WjhzREJoT21DWmlMUHY1ekUyekh5d3RzUkZGYnVXOFgydlhtUHFnMUY3YjZtd1hvREFybndWNE9GU0lZOTVJdjFjcVJuU3NPbXoxWUxkV3Z2X21sbzlJWHFDODBaOEdRWjE2Q1N1Ym1uaXFmMQ",
-   "source": "NBC News",
-   "published": "2026-12-16T00:03:38Z",
-   "summary": ""
   }
  ],
  "turkey": [
@@ -507,12 +466,11 @@
    ]
   },
   {
-   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-   "source": "ABC News",
-   "published": "2026-12-18T07:27:03Z",
-   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
-   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
+   "title": "Nepal’s foreign minister to visit Israel, Syria after fatal IDF strike on UN peacekeepers",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnJMbXM5Y3ZqRGlsUTV3dmd4eE52U052TW9NMWZFNTVmNHFUbU5UaGtlNzNOZmZhQzlFTGNJODNtc3FET2pBQUdYWTFjWmRubG43YndfbU01R0VEWWZkU29qM2FvYzFwOTJwSVkwQUNnbUtkNE50VFUzMmdlNzJENWZSRjhfZWt3UGxpUEJwZHBFZkoybTRKR1VYZHI3S1Q5RHZZNjFqTWd1cGU0TWJ0eE9nbUo0Yk5UbjZ3SWJYTFNTZ3JfbzZ2em5JXzFkZw",
+   "source": "Times of Israel",
+   "published": "2026-12-18T08:15:48Z",
+   "summary": ""
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -708,13 +666,6 @@
    "published": "2026-12-17T09:26:44Z",
    "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg"
-  },
-  {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
-   "summary": ""
   },
   {
    "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
@@ -1508,10 +1459,12 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T05:15:10Z",
+ "hazardsAt": "2026-12-19T05:31:04Z",
  "warnings": [],
- "checked": "2026-12-19T05:15:10Z",
+ "checked": "2026-12-19T05:31:04Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
