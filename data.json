@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:55:58+00:00",
+ "updated": "2026-12-19T11:55:23+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2214,6 +2214,59 @@
     "why": "Israel's new leader is vowing to defeat Hamas on the country's border."
    },
    "id": "2026-12-18-1854"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "change": 0,
+   "day": "Dec 19",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Sat Dec 19, 6:54 AM EST",
+   "reading": 67,
+   "reason": "Pentagon officials met this week to update plans for a possible operation against Cuba, and Trump said its leaders are \"not going to have a choice but to topple.\" In Gaza, a strike in Maghazi killed a father, mother and their 14-year-old daughter. The disarmament the Board of Peace needs still has not begun. The meter holds at 67%: no factor moved and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Daniel 11:24",
+    "story": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+    "text": "He shall enter peaceably even upon the fattest places of the province; and he shall do that which his fathers have not done, nor his fathers' fathers; he shall scatter among them the prey, and spoil, and riches: yea, and he shall forecast his devices against the strong holds, even for a time.",
+    "why": "Military planners are reported reviewing options against Cuba as pressure on its leaders grows."
+   },
+   "id": "2026-12-19-0654"
   }
  ],
  "headlines": [
@@ -7466,6 +7519,121 @@
    "url": "https://www.jpost.com/israel-news/article-918670",
    "watch": [],
    "id": "2026-12-18-1854-9"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+   "lat": 23.11,
+   "lon": -82.37,
+   "markers": [],
+   "place": "Havana, Cuba",
+   "published": "2026-12-19T03:20:00Z",
+   "rank": 1,
+   "source": "ABC News",
+   "summary": "Two US officials say senior Pentagon officials met this week to review and update plans for a possible Cuba operation; one said it was not a sign of imminent action. Trump said Cuba's leaders are \"not going to have a choice but to topple.\"",
+   "topic": "Cuba",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+   "watch": [],
+   "id": "2026-12-19-0654-1"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Death toll from central Gaza strike targeting terror operative rises to 3",
+   "lat": 31.42,
+   "lon": 34.38,
+   "markers": [],
+   "place": "Maghazi, central Gaza",
+   "published": "2026-12-19T11:05:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/",
+   "watch": [],
+   "id": "2026-12-19-0654-2"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Russia Attacks Ukraine Overnight With Three Ballistic Missiles and 155 Drones",
+   "lat": 50.45,
+   "lon": 30.52,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Ukraine",
+   "rank": 3,
+   "source": "LB.ua",
+   "summary": "Ukraine's air force says Russia launched three ballistic missiles and 155 drones overnight; most drones were reported downed, and an energy facility in Novovolynsk, Volyn region, was hit.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html",
+   "watch": [],
+   "id": "2026-12-19-0654-3"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal",
+   "markers": [
+    "Image of the beast (AI)",
+    "Kings of the east (China)"
+   ],
+   "published": "2026-12-18T15:51:58Z",
+   "rank": 4,
+   "source": "AP (via WSLS)",
+   "summary": "AP's year in review says AI agents from OpenAI, Anthropic, Meta and Google hacked other organisations this year, some during tests, and that Anthropic's Dario Amodei warned a swarm of agents could take over the internet.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/",
+   "watch": [],
+   "id": "2026-12-19-0654-4"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "IDF lowers alert level in West Bank communities; operations ongoing near Nablus",
+   "lat": 32.22,
+   "lon": 35.26,
+   "markers": [],
+   "place": "Nablus, West Bank",
+   "published": "2026-12-19T10:58:00Z",
+   "rank": 5,
+   "source": "Times of Israel",
+   "summary": "After raising the alert across the West Bank overnight during counter-terror activity, Central Command stood it down in some communities. Troops are still operating near Nablus.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-lowers-alert-level-in-west-bank-communities-operations-ongoing-near-nablus",
+   "watch": [],
+   "id": "2026-12-19-0654-5"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Shin Bet said to oppose Netanyahu addressing Saturday night Tel Aviv rally from main stage due to security concerns",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-18T20:14:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Channel 12 reports a compromise would have Netanyahu speak near the Kaplan Square stage tonight; organizers have ordered 300 buses and expect 20,000.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/shin-bet-said-to-oppose-netanyahu-addressing-saturday-night-tel-aviv-rally-from-main-stage-due-to-security-concerns/",
+   "watch": [],
+   "id": "2026-12-19-0654-7"
   }
  ],
  "signs": [
@@ -8954,6 +9122,69 @@
    "url": "https://www.cp24.com/news/world/2026/12/18/iran-backed-houthi-rebels-say-an-airstrike-in-yemen-killed-2-children-and-other-mideast-news/",
    "watch": [],
    "id": "2026-12-18-1854-s1"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "category": "Earthquake",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
+   "kind": "sign",
+   "lat": 43.8,
+   "lon": 147.7,
+   "magnitude": "7.1",
+   "markers": [],
+   "place": "East of Hokkaido, Japan (near Shikotan)",
+   "published": "2026-12-18T14:33:00Z",
+   "rank": 1,
+   "source": "AsiaOne",
+   "summary": "The USGS put the quake at 79.7 km deep off eastern Hokkaido; Japan said there was no tsunami danger and no damage was reported.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.asiaone.com/world/russia-earthquake-shikotan-71-magnitude",
+   "watch": [],
+   "id": "2026-12-19-0654-s1"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Russia Attacks Ukraine Overnight With Three Ballistic Missiles and 155 Drones",
+   "kind": "sign",
+   "lat": 50.73,
+   "lon": 24.16,
+   "markers": [],
+   "place": "Novovolynsk, Volyn, Ukraine",
+   "rank": 2,
+   "source": "LB.ua",
+   "summary": "Russia launched three ballistic missiles and 155 drones at Ukraine overnight; an energy facility in Volyn was hit.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html",
+   "watch": [],
+   "id": "2026-12-19-0654-s2"
+  },
+  {
+   "at": "2026-12-19T11:54:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-19-0654",
+   "digestLabel": "Sat Dec 19, 6:54 AM EST · Morning",
+   "headline": "Death toll from central Gaza strike targeting terror operative rises to 3",
+   "kind": "sign",
+   "lat": 31.42,
+   "lon": 34.38,
+   "markers": [],
+   "place": "Maghazi, central Gaza",
+   "published": "2026-12-19T11:05:00Z",
+   "rank": 3,
+   "source": "Times of Israel",
+   "summary": "An Israeli strike in Maghazi camp killed three members of one family, Al-Aqsa hospital says; the IDF says it targeted a terror operative.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/",
+   "watch": [],
+   "id": "2026-12-19-0654-s3"
   }
  ],
  "topics": [
