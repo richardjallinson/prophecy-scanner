@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:07:37Z",
+ "updated": "2026-12-19T19:24:06Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Netanyahu to address Kaplan protest live as right-wing rallies against Eisenkot return",
+   "url": "https://www.jpost.com/israel-news/article-918694",
+   "source": "Jerusalem Post",
+   "published": "2026-12-19T15:53:49Z",
+   "summary": "Organizers requested a permit for 15,000 people, but police expect a larger crowd and will close major roads from 6:30 p.m.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751490",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israel’s new PM plans sweeping changes at the top of Mossad and Shin Bet",
@@ -59,17 +70,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556"
   },
   {
-   "title": "Netanyahu to address Kaplan protest live as right-wing rallies against Eisenkot return",
-   "url": "https://www.jpost.com/israel-news/article-918694",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T15:53:49Z",
-   "summary": "Organizers requested a permit for 15,000 people, but police expect a larger crowd and will close major roads from 6:30 p.m.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751490",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Report: Palestinian injured in settler assault yesterday; footage shows him being beaten by masked men",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN1dMRE16QXF3d04zUDNWS25sNHVIWVFsbHdaRXVWSF8tMXBoUXUyLXNMaFZtQTdwZGpBZHJZYi1vUlFVOWxEUHV5cTFTLUJfTDlNZ1U4elNUUy1Hak1zMER1Zmc1NlNfaEZ3OHM1VHlBVnVQd2lFczRBS19TblZQN05KZklMZzRLNmgzbUZ4RXZvY1Q5Q1lXbk80LTJCaGZJRzhJUTFRZWxPakhmRzlzU25XVHVDZ05hNmJkamJzWVJuaENYWlJrN004T1RVdVh5amdNMGhub1Jac2FIOUtn",
    "source": "Times of Israel",
@@ -108,15 +108,28 @@
  ],
  "world": [
   {
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+   "source": "BBC News",
+   "published": "2026-12-19T19:12:38Z",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+  },
+  {
+   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+   "source": "BBC News",
+   "published": "2026-12-19T19:07:20Z",
+   "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
    "title": "Suspect charged in Kyiv car bombing that killed a military commander",
    "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
    "source": "ABC News",
    "published": "2026-12-19T18:42:21Z",
    "summary": "A bombing in Kyiv killed a decorated Ukrainian commander and three others.",
-   "image": "https://s.abcnews.com/images/International/wirestory_7008cb5ffaadd9a67defa278f8451f43_16x9_1600.jpg",
-   "also": [
-    "BBC News"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_7008cb5ffaadd9a67defa278f8451f43_16x9_1600.jpg"
   },
   {
    "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
@@ -124,10 +137,7 @@
    "source": "Sky News",
    "published": "2026-12-19T18:37:00Z",
    "summary": "French police have arrested 370 people nationwide after protesters defied bans to participate in demonstrations over the cost of living.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816"
   },
   {
    "title": "Rubio says Somalis without permanent residence can be deported",
@@ -146,19 +156,18 @@
    "image": "https://s.abcnews.com/images/International/wirestory_f1d18667e016db512d30bfd39027476e_16x9_1600.jpg"
   },
   {
+   "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B",
+   "source": "AP News",
+   "published": "2026-12-19T18:51:00Z",
+   "summary": ""
+  },
+  {
    "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o",
    "source": "AP News",
    "published": "2026-12-19T18:45:00Z",
    "summary": ""
-  },
-  {
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-   "source": "BBC News",
-   "published": "2026-12-19T17:22:40Z",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
   },
   {
    "title": "Sudan war still world's largest humanitarian crisis",
@@ -191,22 +200,6 @@
    "published": "2026-12-19T12:34:00Z",
    "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
    "image": "https://static.dw.com/image/68744088_6.jpg"
-  },
-  {
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "source": "NPR",
-   "published": "2026-12-19T11:58:09Z",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg"
-  },
-  {
-   "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
-   "url": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
-   "source": "CBC News",
-   "published": "2026-12-19T09:00:00Z",
-   "summary": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like…",
-   "image": "https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
   }
  ],
  "trump": [
@@ -532,6 +525,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
   },
   {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
+  },
+  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -719,16 +720,15 @@
    ]
   },
   {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "source": "BBC News",
-   "published": "2026-12-17T02:23:09Z",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+   "url": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
+   "source": "CBS News",
+   "published": "2026-12-19T01:06:18Z",
+   "summary": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
    "also": [
-    "CBS News",
     "CNN"
-   ]
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/cb2b422b-0f08-4adf-8916-0635693ea700/thumbnail/1200x630/213b04dd692fa64054dc406518d8fc59/cbsn-fusion-trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal-thumbnail.jpg"
   },
   {
    "title": "The Nvidia scandal is coming for the Trump administration",
@@ -752,13 +752,6 @@
    "published": "2026-12-18T09:00:00Z",
    "summary": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
    "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-  },
-  {
-   "title": "Google to allow schools to turn off AI tools in $1B FTC settlement",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
-   "source": "Politico",
-   "published": "2026-12-16T20:08:00Z",
-   "summary": ""
   },
   {
    "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
@@ -1327,7 +1320,37 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27"
+   "name": "03-20262027-27",
+   "track": [
+    [
+     77.27,
+     -10.08
+    ],
+    [
+     76.64,
+     -10.84
+    ],
+    [
+     76.16,
+     -11.47
+    ],
+    [
+     75.58,
+     -12.04
+    ],
+    [
+     74.25,
+     -12.78
+    ],
+    [
+     73.22,
+     -13.15
+    ],
+    [
+     71.72,
+     -13.81
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1522,9 +1545,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T19:07:37Z",
+ "hazardsAt": "2026-12-19T19:24:06Z",
  "warnings": [],
- "checked": "2026-12-19T19:07:37Z",
+ "checked": "2026-12-19T19:24:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
