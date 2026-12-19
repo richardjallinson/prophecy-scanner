@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:44:10Z",
+ "updated": "2026-12-19T08:59:58Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -353,6 +353,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
+   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "source": "ABC News",
+   "published": "2026-12-17T20:42:57Z",
+   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
+   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
+  },
+  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
    "source": "DW",
@@ -496,6 +504,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -791,6 +807,9 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• Congress overrode Trump's veto, and the Epstein files bill became law. ([PBS NewsHour](https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Europeans challenged Putin over Ukraine at the G20. ([CBS News](https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): the Pope called for a ban on autonomous weapons and binding global rules on AI. ([ABC News](https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1023877",
@@ -1495,7 +1514,7 @@
  ],
  "hazardsAt": "2026-12-19T08:44:10Z",
  "warnings": [],
- "checked": "2026-12-19T08:44:10Z",
+ "checked": "2026-12-19T08:59:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
