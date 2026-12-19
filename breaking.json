@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:40:07Z",
+ "updated": "2026-12-19T15:56:00Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Right-wing protests against Eisenkot gov't return to Kaplan as police close major Tel Aviv roads",
+   "url": "https://www.jpost.com/israel-news/article-918694",
+   "source": "Jerusalem Post",
+   "published": "2026-12-19T15:53:49Z",
+   "summary": "Organizers requested a permit for 15,000 people, but police expect a larger crowd and will close major roads from 6:30 p.m.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3583,w_5374/751362"
   },
   {
    "title": "Israeli Arab leaders demand urgent international protection amid wave of racist attacks",
@@ -101,17 +109,6 @@
    "source": "Times of Israel",
    "published": "2026-12-19T12:36:40Z",
    "summary": ""
-  },
-  {
-   "title": "Foreign photojournalist says Israel Police did not fully investigate West Bank settler attack",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918639",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T11:40:59Z",
-   "summary": "“When I was at the police station, I saw photographs on the wall of the people who did this. I see them all the time in the settlements, but nothing is being done about them,\" Levine said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3541,w_5312/742517",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -129,6 +126,9 @@
    "source": "CBS News",
    "published": "2026-12-19T15:02:51Z",
    "summary": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
+   "also": [
+    "AP News"
+   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
   },
   {
@@ -138,6 +138,13 @@
    "published": "2026-12-19T14:06:46Z",
    "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/18/f2414fa2-9cfb-4be8-99dd-7f009839ba97/thumbnail/1200x630/3c467e72a91fcf35effec17eeb411238/gettyimages-2229336449.jpg"
+  },
+  {
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG",
+   "source": "AP News",
+   "published": "2026-12-19T14:04:00Z",
+   "summary": ""
   },
   {
    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
@@ -172,7 +179,7 @@
    "image": "https://static.dw.com/image/68744088_6.jpg"
   },
   {
-   "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+   "title": "As in-laws take their property, these widows have no time to mourn",
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
    "published": "2026-12-19T11:58:09Z",
@@ -202,14 +209,6 @@
    "published": "2026-12-19T09:00:00Z",
    "summary": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence…",
    "image": "https://i.cbc.ca/ais/fd56514a-502a-4d4c-82ab-6a0e4fc0ce95,1797630720691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-  },
-  {
-   "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-   "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390",
-   "source": "DW",
-   "published": "2026-12-19T07:24:00Z",
-   "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
-   "image": "https://static.dw.com/image/76757339_6.jpg"
   }
  ],
  "trump": [
@@ -320,13 +319,6 @@
  ],
  "iran": [
   {
-   "title": "U.S. blockade on Iran is straining the Navy, sources say",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k",
-   "source": "NBC News",
-   "published": "2026-12-19T14:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918688",
    "source": "Jerusalem Post",
@@ -399,9 +391,6 @@
    "source": "DW",
    "published": "2026-12-17T14:54:00Z",
    "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://static.dw.com/image/80255143_6.jpg"
   }
  ],
@@ -1286,33 +1275,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1553,11 +1516,12 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T15:40:07Z",
+ "hazardsAt": "2026-12-19T15:56:00Z",
  "warnings": [],
- "checked": "2026-12-19T15:40:07Z",
+ "checked": "2026-12-19T15:56:00Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
