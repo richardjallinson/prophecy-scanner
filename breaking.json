@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:10:48Z",
+ "updated": "2026-12-19T04:26:31Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -8,6 +8,13 @@
    "published": "2026-12-18T15:58:00Z",
    "summary": "At the IDF's Gaza Division, Eisenkot confirmed the Board of Peace police course in Egypt but said he does not expect it to succeed. He repeated his pledge to dismantle Hamas's military and governing wings within 18 months.",
    "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg"
+  },
+  {
+   "title": "US reportedly weighing sanctions aimed at dismantling UNRWA, in nod to new Israeli gov’t",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0hIQUZNS0E3WHFuYURCWXJ3LXpQRjdVazVBUTJoRU9NNWlfV01tZXpKSjFRZVlTcFRiUTYwNEZ6ZVNKWVRfdHRzdTJ1LUp2dTlKMTI1U01VeWl5dWhXc0lPTXhHdDJaTnF1eHMtekMtaWtyV2hjT3RLZEdDSHAwQVJSVXliTDlBR1Z6ZktMRFdxX3BIMEZYNmlBdEZHSjNGeGRRcDhXUVZkc1FiY1lvXzItTE00LVNh",
+   "source": "Times of Israel",
+   "published": "2026-12-19T04:04:50Z",
+   "summary": ""
   },
   {
    "title": "Trump admin advances nearly $7b. in offensive arms to Israel over Democratic pushback",
@@ -88,13 +95,6 @@
    "source": "Times of Israel",
    "published": "2026-12-18T21:29:00Z",
    "summary": ""
-  },
-  {
-   "title": "Iran-backed militia rejects weapons confiscations, defying Iraqi prime minister",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORzNZcklTZERNbDI0SVFGeDhNaXl6RmdlMmRvWl93dnA3SzRGYWFSTGE5bmptS0NENE0wb0N0RkpuVU5Pa2RSMnRHWTR4MjFIVGJqRC1sdWt3bWtSTzBZUTNSdlRYV2o1ZHZpUEEzWWY3cDhHNzFGeFNXVEpqOV8xdlp4X051dExVNm5lekxIN09fRlkxQi13SEZPdk4tMEFXQ0xzMXViZENEU1hUYU1zUmlCTzNTUVE3NmV3Sl8xaWFKdw",
-   "source": "Times of Israel",
-   "published": "2026-12-18T21:20:58Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -146,14 +146,15 @@
    "summary": ""
   },
   {
-   "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
-   "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301",
-   "source": "CBC News",
-   "published": "2026-12-18T23:48:26Z",
-   "summary": "A U.S. army soldier on the team that captured ex-Venezuelan president Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's…",
-   "image": "https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B",
+   "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+   "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+   "source": "Sky News",
+   "published": "2026-12-19T01:51:00Z",
+   "summary": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gannon-ken-van-dyke_7437053.jpg?20261219015658",
    "also": [
-    "CNN"
+    "CNN",
+    "CBC News"
    ]
   },
   {
@@ -1506,7 +1507,7 @@
  ],
  "hazardsAt": "2026-12-18T17:40:40Z",
  "warnings": [],
- "checked": "2026-12-19T04:10:48Z",
+ "checked": "2026-12-19T04:26:31Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
