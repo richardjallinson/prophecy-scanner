@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:54:03Z",
+ "updated": "2026-12-19T02:13:32Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -148,6 +148,14 @@
    "image": "https://i.cbc.ca/ais/fba27375-e1bd-4670-99e0-5251daa508a8,1797635558854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C4009%2C2255%29%3B"
   },
   {
+   "title": "12/18: The Takeout with Major Garrett",
+   "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+   "source": "CBS News",
+   "published": "2026-12-18T22:00:00Z",
+   "summary": "Luigi Mangione sentenced to 35 years and five months in federal case over Brian Thompson killing; President Trump says he wants South Korea to pay to have U.S. troops in its territory.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/e3dd5bc7-6d55-4525-9df6-a0cd579b5ac1/thumbnail/1200x630/d8f63b58beb174f555824c0191138cb3/takeoutfull1218.jpg"
+  },
+  {
    "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
    "url": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725",
    "source": "CBC News",
@@ -186,14 +194,6 @@
    "published": "2026-12-18T18:12:00Z",
    "summary": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/653d5599-a253-4543-b2db-7b16ae38e330/thumbnail/1200x630/cb622b027dcff5046e97567bdc9a1f8f/gettyimages-2305348672.jpg"
-  },
-  {
-   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-   "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783",
-   "source": "DW",
-   "published": "2026-12-18T17:33:00Z",
-   "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
-   "image": "https://static.dw.com/image/80264812_6.jpg"
   }
  ],
  "trump": [
@@ -334,6 +334,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
   },
   {
+   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "source": "ABC News",
+   "published": "2026-12-17T20:42:57Z",
+   "summary": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London",
+   "image": "https://s.abcnews.com/images/International/wirestory_50ed14bae827a5213a9731840204b694_16x9_1600.jpg"
+  },
+  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
    "source": "DW",
@@ -410,6 +418,14 @@
    "published": "2026-12-18T11:49:16Z",
    "summary": "\"My brothers and sisters, there are red, red lines that must not be crossed,\" Ben-Gvir wrote to the Israel Police following violent clashes with police at anti-government protests.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751350"
+  },
+  {
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "source": "ABC News",
+   "published": "2026-12-18T07:27:03Z",
+   "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead",
+   "image": "https://s.abcnews.com/images/International/wirestory_d7721e942494a73ffb3611967e407815_16x9_1600.jpg"
   },
   {
    "title": "Otzma Yehudit MK breaks arm in clash with police at Jerusalem protest, blames Golan for violence",
@@ -1381,7 +1397,7 @@
  ],
  "hazardsAt": "2026-12-18T17:40:40Z",
  "warnings": [],
- "checked": "2026-12-19T01:54:03Z",
+ "checked": "2026-12-19T02:13:32Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
