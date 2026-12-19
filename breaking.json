@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:20:26Z",
+ "updated": "2026-12-19T14:36:10Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -9,12 +9,31 @@
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
   },
   {
+   "title": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918674",
+   "source": "Jerusalem Post",
+   "published": "2026-12-19T01:13:44Z",
+   "summary": "The military says it has continued to carry out counter-terrorism operations along the line in response to what the military has described as Hamas’s attempts to re-establish control over Gaza.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3840,w_5760/751457"
+  },
+  {
    "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
    "url": "https://www.jpost.com/international/article-918692",
    "source": "Jerusalem Post",
    "published": "2026-12-19T14:05:37Z",
    "summary": "The IDF said a shell had \"inadvertently\" struck a UN peacekeeping post on December 16, and that it had halted all artillery and mortar fire in the area until the probe was complete.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3860,w_5790/751333"
+  },
+  {
+   "title": "IDF to maintain heightened West Bank presence following latest situational assessment",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918684",
+   "source": "Jerusalem Post",
+   "published": "2026-12-19T06:32:35Z",
+   "summary": "Palestinian reports cited by KAN News earlier on Saturday noted an increased presence of IDF soldiers in the West Bank. Some local reports said that the IDF arrested a senior Hamas official in Jenin.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
@@ -26,14 +45,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918674",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T01:13:44Z",
-   "summary": "The military says it has continued to carry out counter-terrorism operations along the line in response to what the military has described as Hamas’s attempts to re-establish control over Gaza.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3840,w_5760/751457"
   },
   {
    "title": "Eisenkot initially sought January meeting with Trump, US president pushed for earlier - report",
@@ -80,23 +91,15 @@
    ]
   },
   {
-   "title": "IDF to maintain heightened West Bank presence following latest situational assessment",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918684",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T06:32:35Z",
-   "summary": "Palestinian reports cited by KAN News earlier on Saturday noted an increased presence of IDF soldiers in the West Bank. Some local reports said that the IDF arrested a senior Hamas official in Jenin.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739556",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Foreign photojournalist says Israel Police did not fully investigate West Bank settler attack",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918639",
    "source": "Jerusalem Post",
    "published": "2026-12-18T11:40:59Z",
    "summary": "“When I was at the police station, I saw photographs on the wall of the people who did this. I see them all the time in the settlements, but nothing is being done about them,\" Levine said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3541,w_5312/742517"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3541,w_5312/742517",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "'The French Intifada': Israeli journalist goes undercover to explore radical Islam in France",
@@ -132,6 +135,13 @@
    "summary": ""
   },
   {
+   "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVlJdXZvTTduRjNOa3dzWW91TzNuZnVuZE1oc3J4cWZfX0NSdnk4NUZTc0s0SWFqYzVZaGpKbURLX1lqa2NNa0VvQVJ1Y2NFdERLSElGOUZpaF9rQWhISXZZc3J6dEFianhWUDVic0FrdFRHTDFla3E1MHV0OTNndXpDVFpEZWdScldwRmozenBqZENxeGJlbERESzVnb1R4azlmSmhJTEc4dHFa",
+   "source": "AP News",
+   "published": "2026-12-19T13:57:05Z",
+   "summary": ""
+  },
+  {
    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
    "source": "BBC News",
@@ -148,14 +158,7 @@
    "image": "https://s.abcnews.com/images/International/wirestory_c08e016b4dfd0b7dc234bdb1b4d6c3e7_16x9_1600.jpg"
   },
   {
-   "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDViNy1EUHpodjZJNFF2THQ5RzVfTWQ4Qll6WGFNYmRWWnFIYWJNd0RsUnVIb3lUYXNsX2dJVHlkWW9BbnhIU3dYSndUUTVNVDJIVFg0YWxONEZWRmlkeXdFQUpoOXRVVFFYUDU1X003bDE3dzh2VDVhZHJZUWkzd3VDZHp1ajZEOXFSTlUyMkdicWVsWU1GcUZFQjc3ZU9qVFhGYUFjUWxOc2JWUlZ2bA",
-   "source": "AP News",
-   "published": "2026-12-19T13:27:10Z",
-   "summary": ""
-  },
-  {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
    "source": "BBC News",
    "published": "2026-12-19T12:37:58Z",
@@ -383,9 +386,6 @@
    "source": "DW",
    "published": "2026-12-17T14:54:00Z",
    "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://static.dw.com/image/80255143_6.jpg"
   }
  ],
@@ -565,7 +565,7 @@
    "image": "https://i.lb.ua/english/news/064/06/6b262087a1b49.jpg"
   },
   {
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
    "source": "BBC News",
    "published": "2026-12-19T12:37:58Z",
@@ -1543,9 +1543,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T14:20:26Z",
+ "hazardsAt": "2026-12-19T14:36:10Z",
  "warnings": [],
- "checked": "2026-12-19T14:20:26Z",
+ "checked": "2026-12-19T14:36:10Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
