@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:47:50Z",
+ "updated": "2026-12-19T14:03:36Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -109,6 +109,14 @@
  ],
  "world": [
   {
+   "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+   "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+   "source": "CBS News",
+   "published": "2026-12-19T13:58:25Z",
+   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/18/f2414fa2-9cfb-4be8-99dd-7f009839ba97/thumbnail/1200x630/3c467e72a91fcf35effec17eeb411238/gettyimages-2229336449.jpg"
+  },
+  {
    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
    "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
    "source": "NBC News",
@@ -122,10 +130,14 @@
    "source": "ABC News",
    "published": "2026-12-19T12:50:28Z",
    "summary": "Authorities have deployed 70,000 police officers across France in response to calls for new protests over the cost of living and other grievances",
-   "image": "https://s.abcnews.com/images/International/wirestory_c08e016b4dfd0b7dc234bdb1b4d6c3e7_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_c08e016b4dfd0b7dc234bdb1b4d6c3e7_16x9_1600.jpg"
+  },
+  {
+   "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDViNy1EUHpodjZJNFF2THQ5RzVfTWQ4Qll6WGFNYmRWWnFIYWJNd0RsUnVIb3lUYXNsX2dJVHlkWW9BbnhIU3dYSndUUTVNVDJIVFg0YWxONEZWRmlkeXdFQUpoOXRVVFFYUDU1X003bDE3dzh2VDVhZHJZUWkzd3VDZHp1ajZEOXFSTlUyMkdicWVsWU1GcUZFQjc3ZU9qVFhGYUFjUWxOc2JWUlZ2bA",
+   "source": "AP News",
+   "published": "2026-12-19T13:27:10Z",
+   "summary": ""
   },
   {
    "title": "Dune apologises for costume designer's comments after China premiere cancelled",
@@ -189,28 +201,16 @@
    "published": "2026-12-19T07:24:00Z",
    "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
    "image": "https://static.dw.com/image/76757339_6.jpg"
-  },
-  {
-   "title": "Rubio says Somalis without permanent residence can be deported",
-   "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-   "source": "CBS News",
-   "published": "2026-12-19T04:29:38Z",
-   "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
-  },
-  {
-   "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-   "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-   "source": "Sky News",
-   "published": "2026-12-19T01:51:00Z",
-   "summary": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gannon-ken-van-dyke_7437053.jpg?20261219015658",
-   "also": [
-    "CBC News"
-   ]
   }
  ],
  "trump": [
+  {
+   "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDViNy1EUHpodjZJNFF2THQ5RzVfTWQ4Qll6WGFNYmRWWnFIYWJNd0RsUnVIb3lUYXNsX2dJVHlkWW9BbnhIU3dYSndUUTVNVDJIVFg0YWxONEZWRmlkeXdFQUpoOXRVVFFYUDU1X003bDE3dzh2VDVhZHJZUWkzd3VDZHp1ajZEOXFSTlUyMkdicWVsWU1GcUZFQjc3ZU9qVFhGYUFjUWxOc2JWUlZ2bA",
+   "source": "AP News",
+   "published": "2026-12-19T13:27:10Z",
+   "summary": ""
+  },
   {
    "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
    "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054",
@@ -240,13 +240,6 @@
     "NPR",
     "CBC News"
    ]
-  },
-  {
-   "title": "Trump’s border wall threatens cacti of spiritual importance for a Native American tribe",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmdTeGJnZHJLcVhtNlBYSDRaS25LV2pIVjhWenZ1VHBBaUhtM0JpWTlyZHB3UHlSRXdQRGFrSTJVWDltSVhhZUdhSEw1RWJ5bUp3VzdUZWlzS05QOThHb0JIOUlOdFRZcHNGRU14cVlWbnc5MkdFcHZCS2s5aDZkcVNXTXppYk9rVWwyY05USnlzcnJ2RHF2cUlrbEdqS01xbFQ3dU9WWGpuNmZz",
-   "source": "AP News",
-   "published": "2026-12-19T12:00:00Z",
-   "summary": ""
   },
   {
    "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
@@ -522,17 +515,6 @@
  ],
  "turkey": [
   {
-   "title": "Tragic killing of UN workers provides opportunity to rethink artillery shelling in Syria - analysis",
-   "url": "https://www.jpost.com/middle-east/article-918578",
-   "source": "Jerusalem Post",
-   "published": "2026-12-17T15:49:13Z",
-   "summary": "Israel's artillery policy in Syria was introduced under the previous government. What is the policy regarding the use of artillery fire in Syria, and how did it come about?",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3860,w_5790/751333",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
    "source": "Jerusalem Post",
@@ -555,6 +537,14 @@
    "published": "2026-12-17T19:32:00Z",
    "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
    "image": "https://static.dw.com/image/80245772_6.jpg"
+  },
+  {
+   "title": "Tragic killing of UN workers provides opportunity to rethink artillery shelling in Syria - analysis",
+   "url": "https://www.jpost.com/middle-east/article-918578",
+   "source": "Jerusalem Post",
+   "published": "2026-12-17T15:49:13Z",
+   "summary": "Israel's artillery policy in Syria was introduced under the previous government. What is the policy regarding the use of artillery fire in Syria, and how did it come about?",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3860,w_5790/751333"
   }
  ],
  "temple": [
@@ -944,57 +934,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.8,
-     -11.3
-    ],
-    [
-     -165.5,
-     -11.8
-    ],
-    [
-     -165.2,
-     -11.4
-    ],
-    [
-     -165.7,
-     -10.5
-    ],
-    [
-     -165.9,
-     -10.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-TC-1001353",
@@ -1010,201 +950,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.39,
-     -17.03
-    ],
-    [
-     67.36,
-     -17.79
-    ],
-    [
-     67.63,
-     -18.88
-    ],
-    [
-     67.51,
-     -19.8
-    ],
-    [
-     67.7,
-     -21.02
-    ],
-    [
-     67.64,
-     -21.42
-    ],
-    [
-     67.92,
-     -21.4
-    ],
-    [
-     68.43,
-     -21.39
-    ],
-    [
-     69.5,
-     -20.68
-    ],
-    [
-     69.67,
-     -19.79
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001355",
@@ -1336,37 +1082,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1561,9 +1277,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T13:47:50Z",
+ "hazardsAt": "2026-12-19T14:03:36Z",
  "warnings": [],
- "checked": "2026-12-19T13:47:50Z",
+ "checked": "2026-12-19T14:03:36Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
