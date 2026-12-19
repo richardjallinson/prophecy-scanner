@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:24:06Z",
+ "updated": "2026-12-19T19:39:50Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-19T11:05:00Z",
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
+  },
+  {
+   "title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
+   "url": "https://www.jpost.com/middle-east/article-918617",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T01:50:18Z",
+   "summary": "Weeks before October 7, Saleh al-Arouri told Kitawi to hold off on a hunger strike because \"something big is about to happen soon.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381"
   },
   {
    "title": "Netanyahu to address Kaplan protest live as right-wing rallies against Eisenkot return",
@@ -46,7 +54,7 @@
    ]
   },
   {
-   "title": "WATCH: Police called to extract Knesset Speaker Kahana as protesters block his car",
+   "title": "Riot police free Knesset Speaker Kahana after protesters besiege relatives' home for four hours",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
    "source": "Jerusalem Post",
    "published": "2026-12-19T18:07:37Z",
@@ -82,10 +90,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-19T16:24:36Z",
    "summary": "Police recovered the AK-style rifle pictured in his posts, and the suspect admitted he planned to carry out the attack within four to six months.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_906,w_1356/751484",
-   "also": [
-    "Times of Israel"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_906,w_1356/751484"
   },
   {
    "title": "Senate to investigate how Trump took US to war in Iran, senior Democrat says",
@@ -93,20 +98,17 @@
    "source": "Times of Israel",
    "published": "2026-12-19T16:25:21Z",
    "summary": ""
-  },
-  {
-   "title": "IRGC says four oil tankers aflame in Strait of Hormuz after 'experiencing explosions'",
-   "url": "https://www.jpost.com/middle-east/article-918429",
-   "source": "Jerusalem Post",
-   "published": "2026-12-16T15:23:08Z",
-   "summary": "Elsewhere, Drone attacks hit two oil tankers near Iraq's Basra port, setting one ablaze and prompting the evacuation of both vessels' crews.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3214,w_5500/750730",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
+  {
+   "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+   "source": "CBS News",
+   "published": "2026-12-19T19:26:14Z",
+   "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/39c42280-2269-44ad-b7ad-d9e50bdb2d5c/thumbnail/1200x630/9771d1b036469f3a0066e30e993ad07c/screenshot-2026-12-19-at-2-04-49-pm.png"
+  },
   {
    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
@@ -136,7 +138,7 @@
    "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
    "source": "Sky News",
    "published": "2026-12-19T18:37:00Z",
-   "summary": "French police have arrested 370 people nationwide after protesters defied bans to participate in demonstrations over the cost of living.",
+   "summary": "French police have arrested 370 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816"
   },
   {
@@ -176,14 +178,6 @@
    "published": "2026-12-19T16:49:00Z",
    "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
    "image": "https://static.dw.com/image/80230274_6.jpg"
-  },
-  {
-   "title": "Another wartime Christmas in Ukraine",
-   "url": "https://www.cbsnews.com/video/another-wartime-christmas-in-ukraine/",
-   "source": "CBS News",
-   "published": "2026-12-19T16:05:11Z",
-   "summary": "It has been nearly five years since Russia's invasion of Ukraine began. Aidan Stretch spoke with citizens of Kyiv about wartime conditions as a temporary holiday ceasefire nears.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/24c1e317-080e-4a3f-b7a7-980a2c70457b/thumbnail/1200x630/c046197bfede20e81c3dd5011b9bc1cc/cbsn-fusion-another-wartime-christmas-in-ukraine-thumbnail.jpg"
   },
   {
    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
@@ -396,6 +390,13 @@
   }
  ],
  "saudi": [
+  {
+   "title": "Just before Oct. 7, Sinwar said Qatari funds helped prevent Hamas collapse – report",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0x4V092WHA4NTJZMkxEZFNZbGZTVDFzRUQwUmwyeFJTdVdDc0lYZkY2OXptNmx0dU5xR0pMMllGX1RNdy1SOENXbWlVcmV4dDExMGplSVdTcDJGbFMxMTU0OVl4aEk4R28yLWtvaFRwajVIb1NtZ183VXg3Q2gxVEhhejBCNm05TzBleVk1MGtpdUhaVGxOZHRRWWxTN2pIYnFNZ3E0bHNnNEFqcndz",
+   "source": "Times of Israel",
+   "published": "2026-12-19T19:20:50Z",
+   "summary": ""
+  },
   {
    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
    "url": "https://www.jpost.com/middle-east/article-918696",
@@ -1545,9 +1546,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T19:24:06Z",
+ "hazardsAt": "2026-12-19T19:39:50Z",
  "warnings": [],
- "checked": "2026-12-19T19:24:06Z",
+ "checked": "2026-12-19T19:39:50Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
