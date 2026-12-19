@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:51:59Z",
+ "updated": "2026-12-19T07:08:16Z",
  "items": [
   {
    "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they'll succeed",
@@ -10,7 +10,7 @@
    "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg"
   },
   {
-   "title": "Residents of West Bank's Kedumim warned to stay home following terror attack warning - report",
+   "title": "Residents of West Bank's Kedumim warned to stay home following terror threat warning - report",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918684",
    "source": "Jerusalem Post",
    "published": "2026-12-19T06:32:35Z",
@@ -43,19 +43,12 @@
    "summary": ""
   },
   {
-   "title": "Trump admin advances nearly $7b. in offensive arms to Israel over Democratic pushback - report",
+   "title": "Trump admin. moves to send Israel $7 billion in arms despite congressional pushback - report",
    "url": "https://www.jpost.com/international/article-918679",
    "source": "Jerusalem Post",
    "published": "2026-12-19T03:01:01Z",
    "summary": "The Trump administration formally notified Congress it is advancing nearly $7 billion in offensive weapons to Israel, overriding holds by senior Democrats ahead of PM Eisenkot's US visit.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5382,w_7642/751467"
-  },
-  {
-   "title": "Trump administration said advancing $7B arms package for Israel; senior congressional Dems object",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yTTRsZklzMHZmZkQ2QmxYZ3BSczFja2JqQ1R0dFRKbnM1UHNCeHdwdURkVzFSMmV6bFZ4NHFkeVc5WFVIbTQtLVhWdmVacWhWeHRlQmpjaXJ5ZVdUT2NtNFdTOWtGbzQ",
-   "source": "Times of Israel",
-   "published": "2026-12-19T03:36:38Z",
-   "summary": ""
   },
   {
    "title": "US Gaza plan stalled on ground ahead of Eisenkot-Trump summit, security source says",
@@ -881,7 +874,57 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26"
+   "name": "YANI-26",
+   "track": [
+    [
+     -171.1,
+     -7.7
+    ],
+    [
+     -170.3,
+     -7.8
+    ],
+    [
+     -168.9,
+     -7.9
+    ],
+    [
+     -167.2,
+     -8.7
+    ],
+    [
+     -165.8,
+     -10.1
+    ],
+    [
+     -165.4,
+     -10.5
+    ],
+    [
+     -165.5,
+     -10.9
+    ],
+    [
+     -165.8,
+     -11.3
+    ],
+    [
+     -165.5,
+     -11.8
+    ],
+    [
+     -165.2,
+     -11.4
+    ],
+    [
+     -165.7,
+     -10.5
+    ],
+    [
+     -165.9,
+     -10.3
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001353",
@@ -1107,65 +1150,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1448,9 +1433,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T06:51:59Z",
+ "hazardsAt": "2026-12-19T07:08:16Z",
  "warnings": [],
- "checked": "2026-12-19T06:51:59Z",
+ "checked": "2026-12-19T07:08:16Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
