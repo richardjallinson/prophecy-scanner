@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:31:59Z",
+ "updated": "2026-12-19T17:47:44Z",
  "items": [
   {
    "title": "Death toll from central Gaza strike targeting terror operative rises to 3",
@@ -9,6 +9,17 @@
    "summary": "A strike in Maghazi camp killed a man, his wife and their 14-year-old daughter, Al-Aqsa hospital says. The IDF says it targeted a terror operative and is reviewing the results."
   },
   {
+   "title": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
+   "url": "https://www.jpost.com/israel-news/article-918670",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T21:58:23Z",
+   "summary": "The Shin Bet has not yet decided whether to allow Netanyahu to arrive at the focal point of the protest and speak before his supporters, due to the complexity of the security arrangements there.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Report: Palestinian injured in settler assault yesterday; footage shows him being beaten by masked men",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN1dMRE16QXF3d04zUDNWS25sNHVIWVFsbHdaRXVWSF8tMXBoUXUyLXNMaFZtQTdwZGpBZHJZYi1vUlFVOWxEUHV5cTFTLUJfTDlNZ1U4elNUUy1Hak1zMER1Zmc1NlNfaEZ3OHM1VHlBVnVQd2lFczRBS19TblZQN05KZklMZzRLNmgzbUZ4RXZvY1Q5Q1lXbk80LTJCaGZJRzhJUTFRZWxPakhmRzlzU25XVHVDZ05hNmJkamJzWVJuaENYWlJrN004T1RVdVh5amdNMGhub1Jac2FIOUtn",
    "source": "Times of Israel",
@@ -16,12 +27,12 @@
    "summary": ""
   },
   {
-   "title": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
-   "url": "https://www.jpost.com/israel-news/article-918670",
+   "title": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
    "source": "Jerusalem Post",
-   "published": "2026-12-18T21:58:23Z",
-   "summary": "The Shin Bet has not yet decided whether to allow Netanyahu to arrive at the focal point of the protest and speak before his supporters, due to the complexity of the security arrangements there.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451"
+   "published": "2026-12-18T07:25:29Z",
+   "summary": "Tens of thousands are expected to attend the demonstration, with former ministers, MKs, bereaved families, and IDF reservists among those slated to participate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5760,w_8640/751394"
   },
   {
    "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
@@ -97,17 +108,6 @@
    "published": "2026-12-19T15:42:22Z",
    "summary": "Moshe Klausner, who studied at the Mir Yeshiva and now serves in the Home Front Command, uses only haredi rabbis to weigh the Torah case for IDF service.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2887,w_4331/751266"
-  },
-  {
-   "title": "Israeli Arab leaders demand urgent international protection amid wave of racist attacks",
-   "url": "https://www.jpost.com/israel-news/article-918669",
-   "source": "Jerusalem Post",
-   "published": "2026-12-18T20:10:47Z",
-   "summary": "“We have reached a point where we are a community in danger, and we demand international protection,” committee chairman and former Balad MK Dr. Jamal Zahalka said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_768,w_1024/751449",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -118,6 +118,17 @@
    "published": "2026-12-19T17:22:40Z",
    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+  },
+  {
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+   "source": "ABC News",
+   "published": "2026-12-19T16:20:05Z",
+   "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
+   "image": "https://s.abcnews.com/images/International/wirestory_1f1bd3bebc6cd421f1bbafe7d17d3b2b_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Sudan war still world's largest humanitarian crisis",
@@ -136,12 +147,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_5b3e5547f3d5e8538276685fca181c6f_16x9_1600.jpg"
   },
   {
-   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-   "source": "ABC News",
-   "published": "2026-12-19T16:20:05Z",
-   "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
-   "image": "https://s.abcnews.com/images/International/wirestory_1f1bd3bebc6cd421f1bbafe7d17d3b2b_16x9_1600.jpg"
+   "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg",
+   "source": "AP News",
+   "published": "2026-12-19T16:54:40Z",
+   "summary": ""
   },
   {
    "title": "Another wartime Christmas in Ukraine",
@@ -161,20 +171,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "A’ja Wilson and Bam Adebayo announce they are expecting their first child",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg",
-   "source": "AP News",
-   "published": "2026-12-19T16:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "France deploys 70,000 police and imposes restrictions on cost of living protests",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ",
-   "source": "AP News",
-   "published": "2026-12-19T15:52:00Z",
-   "summary": ""
   },
   {
    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
@@ -207,6 +203,14 @@
    "published": "2026-12-19T09:00:00Z",
    "summary": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like…",
    "image": "https://i.cbc.ca/ais/23e2139a-18ec-412d-bcef-ee5e2c79c4a7,1797463286719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+  },
+  {
+   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
+   "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
+   "source": "CBC News",
+   "published": "2026-12-19T09:00:00Z",
+   "summary": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence…",
+   "image": "https://i.cbc.ca/ais/fd56514a-502a-4d4c-82ab-6a0e4fc0ce95,1797630720691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
   }
  ],
  "trump": [
@@ -600,6 +604,7 @@
    "summary": "\"The drones which struck the commercial ships yesterday are without a doubt Russian, launched from the Crimean Peninsula towards them,\" President Nicușor Dan Dan said after a security briefing.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751487",
    "also": [
+    "AP News",
     "ABC News"
    ]
   },
@@ -629,13 +634,6 @@
    "published": "2026-12-19T10:29:19Z",
    "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
    "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg"
-  },
-  {
-   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB",
-   "source": "AP News",
-   "published": "2026-12-19T09:50:00Z",
-   "summary": ""
   },
   {
    "title": "Support for Eileen Gu sours in China over response to Jacky Liang’s killing",
@@ -675,6 +673,13 @@
    "published": "2026-12-17T13:03:17Z",
    "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
+  },
+  {
+   "title": "U.S. and China working to extend trade truce, Beijing says",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
+   "source": "NBC News",
+   "published": "2026-12-17T10:21:32Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -687,26 +692,23 @@
    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QJUVKT5WD5DORDBFBLJL7UXTQI.jpg?api_key=wsls_8c3a4bc35af7684e"
   },
   {
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0",
+   "source": "CBC News",
+   "published": "2026-12-19T17:09:39Z",
+   "summary": "",
+   "also": [
+    "Times of Israel",
+    "AP News"
+   ]
+  },
+  {
    "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
    "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
    "source": "NBC News",
    "published": "2026-12-18T22:00:00Z",
    "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
-  },
-  {
-   "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlE",
-   "source": "Times of Israel",
-   "published": "2026-12-19T09:25:19Z",
-   "summary": ""
-  },
-  {
-   "title": "Second Google engineer resigns publicly amid AI concerns",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy",
-   "source": "AP News",
-   "published": "2026-12-19T07:02:00Z",
-   "summary": ""
   },
   {
    "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
@@ -770,11 +772,12 @@
    "summary": ""
   },
   {
-   "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M",
-   "source": "CBC News",
-   "published": "2026-12-16T19:33:07Z",
-   "summary": ""
+   "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
+   "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
+   "source": "Sky News",
+   "published": "2026-12-16T14:00:00Z",
+   "summary": "Police have recovered $200m worth of stolen Nvidia chips in the US.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-chips_7434653.jpg?20261216142107"
   }
  ],
  "images": {
@@ -858,9 +861,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): AP's year review lists AI agents hacking other organisations. ([AP](https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/))"
  },
- "feedErrors": [
-  "gdacs: The read operation timed out"
- ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -1563,9 +1563,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-19T16:44:25Z",
+ "hazardsAt": "2026-12-19T17:47:44Z",
  "warnings": [],
- "checked": "2026-12-19T17:31:59Z",
+ "checked": "2026-12-19T17:47:44Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
