@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-20T09:15:50Z",
+ "updated": "2026-12-20T09:31:50Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
    "source": "Jerusalem Post",
    "published": "2026-12-19T20:22:28Z",
-   "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and vowed to fight the new government everywhere.",
+   "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and said the rally includes non-Jews who support Israel.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
+  },
+  {
+   "title": "Iran's parliament approves new oil minister as country scrambles to restore production capacity",
+   "url": "https://www.jpost.com/middle-east/article-918748",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T09:16:36Z",
+   "summary": "Before being appointed as acting oil minister, following the resignation of Mohsen Paknejad, Bovard served as the chief executive of the government-owned National Iranian Oil Company.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/727847"
   },
   {
    "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
@@ -91,34 +99,22 @@
    "published": "2026-12-20T07:37:43Z",
    "summary": "Israel’s domestic intelligence agency is recruiting analysts fluent in Turkish as security officials warn of growing efforts by Hamas to orchestrate terrorist attacks from Turkey.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/425105"
-  },
-  {
-   "title": "‘Not in the Knesset’: Arab Israelis should not have ‘national rights,’ Likud’s Chikli says",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918738",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T07:27:44Z",
-   "summary": "The Likud MK rejected accusations of apartheid, arguing that Arab citizens who recognize Israel as a Jewish and democratic state should be allowed to participate in politics.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749778"
   }
  ],
  "world": [
   {
-   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
    "source": "BBC News",
-   "published": "2026-12-20T05:48:41Z",
+   "published": "2026-12-20T09:24:29Z",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-   "also": [
-    "Sky News",
-    "CBC News"
-   ]
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
   },
   {
    "title": "College football | Latest News & Updates",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr",
    "source": "AP News",
-   "published": "2026-12-20T09:11:41Z",
+   "published": "2026-12-20T09:29:36Z",
    "summary": ""
   },
   {
@@ -191,23 +187,37 @@
    "image": "https://s.abcnews.com/images/International/wirestory_bb1e575a4f0912a97a91dc471131db5a_16x9_1600.jpg"
   },
   {
+   "title": "Dozens of protesters arrested and police injured in Israel clashes",
+   "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+   "source": "Sky News",
+   "published": "2026-12-20T01:55:00Z",
+   "summary": "At least 45 protesters were arrested after dozens of police officers were injured in anti-government demonstrations in Israel.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
+  },
+  {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
    "source": "NPR",
    "published": "2026-12-19T22:27:10Z",
    "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
-   "source": "DW",
-   "published": "2026-12-19T20:47:00Z",
-   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-   "image": "https://static.dw.com/image/80225282_6.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "Trump Country Democrats will change the House — and the party",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkFjeTByUVhCMXZVUVBUZ1haYjNSWmJSVmw5elI2UlIzZkItWFZwSGpaSExteUgtekdDM3Q2TjlWSkJvcnh4SzNDZ2wzQi1YbEYyWjl3bVVEQnNLQnRTem44X3gxdFJWVkkxb1V1Z0RWYlRRaDFRSUx3d2hvekhVZXRoNldBejhX",
+   "source": "CNN",
+   "published": "2026-12-20T09:00:21Z",
+   "summary": ""
+  },
+  {
+   "title": "Senate sends college sports overhaul bill to Trump's desk",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0duVjIxZkJoUG14RkFnRE1GRjR2b25DMXdCZ1V2NUgtUWVWM3hZN0szWHE5Zlp2TFItYk1wY3p6REdFeDJ4ZFkyTjJXMG1KRG9mbzRlS2FCSFpzSmlrMTVhR29STkFybUhwdmZERjhZN09QV3RpRjVQa1RCaVJJWmtqUnA1X01V",
+   "source": "Politico",
+   "published": "2026-12-20T06:47:00Z",
+   "summary": ""
+  },
   {
    "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
    "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
@@ -291,28 +301,12 @@
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   },
   {
-   "title": "Trump’s ‘final nail in the coffin?’",
-   "url": "https://www.politico.com/video/2026/12/18/trumps-final-nail-in-the-coffin-2258434",
-   "source": "Politico",
-   "published": "2026-12-18T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/656cda5d-a770-434d-9e30-95ecddc6d236/e4e26ebb-6193-48e9-9410-80a098b7fdb5/1280x720/match/image.jpg"
-  },
-  {
    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
    "source": "BBC News",
    "published": "2026-12-18T02:38:57Z",
    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-  },
-  {
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "source": "Sky News",
-   "published": "2026-12-17T14:34:00Z",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -325,6 +319,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/724475"
   },
   {
+   "title": "Iran's parliament approves new oil minister as country scrambles to restore production capacity",
+   "url": "https://www.jpost.com/middle-east/article-918748",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T09:16:36Z",
+   "summary": "Before being appointed as acting oil minister, following the resignation of Mohsen Paknejad, Bovard served as the chief executive of the government-owned National Iranian Oil Company.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/727847"
+  },
+  {
    "title": "Iran bans Grand Theft Auto VI over depictions of violence, sex, and drug use",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918734",
    "source": "Jerusalem Post",
@@ -334,14 +336,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "‘I am your soldier’: Iranian protester on death row sends message to Reza Pahlavi",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918735",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T07:02:23Z",
-   "summary": "“I promise that along this path, I will do everything I can,” Ali Zarei's voice message said. “Forever, both I and all the prisoners of Qezel Hesar love you.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_696,w_1276/751518"
   },
   {
    "title": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says",
@@ -358,6 +352,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k",
    "source": "NBC News",
    "published": "2026-12-19T14:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnBlX1RQUHNIVVlnX3ZseklMYl9aNkNEZGFPakZ6RzNKMU1JUGkwSHBFb1VLczJncDFIWndhNHlVZjBuUks1S1ZZcE8zMXl1U3l4ZEVYUUE5a1ZpOUFtLUplY1lnSWV2cV9BVlNFY3lZYWFvUHBrWElEWXQ0TjZTMlBod3htYmpCaHJJRS1RbEpxa0JjelJJdmxsTDktcVB5S0dNbE5iZE5yV3VuRjdxNGJVbw",
+   "source": "Arab News",
+   "published": "2026-12-19T13:16:24Z",
    "summary": ""
   },
   {
@@ -382,10 +383,10 @@
    "summary": ""
   },
   {
-   "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ",
-   "source": "AP News",
-   "published": "2026-12-18T19:24:00Z",
+   "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnZHclZINFZUSGNPdXNkenhtOF94NlpQSU05VVRNenhZcU5mcC1nRTBVVmZDU0VYYUl4eGF0X0dFd2NWWnRFbGhqS1g2Z0pPcEpVcTA1RHVOYWo2RE81LUlwaS1Qa0o3S2VNblRmSTJfNnROS0hoRmNhZnI4RTY3YTNQU29VNFFVR19hdWZiUnBNdjFrX3p0c3Q5WVY2Wk5ySUhLUHBRdDZaLXNXRldiRHlieFVHbVRqQ3ExY2EtX0JzQQ",
+   "source": "Arab News",
+   "published": "2026-12-18T18:25:55Z",
    "summary": ""
   },
   {
@@ -403,13 +404,6 @@
    "published": "2026-12-18T02:44:00Z",
    "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/20a95c82-31ab-4074-b843-20e85e3ced39/thumbnail/1200x630/dfee5a92a9dc884bd7f174656bd5ec54/ap26278196616628.jpg"
-  },
-  {
-   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU",
-   "source": "AP News",
-   "published": "2026-12-17T14:48:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -744,6 +738,13 @@
    "image": "https://s.yimg.com/lo/mysterio/api/fdb401f9a9c2f20cebe04b04fa555aee7820580c7e4edff78aa9cc418b1e498b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F07c74b802c65a7178266a0c528e1fe07.jpg_up.jpg"
   },
   {
+   "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ",
+   "source": "NBC News",
+   "published": "2026-12-20T07:59:00Z",
+   "summary": ""
+  },
+  {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
    "source": "BBC News",
@@ -756,15 +757,18 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy",
    "source": "AP News",
    "published": "2026-12-19T19:26:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "CBC News"
+   ]
   },
   {
-   "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-   "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
-   "source": "NBC News",
-   "published": "2026-12-18T22:00:00Z",
-   "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
+   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "source": "NPR",
+   "published": "2026-12-19T12:37:24Z",
+   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
@@ -815,19 +819,11 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWNNVXZ5R2hlUElYbC1mQ0lJTW9CaDlGSjFrZjFTdGNVN2dzcjU1enRXWUQ5WnpSQ2VOVDdjRmdtZGZfX3gxQUgwQVA3T2dYcWJieVBFV3I4amRXcG4tU0VodjR0c2h5TFhlVkQ0YXZhM3huUkRMbWFkMzFTc014OEVFa3dBdTI4akxGLVBlSG0xWW1EMXR4LWcyd25SOE9fOGZDYzNDZFBETjJhdjBlelBsSC1jd2FCU0VZNFN1M2dnMFItTWptSDZyTkpUN2tER0lCUm5YenlQYl9O",
-   "source": "Arab News",
-   "published": "2026-12-18T10:35:43Z",
+   "title": "The OG AI safety group siding with OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c",
+   "source": "Politico",
+   "published": "2026-12-18T11:55:00Z",
    "summary": ""
-  },
-  {
-   "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars",
-   "url": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002",
-   "source": "CBC News",
-   "published": "2026-12-18T09:00:00Z",
-   "summary": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
-   "image": "https://i.cbc.ca/ais/331f3b61-0f2a-4280-8847-3f9258787328,1797534921206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
   }
  ],
  "images": {
@@ -924,6 +920,9 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): AP's year review lists AI agents hacking other organisations. ([AP](https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -1518,26 +1517,23 @@
    ]
   },
   {
-   "id": "unrest-ec3061e47405",
+   "id": "unrest-f6dc2ce22d73",
    "category": "Unrest",
-   "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up…",
+   "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-20T06:27:11Z",
-   "from": "2026-12-20T06:27:11Z",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "source": "NPR (live)"
+   "at": "2026-12-20T09:24:29Z",
+   "from": "2026-12-20T09:24:29Z",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+   "source": "BBC News (live)"
   }
  ],
  "hazardsAt": "2026-12-20T09:15:50Z",
  "warnings": [],
- "checked": "2026-12-20T09:15:50Z",
+ "checked": "2026-12-20T09:31:50Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
