@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:10:07Z",
+ "updated": "2026-12-20T20:25:57Z",
  "items": [
   {
    "title": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
@@ -8,6 +8,25 @@
    "published": "2026-12-20T10:24:08Z",
    "summary": "The former national security minister vowed to topple the Eisenkot government through mass protests, Knesset action and legal proceedings, while urging protesters to avoid violence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751542"
+  },
+  {
+   "title": "Amit vows October 7 inquiry panel will be independent, says ‘rumors’ won’t divert him",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918820",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T20:22:03Z",
+   "summary": "Amit said he had held a first working meeting with new Justice Minister Oded Forer on Wednesday and called it “the beginning of a new path.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751615"
+  },
+  {
+   "title": "Three Palestinians wounded as Israeli rioters allegedly torch homes, vehicles in West Bank",
+   "url": "https://www.jpost.com/israel-news/article-918816",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T19:21:26Z",
+   "summary": "Security officials said Israelis initiated the violence in the Palestinian village of Burin, with suspicions that one home was set ablaze while a family was inside.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1234,w_926/751607",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Liberman gives Hamas three-month deadline to disarm before IDF intervenes",
@@ -26,7 +45,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751602"
   },
   {
-   "title": "WATCH: Tree burns as demonstrators protest outside home of Public Security Minister Yair Golan",
+   "title": "WATCH: Demonstrators protest outside home of Public Security Minister Yair Golan, set fire to tree",
    "url": "https://www.jpost.com/israel-news/article-918818",
    "source": "Jerusalem Post",
    "published": "2026-12-20T19:27:38Z",
@@ -34,22 +53,26 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751609"
   },
   {
-   "title": "Three Palestinians wounded as Israeli rioters allegedly torch homes, vehicles in West Bank",
-   "url": "https://www.jpost.com/israel-news/article-918816",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T19:21:26Z",
-   "summary": "Security officials said Israelis initiated the violence in the Palestinian village of Burin, with suspicions that one home was set ablaze while a family was inside.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1234,w_926/751607",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Poland says Russia paying Ukrainian teens to vandalize Jewish monuments – report",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVpiMkhzRTI3c2VMcDl4MFlhRDY0NGtUZ25XbzRMS2dCdUZwM216TndQZngxZmJmdnFSUHE4TF9PMmN6czExSlhodmZNQTlDZFcwMkhlMWRrcFZKSVYzWW9YYS1jOGZNNElnQ1JBbzN2NnpzMVpGMjJfQ3pxZkdQdVBlelVwT1ByV0lpYl9ya1lFMnR2dDdTcmFMZDhwNUtJLUJFYlR5RUR6dlV1LUE",
    "source": "Times of Israel",
    "published": "2026-12-20T20:03:34Z",
    "summary": ""
+  },
+  {
+   "title": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa29vQzEzeVNXY0t6ZFM4MURTSzRnVlhzZC0zNEM1M2FFLXNJd3NEVm16czhvMmYwRG1oVGY3VGpsWTNycHMxU2F5TTg3OUc0M1BVdjJKYjYxMnBIclVucnVQdHZydDkxQ05YU3JuT291VUZkQ0pNaV94aDh6ZktLeUNhTHN6UjQ3emhxZDd1TnVsSkdnX2FUYjV6NjlYU0dlaE1aT25SRmZYd2dDckhrMDFpTmpXVXQyRHZrRl9iUXVrM2ZyTmFiX05Tbk9mcndOMDJzSF9IT0lyWkJrY3NaTXRYNDVsWS0y",
+   "source": "Times of Israel",
+   "published": "2026-12-20T19:34:44Z",
+   "summary": ""
+  },
+  {
+   "title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
+   "url": "https://www.jpost.com/middle-east/article-918617",
+   "source": "Jerusalem Post",
+   "published": "2026-12-18T01:50:18Z",
+   "summary": "Weeks before October 7, Saleh al-Arouri told Kitawi to hold off on a hunger strike because \"something big is about to happen soon.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_538,w_960/751381"
   },
   {
    "title": "Eisenkot set to depart for US on Tuesday for Trump meeting, discuss multiple regional issues",
@@ -61,13 +84,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa29vQzEzeVNXY0t6ZFM4MURTSzRnVlhzZC0zNEM1M2FFLXNJd3NEVm16czhvMmYwRG1oVGY3VGpsWTNycHMxU2F5TTg3OUc0M1BVdjJKYjYxMnBIclVucnVQdHZydDkxQ05YU3JuT291VUZkQ0pNaV94aDh6ZktLeUNhTHN6UjQ3emhxZDd1TnVsSkdnX2FUYjV6NjlYU0dlaE1aT25SRmZYd2dDckhrMDFpTmpXVXQyRHZrRl9iUXVrM2ZyTmFiX05Tbk9mcndOMDJzSF9IT0lyWkJrY3NaTXRYNDVsWS0y",
-   "source": "Times of Israel",
-   "published": "2026-12-20T19:34:44Z",
-   "summary": ""
   },
   {
    "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
@@ -87,22 +103,6 @@
    "published": "2026-12-20T18:49:49Z",
    "summary": "As Netanyahu warns that Israel’s existence is in danger, leading religious Zionist rabbis are questioning the tactics of the anti-government protesters, urging their own camp to examine why it lost.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2701,w_4052/751322"
-  },
-  {
-   "title": "Eisenkot's coalition allocates Knesset committees, gives Arab parties influential chairmanships",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T18:35:38Z",
-   "summary": "Additionally, in the second year of the Knesset’s term, the opposition is set to receive the chairmanship of the Immigration, Absorption and Diaspora Affairs Committee.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4704,w_7056/744202"
-  },
-  {
-   "title": "Lapid seeks French help against 'smear campaign' on IDF as Golan vows to restore Israel’s alliances",
-   "url": "https://www.jpost.com/israel-news/article-918808",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T18:34:58Z",
-   "summary": "Barrot pressed for more aid to Gaza and the two discussed a possible deal with Lebanon, which Lapid said must be with Beirut’s government, not Hezbollah.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751600"
   }
  ],
  "world": [
@@ -159,13 +159,6 @@
    "image": "https://static.dw.com/image/80268379_6.jpg"
   },
   {
-   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ",
-   "source": "AP News",
-   "published": "2026-12-20T18:55:00Z",
-   "summary": ""
-  },
-  {
    "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
    "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
    "source": "CBC News",
@@ -190,12 +183,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
   },
   {
-   "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-   "url": "https://abcnews.com/International/wireStory/water-crisis-amazon-tests-brazils-reliance-hydropower-data-139073026",
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
    "source": "ABC News",
-   "published": "2026-12-20T17:02:03Z",
-   "summary": "Belo Monte, a major hydropower plant in the Brazilian Amazon, is at the center of a dispute over water use",
-   "image": "https://s.abcnews.com/images/International/wirestory_d6ca64114a89b15e83a38fb864178a2d_16x9_1600.jpg"
+   "published": "2026-12-20T16:57:43Z",
+   "summary": "Rebels allied with former Congolese President Joseph Kabila have seized a key town in eastern Congo",
+   "image": "https://s.abcnews.com/images/International/wirestory_c5860a21f769129850bef27d598227f8_16x9_1600.jpg"
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -208,15 +201,15 @@
  ],
  "trump": [
   {
-   "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
-   "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
-   "source": "CBS News",
-   "published": "2026-12-20T18:58:00Z",
-   "summary": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+   "source": "BBC News",
+   "published": "2026-12-20T17:12:28Z",
+   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
    "also": [
-    "AP News"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/8eb065aa-b173-4254-8a50-a41c52c9cd15/thumbnail/1200x630/637d2aa4620fe1abfa740be92c09d40d/ap26352741021351.jpg"
+    "Sky News"
+   ]
   },
   {
    "title": "Could Carney's Putin condemnation have a global impact?",
@@ -227,23 +220,27 @@
    "image": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
   },
   {
+   "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+   "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
+   "source": "CBS News",
+   "published": "2026-12-20T18:58:00Z",
+   "summary": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/8eb065aa-b173-4254-8a50-a41c52c9cd15/thumbnail/1200x630/637d2aa4620fe1abfa740be92c09d40d/ap26352741021351.jpg"
+  },
+  {
+   "title": "‘Read the Constitution,’ Massie urges Trump",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXRNRGZ4VWU2NmgzYjNHTHg1ZllPcGstaTNYTWpYTXN3blo5aFU0VUx6SGFXU0VxamNIVzdhUDJfWmU5dHEwSWtkWVdyNTRjUEc1U2VDRmJYb3h2Zlhwd24wVFVhM2swaWdMS1JpektWMXpEbVJtUDJYOWlDUDB0Z1VjU000bHJ1S1B0bzJHRQ",
+   "source": "Politico",
+   "published": "2026-12-20T19:32:00Z",
+   "summary": ""
+  },
+  {
    "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
    "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
    "source": "CBC News",
    "published": "2026-12-20T17:26:14Z",
    "summary": "The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
    "image": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B"
-  },
-  {
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-   "source": "BBC News",
-   "published": "2026-12-20T17:12:28Z",
-   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-   "also": [
-    "Sky News"
-   ]
   },
   {
    "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
@@ -295,14 +292,6 @@
    "published": "2026-12-18T13:08:51Z",
    "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
-  },
-  {
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "source": "Sky News",
-   "published": "2026-12-17T14:34:00Z",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -336,13 +325,6 @@
    "published": "2026-12-20T17:36:25Z",
    "summary": "For Europeans, as the next most threatened, learning to block and strike new missile centers is critical.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/508037"
-  },
-  {
-   "title": "Pakistan says 4 of its citizens killed in attack in southeast Iran",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjJjMTQ4VHgyVWhuR0dJZnloVVRIaUtxMGV3dUJReHJuM05tNTJ2ejdWMEFoY2NMVHNIbVd1bGp6cGxRU2xmbFpHZ0ZKYW43TE9LWlJsc2NaTWszaklSTUF2QXlwM1VqR0pvb3Y5YlhtSWJuZXd1ckJmOHBRMzE3Q2t5TVR3ZkswSjF1b1I0LVlRX3Y2RVQ4Q24wd1pvbFlMLWtKRWRRdjloeHZwWGVYRFpB",
-   "source": "Times of Israel",
-   "published": "2026-12-20T17:31:43Z",
-   "summary": ""
   },
   {
    "title": "Pakistan says four nationals killed in Iran",
@@ -379,6 +361,16 @@
    "source": "CNN",
    "published": "2026-12-20T13:23:35Z",
    "summary": ""
+  },
+  {
+   "title": "2 cars explode west of Tehran, Iranian news agency reports",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkhlYW9JMDd5VmdDRmE0bnZZQ1hWRzNnYUMyZ002V0MweXJhQjlZNVFuTHM4d1JiREk5UzVIemQxaUNLV2R6YnE5SXhHVDNjNndYZ0N1RWlIeExtRHRJcDdwZHlCM0lNbm5DTWR3NksyemtNSGxPREM4T0lDVnVCVktWeTBJeGR6Z0VEX3NzS201UUUtX1M3Szg2cmg0WkozcjJyQ093",
+   "source": "Times of Israel",
+   "published": "2026-12-20T12:36:40Z",
+   "summary": "",
+   "also": [
+    "Arab News"
+   ]
   },
   {
    "title": "Two killed in vehicle explosion near Iran's capital",
@@ -564,7 +556,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1809,w_2713/686595"
   },
   {
-   "title": "WATCH: Tree burns as demonstrators protest outside home of Public Security Minister Yair Golan",
+   "title": "WATCH: Demonstrators protest outside home of Public Security Minister Yair Golan, set fire to tree",
    "url": "https://www.jpost.com/israel-news/article-918818",
    "source": "Jerusalem Post",
    "published": "2026-12-20T19:27:38Z",
@@ -821,10 +813,10 @@
    ]
   },
   {
-   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn",
-   "source": "AP News",
-   "published": "2026-12-19T10:31:22Z",
+   "title": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHFsdk45ZnVCSnJtZGRJSUZGbHU3ZUhiYmMxU2k5Vm1hQXJOMVBNVWVKOXBsYm5BRVJBaTRzRVQ4ZzJvaG5ueGF3NE1wTThoWHA1bEJId1V1TkNEVkllUlh4Z3puanphNzdMN1RleWF1T25UWEw5QXcwMjdMd2R4cDZqczRvdks4ZGtHYVMySzVwemh5aTE3WHFQbjh2VkxvYzFGZ1BuUXdNMGhyaFRMWWhRcTBGMm92ZHllODBfWDBXVXM",
+   "source": "Arab News",
+   "published": "2026-12-19T08:47:00Z",
    "summary": ""
   }
  ],
@@ -1583,9 +1575,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-20T20:10:07Z",
+ "hazardsAt": "2026-12-20T20:25:57Z",
  "warnings": [],
- "checked": "2026-12-20T20:10:07Z",
+ "checked": "2026-12-20T20:25:57Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
