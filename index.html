@@ -560,6 +560,16 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-also{font-size:13px;margin:4px 0 0!important;font-style:italic}
 .cm-totop{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:200;width:46px;height:46px;border-radius:50%;border:1px solid var(--cb);background:var(--pn2);color:var(--ac);font-size:24px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
 .cm-totop.on{opacity:1;pointer-events:auto}
+.cm-utabs{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--ln);margin:4px 0 12px;padding:0 2px}
+.cm-utabs::-webkit-scrollbar{display:none}
+.cm-utab{flex:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--mu);font:inherit;font-size:15px;font-weight:500;padding:10px 0 7px;cursor:pointer;white-space:nowrap}
+.cm-utab[aria-pressed=true]{color:var(--cream);font-weight:800;border-bottom-color:var(--tc)}
+.cm-tsel{position:relative;display:flex;align-items:center;gap:10px;border:1px solid var(--cb);background:var(--inset);border-radius:999px;padding:0 14px;min-height:44px;margin:0 0 12px}
+.cm-tsel-dot{width:9px;height:9px;border-radius:50%;flex:none}
+.cm-tsel-lab{color:var(--mu);font-size:15px}
+.cm-tsel-in{flex:1;min-width:0;appearance:none;-webkit-appearance:none;background:transparent;border:0;color:var(--cream);font:inherit;font-size:15px;font-weight:800;padding:10px 22px 10px 0;cursor:pointer;outline:none}
+.cm-tsel-in option{color:#111;background:#fff;font-weight:400}
+.cm-tsel-chev{position:absolute;right:16px;color:var(--ac);pointer-events:none;font-size:14px}
 .cm-lblrow{display:flex;align-items:center;gap:8px;margin:0 0 2px;flex-wrap:wrap}
 .cm-lbl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;color:var(--lc);border:1px solid var(--lc);background:color-mix(in srgb,var(--lc) 16%,transparent)}
 .cm-lbl::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lc)}
@@ -695,7 +705,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 
   <section class="cm-sec" id="news" data-panel="news" hidden>
     <input class="cm-search cm-search-top" id="q" type="search" placeholder="Search past scans, e.g. Saudi" aria-label="Search headlines" autocomplete="off">
-    <div class="cm-chips cm-nchips" data-draw="chips" data-source="topics" role="group" aria-label="Filter by topic"></div>
+    <div class="cm-tsel" data-draw="chips" data-source="topics"></div>
     <details class="cm-filt cm-nmore">
       <summary>Prophetic markers</summary>
       <div class="cm-chips cm-nchips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
@@ -1512,15 +1522,20 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   /* ---------- news ---------- */
   let pickT = '', pickM = '';
   /* one colour per topic, the same in the iPhone app */
-  const TOPIC_C = {'Musk & Project Meridian': '#ff8a5c', 'Jerusalem and the nations': '#ffd166', 'Jordan & Egypt': '#59c9a5', "Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
+  const TOPIC_C = {'Trump': '#9b7bff', 'World': '#d6d9e0', 'Cuba': '#ff6b81', 'Musk & Project Meridian': '#ff8a5c', 'Jerusalem and the nations': '#ffd166', 'Jordan & Egypt': '#59c9a5', "Israel's government": '#4c9bff', 'Board of Peace / Gaza': '#7ed957', 'Saudi\u2013Israel normalization': '#2fd4b0', 'Iran war': '#ff5c5c', 'Russia': '#a9b8ff', 'China': '#ff9f43', 'G7 and EU': '#c38bff', 'Temple Mount / Third Temple': '#f5c542', 'Temple Institute': '#e8c37a', 'Trump & Israel security terms': '#ff5fa8', 'AI, cyber attacks & Nvidia': '#3ee0e0', 'Digital currency & digital ID': '#b7e34a', 'Euphrates River': '#4fb3d9', 'Turkey & Syria': '#e5875a', 'Vatican & interfaith moves': '#d6d9e0', 'Times of Israel & Jerusalem Post': '#c9a24a'};
   const TOPIC_P = ['#4c9bff', '#7ed957', '#2fd4b0', '#ff5c5c', '#a9b8ff', '#ff9f43', '#c38bff', '#f5c542', '#ff5fa8', '#3ee0e0', '#b7e34a', '#e5875a'];
   const tColor = n => { n = String(n || ''); if (TOPIC_C[n]) return TOPIC_C[n]; let h = 0; for (const ch of n) h += ch.codePointAt(0); return TOPIC_P[h % TOPIC_P.length]; };
   const pickTopic = t => { pickT = pickT === t ? '' : t; dash.draw('chips'); dash.draw('news'); const n = document.getElementById('news'); if (n && pickT) n.scrollIntoView({behavior: 'smooth', block: 'start'}); };
   dash.draw('chips', box => {
     box.replaceChildren(); const t = rowsOf('topics'); if (!t) return;
-    const mk = (label, val) => { const b = el('button', 'cm-chip'); b.type = 'button'; if (val) { b.style.setProperty('--tc', tColor(val)); b.append(el('span', 'tp-dot')); } b.append(document.createTextNode(label)); b.setAttribute('aria-pressed', String(pickT === val)); b.onclick = () => { pickT = pickT === val ? '' : val; dash.draw('chips'); dash.draw('news'); }; box.append(b); };
-    mk('All', '');
-    [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).filter(isOn).forEach(x => mk(x.name || '', x.name || ''));
+    const dot = el('span', 'cm-tsel-dot'); dot.style.background = pickT ? tColor(pickT) : 'var(--ac)';
+    const lab = el('span', 'cm-tsel-lab', 'Topic:');
+    const sel = el('select', 'cm-tsel-in'); sel.setAttribute('aria-label', 'Topic');
+    const add = (label, val) => { const o = el('option', '', label); o.value = val; if (val === pickT) o.selected = true; sel.append(o); };
+    add('All topics', '');
+    [...t].sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).filter(isOn).forEach(x => add(x.name || '', x.name || ''));
+    sel.onchange = () => { pickT = sel.value; dash.draw('chips'); dash.draw('news'); };
+    box.append(dot, lab, sel, el('span', 'cm-tsel-chev', '\u25BE'));
   });
   dash.draw('mchips', box => {
     box.replaceChildren();
@@ -1585,11 +1600,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   const BRK_KEY = {israel: 'items', world: 'world', trump: 'trump', iran: 'iran', saudi: 'saudi', turkey: 'turkey', cuba: 'cuba', temple: 'temple', ruchina: 'ruchina', ai: 'ai'};
   dash.draw('brk-title', e => { e.textContent = BRK_INFO[brkView][0]; e.append(el('span', 'cm-livebadge', styleNow() === 'covenant' ? 'Live wire' : 'Live')); });
   dash.draw('brk-desc', e => { e.textContent = BRK_INFO[brkView][1]; });
-  const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', turkey: '#ff9f43', cuba: '#ff6b81', temple: '#f5c542', ruchina: '#a9b8ff'};
+  const BRK_C = {israel: '#4c9bff', world: '#d6d9e0', trump: '#9b7bff', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', turkey: '#ff9f43', cuba: '#ff6b81', temple: '#f5c542', ruchina: '#a9b8ff'};
   /* Richard's own photographs, shown on the Temple Mount list until a story there has its own picture. */
   const TEMPLE_PHOTOS = [['temple-1.jpg', 'The Dome of the Rock above the rooftops of the Old City'], ['temple-2.jpg', 'The Western Wall, with the Dome of the Rock behind it'], ['temple-3.jpg', 'Jaffa Gate and the Tower of David'], ['temple-4.jpg', 'The Dome of the Rock from the Temple Mount platform'], ['temple-5.jpg', 'Across the platform to the Dome of the Rock'], ['temple-6.jpg', 'A small dome on the Temple Mount platform']];
   let templeShot = 0; try { templeShot = (Number(localStorage.getItem('ps-temple')) || 0) % TEMPLE_PHOTOS.length; } catch {}
-  dash.draw('brk-chips', box => { box.replaceChildren(); [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi / Gulf'], ['turkey', 'Turkey / Syria'], ['cuba', 'Cuba'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-chip'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.append(el('span', 'tp-dot'), document.createTextNode(l)); b.setAttribute('aria-pressed', String(brkView === v)); b.onclick = () => { if (v === 'temple' && brkView !== 'temple') { templeShot = (templeShot + 1) % TEMPLE_PHOTOS.length; try { localStorage.setItem('ps-temple', String(templeShot)); } catch {} } brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
+  dash.draw('brk-chips', box => { box.replaceChildren(); box.className = 'cm-utabs'; [['israel', 'Israel'], ['world', 'World'], ['trump', 'Trump'], ['ai', 'AI'], ['iran', 'Iran'], ['saudi', 'Saudi / Gulf'], ['turkey', 'Turkey / Syria'], ['cuba', 'Cuba'], ['temple', 'Temple Mount'], ['ruchina', 'Russia / China']].forEach(([v, l]) => { const b = el('button', 'cm-utab'); b.type = 'button'; b.style.setProperty('--tc', BRK_C[v]); b.textContent = l; b.setAttribute('aria-pressed', String(brkView === v)); if (brkView === v) setTimeout(() => { try { b.scrollIntoView({inline: 'center', block: 'nearest', behavior: 'smooth'}); } catch {} }, 0); b.onclick = () => { if (v === 'temple' && brkView !== 'temple') { templeShot = (templeShot + 1) % TEMPLE_PHOTOS.length; try { localStorage.setItem('ps-temple', String(templeShot)); } catch {} } brkView = v; ['brk-chips', 'brk-title', 'brk-desc', 'brk-note', 'breaking'].forEach(n => dash.draw(n)); }; box.append(b); }); });
   function loadBrk() {
     brkAt = Date.now();
     fetch('breaking.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(j => { const was = JSON.stringify((BRK && BRK.images) || {}); BRK = j; if (JSON.stringify(j.images || {}) !== was) { try { dash.draw('lead'); dash.draw('news'); } catch {} } dash.draw('breaking'); dash.draw('brk-upd'); dash.draw('brk-note'); dash.draw('map'); dash.draw('map-list'); dash.draw('map-space'); dash.draw('map-live'); }).catch(() => { BRK = BRK || {items: [], failed: true}; dash.draw('breaking'); });
@@ -1621,7 +1636,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (!BRK) { box.textContent = 'Loading…'; return; }
     const its = (BRK[BRK_KEY[brkView] || 'items'] || []).slice(0, 12);
     if (!its.length) { box.textContent = BRK.failed ? 'Breaking news didn’t load.' : (brkView === 'israel' || brkView === 'world' || brkView === 'trump') ? 'No stories yet. They appear after the next automatic check.' : 'No stories right now. This list fills in at the next automatic check (about every 15 minutes) when there is news.'; return; }
-    const BCOL = {israel: '#4c9bff', world: '#d6d9e0', trump: '#ff5fa8', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', turkey: '#ff9f43', cuba: '#ff6b81', temple: '#f5c542', ruchina: '#a9b8ff'};
+    const BCOL = {israel: '#4c9bff', world: '#d6d9e0', trump: '#9b7bff', ai: '#3ee0e0', iran: '#ff5c5c', saudi: '#2fd4b0', turkey: '#ff9f43', cuba: '#ff6b81', temple: '#f5c542', ruchina: '#a9b8ff'};
     const okPic = it => picsOn() && /^https:\/\//.test(String(it.image || ''));
     const top = its.find(okPic);
     if (!top && brkView === 'temple' && picsOn()) {
