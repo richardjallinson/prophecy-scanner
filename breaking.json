@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:23:18Z",
+ "updated": "2026-12-20T11:39:09Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -106,7 +106,7 @@
    "title": "Jordan executes three men over deadly church shooting",
    "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
    "source": "BBC News",
-   "published": "2026-12-20T10:57:22Z",
+   "published": "2026-12-20T11:32:25Z",
    "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
    "also": [
@@ -125,7 +125,7 @@
    "title": "College football | Latest News & Updates",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr",
    "source": "AP News",
-   "published": "2026-12-20T11:17:11Z",
+   "published": "2026-12-20T11:33:13Z",
    "summary": ""
   },
   {
@@ -360,7 +360,7 @@
    "title": "U.S. blockade on Iran is straining the Navy, sources say",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k",
    "source": "NBC News",
-   "published": "2026-12-19T14:00:00Z",
+   "published": "2026-12-19T14:00:40Z",
    "summary": ""
   },
   {
@@ -600,13 +600,6 @@
    "summary": ""
   },
   {
-   "title": "85 percent of Syrians see Israel as a threat, says Syrian researcher",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1draW1pVW92dnVsZF9qdVNfUS1KTHMxaDdhZU1oOFhzT3MtdjZkRmlvNVppSHR4WXBHTHFYUkJZd3Q3NV80OW85NmQ0VG9WM0VtNzVTU3lBSXB2X3h4emNLX0Z2LUtYYlFkckktLWN4Q0h1VHUySjRlREVYMkI4SUFIU2tteVlNSk5WTkpMcHdVSVdjeExuekxXMG0tT0ctTVJzcEVMWmNqVlB5ZVRSYy1jR1dQdlNQTU9oSXFPcnpycEdVTXdldzFn0gHPAUFVX3lxTE9XTEV5bmZtLVNfN3J0VDhUY0RreHd2QmlKQWtYeTRfUGVnQ2ZZa1FCQnlRUERSSC1FMzRpY1VKQlc4bmFIMWNNclpTQ3NHWE5zdnZKMkJsQ2FBV0ZyVm9QeDhMVElRem1vTW9jcFRIYkxyX29Xa2dTSkc4SjRVWjhkdmIyNXRHTXJReFJQejlNZ0k1NnRJbzJacHRNT3NySmtVdU8wRlhRajIxNlhyNS1MdlV3SnZnTnUxS2Rsc3RfQmpXTVBibElicVJrTEI1Yw",
-   "source": "Al Arabiya",
-   "published": "2026-12-18T11:36:00Z",
-   "summary": ""
-  },
-  {
    "title": "Israel-Syria security deal in high demand, but details still unclear",
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
    "source": "DW",
@@ -660,6 +653,7 @@
    "published": "2026-12-20T10:49:42Z",
    "summary": "",
    "also": [
+    "Al Arabiya",
     "Arab News"
    ]
   },
@@ -723,6 +717,14 @@
    "source": "Yahoo Finance",
    "published": "2026-12-19T12:30:00Z",
    "summary": ""
+  },
+  {
+   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
+   "source": "DW",
+   "published": "2026-12-18T14:51:00Z",
+   "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+   "image": "https://static.dw.com/image/80229722_6.jpg"
   }
  ],
  "ai": [
@@ -1554,9 +1556,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T11:23:18Z",
+ "hazardsAt": "2026-12-20T11:39:09Z",
  "warnings": [],
- "checked": "2026-12-20T11:23:18Z",
+ "checked": "2026-12-20T11:39:09Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
