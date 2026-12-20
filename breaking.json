@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:37:10Z",
+ "updated": "2026-12-20T02:52:51Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -8,6 +8,14 @@
    "published": "2026-12-19T20:22:28Z",
    "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and said the rally includes non-Jews who support Israel.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
+  },
+  {
+   "title": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
+   "url": "https://www.jpost.com/israel-news/article-918716",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T02:40:18Z",
+   "summary": "Jerusalem Mayor Moshe Lion ordered all city schools to open on Sunday with discussions on violence and racism, condemning recent attacks on Arabs as \"inhumane, un-Zionist, and un-Jewish.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3375,w_5063/751506"
   },
   {
    "title": "Jordan to execute three men over deadly church attack, state media says",
@@ -87,17 +95,6 @@
    "published": "2026-12-19T12:48:55Z",
    "summary": "Eisenkot initially sought a January meeting, according to the report, while Trump pushed for a more urgent timeframe, so the meeting was scheduled for Tuesday at Mar-a-Lago in Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1289/751260",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-   "url": "https://www.jpost.com/middle-east/article-918696",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T15:59:54Z",
-   "summary": "The Iran-aligned Houthis said among the stations it hit was one in Al Madaya, which it said it had struck for a second time.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/749972",
    "also": [
     "Times of Israel"
    ]
@@ -1472,9 +1469,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T02:37:10Z",
+ "hazardsAt": "2026-12-20T02:52:51Z",
  "warnings": [],
- "checked": "2026-12-20T02:37:10Z",
+ "checked": "2026-12-20T02:52:51Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
