@@ -386,6 +386,46 @@ for k, (rx, extra) in TOPICS.items():
                      drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2,
                      max_days=30 if k == "temple" else 7)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
+
+# ---- top story: the weightiest recent story with a picture leads each list (set by Richard, Dec 19, 2026) ----
+# The app and website show the first pictured story as the "Top story", so a feature piece that happens
+# to be newest is not allowed to lead. The rest of the list stays newest-first.
+HARD_NEWS = re.compile(r"\b(war|wars|attack\w*|strike[sd]?|airstrike\w*|missile\w*|drone\w*|bomb\w*|kill\w*|dead|deaths?|dies|"
+                       r"shoot\w*|shot|massacre|hostage\w*|invad\w*|invasion|troops|military|army|navy|nuclear|ceasefire|truce|"
+                       r"protest\w*|riot\w*|unrest|coup|crackdown|emergency|evacuat\w*|earthquake|quake|tsunami|hurricane|cyclone|"
+                       r"flood\w*|wildfire\w*|eruption|crash\w*|explosion|blast|sanction\w*|tariff\w*|election\w*|vote[sd]?|"
+                       r"president|prime minister|pm|parliament|government|congress|senate|supreme court|veto\w*|impeach\w*|"
+                       r"resign\w*|arrest\w*|indict\w*|charged|treaty|accord|deal|summit|talks|peace|normali[sz]ation|"
+                       r"un|nato)\b", re.I)
+SOFT_NEWS = re.compile(r"\b(hik\w+|boom|trend\w*|lifestyle|travel\w*|touris\w+|holiday\w*|recipe\w*|fashion|celebrit\w+|star|stars|"
+                       r"film|movie\w*|screening\w*|music|album|singer|actor|actress|tv|series|review|quiz|in pictures|photos?|"
+                       r"watch|video|sport\w*|football|soccer|cricket|tennis|golf|chess|olympic\w*|match|league|cup|"
+                       r"how|why|what it's like|meet the|inside the|family|families|love|wedding|pets?|dogs?|cats?|zoo|"
+                       r"superpower|festival|christmas|museum|art|artist\w*|book|author|diet|fitness|health tips)\b", re.I)
+
+def weight(it):
+    t = str(it.get("title") or "")
+    w = 2 * min(3, len(set(m.lower() for m in HARD_NEWS.findall(t)))) - 3 * len(SOFT_NEWS.findall(t))
+    w += 3 * len(it.get("also") or [])          # carried by several outlets = a big story
+    try:
+        age = (datetime.datetime.now(datetime.timezone.utc)
+               - datetime.datetime.fromisoformat(it["published"].replace("Z", "+00:00"))).total_seconds() / 3600
+    except Exception:
+        age = 12
+    return w - 0.4 * max(age, 0), age
+
+def lead_first(items):
+    """Put the weightiest pictured story of the last 12 hours at the front of the list."""
+    best, score = None, None
+    for it in items:
+        if not it.get("image"):
+            continue
+        sc, age = weight(it)
+        if age <= 12 and (score is None or sc > score):
+            best, score = it, sc
+    if best is None or items[0] is best:
+        return items
+    return [best] + [i for i in items if i is not best]
 if not (out["items"] or out["world"] or out["trump"]):
     print("no items fetched; keeping the old file", file=sys.stderr)
     sys.exit(1)
@@ -868,4 +908,7 @@ except Exception as e:
 out["checked"] = now  # when this check ran, shown as "updated X min ago"
 if FAILED:   # which feeds could not be read this run (for checking the feed list; the pages ignore it)
     out["feedsFailed"] = [k + " | " + v for k, v in sorted(FAILED.items())][:40]
+for _k in ("world", "trump"):   # the topic lists stay newest-first: every story there is on topic
+    if out.get(_k):
+        out[_k] = lead_first(out[_k])
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
