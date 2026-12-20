@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:28:53Z",
+ "updated": "2026-12-20T12:44:31Z",
  "items": [
   {
    "title": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
@@ -38,6 +38,14 @@
    "published": "2026-12-20T12:08:14Z",
    "summary": "Protests in Beirut and Baghdad highlight the growing pressure on Iranian-backed militias as Lebanon and Iraq seek to restore state control over weapons.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2373,w_3560/592978"
+  },
+  {
+   "title": "Norwegian Jews report workplace antisemitism, yet 46 labor organizations register zero complaints",
+   "url": "https://www.jpost.com/diaspora/article-918764",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T12:01:03Z",
+   "summary": "Last week, NTL Magazine published an article titled 'Antisemitism: Jews feel excluded and betrayed but do not report incidents,' documenting Norwegian Jews' experiences of workplace antisemitism.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/734139"
   },
   {
    "title": "Two cars explode near Iran's capital, cause not immediately known",
@@ -79,33 +87,30 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/495568"
   },
   {
-   "title": "Iran's parliament approves new oil minister as country scrambles to restore production capacity",
-   "url": "https://www.jpost.com/middle-east/article-918748",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T09:16:36Z",
-   "summary": "Before being appointed as acting oil minister, following the resignation of Mohsen Paknejad, Bovard served as the chief executive of the government-owned National Iranian Oil Company.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/727847"
-  },
-  {
-   "title": "Eisenkot: Tuesday’s meeting with Trump will be ‘very short and focused’",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZ4VGNZVFd6ZG5DeWhMdEp2aXpFQWVfb2JHamd2anpkaGw4YWh2OGZCUEp5LXFpMVVfQU9laU4yeHRCU0lEaEVSUDN0cHE1elZkUVVnc2R0RWZ0aTRDby1aUjR0Y19zVEVhY1A1bEdQNnZVbEFTbXVCRzdmRFljVWlqWDNuNDRFS1lWaTFaTUR5ZmlQYXhDUjctYzRUTTkwazV0X3VhclNmUFdzNGlXMkZkZw",
+   "title": "Eisenkot says he won't close Channel 14 or repeal Nation-State law: 'These are inventions to incite the crowd'",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdW1RYjBDRjM0Wmp3R3NxcUlIUnBTcEROLWxFUGVxcW5EanQwZjVKNkUzemN0VjFxRlExNTFuRFFVVEhxVDBRbmQwQ0pZTmhfZzZZY0UwNm9fWjZqR0s3blV2TllSOWtab1FDT1kzWFZiVVNKREtEZTVRT1gzMUdxcFlZOW1tZ1RCS2N3UEJIQzVGYWtYUXVDTVR1VkJWRVNLRldINHdLQmFVWk9LeWt5OGRKODFsbUZ1QzVndXktZWtEb1NKZi1JMnI2ZjFSRVM5N1FqbmtEUWh5aHR6bkJaaWNRSmxZZWM",
    "source": "Times of Israel",
-   "published": "2026-12-20T09:36:40Z",
+   "published": "2026-12-20T10:01:40Z",
    "summary": ""
-  },
-  {
-   "title": "Netanyahu trying to spark 'intifada' through anti-government protests, Minister Golan says",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T08:45:20Z",
-   "summary": "Likud lashed out at Golan on Sunday, accusing him of branding right-wing protesters as terrorists and calling on left-wing political leaders and the media to condemn his remarks.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3558,w_5337/751556",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
+  {
+   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+   "source": "BBC News",
+   "published": "2026-12-20T11:14:22Z",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Pakistan and India in diplomatic spat over border killing",
+   "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
+   "source": "ABC News",
+   "published": "2026-12-20T12:11:47Z",
+   "summary": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
   {
    "title": "Jordan executes three men over deadly church shooting",
    "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
@@ -118,22 +123,6 @@
    ]
   },
   {
-   "title": "Pakistan and India in diplomatic spat over border killing",
-   "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
-   "source": "ABC News",
-   "published": "2026-12-20T12:11:47Z",
-   "summary": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-   "source": "BBC News",
-   "published": "2026-12-20T11:14:22Z",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "UK PM rebukes unnamed government sources criticizing palace in media",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjZxaUhQRUZwVVpELUsyaGh2SVZSVVRkYzAydHpEREpkdHBLN2plcW5lYUVleXdKamwwRktQM1FnTDZoVU4zTF9FQVBPZ0JWSUhidnE3eGdzZGRieThrbU1xTHU0T0hrUTBJSUJpOU1aZXVNc1NQX1pISU9XZUMwbVJVejdtVTFCNEtyOQ",
    "source": "CNN",
@@ -144,7 +133,7 @@
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-20T11:13:35Z",
+   "published": "2026-12-20T10:57:20Z",
    "summary": ""
   },
   {
@@ -344,10 +333,7 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLVc0OHlrdW5TcGgxd2tNeVhkdzlJQWt6OTNlWmc1N0dNUXhfbzN0aVU3QjBpUUVOWXNsMFZKTndSUUtUaXRoUmtuMVhwUVFuenhyMl9jNHRPX0FYbVZScGl1d2d1dUViQy1FdFFLNkFKZW44Y2JlamRId09LZW1CZTNGM1cxQXZVS1Bud1NsTmNzWkxuTjNuYlc1ZjJJTGdHZmV2b0E2bTBWQmxCUVFjZTI4dDFDUlhXSzJWNnZrcWcwSW0yQm9MUzhZMFEyYTZZWUZV0gHYAUFVX3lxTE5rV3g4cjZHQTVmNXg0bnNmcGJ3OXNEb3VRSlFCR25VT3Y4aTJMZHRKblhtV2tlaVhrZnhYaVZtQ1hZNG50R3NwQmRRcEJNS2NLZEhxamsza3V4NDBJNXBESGdDN0JnU1J1emNRWVRkUDBFdU5YSlRMYWRSTUxnU1lBSE9EcENsSzhPWWh5U19kV0VOd3M3QVlOeHNUaFozWnR0YU15bWx2YmNLaG5EQm5Jcm51LVItTjB3R1ZHZ3BlMjdRV3RWRW1oTEZZN2x0TFN2TXpQbThqZQ",
    "source": "Al Arabiya",
    "published": "2026-12-19T16:35:00Z",
-   "summary": "",
-   "also": [
-    "Times of Israel"
-   ]
+   "summary": ""
   },
   {
    "title": "U.S. blockade on Iran is straining the Navy, sources say",
@@ -479,13 +465,6 @@
  ],
  "cuba": [
   {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVGV0Z0Ty1vazEyWHAxUEo1TGp6Y0I1cmhhcTRXWW44RElwM21HdDlPZ0FHTVZWU2lfSDI2R096VHdlaHJNbjNaWEZXOEFCdDRMNDR0STlKY2dpY3dBQUFSLVVvUTBpYUozV19QS2F6T1hhRHQzZjZnbTZGZlVvSXVUOE9ZcDBMOW80NU52b0REc3Z1RDZoMXVkcThBdw",
-   "source": "AP News",
-   "published": "2026-12-20T12:04:00Z",
-   "summary": ""
-  },
-  {
    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
    "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
    "source": "CBS News",
@@ -563,7 +542,7 @@
  ],
  "turkey": [
   {
-   "title": "Shin Bet recruits Turkish speakers as Hamas steps up efforts to direct attacks from Turkey",
+   "title": "Shin Bet seeks Turkish-speaking analysts, IDF sources warn of growing Hamas threat from Turkey",
    "url": "https://www.jpost.com/israel-news/article-918739",
    "source": "Jerusalem Post",
    "published": "2026-12-20T07:37:43Z",
@@ -672,6 +651,13 @@
    ]
   },
   {
+   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB",
+   "source": "AP News",
+   "published": "2026-12-20T05:11:00Z",
+   "summary": ""
+  },
+  {
    "title": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama",
    "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
    "source": "ABC News",
@@ -698,13 +684,6 @@
    "summary": ""
   },
   {
-   "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVlJSnNiUW1pcEcxeUU4UG1YWmdpcnNMZWVpUGNpTEMzQ1dRaVRIbkdja3l6R1pHYTFXdnVST1ktTlNzYWk3b2JObkRnVGVxWEVuQXZDdDFjOFc0WC1XRnRBTVgwWk12UWxfb3lDSlNuSWFfdmVPRXRjeVZtTkN6RlQwSW96dDhUWXJreVU2eHE",
-   "source": "Yahoo Finance",
-   "published": "2026-12-19T12:30:00Z",
-   "summary": ""
-  },
-  {
    "title": "China warns Japan to 'stop crossing the line' on Taiwan",
    "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
    "source": "DW",
@@ -727,6 +706,13 @@
    "published": "2026-12-17T13:03:17Z",
    "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg"
+  },
+  {
+   "title": "U.S. and China working to extend trade truce, Beijing says",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw",
+   "source": "NBC News",
+   "published": "2026-12-17T10:21:32Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1558,7 +1544,7 @@
   {
    "id": "unrest-f6dc2ce22d73",
    "category": "Unrest",
-   "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "place": "Israel",
    "lat": 30.9,
@@ -1569,9 +1555,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T12:28:53Z",
+ "hazardsAt": "2026-12-20T12:44:31Z",
  "warnings": [],
- "checked": "2026-12-20T12:28:53Z",
+ "checked": "2026-12-20T12:44:31Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
