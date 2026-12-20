@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:12:07Z",
+ "updated": "2026-12-20T04:27:50Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -22,7 +22,7 @@
    "url": "https://www.jpost.com/middle-east/article-918720",
    "source": "Jerusalem Post",
    "published": "2026-12-20T03:05:19Z",
-   "summary": "",
+   "summary": "The men were convicted of offenses including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/743896",
    "also": [
     "Times of Israel"
@@ -130,6 +130,13 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
   },
   {
+   "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnVwQ1hjZm80Z0QyWHNUUC03VWY1QVlOLU9Bb0F1SlFHaEdwU0s2T3k0T0l4MVU4Wkw0VFZFRU5MMzJnX2dqMVZOdi1rMmoxTEdqamVEV0dUMi13SXV4aElzVVR2U18wMmxmNnhGN3I1Mk5XdWlxRmlLU1gzd29QQTN5dGxNUjZXcURLcjZqUFVaQnp1eDlv",
+   "source": "AP News",
+   "published": "2026-12-20T02:09:00Z",
+   "summary": ""
+  },
+  {
    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
    "source": "BBC News",
@@ -152,13 +159,6 @@
    "published": "2026-12-20T01:06:20Z",
    "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg"
-  },
-  {
-   "title": "Photos show Hong Kong’s historic trams carrying generations of commuters through the city",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa0p1Yll4MXJyNVpvNmZqekhCLXlrYzVYNDlDWE82R2ltRFBHdGdRMTZEMWw3QjVuMmRVd29nX3lELXQ3U1VuQ0JfRGhvSUtsQ3ZkcWRaTkdGemRaRkJyYmpfREx3VkstSmczdENnUy12UGYteVQ2VXdhcm9sSk5WVUpIRExGTGlSZWViUDI5ZGhSRFlwUHpfWjJUYlgzaUk4dzJWNVZIRlF2dS00aE1RV0psZ08zalctblJDUEVEaWFZSHprb0Y1T0FIa1Y3TE8yZDRqZ0lxRlgzOEtSMXl5UGlB",
-   "source": "AP News",
-   "published": "2026-12-20T01:16:00Z",
-   "summary": ""
   },
   {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -1474,9 +1474,9 @@
    "source": "ABC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T04:12:07Z",
+ "hazardsAt": "2026-12-20T04:27:50Z",
  "warnings": [],
- "checked": "2026-12-20T04:12:07Z",
+ "checked": "2026-12-20T04:27:50Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
