@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:40:16Z",
+ "updated": "2026-12-20T03:56:01Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -146,20 +146,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
   },
   {
-   "title": "Photos show Hong Kong’s historic trams carrying generations of commuters through the city",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa0p1Yll4MXJyNVpvNmZqekhCLXlrYzVYNDlDWE82R2ltRFBHdGdRMTZEMWw3QjVuMmRVd29nX3lELXQ3U1VuQ0JfRGhvSUtsQ3ZkcWRaTkdGemRaRkJyYmpfREx3VkstSmczdENnUy12UGYteVQ2VXdhcm9sSk5WVUpIRExGTGlSZWViUDI5ZGhSRFlwUHpfWjJUYlgzaUk4dzJWNVZIRlF2dS00aE1RV0psZ08zalctblJDUEVEaWFZSHprb0Y1T0FIa1Y3TE8yZDRqZ0lxRlgzOEtSMXl5UGlB",
-   "source": "AP News",
-   "published": "2026-12-20T01:16:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE",
-   "source": "AP News",
-   "published": "2026-12-20T01:05:00Z",
-   "summary": ""
-  },
-  {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
    "source": "NPR",
@@ -190,6 +176,21 @@
    "published": "2026-12-19T21:00:21Z",
    "summary": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest…",
    "image": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B"
+  },
+  {
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
+   "source": "DW",
+   "published": "2026-12-19T20:47:00Z",
+   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+   "image": "https://static.dw.com/image/80225282_6.jpg"
+  },
+  {
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413",
+   "source": "DW",
+   "published": "2026-12-19T16:49:00Z",
+   "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict."
   }
  ],
  "trump": [
@@ -763,7 +764,8 @@
   "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T191148Z_173377260_RC2B6OAC9OYW_RTRMADP_3_FRANCE-TECH-ORBITAL-DATA-CENTER-1024x683.jpg"
  },
  "noImage": [
-  "https://cybernews.com/ai-news/astra-guess-phone-password"
+  "https://cybernews.com/ai-news/astra-guess-phone-password",
+  "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413"
  ],
  "notes": {
   "israel": "Netanyahu spoke from a nearby site for security reasons and vowed to fight the new government \"everywhere.\" He called Golan \"fascist.\" A government fighting for its footing at home has little room to sign anything abroad.",
@@ -1462,10 +1464,11 @@
    "source": "ABC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T03:40:16Z",
+ "hazardsAt": "2026-12-20T03:56:01Z",
  "warnings": [],
- "checked": "2026-12-20T03:40:16Z",
+ "checked": "2026-12-20T03:56:01Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
