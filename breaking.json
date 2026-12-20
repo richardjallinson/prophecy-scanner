@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:17:53Z",
+ "updated": "2026-12-20T18:33:40Z",
  "items": [
   {
    "title": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
@@ -8,6 +8,17 @@
    "published": "2026-12-20T10:24:08Z",
    "summary": "The former national security minister vowed to topple the Eisenkot government through mass protests, Knesset action and legal proceedings, while urging protesters to avoid violence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751542"
+  },
+  {
+   "title": "Ben-Gvir claims Eisenkot government concealing Iranian drone launches against Israel",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918810",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T18:22:44Z",
+   "summary": "The former national security minister accused the government of deliberately withholding information about Iranian attacks, linking its response to its reliance on Arab parties.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3392,w_5088/745711",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Transport minister restores security guards for bus drivers after attacks during Tel Aviv protests",
@@ -93,17 +104,6 @@
    "published": "2026-12-20T15:35:21Z",
    "summary": "The group's leader, Michail Chkhikvishvili, pleaded guilty in New York in November 2025 to soliciting hate crimes and distributing instructions on making bombs and ricin.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751587"
-  },
-  {
-   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
-   "url": "https://www.jpost.com/middle-east/article-918775",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T14:09:47Z",
-   "summary": "Hezbollah chief Naim Qassem called for the expulsion of US ambassador Michael Issa from Lebanon in a speech broadcast at the demonstration.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751572",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -135,13 +135,6 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/b8b95efa-cb98-4d0a-840b-2d7e4b678b3c/thumbnail/1200x630/bc3af006cae736b510921bf613e078c8/screenshot-2026-12-18-at-10-27-06-pm.png"
   },
   {
-   "title": "A storm sweeping the country could disrupt Christmas travel",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw",
-   "source": "CNN",
-   "published": "2026-12-20T18:01:00Z",
-   "summary": ""
-  },
-  {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
    "source": "BBC News",
@@ -150,12 +143,26 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
   },
   {
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0",
+   "source": "AP News",
+   "published": "2026-12-20T17:57:00Z",
+   "summary": ""
+  },
+  {
    "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
    "url": "https://abcnews.com/International/wireStory/water-crisis-amazon-tests-brazils-reliance-hydropower-data-139073026",
    "source": "ABC News",
    "published": "2026-12-20T17:02:03Z",
    "summary": "Belo Monte, a major hydropower plant in the Brazilian Amazon, is at the center of a dispute over water use",
    "image": "https://s.abcnews.com/images/International/wirestory_d6ca64114a89b15e83a38fb864178a2d_16x9_1600.jpg"
+  },
+  {
+   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ",
+   "source": "AP News",
+   "published": "2026-12-20T17:46:00Z",
+   "summary": ""
   },
   {
    "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
@@ -172,13 +179,6 @@
    "published": "2026-12-20T16:48:38Z",
    "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
-  },
-  {
-   "title": "He lost everything betting on sports — except for VIP perks at DraftKings",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZF9qUUJsMTBHV0Y2NEhVUzZoejE2emdMOVJNYUdibHoyZkhxcTBkOFN0UFl1NXFpMk1YTmRITWFBdEJjQ29ZRER3RnpTcXB0WDR6OEdGOXZMVjlta1BKS1Zoc1llTEZoQVM4aGRzU2lvYTBRYkpPSkdSU0xhUQ",
-   "source": "CNN",
-   "published": "2026-12-20T17:00:24Z",
-   "summary": ""
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -206,23 +206,27 @@
  ],
  "trump": [
   {
-   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
-   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
-   "source": "CBC News",
-   "published": "2026-12-20T17:26:14Z",
-   "summary": "The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
-   "image": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
    "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
    "source": "NBC News",
    "published": "2026-12-20T16:33:38Z",
    "summary": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-thomas-massie-vl-1104a-ab5609.jpg"
+  },
+  {
+   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
+   "source": "CBC News",
+   "published": "2026-12-20T17:26:14Z",
+   "summary": "The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
+   "image": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B"
+  },
+  {
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0",
+   "source": "AP News",
+   "published": "2026-12-20T17:57:00Z",
+   "summary": ""
   },
   {
    "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
@@ -297,17 +301,17 @@
    "published": "2026-12-18T13:08:51Z",
    "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
-  },
-  {
-   "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-   "source": "BBC News",
-   "published": "2026-12-18T02:38:57Z",
-   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
   }
  ],
  "iran": [
+  {
+   "title": "Ben-Gvir claims Eisenkot government concealing Iranian drone launches against Israel",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918810",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T18:22:44Z",
+   "summary": "The former national security minister accused the government of deliberately withholding information about Iranian attacks, linking its response to its reliance on Arab parties.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3392,w_5088/745711"
+  },
   {
    "title": "Beating Iran’s ballistic missiles long-term requires EU help, Israeli think tank argues",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918805",
@@ -337,14 +341,6 @@
    "published": "2026-12-20T14:56:46Z",
    "summary": "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) says “the field is wide open” for Republicans in 2028 after Republicans lost ground in the 2026 midterm elections.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797778601900_Mtp_clip_massie2028_261220_S3_1920x1080-na4ywt.jpg"
-  },
-  {
-   "title": "Iran’s Assembly of Experts threatens Khamenei critics after former president calls for reform",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918789",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T14:52:56Z",
-   "summary": "Although Khatami did not specify which powers he wanted to see reformed, Article 177 of Iran’s constitution gives the supreme leader a central role in the amendment process.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_754,w_1200/751578"
   },
   {
    "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
@@ -753,6 +749,13 @@
    ]
   },
   {
+   "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ",
+   "source": "CNN",
+   "published": "2026-12-20T16:00:09Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia teams up with Sheba Medical Center to build health AI lab in Sderot",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ24yeWFCOVhBeXRhNnFwRGxhRFZaejFoUTQ5RG1fWjlFRGJmbGlGZ3FFeHNkcGxpWllZb3Jfd1RBeG8wdDlxZ24zcTFXV0k4NVJXVXFPQWh0ZW9xSl83TmlHdEFpd2I2UFBiOE51Tm9kWGdjREZnZnkzQ29PUVFKM2xaZUpjSnhtMnprdk1GU3pLRUw4X0hPUHlHVmpoU2s4cWw1R2VBSDdwZGVXSEdNSnFLN3ZsclRvTUt1Rw",
    "source": "Times of Israel",
@@ -811,13 +814,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHFsdk45ZnVCSnJtZGRJSUZGbHU3ZUhiYmMxU2k5Vm1hQXJOMVBNVWVKOXBsYm5BRVJBaTRzRVQ4ZzJvaG5ueGF3NE1wTThoWHA1bEJId1V1TkNEVkllUlh4Z3puanphNzdMN1RleWF1T25UWEw5QXcwMjdMd2R4cDZqczRvdks4ZGtHYVMySzVwemh5aTE3WHFQbjh2VkxvYzFGZ1BuUXdNMGhyaFRMWWhRcTBGMm92ZHllODBfWDBXVXM",
    "source": "Arab News",
    "published": "2026-12-19T08:47:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Rihanna home shooting suspect used ChatGPT for planning",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlIya0wyY1hxS1lxZ3dhWU9uXzVkeXdQa0Q5V0tJOWt6VTFRNDZBekJmdXhVTlQyS3RCVUdHWXBmNU9oczQ0cU5jVkVuMVpYUDU2YUc1dDg2aUM4RUFULWtibHFpX0x0dXBwUmhqQWRJZm1yZE9zV1BBVlRtMVBHa2xxb1A1T2kzdHl2d1RRU1lfQWlsMUVNTExyYXRfZ1l5SDhLTGJMMXgyQWV5UWZnTGE3RmFWZ21zX2dWajd30gHDAUFVX3lxTE1jQnhMVDZ2clBWcm9rVTViUThkQ0RWV0w4Vm5aRlVIQk5FdWwyU3l2TzBfNWp4dVNEcE9NTTBEYWNqSzIxZXB6S3ZkazZFOVk2QVFheGZ4X0ZTeTJmX0gzM0tKenItOG1GU2s2bUdWVzJkcHNlQ29Wa2hXeWY4Q0YtZWJ1UzNheDd2dUpYYmp4NXVCOXlGQmRGckE3TExFZVFRZjNSTno4RldmaFVNOUlncGZfNHlraXlRNjZ3VVJncWlxYw",
-   "source": "Al Arabiya",
-   "published": "2026-12-19T07:58:00Z",
    "summary": ""
   }
  ],
@@ -1564,9 +1560,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T18:17:53Z",
+ "hazardsAt": "2026-12-20T18:33:40Z",
  "warnings": [],
- "checked": "2026-12-20T18:17:53Z",
+ "checked": "2026-12-20T18:33:40Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
