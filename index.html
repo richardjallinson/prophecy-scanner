@@ -571,6 +571,9 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-tsel-in option{color:#111;background:#fff;font-weight:400}
 .cm-tsel-sym{width:auto;height:auto;background:none!important;color:var(--ac);font-size:13px;border-radius:0}
 .cm-tsel-chev{position:absolute;right:16px;color:var(--ac);pointer-events:none;font-size:14px}
+.cm-brkrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cm-info{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ac);background:none;color:var(--ac);font:italic 800 16px Georgia,serif;cursor:pointer;line-height:1}
+.cm-info[aria-expanded=true]{background:var(--ac);color:var(--ink)}
 .cm-lblrow{display:flex;align-items:center;gap:8px;margin:0 0 2px;flex-wrap:wrap}
 .cm-lbl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;color:var(--lc);border:1px solid var(--lc);background:color-mix(in srgb,var(--lc) 16%,transparent)}
 .cm-lbl::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lc)}
@@ -699,7 +702,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 
   <section class="cm-sec" id="breaking" data-panel="breaking" hidden>
     <div class="cm-chips cm-nchips cm-bchips" data-draw="brk-chips" role="group" aria-label="Choose a news list"></div>
-    <div class="cm-card"><h2 style="margin:0 0 4px" data-draw="brk-title">Breaking Israel</h2><p class="cm-muted" style="margin:0" data-draw="brk-desc">—</p><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p></div>
+    <div class="cm-card cm-brkhead"><div class="cm-brkrow"><h2 style="margin:0" data-draw="brk-title">Breaking Israel</h2><button type="button" class="cm-info" id="brk-info" aria-expanded="false" aria-controls="brk-desc" aria-label="Where these stories come from">i</button></div><p class="cm-muted" style="margin:6px 0 0" data-draw="brk-upd">—</p><p class="cm-muted" id="brk-desc" style="margin:8px 0 0" data-draw="brk-desc" hidden>—</p></div>
     <div class="cm-card cm-brknote" data-draw="brk-note" style="display:none"></div>
     <div class="cm-card cm-dig"><ol data-draw="breaking"></ol></div>
   </section>
@@ -1583,7 +1586,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     meta.append(ok ? link(it.source || 'Source', 'cm-srcname') : el('span', 'cm-srcname', it.source || ''));
     const pub = it.published ? fmtET(it.published) : '';
     const found = fmtET(it.at);
-    if (pub) meta.append(document.createTextNode(' · Published ' + pub));
+    if (pub) meta.append(document.createTextNode(' · ' + pub));
     else if (found) meta.append(document.createTextNode(' · Found ' + found));
     const out = [title, meta, el('p', '', it.summary || '')];
     const pic = picsOn() ? picFor(it.url) : '';
@@ -1631,7 +1634,8 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     e.className = (e.className.replace(/\s*cm-live(\s+late)?/g, '') + ' cm-live' + (mins > 45 ? ' late' : '')).trim();
     e.append(el('i'), document.createTextNode((mins > 45 ? 'Delayed \u00B7 updated ' : 'Live \u00B7 updated ') + ago + (extra || '')));
   }
-  dash.draw('brk-upd', e => liveStamp(e, ' \u00B7 checked every 15 minutes'));
+  dash.draw('brk-upd', e => liveStamp(e, ''));
+  { const ib = document.getElementById('brk-info'), d = document.getElementById('brk-desc'); if (ib && d) ib.onclick = () => { d.hidden = !d.hidden; ib.setAttribute('aria-expanded', String(!d.hidden)); }; }
   dash.draw('map-live', e => liveStamp(e, ' \u00B7 quakes, storms and warnings checked every 15 minutes'));
   setInterval(() => { dash.draw('brk-upd'); dash.draw('map-live'); if (Date.now() - brkAt > 5 * 60000) loadBrk(); }, 60000);
   dash.draw('breaking', box => {
