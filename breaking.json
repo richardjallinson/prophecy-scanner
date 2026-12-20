@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:27:50Z",
+ "updated": "2026-12-20T04:43:52Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -107,6 +107,14 @@
    ]
   },
   {
+   "title": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
+   "url": "https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126",
+   "source": "ABC News",
+   "published": "2026-12-20T04:27:34Z",
+   "summary": "Members of Mexico’s Zapatista movement marchis alongside families of the disappeared in Mexico City in a demonstration that brings together the Zapatistas’ decades-long struggle for Indigenous rights and the families’ fight to find…",
+   "image": "https://s.abcnews.com/images/International/wirestory_bb1e575a4f0912a97a91dc471131db5a_16x9_1600.jpg"
+  },
+  {
    "title": "Serbia seeks international help to investigate factory explosion",
    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
    "source": "BBC News",
@@ -130,13 +138,6 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
   },
   {
-   "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnVwQ1hjZm80Z0QyWHNUUC03VWY1QVlOLU9Bb0F1SlFHaEdwU0s2T3k0T0l4MVU4Wkw0VFZFRU5MMzJnX2dqMVZOdi1rMmoxTEdqamVEV0dUMi13SXV4aElzVVR2U18wMmxmNnhGN3I1Mk5XdWlxRmlLU1gzd29QQTN5dGxNUjZXcURLcjZqUFVaQnp1eDlv",
-   "source": "AP News",
-   "published": "2026-12-20T02:09:00Z",
-   "summary": ""
-  },
-  {
    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
    "source": "BBC News",
@@ -145,20 +146,19 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
   },
   {
-   "title": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama",
-   "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
-   "source": "ABC News",
-   "published": "2026-12-20T01:09:39Z",
-   "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama",
-   "image": "https://s.abcnews.com/images/International/wirestory_ba04b76f88585f50a7d8df0a0d16dd7b_16x9_1600.jpg"
-  },
-  {
    "title": "Thousands of anti-government protesters rally in Tel Aviv",
    "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
    "source": "CBS News",
    "published": "2026-12-20T01:06:20Z",
    "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg"
+  },
+  {
+   "title": "Photos show Hong Kong’s historic trams carrying generations of commuters through the city",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa0p1Yll4MXJyNVpvNmZqekhCLXlrYzVYNDlDWE82R2ltRFBHdGdRMTZEMWw3QjVuMmRVd29nX3lELXQ3U1VuQ0JfRGhvSUtsQ3ZkcWRaTkdGemRaRkJyYmpfREx3VkstSmczdENnUy12UGYteVQ2VXdhcm9sSk5WVUpIRExGTGlSZWViUDI5ZGhSRFlwUHpfWjJUYlgzaUk4dzJWNVZIRlF2dS00aE1RV0psZ08zalctblJDUEVEaWFZSHprb0Y1T0FIa1Y3TE8yZDRqZ0lxRlgzOEtSMXl5UGlB",
+   "source": "AP News",
+   "published": "2026-12-20T01:16:00Z",
+   "summary": ""
   },
   {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -1474,9 +1474,9 @@
    "source": "ABC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T04:27:50Z",
+ "hazardsAt": "2026-12-20T04:43:52Z",
  "warnings": [],
- "checked": "2026-12-20T04:27:50Z",
+ "checked": "2026-12-20T04:43:52Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
