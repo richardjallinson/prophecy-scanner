@@ -569,6 +569,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-tsel-lab{color:var(--mu);font-size:15px}
 .cm-tsel-in{flex:1;min-width:0;appearance:none;-webkit-appearance:none;background:transparent;border:0;color:var(--cream);font:inherit;font-size:15px;font-weight:800;padding:10px 22px 10px 0;cursor:pointer;outline:none}
 .cm-tsel-in option{color:#111;background:#fff;font-weight:400}
+.cm-tsel-sym{width:auto;height:auto;background:none!important;color:var(--ac);font-size:13px;border-radius:0}
 .cm-tsel-chev{position:absolute;right:16px;color:var(--ac);pointer-events:none;font-size:14px}
 .cm-lblrow{display:flex;align-items:center;gap:8px;margin:0 0 2px;flex-wrap:wrap}
 .cm-lbl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;color:var(--lc);border:1px solid var(--lc);background:color-mix(in srgb,var(--lc) 16%,transparent)}
@@ -706,10 +707,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   <section class="cm-sec" id="news" data-panel="news" hidden>
     <input class="cm-search cm-search-top" id="q" type="search" placeholder="Search past scans, e.g. Saudi" aria-label="Search headlines" autocomplete="off">
     <div class="cm-tsel" data-draw="chips" data-source="topics"></div>
-    <details class="cm-filt cm-nmore">
-      <summary>Prophetic markers</summary>
-      <div class="cm-chips cm-nchips" data-draw="mchips" role="group" aria-label="Filter by prophetic marker"></div>
-    </details>
+    <div class="cm-tsel" data-draw="mchips"></div>
     <div class="cm-news" data-draw="news" data-source="headlines"></div>
     <div class="cm-card cm-weekly" id="weekly" data-draw="weekly" data-source="weekly"></div>
   </section>
@@ -1539,8 +1537,14 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   });
   dash.draw('mchips', box => {
     box.replaceChildren();
-    const mk = (label, val) => { const b = mkBadge(label, 'chip'); b.type = 'button'; b.setAttribute('aria-pressed', String(pickM === val)); b.onclick = () => { pickM = pickM === val ? '' : val; dash.draw('mchips'); dash.draw('news'); }; box.append(b); };
-    MARKERS.forEach(m => mk(m, m));
+    const sym = el('span', 'cm-tsel-dot cm-tsel-sym', '\u2726');
+    const lab = el('span', 'cm-tsel-lab', 'Marker:');
+    const sel = el('select', 'cm-tsel-in'); sel.setAttribute('aria-label', 'Prophetic marker');
+    const add = (label, val) => { const o = el('option', '', label); o.value = val; if (val === pickM) o.selected = true; sel.append(o); };
+    add('All markers', '');
+    MARKERS.forEach(m => add(m, m));
+    sel.onchange = () => { pickM = sel.value; dash.draw('mchips'); dash.draw('news'); };
+    box.append(sym, lab, sel, el('span', 'cm-tsel-chev', '\u25BE'));
   });
   document.querySelectorAll('#q').forEach(q => q.addEventListener('input', () => dash.draw('news')));
   const fmtET = iso => { const t = new Date(iso); return isNaN(t) ? '' : t.toLocaleString('en-US', {timeZone: 'America/Toronto', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'}).replace(/,(?=[^,]*$)/, ''); };
