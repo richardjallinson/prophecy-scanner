@@ -1642,9 +1642,10 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     const mins = Math.max(0, Math.round((Date.now() - new Date(at).getTime()) / 60000));
     const ago = mins < 2 ? 'just now' : mins < 60 ? mins + ' min ago' : Math.round(mins / 60) + ' hr ago';
     e.className = (e.className.replace(/\s*cm-live(\s+late)?/g, '') + ' cm-live' + (mins > 45 ? ' late' : '')).trim();
-    e.append(el('i'), document.createTextNode((mins > 45 ? 'Delayed \u00B7 updated ' : 'Live \u00B7 updated ') + ago + (extra || '')));
+    e.append(el('i'), document.createTextNode(extra === 'every' ? (mins > 45 ? 'Delayed \u00B7 every 15 min \u00B7 last check ' : 'Every 15 min \u00B7 last check ') + ago
+      : (mins > 45 ? 'Delayed \u00B7 updated ' : 'Live \u00B7 updated ') + ago + (extra || '')));
   }
-  dash.draw('brk-upd', e => liveStamp(e, ''));
+  dash.draw('brk-upd', e => liveStamp(e, 'every'));
   { const ib = document.getElementById('brk-info'), d = document.getElementById('brk-desc'); if (ib && d) ib.onclick = () => { d.hidden = !d.hidden; ib.setAttribute('aria-expanded', String(!d.hidden)); }; }
   dash.draw('map-live', e => liveStamp(e, ' \u00B7 quakes, storms and warnings checked every 15 minutes'));
   setInterval(() => { dash.draw('brk-upd'); dash.draw('map-live'); if (Date.now() - brkAt > 5 * 60000) loadBrk(); }, 60000);
