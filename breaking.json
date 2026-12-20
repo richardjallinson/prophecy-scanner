@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:47:40Z",
+ "updated": "2026-12-20T10:03:38Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -50,7 +50,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/678942"
   },
   {
-   "title": "Eisenkot gov't to weigh easing arrests of haredi draft dodgers amid Treasury opposition",
+   "title": "Gov't approves haredi draft plan, enforcement procedure to be formulated within 21 days",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918743",
    "source": "Jerusalem Post",
    "published": "2026-12-20T08:07:28Z",
@@ -115,14 +115,14 @@
    "title": "College football | Latest News & Updates",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr",
    "source": "AP News",
-   "published": "2026-12-20T09:45:36Z",
+   "published": "2026-12-20T09:59:40Z",
    "summary": ""
   },
   {
-   "title": "Heavy snow wipes out women's World Cup giant slalom at St Moritz. The men race at Alta Badia",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEFQcHI0c241eXNGZzVfM3ZBeW8tdGhtYnFZSjhZZnNlekE4RlZQc2lTa3p6RXJXOTAwQmp5eTJYaUd2X1FXWktITDdRa1lzOVlJMnRkNjZmSjNGcXpEbGZScWZKQUlhYlpRSWZEQk9GNWlKRGRsY3V2Z21FSVhpejFOY1lrZkVWTjlCNkJid29tOW1wc1BxRmZ0VXdZQV9wdmFlVmZ0SF9ndW1td2xYeW82SQ",
-   "source": "AP News",
-   "published": "2026-12-20T09:02:00Z",
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-20T09:59:12Z",
    "summary": ""
   },
   {
@@ -907,6 +907,9 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The other six factors kept their direction.\n\nBiggest stories\n• Eisenkot's cabinet unanimously approved a state inquiry into October 7. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry))\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Mystery Babylon (EU): EU leaders rallied behind Zelenskyy as the US moved closer to Putin. ([ABC News](https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): AP's year review lists AI agents hacking other organisations. ([AP](https://www.wsls.com/business/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -1546,7 +1549,7 @@
  ],
  "hazardsAt": "2026-12-20T09:47:40Z",
  "warnings": [],
- "checked": "2026-12-20T09:47:40Z",
+ "checked": "2026-12-20T10:03:38Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
