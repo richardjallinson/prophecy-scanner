@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:32:14Z",
+ "updated": "2026-12-20T05:47:58Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -8,6 +8,14 @@
    "published": "2026-12-19T20:22:28Z",
    "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and said the rally includes non-Jews who support Israel.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
+  },
+  {
+   "title": "Paper shredders but no documents: What Eisenkot found upon entering Netanyahu's former offices",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T05:43:52Z",
+   "summary": "Eisenkot has sought to swiftly replace senior officials in the Prime Minister's Office, drawing lessons from the 2021 transition of power under Bennett and Lapid.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1289/740534"
   },
   {
    "title": "Rubio eyes peace between Israel, Lebanon, and Syria ahead of Eisenkot's first meeting with Trump",
@@ -74,17 +82,6 @@
    "published": "2026-12-19T23:13:48Z",
    "summary": "Biden’s Middle East envoy Brett McGurk recounts the chaotic indirect talks with Hamas in Doha, his partnership with Steve Witkoff, and the deal that freed many of the hostages in January 2025.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751263"
-  },
-  {
-   "title": "Reporter's Notebook: Inside the right-wing rally against Eisenkot at Tel Aviv's Kaplan",
-   "url": "https://www.jpost.com/israel-news/article-918712",
-   "source": "Jerusalem Post",
-   "published": "2026-12-19T22:32:19Z",
-   "summary": "Netanyahu supporters streamed toward Kaplan on Saturday night with flags and bullhorns, some carrying camping gear, while a handful of police funneled crowds through a makeshift checkpoint.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3583,w_5374/751500",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -134,7 +131,7 @@
    "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDJUclVfMkFVVlppVDhtN3BqRVVNZHIycHN6VksxWFJ6R1JrZ0lHUUtJYnhtMkEzdktQbHZzanp0bzd5RkplLV9BYk5QVmE0N3I5bUNZaG1FcEhiRWpUV0ZybjN5RHllMEVHSzduMzFWQ1dHWUp2THc5LVJsbGl4eE9DMA",
    "source": "AP News",
-   "published": "2026-12-20T04:47:00Z",
+   "published": "2026-12-20T04:53:03Z",
    "summary": ""
   },
   {
@@ -754,13 +751,6 @@
    "summary": ""
   },
   {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0",
-   "source": "AP News",
-   "published": "2026-12-19T05:45:18Z",
-   "summary": ""
-  },
-  {
    "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
    "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
    "source": "NBC News",
@@ -786,6 +776,13 @@
    "published": "2026-12-18T23:07:39Z",
    "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "The OG AI safety group siding with OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c",
+   "source": "Politico",
+   "published": "2026-12-18T11:55:00Z",
+   "summary": ""
   }
  ],
  "images": {
@@ -1532,9 +1529,9 @@
    "source": "ABC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T05:32:14Z",
+ "hazardsAt": "2026-12-20T05:47:58Z",
  "warnings": [],
- "checked": "2026-12-20T05:32:14Z",
+ "checked": "2026-12-20T05:47:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
