@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:52:51Z",
+ "updated": "2026-12-20T03:08:44Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -10,19 +10,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
   },
   {
+   "title": "Jordan executes perpetrators of deadly October church attack that killed nine",
+   "url": "https://www.jpost.com/middle-east/article-918720",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T03:05:19Z",
+   "summary": "",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/743896",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
    "url": "https://www.jpost.com/israel-news/article-918716",
    "source": "Jerusalem Post",
    "published": "2026-12-20T02:40:18Z",
    "summary": "Jerusalem Mayor Moshe Lion ordered all city schools to open on Sunday with discussions on violence and racism, condemning recent attacks on Arabs as \"inhumane, un-Zionist, and un-Jewish.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3375,w_5063/751506"
-  },
-  {
-   "title": "Jordan to execute three men over deadly church attack, state media says",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzFTcHd6NDlmQTVQbl9tZmFlelBrek5Wa3lEN0trOFd2RWYzOTRlLVNlRFluTmYtY05OU2dkLThYbmhiNThoMmhjdlJXaHNIOFJIQTNqdEpQMUI1X1hVUExPc1IxWE9KTnFtRHhGZFMtOVp2blpOdERkYzVPLUtaR3pmNGVodEFZLWNzWTROOGJ6cnEwQjJfWmJTVkgxemxiYVBB",
-   "source": "Times of Israel",
-   "published": "2026-12-20T02:03:45Z",
-   "summary": ""
   },
   {
    "title": "US military planning possible Cuba operation relying heavily on special operations forces - report",
@@ -102,14 +106,6 @@
  ],
  "world": [
   {
-   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
-   "source": "BBC News",
-   "published": "2026-12-20T01:15:27Z",
-   "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
-  },
-  {
    "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
    "source": "ABC News",
@@ -119,6 +115,14 @@
    "also": [
     "Sky News"
    ]
+  },
+  {
+   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+   "source": "BBC News",
+   "published": "2026-12-20T01:15:27Z",
+   "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
   },
   {
    "title": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama",
@@ -1469,9 +1473,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T02:52:51Z",
+ "hazardsAt": "2026-12-20T03:08:44Z",
  "warnings": [],
- "checked": "2026-12-20T02:52:51Z",
+ "checked": "2026-12-20T03:08:44Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
