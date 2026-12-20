@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:19:26Z",
+ "updated": "2026-12-20T10:35:12Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -8,6 +8,14 @@
    "published": "2026-12-19T20:22:28Z",
    "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and said the rally includes non-Jews who support Israel.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
+  },
+  {
+   "title": "'First-class and second-class protesters': Ben-Gvir lashes out at police, vows escalation",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T10:24:08Z",
+   "summary": "The former national security minister vowed to topple the Eisenkot government through mass protests, parliamentary action, and legal proceedings, while urging protesters to refrain from violence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751542"
   },
   {
    "title": "Eisenkot says he won't close Channel 14 or repeal Nation-State law: 'These are inventions to incite the crowd'",
@@ -77,17 +85,6 @@
    "published": "2026-12-20T05:17:40Z",
    "summary": "Eisenkot is scheduled to depart for the United States early Tuesday morning and meet with Trump at 11 p.m. Israel time that evening.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Iran bans Grand Theft Auto VI over depictions of violence, sex, and drug use",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918734",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T07:31:26Z",
-   "summary": "Iranian authorities have prohibited the sale and distribution of the blockbuster video game, though its availability through digital storefronts could complicate enforcement.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3333,w_5000/747286",
    "also": [
     "Times of Israel"
    ]
@@ -498,13 +495,6 @@
    "summary": ""
   },
   {
-   "title": "Could the US military target Cuba?",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkFzX3RfSTV1YnA5SjZ6SjhDZFBpcWJ1a0NPSC1iaGM5bUVxRUhPOGJHaFBlSF93UEZfcEFKNmdGM3dDbGFhdVdvbEY1SWpOZ1ZkdEY0NHp2VXpNWVhkUWt1TnBXbVBQZkpYNmhpblE5QzJvVFVuLTJ5RDBRWXdTRllNdjEzcHI2cHFhdlNLckdBVWpQVjJhaw",
-   "source": "CNN",
-   "published": "2026-12-18T23:58:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump administration considering intelligence-led mission against Cuba",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2",
    "source": "NBC News",
@@ -523,7 +513,10 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
    "source": "Politico",
    "published": "2026-12-18T19:05:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Cuba ‘psyops’ are back",
@@ -1543,9 +1536,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T10:19:26Z",
+ "hazardsAt": "2026-12-20T10:35:12Z",
  "warnings": [],
- "checked": "2026-12-20T10:19:26Z",
+ "checked": "2026-12-20T10:35:12Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
