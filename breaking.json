@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:47:58Z",
+ "updated": "2026-12-20T06:03:40Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -8,6 +8,17 @@
    "published": "2026-12-19T20:22:28Z",
    "summary": "Speaking from a nearby location for security reasons, the opposition leader quoted Menachem Begin and said the rally includes non-Jews who support Israel.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3335,w_5000/751497"
+  },
+  {
+   "title": "Jordan executes perpetrators of deadly October church attack that killed nine",
+   "url": "https://www.jpost.com/middle-east/article-918720",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T03:05:19Z",
+   "summary": "The men were convicted of offenses including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/743896",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Paper shredders but no documents: What Eisenkot found upon entering Netanyahu's former offices",
@@ -32,17 +43,6 @@
    "published": "2026-12-20T03:57:16Z",
    "summary": "Israel acted on intelligence without needing anyone's permission, and that ability must not be bargained away before Hamas is truly disarmed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_672,w_1005/751422"
-  },
-  {
-   "title": "Jordan executes perpetrators of deadly October church attack that killed nine",
-   "url": "https://www.jpost.com/middle-east/article-918720",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T03:05:19Z",
-   "summary": "The men were convicted of offenses including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/743896",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Jerusalem mayor calls violence against Arabs 'un-Jewish,' orders schools to hold discussions",
@@ -86,14 +86,15 @@
  ],
  "world": [
   {
-   "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-   "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
-   "source": "ABC News",
-   "published": "2026-12-20T01:10:18Z",
-   "summary": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living",
-   "image": "https://s.abcnews.com/images/International/wirestory_c08e016b4dfd0b7dc234bdb1b4d6c3e7_16x9_1600.jpg",
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+   "source": "BBC News",
+   "published": "2026-12-20T05:48:41Z",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
    "also": [
-    "Sky News"
+    "Sky News",
+    "CBC News"
    ]
   },
   {
@@ -102,7 +103,17 @@
    "source": "BBC News",
    "published": "2026-12-20T05:26:43Z",
    "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+   "also": [
+    "Sky News"
+   ]
+  },
+  {
+   "title": "New Christmas market in Nairobi, Kenya aims to provide new festive experiences",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDFab3Rab0M4MG1SemVpcVFqVXlrZnBTMnFtYWQ3cUVfZkQzbkVDMnVRc3ZKclVZd3U5enhlbTdMWFJvaXBmcllFTVUycVNHbTdGOWVOZF9XcDNSWGo2bTg2Q1h0UHdFdkw2aHhHemhRRWFXdnQzZ2RUTXpuWkwzZjFyNGpDVW5PUV9Zb09xd3dITXlwMUF3eGhuV1h6VE41bVhrYldTUTZiYjFOWXNoQm5QYkFKdDFSV0lOeERIbm12bFU3Mm5rSU5GdlNGcUZz",
+   "source": "AP News",
+   "published": "2026-12-20T05:48:00Z",
+   "summary": ""
   },
   {
    "title": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
@@ -120,27 +131,12 @@
    "summary": ""
   },
   {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-   "source": "BBC News",
-   "published": "2026-12-20T04:15:07Z",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
-  },
-  {
-   "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDJUclVfMkFVVlppVDhtN3BqRVVNZHIycHN6VksxWFJ6R1JrZ0lHUUtJYnhtMkEzdktQbHZzanp0bzd5RkplLV9BYk5QVmE0N3I5bUNZaG1FcEhiRWpUV0ZybjN5RHllMEVHSzduMzFWQ1dHWUp2THc5LVJsbGl4eE9DMA",
-   "source": "AP News",
-   "published": "2026-12-20T04:53:03Z",
-   "summary": ""
-  },
-  {
-   "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
-   "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-   "source": "Sky News",
-   "published": "2026-12-20T01:55:00Z",
-   "summary": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
+   "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+   "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+   "source": "ABC News",
+   "published": "2026-12-20T01:10:18Z",
+   "summary": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living",
+   "image": "https://s.abcnews.com/images/International/wirestory_c08e016b4dfd0b7dc234bdb1b4d6c3e7_16x9_1600.jpg"
   },
   {
    "title": "Thousands of anti-government protesters rally in Tel Aviv",
@@ -175,12 +171,20 @@
    "image": "https://i.cbc.ca/ais/09dda5eb-02d2-4ae2-9755-709c04de0da0,1797715754550/full/max/0/default.jpg?im=Crop%2Crect%3D%2814%2C0%2C3477%2C1955%29%3B"
   },
   {
-   "title": "Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies",
-   "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973",
-   "source": "CBC News",
-   "published": "2026-12-19T21:00:21Z",
-   "summary": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest…",
-   "image": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B"
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
+   "source": "DW",
+   "published": "2026-12-19T20:47:00Z",
+   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+   "image": "https://static.dw.com/image/80225282_6.jpg"
+  },
+  {
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413",
+   "source": "DW",
+   "published": "2026-12-19T16:49:00Z",
+   "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
+   "image": "https://static.dw.com/image/80230274_6.jpg"
   }
  ],
  "trump": [
@@ -203,6 +207,14 @@
    "summary": ""
   },
   {
+   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+   "source": "CBS News",
+   "published": "2026-12-19T13:18:24Z",
+   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg"
+  },
+  {
    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
    "source": "BBC News",
@@ -211,17 +223,8 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
    "also": [
     "NPR",
-    "AP News",
     "CBC News"
    ]
-  },
-  {
-   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-   "source": "CBS News",
-   "published": "2026-12-19T13:18:24Z",
-   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg"
   },
   {
    "title": "Vance’s 2028 audition comes to a head today",
@@ -281,14 +284,6 @@
    "published": "2026-12-18T02:38:57Z",
    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-  },
-  {
-   "title": "Alleged China spy Alice Huang 'to be charged soon'",
-   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
-   "source": "Sky News",
-   "published": "2026-12-17T14:34:00Z",
-   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -484,10 +479,7 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
    "source": "Politico",
    "published": "2026-12-18T19:05:00Z",
-   "summary": "",
-   "also": [
-    "CNN"
-   ]
+   "summary": ""
   },
   {
    "title": "Some Cuba leaders have asked US for help to leave country: US official",
@@ -497,19 +489,19 @@
    "summary": ""
   },
   {
+   "title": "Cuba ‘psyops’ are back",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1ZOc3FNMFBScG1kd2t1Z2NHOXJ0TWEtTlRBZ0lMZzcxVTdESnlORGlLRXdOd1hRR19nRzJ3OXhxTVpST0w0UV9teWxPa002YndvTG0taHJIVVNBSmFqZUVPeTV3ak9nLUxlNDlzWHdST2pWeHhCMTZXNGpNaGhadmc4VGJFbWFXV1JmSlRWdnBtTWQ1VG9peDBjN2ZQZUJMaWpR",
+   "source": "Politico",
+   "published": "2026-12-17T21:20:43Z",
+   "summary": ""
+  },
+  {
    "title": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
    "url": "https://www.nbcnews.com/world/latin-america/mountains-trash-frustrated-residents-cuba-will-charge-garbage-collecti-rcna614994",
    "source": "NBC News",
    "published": "2026-12-17T15:24:23Z",
    "summary": "Weary residents in Havana described their frustration at the rotting detritus on the streets and whether the new plan will make a difference.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-havana-rs-420ba4.jpg"
-  },
-  {
-   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2VQeFd6QnZmNjI1YlNSY054X1hSWXJXbDROUVZLV0JpZXlFNWZRU3VrLWt3c1VRbUVteW9Senh4NG5KdXNEX2s4TFhEemtOdTFmUlRRbXRvQ2tmbFF3bURyVlhUS2l4NkRGZFZhellEOUd1akl4UEp6OU1uandPeFFwMGx4enZ4THpLcDBNV05MaTV1aUhOTg",
-   "source": "AP News",
-   "published": "2026-12-16T17:11:00Z",
-   "summary": ""
   }
  ],
  "turkey": [
@@ -1503,17 +1495,17 @@
    ]
   },
   {
-   "id": "unrest-c00c6c30f80a",
+   "id": "unrest-f6dc2ce22d73",
    "category": "Unrest",
-   "headline": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
-   "summary": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
+   "headline": "Dozens injured as Israel anti-government protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-20T01:55:00Z",
-   "from": "2026-12-20T01:55:00Z",
-   "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-   "source": "Sky News (live)"
+   "at": "2026-12-20T05:48:41Z",
+   "from": "2026-12-20T05:48:41Z",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+   "source": "BBC News (live)"
   },
   {
    "id": "unrest-57fb70ec6f54",
@@ -1529,9 +1521,9 @@
    "source": "ABC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T05:47:58Z",
+ "hazardsAt": "2026-12-20T06:03:40Z",
  "warnings": [],
- "checked": "2026-12-20T05:47:58Z",
+ "checked": "2026-12-20T06:03:40Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
