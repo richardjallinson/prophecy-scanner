@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:48:28Z",
+ "updated": "2026-12-20T01:49:27Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -1452,11 +1452,37 @@
      -11.9
     ]
    ]
+  },
+  {
+   "id": "unrest-57fb70ec6f54",
+   "category": "Unrest",
+   "headline": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+   "summary": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living",
+   "place": "France",
+   "lat": 46.7,
+   "lon": 2.6,
+   "at": "2026-12-20T01:10:18Z",
+   "from": "2026-12-20T01:10:18Z",
+   "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+   "source": "ABC News (live)"
+  },
+  {
+   "id": "unrest-b74eee770e79",
+   "category": "Unrest",
+   "headline": "Thousands of anti-government protesters rally in Tel Aviv",
+   "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+   "place": "Israel",
+   "lat": 30.9,
+   "lon": 34.8,
+   "at": "2026-12-20T01:06:20Z",
+   "from": "2026-12-20T01:06:20Z",
+   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+   "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T01:48:28Z",
+ "hazardsAt": "2026-12-20T01:49:27Z",
  "warnings": [],
- "checked": "2026-12-20T01:48:28Z",
+ "checked": "2026-12-20T01:49:27Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
