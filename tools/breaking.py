@@ -114,7 +114,8 @@ FEEDS = [
 # Free-to-read outlets only (no paywall or sign-up wall). Google News searches fill in AP, CNN, Politico and NBC.
 FREE_SITES = ("apnews.com", "cnn.com", "cbc.ca", "politico.com", "cbsnews.com", "nbcnews.com", "abcnews.go.com",
               "news.sky.com", "ctvnews.ca", "npr.org", "bbc.com", "bbc.co.uk", "axios.com", "timesofisrael.com", "jpost.com",
-              "ynetnews.com", "i24news.tv", "france24.com", "dw.com", "arabnews.com", "english.alarabiya.net", "israelhayom.com")
+              "ynetnews.com", "i24news.tv", "france24.com", "dw.com", "arabnews.com", "english.alarabiya.net", "israelhayom.com",
+              "yahoo.com")   # Yahoo News added Dec 19, 2026 (its own feed refuses GitHub, so it comes through Google News)
 def _sites(*ds):
     return "+(" + "+OR+".join("site:" + d for d in ds) + ")"
 # AP, Yahoo and CTV's feeds refuse GitHub's servers (403/404), so AP and CTV come only through Google News.
@@ -151,6 +152,11 @@ def gnews(q, days=1):
 # GitHub's servers or send a broken feed, so they come through the Google News searches instead (Dec 18, 2026).
 GULF_FEEDS = [
     ("Arab News", "https://www.arabnews.com/rss.xml"),
+    # One Google News search per outlet, so their stories are not crowded out of the big shared search (Dec 19, 2026).
+    # Arab News and Al Arabiya refuse GitHub's servers; Yahoo News does too. Topic lists only.
+    ("Google News", "https://news.google.com/rss/search?q=" + _sites("english.alarabiya.net") + "+when:2d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "https://news.google.com/rss/search?q=" + _sites("arabnews.com") + "+when:2d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "https://news.google.com/rss/search?q=" + _sites("yahoo.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS + GULF_FEEDS
 TOPICS = {
@@ -290,8 +296,8 @@ SOURCE_NAMES = {"the jerusalem post": "Jerusalem Post", "the times of israel": "
                 "politico": "Politico", "nbc news": "NBC News", "cbs news": "CBS News", "abc news": "ABC News",
                 "arab news": "Arab News", "al arabiya": "Al Arabiya", "al arabiya english": "Al Arabiya", "sky news": "Sky News", "dw": "DW", "dw news": "DW", "deutsche welle": "DW", "ctv news": "CTV News",
                 "yahoo news": "Yahoo News", "cbc": "CBC News", "cbc news": "CBC News", "bbc": "BBC News", "bbc news": "BBC News"}
-BLOCKED = re.compile(r"foxnews\.com|foxbusiness\.com|aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
-BLOCKED_NAMES = {"fox news", "fox business", "al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
+BLOCKED = re.compile(r"telegraph\.co\.uk|foxnews\.com|foxbusiness\.com|aljazeera\.com|theguardian\.com|reuters\.com|washingtonpost\.com|nytimes\.com|wsj\.com|bloomberg\.com|haaretz\.com", re.I)
+BLOCKED_NAMES = {"the telegraph", "telegraph", "fox news", "fox business", "al jazeera", "the guardian", "guardian", "reuters", "the washington post", "washington post",
                  "the new york times", "new york times", "the wall street journal", "wall street journal", "bloomberg", "haaretz"}
 
 FAILED = {}   # feed address -> why it could not be read (written to breaking.json as "feedsFailed")

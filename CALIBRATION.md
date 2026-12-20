@@ -206,7 +206,7 @@ The "markers" list on a headline is chosen only from exactly these eight (this r
 - When two outlets cover the same story, prefer the one whose own article page has a photo, in this order: AP, then the Jerusalem Post, BBC, NBC News, ABC News, CBS News, Sky News, DW, CTV News, PBS, then Yahoo News. A full Times of Israel article (not a live-blog entry) is fine when it is the best report.
 - Avoid Times of Israel live-blog entries (URLs containing "/liveblog_entry/") and Google News links (news.google.com) as a headline's link when a full article with a photo covers the same story; they carry no picture.
 - AP counts as a major outlet for every evidence rule. A Yahoo News repost counts as the outlet that wrote it (for example AP or Reuters), not as a separate outlet.
-- The free-to-read rule still holds: no Al Jazeera, Guardian or paywalled outlets.
+- The free-to-read rule still holds: no Al Jazeera, Guardian or paywalled outlets. The Telegraph (telegraph.co.uk) is paywalled and is never cited. When a Telegraph story is republished free on Yahoo News, cite the Yahoo News page, as Yahoo News (added by Richard, Dec 19, 2026). Yahoo News is also searched by the 15-minute Breaking lists.
 - Fox News is dropped (set by Richard, Dec 17, 2026): never use foxnews.com as a headline's link or as evidence. When Fox is the only outlet reporting a story, find another free outlet that reports it, or leave the story out.
 
 ## Missing pictures (applies to every scan; does not affect the meter; set by Richard, Dec 17, 2026)
