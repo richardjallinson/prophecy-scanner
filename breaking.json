@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:33:40Z",
+ "updated": "2026-12-20T18:49:30Z",
  "items": [
   {
    "title": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
@@ -8,6 +8,22 @@
    "published": "2026-12-20T10:24:08Z",
    "summary": "The former national security minister vowed to topple the Eisenkot government through mass protests, Knesset action and legal proceedings, while urging protesters to avoid violence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751542"
+  },
+  {
+   "title": "Eisenkot's coalition allocates Knesset committees, gives Arab parties influential chairmanships",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T18:35:38Z",
+   "summary": "Additionally, in the second year of the Knesset’s term, the opposition is set to receive the chairmanship of the Immigration, Absorption and Diaspora Affairs Committee.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4704,w_7056/744202"
+  },
+  {
+   "title": "Lapid seeks French help against 'smear campaign' on IDF as Golan vows to restore Israel’s alliances",
+   "url": "https://www.jpost.com/israel-news/article-918808",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T18:34:58Z",
+   "summary": "Barrot pressed for more aid to Gaza and the two discussed a possible deal with Lebanon, which Lapid said must be with Beirut’s government, not Hezbollah.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751600"
   },
   {
    "title": "Ben-Gvir claims Eisenkot government concealing Iranian drone launches against Israel",
@@ -88,22 +104,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Egyptian workers' entry into Gaza seen as inevitable, despite no date or approval yet, source says",
-   "url": "https://www.jpost.com/middle-east/article-918801",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T16:19:04Z",
-   "summary": "According to security officials, three main reconstruction efforts for the foreseeable future are being discussed in closed forums.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3539,w_5310/751589"
-  },
-  {
-   "title": "US designates neo-Nazi group Maniac Murder Cult as a foreign terrorist organization",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918795",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T15:35:21Z",
-   "summary": "The group's leader, Michail Chkhikvishvili, pleaded guilty in New York in November 2025 to soliciting hate crimes and distributing instructions on making bombs and ricin.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751587"
   }
  ],
  "world": [
@@ -150,19 +150,19 @@
    "summary": ""
   },
   {
+   "title": "Antti Niemi, first Finland-born goalie to win the Stanley Cup, dies at 43 in home accident",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHpUWDlib2tiNmhwNUVJdVpfLUktSTJ1ZTVtWnE4N1BtYXJOOWVZcTZhelZKYWdIQnZKejhDRGtpQ2VYN1N2ZzFmSzBuME9MR1otRVB5aHVJS3FYcHZCdm45OFVTOHVIVzNob21HRDJfa2pzaUJieDYzcmRBdXZPWFVyX0tmeXVYRlVjRFdTb044c3pRYXFwcGhTYVNjN1RU",
+   "source": "AP News",
+   "published": "2026-12-20T17:53:00Z",
+   "summary": ""
+  },
+  {
    "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
    "url": "https://abcnews.com/International/wireStory/water-crisis-amazon-tests-brazils-reliance-hydropower-data-139073026",
    "source": "ABC News",
    "published": "2026-12-20T17:02:03Z",
    "summary": "Belo Monte, a major hydropower plant in the Brazilian Amazon, is at the center of a dispute over water use",
    "image": "https://s.abcnews.com/images/International/wirestory_d6ca64114a89b15e83a38fb864178a2d_16x9_1600.jpg"
-  },
-  {
-   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ",
-   "source": "AP News",
-   "published": "2026-12-20T17:46:00Z",
-   "summary": ""
   },
   {
    "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
@@ -206,20 +206,15 @@
  ],
  "trump": [
   {
-   "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
-   "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
-   "source": "NBC News",
-   "published": "2026-12-20T16:33:38Z",
-   "summary": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-thomas-massie-vl-1104a-ab5609.jpg"
-  },
-  {
    "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
    "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
    "source": "CBC News",
    "published": "2026-12-20T17:26:14Z",
    "summary": "The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
-   "image": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B"
+   "image": "https://i.cbc.ca/ais/842cffb6-122b-4852-b374-2c03c9eab274,1797786323007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5660%2C3183%29%3B",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
@@ -229,19 +224,20 @@
    "summary": ""
   },
   {
+   "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
+   "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
+   "source": "NBC News",
+   "published": "2026-12-20T16:33:38Z",
+   "summary": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-thomas-massie-vl-1104a-ab5609.jpg"
+  },
+  {
    "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
    "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
    "source": "CBS News",
    "published": "2026-12-20T16:00:00Z",
    "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/088b0436-257e-4673-916e-5520ad07cc31/thumbnail/1200x630/51d0e8c72f29514f324d10cf08436581/gettyimages-2296670684.jpg"
-  },
-  {
-   "title": "Senators confirm Trump’s surgeon general nominee",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1RTa3JRODEzUnlrbXpzTl9WUGtGdkg2OVU4VUZMdWV2NnQzejZRc3pnQ2xfNDRYSzVZMnZfTmdSR3pYUjVrM19KRmZkYVdNdDNTVV9uWU1wS0ZfRHFxRHU3UXAzQS0xOUFjMjJVaGN5bHZZZmZsNllXVGZlWG01eklUUXFzSHdSSVIxc29IRU9VTUU1OHVEWXQ3TEM",
-   "source": "Politico",
-   "published": "2026-12-20T16:36:00Z",
-   "summary": ""
   },
   {
    "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
@@ -301,6 +297,14 @@
    "published": "2026-12-18T13:08:51Z",
    "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
+  },
+  {
+   "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+   "source": "BBC News",
+   "published": "2026-12-18T02:38:57Z",
+   "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
   }
  ],
  "iran": [
@@ -467,6 +471,13 @@
  ],
  "cuba": [
   {
+   "title": "US Senator Jack Reed warns that any US military action against Cuba without",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzVrQlhFcWdPaFJnYnZUbGxfbm55ZDFBVUNCWnJ1ZGs5MlhHUHg2LXVIdFY1cmtPUDdqQWI4M2haaTJCd2hhaHpHMUFVSU1jVjU2MmhYYVZyeU1ESU1peFBGVEg4RFhPYU1Bd1pUbjJhZER5b21VVk9xVEpXUEZrN0Nnd1VMdkVUQjV1WW9VSF9XenJjZkI3VWc1c3JJUnM2UE4yNXlnU3E3OVpQUDUwYzFNYXdGYmZvTHZWUmZqT3pUdkxfMndj0gHMAUFVX3lxTE5CekR4OWFjZ1FKTTgzZUQyTVhlUllSb0dXN0NZUkZtVWd2MHdZQXItcUpiQXJnUmhYT0xMYjdnWVpZWW5pT0ZZbEM1cjBkWXNrcXlfTzB1aFp4a01KY3ZqWkN5bDJLTHlpZHZfRloxaWVVcm56MVFQS1IwdEs4aGszZUhaa3BwN1VrdG5TR1pwZ19jRWk4WENmbzEzQlBfVVVUSm9WZ3pGcXVBREZwbTJDSVBLU2ZzM09mT3QteS05X0hlRU1aMnJvbk5Fcg",
+   "source": "Al Arabiya",
+   "published": "2026-12-20T18:28:14Z",
+   "summary": ""
+  },
+  {
    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
    "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
    "source": "CBS News",
@@ -497,13 +508,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXy1QdlhsdlBEbDllZUxxQlpsWlBwS0JfQkloYU1YdWpma2NfclRyTHk0V3JseDFBTkNWUnRIUkpSZkxpRWpHZW80OWpSM0RkcXZ3RGstTURZZHRZMUJBcHZtaEhUQWRVMWllbDZ2Q0VoSFducUdGTlNiaWF4UU9KYk12VnZvblF0cWhtYWNRQWwwSk1DdkpvdDZiN3ZKU0YtZ2c",
    "source": "Arab News",
    "published": "2026-12-19T21:41:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump predicts ‘very dramatic’ events in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1pNb2U0M3VrNGtnYkZNSEtqdEpiMFV0eEplZjhmSVdqaFdRMjFyV2Z6N0dSWkY3aFBsSTFmZkhra2VNVFk2ZHRpdENXNm5QZE8wT1ROUjBlRGZvSXBiQzQ0V1RkMmk2RmJuVUNQOGtGdjlLNGExU2MzZ2NycV92OHFfLUxJdmNGeVdfSTVKMUtsTzBzRjVsVlFVNNIBoAFBVV95cUxPaVZaeDRrZEFfZzlIMU02UWlpMzBwYWFqNXF6MF9VY1JOcXN3ay05amhsN19ObTR6czB1bDN5YVJJcFdfNlZ6UUM5SWxmU1B0WEJGQWUzZ1lSN0lmVlFkTUExVFZGcHhoN1ZMbkJwX0gzalhWdDJoMHdRb2xrU2dQdzJyYm1XTGZXanEwdzZraUsxUzZRSG5jYldTVEFKVUl4",
-   "source": "Al Arabiya",
-   "published": "2026-12-19T07:47:00Z",
    "summary": ""
   },
   {
@@ -555,12 +559,20 @@
  ],
  "turkey": [
   {
-   "title": "IDF sources warn of growing Hamas threat from Turkey, Shin Bet seeks Turkish-speaking analysts",
+   "title": "Shin Bet looks to recruit Turkish speakers as security officials warn of Hamas efforts in country",
    "url": "https://www.jpost.com/israel-news/article-918739",
    "source": "Jerusalem Post",
    "published": "2026-12-20T07:37:43Z",
-   "summary": "Israel’s domestic intelligence agency is recruiting analysts fluent in Turkish as security officials warn of growing efforts by Hamas to orchestrate terrorist attacks from Turkey.",
+   "summary": "Israel's Shin Bet is recruiting Turkish-speaking analysts as officials warn of growing Hamas efforts to direct attacks from Turkey.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1809,w_2713/686595"
+  },
+  {
+   "title": "Lapid seeks French help against 'smear campaign' on IDF as Golan vows to restore Israel’s alliances",
+   "url": "https://www.jpost.com/israel-news/article-918808",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T18:34:58Z",
+   "summary": "Barrot pressed for more aid to Gaza and the two discussed a possible deal with Lebanon, which Lapid said must be with Beirut’s government, not Hezbollah.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751600"
   },
   {
    "title": "Rubio predicts positive Trump-Eisenkot meet, touts potential Lebanon, Syria peace deals",
@@ -730,6 +742,13 @@
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423"
   },
   {
+   "title": "Nvidia teams up with Sheba Medical Center to build health AI lab in Sderot",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUg0ZFBWQjg2VzVsVWlZUE5ZUkxyU0FCWE1iTEEzVnNNRmIxakFlcjRGaGdBYTdrdzVmQ3M1YWFWeXowaE9XeVhpcHFHSlBkREpVV2VMb3NBU0lEUHhLbjdsZHNTcDByU2R5Y0VBZ3l4aklBa19vbUlKc2QtUEJNaEdOZUhMUWhFUDM3R180MGo2eWw5OFExQ2lySTM2a2cteW8yUDJHUkg",
+   "source": "Times of Israel",
+   "published": "2026-12-20T18:44:36Z",
+   "summary": ""
+  },
+  {
    "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw",
    "source": "Politico",
@@ -753,13 +772,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ",
    "source": "CNN",
    "published": "2026-12-20T16:00:09Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia teams up with Sheba Medical Center to build health AI lab in Sderot",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ24yeWFCOVhBeXRhNnFwRGxhRFZaejFoUTQ5RG1fWjlFRGJmbGlGZ3FFeHNkcGxpWllZb3Jfd1RBeG8wdDlxZ24zcTFXV0k4NVJXVXFPQWh0ZW9xSl83TmlHdEFpd2I2UFBiOE51Tm9kWGdjREZnZnkzQ29PUVFKM2xaZUpjSnhtMnprdk1GU3pLRUw4X0hPUHlHVmpoU2s4cWw1R2VBSDdwZGVXSEdNSnFLN3ZsclRvTUt1Rw",
-   "source": "Times of Israel",
-   "published": "2026-12-20T15:41:43Z",
    "summary": ""
   },
   {
@@ -1061,201 +1073,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.39,
-     -17.03
-    ],
-    [
-     67.36,
-     -17.79
-    ],
-    [
-     67.63,
-     -18.88
-    ],
-    [
-     67.51,
-     -19.8
-    ],
-    [
-     67.7,
-     -21.02
-    ],
-    [
-     67.64,
-     -21.42
-    ],
-    [
-     67.92,
-     -21.4
-    ],
-    [
-     68.43,
-     -21.39
-    ],
-    [
-     69.5,
-     -20.68
-    ],
-    [
-     69.67,
-     -19.79
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001355",
@@ -1271,65 +1089,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "KAANI-26",
-   "track": [
-    [
-     80.8,
-     3.6
-    ],
-    [
-     80.1,
-     3.4
-    ],
-    [
-     79.6,
-     3.3
-    ],
-    [
-     79.1,
-     2.8
-    ],
-    [
-     78.9,
-     1.4
-    ],
-    [
-     78.1,
-     1.4
-    ],
-    [
-     77.3,
-     1.4
-    ],
-    [
-     76.5,
-     1.5
-    ],
-    [
-     75.4,
-     1.5
-    ],
-    [
-     74.3,
-     1.5
-    ],
-    [
-     73.7,
-     1.9
-    ],
-    [
-     72.8,
-     2.1
-    ],
-    [
-     71.3,
-     2.4
-    ],
-    [
-     69.7,
-     2.8
-    ]
-   ]
+   "name": "KAANI-26"
   },
   {
    "id": "gdacs-TC-1001354",
@@ -1560,9 +1320,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-20T18:33:40Z",
+ "hazardsAt": "2026-12-20T18:49:30Z",
  "warnings": [],
- "checked": "2026-12-20T18:33:40Z",
+ "checked": "2026-12-20T18:49:30Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
