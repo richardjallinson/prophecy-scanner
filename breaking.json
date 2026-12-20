@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:16:22Z",
+ "updated": "2026-12-20T01:32:37Z",
  "items": [
   {
    "title": "Netanyahu vows to fight Eisenkot government 'everywhere,' calls Golan 'fascist' in Kaplan speech",
@@ -108,6 +108,14 @@
  ],
  "world": [
   {
+   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+   "source": "BBC News",
+   "published": "2026-12-20T01:15:27Z",
+   "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
+  },
+  {
    "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
    "source": "ABC News",
@@ -151,14 +159,6 @@
    "source": "AP News",
    "published": "2026-12-20T01:05:00Z",
    "summary": ""
-  },
-  {
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-   "source": "BBC News",
-   "published": "2026-12-19T23:05:29Z",
-   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
   },
   {
    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -979,7 +979,201 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27"
+   "name": "BERTRAND-27",
+   "track": [
+    [
+     94.2,
+     -4.2
+    ],
+    [
+     93.3,
+     -4.7
+    ],
+    [
+     91.01,
+     -5.78
+    ],
+    [
+     90.05,
+     -5.85
+    ],
+    [
+     89.3,
+     -5.8
+    ],
+    [
+     88.46,
+     -5.82
+    ],
+    [
+     87.52,
+     -5.41
+    ],
+    [
+     87.28,
+     -5.3
+    ],
+    [
+     86.87,
+     -5.19
+    ],
+    [
+     86.26,
+     -5.11
+    ],
+    [
+     85.43,
+     -5.19
+    ],
+    [
+     84.74,
+     -5.23
+    ],
+    [
+     84.2,
+     -4.96
+    ],
+    [
+     83.78,
+     -4.87
+    ],
+    [
+     83.42,
+     -4.44
+    ],
+    [
+     83.36,
+     -4.71
+    ],
+    [
+     83.25,
+     -5.06
+    ],
+    [
+     82.87,
+     -5.52
+    ],
+    [
+     81.27,
+     -6.46
+    ],
+    [
+     80.74,
+     -6.57
+    ],
+    [
+     80.41,
+     -6.68
+    ],
+    [
+     80.14,
+     -7.03
+    ],
+    [
+     79.54,
+     -7.4
+    ],
+    [
+     79.32,
+     -7.56
+    ],
+    [
+     78.99,
+     -7.76
+    ],
+    [
+     78.57,
+     -8.06
+    ],
+    [
+     77.42,
+     -8.57
+    ],
+    [
+     76.66,
+     -8.83
+    ],
+    [
+     76.02,
+     -9.34
+    ],
+    [
+     75.17,
+     -9.97
+    ],
+    [
+     73.24,
+     -11.26
+    ],
+    [
+     72.25,
+     -11.94
+    ],
+    [
+     71.27,
+     -12.52
+    ],
+    [
+     70.52,
+     -13.12
+    ],
+    [
+     68.86,
+     -13.97
+    ],
+    [
+     68.25,
+     -14.26
+    ],
+    [
+     67.89,
+     -14.62
+    ],
+    [
+     67.68,
+     -15.24
+    ],
+    [
+     67.39,
+     -17.03
+    ],
+    [
+     67.36,
+     -17.79
+    ],
+    [
+     67.63,
+     -18.88
+    ],
+    [
+     67.51,
+     -19.8
+    ],
+    [
+     67.7,
+     -21.02
+    ],
+    [
+     67.64,
+     -21.42
+    ],
+    [
+     67.92,
+     -21.4
+    ],
+    [
+     68.43,
+     -21.39
+    ],
+    [
+     69.5,
+     -20.68
+    ],
+    [
+     69.67,
+     -19.79
+    ]
+   ]
   },
   {
    "id": "gdacs-TC-1001355",
@@ -1157,12 +1351,110 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26"
+   "name": "XAVIER-26",
+   "track": [
+    [
+     -158.9,
+     -8.4
+    ],
+    [
+     -160.1,
+     -8.1
+    ],
+    [
+     -161.0,
+     -8.5
+    ],
+    [
+     -162.6,
+     -8.9
+    ],
+    [
+     -163.5,
+     -9.1
+    ],
+    [
+     -163.8,
+     -9.6
+    ],
+    [
+     -164.0,
+     -10.2
+    ],
+    [
+     -163.8,
+     -10.3
+    ],
+    [
+     -163.2,
+     -10.6
+    ],
+    [
+     -162.8,
+     -10.7
+    ],
+    [
+     -162.6,
+     -11.1
+    ],
+    [
+     -162.8,
+     -11.0
+    ],
+    [
+     -163.5,
+     -11.4
+    ],
+    [
+     -163.9,
+     -11.3
+    ],
+    [
+     -164.2,
+     -11.5
+    ],
+    [
+     -164.7,
+     -11.6
+    ],
+    [
+     -165.2,
+     -11.8
+    ],
+    [
+     -165.6,
+     -11.9
+    ],
+    [
+     -166.8,
+     -11.9
+    ],
+    [
+     -167.6,
+     -11.6
+    ],
+    [
+     -167.9,
+     -11.7
+    ],
+    [
+     -168.4,
+     -11.8
+    ],
+    [
+     -168.8,
+     -11.8
+    ],
+    [
+     -169.6,
+     -11.9
+    ]
+   ]
   }
  ],
- "hazardsAt": "2026-12-20T01:16:22Z",
+ "hazardsAt": "2026-12-20T01:32:37Z",
  "warnings": [],
- "checked": "2026-12-20T01:16:22Z",
+ "checked": "2026-12-20T01:32:37Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
