@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:22:26Z",
+ "updated": "2026-12-20T15:38:13Z",
  "items": [
   {
    "title": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
@@ -10,12 +10,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751542"
   },
   {
-   "title": "Reporter's Notebook: Inside the right-wing rally against Eisenkot at Tel Aviv's Kaplan",
-   "url": "https://www.jpost.com/israel-news/article-918712",
+   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "url": "https://www.jpost.com/middle-east/article-918775",
    "source": "Jerusalem Post",
-   "published": "2026-12-19T22:32:19Z",
-   "summary": "Netanyahu supporters streamed toward Kaplan on Saturday night with flags and bullhorns, some carrying camping gear, while a handful of police funneled crowds through a makeshift checkpoint.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3583,w_5374/751500",
+   "published": "2026-12-20T14:09:47Z",
+   "summary": "Hezbollah chief Naim Qassem called for the expulsion of US ambassador Michael Issa from Lebanon in a speech broadcast at the demonstration.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751572",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Netanyahu trying to spark 'intifada' through anti-government protests, Minister Golan says",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T08:45:20Z",
+   "summary": "Likud lashed out at Golan on Sunday, accusing him of branding right-wing protesters as terrorists and calling on left-wing political leaders and the media to condemn his remarks.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3558,w_5337/751556",
    "also": [
     "Times of Israel"
    ]
@@ -40,7 +51,7 @@
    "title": "Lapid to French FM: Recognizing Palestinian state a 'mistake,' but Israel shouldn't 'alienate' friends",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSG9yeUpMaWhMNmZoVEFUMDZUeWdwb094SFZpVFF1VzZtdDhzUGJGV1VaenJfOWtvNDFYYjFjazZ0Ql9xVTVCZC1lcDhkazlqaGN2Y09xa1hXZW9kMFRudU44UHh5M01VR3RyMnhiYU1LNU9sc25FT1ljXzd0V1NOUFh1Z1RtODJ5bVpxNG0yUUFSWEdLVzhJVUNFTUVBcE1qb1VtQ2xnTHJ3RjFteUdWYXAwM2xSOWcySzBENzlDNWZtSDE4TnFpa1lFd253YWtzQVFwSVpKUmY",
    "source": "Times of Israel",
-   "published": "2026-12-20T14:54:34Z",
+   "published": "2026-12-20T14:56:33Z",
    "summary": ""
   },
   {
@@ -79,17 +90,6 @@
    ]
   },
   {
-   "title": "One killed, three injured in gunfire near largest Hezbollah protest yet in Beirut",
-   "url": "https://www.jpost.com/middle-east/article-918775",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T14:09:47Z",
-   "summary": "Hezbollah chief Naim Qassem called for the expulsion of US ambassador Michael Issa from Lebanon in a speech broadcast at the demonstration.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751572",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Jordan moves quickly to execute justice for church attack - analysis",
    "url": "https://www.jpost.com/middle-east/article-918781",
    "source": "Jerusalem Post",
@@ -101,26 +101,40 @@
    ]
   },
   {
-   "title": "Hamas-linked report on Dahlan faction's role in Gaza police training is baseless, spokesperson says",
-   "url": "https://www.jpost.com/middle-east/article-918780",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T13:55:20Z",
-   "summary": "According to the report, the PA had reached an agreement with Egypt in April 2025 under which Cairo would train PA police officers from the West Bank for deployment in Gaza after the war.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736401"
+   "title": "Rubio predicts positive Trump-Eisenkot meet, touts potential Lebanon, Syria peace deals",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSE9YVVl1VmdxMjlNOVpwUkJzVEp5Y2ZnQklsQXJkNVpXQll4Zl9oTS1CMU5VM1ExLUhTSDEyZVdxdnZjUEZlNTMwVmdfNHZUREdkT3hTTFV1Sm5INzhKYUluaWxvcUI4cURBTGYwY25UTy1nZEl0bDZUZkpzbTVUTWZscEtrYk5tZ3NaREdaSTZVSUNzb3dDV3lrckpSLUtPbXRPOUsyb2pSdzNuSndOb1dOa0xkYXc",
+   "source": "Times of Israel",
+   "published": "2026-12-20T14:18:18Z",
+   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "source": "BBC News",
-   "published": "2026-12-20T14:38:23Z",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "source": "NPR",
+   "published": "2026-12-20T13:41:34Z",
+   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
    "also": [
-    "NPR",
     "ABC News"
    ]
+  },
+  {
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+   "source": "BBC News",
+   "published": "2026-12-20T15:29:13Z",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Photos of the week",
+   "url": "https://www.cbsnews.com/video/photos-of-the-week-122026/",
+   "source": "CBS News",
+   "published": "2026-12-20T15:18:06Z",
+   "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Dec. 13-19, 2026.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/0f26fd59-22b1-412e-9db4-9bba686a45f5/thumbnail/1200x630/fd4c502edf03a26d494a0a01dd349beb/gallery-palestinian-parkour-1920.jpg"
   },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -129,6 +143,13 @@
    "published": "2026-12-20T14:42:11Z",
    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+  },
+  {
+   "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw",
+   "source": "CNN",
+   "published": "2026-12-20T15:15:10Z",
+   "summary": ""
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -154,27 +175,12 @@
    "summary": ""
   },
   {
-   "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv",
-   "source": "AP News",
-   "published": "2026-12-20T14:29:00Z",
-   "summary": ""
-  },
-  {
    "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
    "url": "https://abcnews.com/International/wireStory/free-brazilian-gym-offers-workouts-whey-protein-dignity-139071171",
    "source": "ABC News",
    "published": "2026-12-20T13:01:52Z",
    "summary": "The Academia Social Papa Leao XIV gym operated since 2025 by Roman Catholic priest Júlio Lancellotti in partnership with a nonprofit gathers up to 40 people every day on Sao Paulo’s east side",
    "image": "https://s.abcnews.com/images/International/wirestory_0cfe036f5c0c06d3cd934f677c7566d2_16x9_1600.jpg"
-  },
-  {
-   "title": "Thousands of anti-government protesters rally in Tel Aviv",
-   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-   "source": "CBS News",
-   "published": "2026-12-20T12:51:53Z",
-   "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg"
   },
   {
    "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
@@ -198,14 +204,6 @@
    "published": "2026-12-20T09:00:00Z",
    "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
    "image": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3B"
-  },
-  {
-   "title": "Was Modi rally a foreign influence operation that should have been registered?",
-   "url": "https://www.cbc.ca/news/investigates/modi-rally-toronto-foreign-influence-registry-9.7468249",
-   "source": "CBC News",
-   "published": "2026-12-20T09:00:00Z",
-   "summary": "The rally held for Indian Prime Minister Narendra Modi in Toronto earlier this month included political elites, promotion of bilateral trade and was backed by a billionaire, but the group that organized it isn't listed in Canada's…",
-   "image": "https://i.cbc.ca/ais/1ce2acd6-c018-424a-9afd-7a62d2dd5fc2,1797639021873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C160%2C3697%2C2079%29%3B"
   }
  ],
  "trump": [
@@ -233,10 +231,10 @@
    "summary": ""
   },
   {
-   "title": "Meet Trump’s media crusader",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlJYS2RWeHhqRDB4YzZlMmMweHB5MnB0SjhyVUtCV1B6Nmg2RjZneGhfY1B0RHZmclFxM25JN0Z6SHdnVXdoSktCdXBnU3RUeHZLRTBuclRUOFJtQ292bklBdGFkQ2hZUTFEcWgwTUFFb1lVOE84MjJXYnFUTDJmS05pRjBuall5MEc4UHo4eEo2MWhUd2h4VDZKOHAyUGpuV0U5Vkt4LTFkWXZneDQtRnJKUQ",
-   "source": "Politico",
-   "published": "2026-12-20T14:07:38Z",
+   "title": "Tapper asks Johnson about Trump family’s growing wealth",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEdpcklZVjdNOG5DWTZZd016OTlXTUstUC1ObDhva0M3SkpQUzNnN01TNGFqT2RhYXdnc3BKSG9FbEtLSXVsVDRWUDBuakwxbDN3aHFURU5icFNvMUJpdjVtNVZzT3RWSC1LVFB1UGNPOXR3WXMtLWJSSUE0aDFsRk5Vd2M2ZnhEUUpkZnJYVWJYVkR5bDZNdXpQQ3lRNkY3RHZQNQ",
+   "source": "CNN",
+   "published": "2026-12-20T13:18:00Z",
    "summary": ""
   },
   {
@@ -328,19 +326,22 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_754,w_1200/751578"
   },
   {
+   "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw",
+   "source": "CNN",
+   "published": "2026-12-20T15:15:10Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
+  },
+  {
    "title": "Iran orders one-day government shutdown to save energy",
    "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
    "source": "CBS News",
    "published": "2026-12-20T14:09:05Z",
    "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg"
-  },
-  {
-   "title": "Baghdad, Beirut confront Iran’s proxy doctrine as Tehran faces blockade, encirclement",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2FVamNKV0xfZ3Z2eDFmdWtpa2tLc3Z2eGJmQ1VNd0FKeVlJQnYweHpKeFlMbXNpRXRjZThOcEdabUhjRUxmRS02VHdVSTV3QXJLQ3VXanF0Z2dwWUNpbnhpUER0YWdlU3J2eXZXdlMxZDl1NjM1TnVfaGtTbE1DS2JNSzVEbHlNNUVHZzRyV0FlUDR5OEMwSDZKeENPZDk3VXNENUM1Q0VXaHlfbVIzYlhNSFFYb0c2T0tJSWtEVXJ2NzR2MzJjeGdB",
-   "source": "Al Arabiya",
-   "published": "2026-12-20T13:25:00Z",
-   "summary": ""
   },
   {
    "title": "Iran's regional influence faces a reckoning as Lebanon, Iraq move to disarm its proxies - analysis",
@@ -361,14 +362,11 @@
    ]
   },
   {
-   "title": "Deadly vehicle explosion near Tehran likely ‘targeted assassination’: State media",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOandLTVNES2h5UlFEOGdZNDI1bklkUERWM2NiLXpCUlVvNFpNblZHa0toTDVpZDRfQlFwUWNfMkFtTW9kUVZIbVdxdGQ4UE1YV05mTmx0RW1pY3YxX3NnMWNRZjhla0x4S1VaUGtQaW9ObUJsbHYzQy1PSHZSM2ZoV3VVY3doSXJwbHhRTTZWUjNLZzVXWWEtODVhbzJSQVNZU1g2V3dkR3AtWFI1U1HSAbMBQVVfeXFMTkFzZUM2QURjWlgzWmlhaEZNNF9oeFNaVk4teDNkT0kzY2dGNUNkZEdNM1lvbFBiT1ZETG5Gdk5hS3VLYjNBaXJuTC1sV2IzN2luTVYwUGw5X1MwLUNMU18tR0V2NFRCUmRabjZnaXpMaUJNRF9GWGJkTDFCRHk5aVZ0MkJRVGpjUVJjeE5VU3FGbWFDQ0x5bGJmSFVWVFpQWTV0MFJ1VS1zRjFubE9rb3ZoeFE",
-   "source": "Al Arabiya",
-   "published": "2026-12-20T12:04:00Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmYzU20wSXRfZ3BOdFgxZ0xMSlNTYjZsOFdOc1hSeFhNNWNMdTF2Y0xxbHFTMVVUSE1BYlFrd1JNUWpuR2h3ZkZtYlduV05KanhsSnZlTWlCOEJqMk4zdTAtYWlfOXhFUHBWWUNTeVdKdV9hUlMzWVNtMVk1SXptemowQzNDcGQxSHJOSjA1TkFtUW9LNWdJLWtjUQ",
+   "source": "Arab News",
+   "published": "2026-12-20T11:33:30Z",
+   "summary": ""
   },
   {
    "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -382,26 +380,18 @@
    ]
   },
   {
+   "title": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLVc0OHlrdW5TcGgxd2tNeVhkdzlJQWt6OTNlWmc1N0dNUXhfbzN0aVU3QjBpUUVOWXNsMFZKTndSUUtUaXRoUmtuMVhwUVFuenhyMl9jNHRPX0FYbVZScGl1d2d1dUViQy1FdFFLNkFKZW44Y2JlamRId09LZW1CZTNGM1cxQXZVS1Bud1NsTmNzWkxuTjNuYlc1ZjJJTGdHZmV2b0E2bTBWQmxCUVFjZTI4dDFDUlhXSzJWNnZrcWcwSW0yQm9MUzhZMFEyYTZZWUZV0gHYAUFVX3lxTE5rV3g4cjZHQTVmNXg0bnNmcGJ3OXNEb3VRSlFCR25VT3Y4aTJMZHRKblhtV2tlaVhrZnhYaVZtQ1hZNG50R3NwQmRRcEJNS2NLZEhxamsza3V4NDBJNXBESGdDN0JnU1J1emNRWVRkUDBFdU5YSlRMYWRSTUxnU1lBSE9EcENsSzhPWWh5U19kV0VOd3M3QVlOeHNUaFozWnR0YU15bWx2YmNLaG5EQm5Jcm51LVItTjB3R1ZHZ3BlMjdRV3RWRW1oTEZZN2x0TFN2TXpQbThqZQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-19T16:35:00Z",
+   "summary": ""
+  },
+  {
    "title": "U.S. blockade on Iran is straining the Navy, sources say",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k",
    "source": "NBC News",
    "published": "2026-12-19T14:00:40Z",
    "summary": ""
-  },
-  {
-   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc",
-   "source": "CNN",
-   "published": "2026-12-19T05:01:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-   "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783",
-   "source": "DW",
-   "published": "2026-12-18T17:33:00Z",
-   "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
-   "image": "https://static.dw.com/image/80264812_6.jpg"
   }
  ],
  "saudi": [
@@ -703,6 +693,13 @@
    ]
   },
   {
+   "title": "Aussies turn to $41,000 homes from China as affordable housing trend takes off",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODgzaGRNa2hrX29BV0p1ZEVhOUE3dk03bElFX0tlVFBMRDYtUnBlNmYtN2UzSllQaXZNeWEzc3hhSzFiWTdUQ3JWLS1zWHBFdmNxRmdqRG9YZEdydmQ4a1RLazh4emJnZC1NTzdHZXVXLWdBdWQwczYtTjRrQ1pYZ1Bpa0Jzak9YSG14MVNxRkMxZGVnZ0tTVlp0Y19WYXlyZFNLeXNNUWFQN1RGeEprWnBmQ0RBX0VRa2hVMmFwQQ",
+   "source": "Yahoo Lifestyle Australia",
+   "published": "2026-12-20T04:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
    "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
    "source": "DW",
@@ -724,14 +721,6 @@
    "published": "2026-12-19T12:24:57Z",
    "summary": "The cancellations of the highly anticipated film were linked to a costume designer saying the Dalai Lama was an inspiration for a robe which appears on screen.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/deb35d86-2766-4dba-ba48-3304f959637e/thumbnail/1200x630/a9be16e9df1e4102548e04bf6032271b/gettyimages-2309849477.jpg"
-  },
-  {
-   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-   "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
-   "source": "DW",
-   "published": "2026-12-18T14:51:00Z",
-   "summary": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
-   "image": "https://static.dw.com/image/80229722_6.jpg"
   }
  ],
  "ai": [
@@ -744,21 +733,22 @@
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423"
   },
   {
+   "title": "Dune star Timothée Chalamet pleads for AI guardrails during SNL closing monologue",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc",
+   "source": "CBC News",
+   "published": "2026-12-20T14:33:14Z",
+   "summary": "",
+   "also": [
+    "CBS News",
+    "NBC News"
+   ]
+  },
+  {
    "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0FuV2JEVWJSLUxTQWd5YThQbDBSay12UmpaWnVaRTFZVlp2WlY4R2ZYd0lrVG9jbUNDWjVLVlFYanAxaWx6NmlCRHVONkpNY21mMTN6eHpZYzNvQ2tzc0VzQ3lUaGdMcEhaS21OQk5RblhtR2xJakVwNG9xWWFJRENPbVdueVlyRVNwVHJpRVA3aGh2Z3VYQ25NOHkyMS1fX1A3NWZWdlN3QTRZTHBXT3JwWDdRd0gydjF6V1U1VXRROWFQdURYTlpOZw",
    "source": "Yahoo Finance",
    "published": "2026-12-20T14:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn",
-   "source": "CBS News",
-   "published": "2026-12-20T12:43:00Z",
-   "summary": "",
-   "also": [
-    "NBC News"
-   ]
   },
   {
    "title": "Export controls are the new hottest issue in AI: What to watch this week",
@@ -826,12 +816,11 @@
    ]
   },
   {
-   "title": "The Nvidia scandal is coming for the Trump administration",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
-   "source": "NPR",
-   "published": "2026-12-18T23:07:39Z",
-   "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw",
+   "source": "AP News",
+   "published": "2026-12-18T15:51:00Z",
+   "summary": ""
   }
  ],
  "images": {
@@ -1551,35 +1540,35 @@
    ]
   },
   {
-   "id": "unrest-062ede49f815",
+   "id": "unrest-0831dc0313aa",
    "category": "Unrest",
-   "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
    "place": "Lebanon",
    "lat": 34.1,
    "lon": 36.0,
-   "at": "2026-12-20T14:38:23Z",
-   "from": "2026-12-20T14:38:23Z",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "source": "BBC News (live)"
+   "at": "2026-12-20T13:41:34Z",
+   "from": "2026-12-20T13:41:34Z",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "source": "NPR (live)"
   },
   {
-   "id": "unrest-b74eee770e79",
+   "id": "unrest-02dc091fda89",
    "category": "Unrest",
-   "headline": "Thousands of anti-government protesters rally in Tel Aviv",
-   "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+   "headline": "Ben-Gvir accuses Israel Police of double standards, vows to intensify right-wing protests",
+   "summary": "The former national security minister vowed to topple the Eisenkot government through mass protests, Knesset action and legal proceedings, while urging protesters to avoid violence.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-20T12:51:53Z",
-   "from": "2026-12-20T12:51:53Z",
-   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-   "source": "CBS News (live)"
+   "at": "2026-12-20T10:24:08Z",
+   "from": "2026-12-20T10:24:08Z",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-20T15:22:26Z",
+ "hazardsAt": "2026-12-20T15:38:13Z",
  "warnings": [],
- "checked": "2026-12-20T15:22:26Z",
+ "checked": "2026-12-20T15:38:13Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
