@@ -9,7 +9,7 @@ Times of Israel live-blog entry, and a pictured story moves ahead of an unpictur
   iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), cuba, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
-import json, sys, urllib.request, datetime, email.utils, re, html
+import json, hashlib, sys, urllib.request, datetime, email.utils, re, html
 import xml.etree.ElementTree as ET
 
 KEEP = 12
@@ -627,6 +627,86 @@ except Exception as e:  # GDACS unreachable: keep the last list rather than empt
             out["hazardsAt"] = prev.get("hazardsAt")
     except Exception:
         pass
+
+# ---- live unrest for the map (set by Richard, Dec 19, 2026): riots and big protests in the headlines ----
+# A headline in any list that names a riot, uprising or large protest and a country is pinned on the map as
+# "Unrest" at that country's centre, at once, without waiting for the next scan. One pin per country (the newest).
+UNREST_WORDS = re.compile(r"\b(riot\w*|rioters?|protest(s|ers|ors)?|demonstrat(ion|ions|ors)|unrest|uprising|tear ?gas|"
+                          r"water cannons?|curfew|clash(es|ed)? with police|general strike|looting|insurrection|"
+                          r"defy (a )?ban\w* on protest\w*)\b", re.I)
+UNREST_SKIP = re.compile(r"\b(diplomatic protest|lodged? a protest|protested (the|a) (call|decision|ruling|penalty)|"
+                         r"in protest at the|football|soccer|match|fans)\b", re.I)
+_DEMONYMS = {"France": ["French"], "United Kingdom": ["British", "UK", "Britain", "England", "London"],
+             "United States of America": ["US", "U.S.", "American", "Washington"], "Germany": ["German", "Berlin"],
+             "Israel": ["Israeli", "Tel Aviv", "Jerusalem"], "Iran": ["Iranian", "Tehran"], "Turkey": ["Turkish", "Türkiye", "Istanbul", "Ankara"],
+             "Russia": ["Russian", "Moscow"], "China": ["Chinese", "Beijing", "Hong Kong"], "Serbia": ["Serbian", "Belgrade"],
+             "Georgia": ["Georgian", "Tbilisi"], "Kenya": ["Kenyan", "Nairobi"], "Pakistan": ["Pakistani"], "India": ["Indian"],
+             "Bangladesh": ["Bangladeshi", "Dhaka"], "Indonesia": ["Indonesian", "Jakarta"], "Spain": ["Spanish"], "Italy": ["Italian"],
+             "Greece": ["Greek", "Athens"], "Netherlands": ["Dutch"], "Belgium": ["Belgian"], "Mexico": ["Mexican"],
+             "Brazil": ["Brazilian"], "Argentina": ["Argentine", "Argentinian"], "Venezuela": ["Venezuelan", "Caracas"],
+             "Cuba": ["Cuban", "Havana"], "Egypt": ["Egyptian", "Cairo"], "Jordan": ["Jordanian", "Amman"], "Lebanon": ["Lebanese", "Beirut"],
+             "Syria": ["Syrian", "Damascus"], "Iraq": ["Iraqi", "Baghdad"], "Palestine": ["West Bank", "Palestinian"],
+             "South Korea": ["South Korean", "Seoul"], "Japan": ["Japanese"], "Canada": ["Canadian"], "Australia": ["Australian"],
+             "Nigeria": ["Nigerian"], "South Africa": ["South African"], "Ukraine": ["Ukrainian", "Kyiv"], "Poland": ["Polish"],
+             "Hungary": ["Hungarian", "Budapest"], "Romania": ["Romanian"], "Bolivia": ["Bolivian"], "Peru": ["Peruvian"],
+             "Colombia": ["Colombian"], "Chile": ["Chilean"], "Ecuador": ["Ecuadorian"], "Nepal": ["Nepali", "Nepalese", "Kathmandu"],
+             "Sri Lanka": ["Sri Lankan"], "Philippines": ["Filipino", "Manila"], "Thailand": ["Thai", "Bangkok"],
+             "Morocco": ["Moroccan"], "Tunisia": ["Tunisian"], "Algeria": ["Algerian"], "Libya": ["Libyan"]}
+
+def _countries():
+    try:
+        w = json.load(open("world.json"))
+    except Exception:
+        return []
+    out = []
+    for f in w.get("features") or []:
+        p = f.get("properties") or {}
+        n = p.get("n")
+        if not n or p.get("x") is None:
+            continue
+        names = [n] + [a for a in (p.get("a") or []) if len(a) > 4 and not a.endswith(".")] + _DEMONYMS.get(n, [])
+        pats = [re.compile(r"(?<![\w.])" + re.escape(x) + r"(?![\w])", 0 if x.isupper() else re.I) for x in names]
+        out.append((n, pats, float(p["y"]), float(p["x"])))
+    out.sort(key=lambda c: -len(c[0]))
+    return out
+
+def unrest_pins(hours=48):
+    cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)
+    countries = _countries()
+    seen, pins = set(), {}
+    for k in LISTS:
+        for it in out.get(k) or []:
+            u = it.get("url") or ""
+            t = it.get("title") or ""
+            if u in seen or not UNREST_WORDS.search(t) or UNREST_SKIP.search(t):
+                continue
+            seen.add(u)
+            try:
+                when = datetime.datetime.fromisoformat(str(it.get("published")).replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if when < cut:
+                continue
+            hit = next((c for c in countries if any(p.search(t) for p in c[1])), None)
+            if not hit:
+                continue
+            name, _, lat, lon = hit
+            prev = pins.get(name)
+            if prev and prev["at"] >= it["published"]:
+                continue
+            pins[name] = {"id": "unrest-" + hashlib.sha1(u.encode()).hexdigest()[:12], "category": "Unrest",
+                          "headline": t[:240], "summary": str(it.get("summary") or "")[:300],
+                          "place": name if name != "United States of America" else "United States",
+                          "lat": round(lat, 3), "lon": round(lon, 3), "at": it["published"], "from": it["published"],
+                          "url": u[:400], "source": (it.get("source") or "News") + " (live)"}
+    return sorted(pins.values(), key=lambda x: x["at"], reverse=True)[:20]
+
+try:
+    _up = unrest_pins()
+    if _up:
+        out["hazards"] = [h for h in (out.get("hazards") or []) if h.get("category") != "Unrest"] + _up
+except Exception as e:
+    print("unrest pins: %s" % e, file=sys.stderr)
 
 # ---- live warnings for the map: severe weather (US National Weather Service, MeteoAlarm Europe), tsunamis (NOAA) ----
 
