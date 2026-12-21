@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:23:41Z",
+ "updated": "2026-12-21T09:39:26Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -100,16 +100,20 @@
  ],
  "world": [
   {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+   "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+   "source": "CBS News",
+   "published": "2026-12-21T00:31:33Z",
+   "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png"
+  },
+  {
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
    "source": "BBC News",
-   "published": "2026-12-21T06:32:34Z",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-   "also": [
-    "Sky News",
-    "DW"
-   ]
+   "published": "2026-12-21T09:28:34Z",
+   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
   },
   {
    "title": "As Haiti's anti-gang push intensifies, residents see hope — but questions remain over long-term strategy",
@@ -166,14 +170,6 @@
    "image": "https://e3.365dm.com/26/07/1920x1080/openai-cyber-attack-hugging-face_7304538.jpg?20260722203423"
   },
   {
-   "title": "Romania accuses Russia of attacking its ships, shoots down drone",
-   "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
-   "source": "CBS News",
-   "published": "2026-12-21T00:31:33Z",
-   "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png"
-  },
-  {
    "title": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
    "url": "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/",
    "source": "CBS News",
@@ -182,20 +178,23 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/cb0dc7e7-a912-4834-b1c2-885ceb9be517/thumbnail/1200x630/da88758bafde41026084bea4f8875bce/cbsn-fusion-russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge-thumbnail.jpg"
   },
   {
+   "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+   "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+   "source": "Sky News",
+   "published": "2026-12-20T23:58:00Z",
+   "summary": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409",
+   "also": [
+    "DW"
+   ]
+  },
+  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR",
    "published": "2026-12-20T22:28:46Z",
    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Could Carney's Putin condemnation have a global impact?",
-   "url": "https://www.cbc.ca/player/play/9.7469583",
-   "source": "CBC News",
-   "published": "2026-12-20T19:30:00Z",
-   "summary": "Chief political correspondent Rosemary Barton speaks with former U.S. ambassador to Russia Michael McFaul about Western leaders' condemnation of Russian President Vladimir Putin’s video address at the G20 summit and what U.S. President…",
-   "image": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
   }
  ],
  "trump": [
@@ -398,6 +397,14 @@
  ],
  "saudi": [
   {
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+   "source": "BBC News",
+   "published": "2026-12-21T09:28:34Z",
+   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
+  },
+  {
    "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
    "url": "https://www.jpost.com/israel-news/article-918834",
    "source": "Jerusalem Post",
@@ -411,14 +418,6 @@
    "source": "Times of Israel",
    "published": "2026-12-21T01:01:43Z",
    "summary": ""
-  },
-  {
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-   "source": "BBC News",
-   "published": "2026-12-20T21:06:14Z",
-   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
   },
   {
    "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
@@ -760,13 +759,23 @@
   },
   {
    "title": "Microsoft's Nadella warns AI labs risk imposing a 'permanent tax' on cyber defence",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVFNbVJHTlRnSlpBN043WlNHcEhDeXlpaVpnNGZ3V3R6dk5KWEI2aHlfN1I5cHZqbU85MGdIcDZmcWFlbFgzVFhiLWNsdHoxVWFySGg3Zk1oSjJVRUxWZjFqc18wRDJKSlRmSHdnTEVlV2pPcC03c0RFVUdFdUF0UWZLMnJ5X1NP",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUI3THl4Z0VRcWszVnFoa0JyY0VGT3FQd1lqXzRfdXpQREhIX29xSWZDaXNnVTlnWk9nMDE0bVBQZXNNV09wcFZXNmRtZ1JlX2o4LXlTdW1lMFVLUUJybmpLUGYyU1hxOGRFdTV0VXQ3Y0V0NnRRXzJSWU1Uc1NVN3lpMHhGQnV0",
+   "source": "Yahoo! Finance Canada",
    "published": "2026-12-21T09:05:33Z",
    "summary": "",
    "also": [
-    "Yahoo! Finance Canada",
     "AP News"
+   ]
+  },
+  {
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWdwbWxHd0ZsT2JwSVo4UXhwT055Q2NwV0VEMktTTl9xTnV0bEVrNHJPejEyMFlRbUI5NmNPX1F5QmR3THZHR2h2VThaQ2I3LVQzYTVvNjlWcVZpS0c5d3lSd0NweFhXZVV3UXhMazJ1Ny1PMHJyTjl2eHoyQTB3X1ItMkNNTllIT2s2alRvQ20ydw",
+   "source": "Yahoo",
+   "published": "2026-12-21T08:45:31Z",
+   "summary": "",
+   "also": [
+    "Arab News",
+    "Politico"
    ]
   },
   {
@@ -777,6 +786,13 @@
    "summary": ""
   },
   {
+   "title": "Aptamer Group Reports First AI-Designed Optimer Binder Validation Around Ten Months Ahead of Schedule",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHFEd1FTZWxQYWpqWGNQTWNJOHRWQUtUSXZXXzZadXVPQy11ZEQ2a1hxV3RiOEM2T0MySHlpZmtHX2hxMjJyMzZxTHdBZlJvWEI2UW1nblZWckowbXFBTmpjaEFzblhreFpRXy1zN2NaY0d5ZGNCd0Z6VFNDSlFId1J3ZXNuQQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-21T07:44:21Z",
+   "summary": ""
+  },
+  {
    "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE42ekh3Q19DYWRpc1Yxc1BUTzUzNDhSSG5SZGhHQnlITy1ySGMxMHpaYmlGM3lOMzUta2lvM1EyN3owOElDN0JmQjdxMjhqYjB6S3RFZi0zR2dRazlabXRWeU04Q0hURHdFUWxGMk5YSkNrZHR0eTN3aDFuRHE2N2IwWm9aZ2kzLXJWS1dOdVZmQzJH",
    "source": "Yahoo Finance UK",
@@ -784,17 +800,17 @@
    "summary": ""
   },
   {
+   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWsxNWhKeTVaWjAxSGRWM0VHeWpVd1pZZXk4T21UeTRBb2t4MlRVa0lQM19iaThXMVJTRnNJd2RFNlM4UUhiXzN4ajRkNHFSZEJKTUEyQllzcmF5TExqb0pQN1dhemJPY2wyX09EbE1YX2pJbzhsOUJrN3F2enJQMHRMYmVOOUxkVHlv",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-21T05:39:00Z",
+   "summary": ""
+  },
+  {
    "title": "AI can 'erode' thinking in work and schools, Anthropic warns",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc",
    "source": "Politico",
    "published": "2026-12-21T04:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "TennCare program sees AI rollout",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2c0UXVuRm1SQ1dJN0lBOGlfWHh1eENMMDdtSkhBNHZ4Y0VlZTBPV3lJMEh5anhCQ00zOXFwd1I0bHIzNU9rYlJuTVFMYzNIMWJxRnRjS3RsRnVOa3NvWEh3MTZLalh5X0puTmw3b3NYcEtzRC1GWnZUM2RlTnNPSndIX0lKVXdq",
-   "source": "Yahoo",
-   "published": "2026-12-21T04:25:00Z",
    "summary": ""
   },
   {
@@ -822,30 +838,12 @@
    "summary": ""
   },
   {
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0JfYVZTSVNLZ3pleTgzbU9ISU10RUYyc194VjZkZWU3cVpabWhtQWd3ZzVTdGJTSXNzOUxodEZhUWpBNTBHMFRoZHAtZEQyMllQMHMxUHk1VVh5bHZfUS1XSnFBVXpsVXJ4N1B1Tm83OTgwenRxWU80VVBNVDJMUEdSelVBVzNJeW5seXhVNXl2X0doajY0RExtVVlEeDc5ZWhzSmxB",
-   "source": "Arab News",
-   "published": "2026-12-20T23:55:47Z",
-   "summary": "",
-   "also": [
-    "Politico"
-   ]
-  },
-  {
    "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
    "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
    "source": "CBS News",
    "published": "2026-12-20T19:08:15Z",
    "summary": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/15264a24-53e7-4f34-8e7e-b2766aa29beb/thumbnail/1200x630/3945441bf09b00ab50d03f5f5a541cb8/1797788858239.png"
-  },
-  {
-   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-   "source": "NPR",
-   "published": "2026-12-19T12:37:24Z",
-   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   }
  ],
  "images": {
@@ -1584,7 +1582,7 @@
  ],
  "hazardsAt": "2026-12-21T04:23:38Z",
  "warnings": [],
- "checked": "2026-12-21T09:23:41Z",
+ "checked": "2026-12-21T09:39:26Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
