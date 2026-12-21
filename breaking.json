@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:58:03Z",
+ "updated": "2026-12-21T14:59:06Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -40,6 +40,13 @@
    "published": "2026-12-21T14:12:23Z",
    "summary": "Serbian authorities have not disclosed the cause of the blast, which ripped through a residential area outside the capital Belgrade, damaging hundreds of houses and forcing thousands to evacuate.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/750467"
+  },
+  {
+   "title": "Knesset Speaker Kahana tells lawmakers to calm tensions in Israeli society, not stoke them",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRGZtc0RhajMwVkZ5ZDJpVlkzWWlCcnE3aFpXeUxwUmtZaVJ2dTJIUk1VQk5XSzJyellyX0xkLUZ2ZXJ1ZS0xdnp5Ylc0MUdmcjd3bEVRekgyelV4R0p6WEhHOHNKSEtmdjlfNG1TQUloN2dnRFhaQV85bllNNDdXbFRHc2NBdzQ5aDllS1RFM2gwOHdhVzQ2NjMtMU9nTjF3VHgySjhqQlBjb09oUFcxSkk3NGQxV2xLNkp0RWhFYjBBYXRRN2FrRDg5cWNJU1JP",
+   "source": "Times of Israel",
+   "published": "2026-12-21T14:56:43Z",
+   "summary": ""
   },
   {
    "title": "Shooting at Hezbollah rally unlikely to turn riots into full-scale civil war, expert tells 'Post'",
@@ -92,13 +99,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82bl9ucTBMVU1ISnFSODViZkpYeUoxZml6VWtPSXhzdElVcEJLcTVVcHhrN3drUERWU0d1YzFEWS1PRXVSTHJHMmduVTRSZWFQSE9fdVNOcm1vNDYwbWliSDhXM2l2ZE0",
    "source": "Times of Israel",
    "published": "2026-12-21T14:00:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Ben Gvir claims government wants to ‘shoot children, murder protesters’",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWWZtVF9yVFVIOGxQWVduLWFIN08ybE5kRkRrZ0pQdDUyUFZ1bW9DNzlkTEdfVXQ5ZVJ2QnJJYnBBVy1pdktBanlwd2doRExCRWFRcXhrYzRoRl9sbV9aU2ZWZzRzckxyNFhTRnFEVENJaUhYeUhzcVZTbXdGcDRnRVE1QnpveWNVcXFqcXNxSXd3dXRFN1JzSXVLTzA1S0NZSnJNQmVReE5iVEV3cUJUUkJRaEs",
-   "source": "Times of Israel",
-   "published": "2026-12-21T13:57:46Z",
    "summary": ""
   }
  ],
@@ -758,7 +758,10 @@
    "source": "BBC News",
    "published": "2026-12-21T14:30:59Z",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "House to take up bills aimed at tightening AI export controls",
@@ -812,13 +815,6 @@
    ]
   },
   {
-   "title": "🖥️What does AI say? Arsenal dominate Opta's predictions",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTI2N2xDM2s2WExNSHVaNUtodWhzOVZLX0Z2MlhPcmoxV1c5V1M0N2ttaHdPTGkyUG9sVmFuV2ttQXVaVl9kN2ltYVZfbjFEV0lHOERqSDJrMDREMVVLQzdkMm43QWZlSjgyYXVDX21IbFRrdURaWHZ4TGI2Q0k5U3F5MUc",
-   "source": "Yahoo",
-   "published": "2026-12-21T13:19:00Z",
-   "summary": ""
-  },
-  {
    "title": "OpenAI Pauses One of its Models After it Goes Rogue",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEM3OHVjZk1OZWNaU1ZLVWxlcF9lcXdZdy1EUnFDN3FPVGZEZXNWSFpsUWVSakl2YlItdy1NUDBYdUpsN2RxakVHNUJwWWxmM1lOazJPT3FiM1RucTJwZm5SNjEzRDZEb2p4dm83NlV3UVhlQW5IM2ZXaF9QbndpX2VBQ24",
    "source": "Yahoo",
@@ -854,6 +850,13 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTlrZWRUY2VLRko3WFNPWjR3cXcwZW9VbW1VVWN1U0RVN2l1MklwTDUwLUlscFB1ZEthNTJObFJjdzlVT0VMWEFQSmpNenBXWFMyVWFmZGx6dVFtSk1BMEUwRXpQbGlfUzRZdlExY2pEQk8yQlE3cW0tWkxaTW1wMFlrUWNYaWpt",
    "source": "Yahoo News",
    "published": "2026-12-21T09:37:04Z",
+   "summary": ""
+  },
+  {
+   "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn",
+   "source": "CNN",
+   "published": "2026-12-21T09:00:21Z",
    "summary": ""
   }
  ],
@@ -1585,9 +1588,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T14:58:03Z",
+ "hazardsAt": "2026-12-21T14:59:06Z",
  "warnings": [],
- "checked": "2026-12-21T14:58:03Z",
+ "checked": "2026-12-21T14:59:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
