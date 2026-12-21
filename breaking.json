@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:39:47Z",
+ "updated": "2026-12-21T19:55:24Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -8,6 +8,14 @@
    "published": "2026-12-21T11:53:00Z",
    "summary": "After meeting Lapid in Jerusalem, French FM Barrot said there is no reason for additional sanctions as long as Israel's political commitments are implemented. The two agreed a joint task force on Iran.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
+  },
+  {
+   "title": "Netanyahu says he ordered Iran strike day before leaving office, nixed by Liberman",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918885",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T13:19:43Z",
+   "summary": "PM Eisenkot's Yashar party denied Netanyahu's claims, stating that \"Israel's defense establishment heads will attest that no preparations for an attack were canceled, and no strike was called off.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751702"
   },
   {
    "title": "What's at stake as Eisenkot presses Trump to restore $7 billion in US military aid? - analysis",
@@ -88,14 +96,6 @@
    "source": "Times of Israel",
    "published": "2026-12-21T18:06:43Z",
    "summary": ""
-  },
-  {
-   "title": "Israeli doctors announce nationwide strike over racism, violence against Arab doctors",
-   "url": "https://www.jpost.com/israel-news/article-918904",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T17:16:56Z",
-   "summary": "The Israeli Medical Association announced a one-hour strike on Wednesday, with rallies planned at hospitals and clinics nationwide in solidarity with Arab doctors.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3489,w_5233/751663"
   }
  ],
  "world": [
@@ -121,7 +121,10 @@
    "source": "BBC News",
    "published": "2026-12-21T19:12:03Z",
    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
@@ -136,13 +139,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu",
    "source": "AP News",
    "published": "2026-12-21T18:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR",
-   "source": "AP News",
-   "published": "2026-12-21T18:32:00Z",
    "summary": ""
   },
   {
@@ -192,6 +188,13 @@
    "published": "2026-12-21T13:44:00Z",
    "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
    "image": "https://static.dw.com/image/80226201_6.jpg"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-21T13:36:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "trump": [
@@ -302,6 +305,13 @@
    "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
   },
   {
+   "title": "Liberman says Netanyahu gave 'manifestly illegal order' to IDF, would have meant 'the killing of thousands of civilians and IDF soldiers,' after ex-PM claims his plan to attack Iran was canceled",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWUx4QVNwN2NnQXZMV1RKM3MybzNwcFpqWTU0M0pyYlFLTWpvRzBxTWpwTHFuUUVDNE5ieEExQ09SQjN6OHJMQnc5MjdUbk50cXdHNFRzbmtrZkRBNUxjMUQ4bEJNTy1xRGlUZUlLVy04WGNUWjlrdWhoX01JSXJ5YUgzd3FIdkVReC1JbUJLdExyYVJ1TG56UXUtb19ZZnQ1ZGMwNll5d181aDY3RXNKT1R1eEFyOGpFS1M0Wkpia0JMZEllSWRPMDFfcERFNWRCSXJTMTVmNXBSc0Y1TFFDZmVoRmNpOGdPTFlqekFVQjhiejgxaUQ4Y1RfR3hhSlA4UVBIczVjZXBUM1d2d2xjZU5KVGZpd1p2RlE0SVMxMkJ6bkFMdzJISFVKWTVqRmtrNjRDNE5HTDkzVElIckE1QmI5blM3SjFXcVk3cHlFakppQUUt",
+   "source": "Times of Israel",
+   "published": "2026-12-21T19:46:43Z",
+   "summary": ""
+  },
+  {
    "title": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
    "source": "Jerusalem Post",
@@ -345,16 +355,6 @@
    "published": "2026-12-21T15:35:11Z",
    "summary": "Trump claimed that Iran was losing and \"desperate to surrender or make a deal,\" but Democrats gave the regime a \"hope certificate.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751483"
-  },
-  {
-   "title": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ",
-   "source": "Arab News",
-   "published": "2026-12-21T14:44:31Z",
-   "summary": "",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Clashes in the Strait of Hormuz Continue. Rubio Said the War is Not Close From Being Over.",
@@ -486,9 +486,6 @@
    "source": "CBS News",
    "published": "2026-12-21T18:20:29Z",
    "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
-   "also": [
-    "Al Arabiya"
-   ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
   },
   {
@@ -545,10 +542,10 @@
    "summary": ""
   },
   {
-   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2VQeFd6QnZmNjI1YlNSY054X1hSWXJXbDROUVZLV0JpZXlFNWZRU3VrLWt3c1VRbUVteW9Senh4NG5KdXNEX2s4TFhEemtOdTFmUlRRbXRvQ2tmbFF3bURyVlhUS2l4NkRGZFZhellEOUd1akl4UEp6OU1uandPeFFwMGx4enZ4THpLcDBNV05MaTV1aUhOTg",
+   "title": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGRQeG03SUVURGJDZk01ZVlVNDNZVTd6cFprYnpZT2E0MnZCZ0NuUEdQaUZSR1BIZmJfRDdCRnUwbTRrUFJYUjJtTW1LSHVreEpxaFdfYk9IbTM3VjJuTzA4UmtxY09NZWZadmpzMGZEdnhSVmpqSE5Pd2ZuV25YYlBOTktuaVFWTHl5d3Exb29sSkN3WS12WW5ERXJJVW12bmhUd0Zwc1ZHcC1nYlcxRQ",
    "source": "AP News",
-   "published": "2026-12-16T17:11:00Z",
+   "published": "2026-12-16T10:27:39Z",
    "summary": ""
   }
  ],
@@ -779,6 +776,13 @@
    ]
   },
   {
+   "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVdHVXNXLXVZdVZIYWttdkNFaW9OakJUZ0dBMUxHMmxrVFk3OUpDTm9mZW1EUkZVRXBBSHN1RHRDdEVMTkdxSkdndWRNODVzRDR2VUxiUGZHZTNsbUVfTlhNbzZpZW1iaHFFQkV6N09JMzlxTW9YVkYwRDE4NlNOVU1qVUt5OFJOY3Rr",
+   "source": "AP News",
+   "published": "2026-12-21T16:49:00Z",
+   "summary": ""
+  },
+  {
    "title": "Amazon opens storefront to AI assistant Instinct in notable strategic shift",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMjgyUUhMY3FUWlpTVTdkQVpfRlJWNl9WOUVyNUJ2SWY1Y0YwLVRxbDFHa2hjU3ZaWTRPT3g1MnE1NHdyX1MwRkZIYVljMU1nT1IxYzlwVGNsOFFhWmhNbFVsTU9ncWtZb3ltYXNrSWJyRFhRcWpFMlprZWJmZGlKYTVUQS16eDExcEhVMGJB",
    "source": "Yahoo Finance Australia",
@@ -812,13 +816,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVpRS1NRSjJvVlZYUGc0YkI4bXA2RE5wSG5fSTFpYlJYNjJlZ3lGSkVDRzFrT1ZwUXI2YzlfR2t6akN0UmQ0TzIyZ1FPS2ctcnEtamUwWVl0UWE2c0tUdXlCSURDbGR4TDBUd0VPMy1EOG1rbnpueU9nRHNGSy1Edk01SEZDWEhfRDVhMXhpT09rQQ",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-21T14:47:28Z",
-   "summary": ""
-  },
-  {
-   "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejRGSXJ4WEFrbG45UVBNYlRwS0dxdjlUUmxOQU80Qy0wUjNUYXVhSkNtNFFWY3RjWDIxY3BkT2pndXBTNk14c2xDYjFDMVd2MDQ4Ymh6TUlDblRMT1lPM1l2NmFrT0FWdnB2el9rMTZvV1VxY3dMbEZzOE5CeXlUTGJSVEdBYnd3Szh4alFmZF9yN0x5MmZIUDFfRzJWOGw5TkxONFN3YjNXRVA4bENkbWdGR2lEdXdJcS1JdGxOMUc",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-21T14:05:44Z",
    "summary": ""
   }
  ],
@@ -1550,9 +1547,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T19:39:47Z",
+ "hazardsAt": "2026-12-21T19:55:24Z",
  "warnings": [],
- "checked": "2026-12-21T19:39:47Z",
+ "checked": "2026-12-21T19:55:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
