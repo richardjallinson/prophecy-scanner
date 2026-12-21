@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:02:04Z",
+ "updated": "2026-12-21T07:17:49Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -19,6 +19,13 @@
    "published": "2026-12-21T06:28:39Z",
    "summary": "A review of Walla publications from recent years illustrates the intensity of the campaign they waged then, compared with the protests documented so far since the change in government.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1536,w_2048/751637"
+  },
+  {
+   "title": "Ex-hostage Rom Braslavski admits he lied about leaving Israel: ‘I did it to draw attention’",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmpoSl9zMEMwOWR1NjRhOVdzYWY5ZExkaDRHeDZNNnJIVk9yZVZ3ZE04QVdfbFJpZVo2YWkxdXQ2V2dQbnJPNFBVRUR0NXpSQlNyeDFsazBJd1phUGx5V0dpMlpvSTdVQWNjMWVUejNTeE56RkE2a24wcGEwZlJkRVhjamJaVTBqUjlteGNpMVhOOF9id0ZWX21PWjJCVjNWMTBZcUtDZENyZi1lVWRQUmttU0FTQ2RkM3pTMUJXMDJBRV9uZUFtc0lvbmpESUU",
+   "source": "Times of Israel",
+   "published": "2026-12-21T07:11:43Z",
+   "summary": ""
   },
   {
    "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
@@ -95,17 +102,6 @@
    "published": "2026-12-20T22:15:59Z",
    "summary": "Palestinian VP Hussein al-Sheikh puts Israel’s new government on notice, pressing French FM Jean-Noël Barrot on Gaza, E1, and frozen Palestinian funds.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1402,w_2048/751619"
-  },
-  {
-   "title": "Three Palestinians wounded as Israeli rioters allegedly torch homes, vehicles in West Bank",
-   "url": "https://www.jpost.com/israel-news/article-918816",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T19:21:26Z",
-   "summary": "Security officials said Israelis initiated the violence in the Palestinian village of Burin, with suspicions that one home was set ablaze while a family was inside.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1234,w_926/751607",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -416,17 +412,6 @@
    "summary": ""
   },
   {
-   "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
-   "url": "https://www.jpost.com/middle-east/article-918747",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T09:00:57Z",
-   "summary": "The Houthis have made a series of strikes on Saudi energy infrastructure, including refineries, power stations, and gas facilities.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/749921",
-   "also": [
-    "Al Arabiya"
-   ]
-  },
-  {
    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
    "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
    "source": "BBC News",
@@ -435,11 +420,16 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
   },
   {
-   "title": "Saudi diplomats ‘flee’ Britain after being accused of rape",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNei1RVDFaUjlRT3plUlVUTlBodXZXZGZ3S1hoOG05UmNoTFFwRUtwWkhERTJDOEdZN3E1MzNJVmw4cWlfYTYyY3FaQzZXTk5kQThJeFcxOUxQYlFlS0M0Vk5GbHd5M1lYemNrVzZqQXRfZk1EeG1DcmVHeW0tcnprREZLcGJ3aTRTSVBnY2IyZ1Zxei10cmc",
-   "source": "Yahoo",
-   "published": "2026-12-20T18:00:07Z",
-   "summary": ""
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
+   "url": "https://www.jpost.com/middle-east/article-918747",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T09:00:57Z",
+   "summary": "The Houthis have made a series of strikes on Saudi energy infrastructure, including refineries, power stations, and gas facilities.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/749921",
+   "also": [
+    "Times of Israel",
+    "Al Arabiya"
+   ]
   },
   {
    "title": "From China to the UAE: First International FREELANDER 8 Vehicles Headed for Middle East Launch",
@@ -658,6 +648,13 @@
    ]
   },
   {
+   "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb0Z5QklsbnBQUmNTOFBLUXlSaXdMZ2pzRWdkNjR6dVNPS1hTSEtJS1RBamFDVzloZG1ncW43bDRPdXFhNDl0WXEtVmdPOXlwdjRDQl9ZbjhYeGhLNDlzZ3VvUlBKckprT3pRaWNYZEhJYTUtcEVSc0pnTDRPcG93ZzRXWktRTmRJU1RRTWZDdEx1UXFl",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-21T07:10:00Z",
+   "summary": ""
+  },
+  {
    "title": "Russia says it hit vessel with military cargo in Black Sea, Interfax reports",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaVpEeUZnQWNSdXp1N3Z0cndCVDVkN0pjOFlrc1FXOVBzempvMUV4XzZnaERvdGU3c0NqcjZVQ09VdGVaTHJ2aUlUNjVQR1FVZ3JUN1ktdmdRWF9GbDdNNnZFNm05RnhtQ2NBLVcySWsxdEZmekRHTEpxNlRLUFNGS0E4YW1TS19LclN5ZXV4NGl3UmFkY191THVTa3NFWDFfVmtxa1B2RTRJVFo5Ul9LcTRPSDMzeExsVEpldllmcVdvWFF4M1HSAcsBQVVfeXFMTlhhenZLa19jdlJYeGREdktOMDBzeG8zaTZENDVXS0poR3lLUlc5azNNTHdWa2Z6b1hRRHNLWTNxX2xpTXQ1ajZFR3VuaGk3N3puZDZJQ2Jjdl9WUTNINkdXSXhhQm1zeUpxaDJmTEVBQ19hWEp0YmNrQ245XzhMSmNWaVZndm9WWFFtY01NcHpFbklqNGJKYm02Y1hNVU1leDNIWkdEX3Foa2lPNndic1F4Y0wyRlhOT2YwcnZYX2cyYXNjZzVrWHVoNzQ",
    "source": "Al Arabiya",
@@ -673,13 +670,6 @@
    "also": [
     "CNN"
    ]
-  },
-  {
-   "title": "China detains 60 people in diseased pork scandal",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmNaZTBFQVFGWjFUeC16aFZMREs0eS1Oem5OR25sTV9lclVzZV93MFVFbDRsbGxYc1o0STFvUjVJakEyeFJNQndaenExQ1ZKRkhMNXVkOVRNSHV4RnNnczM4RHJpbjlaMnJZSU0yNUI3VjNKZ1JSbGwtT19CNG9hQjFjLXJzV2VpMWw3dXZ4cW9WNEE",
-   "source": "Yahoo",
-   "published": "2026-12-21T05:06:00Z",
-   "summary": ""
   },
   {
    "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
@@ -719,6 +709,16 @@
    ]
   },
   {
+   "title": "China cancels 'Dune: Part Three’ premiere over Dalai Lama-inspired costume",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX25jbjRodkJaS2NSQ01uLUlmS3AxeG9OLUlWQXlwQU5KT2tKWVFLS3lKRGVpM3VFR2IyamdYRUh0bUJieG9XZ2JDZHNKYjVvTXI1d0tscGloZkk2cUxSNDBHbTRuTG5KVExyUFU5NXpUbFpFYWVfcDhRSUVZZmIwZkJrWjRmcDZGU2taQWJmQQ",
+   "source": "Yahoo",
+   "published": "2026-12-20T22:42:12Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Could Carney's Putin condemnation have a global impact?",
    "url": "https://www.cbc.ca/player/play/9.7469583",
    "source": "CBC News",
@@ -740,14 +740,6 @@
    "published": "2026-12-20T15:13:56Z",
    "summary": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
-   "source": "ABC News",
-   "published": "2026-12-20T13:01:41Z",
-   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
-   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg"
   }
  ],
  "ai": [
@@ -1577,24 +1569,11 @@
    "from": "2026-12-20T22:00:39Z",
    "url": "https://www.jpost.com/israel-news/article-918822",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-618778d13413",
-   "category": "Unrest",
-   "headline": "Three Palestinians wounded as Israeli rioters allegedly torch homes, vehicles in West Bank",
-   "summary": "Security officials said Israelis initiated the violence in the Palestinian village of Burin, with suspicions that one home was set ablaze while a family was inside.",
-   "place": "Palestine",
-   "lat": 32.0,
-   "lon": 35.3,
-   "at": "2026-12-20T19:21:26Z",
-   "from": "2026-12-20T19:21:26Z",
-   "url": "https://www.jpost.com/israel-news/article-918816",
-   "source": "Jerusalem Post (live)"
   }
  ],
  "hazardsAt": "2026-12-21T04:23:38Z",
  "warnings": [],
- "checked": "2026-12-21T07:02:04Z",
+ "checked": "2026-12-21T07:17:49Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
