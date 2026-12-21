@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:36:01Z",
+ "updated": "2026-12-21T23:51:41Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -32,7 +32,7 @@
    "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY",
    "source": "Times of Israel",
-   "published": "2026-12-21T23:28:42Z",
+   "published": "2026-12-21T23:37:30Z",
    "summary": ""
   },
   {
@@ -108,6 +108,14 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+   "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
+   "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
+   "source": "ABC News",
+   "published": "2026-12-21T23:37:59Z",
+   "summary": "Jamaica is seeing a significant drop in its homicide rate, potentially falling below 500 for the first time since 1989",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
    "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
    "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986",
    "source": "CBC News",
@@ -128,7 +136,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
    "source": "BBC News",
    "published": "2026-12-21T23:02:47Z",
-   "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"
   },
   {
@@ -170,14 +178,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d69d445a28ee209ac64271140e75a1bc_16x9_1600.jpg"
   },
   {
-   "title": "Lawmakers in Libya appoint general's son to replace him as chief of self-styled army",
-   "url": "https://abcnews.com/International/wireStory/lawmakers-east-libya-appoint-powerful-generals-son-replace-139095071",
-   "source": "ABC News",
-   "published": "2026-12-21T16:58:43Z",
-   "summary": "Lawmakers in eastern Libya have appointed Saddam Hifter as the new commander in chief of the self-styled Libyan National Army",
-   "image": "https://s.abcnews.com/images/International/wirestory_be0231ce5f4ff1bca7f5e65a5a6288a4_16x9_1600.jpg"
-  },
-  {
    "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
    "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
    "source": "Sky News",
@@ -196,6 +196,14 @@
  ],
  "trump": [
   {
+   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+   "source": "NBC News",
+   "published": "2026-12-21T23:42:06Z",
+   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
+  },
+  {
    "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
    "url": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924",
    "source": "NBC News",
@@ -203,17 +211,8 @@
    "summary": "President Trump urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds. NBC News' Garrett Haake discusses how the Trump administration is also proposing a new incentive to…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
    "also": [
-    "AP News",
     "CNN"
    ]
-  },
-  {
-   "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
-   "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
-   "source": "NBC News",
-   "published": "2026-12-21T22:34:41Z",
-   "summary": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg"
   },
   {
    "title": "Two political journalists on what the next year could hold for President Trump",
@@ -289,14 +288,6 @@
    "published": "2026-12-19T01:03:48Z",
    "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
-  },
-  {
-   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-   "source": "ABC News",
-   "published": "2026-12-18T13:08:51Z",
-   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -308,15 +299,27 @@
    "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
   },
   {
+   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+   "source": "NBC News",
+   "published": "2026-12-21T23:42:06Z",
+   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
+  },
+  {
+   "title": "Newsmax Host Asks MAGA Congressman, Hasn’t Trump ‘Declared Victory Several Times in Iran?’",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEp0T3ZVLXVxNDZSbms1bEotci1OaTA1UzFPVTY1MmdZd0t1YW1jRkJlNk96bU9ac01IWFZNVXhrQkpQbDFJTmsxN09VTzhXTXRsclhEeU1oUEVQMkRjWXJjTnJZVUxGUllmTTBCYjNJOWRvT1pvclVqYU03Z2Q5alBXRktTRTJGeU5OU3pmSnFWeDRJdVF6b2FR",
+   "source": "Yahoo",
+   "published": "2026-12-21T22:59:05Z",
+   "summary": ""
+  },
+  {
    "title": "US Congress fails to advance defense bill amid opposition to Iran war, Israel spending",
    "url": "https://www.jpost.com/american-politics/article-918927",
    "source": "Jerusalem Post",
    "published": "2026-12-21T20:37:15Z",
    "summary": "If the bill’s passage is postponed for a substantial period, it could delay or suspend Israel-related measures that remain in the bill, including cooperation on the Iron Dome.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749978",
-   "also": [
-    "NBC News"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749978"
   },
   {
    "title": "Iran's economic crisis could destabilize regime, trigger renewed conflict, expert warns",
@@ -374,25 +377,11 @@
    "summary": ""
   },
   {
-   "title": "Clashes in the Strait of Hormuz Continue. Rubio Said the War is Not Close From Being Over.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0VvWkJoYm9xdUViQloxdUhRVFpkRFd4VVRWTVdZQVJwVjA5MnVId3ZPR2VRdTVndThwQkxaQktHODhxUUlBTzhtVTRjTG5JVGxaUlQ1WWdGR2xvUUhlTmpzb2RfNHNWTllBRDd1d2F5TkRlaHFKYmpBVVcyS2JBbmJrNXN0dVkxOWtVSHYtUmctLVVydUlMdQ",
-   "source": "Yahoo",
-   "published": "2026-12-21T14:10:41Z",
-   "summary": ""
-  },
-  {
    "title": "Iran says mediation efforts continue but accuses US of obstructing diplomacy",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck4xWFhkd3pUOVpoeGVLMVhHeFV2LVVraVJGRDU1N2lqcVR5bHJwSi1PODdnYzIxWjU2MHhacnZlR29XdXpZSmUzcFBXTlZkYjhjMUVlYTRodVlScTYtWU56a3hDRHp0b3VqZEx1WFN5TW9VY3pNQWdwNThXRmxWR2NQNnVnYzc4UXdKUUhRUDR2XzFlN2tTZVlvdmtEMk9mc1RXUldRQjYxYmZMVEJVNURRanNwT3BlNzFqZVJXZ0d3R01uaVJzZnlLN1FBcDDSAdQBQVVfeXFMUE9UUjd2d214WVVzR3VfZDY3b2NFcGw0R1hrYTRzMC1Sa2dDa3ViRy1sNE1TaW1RT3BPUXYtVkhxV2MyM1hfd2JqVWY1cW9QTnViT2dPUXR2Qmo5QTVrYmEyMTVGM0hhSlBHWUxDRC02d3kwQm9iZXFrTHVIMnhyLUZhanRKM2xtOUpzN0Y4S2dGOGxWemUtT2xRbGw4RjVWNzVLZUtXcGJSaEpseW5kbWRDb21RQkY4ajlLS2FLSVEzUUlCNG9uaHI5dU1hNVJCa3o4NGs",
    "source": "Al Arabiya",
    "published": "2026-12-21T13:39:00Z",
    "summary": ""
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
-   "source": "DW",
-   "published": "2026-12-21T13:36:00Z",
-   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "saudi": [
@@ -416,7 +405,7 @@
    "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY",
    "source": "Times of Israel",
-   "published": "2026-12-21T23:28:42Z",
+   "published": "2026-12-21T23:37:30Z",
    "summary": ""
   },
   {
@@ -454,14 +443,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png"
   },
   {
-   "title": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz",
+   "title": "Saudis say Houthis attacked pier at southern port",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHpaVDJCaWZBSG1tZklZaEpDRlRSX0xHTi1xWDc2VTZEcTJ1aVJadlE1NFA5TVhmanNrREVmSGJoYWZlTHRrTk04VXZMTEU2b1M0akNpSUxjTEdhbGcxekI5cW9KaFNMam9WRC1lRWhDeDZjaTJlLWZKcHJUS2FQQjBySloydDIybDVwTVJpRW5XV3R5YlIteWQ2MA",
    "source": "Times of Israel",
-   "published": "2026-12-21T09:16:43Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
+   "published": "2026-12-21T01:01:43Z",
+   "summary": ""
   },
   {
    "title": "Saudi Arabia Latest and Breaking News",
@@ -483,6 +469,16 @@
    "source": "Arab News",
    "published": "2026-12-20T12:18:47Z",
    "summary": ""
+  },
+  {
+   "title": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1hsdGpTY0Rrd2ZDWXZIMEd5S3JjRk5jVlkwRnAwemhmWS1qNERpb0htS0xYQmxzNFVWVTJKeXg1ZksyUUNPTkxoR1IyRUZoTmEwMXMwYjBod2RPQ0s0UG1uNUE4RlZoSG5fRGI4ajl3U2ktcFlWTWhkU2NIdER4UENmdUtUSnZIT1NfdFNmSFNTODk3TWljYnNGekRSMGJrbjBEeFB4MmpuclgyUi14SUR0ZndoSjJlMGNwMGhTZ01XM000alI5UUlKa3RDUnRkWE840gHYAUFVX3lxTE10Umt4Y251a3hqQXc1TWg5SWQ0NXY5bllNUjNiaFlUTjlURXp5LUFjTnR0Mmc3dHloYl9XajRWTGNVNVNqZWpmTWdzMUNYdHdBQkNqeGZjTWhLcVFnRHNjT2x5cFdfa1g2cXZNTkVYUlFyVndsNmpIdzJVTHBDUWdZRVV3WVBfeFJNSnVtcTF6Y3Qxa2dPSnZmQXBHUVBtS0tiUUprNzhLNThKcDlxaFdsVGYyTkpuUHlOWkJUTDI2cFdZSDVUNTR2M1hkZi1hVzdxQXZCRmFlOQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-20T07:25:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   }
  ],
  "cuba": [
@@ -713,13 +709,6 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "US troops on frontline with China step up training to repair runways under fire",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFNDYXliajEzOHh1WF9UMEhST3Nidy1wUkZCdVFPNHpkbjRnVHlHYzZNdjBSaFNDV045TWM5Um1WWE5lVnM0cDV4dF90Zk9oSVdmREM5WjE3VE9VZHdfRmtkWElaNU1BX1FjOFJENXlYdWZBWVJ5c0FoWHVtVGJIbDFHcHgyc1o4Vk1Kdw",
-   "source": "Yahoo",
-   "published": "2026-12-21T17:29:28Z",
-   "summary": ""
-  },
-  {
    "title": "Embodied AI and Humanoid Robot Market 2026: Technology, Forecast, and Supply Chain Analysis | Mass Production and China's 71.9% CAGR Unlock Growth through 2030",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmc2U2lJSFZZZXlyMFpTak9UMng5STlOU0pvYmItX3RVRmIyVktiaHJzVEJLbnZjUm0tbVNwT3B6LU5kN3VlNW5yUXlOeXVoa2RDZzEwNFRyelU3aXpqQTlDeU5fd3NVSVdPZnFHLXQxX3hUQzl2cmJubm9lX0hkM1BEZHJoTC0tT0E",
    "source": "Yahoo Finance UK",
@@ -736,6 +725,13 @@
    "published": "2026-12-21T15:54:41Z",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Russia demands role in international inquiry into Serbia blast",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVlQZDJZajNqZnFNWkh0XzFDUUNLSjhWUUk5akZpcnYxWGpxSlV6TFVfT3BLR0ttWEhtTmFoNXJPWlk2cklGWVFHNDZyN2haRjUxUWg5VUpNQUp5c19DNzM4SDFTRVBHZG1qLXVPNktMcVo1WnN3cDlZMi0yM3dZOFR6Tm55c0JLMDNHVnNnUkI5aW93c2N1VTkyZmNCbUU",
+   "source": "Yahoo",
+   "published": "2026-12-21T15:20:38Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -755,10 +751,10 @@
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
+    "Times of Israel",
     "Yahoo",
     "NBC News",
-    "NPR",
-    "CBS News"
+    "NPR"
    ]
   },
   {
@@ -781,7 +777,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
    "source": "BBC News",
    "published": "2026-12-21T20:46:23Z",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg"
   },
   {
@@ -809,13 +805,6 @@
    "summary": ""
   },
   {
-   "title": "OpenAI to give select clients access to unreleased AI models",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVpRS1NRSjJvVlZYUGc0YkI4bXA2RE5wSG5fSTFpYlJYNjJlZ3lGSkVDRzFrT1ZwUXI2YzlfR2t6akN0UmQ0TzIyZ1FPS2ctcnEtamUwWVl0UWE2c0tUdXlCSURDbGR4TDBUd0VPMy1EOG1rbnpueU9nRHNGSy1Edk01SEZDWEhfRDVhMXhpT09rQQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T14:47:28Z",
-   "summary": ""
-  },
-  {
    "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejRGSXJ4WEFrbG45UVBNYlRwS0dxdjlUUmxOQU80Qy0wUjNUYXVhSkNtNFFWY3RjWDIxY3BkT2pndXBTNk14c2xDYjFDMVd2MDQ4Ymh6TUlDblRMT1lPM1l2NmFrT0FWdnB2el9rMTZvV1VxY3dMbEZzOE5CeXlUTGJSVEdBYnd3Szh4alFmZF9yN0x5MmZIUDFfRzJWOGw5TkxONFN3YjNXRVA4bENkbWdGR2lEdXdJcS1JdGxOMUc",
    "source": "Yahoo Finance Singapore",
@@ -834,6 +823,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFRFZnlUMWpZdFhzU0FCSkRKWDRNY1IwbV84R01MblZFaVZkOV9wT2dxUG91Q2FNU0V6MW9taXlUV04xUFh1SHRJU3U0YUFyUDJkOEZ2U2VuNjdkYWFDMG05V1lTUEpXVFdNRVRQcjk5TU82NF9xYV9aQnJ6a1pnRlM4QTloUFYwQk1uUENOTFZiNDB6LUxESXpDZVA1cVNaalZ2V09vdkw",
    "source": "Arab News",
    "published": "2026-12-21T12:21:07Z",
+   "summary": ""
+  },
+  {
+   "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn",
+   "source": "CNN",
+   "published": "2026-12-21T09:00:21Z",
    "summary": ""
   }
  ],
@@ -1565,22 +1561,22 @@
    ]
   },
   {
-   "id": "unrest-4aebc6aada67",
+   "id": "unrest-6b2f2d93bb72",
    "category": "Unrest",
-   "headline": "Israel's new government is facing massive protests and violence",
-   "summary": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
+   "headline": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-21T22:51:28Z",
-   "from": "2026-12-21T22:51:28Z",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-   "source": "NPR (live)"
+   "at": "2026-12-21T23:42:06Z",
+   "from": "2026-12-21T23:42:06Z",
+   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+   "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-21T23:36:01Z",
+ "hazardsAt": "2026-12-21T23:51:41Z",
  "warnings": [],
- "checked": "2026-12-21T23:36:01Z",
+ "checked": "2026-12-21T23:51:41Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
