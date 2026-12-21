@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:26:18Z",
+ "updated": "2026-12-21T14:42:14Z",
  "items": [
   {
    "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
@@ -53,7 +53,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2596,w_3894/751700"
   },
   {
-   "title": "Netanyahu claims Eisenkot, Liberman canceled planned major strike against Iran",
+   "title": "Netanyahu claims PM Eisenkot, Liberman called off imminent major strike on Iran",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918885",
    "source": "Jerusalem Post",
    "published": "2026-12-21T13:19:43Z",
@@ -104,12 +104,44 @@
  ],
  "world": [
   {
-   "title": "2 polar bears, likely a mother and cub, killed by police in Iceland",
-   "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+   "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+   "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
    "source": "CBS News",
-   "published": "2026-12-21T12:32:23Z",
-   "summary": "Polar bears are not native to Iceland but occasionally come ashore after traveling on ice floes from Greenland.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/04/14/c3e8509d-7e23-4181-ad2b-5eb4fe226b02/thumbnail/1200x630/dda5c895e11e60045fef0535c3c49c4a/gettyimages-1243581194.jpg"
+   "published": "2026-12-21T14:23:09Z",
+   "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
+  },
+  {
+   "title": "French foreign minister enters Gaza, hails greater aid access",
+   "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/",
+   "source": "CBS News",
+   "published": "2026-12-21T14:32:32Z",
+   "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/ec6c6f91-6cb8-4f46-9cdd-85bd631f3eac/thumbnail/1200x630/2e29927a22db335bb84cfb0cb6d97409/gettyimages-2310323010.jpg"
+  },
+  {
+   "title": "China threatens measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC News",
+   "published": "2026-12-21T14:30:59Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+   "source": "BBC News",
+   "published": "2026-12-21T14:29:03Z",
+   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
+  },
+  {
+   "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+   "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601",
+   "source": "ABC News",
+   "published": "2026-12-21T14:23:40Z",
+   "summary": "Archaeologists in Egypt have unveiled a burial shaft containing artifacts and funerary furnishings at the ancient necropolis of Saqqara, south of Cairo",
+   "image": "https://s.abcnews.com/images/International/wirestory_5eb9f7b45f487972bac6f72e1721cc8f_16x9_1600.jpg"
   },
   {
    "title": "Why Asia continues to struggle with deadly mining accidents",
@@ -128,28 +160,18 @@
    "image": "https://s.abcnews.com/images/International/wirestory_eceb362a86a48993edcfaf7cd93d2456_16x9_1600.jpg"
   },
   {
-   "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-   "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
-   "source": "ABC News",
-   "published": "2026-12-21T13:38:20Z",
-   "summary": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal",
-   "image": "https://s.abcnews.com/images/International/wirestory_4483e86c360da140b4cd62f572861784_16x9_1600.jpg"
+   "title": "A backpack-sized battery is helping New York businesses save on electricity bills",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NQc1ZuWWg1Zm1OVkVHc2R5aWM4RVltMU4zZDdzNWowSnhMMW1SOTJWay15aVUzZml1bVlCSm9aODBFWl9PNTV4LVk3cTFEY1hRLWZtRFh2TjhIdXVVQlVwekRoNkJyNEduUHNHZmxoVEVWVjM5LTE1SkpHQWJlSWZOWnR2bkFIdXc5TS1MM3dwT19qeHRjZG80RUtodTc1T3hFTEFEbFIwcjZUUUtj",
+   "source": "AP News",
+   "published": "2026-12-21T14:03:00Z",
+   "summary": ""
   },
   {
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
-   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-   "source": "BBC News",
-   "published": "2026-12-21T13:26:08Z",
-   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "China threatens measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "source": "BBC News",
-   "published": "2026-12-21T13:12:53Z",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+   "title": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA",
+   "source": "AP News",
+   "published": "2026-12-21T13:52:00Z",
+   "summary": ""
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -157,28 +179,6 @@
    "source": "DW",
    "published": "2026-12-21T13:36:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind."
-  },
-  {
-   "title": "U.K. tells Saudi diplomats to obey law after 2 reportedly flee rape claims",
-   "url": "https://www.cbsnews.com/news/uk-saudi-arabia-diplomats-rape-flee-country-claims-respect-law/",
-   "source": "CBS News",
-   "published": "2026-12-21T12:46:05Z",
-   "summary": "U.K. authorities tell Saudi Arabia it must respect the law after The Sun reports that two diplomats fled the country following accusations of rape.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/bebbb09b-f66f-4f5a-bfb6-afa72284ef6d/thumbnail/1200x630g7/06ed971518f0326b12f16d3801ea86f2/gettyimages-1052440032.jpg"
-  },
-  {
-   "title": "A man who raped his wife and invited men to abuse her for years faces sentencing in UK",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ",
-   "source": "AP News",
-   "published": "2026-12-21T13:23:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Scam fighters use AI agents to catch online fraud",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
-   "source": "AP News",
-   "published": "2026-12-21T13:22:24Z",
-   "summary": ""
   },
   {
    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -198,6 +198,14 @@
   }
  ],
  "trump": [
+  {
+   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+   "source": "BBC News",
+   "published": "2026-12-21T14:29:03Z",
+   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
+  },
   {
    "title": "JD Vance Booed as Frustration Grows Within Republican Party",
    "url": "https://www.today.com/video/jd-vance-hits-back-at-hecklers-during-conservative-conference-275638853965",
@@ -245,12 +253,12 @@
    "summary": ""
   },
   {
-   "title": "Trump admin. launching online tool for name changes after marriage",
-   "url": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
-   "source": "CBS News",
-   "published": "2026-12-21T00:26:01Z",
-   "summary": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/388241db-1ad5-4db9-b4c4-ef3430a710bd/thumbnail/1200x630/e97836df53e3134c6d8d914e987802fe/gettyimages-2261655273.jpg"
+   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
+   "source": "CBC News",
+   "published": "2026-12-20T17:26:14Z",
+   "summary": "The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
+   "image": "https://i.cbc.ca/ais/fbb9fbff-3cc9-4e4b-a150-ee6f70dc2703,1797806949334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5186%2C2917%29%3B"
   },
   {
    "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
@@ -267,14 +275,6 @@
    "published": "2026-12-20T19:30:00Z",
    "summary": "Chief political correspondent Rosemary Barton speaks with former U.S. ambassador to Russia Michael McFaul about Western leaders' condemnation of Russian President Vladimir Putin’s video address at the G20 summit and what U.S. President…",
    "image": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
-  },
-  {
-   "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
-   "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
-   "source": "CBC News",
-   "published": "2026-12-20T17:26:14Z",
-   "summary": "The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
-   "image": "https://i.cbc.ca/ais/fbb9fbff-3cc9-4e4b-a150-ee6f70dc2703,1797806949334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5186%2C2917%29%3B"
   },
   {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -305,7 +305,7 @@
    "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
   },
   {
-   "title": "Netanyahu claims Eisenkot, Liberman canceled planned major strike against Iran",
+   "title": "Netanyahu claims PM Eisenkot, Liberman called off imminent major strike on Iran",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918885",
    "source": "Jerusalem Post",
    "published": "2026-12-21T13:19:43Z",
@@ -342,6 +342,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamxfcHR1c1Y4WUoycFc5MlpINDFwOTFidVR6NjdPRURWUzN5ZFV0TVFWeXZ2LV9McUFKeklQN0xKZE8tZmlTZV82SHlKRWhULVQxNlBDUF80NkpFMm9IRklwT1pVSk1sUjNUOVhsUGVVQmlMZWJzUWVOaVg0YnozMU1xOUlhZWs4MWp2U3pJTkVIMTZtUENzd2c3LW1BSmxjMUM5OG5iQ0lhMFXSAbABQVVfeXFMT0U2QlVMZHVlZ043Nm5uZWg4WkpoVGlkaHQ2ZF9TOVpHcXAwUlhLeWl3T3ZEMEc5QUtYSGdodUlTMHBWVTk2SUFaN2paUWpQYXkwTGQydTF0Xy1HenplbGUzYnluc05zZGtZRTlJTGExT3d3WUREZVdKMldfZUdmWW9fWTFjQV84WTRIWHhzUDBhTEdYU20ycmR4UFNfUGpJRWNGNFQtb0Qxem9RaTBsX3Q",
    "source": "Al Arabiya",
    "published": "2026-12-21T11:25:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran live updates: Tankers hit by projectiles in Strait of Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
+   "source": "Yahoo",
+   "published": "2026-12-21T08:21:28Z",
    "summary": ""
   },
   {
@@ -384,13 +391,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxuRUVpeGs0WFVFUE0yaGl0M1l5ekk3QTVMaGJSMHF0OUU4N0RwVkxTQ01rc2wtXzFLYjYtc2ZHZUxBTmgybGRBS1FUNkNRNC03bDgybjg0b0J4OWhCSTE5bEUxUEpRdDRvVExZYlBfWHFiN1hMTEdLMUF6dXlQdFpmNVZtSk9nTUt2TEROcHJzRXRoWVE",
    "source": "Arab News",
    "published": "2026-12-20T17:12:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdkZNc2tZUEIwU1QzaFVsSTVnVnphdnprSjBXZVNYM0M2NGtsMTBUMnZlSWx2ckRFZmZOQWFpQmhfT2Y4Z3pGdklkZlJ4QmQzc2VnNHZEMm9xOFZhQ0h6cHhrWTJENFdzTHpQZEtlaW0teWd5aVF2THVrODRSM19Kd2drZXpxOW5WMzZ5cnF5czFKUjJmb05OQ29Faw",
-   "source": "Yahoo Finance",
-   "published": "2026-12-20T15:57:24Z",
    "summary": ""
   }
  ],
@@ -460,13 +460,6 @@
    "source": "Arab News",
    "published": "2026-12-20T12:38:00Z",
    "summary": ""
-  },
-  {
-   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw",
-   "source": "NBC News",
-   "published": "2026-12-14T21:15:07Z",
-   "summary": ""
   }
  ],
  "cuba": [
@@ -486,14 +479,11 @@
    "summary": ""
   },
   {
-   "title": "White House ramps pressure to ‘accelerate’ change in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTRQT0tuQVpYVDVPRW12UUl1VGJtZ2lkQTlMX05MVHd2aTdscVo1aWxiNGJaTTQwaWgtaFdNWnNoTVd4YXFhQUI1TzB6SHNHbkgxTnJmb2lJOGNZYXRweDgyNnFpMEtmaEZ2VzhKTjhaXy1uME5lT0VOX3RORW0wYWZ5YmFDdkVJZnM4VDNpbXJDazZtU0R4LWgxZlJIQWNsczA1bThiNXA",
-   "source": "NBC News",
-   "published": "2026-12-21T02:08:03Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "title": "New White House push to ‘accelerate’ change in Cuba",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjhvalhFdW9nTmtNbzUwak1KRC1IQzFpQl9WaFVjRmt3UUw3M1p2Njk5dmRwUW80dnpyd2FTS0hjVnNOWUJuVWR0c0d0eWwtQmZiWWwxa2d3VFhjcGhOQTV1NE0xMFEyMXI4UG1Hd1FlT3MwQjJlY3BOSXdWbEdpVDdpM3JkVkE2MmFZ",
+   "source": "Yahoo",
+   "published": "2026-12-20T23:47:31Z",
+   "summary": ""
   },
   {
    "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
@@ -660,6 +650,22 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
   },
   {
+   "title": "China threatens measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC News",
+   "published": "2026-12-21T14:30:59Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+   "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
+   "source": "CBS News",
+   "published": "2026-12-21T14:23:09Z",
+   "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
+  },
+  {
    "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
    "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
    "source": "ABC News",
@@ -681,19 +687,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2596,w_3894/751700"
   },
   {
+   "title": "China Autonomous Driving Domain Controller and CCU Industry Report 2026: One-Chip Solutions Forecast to Reach 3.6 Million Vehicles by 2030, Profiling Desay SV, Huawei, Bosch & Other Key Players",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFFNNE5hclJGeExubEZRMmZXeVFiOXRqOURWU2JBQkZCYnFDT0QtczNjMkVoX3kya3Q2MTRVR2ZwVHFyUmVOUDdhZmotNm1kdzg1eklZclQyYVNYTl9TejRaVEtseko1RjJROFZoZF9jQmJrUW5GMnNzaTJSMkpjb3ZMSW1wbG1KZndPaTBDMklHOGgwVWc",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-21T14:19:00Z",
+   "summary": ""
+  },
+  {
    "title": "China Automotive MCU Market Reached RMB 26.91 Billion in 2025 as ASIL D Shipments Head Toward 180 Million Units by 2030, Profiling SemiDrive, Infineon, NXP & 30 Other Key Players",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjVIQ1J0TlNoZzJWM3Z3TjlZYUp0ajY5WDRuMFhyLUFOS1BzSURNbmlNZzFTSERPdmt1MzhSZkxQMmFSaS13ZTgySGFURWRWeFJTMjBaODFaUXBCS1ZNMFR2cGZTQThGdVBDeTVHdW11d0haZVlWbC1JUDl4OW9CUVB2UUZPUHBzcUpWag",
    "source": "Yahoo Finance UK",
    "published": "2026-12-21T14:11:00Z",
    "summary": ""
-  },
-  {
-   "title": "China threatens measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "source": "BBC News",
-   "published": "2026-12-21T13:12:53Z",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   },
   {
    "title": "Speeding car narrowly misses elderly pedestrian at crossing in China",
@@ -707,6 +712,13 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjVtdHp2YTQtYjBLWnloWVBBVU56MGcwaThmdXItdEtqclcweWhjYW5ma0RGRjMxQXVoMkRjbHZLOWhyUGxXNmdndU9JS0l0cEJvWjZyMnVTM2oycUtkaWFkRk5QamxiVkp0TXBsZlNtMVBQT3RIZXpBZ0NhUmttQlpQRktvY1I0VE8tR1BsR1dVcGsx",
    "source": "AP News",
    "published": "2026-12-21T13:02:00Z",
+   "summary": ""
+  },
+  {
+   "title": "China's vice premier says business ties with Japan need 'sound political foundation'",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVG5UMFRaWEFZOHFmRW9oQXNpNXFKcVNERnd6QUtYblBWRFAzZXQ5cUR3ZUQ1Q1Z0VVVvRlNrYnd6T1N5TmNyd3Jac1VlQTFIbTBUTndxa2ZGb0dTdWkzd0t1TXd3OHN4elBWLUp4ZVNvNy1XS2RlWVlJRVRhbThPRW9SOHBXSWN5b2ZuTXpfeFZBcUlS",
+   "source": "Yahoo",
+   "published": "2026-12-21T12:52:39Z",
    "summary": ""
   },
   {
@@ -726,27 +738,6 @@
    "also": [
     "Arab News"
    ]
-  },
-  {
-   "title": "Explainer-How a new US bill aims to limit chip access for China's AI giants",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2dGTmdxUXhMd2U0U2pQclJHZTFoOW1CSi1YUWtramJ4cHdzT2J0R3NCM21iaXBNbnR0MmVnRkNFVkRXSGk3ZzVFbHBrNE9hTWdoNXg4bkVfRlRmRlh5QV9VX0VJRVE5RjVHSkV5QW9BWV9LWUQ0LXFndDh0QXkyLXNlRQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T10:31:43Z",
-   "summary": ""
-  },
-  {
-   "title": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ob19GUW1oSGlMLWllM1J1YkYyaVUxWVE0Q1J4ZkNUdzE4OU1oQmxiWVU2Vm0ySmV3SFV5Zkw2eU9NQ0w2YktRVGNsWE1mVEo0SHlMOWFnNWt0bXlUT3lnRGVlTlRMcldQWUkyenJRMklMWjhwaW9xNGRMRQ",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T09:47:49Z",
-   "summary": ""
-  },
-  {
-   "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjFtT01yVFptTDZBbTNTRHp5cE9sUTU3WFNELTVUNzZPNG1LNW5DVktuTy10eGVVNFZfMjhIWkxQV2xhbFQtMTk4dVM5eERjODd6QU55WlNWV2JLWXhQNGFvZDdxam9TZnNRdGlrc3d5RHFlOGEtN3BlNW9HVFNCbWJCVkVHb2twaENBdUhqMnI",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T07:10:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -754,7 +745,7 @@
    "title": "China threatens measures against US laws to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
    "source": "BBC News",
-   "published": "2026-12-21T13:12:53Z",
+   "published": "2026-12-21T14:30:59Z",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   },
@@ -771,20 +762,16 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2tnNHJuRzVZTVVQa1l2aUZUbTR5ZGdwM0Vvd2E1V2dQdThLQ3N0MzdKWlhhOFgyYnREMmJ1alZYYWRMWnAtWVFfcW1DMlF4c0xjWjJBYjZpdFZld2FHVTZDVzdETzctZ0NXZmt2bmJnaFpFWkpjME9NaUFCejV1Q0FiNHVRMjB6RkE",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-21T13:54:51Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Trump Turns to AI Pop Star in Desperate Tech Recruitment Drive",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnNKZ1Zmb3d2cUk5UFA0Mm1UdDk0RHgwZlVkcHlmZDRtVXQyLTJyb1RNWDU2ejY0cC1hY2hSamlObVY4MEM4cTc1bjE2RUZMTXhGVjExWkE2UGhBOW1NTlJJczZ3WDlzOGE2NGNtTTdBRUhOd1ZSZ2hLSHo5TUNESTZ6RXVBTGFDOGhr",
    "source": "Yahoo",
    "published": "2026-12-21T13:25:26Z",
-   "summary": ""
-  },
-  {
-   "title": "Scam fighters use AI agents to catch online fraud",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
-   "source": "AP News",
-   "published": "2026-12-21T13:22:24Z",
    "summary": ""
   },
   {
@@ -834,6 +821,13 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-21T10:22:05Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump’s Nvidia Impeachment Warning and Cabinet Meltdown Revealed",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTlrZWRUY2VLRko3WFNPWjR3cXcwZW9VbW1VVWN1U0RVN2l1MklwTDUwLUlscFB1ZEthNTJObFJjdzlVT0VMWEFQSmpNenBXWFMyVWFmZGx6dVFtSk1BMEUwRXpQbGlfUzRZdlExY2pEQk8yQlE3cW0tWkxaTW1wMFlrUWNYaWpt",
+   "source": "Yahoo News",
+   "published": "2026-12-21T09:37:04Z",
    "summary": ""
   }
  ],
@@ -1565,10 +1559,13 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T14:26:18Z",
+ "hazardsAt": "2026-12-21T14:42:14Z",
  "warnings": [],
- "checked": "2026-12-21T14:26:18Z",
+ "checked": "2026-12-21T14:42:14Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
