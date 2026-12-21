@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:26:17Z",
+ "updated": "2026-12-21T00:41:58Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -17,6 +17,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHMxQ000aFJHLUh4RXJEd25qM0x3LU1KNm9HOU9DUWZCTU5nYjBncmhPNXpRV1l0ZW90YWdOUXprWU9kUkxicG9iWXVxS3hwTGk4T1IyT2kxR2VOWWpSbFJsbURYVTcyN2s1UWhpcVc0Rk9pR0h1bE1GMGxyeUhOTnBlUlozN0YwYTJKUEZ6ZGpmMUdVbWZINW5mWmtwSzEtRF8wT0c4aWppdmc",
    "source": "Times of Israel",
    "published": "2026-12-20T23:37:40Z",
+   "summary": ""
+  },
+  {
+   "title": "Kushner says he is 'encouraged by constructive partnership' of Eisenkot government on Gaza plan",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0FibFJMSXlWUE9YZEtDRkQ1VEgwM3pLWTBGUGxaSGN4MC1NVGJiU2dnWk5WT1ZTcGs4MkNVdjRDNkpVeVo0cTJXdkNEYkxaUE1ZMHkxaGR2LW1qNHJsNmVLR0FFZFRyUDFxWEtueU45bGNTY3lBZEJtVndhWk1Cb1RubjZNZy1CcVZSSzBZREFRTTBqbENRcG9VenBpYlZxaFZFTE5YZEdscGhNYTNsNmdkelJ0b0xEdlNHTEVwVlhTOTM5N1RLbkZpRlRfOE92ZE42S3ZR",
+   "source": "Times of Israel",
+   "published": "2026-12-20T23:12:25Z",
    "summary": ""
   },
   {
@@ -96,16 +103,33 @@
    "source": "Times of Israel",
    "published": "2026-12-20T19:50:00Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa29vQzEzeVNXY0t6ZFM4MURTSzRnVlhzZC0zNEM1M2FFLXNJd3NEVm16czhvMmYwRG1oVGY3VGpsWTNycHMxU2F5TTg3OUc0M1BVdjJKYjYxMnBIclVucnVQdHZydDkxQ05YU3JuT291VUZkQ0pNaV94aDh6ZktLeUNhTHN6UjQ3emhxZDd1TnVsSkdnX2FUYjV6NjlYU0dlaE1aT25SRmZYd2dDckhrMDFpTmpXVXQyRHZrRl9iUXVrM2ZyTmFiX05Tbk9mcndOMDJzSF9IT0lyWkJrY3NaTXRYNDVsWS0y",
-   "source": "Times of Israel",
-   "published": "2026-12-20T19:36:43Z",
-   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+   "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+   "source": "CBS News",
+   "published": "2026-12-21T00:31:33Z",
+   "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png"
+  },
+  {
+   "title": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
+   "url": "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/",
+   "source": "CBS News",
+   "published": "2026-12-21T00:30:23Z",
+   "summary": "New Russian attacks targeted several Ukrainian cities, killing at least four people and wounding dozens. At the same time, Ukraine used a drone to hit a landmark bridge prized by Russian President Vladimir Putin. Aidan Stretch reports.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/cb0dc7e7-a912-4834-b1c2-885ceb9be517/thumbnail/1200x630/da88758bafde41026084bea4f8875bce/cbsn-fusion-russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge-thumbnail.jpg"
+  },
+  {
+   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+   "source": "NPR",
+   "published": "2026-12-20T22:28:46Z",
+   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
@@ -116,14 +140,6 @@
    "also": [
     "DW"
    ]
-  },
-  {
-   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-   "source": "NPR",
-   "published": "2026-12-20T22:28:46Z",
-   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
@@ -138,14 +154,6 @@
    "source": "Politico",
    "published": "2026-12-20T22:43:27Z",
    "summary": ""
-  },
-  {
-   "title": "Iran orders one-day government shutdown to save energy",
-   "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-   "source": "CBS News",
-   "published": "2026-12-20T19:57:48Z",
-   "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg"
   },
   {
    "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
@@ -194,14 +202,6 @@
    "published": "2026-12-20T17:26:14Z",
    "summary": "The City of Rochester and Monroe County in Upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a…",
    "image": "https://i.cbc.ca/ais/fbb9fbff-3cc9-4e4b-a150-ee6f70dc2703,1797806949334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5186%2C2917%29%3B"
-  },
-  {
-   "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-   "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-   "source": "CBS News",
-   "published": "2026-12-20T17:24:56Z",
-   "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/b8b95efa-cb98-4d0a-840b-2d7e4b678b3c/thumbnail/1200x630/bc3af006cae736b510921bf613e078c8/screenshot-2026-12-18-at-10-27-06-pm.png"
   }
  ],
  "trump": [
@@ -214,12 +214,12 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/8eb065aa-b173-4254-8a50-a41c52c9cd15/thumbnail/1200x630/637d2aa4620fe1abfa740be92c09d40d/ap26352741021351.jpg"
   },
   {
-   "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
-   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+   "title": "Trump admin. launching online tool for name changes after marriage",
+   "url": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
    "source": "CBS News",
-   "published": "2026-12-20T23:31:58Z",
-   "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/088b0436-257e-4673-916e-5520ad07cc31/thumbnail/1200x630/51d0e8c72f29514f324d10cf08436581/gettyimages-2296670684.jpg"
+   "published": "2026-12-21T00:26:01Z",
+   "summary": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/388241db-1ad5-4db9-b4c4-ef3430a710bd/thumbnail/1200x630/e97836df53e3134c6d8d914e987802fe/gettyimages-2261655273.jpg"
   },
   {
    "title": "Could Carney's Putin condemnation have a global impact?",
@@ -612,6 +612,36 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
   },
   {
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "source": "BBC News",
+   "published": "2026-12-19T17:22:40Z",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
+   "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
+   "source": "CBC News",
+   "published": "2026-12-20T09:00:00Z",
+   "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
+   "image": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3B",
+   "also": [
+    "CBS News",
+    "AP News"
+   ]
+  },
+  {
+   "title": "China confirms first MERS cases since 2015, with one death",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ",
+   "source": "CNN",
+   "published": "2026-12-20T22:39:06Z",
+   "summary": ""
+  },
+  {
    "title": "Could Carney's Putin condemnation have a global impact?",
    "url": "https://www.cbc.ca/player/play/9.7469583",
    "source": "CBC News",
@@ -662,23 +692,11 @@
    ]
   },
   {
-   "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-   "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-   "source": "CBC News",
-   "published": "2026-12-20T09:00:00Z",
-   "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
-   "image": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3B"
-  },
-  {
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-   "source": "BBC News",
-   "published": "2026-12-19T17:22:40Z",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-   "also": [
-    "CBS News"
-   ]
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG",
+   "source": "AP News",
+   "published": "2026-12-20T06:43:00Z",
+   "summary": ""
   },
   {
    "title": "Aussies turn to $41,000 homes from China as affordable housing trend takes off",
@@ -686,14 +704,6 @@
    "source": "Yahoo Lifestyle Australia",
    "published": "2026-12-20T04:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
-   "source": "DW",
-   "published": "2026-12-19T20:47:00Z",
-   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-   "image": "https://static.dw.com/image/80225282_6.jpg"
   }
  ],
  "ai": [
@@ -755,13 +765,6 @@
    "summary": ""
   },
   {
-   "title": "Export controls are the new hottest issue in AI: What to watch this week",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGZlQ2ZvTmwyMmZZamtFUG9BWEYwa3JpRVFKZVpTdHJRUUg3VDk1RHFJNGtvMkE3YTR6OExuNl9yanJhUUU2Ni1uckFjQVRUVllkNTZjUEtDN0lsaHdCQmg5VmxWWEUzX0R4YWJVOWpmODkxV3BPRUtrOXhHdmZWc3lVLXVmRFJXUTRGVzZEVnBYWFBra0dsQmFGWmhWSklqcTlqTTVwYWRZd0kwTk5KZ1k3ajhIcHNyMmw2NlFGU2hmbll6WEpr",
-   "source": "Yahoo Finance",
-   "published": "2026-12-20T11:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Saudi justice minister launches AI tools, digital legal library",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODc4ZmI2N0VnR0p5YkN3OEQtWEdNa2tMbnhpWE83dk9yV2xHd2lSckw4ZDlkWlg2YnRCaWJvbHZGNTZ2d25xVXI3V0ViNGJmakJhd0FzLVhnM2htYlAzOG9DR1BhY1RXOGVaVzVVNHZXZTZHR0JIM3p5ZTJXVDlCNGwtcWZSUHoxNzVkMDVYZGJySUhuUGVRSXNMNTdWNEVlbmJQdmxqby1ZVU5S",
    "source": "Arab News",
@@ -791,6 +794,13 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHFsdk45ZnVCSnJtZGRJSUZGbHU3ZUhiYmMxU2k5Vm1hQXJOMVBNVWVKOXBsYm5BRVJBaTRzRVQ4ZzJvaG5ueGF3NE1wTThoWHA1bEJId1V1TkNEVkllUlh4Z3puanphNzdMN1RleWF1T25UWEw5QXcwMjdMd2R4cDZqczRvdks4ZGtHYVMySzVwemh5aTE3WHFQbjh2VkxvYzFGZ1BuUXdNMGhyaFRMWWhRcTBGMm92ZHllODBfWDBXVXM",
    "source": "Arab News",
    "published": "2026-12-19T08:47:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Rihanna home shooting suspect used ChatGPT for planning",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlIya0wyY1hxS1lxZ3dhWU9uXzVkeXdQa0Q5V0tJOWt6VTFRNDZBekJmdXhVTlQyS3RCVUdHWXBmNU9oczQ0cU5jVkVuMVpYUDU2YUc1dDg2aUM4RUFULWtibHFpX0x0dXBwUmhqQWRJZm1yZE9zV1BBVlRtMVBHa2xxb1A1T2kzdHl2d1RRU1lfQWlsMUVNTExyYXRfZ1l5SDhLTGJMMXgyQWV5UWZnTGE3RmFWZ21zX2dWajd30gHDAUFVX3lxTE1jQnhMVDZ2clBWcm9rVTViUThkQ0RWV0w4Vm5aRlVIQk5FdWwyU3l2TzBfNWp4dVNEcE9NTTBEYWNqSzIxZXB6S3ZkazZFOVk2QVFheGZ4X0ZTeTJmX0gzM0tKenItOG1GU2s2bUdWVzJkcHNlQ29Wa2hXeWY4Q0YtZWJ1UzNheDd2dUpYYmp4NXVCOXlGQmRGckE3TExFZVFRZjNSTno4RldmaFVNOUlncGZfNHlraXlRNjZ3VVJncWlxYw",
+   "source": "Al Arabiya",
+   "published": "2026-12-19T07:58:00Z",
    "summary": ""
   }
  ],
@@ -1551,9 +1561,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-21T00:26:17Z",
+ "hazardsAt": "2026-12-21T00:41:58Z",
  "warnings": [],
- "checked": "2026-12-21T00:26:17Z",
+ "checked": "2026-12-21T00:41:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
