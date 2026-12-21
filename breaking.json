@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:33:01Z",
+ "updated": "2026-12-21T22:48:48Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -16,6 +16,14 @@
    "published": "2026-12-21T22:23:57Z",
    "summary": "The 53-year-old project manager suffered a suspected heart attack while hiking with Israeli colleagues in Gujarat. Israel’s Foreign Ministry is working to repatriate his body.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1366,w_2048/708326"
+  },
+  {
+   "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+   "url": "https://www.jpost.com/international/article-918933",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T21:53:15Z",
+   "summary": "Spain's incoming government faces a mounting humanitarian challenge in Ceuta as regional authorities resist relocating migrant children following July's mass crossing from Morocco.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1280,w_1920/751753"
   },
   {
    "title": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
@@ -83,14 +91,6 @@
    ]
   },
   {
-   "title": "Online betting on war, terrorism, assassination ban adopted by US House with bipartisan support",
-   "url": "https://www.jpost.com/international/article-918923",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T19:56:37Z",
-   "summary": "While Polymarket's unregulated offshore platform offers markets based on international conflict, domestically registered platforms, including Kalshi and Polymarket US, have shied away from this.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751739"
-  },
-  {
    "title": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918922",
    "source": "Jerusalem Post",
@@ -107,30 +107,30 @@
    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
    "source": "BBC News",
-   "published": "2026-12-21T19:58:49Z",
+   "published": "2026-12-21T22:44:35Z",
    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "source": "BBC News",
-   "published": "2026-12-21T22:31:20Z",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
-  },
-  {
-   "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1JVZlhzQ0JaVlZXelhWNUhDdXlsbjRVN0NMa1lMX2l6UzR3RWkxUEFCUnlTMFNHajU5RzFfV1RHVTEza2JxbEJFT1oxM3JLbldaWlNSVzJmTzhrVTdVZ1RnRzJaTXRfNm1FVk1ITUxTWVpyTFljTWU1QTZnX25YNWZxbnJjR0R3TXdmUzlUdHJQUQ",
-   "source": "AP News",
-   "published": "2026-12-21T22:00:00Z",
-   "summary": ""
+   "published": "2026-12-21T22:46:57Z",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
   },
   {
    "title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu",
    "source": "AP News",
    "published": "2026-12-21T21:49:00Z",
+   "summary": ""
+  },
+  {
+   "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA",
+   "source": "AP News",
+   "published": "2026-12-21T21:47:00Z",
    "summary": ""
   },
   {
@@ -208,6 +208,14 @@
    "image": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B"
   },
   {
+   "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+   "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
+   "source": "NBC News",
+   "published": "2026-12-21T22:34:41Z",
+   "summary": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg"
+  },
+  {
    "title": "Two political journalists on what the next year could hold for President Trump",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump",
    "source": "NPR",
@@ -222,14 +230,6 @@
    "published": "2026-12-21T21:34:35Z",
    "summary": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg"
-  },
-  {
-   "title": "Trump boosts child investment accounts as parental sign-ups lag",
-   "url": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
-   "source": "NBC News",
-   "published": "2026-12-21T21:08:19Z",
-   "summary": "President Donald Trump on Monday urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-10/261020-donald-trump-vl-325p-3283eb.jpg"
   },
   {
    "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
@@ -358,6 +358,13 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
   },
   {
+   "title": "Iran says it shot down a US military drone over Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2wybS1VSkwtVW8yZkcyXzRWaG9BMHFRMkNCSFFBZWtzTFdLYmZzVGI0WXlic0U1TWhTRnVuQjExUjV3bWZvbGVEV0oxLVJLd2szMWdSaVR4RUlKeEluNmhtQmMtMUZzMmRORk14RlNlTW42eWdlU1VoZGlMSW5rM2pvalNuaHNtMUtneUg3SkhXWW9obGR2dTlyQXFaLTFE",
+   "source": "Arab News",
+   "published": "2026-12-21T16:36:47Z",
+   "summary": ""
+  },
+  {
    "title": "US Blockade Threatens Iran's Military Oil Revenue",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTG1xSm5XSHl5ZmNwNHAxdlZDb2tzaEk0WXhWVkNVV3pLLUgyd2VNakRXenY0SW4yNFFaVTVtMElIUDZfd05OZzRDcDZHaEcweGppOUhqOGdmTU9BQ2ZTcEVmX0NVellIejRWM082MUQxSTZtRFVNS09HRTVKNWh3V0owZHFCaXlPMF9zYlVCQVRUNUFx",
    "source": "Yahoo",
@@ -384,13 +391,6 @@
    "source": "DW",
    "published": "2026-12-21T13:36:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
-  },
-  {
-   "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXMxUWZ1bGN1eHg2Z3E3S0FEcVFfOVlSN0ctTVhpQ3VCMjNqbWd1ZDFZZVpZYXktdExZd3pQWXgyekwzQ1RyQzJRR2dEaHZmQVQ2ck9PMUMteDdIV2Zfb3d4cWlUMzdNQzlOWmppRjExbFphUG5NVmdfTjJndkh4ZC1BVlItSndkTFE",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T03:58:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -437,20 +437,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png"
   },
   {
-   "title": "Qatar sets 50% national employment target for banking sector by 2030",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlOY3FwcUNPeTRCZDhrTTlFcEZLa0NjV1pUNWY5eW9heFIxX2FKNWtFTXdObUZsUmN1d2s0TGQxZjQ2eHBNUm9jTklaNjlZSzRxMlJaSGxqUFVfa2hFUVVZWFRiNUZvVU85UzBSX1lhM1A4alZpT1JhYVl0c1VjNTV1QzEyOFliR1Zqb0c5U3JvR0NJNG9SREtfLWU4ajBSR0NMNm5wMmc4LXh5OGc",
-   "source": "Arab News",
-   "published": "2026-12-21T10:59:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Saudi’s Ministry of Sports opens up club ownership to foreigners",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnpoeWxfdzk4aXphTTlZR0RkSlFWNmRERFc5aDZDcTFKcHNfb1BiRXlwa0VqbU16STJhQnBWdTFSV3hqaU5vU2lNdmFfeThpbG9WeVJtVGRfaHFBMy1lTDJRUEg0Q1cwWUg1YVltUDJVQUtUS1Vybl9jaGNvV3ZLN1BIbWtmMmdFZDZTTzhndjJUSWRFNXFfbEVkWDk5U2swNDFTRw",
-   "source": "Arab News",
-   "published": "2026-12-21T09:46:09Z",
-   "summary": ""
-  },
-  {
    "title": "Saudi Arabia says one killed, two wounded in Houthi attack on Jazan port",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz",
    "source": "Times of Israel",
@@ -472,6 +458,20 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
    "source": "Al Arabiya",
    "published": "2026-12-20T13:23:50Z",
+   "summary": ""
+  },
+  {
+   "title": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFZ4RWhLVFZVcjZIaXFSamxXRlYteFN6em02NlNYcThvSWp5M0NUQXpkeUZSNEZ3MUJFVUtsdFltMml5OWZuVFo4RDVoT0pWNDFtZndRcFRyMGFubnk4UjFKbE8zYmx4ZlFYVDNDUUkxRWhsVlBLS09xN0VTOWE0aG84My1lYnpuTWxKbGVwQlc1Vm1wRkNRZVRoQkkxY0ZEdHhJeEVPWHpvQ25j",
+   "source": "Arab News",
+   "published": "2026-12-20T12:38:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Qatar sets 50% national employment target for banking sector by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlOY3FwcUNPeTRCZDhrTTlFcEZLa0NjV1pUNWY5eW9heFIxX2FKNWtFTXdObUZsUmN1d2s0TGQxZjQ2eHBNUm9jTklaNjlZSzRxMlJaSGxqUFVfa2hFUVVZWFRiNUZvVU85UzBSX1lhM1A4alZpT1JhYVl0c1VjNTV1QzEyOFliR1Zqb0c5U3JvR0NJNG9SREtfLWU4ajBSR0NMNm5wMmc4LXh5OGc",
+   "source": "Arab News",
+   "published": "2026-12-20T12:18:47Z",
    "summary": ""
   },
   {
@@ -529,13 +529,6 @@
    ]
   },
   {
-   "title": "Cuban President Miguel Diaz-Canel warns that any US invasion would face",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXh6UDduVlpXQnhhbFZTQW85a1F4NHVXQ2REdGJ3Tl81b3VpTEZFM1ZJV2RVQk8yTFI2SDJKc2xwOWNsRGk1TFlCMDdQZ2J1ODJjcXNEQzYwb0tvTjJGOVNTQW9sLUdPQ1FOU1RVaFNiWWxPSE1UUXZqaXFYbVdZMmRDYURaeWpXcVYxRjJkRGxyaHJQbUtscFg1SHNqd3gwVm15emh3N3pjRUhnRmJUQWZXdk1zM1JsRzNoX040UmE",
-   "source": "Al Arabiya",
-   "published": "2026-12-19T22:44:44Z",
-   "summary": ""
-  },
-  {
    "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k",
    "source": "AP News",
@@ -543,24 +536,10 @@
    "summary": ""
   },
   {
-   "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
-   "source": "Politico",
-   "published": "2026-12-18T19:05:00Z",
-   "summary": ""
-  },
-  {
    "title": "Cuba ‘psyops’ are back",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1ZOc3FNMFBScG1kd2t1Z2NHOXJ0TWEtTlRBZ0lMZzcxVTdESnlORGlLRXdOd1hRR19nRzJ3OXhxTVpST0w0UV9teWxPa002YndvTG0taHJIVVNBSmFqZUVPeTV3ak9nLUxlNDlzWHdST2pWeHhCMTZXNGpNaGhadmc4VGJFbWFXV1JmSlRWdnBtTWQ1VG9peDBjN2ZQZUJMaWpR",
    "source": "Politico",
    "published": "2026-12-17T21:20:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2VQeFd6QnZmNjI1YlNSY054X1hSWXJXbDROUVZLV0JpZXlFNWZRU3VrLWt3c1VRbUVteW9Senh4NG5KdXNEX2s4TFhEemtOdTFmUlRRbXRvQ2tmbFF3bURyVlhUS2l4NkRGZFZhellEOUd1akl4UEp6OU1uandPeFFwMGx4enZ4THpLcDBNV05MaTV1aUhOTg",
-   "source": "AP News",
-   "published": "2026-12-16T17:11:00Z",
    "summary": ""
   }
  ],
@@ -664,10 +643,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
   },
   {
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "source": "NPR",
+   "published": "2026-12-21T22:29:58Z",
+   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg"
+  },
+  {
    "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
    "source": "AP News",
-   "published": "2026-12-21T19:17:00Z",
+   "published": "2026-12-21T21:30:00Z",
    "summary": ""
   },
   {
@@ -743,13 +730,6 @@
    "published": "2026-12-21T15:54:41Z",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
-  },
-  {
-   "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz",
-   "source": "CNN",
-   "published": "2026-12-21T14:20:02Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -762,17 +742,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   },
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-21T22:31:20Z",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+   "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
+   "source": "NBC News",
+   "published": "2026-12-21T22:34:41Z",
+   "summary": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg",
    "also": [
+    "BBC News",
+    "NPR",
     "Yahoo",
-    "CBS News",
-    "AP News",
-    "NBC News"
+    "Yahoo Finance"
    ]
   },
   {
@@ -784,11 +764,27 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797890827399_now_mtp_full_beyer_261221_S3_1920x1080-fw86pm.jpg"
   },
   {
+   "title": "Congress passes package aimed at tightening AI chip exports",
+   "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+   "source": "CBS News",
+   "published": "2026-12-21T21:41:57Z",
+   "summary": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/0fc635a0-b7a5-4472-a49b-2ec7c4d15135/thumbnail/1200x630/96cef5790a6a981d991f1d7b8eb815bb/gettyimages-2310023448.jpg"
+  },
+  {
    "title": "Newlyweds can use Trump administration's chatbot to change last names",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVJOSkt0TU9NamREMzNCUk5nQ3h5NjljOGVWTGJ2Tkp1UTNLZ1RrcXJlSk85eHVlM2R1bWt3Wm5TTHhfaGdBc09NZHZVVG5kdXdYOEFiTHZNaGlLQjBUbTBEcURwNWVZeFZJYWlGUnV4dFBzTVUwdW1BNk9FQkFPSy1ObnVqRDNyQ1dPclRJSEZFNXU2OUkxYzhWbGlDMnl2THc",
    "source": "Yahoo",
    "published": "2026-12-21T22:02:57Z",
    "summary": ""
+  },
+  {
+   "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
+   "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
+   "source": "CBS News",
+   "published": "2026-12-21T21:09:09Z",
+   "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
   },
   {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
@@ -802,13 +798,6 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ",
    "source": "CNN",
    "published": "2026-12-21T20:58:12Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T20:06:18Z",
    "summary": ""
   },
   {
@@ -840,13 +829,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejRGSXJ4WEFrbG45UVBNYlRwS0dxdjlUUmxOQU80Qy0wUjNUYXVhSkNtNFFWY3RjWDIxY3BkT2pndXBTNk14c2xDYjFDMVd2MDQ4Ymh6TUlDblRMT1lPM1l2NmFrT0FWdnB2el9rMTZvV1VxY3dMbEZzOE5CeXlUTGJSVEdBYnd3Szh4alFmZF9yN0x5MmZIUDFfRzJWOGw5TkxONFN3YjNXRVA4bENkbWdGR2lEdXdJcS1JdGxOMUc",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-21T14:05:44Z",
-   "summary": ""
-  },
-  {
-   "title": "Scam fighters use AI agents to catch online fraud",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
-   "source": "AP News",
-   "published": "2026-12-21T13:24:58Z",
    "summary": ""
   }
  ],
@@ -1578,9 +1560,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T22:33:01Z",
+ "hazardsAt": "2026-12-21T22:48:48Z",
  "warnings": [],
- "checked": "2026-12-21T22:33:01Z",
+ "checked": "2026-12-21T22:48:48Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
