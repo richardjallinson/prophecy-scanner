@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-21T14:42:14Z",
+ "updated": "2026-12-21T14:58:03Z",
  "items": [
   {
-   "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
+   "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
    "url": "https://www.jpost.com/israel-news/article-918844",
    "source": "Jerusalem Post",
-   "published": "2026-12-21T09:07:41Z",
-   "summary": "French Foreign Minister Jean-Noël Barrot signaled conditional sanctions relief for Israel, while Paris and Jerusalem agreed to establish a joint task force to address the Iranian threat.",
+   "published": "2026-12-21T11:53:00Z",
+   "summary": "After meeting Lapid in Jerusalem, French FM Barrot said there is no reason for additional sanctions as long as Israel's political commitments are implemented. The two agreed a joint task force on Iran.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
+  },
+  {
+   "title": "Iran's army can strike US interests beyond Middle East, Iranian army spokesperson claims",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918896",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T14:43:36Z",
+   "summary": "Army spokesman Mohammad Akraminia claimed domestically made advanced equipment lets Iran reach US targets outside West Asia, while a blast near Tehran killed a nuclear-linked communications expert.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710657"
   },
   {
    "title": "Iraq reshuffles senior defense ministry posts amid oil smuggling, Kataib Hezbollah crackdown",
@@ -26,6 +34,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/734482"
   },
   {
+   "title": "EU prosecutors to investigate deadly Serbian factory blast amid allegations of Russian involvement",
+   "url": "https://www.jpost.com/international/article-918892",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T14:12:23Z",
+   "summary": "Serbian authorities have not disclosed the cause of the blast, which ripped through a residential area outside the capital Belgrade, damaging hundreds of houses and forcing thousands to evacuate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/750467"
+  },
+  {
    "title": "Shooting at Hezbollah rally unlikely to turn riots into full-scale civil war, expert tells 'Post'",
    "url": "https://www.jpost.com/middle-east/article-918889",
    "source": "Jerusalem Post",
@@ -35,6 +51,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "US Senate passes bill giving congress power over advanced chip exports amid Nvidia's Huang scandal",
+   "url": "https://www.jpost.com/business-and-innovation/article-918888",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T13:56:28Z",
+   "summary": "Supporters of tighter controls over chip exports have framed them as necessary to maintain the United States' technological edge over China.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751704"
   },
   {
    "title": "West Bank leaders warn of security crisis as NIS 150 million in funding remains in limbo",
@@ -76,30 +100,6 @@
    "source": "Times of Israel",
    "published": "2026-12-21T13:57:46Z",
    "summary": ""
-  },
-  {
-   "title": "Liberman: Netanyahu seeking civil war, 'wants to see blood in the streets' during protests",
-   "url": "https://www.jpost.com/israel-news/article-918879",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T12:30:48Z",
-   "summary": "Defense minister: 'This is Netanyahu's intifada' • Public Security Minister Yair Golan vows to crack down on attacks targeting Arab citizens, police officers, and journalists during protests",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1067,w_1600/751695"
-  },
-  {
-   "title": "Spain’s swing from Left to Right leaves Jews wondering what comes next for them",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918880",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T12:40:31Z",
-   "summary": "Vox, a nationalist party that campaigned on curbing immigration, could become the first far-right party to enter Spain’s national government since Francisco Franco’s dictatorship.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748986"
-  },
-  {
-   "title": "Lapid, Cypriot FM seek stronger Mediterranean alliance, renewed Israel-EU ties",
-   "url": "https://www.jpost.com/israel-news/article-918874",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T12:21:11Z",
-   "summary": "\"Small countries learned long ago that our best weapon is alliances. We are strongest when we are together,\" Lapid said at a joint press conference with his Cypriot counterpart, Konstantinos Kombos.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1032,w_1548/751690"
   }
  ],
  "world": [
@@ -110,6 +110,22 @@
    "published": "2026-12-21T14:23:09Z",
    "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "source": "BBC News",
+   "published": "2026-12-21T14:53:39Z",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+  },
+  {
+   "title": "Pope Leo XIV meets with F1 champion Kimi Antonelli at the Vatican",
+   "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-lover-things-automotive-meets-f1-139092074",
+   "source": "ABC News",
+   "published": "2026-12-21T14:45:25Z",
+   "summary": "Pope Leo XIV has met with Formula 1 champion Kimi Antonelli to congratulate him on his recent success",
+   "image": "https://s.abcnews.com/images/International/wirestory_b98d79ac45005b1361ed98ea316d0c01_16x9_1600.jpg"
   },
   {
    "title": "French foreign minister enters Gaza, hails greater aid access",
@@ -128,14 +144,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   },
   {
-   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
-   "source": "BBC News",
-   "published": "2026-12-21T14:29:03Z",
-   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
-  },
-  {
    "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
    "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601",
    "source": "ABC News",
@@ -152,25 +160,17 @@
    "image": "https://static.dw.com/image/80226201_6.jpg"
   },
   {
-   "title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-   "url": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032",
-   "source": "ABC News",
-   "published": "2026-12-21T13:38:26Z",
-   "summary": "Egyptian singer Mohamed Mounir, known for his distinctive voice and influence in the Arab world, has died at 72",
-   "image": "https://s.abcnews.com/images/International/wirestory_eceb362a86a48993edcfaf7cd93d2456_16x9_1600.jpg"
-  },
-  {
-   "title": "A backpack-sized battery is helping New York businesses save on electricity bills",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NQc1ZuWWg1Zm1OVkVHc2R5aWM4RVltMU4zZDdzNWowSnhMMW1SOTJWay15aVUzZml1bVlCSm9aODBFWl9PNTV4LVk3cTFEY1hRLWZtRFh2TjhIdXVVQlVwekRoNkJyNEduUHNHZmxoVEVWVjM5LTE1SkpHQWJlSWZOWnR2bkFIdXc5TS1MM3dwT19qeHRjZG80RUtodTc1T3hFTEFEbFIwcjZUUUtj",
-   "source": "AP News",
-   "published": "2026-12-21T14:03:00Z",
+   "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz",
+   "source": "CNN",
+   "published": "2026-12-21T14:20:02Z",
    "summary": ""
   },
   {
-   "title": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA",
+   "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZPaktCYzdMRU9sbWVheGZLdWVKaFc3eDNjSjhWMWJhdDA4MEJLVTJvWXFTZEQ5WGFsN2hZUW5wZXVJbVRuQk5ia0R0aGttOFd0SzJLandrRzlFU0Rkc1hadDlIaFZReG9kcmh5cEVFZ2JFcVkwdVQyMHY4Sk1DV3lZVHBWUXRwWFdjX2dB",
    "source": "AP News",
-   "published": "2026-12-21T13:52:00Z",
+   "published": "2026-12-21T14:03:00Z",
    "summary": ""
   },
   {
@@ -305,6 +305,14 @@
    "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
   },
   {
+   "title": "Iran's army can strike US interests beyond Middle East, Iranian army spokesperson claims",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918896",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T14:43:36Z",
+   "summary": "Army spokesman Mohammad Akraminia claimed domestically made advanced equipment lets Iran reach US targets outside West Asia, while a blast near Tehran killed a nuclear-linked communications expert.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710657"
+  },
+  {
    "title": "Netanyahu claims PM Eisenkot, Liberman called off imminent major strike on Iran",
    "url": "https://www.jpost.com/israel-news/defense-news/article-918885",
    "source": "Jerusalem Post",
@@ -328,14 +336,6 @@
    "source": "DW",
    "published": "2026-12-21T13:36:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind."
-  },
-  {
-   "title": "After years of war and Iran-backed militia abuses, Iraq seeks to return displaced families",
-   "url": "https://www.jpost.com/middle-east/article-918870",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T11:29:38Z",
-   "summary": "Iraqi Prime Minister Ali al Zaidi has pledged to end internal displacement by 2027 and instructed the governors of Nineveh, Anbar, and Saladin to expedite the return of displaced families.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4160,w_6240/751687"
   },
   {
    "title": "Iran’s push for expanded shipment attacks faces fresh limits",
@@ -460,6 +460,13 @@
    "source": "Arab News",
    "published": "2026-12-20T12:38:00Z",
    "summary": ""
+  },
+  {
+   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw",
+   "source": "NBC News",
+   "published": "2026-12-14T21:15:07Z",
+   "summary": ""
   }
  ],
  "cuba": [
@@ -472,17 +479,17 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797810439804_wnn_mbr_US_accelerate_change_cuba_261220_S3_1920x1080-ldzsdj.jpg"
   },
   {
+   "title": "Pressure on Cuba grows",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zQ21YS0RmRk10cUp2X1hBSHlaa2I3Z1c2clREMzd1dXpycDRVN0tEbDBBVWhRNFQxSFNlYVpGdmhaWml1MnJad3ZQZVRYNkE5QTVKY0VUaTMwa01TQlpaNTUwTmFVTS01V1NkbHhxMG5raXNhTVNN",
+   "source": "Yahoo",
+   "published": "2026-12-21T07:42:00Z",
+   "summary": ""
+  },
+  {
    "title": "Scientists search for a Viking ship off Cuba’s coast",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVHRMSzlILTN5S1BQeFZGV2ZFN2dtY2dxS3U0NWFYb2VyejBSd3ltOWs3UjdYN1ZmR3l0dEFjTV9mNV8tbTlQaHJZQnc4VDFocC1Qa2pZZDNkR0w0c3ZVcTVSZmlNZmd2QW5EMEkyb3VOSS10N25tNm8yVTJIOVhrdU1kT2k2OWFqSDVfUVVmQ1RvX1NCejlF",
    "source": "Yahoo",
    "published": "2026-12-21T07:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "New White House push to ‘accelerate’ change in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjhvalhFdW9nTmtNbzUwak1KRC1IQzFpQl9WaFVjRmt3UUw3M1p2Njk5dmRwUW80dnpyd2FTS0hjVnNOWUJuVWR0c0d0eWwtQmZiWWwxa2d3VFhjcGhOQTV1NE0xMFEyMXI4UG1Hd1FlT3MwQjJlY3BOSXdWbEdpVDdpM3JkVkE2MmFZ",
-   "source": "Yahoo",
-   "published": "2026-12-20T23:47:31Z",
    "summary": ""
   },
   {
@@ -558,6 +565,13 @@
   }
  ],
  "turkey": [
+  {
+   "title": "Israel defense minister says Lebanon peacekeepers should shift to Syria border",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHQxYW1GRjJTeFRuVm1HaUhsS3BmVUhOQXl4R2stQ2F6T2NIZERQSGw5TTR2X2J6eTRTUU5yRHktWVpiSHFtbmJxSFgwODA3Y2t1Y0tnNkt4U21OeWdfRXVmbXRiYzA1aXhDX3VZeGk3ekxTTEd0TmtxNk9YQzNqWGtDbFVEU3UwaGNpNG1JMWNLcTA5SEp6dkdzbVRNYTFMYVdGekdhZUpqV0V4d2tXQWVWWVhRZXNRd0xuN2FlODQtcHBPNzBPLVVoUGFzdmEyd1HSAdcBQVVfeXFMT1ExNThGZk0tZGFXc2lZbk42YXhJSUdhVjhYOUFTTTIzSjQzU0NrbW1xZEJ5U3Z2anJPUGthbXhLcXctdlhNY3BDRGNqZDc3SVNoTm5fMDhHcF9henpac1NlODNpNjJlYUYtTzA0eHg5eUN5X1lXY2xQcDBGd0loaEF0dWpqMkd2VXV3c3ZfQVZwT3lIcUdMVGhqdDZGaW1BV0ZhVHhDSXZiZ0lpZUhyRl9XTDh4c3BvMGUyaUoxOUtiRnlOSWxnbVdVbTdrQm5SeFNkYW5FZzQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-21T14:46:00Z",
+   "summary": ""
+  },
   {
    "title": "Golan: Netanyahu ‘putting police officers’ lives at risk’; Liberman backs ‘intifada’ label",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDlnbGE0XzBVUWZpQjR1aWt4TVppRHNvWmZROE1tS2c2RU1vb3I5NHVnemRCenNQcVhpQnJPOElKeF9ITDdIVHlTTnlBdVR5UUdfMlpmN3hXRzR4aXd5WnpyVzFEblBRbEc5RGpGdk1QSXlmdFV1S0xIM0FfQlRyNG5ocU9zSXRzQ3FteDM1SjVVSzFSLXhRZFJqeEU4dXp5elhzU0FHS01kVXhydDNhS3otMWNQYTFSMzhZd2ZLNWlrWXoyNDM2eg",
@@ -666,6 +680,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
+   "title": "EU prosecutors to investigate deadly Serbian factory blast amid allegations of Russian involvement",
+   "url": "https://www.jpost.com/international/article-918892",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T14:12:23Z",
+   "summary": "Serbian authorities have not disclosed the cause of the blast, which ripped through a residential area outside the capital Belgrade, damaging hundreds of houses and forcing thousands to evacuate.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/750467"
+  },
+  {
    "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
    "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
    "source": "ABC News",
@@ -685,6 +707,13 @@
    "published": "2026-12-21T13:37:30Z",
    "summary": "Once Russia’s most-streamed musician, Morgenshtern has become an Israeli citizen, converted to Judaism, married the daughter of a rabbi, and announced the end of his controversial stage persona.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2596,w_3894/751700"
+  },
+  {
+   "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz",
+   "source": "CNN",
+   "published": "2026-12-21T14:20:02Z",
+   "summary": ""
   },
   {
    "title": "China Autonomous Driving Domain Controller and CCU Industry Report 2026: One-Chip Solutions Forecast to Reach 3.6 Million Vehicles by 2030, Profiling Desay SV, Huawei, Bosch & Other Key Players",
@@ -720,24 +749,6 @@
    "source": "Yahoo",
    "published": "2026-12-21T12:52:39Z",
    "summary": ""
-  },
-  {
-   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "source": "NPR",
-   "published": "2026-12-21T12:00:25Z",
-   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg"
-  },
-  {
-   "title": "Russia says Western media are trying to undermine its ties with Serbia over factory blast",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaFVLTTJqQzgxbGNIMmFDWjlkTjI0TDNVcFZIQnpkM01rWUNaSE5fMmY1UDZVcWdPRUUxRG5rRW9mUGFuQ0JaZVdrVmlDaWJJZVZRSElTcTdKbldjeGVpenFnUFVoZHVmTEMwank3cldOWEN3YXdobkMyWnJ6Yy1VY0tFNmhIV1ZRelZPcm1Zd0tUaTE1cXhyVE9HZjVjZXVuYXZMTG5PRTFqaWxkaGJpY0s2b3U4QVFTUHVoWF9jVUc4cWxmOVdialZVYWRNYmt0bE83MTFzd3PSAd4BQVVfeXFMUDF4TzgwVkJVR3pIdVFzdUdzcjVablNiR2E4b2tldUlZTTB3TXFCazMxVEZDMDlfQXg2YUJVYjhxT0lLY3hUai12c0NxVlVTeTNZVG81R2FvYnU5YzVkQ09WTFhzVm9KelY5bS03VmFGQWZ1Y0hIdlFINEl2N3ZwdXNVOXJuZXA2anhZbGVZMWRhRkZlRVRfdkJhNGVzTTFpakdzbVVzVmlJM3VWNjRmX1BSc3hvSkxZdzQxRlFWVklMTE1OalNuY2E3TkxfVUcxWm9ZTmdCakdpMUF2LTNn",
-   "source": "Al Arabiya",
-   "published": "2026-12-21T12:15:16Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
   }
  ],
  "ai": [
@@ -758,27 +769,53 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/0fc635a0-b7a5-4472-a49b-2ec7c4d15135/thumbnail/1200x630/96cef5790a6a981d991f1d7b8eb815bb/gettyimages-2310023448.jpg"
   },
   {
-   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2tnNHJuRzVZTVVQa1l2aUZUbTR5ZGdwM0Vvd2E1V2dQdThLQ3N0MzdKWlhhOFgyYnREMmJ1alZYYWRMWnAtWVFfcW1DMlF4c0xjWjJBYjZpdFZld2FHVTZDVzdETzctZ0NXZmt2bmJnaFpFWkpjME9NaUFCejV1Q0FiNHVRMjB6RkE",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T13:54:51Z",
+   "title": "Three AI agents were let loose on social media to catch scammers and the results were eye-opening",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04S2lKVHhLR1F3Yloyb3EwOEdYb0tERWd2bzVCWXozdGpObzR3X3hKS0sxQUw0UGZKTm5QXzAyNG5fRGE3Q055QlNaYWQ2eXZHTlJBbFdHREdjLU1DYmJZbUFjQVlRZGRoZXVfRmxFSU05VThoQnNoUmRyZE5OZw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-21T14:51:57Z",
    "summary": "",
    "also": [
     "AP News"
    ]
   },
   {
-   "title": "Trump Turns to AI Pop Star in Desperate Tech Recruitment Drive",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnNKZ1Zmb3d2cUk5UFA0Mm1UdDk0RHgwZlVkcHlmZDRtVXQyLTJyb1RNWDU2ejY0cC1hY2hSamlObVY4MEM4cTc1bjE2RUZMTXhGVjExWkE2UGhBOW1NTlJJczZ3WDlzOGE2NGNtTTdBRUhOd1ZSZ2hLSHo5TUNESTZ6RXVBTGFDOGhr",
-   "source": "Yahoo",
-   "published": "2026-12-21T13:25:26Z",
-   "summary": ""
+   "title": "Address Autocomplete AI Market Forecast to Grow from $1.79 Billion (2026) to $3.1 Billion by 2030, Profiling Google, Microsoft, Experian & 21 Other Key Players",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVG1YOVdWMlNJYm5hS3lFcTlES0huUlZpdW9RNEtralJqcENyeU5fcGE4VFhHUF9FYnZ6TEdsYUJnU05NSG9nSURrbVB6YUFZMnhyc29DRUhDajlXTjhoUDJiODZ0VThjRjVQMzlDZmpPdEtaV0dTOXNwV2hYcWw5T25nVUo3NEI3M0tyRjh1c3oxZw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-21T14:51:00Z",
+   "summary": "",
+   "also": [
+    "Yahoo! Finance Canada"
+   ]
   },
   {
-   "title": "Bitcoin Weakens as AI Stock Rebound Bypasses Digital Assets",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGRMWXY1YjNBNTZMcEtGQ0Zld0lNa2dCdThIRE5scURTdmNydkdDTm1ybjFGXzZ5cVFNLVlmbUVxQ18xclpaODhzNkpHYVZHelBTOXBnS3JOelZVcDVWQzdxcTJvR2FMaVUyYVRXazJmSDJGMjZYN3RlODNHOVpqU0RCYVFJLS1J",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T13:13:58Z",
+   "title": "OpenAI to give select clients access to unreleased AI models",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFludlZGc1RRVzBHVFphTTVUemdpb2tLcGtpdDd2dkx1TC1OSmVSNllvbU1Fc0xWSGdveU5jai1EbjhydDdGVmpCLUU2cWNoU3B6Nkg4UE9ZdzVHTTNvallUbXJwWTB3OU5uVnNQM2J0ckxGTnhuOWJwbldGdFJDQVdZazZMcXFKTG1xZkFUcGJhUQ",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-21T14:47:28Z",
+   "summary": "",
+   "also": [
+    "Yahoo! Finance Canada"
+   ]
+  },
+  {
+   "title": "US Senate passes bill giving congress power over advanced chip exports amid Nvidia's Huang scandal",
+   "url": "https://www.jpost.com/business-and-innovation/article-918888",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T13:56:28Z",
+   "summary": "Supporters of tighter controls over chip exports have framed them as necessary to maintain the United States' technological edge over China.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751704",
+   "also": [
+    "CBS News",
+    "Arab News",
+    "Politico"
+   ]
+  },
+  {
+   "title": "🖥️What does AI say? Arsenal dominate Opta's predictions",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTI2N2xDM2s2WExNSHVaNUtodWhzOVZLX0Z2MlhPcmoxV1c5V1M0N2ttaHdPTGkyUG9sVmFuV2ttQXVaVl9kN2ltYVZfbjFEV0lHOERqSDJrMDREMVVLQzdkMm43QWZlSjgyYXVDX21IbFRrdURaWHZ4TGI2Q0k5U3F5MUc",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:19:00Z",
    "summary": ""
   },
   {
@@ -796,13 +833,6 @@
    "summary": ""
   },
   {
-   "title": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlV3WnR3Z0ttaUQ2ajRfaGEwb3BKR0NxXzFqSFprZUo4NUM2RG9UNlFpN3gwdDhDQk5JNmk2ZVpRZ2NOdzFMdzVBbVZ4TUwxNW9uV2pINWk3cVFyZzI1ZXdPZElnendRNXA1ai1ZdlpDWGVCaGlSRFlFMDdpc29xSXdXTXNFOEMtWE4zM0hzcW5kWUt1Y3lBQkRZS0puVkZZdmU4bmo5Z3ZWNHJt",
-   "source": "AP News",
-   "published": "2026-12-21T12:12:00Z",
-   "summary": ""
-  },
-  {
    "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ",
    "source": "Yahoo Finance",
@@ -810,18 +840,14 @@
    "summary": ""
   },
   {
-   "title": "Explainer-How a new US bill aims to limit chip access for China's AI giants",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2dGTmdxUXhMd2U0U2pQclJHZTFoOW1CSi1YUWtramJ4cHdzT2J0R3NCM21iaXBNbnR0MmVnRkNFVkRXSGk3ZzVFbHBrNE9hTWdoNXg4bkVfRlRmRlh5QV9VX0VJRVE5RjVHSkV5QW9BWV9LWUQ0LXFndDh0QXkyLXNlRQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T10:31:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Nasdaq and S&P 500 Futures Advance as Markets Assess AI Export Restrictions, Data Centre Financing and Oil Supplies: Wall Street",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc05JNFNXa1l6eEpPSGNmQVFWdDd3YV93V2kxV1E1Z1kxbDB5d2FrWU1JMGpIZFNlU1hRUU50cG9iVVhTckg2cFh5Q3ZITXliWWhGUm92dEdmTlpqSzl5cnJYUlFscnFNZVpLUzB0YXctZkxxQWhLbHU0U1JlNDRnR1daQQ",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T10:22:05Z",
-   "summary": ""
+   "title": "OpenAI pauses AI project as agents chase self-selected goals",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUhrT2lra0tldUdfVTE5NGVKam9nUHQ1eVBSLWVGSEFhWklQV1BUczNERFRPYV8ybUNrXzFfRV9yYjY3YW9EXzc0REZaTjc3WFhqTjNram1nQlloME1hVU9ncXRjc0V0OGNWRjJXYldqMEduSEJ0aFpzSl94ZURNcC1Cbw",
+   "source": "Yahoo Finance",
+   "published": "2026-12-21T10:43:38Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Trump’s Nvidia Impeachment Warning and Cabinet Meltdown Revealed",
@@ -1559,13 +1585,10 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T14:42:14Z",
+ "hazardsAt": "2026-12-21T14:58:03Z",
  "warnings": [],
- "checked": "2026-12-21T14:42:14Z",
+ "checked": "2026-12-21T14:58:03Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
