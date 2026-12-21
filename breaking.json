@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:12:08Z",
+ "updated": "2026-12-21T10:27:57Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -8,6 +8,14 @@
    "published": "2026-12-20T22:00:39Z",
    "summary": "Protesters set fires outside the home of Democrats leader Yair Golan; Yair Lapid said Israel will deal firmly with the rioters.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3530,w_5295/751617"
+  },
+  {
+   "title": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
+   "url": "https://www.jpost.com/middle-east/article-918855",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T10:12:26Z",
+   "summary": "Eisenkot emphasized Israel and Egypt's shared interest in demilitarizing Gaza, dismantling Hamas's capabilities, and countering extremist groups across the region.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742314"
   },
   {
    "title": "Tehran announces third government shutdown this month as Iran struggles to conserve fuel",
@@ -88,14 +96,6 @@
    "published": "2026-12-21T06:20:33Z",
    "summary": "The Prime Minister's Office announced that a separate briefing will be held after the meeting. It is expected to be Eisenkot's first briefing for reporters accompanying his visit.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572"
-  },
-  {
-   "title": "Government cancels NIS 299 million cut to North, Gaza border community rehabilitation",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918830",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T03:20:34Z",
-   "summary": "Finance Minister Liran Avisar Ben-Horin and PM Eisenkot reversed NIS 299 million in cuts advanced by the prior government to preserve education, health, and housing rehabilitation.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747777"
   }
  ],
  "world": [
@@ -143,10 +143,10 @@
    "summary": ""
   },
   {
-   "title": "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd3ZkNTYTdGVXFqVXJ2OFlveHVnRjcxUUxkc0czYl9jRGhVa0pKYmpPQ3VJdjZ2eFhlVFlYY3czVFZXVGlrSHhPSzk5VERGWnNCTXFPNlloR25QeWRjMU1qeXEyX01GcjBCTHZDeXdwQktQWi1Yckp3c1JCMGdLLWhHc0hEdw",
-   "source": "CNN",
-   "published": "2026-12-21T09:00:23Z",
+   "title": "Former Serbian prime minister and others arrested for alleged corruption",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa091S0JCMmdZT1VnRjlteGw3NHdCVmloV3FjRkZYVGxOWGQ4VVBZSHhmVlRNcmEwaDA5aDBwNWQ1NnFXLUlTVkE3SktQUWxZR0g1WjVzV0YxYkJja0JneldCY1hPRjYtRmgyOXh0ZUExSWFGdnVUT0hKNkpmblNtMy1pNGZ4MFBldHN4ZUhWWlFDWjdoYlQxZHRZZw",
+   "source": "AP News",
+   "published": "2026-12-21T09:01:00Z",
    "summary": ""
   },
   {
@@ -1574,9 +1574,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-21T10:12:08Z",
+ "hazardsAt": "2026-12-21T10:27:57Z",
  "warnings": [],
- "checked": "2026-12-21T10:12:08Z",
+ "checked": "2026-12-21T10:27:57Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
