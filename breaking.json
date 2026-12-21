@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:20:49Z",
+ "updated": "2026-12-21T08:36:29Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -16,6 +16,13 @@
    "published": "2026-12-21T07:54:27Z",
    "summary": "Five and a half years separate the two most recent occasions on which the former prime minister was required to hand power over to a political rival, and the similarities between them are piling up.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_400,w_711/751639"
+  },
+  {
+   "title": "Lebanon arrests ex-army chief over 2020 Beirut port blast",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWxvV2VIVHg4cGZxRkZsT1FIWEljOUV4bjVGUWYzVTNVUGdvd2wzekQ3SnBpb2lKRFNEMHd0OVhMVVVDUC0yYW93NTY3amMyVDFvMFBwcDhDdjhSQjJpb0QtekhScDloZmNzZ3FvVjhZa2N4SXpSejdYX1JDUWFBUFdWczlwWGJLa041VE12LUNXR3J6eGY5Q0J1TUY3VVZLMVpFSXlR",
+   "source": "Times of Israel",
+   "published": "2026-12-21T08:26:43Z",
+   "summary": ""
   },
   {
    "title": "3 reported killed in Israeli airstrike on Gaza City",
@@ -90,13 +97,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHpaVDJCaWZBSG1tZklZaEpDRlRSX0xHTi1xWDc2VTZEcTJ1aVJadlE1NFA5TVhmanNrREVmSGJoYWZlTHRrTk04VXZMTEU2b1M0akNpSUxjTEdhbGcxekI5cW9KaFNMam9WRC1lRWhDeDZjaTJlLWZKcHJUS2FQQjBySloydDIybDVwTVJpRW5XV3R5YlIteWQ2MA",
    "source": "Times of Israel",
    "published": "2026-12-21T01:01:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Kushner says he is 'encouraged by constructive partnership' of Eisenkot government on Gaza plan",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0FibFJMSXlWUE9YZEtDRkQ1VEgwM3pLWTBGUGxaSGN4MC1NVGJiU2dnWk5WT1ZTcGs4MkNVdjRDNkpVeVo0cTJXdkNEYkxaUE1ZMHkxaGR2LW1qNHJsNmVLR0FFZFRyUDFxWEtueU45bGNTY3lBZEJtVndhWk1Cb1RubjZNZy1CcVZSSzBZREFRTTBqbENRcG9VenBpYlZxaFZFTE5YZEdscGhNYTNsNmdkelJ0b0xEdlNHTEVwVlhTOTM5N1RLbkZpRlRfOE92ZE42S3ZR",
-   "source": "Times of Israel",
-   "published": "2026-12-20T23:16:43Z",
    "summary": ""
   }
  ],
@@ -275,15 +275,12 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-howard-lutnick-vl-1054a-7ad85d.jpg"
   },
   {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "source": "BBC News",
-   "published": "2026-12-18T16:43:38Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-   "also": [
-    "NPR"
-   ]
+   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "source": "NPR",
+   "published": "2026-12-19T12:37:24Z",
+   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's DC projects",
@@ -345,13 +342,10 @@
   },
   {
    "title": "Two ships hit by unknown fire in separate incidents in Hormuz, UK maritime agency says",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82bl9ucTBMVU1ISnFSODViZkpYeUoxZml6VWtPSXhzdElVcEJLcTVVcHhrN3drUERWU0d1YzFEWS1PRXVSTHJHMmduVTRSZWFQSE9fdVNOcm1vNDYwbWliSDhXM2l2ZE0",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHMxQ000aFJHLUh4RXJEd25qM0x3LU1KNm9HOU9DUWZCTU5nYjBncmhPNXpRV1l0ZW90YWdOUXprWU9kUkxicG9iWXVxS3hwTGk4T1IyT2kxR2VOWWpSbFJsbURYVTcyN2s1UWhpcVc0Rk9pR0h1bE1GMGxyeUhOTnBlUlozN0YwYTJKUEZ6ZGpmMUdVbWZINW5mWmtwSzEtRF8wT0c4aWppdmc",
    "source": "Times of Israel",
-   "published": "2026-12-21T03:15:09Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "published": "2026-12-21T02:46:43Z",
+   "summary": ""
   },
   {
    "title": "Iran orders one-day government shutdown to save energy",
@@ -363,6 +357,13 @@
     "Yahoo"
    ],
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg"
+  },
+  {
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGZ2UWNFUHprZy02ZHdVSmlXdUZWaUNOSGRVYkVNZmk3bDNtX25TeGl1Z3RMb1BIVURjTUwxR2NpVGNtUnphcDZMdzFuYUlfdjJSdDY1aTlDUFpET2I5NHVSTVFLbnAzZ0R6VWtXbVl0bVhkNEZhRC1Gay1OaUZVVGFXOA",
+   "source": "Yahoo",
+   "published": "2026-12-21T00:35:00Z",
+   "summary": ""
   },
   {
    "title": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks",
@@ -385,13 +386,6 @@
    "published": "2026-12-20T14:56:46Z",
    "summary": "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) says “the field is wide open” for Republicans in 2028 after Republicans lost ground in the 2026 midterm elections.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797778601900_Mtp_clip_massie2028_261220_S3_1920x1080-na4ywt.jpg"
-  },
-  {
-   "title": "Kurd who fled war in Iran ‘murdered’ on British street",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGtUS1dBUE82dUMwcV9KYnV1R2NFSGhuZjBDWUxqUjR0bmJLbTR2Y0xfSXU5em52a3dnNmV0UVhqV2lWaDlqMzF4S1RaTGxBT1BkVjVvY3lBRUZOSFBIdjZFQ1Q3enh3X1BqTUlYSlZhamlmUVRRRmpQRThNemY2aHRGcUtNWHFE",
-   "source": "Yahoo",
-   "published": "2026-12-20T15:26:57Z",
-   "summary": ""
   },
   {
    "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
@@ -566,6 +560,14 @@
  ],
  "turkey": [
   {
+   "title": "WATCH: Demonstrators protest outside home of Yair Golan, attack Arab bus driver",
+   "url": "https://www.jpost.com/israel-news/article-918818",
+   "source": "Jerusalem Post",
+   "published": "2026-12-20T19:27:38Z",
+   "summary": "Earlier on Sunday, Golan accused opposition leader Benjamin Netanyahu of inciting opposition against Israel Police officers following Saturday night’s demonstration in Tel Aviv.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751609"
+  },
+  {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
    "url": "https://www.jpost.com/israel-news/article-918822",
    "source": "Jerusalem Post",
@@ -582,14 +584,6 @@
    "source": "Yahoo",
    "published": "2026-12-20T22:22:34Z",
    "summary": ""
-  },
-  {
-   "title": "WATCH: Demonstrators protest outside home of Yair Golan, attack Arab bus driver",
-   "url": "https://www.jpost.com/israel-news/article-918818",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T19:27:38Z",
-   "summary": "Earlier on Sunday, Golan accused opposition leader Benjamin Netanyahu of inciting opposition against Israel Police officers following Saturday night’s demonstration in Tel Aviv.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751609"
   },
   {
    "title": "Kurd who fled war in Iran ‘murdered’ on British street",
@@ -678,6 +672,14 @@
    "summary": ""
   },
   {
+   "title": "China detains 60 people in diseased pork scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+   "source": "BBC News",
+   "published": "2026-12-21T05:06:46Z",
+   "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg"
+  },
+  {
    "title": "Russia says it hit vessel with military cargo in Black Sea, Interfax reports",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaVpEeUZnQWNSdXp1N3Z0cndCVDVkN0pjOFlrc1FXOVBzempvMUV4XzZnaERvdGU3c0NqcjZVQ09VdGVaTHJ2aUlUNjVQR1FVZ3JUN1ktdmdRWF9GbDdNNnZFNm05RnhtQ2NBLVcySWsxdEZmekRHTEpxNlRLUFNGS0E4YW1TS19LclN5ZXV4NGl3UmFkY191THVTa3NFWDFfVmtxa1B2RTRJVFo5Ul9LcTRPSDMzeExsVEpldllmcVdvWFF4M1HSAcsBQVVfeXFMTlhhenZLa19jdlJYeGREdktOMDBzeG8zaTZENDVXS0poR3lLUlc5azNNTHdWa2Z6b1hRRHNLWTNxX2xpTXQ1ajZFR3VuaGk3N3puZDZJQ2Jjdl9WUTNINkdXSXhhQm1zeUpxaDJmTEVBQ19hWEp0YmNrQ245XzhMSmNWaVZndm9WWFFtY01NcHpFbklqNGJKYm02Y1hNVU1leDNIWkdEX3Foa2lPNndic1F4Y0wyRlhOT2YwcnZYX2cyYXNjZzVrWHVoNzQ",
    "source": "Al Arabiya",
@@ -730,14 +732,6 @@
     "CBS News",
     "AP News"
    ]
-  },
-  {
-   "title": "Could Carney's Putin condemnation have a global impact?",
-   "url": "https://www.cbc.ca/player/play/9.7469583",
-   "source": "CBC News",
-   "published": "2026-12-20T19:30:00Z",
-   "summary": "Chief political correspondent Rosemary Barton speaks with former U.S. ambassador to Russia Michael McFaul about Western leaders' condemnation of Russian President Vladimir Putin’s video address at the G20 summit and what U.S. President…",
-   "image": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
   },
   {
    "title": "Poland says Russia paying Ukrainian teens to vandalize Jewish monuments – report",
@@ -1576,9 +1570,8 @@
  ],
  "hazardsAt": "2026-12-21T04:23:38Z",
  "warnings": [],
- "checked": "2026-12-21T08:20:49Z",
+ "checked": "2026-12-21T08:36:29Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
