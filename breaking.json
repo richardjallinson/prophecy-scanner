@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:21:11Z",
+ "updated": "2026-12-21T03:36:43Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -11,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Government cancels NIS 299 million cut to North, Gaza Envelope rehabilitation",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918830",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T03:20:34Z",
+   "summary": "Finance Minister Liran Avisar Ben-Horin and PM Eisenkot reversed NIS 299 million in cuts advanced by the prior government to preserve education, health, and housing rehabilitation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747777"
   },
   {
    "title": "Iran imported gold at start of conflict in preparation for weathering economic blockade - report",
@@ -96,17 +104,6 @@
    "source": "Times of Israel",
    "published": "2026-12-20T20:41:53Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot appoints former IDF aide, election campaign chief Ronen Manelis as PM's chief of staff",
-   "url": "https://www.jpost.com/israel-news/article-918817",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T19:30:47Z",
-   "summary": "Manelis was heavily involved in the coalition negotiations to form the government in the weeks leading up to its swearing-in.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751602",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -706,10 +703,10 @@
    ]
   },
   {
-   "title": "Aussies turn to $41,000 homes from China as affordable housing trend takes off",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODgzaGRNa2hrX29BV0p1ZEVhOUE3dk03bElFX0tlVFBMRDYtUnBlNmYtN2UzSllQaXZNeWEzc3hhSzFiWTdUQ3JWLS1zWHBFdmNxRmdqRG9YZEdydmQ4a1RLazh4emJnZC1NTzdHZXVXLWdBdWQwczYtTjRrQ1pYZ1Bpa0Jzak9YSG14MVNxRkMxZGVnZ0tTVlp0Y19WYXlyZFNLeXNNUWFQN1RGeEprWnBmQ0RBX0VRa2hVMmFwQQ",
-   "source": "Yahoo Lifestyle Australia",
-   "published": "2026-12-20T04:00:00Z",
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG",
+   "source": "AP News",
+   "published": "2026-12-20T06:43:00Z",
    "summary": ""
   }
  ],
@@ -1559,9 +1556,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-21T03:21:11Z",
+ "hazardsAt": "2026-12-21T03:36:43Z",
  "warnings": [],
- "checked": "2026-12-21T03:21:11Z",
+ "checked": "2026-12-21T03:36:43Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
