@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:55:01+00:00",
+ "updated": "2026-12-21T23:53:04+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2479,6 +2479,59 @@
     "why": "Peace talks between Washington and Israel's new government are back on the calendar."
    },
    "id": "2026-12-21-0653"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "change": 0,
+   "day": "Dec 21",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Mon Dec 21, 6:52 PM EST",
+   "reading": 67,
+   "reason": "Netanyahu now says he ordered the army to ready a strike on Iran, and that Eisenkot cancelled it. A White House official says no such plan was known. Eisenkot flies to Trump with Iran first on his list, while Washington cleared a $12 billion missile-warning sale to Riyadh. Weapons for the kingdom are part of a price, not a signature. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Jeremiah 49:35",
+    "story": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike",
+    "text": "Thus saith the LORD of hosts; Behold, I will break the bow of Elam, the chief of their might.",
+    "why": "A strike on Iran, where ancient Elam lay, is being argued over in Jerusalem and Washington."
+   },
+   "id": "2026-12-21-1852"
   }
  ],
  "headlines": [
@@ -8578,6 +8631,194 @@
    "url": "https://www.jpost.com/middle-east/article-918868",
    "watch": [],
    "id": "2026-12-21-0653-9"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-21T13:32:00Z",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no concrete mid-December plan.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+   "watch": [],
+   "id": "2026-12-21-1852-1"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Syrian Druze leader renews call for independent state, credits IDF with saving his community",
+   "lat": 32.71,
+   "lon": 36.57,
+   "markers": [],
+   "place": "Suwayda, Syria",
+   "published": "2026-12-21T20:15:32Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "A Syrian Druze leader renewed his call for an independent Druze state and credited the IDF with protecting his community.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-918925",
+   "watch": [],
+   "id": "2026-12-21-1852-10"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Eisenkot to tell Trump Iranian regime can't be toppled from the air — PM's office",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida, US",
+   "published": "2026-12-21T21:57:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "A PMO official says Eisenkot will tell Trump at Mar-a-Lago on Tuesday that regime change can't come from an air campaign alone; his main goal is destroying Iran's nuclear program, starting with 440 kg of enriched uranium. He will also raise Gaza, long-term US military aid and Saudi normalization.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/",
+   "watch": [],
+   "id": "2026-12-21-1852-2"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Saudi Arabia – Ballistic Missile Warning and Satellite Communications System",
+   "lat": 24.71,
+   "lon": 46.68,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "rank": 3,
+   "source": "US State Department",
+   "summary": "The State Department approved a possible $12 billion sale to Saudi Arabia of a ballistic-missile warning and satellite communications system, as Houthi and Iranian fire hits the Gulf.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system",
+   "watch": [],
+   "id": "2026-12-21-1852-3"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "lat": 38.89,
+   "lon": -77.01,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Washington, DC, US",
+   "published": "2026-12-21T22:52:24Z",
+   "rank": 4,
+   "source": "BBC News",
+   "summary": "The House passed the AI chip export-control bill 331-0 after the Senate's unanimous vote, sending it to Trump. Nvidia's Jensen Huang told staff \"I let you down\" and promised new board and compliance oversight.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "watch": [],
+   "id": "2026-12-21-1852-4"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Kuwait's army says it is responding to hostile drone, missile threats",
+   "lat": 29.37,
+   "lon": 47.98,
+   "markers": [],
+   "place": "Kuwait City, Kuwait",
+   "published": "2026-12-21T23:03:10Z",
+   "rank": 5,
+   "source": "Jerusalem Post",
+   "summary": "Kuwait's army said its air defences were responding to hostile drones and missiles Monday evening, with sirens reported; it did not name the source. Iran has struck Kuwait in recent weeks.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
+   "watch": [],
+   "id": "2026-12-21-1852-5"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Mexico warns against military action in Cuba amid U.S. pressure",
+   "lat": 19.43,
+   "lon": -99.13,
+   "markers": [],
+   "place": "Mexico City, Mexico",
+   "published": "2026-12-21T18:20:00Z",
+   "rank": 6,
+   "source": "CBS News",
+   "summary": "Mexican President Claudia Sheinbaum warned against any military intervention in Cuba as US pressure on Havana's leaders builds toward the year-end deadline; CNN reports caution flags, including from Rubio, as Trump floats invading.",
+   "topic": "Cuba",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+   "watch": [],
+   "id": "2026-12-21-1852-6"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-21T23:19:46Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918935",
+   "watch": [],
+   "id": "2026-12-21-1852-7"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Lauder says Eisenkot is already considering Saudi normalization for Palestinian state",
+   "markers": [],
+   "published": "2026-12-21T18:11:54Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "World Jewish Congress head Ronald Lauder claims Eisenkot is already weighing a Palestinian-state pathway in exchange for Saudi normalization; the PMO has not confirmed it.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/article-918915",
+   "watch": [],
+   "id": "2026-12-21-1852-8"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "US Congress fails to advance defense bill amid opposition to Iran war, Israel spending",
+   "lat": 38.89,
+   "lon": -77.01,
+   "markers": [],
+   "place": "Washington, DC, US",
+   "published": "2026-12-21T20:37:15Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "The defense bill stalled in Congress amid opposition to the Iran war and to spending on Israel.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/american-politics/article-918927",
+   "watch": [],
+   "id": "2026-12-21-1852-9"
   }
  ],
  "signs": [
@@ -10357,6 +10598,48 @@
    "url": "https://france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
    "watch": [],
    "id": "2026-12-21-0653-s3"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Kuwait's army says it is responding to hostile drone, missile threats",
+   "kind": "sign",
+   "lat": 29.37,
+   "lon": 47.98,
+   "markers": [],
+   "place": "Kuwait City, Kuwait",
+   "published": "2026-12-21T23:03:10Z",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "Kuwait's air defences engaged hostile drones and missiles Monday evening, the army said; sirens sounded.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
+   "watch": [],
+   "id": "2026-12-21-1852-s1"
+  },
+  {
+   "at": "2026-12-21T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-21-1852",
+   "digestLabel": "Mon Dec 21, 6:52 PM EST · Evening",
+   "headline": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
+   "kind": "sign",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza",
+   "published": "2026-12-21T17:03:39Z",
+   "rank": 2,
+   "source": "CBC News",
+   "summary": "Israeli shelling hit a UN warehouse in Gaza, killing three people, according to local authorities.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319",
+   "watch": [],
+   "id": "2026-12-21-1852-s2"
   }
  ],
  "topics": [
