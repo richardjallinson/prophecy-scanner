@@ -156,7 +156,9 @@ GULF_FEEDS = [
     # Arab News and Al Arabiya refuse GitHub's servers; Yahoo News does too. Topic lists only.
     ("Google News", "https://news.google.com/rss/search?q=" + _sites("english.alarabiya.net") + "+when:2d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News", "https://news.google.com/rss/search?q=" + _sites("arabnews.com") + "+when:2d&hl=en-US&gl=US&ceid=US:en"),
-    ("Google News", "https://news.google.com/rss/search?q=" + _sites("yahoo.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "https://news.google.com/rss/search?q=" + _sites("yahoo.com") + "+when:1d&hl=en-US&gl=US&ceid=US:en"),    # Yahoo's news pages only, searched by subject, so more than the odd finance or lifestyle piece comes through (Dec 20, 2026).
+    ("Google News", "https://news.google.com/rss/search?q=Trump+OR+Israel+OR+Iran+OR+Cuba+OR+Saudi+OR+Russia+OR+China+OR+Syria+OR+Turkey+site:yahoo.com/news+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News", "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en"),
 ]
 ALL_FEEDS = FEEDS + WORLD_FEEDS + TRUMP_FEEDS + GULF_FEEDS
 TOPICS = {
@@ -288,6 +290,15 @@ ISRAEL = re.compile(r"\b(IDF|army|military|soldiers?|troops|strikes?|air ?strike
 SOFT = re.compile(r"\b(Hanukkah|Chanukah|menorah|candle[- ]lighting|festival|concert|film|movie|museum|exhibit\w*|recipe|cuisine|wine|fashion|celebrit\w*|singer|actor|actress|football|soccer|basketball|Maccabi|Hapoel|Olympic\w*|marathon|tourism|tourists?|toddler|obituar\w*|dies at|birthday|wedding|memoir|podcast|synagogue attack|Holocaust survivor|archaeolog\w*)\b", re.I)
 
 
+# Off-topic stories that reach a topic list on one keyword: sport, celebrities, travel features, and crime
+# stories where a chatbot is only a detail (added Dec 20, 2026). Topic lists only.
+TOPIC_NOISE = re.compile(r"\b(Baja|rally raid|Dakar|Grand Prix|Formula (1|One)|F1|motor ?sport\w*|golf\w*|tennis|cricket|boxing|"
+                         r"wrestling|WWE|FIFA|World Cup|(Premier|Champions|Pro|Super) League|tournament|championship\w*|"
+                         r"Rihanna|Kardashian|Taylor Swift|Chalamet|SNL|Saturday Night Live|box office|album|Netflix|Oscars?|Grammys?|"
+                         r"red carpet|singing sands|mysterious sound|Chart of the Day|horoscope|quiz|"
+                         r"suspect\w* (used|asked|consulted|searched)|home shooting)\b", re.I)
+# Yahoo sections that are not news
+YAHOO_SOFT = re.compile(r"^yahoo (lifestyle|life|sports?|entertainment|autos|style|movies|celebrity|creators|shopping|tech)\b", re.I)
 NOT_TEMPLE = re.compile(r"Aqsa (Flood|Martyrs)|Al-Aqsa (Flood|Martyrs)|Tufan al-Aqsa", re.I)
 NON_LATIN = re.compile(r"[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u4E00-\u9FFF]")
 
@@ -351,6 +362,12 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
             src = "Jerusalem Post" if "jpost.com" in link else "Times of Israel" if "timesofisrael.com" in link else (gsrc or source)
             src = SOURCE_NAMES.get(src.strip().lower(), src.strip())
             if BLOCKED.search(link) or src.lower() in BLOCKED_NAMES:
+                continue
+            if YAHOO_SOFT.search(src):
+                continue
+            if src.lower().startswith("yahoo news"):
+                src = "Yahoo News"   # Yahoo News UK, Canada, Australia and so on count as one outlet
+            if title_only and must is not TOPICS["temple"][0] and TOPIC_NOISE.search(title):
                 continue
             if len(summary) > 240:
                 summary = summary[:237].rsplit(" ", 1)[0] + "…"
