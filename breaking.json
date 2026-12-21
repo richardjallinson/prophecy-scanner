@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:20:14Z",
+ "updated": "2026-12-21T23:36:01Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -10,12 +10,30 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
   },
   {
+   "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
+   "url": "https://www.jpost.com/israel-news/article-918935",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T23:19:46Z",
+   "summary": "Herzog met separately with Eisenkot and Netanyahu to discuss deepening divisions in Israeli society, stressing that the right to protest does not justify violence or racism.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Kuwait's army says it is responding to hostile drone, missile threats",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
    "source": "Jerusalem Post",
    "published": "2026-12-21T23:03:10Z",
    "summary": "The threats come amid heightened tensions in the Gulf as the conflict between Iran, Israel, and the US continues to spill into neighboring countries.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615"
+  },
+  {
+   "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY",
+   "source": "Times of Israel",
+   "published": "2026-12-21T23:28:42Z",
+   "summary": ""
   },
   {
    "title": "Israeli Tata Electronics employee dies during hike in western India",
@@ -49,14 +67,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751572"
   },
   {
-   "title": "Nine reported killed in southern Lebanon as IDF retaliates for Hezbollah drone launches",
-   "url": "https://www.ynetnews.com/article/bykok7noze",
-   "source": "Ynet",
-   "published": "2026-09-07T12:32:57Z",
-   "summary": "A least killed in IDF strikes village of Kfar Reman, including terrorists identified as transporting weapons, according to the IDF; \"Steps were taken to minimize harm to bystanders",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
-  },
-  {
    "title": "US Congress fails to advance defense bill amid opposition to Iran war, Israel spending",
    "url": "https://www.jpost.com/american-politics/article-918927",
    "source": "Jerusalem Post",
@@ -86,17 +96,6 @@
    "source": "Times of Israel",
    "published": "2026-12-21T20:41:43Z",
    "summary": ""
-  },
-  {
-   "title": "PM’s office hopes Netanyahu will not sabotage Eisenkot’s visit to US, meeting with Trump",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918917",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T18:39:18Z",
-   "summary": "The office added that it hopes Israel’s security will be foremost in the opposition leader’s mind.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -107,6 +106,14 @@
    "published": "2026-12-21T22:51:28Z",
    "summary": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+   "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986",
+   "source": "CBC News",
+   "published": "2026-12-21T23:21:34Z",
+   "summary": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city.",
+   "image": "https://i.cbc.ca/ais/84f27878-d4c3-4931-95ad-152e50296b80,1797891385016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -125,15 +132,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"
   },
   {
-   "title": "Man jailed for drugging and raping wife, inviting others to take part",
-   "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
-   "source": "CBS News",
-   "published": "2026-12-21T16:48:31Z",
-   "summary": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse.",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/28d9c494-e292-49dc-9094-b24b8950b886/thumbnail/1200x630/652aa7e5363dffc1be4c321373c93006/gettyimages-2305339001.jpg"
+   "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0",
+   "source": "AP News",
+   "published": "2026-12-21T23:06:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA",
+   "source": "AP News",
+   "published": "2026-12-21T22:51:00Z",
+   "summary": ""
   },
   {
    "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
@@ -142,14 +152,6 @@
    "published": "2026-12-21T20:41:31Z",
    "summary": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
    "image": "https://i.cbc.ca/ais/9873001d-1e12-4c5b-b57a-8f0ac78f485d,1797879137541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C263%2C5052%2C2841%29%3B"
-  },
-  {
-   "title": "Police shoot 2 polar bears in Iceland, killing what was likely a mother and cub",
-   "url": "https://www.cbc.ca/news/world/polar-bears-killed-iceland-9.7470644",
-   "source": "CBC News",
-   "published": "2026-12-21T19:53:52Z",
-   "summary": "Police shot and killed two polar bears, likely a mother and her cub, after they were spotted Sunday in northern Iceland, authorities said.",
-   "image": "https://i.cbc.ca/ais/4b4f21ef-d44d-42ef-8093-0a8902592501,1797880028756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C407%2C7822%2C4399%29%3B"
   },
   {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
@@ -184,22 +186,26 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
   },
   {
-   "title": "Why Asia continues to struggle with deadly mining accidents",
-   "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270",
-   "source": "DW",
-   "published": "2026-12-21T13:44:00Z",
-   "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-   "image": "https://static.dw.com/image/80226201_6.jpg"
+   "title": "Man jailed for drugging and raping wife, inviting others to take part",
+   "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
+   "source": "CBS News",
+   "published": "2026-12-21T16:48:31Z",
+   "summary": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/28d9c494-e292-49dc-9094-b24b8950b886/thumbnail/1200x630/652aa7e5363dffc1be4c321373c93006/gettyimages-2305339001.jpg"
   }
  ],
  "trump": [
   {
-   "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
-   "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319",
-   "source": "CBC News",
-   "published": "2026-12-21T17:03:39Z",
-   "summary": "Three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader…",
-   "image": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B"
+   "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
+   "url": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924",
+   "source": "NBC News",
+   "published": "2026-12-21T23:20:30Z",
+   "summary": "President Trump urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds. NBC News' Garrett Haake discusses how the Trump administration is also proposing a new incentive to…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
+   "also": [
+    "AP News",
+    "CNN"
+   ]
   },
   {
    "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
@@ -218,24 +224,6 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4",
-   "source": "AP News",
-   "published": "2026-12-21T22:32:00Z",
-   "summary": "",
-   "also": [
-    "CNN"
-   ]
-  },
-  {
-   "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
-   "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
-   "source": "NBC News",
-   "published": "2026-12-21T21:34:35Z",
-   "summary": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg"
-  },
-  {
    "title": "The lawsuits are starting. When could we see more Epstein files?",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
    "source": "NPR",
@@ -250,6 +238,14 @@
    "published": "2026-12-21T20:00:43Z",
    "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/251c7762-8cb7-4759-aa18-69d1c8bf9269/thumbnail/1200x630/21040655ee88d056595e8a70c22f7f3f/ap26253056752798.jpg"
+  },
+  {
+   "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
+   "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319",
+   "source": "CBC News",
+   "published": "2026-12-21T17:03:39Z",
+   "summary": "Three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader…",
+   "image": "https://i.cbc.ca/ais/6446e5bc-dbb1-4ae5-9d3a-39e9fca54d95,1797868657873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C53%2C3373%2C1897%29%3B"
   },
   {
    "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
@@ -293,6 +289,14 @@
    "published": "2026-12-19T01:03:48Z",
    "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
+  },
+  {
+   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+   "source": "ABC News",
+   "published": "2026-12-18T13:08:51Z",
+   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -323,17 +327,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3925,w_5888/751745"
   },
   {
-   "title": "Iraqi PM orders 'immediate investigation' into drone strike that killed militia commander, 3 Iranians",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPME94dXNwQlYza3gwX0xIUHpJb2hiN1FEaUhMOGZueDQzLU85NUtqc3JnbjVOaXVMdTVOWUhtbEljS2gwcG5sYjNZYnFHejlVTjA2aWQ4RXUzdGs1MXVudEp5TzNiX0hOTzB5QXh5WjdjVzFFSzVjcjF5cG1UbU83alFOdTd6Q0ZoeGRId0syZUN0YmNGV0NTalZ2N0dhTFZjbG51dWZVc2pCbE5kWTlrbV9QN1hocTJkZjJRUzVoeHBuakFTNWlUXzNMM0p6eHFEU3pjMmVWU05jbFph",
-   "source": "Times of Israel",
-   "published": "2026-12-21T20:46:43Z",
-   "summary": "",
-   "also": [
-    "Yahoo",
-    "Al Arabiya"
-   ]
-  },
-  {
    "title": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S.",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ",
    "source": "NBC News",
@@ -341,10 +334,21 @@
    "summary": ""
   },
   {
-   "title": "PM's office: Eisenkot-Trump meeting will focus on Iran’s nuclear program, options for action; regime can’t be toppled from the air",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82bl9ucTBMVU1ISnFSODViZkpYeUoxZml6VWtPSXhzdElVcEJLcTVVcHhrN3drUERWU0d1YzFEWS1PRXVSTHJHMmduVTRSZWFQSE9fdVNOcm1vNDYwbWliSDhXM2l2ZE0",
+   "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTVZSFBSeFRtUWdyZ0p0aHRiSzR0M18ya0xzQ0t2ck9YLU4tSThINlpGNUZGcXpkNDlUUS1COVhFNHZLQV85ZWt2LUFRZTNsb01FTUIwanV2RjlTdmRQQUJmZmZFOVdBSWFnV01Qc1RlbEJFd1VTLTFSVm05RXpOZWp0VUIxRklRZm9mUXU4bmZRcVlFeEZUT0Rn",
+   "source": "Yahoo",
+   "published": "2026-12-21T20:12:02Z",
+   "summary": "",
+   "also": [
+    "Times of Israel",
+    "Al Arabiya"
+   ]
+  },
+  {
+   "title": "Liberman says Netanyahu gave 'manifestly illegal order' to IDF, would have meant 'the killing of thousands of civilians and IDF soldiers,' after ex-PM claims his plan to attack Iran was canceled",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWUx4QVNwN2NnQXZMV1RKM3MybzNwcFpqWTU0M0pyYlFLTWpvRzBxTWpwTHFuUUVDNE5ieEExQ09SQjN6OHJMQnc5MjdUbk50cXdHNFRzbmtrZkRBNUxjMUQ4bEJNTy1xRGlUZUlLVy04WGNUWjlrdWhoX01JSXJ5YUgzd3FIdkVReC1JbUJLdExyYVJ1TG56UXUtb19ZZnQ1ZGMwNll5d181aDY3RXNKT1R1eEFyOGpFS1M0Wkpia0JMZEllSWRPMDFfcERFNWRCSXJTMTVmNXBSc0Y1TFFDZmVoRmNpOGdPTFlqekFVQjhiejgxaUQ4Y1RfR3hhSlA4UVBIczVjZXBUM1d2d2xjZU5KVGZpd1p2RlE0SVMxMkJ6bkFMdzJISFVKWTVqRmtrNjRDNE5HTDkzVElIckE1QmI5blM3SjFXcVk3cHlFakppQUUt",
    "source": "Times of Israel",
-   "published": "2026-12-21T20:06:27Z",
+   "published": "2026-12-21T19:42:00Z",
    "summary": ""
   },
   {
@@ -409,6 +413,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615"
   },
   {
+   "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY",
+   "source": "Times of Israel",
+   "published": "2026-12-21T23:28:42Z",
+   "summary": ""
+  },
+  {
    "title": "Exclusive-An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmFNUklqODZ2MkIwblRRZFJvQ21Nbk1heGpDQ3VRT19yaEV4d1Ryc0ZTbzU5QXdaQWwwMkVnbjltbVRnN0lCTFp2amcxT09SYm9ia1ZUbS1HU2FZdkt2VnZsbnNiVklPVlN3OHFNbEc2VktDODVRWUJMWlZ1RUd5Zms1UTlZeXJ5ZWlicg",
    "source": "Yahoo! Finance Canada",
@@ -453,13 +464,6 @@
    ]
   },
   {
-   "title": "Saudis say Houthis attacked pier at southern port",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHpaVDJCaWZBSG1tZklZaEpDRlRSX0xHTi1xWDc2VTZEcTJ1aVJadlE1NFA5TVhmanNrREVmSGJoYWZlTHRrTk04VXZMTEU2b1M0akNpSUxjTEdhbGcxekI5cW9KaFNMam9WRC1lRWhDeDZjaTJlLWZKcHJUS2FQQjBySloydDIybDVwTVJpRW5XV3R5YlIteWQ2MA",
-   "source": "Times of Israel",
-   "published": "2026-12-21T01:01:43Z",
-   "summary": ""
-  },
-  {
    "title": "Saudi Arabia Latest and Breaking News",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
    "source": "Al Arabiya",
@@ -497,6 +501,13 @@
    "published": "2026-12-21T18:20:00Z",
    "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
+  },
+  {
+   "title": "Cuba prepares to defend itself as tensions with US rise",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpHSGVRaTlPV0R4V0FCUVJtcWF3c2dNTGJzYnZRWE5wQ3RkaEpSUm5iNzVlcVRNQ0Q2LVpxYnUxU0N6SDl6cXB3b0N2NF9XYnVMd1ZXTmR3eWhRTEg2MFFPM2xPT1JoM25YS19zZDNKZ29UUVFIQUF6ZlRyaDhBYzhWa0cycjA2amk3eFdCaUNhRGVOVnV4Y01FLW02U3NyMWp3TDlwUDJzZXI5Rjd3",
+   "source": "CNN",
+   "published": "2026-12-21T19:34:00Z",
+   "summary": ""
   },
   {
    "title": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
@@ -572,7 +583,7 @@
    "title": "Turkey lobbies hard to join 'Made in Europe'",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzA0OWNhdkg1ZEJCMzZUaXNydFhhOEU0dklRVjkwc0M4LVdKU1lUQ3FZOXpwS2NPV0xtMDlzWTJQSks5MTVWNVJnZXktaU9PRXE1aFk3azRkN1oySWdIUjVUOG5HVkVVWWl3c0hXUkpOZzVZbjFRTllrdjJacEZ6b29odnk",
    "source": "Yahoo Finance UK",
-   "published": "2026-12-21T15:41:16Z",
+   "published": "2026-12-21T17:11:44Z",
    "summary": ""
   },
   {
@@ -646,16 +657,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg"
   },
   {
-   "title": "US lawmakers pass chip export restrictions aimed at China",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkpKdENiVWVqVG9aeHZUTjg3SlIxaGFRU05STG5DUkw0TkNNVGZIWnJRaDhoYVhmdHRDRXEtWHVUaEFUNnFOZC1HS1owX0tjNXVWRkRxQVQzNlZiWEZYQW1HaWJMT0ZROU83S182U0R6TC03aXpJQ1BmM1E5WmFQencyUUhERk9CbmpBdFF5MVVDa3RyUWc",
-   "source": "Yahoo",
-   "published": "2026-12-21T22:49:16Z",
-   "summary": "",
-   "also": [
-    "Yahoo! Finance Canada"
-   ]
-  },
-  {
    "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
    "source": "AP News",
@@ -727,6 +728,14 @@
    "also": [
     "Yahoo Finance Australia"
    ]
+  },
+  {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC News",
+   "published": "2026-12-21T15:54:41Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   }
  ],
  "ai": [
@@ -746,19 +755,11 @@
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
+    "Yahoo",
     "NBC News",
     "NPR",
-    "Yahoo",
     "CBS News"
    ]
-  },
-  {
-   "title": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
-   "url": "https://www.nbcnews.com/meet-the-press/video/congressional-ai-caucus-co-chair-warns-everything-is-at-stake-as-lawmakers-debate-ai-regulation-275677253643",
-   "source": "NBC News",
-   "published": "2026-12-21T22:07:18Z",
-   "summary": "Rep. Don Beyer (D-Va.) joins Meet the Press NOW to discuss mounting calls to rein in AI amid growing concerns about whether companies can maintain control over the technology they’ve developed.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797890827399_now_mtp_full_beyer_261221_S3_1920x1080-fw86pm.jpg"
   },
   {
    "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
@@ -767,13 +768,6 @@
    "published": "2026-12-21T21:09:09Z",
    "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
-  },
-  {
-   "title": "Judge alleges U.S. officials used AI in immigration case defense",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3BPSjZoRDJ6aGVBMm5SanFoQ3RtWXA0Z3d4UHdYTm44WFZyRFlyRks1T2FrQ0V1WFlIUHhfemxrN0ZTZzRmd1B4MFZ2ZGpfMEd5ZVpMemc2MEM2SS1CT3dOMXdPdzRFMEV6YmRxbXNJZ1VVcmRiVG56UUZ1SXlZSktSR0hERVBtOXhOVA",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:49:29Z",
-   "summary": ""
   },
   {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
@@ -826,6 +820,20 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejRGSXJ4WEFrbG45UVBNYlRwS0dxdjlUUmxOQU80Qy0wUjNUYXVhSkNtNFFWY3RjWDIxY3BkT2pndXBTNk14c2xDYjFDMVd2MDQ4Ymh6TUlDblRMT1lPM1l2NmFrT0FWdnB2el9rMTZvV1VxY3dMbEZzOE5CeXlUTGJSVEdBYnd3Szh4alFmZF9yN0x5MmZIUDFfRzJWOGw5TkxONFN3YjNXRVA4bENkbWdGR2lEdXdJcS1JdGxOMUc",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-21T14:05:44Z",
+   "summary": ""
+  },
+  {
+   "title": "Scam fighters use AI agents to catch online fraud",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
+   "source": "AP News",
+   "published": "2026-12-21T13:24:58Z",
+   "summary": ""
+  },
+  {
+   "title": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFRFZnlUMWpZdFhzU0FCSkRKWDRNY1IwbV84R01MblZFaVZkOV9wT2dxUG91Q2FNU0V6MW9taXlUV04xUFh1SHRJU3U0YUFyUDJkOEZ2U2VuNjdkYWFDMG05V1lTUEpXVFdNRVRQcjk5TU82NF9xYV9aQnJ6a1pnRlM4QTloUFYwQk1uUENOTFZiNDB6LUxESXpDZVA1cVNaalZ2V09vdkw",
+   "source": "Arab News",
+   "published": "2026-12-21T12:21:07Z",
    "summary": ""
   }
  ],
@@ -1570,9 +1578,9 @@
    "source": "NPR (live)"
   }
  ],
- "hazardsAt": "2026-12-21T23:20:14Z",
+ "hazardsAt": "2026-12-21T23:36:01Z",
  "warnings": [],
- "checked": "2026-12-21T23:20:14Z",
+ "checked": "2026-12-21T23:36:01Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
