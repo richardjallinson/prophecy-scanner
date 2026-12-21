@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:41:58Z",
+ "updated": "2026-12-21T00:57:38Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -17,13 +17,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHMxQ000aFJHLUh4RXJEd25qM0x3LU1KNm9HOU9DUWZCTU5nYjBncmhPNXpRV1l0ZW90YWdOUXprWU9kUkxicG9iWXVxS3hwTGk4T1IyT2kxR2VOWWpSbFJsbURYVTcyN2s1UWhpcVc0Rk9pR0h1bE1GMGxyeUhOTnBlUlozN0YwYTJKUEZ6ZGpmMUdVbWZINW5mWmtwSzEtRF8wT0c4aWppdmc",
    "source": "Times of Israel",
    "published": "2026-12-20T23:37:40Z",
-   "summary": ""
-  },
-  {
-   "title": "Kushner says he is 'encouraged by constructive partnership' of Eisenkot government on Gaza plan",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0FibFJMSXlWUE9YZEtDRkQ1VEgwM3pLWTBGUGxaSGN4MC1NVGJiU2dnWk5WT1ZTcGs4MkNVdjRDNkpVeVo0cTJXdkNEYkxaUE1ZMHkxaGR2LW1qNHJsNmVLR0FFZFRyUDFxWEtueU45bGNTY3lBZEJtVndhWk1Cb1RubjZNZy1CcVZSSzBZREFRTTBqbENRcG9VenBpYlZxaFZFTE5YZEdscGhNYTNsNmdkelJ0b0xEdlNHTEVwVlhTOTM5N1RLbkZpRlRfOE92ZE42S3ZR",
-   "source": "Times of Israel",
-   "published": "2026-12-20T23:12:25Z",
    "summary": ""
   },
   {
@@ -103,9 +96,28 @@
    "source": "Times of Israel",
    "published": "2026-12-20T19:50:00Z",
    "summary": ""
+  },
+  {
+   "title": "Eisenkot reportedly seeking to build joint Iran strategy with Trump, hopes to visit US again in coming weeks",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa29vQzEzeVNXY0t6ZFM4MURTSzRnVlhzZC0zNEM1M2FFLXNJd3NEVm16czhvMmYwRG1oVGY3VGpsWTNycHMxU2F5TTg3OUc0M1BVdjJKYjYxMnBIclVucnVQdHZydDkxQ05YU3JuT291VUZkQ0pNaV94aDh6ZktLeUNhTHN6UjQ3emhxZDd1TnVsSkdnX2FUYjV6NjlYU0dlaE1aT25SRmZYd2dDckhrMDFpTmpXVXQyRHZrRl9iUXVrM2ZyTmFiX05Tbk9mcndOMDJzSF9IT0lyWkJrY3NaTXRYNDVsWS0y",
+   "source": "Times of Israel",
+   "published": "2026-12-20T19:36:43Z",
+   "summary": ""
   }
  ],
  "world": [
+  {
+   "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+   "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+   "source": "Sky News",
+   "published": "2026-12-20T23:58:00Z",
+   "summary": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409",
+   "also": [
+    "BBC News",
+    "DW"
+   ]
+  },
   {
    "title": "Romania accuses Russia of attacking its ships, shoots down drone",
    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -123,37 +135,26 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/cb0dc7e7-a912-4834-b1c2-885ceb9be517/thumbnail/1200x630/da88758bafde41026084bea4f8875bce/cbsn-fusion-russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge-thumbnail.jpg"
   },
   {
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo",
+   "source": "AP News",
+   "published": "2026-12-21T00:07:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo",
+   "source": "AP News",
+   "published": "2026-12-20T23:54:00Z",
+   "summary": ""
+  },
+  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR",
    "published": "2026-12-20T22:28:46Z",
    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-   "source": "BBC News",
-   "published": "2026-12-20T22:19:15Z",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-   "also": [
-    "DW"
-   ]
-  },
-  {
-   "title": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjEybEhkakx6eDkxR19hSVFiRC1CdTJjVkhBMVFOcWJ0ZENUVDBsNzU1dmF1RXpIV29rRnRJNUtiNWdrSFVsVXZ6VGxpcVU2N1hvcV9wc3lISUhzdmZKWlFpTkI3Z3hLZ1ZhS1NWZFlPbk1NRUlwVDRPMWxFSzVBaWRfa2FZN0VXYTA1anNNUndOTkVJRGYyM0xIZkVXeWRsbzJXM0Fud3pVdVB6",
-   "source": "AP News",
-   "published": "2026-12-20T22:51:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-20T22:43:27Z",
-   "summary": ""
   },
   {
    "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
@@ -455,6 +456,13 @@
    "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp"
   },
   {
+   "title": "Three generations of Cubans in Little Havana react to reports of possible U.S. military action",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOanAzeEVnNmd5V1VmN2dHb3NwaV8yZzlpZG9WNHAyRVFGMG4tYS0ydUhBMU9DeFRYelk4akFBNFBhWC05M2VGOWVtRTdXMG1KdzA5akx1MDVIRW9XN1J2czdkdFFqNHBEYTBOZkJCbmdlU095NFBkSE1WejNCUWNoaURIako4cC1sdHFrWg",
+   "source": "CBS News",
+   "published": "2026-12-21T00:30:43Z",
+   "summary": ""
+  },
+  {
    "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM",
    "source": "CNN",
@@ -535,13 +543,6 @@
    "published": "2026-12-17T15:24:23Z",
    "summary": "Weary residents in Havana described their frustration at the rotting detritus on the streets and whether the new plan will make a difference.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-havana-rs-420ba4.jpg"
-  },
-  {
-   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2VQeFd6QnZmNjI1YlNSY054X1hSWXJXbDROUVZLV0JpZXlFNWZRU3VrLWt3c1VRbUVteW9Senh4NG5KdXNEX2s4TFhEemtOdTFmUlRRbXRvQ2tmbFF3bURyVlhUS2l4NkRGZFZhellEOUd1akl4UEp6OU1uandPeFFwMGx4enZ4THpLcDBNV05MaTV1aUhOTg",
-   "source": "AP News",
-   "published": "2026-12-16T17:11:00Z",
-   "summary": ""
   }
  ],
  "turkey": [
@@ -608,7 +609,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
    "source": "BBC News",
    "published": "2026-12-20T22:19:15Z",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "summary": "Ukraine says new strikes on the Kerch bridge linking Russia to Crimea have stopped rail traffic, weeks after a road span was destroyed.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
   },
   {
@@ -632,6 +633,18 @@
    "also": [
     "CBS News",
     "AP News"
+   ]
+  },
+  {
+   "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+   "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+   "source": "Sky News",
+   "published": "2026-12-20T23:58:00Z",
+   "summary": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409",
+   "also": [
+    "BBC News",
+    "Al Arabiya"
    ]
   },
   {
@@ -697,13 +710,6 @@
    "source": "AP News",
    "published": "2026-12-20T06:43:00Z",
    "summary": ""
-  },
-  {
-   "title": "Aussies turn to $41,000 homes from China as affordable housing trend takes off",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODgzaGRNa2hrX29BV0p1ZEVhOUE3dk03bElFX0tlVFBMRDYtUnBlNmYtN2UzSllQaXZNeWEzc3hhSzFiWTdUQ3JWLS1zWHBFdmNxRmdqRG9YZEdydmQ4a1RLazh4emJnZC1NTzdHZXVXLWdBdWQwczYtTjRrQ1pYZ1Bpa0Jzak9YSG14MVNxRkMxZGVnZ0tTVlp0Y19WYXlyZFNLeXNNUWFQN1RGeEprWnBmQ0RBX0VRa2hVMmFwQQ",
-   "source": "Yahoo Lifestyle Australia",
-   "published": "2026-12-20T04:00:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -714,6 +720,13 @@
    "published": "2026-12-20T23:52:00Z",
    "summary": "The Senate passed bills by unanimous consent to curb exports of advanced AI chips to China after the Nvidia chip-diversion scandal; they now go to the House.",
    "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080"
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo",
+   "source": "AP News",
+   "published": "2026-12-21T00:07:00Z",
+   "summary": ""
   },
   {
    "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
@@ -780,27 +793,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
   },
   {
-   "title": "Second Google engineer resigns publicly amid AI concerns",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy",
-   "source": "AP News",
-   "published": "2026-12-19T19:26:00Z",
-   "summary": "",
-   "also": [
-    "CBC News"
-   ]
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0",
+   "source": "CBC News",
+   "published": "2026-12-19T17:10:24Z",
+   "summary": ""
   },
   {
    "title": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHFsdk45ZnVCSnJtZGRJSUZGbHU3ZUhiYmMxU2k5Vm1hQXJOMVBNVWVKOXBsYm5BRVJBaTRzRVQ4ZzJvaG5ueGF3NE1wTThoWHA1bEJId1V1TkNEVkllUlh4Z3puanphNzdMN1RleWF1T25UWEw5QXcwMjdMd2R4cDZqczRvdks4ZGtHYVMySzVwemh5aTE3WHFQbjh2VkxvYzFGZ1BuUXdNMGhyaFRMWWhRcTBGMm92ZHllODBfWDBXVXM",
    "source": "Arab News",
    "published": "2026-12-19T08:47:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Rihanna home shooting suspect used ChatGPT for planning",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlIya0wyY1hxS1lxZ3dhWU9uXzVkeXdQa0Q5V0tJOWt6VTFRNDZBekJmdXhVTlQyS3RCVUdHWXBmNU9oczQ0cU5jVkVuMVpYUDU2YUc1dDg2aUM4RUFULWtibHFpX0x0dXBwUmhqQWRJZm1yZE9zV1BBVlRtMVBHa2xxb1A1T2kzdHl2d1RRU1lfQWlsMUVNTExyYXRfZ1l5SDhLTGJMMXgyQWV5UWZnTGE3RmFWZ21zX2dWajd30gHDAUFVX3lxTE1jQnhMVDZ2clBWcm9rVTViUThkQ0RWV0w4Vm5aRlVIQk5FdWwyU3l2TzBfNWp4dVNEcE9NTTBEYWNqSzIxZXB6S3ZkazZFOVk2QVFheGZ4X0ZTeTJmX0gzM0tKenItOG1GU2s2bUdWVzJkcHNlQ29Wa2hXeWY4Q0YtZWJ1UzNheDd2dUpYYmp4NXVCOXlGQmRGckE3TExFZVFRZjNSTno4RldmaFVNOUlncGZfNHlraXlRNjZ3VVJncWlxYw",
-   "source": "Al Arabiya",
-   "published": "2026-12-19T07:58:00Z",
    "summary": ""
   }
  ],
@@ -983,57 +986,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "YANI-26",
-   "track": [
-    [
-     -171.1,
-     -7.7
-    ],
-    [
-     -170.3,
-     -7.8
-    ],
-    [
-     -168.9,
-     -7.9
-    ],
-    [
-     -167.2,
-     -8.7
-    ],
-    [
-     -165.8,
-     -10.1
-    ],
-    [
-     -165.4,
-     -10.5
-    ],
-    [
-     -165.5,
-     -10.9
-    ],
-    [
-     -165.8,
-     -11.3
-    ],
-    [
-     -165.5,
-     -11.8
-    ],
-    [
-     -165.2,
-     -11.4
-    ],
-    [
-     -165.7,
-     -10.5
-    ],
-    [
-     -165.9,
-     -10.3
-    ]
-   ]
+   "name": "YANI-26"
   },
   {
    "id": "gdacs-TC-1001353",
@@ -1049,201 +1002,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "BERTRAND-27",
-   "track": [
-    [
-     94.2,
-     -4.2
-    ],
-    [
-     93.3,
-     -4.7
-    ],
-    [
-     91.01,
-     -5.78
-    ],
-    [
-     90.05,
-     -5.85
-    ],
-    [
-     89.3,
-     -5.8
-    ],
-    [
-     88.46,
-     -5.82
-    ],
-    [
-     87.52,
-     -5.41
-    ],
-    [
-     87.28,
-     -5.3
-    ],
-    [
-     86.87,
-     -5.19
-    ],
-    [
-     86.26,
-     -5.11
-    ],
-    [
-     85.43,
-     -5.19
-    ],
-    [
-     84.74,
-     -5.23
-    ],
-    [
-     84.2,
-     -4.96
-    ],
-    [
-     83.78,
-     -4.87
-    ],
-    [
-     83.42,
-     -4.44
-    ],
-    [
-     83.36,
-     -4.71
-    ],
-    [
-     83.25,
-     -5.06
-    ],
-    [
-     82.87,
-     -5.52
-    ],
-    [
-     81.27,
-     -6.46
-    ],
-    [
-     80.74,
-     -6.57
-    ],
-    [
-     80.41,
-     -6.68
-    ],
-    [
-     80.14,
-     -7.03
-    ],
-    [
-     79.54,
-     -7.4
-    ],
-    [
-     79.32,
-     -7.56
-    ],
-    [
-     78.99,
-     -7.76
-    ],
-    [
-     78.57,
-     -8.06
-    ],
-    [
-     77.42,
-     -8.57
-    ],
-    [
-     76.66,
-     -8.83
-    ],
-    [
-     76.02,
-     -9.34
-    ],
-    [
-     75.17,
-     -9.97
-    ],
-    [
-     73.24,
-     -11.26
-    ],
-    [
-     72.25,
-     -11.94
-    ],
-    [
-     71.27,
-     -12.52
-    ],
-    [
-     70.52,
-     -13.12
-    ],
-    [
-     68.86,
-     -13.97
-    ],
-    [
-     68.25,
-     -14.26
-    ],
-    [
-     67.89,
-     -14.62
-    ],
-    [
-     67.68,
-     -15.24
-    ],
-    [
-     67.39,
-     -17.03
-    ],
-    [
-     67.36,
-     -17.79
-    ],
-    [
-     67.63,
-     -18.88
-    ],
-    [
-     67.51,
-     -19.8
-    ],
-    [
-     67.7,
-     -21.02
-    ],
-    [
-     67.64,
-     -21.42
-    ],
-    [
-     67.92,
-     -21.4
-    ],
-    [
-     68.43,
-     -21.39
-    ],
-    [
-     69.5,
-     -20.68
-    ],
-    [
-     69.67,
-     -19.79
-    ]
-   ]
+   "name": "BERTRAND-27"
   },
   {
    "id": "gdacs-TC-1001355",
@@ -1421,105 +1180,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     -158.9,
-     -8.4
-    ],
-    [
-     -160.1,
-     -8.1
-    ],
-    [
-     -161.0,
-     -8.5
-    ],
-    [
-     -162.6,
-     -8.9
-    ],
-    [
-     -163.5,
-     -9.1
-    ],
-    [
-     -163.8,
-     -9.6
-    ],
-    [
-     -164.0,
-     -10.2
-    ],
-    [
-     -163.8,
-     -10.3
-    ],
-    [
-     -163.2,
-     -10.6
-    ],
-    [
-     -162.8,
-     -10.7
-    ],
-    [
-     -162.6,
-     -11.1
-    ],
-    [
-     -162.8,
-     -11.0
-    ],
-    [
-     -163.5,
-     -11.4
-    ],
-    [
-     -163.9,
-     -11.3
-    ],
-    [
-     -164.2,
-     -11.5
-    ],
-    [
-     -164.7,
-     -11.6
-    ],
-    [
-     -165.2,
-     -11.8
-    ],
-    [
-     -165.6,
-     -11.9
-    ],
-    [
-     -166.8,
-     -11.9
-    ],
-    [
-     -167.6,
-     -11.6
-    ],
-    [
-     -167.9,
-     -11.7
-    ],
-    [
-     -168.4,
-     -11.8
-    ],
-    [
-     -168.8,
-     -11.8
-    ],
-    [
-     -169.6,
-     -11.9
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "unrest-deccf3d04bd8",
@@ -1561,9 +1222,9 @@
    "source": "BBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-21T00:41:58Z",
+ "hazardsAt": "2026-12-21T00:57:38Z",
  "warnings": [],
- "checked": "2026-12-21T00:41:58Z",
+ "checked": "2026-12-21T00:57:38Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
