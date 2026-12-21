@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:58:46Z",
+ "updated": "2026-12-21T21:14:29Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -123,21 +123,10 @@
    "source": "CBC News",
    "published": "2026-12-21T20:41:31Z",
    "summary": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
-   "image": "https://i.cbc.ca/ais/9873001d-1e12-4c5b-b57a-8f0ac78f485d,1797879137541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C263%2C5052%2C2841%29%3B"
-  },
-  {
-   "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUJDckZHSk1xNmVGczBLdVU5aTk5aWg3RE9zUDV3THd2bGowRERzMm85Tll0SzFZWVkzdWFKbkF0NDZ2cFE0TkJmZEE1eWxuczRkMmY0eUZSbTZ5eU1nTTc0eDE4T2FYS0Z6Wm5UMjQtREdlemR6NjFjcTNnMDhDUzRMV0Uyc3hNcUJ5OU9nU0FpaVRRV3ZsaHV1Zw",
-   "source": "AP News",
-   "published": "2026-12-21T20:29:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c",
-   "source": "AP News",
-   "published": "2026-12-21T20:16:00Z",
-   "summary": ""
+   "image": "https://i.cbc.ca/ais/9873001d-1e12-4c5b-b57a-8f0ac78f485d,1797879137541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C263%2C5052%2C2841%29%3B",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -201,6 +190,14 @@
    "source": "DW",
    "published": "2026-12-21T13:36:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+  },
+  {
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "source": "NPR",
+   "published": "2026-12-21T12:00:25Z",
+   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg"
   }
  ],
  "trump": [
@@ -229,17 +226,17 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/251c7762-8cb7-4759-aa18-69d1c8bf9269/thumbnail/1200x630/21040655ee88d056595e8a70c22f7f3f/ap26253056752798.jpg"
   },
   {
+   "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn",
+   "source": "AP News",
+   "published": "2026-12-21T20:41:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUJDckZHSk1xNmVGczBLdVU5aTk5aWg3RE9zUDV3THd2bGowRERzMm85Tll0SzFZWVkzdWFKbkF0NDZ2cFE0TkJmZEE1eWxuczRkMmY0eUZSbTZ5eU1nTTc0eDE4T2FYS0Z6Wm5UMjQtREdlemR6NjFjcTNnMDhDUzRMV0Uyc3hNcUJ5OU9nU0FpaVRRV3ZsaHV1Zw",
    "source": "AP News",
    "published": "2026-12-21T20:29:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Can Trump and Eisenkot turn military gains into diplomatic agreements?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZBU2hfUS1xUnl4X3U3X2JTMUh5dDJtcGVvc0k4Yl9weDUxc2pycGhEdU9tamVwV1paalVFaFV4VnpaUEMwRVN3TmxLWnkzRkFWcFdGbXNrbnFNZVJfRVhESVlEVklodTJ5akFuZUVwd3dweHhFVi1POExEcG1LRHVnWllvTFRERUNQVA",
-   "source": "CNN",
-   "published": "2026-12-21T17:49:07Z",
    "summary": ""
   },
   {
@@ -380,18 +377,18 @@
    "summary": ""
   },
   {
-   "title": "Clashes in the Strait of Hormuz Continue. Rubio Said the War is Not Close From Being Over.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0VvWkJoYm9xdUViQloxdUhRVFpkRFd4VVRWTVdZQVJwVjA5MnVId3ZPR2VRdTVndThwQkxaQktHODhxUUlBTzhtVTRjTG5JVGxaUlQ1WWdGR2xvUUhlTmpzb2RfNHNWTllBRDd1d2F5TkRlaHFKYmpBVVcyS2JBbmJrNXN0dVkxOWtVSHYtUmctLVVydUlMdQ",
-   "source": "Yahoo",
-   "published": "2026-12-21T14:10:41Z",
-   "summary": ""
-  },
-  {
    "title": "Iran says mediation efforts continue but accuses US of obstructing diplomacy",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck4xWFhkd3pUOVpoeGVLMVhHeFV2LVVraVJGRDU1N2lqcVR5bHJwSi1PODdnYzIxWjU2MHhacnZlR29XdXpZSmUzcFBXTlZkYjhjMUVlYTRodVlScTYtWU56a3hDRHp0b3VqZEx1WFN5TW9VY3pNQWdwNThXRmxWR2NQNnVnYzc4UXdKUUhRUDR2XzFlN2tTZVlvdmtEMk9mc1RXUldRQjYxYmZMVEJVNURRanNwT3BlNzFqZVJXZ0d3R01uaVJzZnlLN1FBcDDSAdQBQVVfeXFMUE9UUjd2d214WVVzR3VfZDY3b2NFcGw0R1hrYTRzMC1Sa2dDa3ViRy1sNE1TaW1RT3BPUXYtVkhxV2MyM1hfd2JqVWY1cW9QTnViT2dPUXR2Qmo5QTVrYmEyMTVGM0hhSlBHWUxDRC02d3kwQm9iZXFrTHVIMnhyLUZhanRKM2xtOUpzN0Y4S2dGOGxWemUtT2xRbGw4RjVWNzVLZUtXcGJSaEpseW5kbWRDb21RQkY4ajlLS2FLSVEzUUlCNG9uaHI5dU1hNVJCa3o4NGs",
    "source": "Al Arabiya",
    "published": "2026-12-21T13:39:00Z",
    "summary": ""
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-21T13:36:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "saudi": [
@@ -442,7 +439,10 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFltbVBjM29iOFRVNEdldGoyMmtMcEhUMEI1bTl3THZybDhHaU9OTGpQRU9sUEZmaU91MGt1VkYxNW9HTDE2YW5mZUdBXzFwc0o4R1hUTGJPaE84UHF1TWRwQkFwNzUyeGIyeWJwaTN1NGsyM0tPSjdkVTAxOUhvNFJJeHVBdFJhaEhLUWhzRGk3cWQxLWM0T1lHNnY2dkEyOUo5MURIcmJ0a2NtTmRDUC1KOTlHdFkz",
    "source": "Times of Israel",
    "published": "2026-12-21T09:16:43Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Saudis say Houthis attacked pier at southern port",
@@ -696,10 +696,10 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "'Dune: Part Three' previews cut in China over Tibet costume inspiration",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWRXS2FWdEZ4ZzNBU2xoa3hGTDhhQ1NJd3A2MVZIbDY2QXQ5U1cwY2VBS3NMQWtrMTJFa1kzUU5qUlNaVzV5VkNZc2YwUjRVU1h6c0U3ZU9GaW44TXJ3UndwckRQc0pGNV9OZHVDaEU4QnZwb3NCNzU5SVk3UWVKS0x0cw",
+   "title": "US troops on frontline with China step up training to repair runways under fire",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFNDYXliajEzOHh1WF9UMEhST3Nidy1wUkZCdVFPNHpkbjRnVHlHYzZNdjBSaFNDV045TWM5Um1WWE5lVnM0cDV4dF90Zk9oSVdmREM5WjE3VE9VZHdfRmtkWElaNU1BX1FjOFJENXlYdWZBWVJ5c0FoWHVtVGJIbDFHcHgyc1o4Vk1Kdw",
    "source": "Yahoo",
-   "published": "2026-12-21T17:08:16Z",
+   "published": "2026-12-21T17:29:28Z",
    "summary": ""
   },
   {
@@ -760,7 +760,7 @@
    "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
    "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
    "source": "CBS News",
-   "published": "2026-12-21T20:17:35Z",
+   "published": "2026-12-21T21:09:09Z",
    "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
   },
@@ -1570,24 +1570,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T20:58:46Z",
- "warnings": [
-  {
-   "id": "nws-0a1e723e9f3d0261bac5510107f794853c.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Snow Squall Warning · Missoula, MT",
-   "summary": "Snow Squall Warning issued December 21 at 1:55PM MST until December 21 at 2:00PM MST by NWS Missoula MT",
-   "place": "Missoula, MT, United States",
-   "lon": -114.336,
-   "lat": 46.728,
-   "at": "2026-12-21T13:55:00-07:00",
-   "until": "2026-12-21T14:05:00-07:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-21T20:58:46Z",
+ "hazardsAt": "2026-12-21T21:14:29Z",
+ "warnings": [],
+ "checked": "2026-12-21T21:14:29Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
