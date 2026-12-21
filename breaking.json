@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:43:46Z",
+ "updated": "2026-12-21T10:59:36Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -8,6 +8,22 @@
    "published": "2026-12-20T22:00:39Z",
    "summary": "Protesters set fires outside the home of Democrats leader Yair Golan; Yair Lapid said Israel will deal firmly with the rioters.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3530,w_5295/751617"
+  },
+  {
+   "title": "Iranian political refugees at imminent risk as Turkey plans to hand families over to Islamic regime",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918863",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T10:49:29Z",
+   "summary": "Experts warn that the Zadeh and Mahmoud families will be tortured and executed if returned to Iran, especially given their history of standing up for the rights of the Awazhi Arabs and Israel.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_558,w_1202/751680"
+  },
+  {
+   "title": "Huckabee defends West Bank Area C settlement construction, calls for consequences for violence",
+   "url": "https://www.jpost.com/american-politics/article-918854",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T10:43:08Z",
+   "summary": "The US ambassador welcomed Liberman’s reinstatement of administrative detention while defending Israel’s right to build communities in Area C amid concerns over potential congressional sanctions.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/727703"
   },
   {
    "title": "MK Ram Ben Barak: Haredi draft framework is 'best of the bad alternatives'",
@@ -24,14 +40,6 @@
    "published": "2026-12-21T10:29:38Z",
    "summary": "Cohen’s appointment comes a week after Morocco announced that the country would be appointing its first ambassador to Israel since the two countries normalized diplomatic relations.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1131,w_1600/751676"
-  },
-  {
-   "title": "German police investigate attempted murder after suspected arson attack on Christian-Israeli shop",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918856",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T10:18:38Z",
-   "summary": "The shop near Stuttgart has supported social projects in Israel for nearly three decades. Its operators vowed to continue standing in solidarity with Israel and the Jewish people.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751673"
   },
   {
    "title": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
@@ -90,13 +98,6 @@
    "source": "Times of Israel",
    "published": "2026-12-21T08:26:43Z",
    "summary": ""
-  },
-  {
-   "title": "3 reported killed in Israeli airstrike on Gaza City",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX29Wa2RiamE0RXYycEhlSllJeUU0ZjZIVGF0NDNaVFk4b3NOSE9TSDVxSmJ6aW92aXFvMU5CUXB0VlhGWHhiZ1JGQ2h6b0NwUUFxYWdOLXkxeU1NbmJiUzN5NXVkZWhvY3BhS0RoU05oVUZzMllBZUJhcnpzRVQ2LVBoTmkyTmpMY1VNX0RpUlZLRmowd1I2Y3dQNHluUQ",
-   "source": "Times of Israel",
-   "published": "2026-12-21T07:51:43Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -113,12 +114,23 @@
    ]
   },
   {
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-   "source": "BBC News",
-   "published": "2026-12-21T10:36:32Z",
-   "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg"
+   "title": "Former Serbian prime minister and others arrested for alleged corruption",
+   "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+   "source": "ABC News",
+   "published": "2026-12-21T10:44:14Z",
+   "summary": "Serbian authorities have arrested former Prime Minister Milos Vucevic and eight others on suspicion of corruption",
+   "image": "https://s.abcnews.com/images/International/wirestory_654f84cdf87efaa8903339dccf441b26_16x9_1600.jpg"
+  },
+  {
+   "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+   "url": "https://abcnews.com/International/wireStory/european-investigators-visit-serbia-after-explosives-factory-blasts-139085802",
+   "source": "ABC News",
+   "published": "2026-12-21T10:44:07Z",
+   "summary": "European investigators are visiting Serbia after a series of blasts at an explosives factory killed 16 people and injured over 1,700",
+   "image": "https://s.abcnews.com/images/International/wirestory_eb3a1ba59cf27137817f801964f90e32_16x9_1600.jpg",
+   "also": [
+    "BBC News"
+   ]
   },
   {
    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
@@ -137,34 +149,18 @@
    "image": "https://i.cbc.ca/ais/1d9d75d5-963f-46cf-8b5b-4bc6472a47f9,1797537835240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C549%2C5282%2C2971%29%3B"
   },
   {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-21T09:37:40Z",
+   "summary": ""
+  },
+  {
    "title": "Remember the ‘Dune’ movie that actually flopped at box office?",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GbkJ5Z2hYb2ZoZ0dRRlNKT3FOWE1INktyWDhZaDZuS3Bxb21OQzVfTnIzRUtyLWt1RGlOSTZ5blJ5NV95WGxQMWtleE44VEFLemZtdzFRMW42Tl9mbm5KOTU5XzhQb01obEE",
    "source": "CNN",
    "published": "2026-12-21T09:04:29Z",
    "summary": ""
-  },
-  {
-   "title": "Former Serbian prime minister and others arrested for alleged corruption",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa091S0JCMmdZT1VnRjlteGw3NHdCVmloV3FjRkZYVGxOWGQ4VVBZSHhmVlRNcmEwaDA5aDBwNWQ1NnFXLUlTVkE3SktQUWxZR0g1WjVzV0YxYkJja0JneldCY1hPRjYtRmgyOXh0ZUExSWFGdnVUT0hKNkpmblNtMy1pNGZ4MFBldHN4ZUhWWlFDWjdoYlQxZHRZZw",
-   "source": "AP News",
-   "published": "2026-12-21T09:01:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Key partner in Malaysia Anwar's govt pulls support, ministers to resign in major blow",
-   "url": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
-   "source": "ABC News",
-   "published": "2026-12-21T06:56:54Z",
-   "summary": "A key partner in Malaysian Prime Minister Anwar Ibrahim’s unity government has withdrawn its support, dealing a major blow to his ruling alliance",
-   "image": "https://s.abcnews.com/images/International/wirestory_0808ff89a3b66483c08d2ddfe1ddcb8c_16x9_1600.jpg"
-  },
-  {
-   "title": "Philippine president names senator ally to replace ousted vice president",
-   "url": "https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674",
-   "source": "ABC News",
-   "published": "2026-12-21T06:55:14Z",
-   "summary": "Philippine President Ferdinand Marcos Jr. has named a veteran senator and former popular TV comedian as the new vice president",
-   "image": "https://s.abcnews.com/images/International/wirestory_7154c9a45aa3f0826cc4eaba2c3d4905_16x9_1600.jpg"
   },
   {
    "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
@@ -197,9 +193,25 @@
    "published": "2026-12-20T22:28:46Z",
    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Could Carney's Putin condemnation have a global impact?",
+   "url": "https://www.cbc.ca/player/play/9.7469583",
+   "source": "CBC News",
+   "published": "2026-12-20T19:30:00Z",
+   "summary": "Chief political correspondent Rosemary Barton speaks with former U.S. ambassador to Russia Michael McFaul about Western leaders' condemnation of Russian President Vladimir Putin’s video address at the G20 summit and what U.S. President…",
+   "image": "https://i.cbc.ca/ais/1d145ebc-366e-4ab6-99ec-6f54ebef75b6,1797787570419/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B"
   }
  ],
  "trump": [
+  {
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
+  },
   {
    "title": "A new generation of conservatives face an uncertain future after Trump",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
@@ -288,14 +300,6 @@
    "published": "2026-12-19T01:03:48Z",
    "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
-  },
-  {
-   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-   "source": "ABC News",
-   "published": "2026-12-18T13:08:51Z",
-   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -307,6 +311,14 @@
    "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
   },
   {
+   "title": "Iranian political refugees at imminent risk as Turkey plans to hand families over to Islamic regime",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918863",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T10:49:29Z",
+   "summary": "Experts warn that the Zadeh and Mahmoud families will be tortured and executed if returned to Iran, especially given their history of standing up for the rights of the Awazhi Arabs and Israel.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_558,w_1202/751680"
+  },
+  {
    "title": "Tehran announces third government shutdown this month as Iran struggles to conserve fuel",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918840",
    "source": "Jerusalem Post",
@@ -316,14 +328,6 @@
    "also": [
     "Arab News"
    ]
-  },
-  {
-   "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
-   "url": "https://www.jpost.com/israel-news/article-918844",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T09:07:41Z",
-   "summary": "French Foreign Minister Jean-Noël Barrot signaled conditional sanctions relief for Israel, while Paris and Jerusalem agreed to establish a joint task force to address the Iranian threat.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
   },
   {
    "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
@@ -378,6 +382,13 @@
    "summary": ""
   },
   {
+   "title": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdkZNc2tZUEIwU1QzaFVsSTVnVnphdnprSjBXZVNYM0M2NGtsMTBUMnZlSWx2ckRFZmZOQWFpQmhfT2Y4Z3pGdklkZlJ4QmQzc2VnNHZEMm9xOFZhQ0h6cHhrWTJENFdzTHpQZEtlaW0teWd5aVF2THVrODRSM19Kd2drZXpxOW5WMzZ5cnF5czFKUjJmb05OQ29Faw",
+   "source": "Yahoo Finance",
+   "published": "2026-12-20T15:57:24Z",
+   "summary": ""
+  },
+  {
    "title": "Thomas Massie says the Republican presidential nominee must condemn Iran war to win in 2028",
    "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-says-the-republican-presidential-nominee-must-condemn-iran-war-to-win-in-2028-275616325551",
    "source": "NBC News",
@@ -390,13 +401,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGtUS1dBUE82dUMwcV9KYnV1R2NFSGhuZjBDWUxqUjR0bmJLbTR2Y0xfSXU5em52a3dnNmV0UVhqV2lWaDlqMzF4S1RaTGxBT1BkVjVvY3lBRUZOSFBIdjZFQ1Q3enh3X1BqTUlYSlZhamlmUVRRRmpQRThNemY2aHRGcUtNWHFE",
    "source": "Yahoo",
    "published": "2026-12-20T15:26:57Z",
-   "summary": ""
-  },
-  {
-   "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw",
-   "source": "CNN",
-   "published": "2026-12-20T15:15:10Z",
    "summary": ""
   }
  ],
@@ -565,6 +569,21 @@
  ],
  "turkey": [
   {
+   "title": "Iranian political refugees at imminent risk as Turkey plans to hand families over to Islamic regime",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918863",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T10:49:29Z",
+   "summary": "Experts warn that the Zadeh and Mahmoud families will be tortured and executed if returned to Iran, especially given their history of standing up for the rights of the Awazhi Arabs and Israel.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_558,w_1202/751680"
+  },
+  {
+   "title": "Turkey prosecutors launch fresh probe into 2007 murder of Turkish-Armenian journalist Hrant Dink",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzFxb2xVMEllTkYyR3dMOG0yblY1SF84dVMzS2RBclplbENHb1Job29ISEdSSFFHTVFaYm9INHVVRi1mUkdvWE5VeGVDYm9aRmpzYzdlNTJMdnNLTGJaRFdqb2FXVHIxMlYzQmlwMWFycU9qQ0JJazN5Ulo1c1hlY01wZzNFOExMaTJtRHA2MlhNUzNLVF95Wk1B",
+   "source": "Yahoo",
+   "published": "2026-12-21T10:25:03Z",
+   "summary": ""
+  },
+  {
    "title": "Three arrested, including two minors, after right-wing protest outside Golan’s home",
    "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918842",
    "source": "Jerusalem Post",
@@ -583,25 +602,10 @@
    "summary": ""
   },
   {
-   "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
-   "url": "https://www.jpost.com/israel-news/article-918822",
-   "source": "Jerusalem Post",
-   "published": "2026-12-20T22:00:39Z",
-   "summary": "Culture and Sports Minister Gilad Kariv also responded to the protest, accusing Opposition Leader Benjamin Netanyahu of inciting attacks against Golan.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3530,w_5295/751617"
-  },
-  {
    "title": "Animal Advocates of Albuquerque host free plant-based turkey roast giveaway",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFA4UkdaeGNhU3BTM2ZDZEVCR3dqVGVDZTA0blFCMzVfUTNCM0pBTUxYdWtMWVdFU2hBNGo5dGFuUW1lRWwtYy1OckpLUFBTaFJ6UGhXekpmbXBhSUdhM3B6SGcydmRkMG45dFFYR1pQZUFjZlV0ZVlRRW5FRllYS0x4U3lxOXA4WHFxUTQyc2ZrU0E",
    "source": "Yahoo",
    "published": "2026-12-20T22:22:34Z",
-   "summary": ""
-  },
-  {
-   "title": "Kurd who fled war in Iran ‘murdered’ on British street",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGtUS1dBUE82dUMwcV9KYnV1R2NFSGhuZjBDWUxqUjR0bmJLbTR2Y0xfSXU5em52a3dnNmV0UVhqV2lWaDlqMzF4S1RaTGxBT1BkVjVvY3lBRUZOSFBIdjZFQ1Q3enh3X1BqTUlYSlZhamlmUVRRRmpQRThNemY2aHRGcUtNWHFE",
-   "source": "Yahoo",
-   "published": "2026-12-20T15:26:57Z",
    "summary": ""
   },
   {
@@ -692,8 +696,8 @@
   },
   {
    "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkFqZWdnR18yRFlSdHp6eEc2QUZ2V1hDZGV5SEZ4TzVpdjhTcnZLTHlILW9Zc2lCRTIwWVd1eEp1SlhGLVNVRXVOSnptMmRLZ0hxZkc2VmhKTS02WU41OVJxT0xMa2htQklQTE5ZdUJkNlpBTV80RXdVdk1DajM0M0kxeFNmR0dIRnBPT0otZm42UU91",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjFtT01yVFptTDZBbTNTRHp5cE9sUTU3WFNELTVUNzZPNG1LNW5DVktuTy10eGVVNFZfMjhIWkxQV2xhbFQtMTk4dVM5eERjODd6QU55WlNWV2JLWXhQNGFvZDdxam9TZnNRdGlrc3d5RHFlOGEtN3BlNW9HVFNCbWJCVkVHb2twaENBdUhqMnI",
+   "source": "Yahoo Finance",
    "published": "2026-12-21T07:10:00Z",
    "summary": ""
   },
@@ -767,10 +771,21 @@
    "summary": ""
   },
   {
-   "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWk12REk0SVJWUTY3WWg2QkZjOHRKMFBSZEJNNUttcF8zZE9SbU5kbV9sOU5Ec1dla1h4MktERlIyeDFqcHpsRFlOeGx6Q010N1IzcTN5UG1VQkZFUkhuTEh1Y2diX09XSUJPZUVpOWlKbjZsTkpINEZXbHhSay1KRVFzY2EwdVA5eXhWUl9oclVjOTB6WnRMREEzYzY0U09nREhvSGQ3a3NLckJMbEkybVdSb3YyN0E4LUdN",
+   "title": "Senate passes AI chip export controls; OpenAI halts model - what’s moving markets",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVU3bFA1bllTM2RKcGF4YUpuQmpIcGQ3X2V5LVItd245Ujk1YUxkdWpTU1JuOS1fbi1rY0Qydk4xVU1fWm5CWHNhZTVpM1NhOFFUZ3VKcmFRZjhrZnFiMURUb1hKVVpGb2pBcjdsQ0NiUThCRDZaSWFoWG9kT3lpTU1NRQ",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-21T10:00:00Z",
+   "published": "2026-12-21T09:28:48Z",
+   "summary": "",
+   "also": [
+    "Arab News",
+    "Politico"
+   ]
+  },
+  {
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv",
+   "source": "Yahoo Finance",
+   "published": "2026-12-21T09:23:54Z",
    "summary": ""
   },
   {
@@ -831,13 +846,6 @@
    "also": [
     "Yahoo Finance"
    ]
-  },
-  {
-   "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5ldXVEOW5NLWlJUWVLeDZBNHplazFvX0o0V3ptcHZXNElJVFNLOUltNmxtRUotOXhQZzNGZUhPZkpVUUxUbDJIN0ptWU1tWTFSTGgtUTFmbFF3d2NoX0FaS2FwcU9iXzlRTlhqSVV1bExhNWQ0TVozT3dUREVoV1l6WTI",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-21T03:42:00Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1369,33 +1377,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     175.4,
-     -10.2
-    ],
-    [
-     174.0,
-     -10.7
-    ],
-    [
-     171.5,
-     -11.2
-    ],
-    [
-     169.0,
-     -11.0
-    ],
-    [
-     167.0,
-     -11.1
-    ],
-    [
-     165.3,
-     -11.2
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "gdacs-TC-1001352",
@@ -1411,37 +1393,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001352&episodeid=1&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "03-20262027-27",
-   "track": [
-    [
-     77.27,
-     -10.08
-    ],
-    [
-     76.64,
-     -10.84
-    ],
-    [
-     76.16,
-     -11.47
-    ],
-    [
-     75.58,
-     -12.04
-    ],
-    [
-     74.25,
-     -12.78
-    ],
-    [
-     73.22,
-     -13.15
-    ],
-    [
-     71.72,
-     -13.81
-    ]
-   ]
+   "name": "03-20262027-27"
   },
   {
    "id": "gdacs-TC-1001350",
@@ -1457,105 +1409,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1001350&episodeid=23&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
-   "name": "XAVIER-26",
-   "track": [
-    [
-     -158.9,
-     -8.4
-    ],
-    [
-     -160.1,
-     -8.1
-    ],
-    [
-     -161.0,
-     -8.5
-    ],
-    [
-     -162.6,
-     -8.9
-    ],
-    [
-     -163.5,
-     -9.1
-    ],
-    [
-     -163.8,
-     -9.6
-    ],
-    [
-     -164.0,
-     -10.2
-    ],
-    [
-     -163.8,
-     -10.3
-    ],
-    [
-     -163.2,
-     -10.6
-    ],
-    [
-     -162.8,
-     -10.7
-    ],
-    [
-     -162.6,
-     -11.1
-    ],
-    [
-     -162.8,
-     -11.0
-    ],
-    [
-     -163.5,
-     -11.4
-    ],
-    [
-     -163.9,
-     -11.3
-    ],
-    [
-     -164.2,
-     -11.5
-    ],
-    [
-     -164.7,
-     -11.6
-    ],
-    [
-     -165.2,
-     -11.8
-    ],
-    [
-     -165.6,
-     -11.9
-    ],
-    [
-     -166.8,
-     -11.9
-    ],
-    [
-     -167.6,
-     -11.6
-    ],
-    [
-     -167.9,
-     -11.7
-    ],
-    [
-     -168.4,
-     -11.8
-    ],
-    [
-     -168.8,
-     -11.8
-    ],
-    [
-     -169.6,
-     -11.9
-    ]
-   ]
+   "name": "XAVIER-26"
   },
   {
    "id": "unrest-deccf3d04bd8",
@@ -1571,9 +1425,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-21T10:43:46Z",
+ "hazardsAt": "2026-12-21T10:59:36Z",
  "warnings": [],
- "checked": "2026-12-21T10:43:46Z",
+ "checked": "2026-12-21T10:59:36Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
