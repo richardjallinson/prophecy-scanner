@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:36:29Z",
+ "updated": "2026-12-21T08:52:13Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -345,7 +345,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHMxQ000aFJHLUh4RXJEd25qM0x3LU1KNm9HOU9DUWZCTU5nYjBncmhPNXpRV1l0ZW90YWdOUXprWU9kUkxicG9iWXVxS3hwTGk4T1IyT2kxR2VOWWpSbFJsbURYVTcyN2s1UWhpcVc0Rk9pR0h1bE1GMGxyeUhOTnBlUlozN0YwYTJKUEZ6ZGpmMUdVbWZINW5mWmtwSzEtRF8wT0c4aWppdmc",
    "source": "Times of Israel",
    "published": "2026-12-21T02:46:43Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Arab News"
+   ]
   },
   {
    "title": "Iran orders one-day government shutdown to save energy",
@@ -1570,7 +1573,7 @@
  ],
  "hazardsAt": "2026-12-21T04:23:38Z",
  "warnings": [],
- "checked": "2026-12-21T08:36:29Z",
+ "checked": "2026-12-21T08:52:13Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
