@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:39:26Z",
+ "updated": "2026-12-21T09:40:23Z",
  "items": [
   {
    "title": "Israel will deal with protesters firmly, Lapid says, after rioters set fire outside Golan's home",
@@ -940,9 +940,6 @@
   "title": "This week so far",
   "text": "Meter: 65% → 67% toward 2027\nThe Abraham Accords factor turned toward 2027 on Monday after Morocco named its first ambassador to Israel. The Board of Peace / Gaza factor added a point Thursday on the Egypt police-training deal. The other factors kept their direction.\n\nBiggest stories\n• Morocco appointed its first ambassador to Israel after Eisenkot became prime minister. ([BBC News](https://www.bbc.co.uk/news/articles/c820q7g14q55o))\n• The Board of Peace signed a deal with Egypt to train a new Gaza police force. ([Times of Israel](https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/))\n• Saturday's rally against the Eisenkot government turned violent; Eisenkot says it \"will not surrender.\" ([BBC News](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o))\n• Eisenkot is to meet Trump in Florida on Tuesday. ([Times of Israel](https://timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office))\n• The Pentagon updated plans for a possible operation against Cuba, and Trump said its leaders will \"topple.\" ([ABC News](https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930))\n\nProphetic markers\n• Third Temple: Israel and Jordan are reported in quiet contacts, with Amman wanting the Temple Mount status quo restored (unconfirmed). ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/))\n• King of the north (Russia): Russia fired 155 drones and three ballistic missiles at Ukraine overnight Saturday. ([LB.ua](https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html))\n• Kings of the east (China): banned Nvidia chips are reported powering some Chinese defence projects. ([CBS News](https://www.cbsnews.com/news/nvidia-ai-chips-china-military/))\n• Image of the beast (AI): a second Google engineer quit, warning of an \"AI Chernobyl.\" ([Yahoo News](https://tech.yahoo.com/ai/articles/second-google-engineer-quits-warns-170820458.html))"
  },
- "feedErrors": [
-  "gdacs: <urlopen error timed out>"
- ],
  "hazards": [
   {
    "id": "gdacs-DR-1018332",
@@ -952,7 +949,7 @@
    "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain",
    "lon": 14.173,
    "lat": 47.239,
-   "at": "2026-12-18T00:00:00Z",
+   "at": "2026-12-19T00:00:00Z",
    "from": "2025-12-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR",
@@ -966,7 +963,7 @@
    "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
    "lon": 107.999,
    "lat": 13.746,
-   "at": "2026-12-18T00:00:00Z",
+   "at": "2026-12-19T00:00:00Z",
    "from": "2026-03-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR",
@@ -980,7 +977,7 @@
    "place": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
    "lon": -69.478,
    "lat": 8.506,
-   "at": "2026-12-18T00:00:00Z",
+   "at": "2026-12-19T00:00:00Z",
    "from": "2022-09-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR",
@@ -994,7 +991,7 @@
    "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
    "lon": -93.728,
    "lat": 17.245,
-   "at": "2026-12-18T00:00:00Z",
+   "at": "2026-12-19T00:00:00Z",
    "from": "2026-05-11T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR",
@@ -1008,7 +1005,7 @@
    "place": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, ",
    "lon": 30.392,
    "lat": 8.791,
-   "at": "2026-12-18T00:00:00Z",
+   "at": "2026-12-19T00:00:00Z",
    "from": "2026-05-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR",
@@ -1580,9 +1577,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-21T04:23:38Z",
+ "hazardsAt": "2026-12-21T09:40:23Z",
  "warnings": [],
- "checked": "2026-12-21T09:39:26Z",
+ "checked": "2026-12-21T09:40:23Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
