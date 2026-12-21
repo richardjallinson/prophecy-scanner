@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:17:18Z",
+ "updated": "2026-12-21T22:33:01Z",
  "items": [
   {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
@@ -8,6 +8,21 @@
    "published": "2026-12-21T11:53:00Z",
    "summary": "After meeting Lapid in Jerusalem, French FM Barrot said there is no reason for additional sanctions as long as Israel's political commitments are implemented. The two agreed a joint task force on Iran.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
+  },
+  {
+   "title": "Israeli Tata Electronics employee dies during hike in western India",
+   "url": "https://www.jpost.com/israel-news/article-918932",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T22:23:57Z",
+   "summary": "The 53-year-old project manager suffered a suspected heart attack while hiking with Israeli colleagues in Gujarat. Israel’s Foreign Ministry is working to repatriate his body.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1366,w_2048/708326"
+  },
+  {
+   "title": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWlfYm51MXo3UG1ESVBNSG9ldkhpOE8wbWxRQkgtN0Jnc2YxSUF5aFhoNXk3UzhlRFQxZ3Y3MmlLM1J3eUJzNW1IWS1hbHZLUmdYMWE3QkM4SXVnVlNPQzJVZTUwOUY4a09DSW5tSlBQT082akI3WG55cEFWOTBfdzJ6UEt4cU5FNl9NMjhwMF9rMGUzbldJT1RPSFJROE1uQmNwTE9LcF9wcERoVElfQndKWjg0c25iMDlYMXV2dVEwQzJtV1FEcnlaZ1VrSjF5MDhB",
+   "source": "Times of Israel",
+   "published": "2026-12-21T22:20:31Z",
+   "summary": ""
   },
   {
    "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
@@ -85,24 +100,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "US targeted car in southern Iraq where several people were killed, US official tells 'Post'",
-   "url": "https://www.jpost.com/middle-east/article-918909",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T16:43:04Z",
-   "summary": "An unknown number of Iranian nationals were reportedly traveling in the car at the time of the attack.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751729",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "France investigates Jewish schools over reports students volunteered at IDF bases",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVU5URkV4RWFsUjVfSmtRUm9YQVJlRFh2blA3aG83QWZDVVg2VTRLc2daOTZNVHNsdXZ1a1lmVGRYbW5PZmJjb0NpU3hmODJQNHJlZ3NicEp5aEh0MWVZT3BGRjFSMXVZS1RYcW50NUNMTFd3ZmREUG1CVExmcDgzRU5CLUVUQUU1WXhjZUVHUnpDYm9HNnM3Y2dNazU3bDIzVUFueG9IMTFERkpGZmxRYmtR",
-   "source": "Times of Israel",
-   "published": "2026-12-21T18:50:22Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -118,7 +115,7 @@
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
-   "published": "2026-12-21T21:43:20Z",
+   "published": "2026-12-21T22:31:20Z",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
   },
@@ -130,10 +127,10 @@
    "summary": ""
   },
   {
-   "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA",
+   "title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu",
    "source": "AP News",
-   "published": "2026-12-21T21:47:00Z",
+   "published": "2026-12-21T21:49:00Z",
    "summary": ""
   },
   {
@@ -768,15 +765,30 @@
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
-   "published": "2026-12-21T21:43:20Z",
+   "published": "2026-12-21T22:31:20Z",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
+    "Yahoo",
     "CBS News",
     "AP News",
-    "NBC News",
-    "Arab News"
+    "NBC News"
    ]
+  },
+  {
+   "title": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
+   "url": "https://www.nbcnews.com/meet-the-press/video/congressional-ai-caucus-co-chair-warns-everything-is-at-stake-as-lawmakers-debate-ai-regulation-275677253643",
+   "source": "NBC News",
+   "published": "2026-12-21T22:07:18Z",
+   "summary": "Rep. Don Beyer (D-Va.) joins Meet the Press NOW to discuss mounting calls to rein in AI amid growing concerns about whether companies can maintain control over the technology they’ve developed.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797890827399_now_mtp_full_beyer_261221_S3_1920x1080-fw86pm.jpg"
+  },
+  {
+   "title": "Newlyweds can use Trump administration's chatbot to change last names",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVJOSkt0TU9NamREMzNCUk5nQ3h5NjljOGVWTGJ2Tkp1UTNLZ1RrcXJlSk85eHVlM2R1bWt3Wm5TTHhfaGdBc09NZHZVVG5kdXdYOEFiTHZNaGlLQjBUbTBEcURwNWVZeFZJYWlGUnV4dFBzTVUwdW1BNk9FQkFPSy1ObnVqRDNyQ1dPclRJSEZFNXU2OUkxYzhWbGlDMnl2THc",
+   "source": "Yahoo",
+   "published": "2026-12-21T22:02:57Z",
+   "summary": ""
   },
   {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
@@ -786,10 +798,10 @@
    "summary": ""
   },
   {
-   "title": "Hochul signs AI restrictions into law, forcing firms to use deepfake disclaimers",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMV9OUVNyTUhWRGdLNUF3VjY4aHlUcWV6WmhwaTg0MWd3bU50US1RTlk5SVZKUko5Tzloc1RmTi1RVTNFZmpOZ0JjdEk2TjJMZ0hfZjRhbDB6TkI1a2hWM0lIOWt4OFRkdm1EUGlEU1NQQjV0d3huLWN5N3FxSk5VelFlaU1ibmJhejBLWXhlc3RCbEQ5UVhZ",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:29:42Z",
+   "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ",
+   "source": "CNN",
+   "published": "2026-12-21T20:58:12Z",
    "summary": ""
   },
   {
@@ -797,13 +809,6 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ",
    "source": "Yahoo Finance",
    "published": "2026-12-21T20:06:18Z",
-   "summary": ""
-  },
-  {
-   "title": "Attorney General Jackley AI safety and privacy in bankruptcy sale",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUs1cjNhUnFyME9YdUVKeHF3U01rY1F4dFU4emhOZ0RlQW54UEM1bnhpUGRFLTNBZ2dURXJ6OGVmd3owWDR0RFBha1RoVFVKYmRsbGZOcXoyUmFFWnpMLWtRc2Y3M2NxMVBzQ1BmNWVLWUswX3dNWTJBVm55Qy1MYmNsSnVMb1FvWHZ3LUVTZEdzQQ",
-   "source": "Yahoo",
-   "published": "2026-12-21T19:27:57Z",
    "summary": ""
   },
   {
@@ -842,13 +847,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
    "source": "AP News",
    "published": "2026-12-21T13:24:58Z",
-   "summary": ""
-  },
-  {
-   "title": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFRFZnlUMWpZdFhzU0FCSkRKWDRNY1IwbV84R01MblZFaVZkOV9wT2dxUG91Q2FNU0V6MW9taXlUV04xUFh1SHRJU3U0YUFyUDJkOEZ2U2VuNjdkYWFDMG05V1lTUEpXVFdNRVRQcjk5TU82NF9xYV9aQnJ6a1pnRlM4QTloUFYwQk1uUENOTFZiNDB6LUxESXpDZVA1cVNaalZ2V09vdkw",
-   "source": "Arab News",
-   "published": "2026-12-21T12:21:07Z",
    "summary": ""
   }
  ],
@@ -1580,9 +1578,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-21T22:17:18Z",
+ "hazardsAt": "2026-12-21T22:33:01Z",
  "warnings": [],
- "checked": "2026-12-21T22:17:18Z",
+ "checked": "2026-12-21T22:33:01Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
