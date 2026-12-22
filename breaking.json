@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:02:54Z",
+ "updated": "2026-12-22T04:18:30Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -29,6 +29,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751772"
   },
   {
+   "title": "Trump administration agrees to sell Red Cross HQ to Trump's library foundation - report",
+   "url": "https://www.jpost.com/international/article-918947",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T03:30:16Z",
+   "summary": "The American Red Cross said on Monday it was blindsided by the reported agreement and saw no legal basis for the sale of its headquarters.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3329,w_4993/749939",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
    "source": "Jerusalem Post",
@@ -49,21 +60,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Buffalo gunman who spread antisemitic conspiracy theory convicted of hate crime charges",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918942",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T02:21:37Z",
-   "summary": "The conviction makes Payton Gendron, the 23-year-old who killed 10 Black people in Buffalo, New York, eligible for the death penalty.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751762"
-  },
-  {
-   "title": "US government deal would sell Red Cross HQ to Trump foundation — report",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGtYeEp2ay1pbGtjeWpUdUNwN0RQOFd0YXV4ZC1PNVRvTEJKbXlkODdfOV9mUVI5Y2sxZVRGdGFxbkVmMFNrQXZOR1RKSHphNnZ0dGhSSlhWck9rVnM2QlVwd1VoZ0FLa1pwYUxqUlhSMWN1WFEwdHlKdkRVX2YzOWQ3REVXMTBHN3VkNzFwZkFFbFFidG9hYnFBaFU0TEY4NmMwX25sVy1VbU1zNnpabFRRUHBxQQ",
-   "source": "Times of Israel",
-   "published": "2026-12-22T02:21:43Z",
-   "summary": ""
   },
   {
    "title": "Anti-government protests may be backfiring as Eisenkot's bloc gains support - poll",
@@ -116,16 +112,26 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Eisenkot, taking off for US, says he and Trump will discuss joint action ‘to advance mutual interests’",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYUZ6MVFLV1BUV0gwV29ZZWplNEQ1bUZVZHU2cjNOUmlFUHVqRWVTNWc5N1dKT0NOenhpTVFBbzhuLUR5T29MeW1BNVBXRTNrV3NHN2JTT042UldIeHhaeEhsMTJZYjg",
+   "source": "Times of Israel",
+   "published": "2026-12-22T00:00:27Z",
+   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq on Monday, killing multiple Iranians, according to a U.S. official.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T01:35:15Z",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "also": [
+    "Sky News"
+   ]
   },
   {
    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -151,20 +157,20 @@
    "summary": ""
   },
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T01:35:15Z",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
-  },
-  {
    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
    "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
    "source": "CBS News",
    "published": "2026-12-22T00:44:06Z",
    "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
+  },
+  {
+   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq on Monday, killing multiple Iranians, according to a U.S. official.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
    "title": "German, Norwegian fans bring pride to World Juniors exhibition game in Blackfalds, Alta.",
@@ -550,7 +556,10 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -660,19 +669,22 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-22T00:41:01Z",
-   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
-  },
-  {
    "title": "Research says China’s labor programs in Tibet use coercion",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VUNnVRT0pEcXFfaEVFUXdKaFlDNjdPMkh2Szl2R0xKOFJDWlUzajN1SXZrQVIwbEQ1amRtN3BhR0dtUTZheGVyZElFVlVJbFZUOV9nRmJQbmFWbVJOeDBlUE9TRmdOWC1qSFAzaE94N1J5Wkl2Q2ZCeDF3bk5YM3ZhNllEdzd2d3EtZmZVbjBJTV9jUGYtZ2NCX1QzWUY0RGRHSA",
    "source": "AP News",
    "published": "2026-12-22T01:26:00Z",
    "summary": ""
+  },
+  {
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+   "source": "ABC News",
+   "published": "2026-12-20T13:01:41Z",
+   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
+   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
@@ -751,13 +763,13 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
    "published": "2026-12-22T01:35:15Z",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
    "also": [
+    "Sky News",
     "Times of Israel",
     "AP News",
-    "NPR",
-    "CBS News"
+    "NPR"
    ]
   },
   {
@@ -799,27 +811,19 @@
    "summary": ""
   },
   {
-   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T21:43:58Z",
-   "summary": ""
-  },
-  {
-   "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
-   "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
-   "source": "Sky News",
-   "published": "2026-12-16T14:00:00Z",
-   "summary": "Police have recovered $200m worth of stolen Nvidia chips in the US.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-chips_7434653.jpg?20261216142107"
-  },
-  {
    "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
    "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
    "source": "CBS News",
    "published": "2026-12-21T21:09:09Z",
    "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
+  },
+  {
+   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc",
+   "source": "Yahoo Finance",
+   "published": "2026-12-21T21:43:58Z",
+   "summary": ""
   },
   {
    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -849,7 +853,7 @@
  ],
  "images": {
   "https://www.jpost.com/middle-east/article-918925": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1800,w_2480/751744",
-  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
   "https://www.jpost.com/middle-east/iran-news/article-918937": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615",
   "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg",
   "https://www.jpost.com/israel-news/article-918935": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604",
@@ -1587,24 +1591,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T04:02:54Z",
- "warnings": [
-  {
-   "id": "nws-694ca946ea9a1d770aac0652bf3eae2f87.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Snow Squall Warning · Coconino, AZ",
-   "summary": "Snow Squall Warning issued December 21 at 8:51PM MST until December 21 at 9:15PM MST by NWS Flagstaff AZ",
-   "place": "Coconino, AZ, United States",
-   "lon": -111.676,
-   "lat": 35.156,
-   "at": "2026-12-21T20:51:00-07:00",
-   "until": "2026-12-21T21:15:00-07:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-22T04:02:54Z",
+ "hazardsAt": "2026-12-22T04:18:30Z",
+ "warnings": [],
+ "checked": "2026-12-22T04:18:30Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
