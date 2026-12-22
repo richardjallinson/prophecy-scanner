@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:22:15Z",
+ "updated": "2026-12-22T11:37:57Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -8,6 +8,14 @@
    "published": "2026-12-21T23:19:46Z",
    "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+   "url": "https://www.jpost.com/israel-news/article-918981",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T11:26:04Z",
+   "summary": "The data leaks came amid an increase in cyber attacks across the world, including one cyber attack on the US State Department that led it to take some of its systems offline.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3452,w_5178/751801"
   },
   {
    "title": "Netanyahu escalates feud with Eisenkot, Liberman over alleged cancellation of Iran strike",
@@ -90,20 +98,17 @@
    "published": "2026-12-22T09:38:17Z",
    "summary": "In a letter, the judges expressed “revulsion and disgust at the displays of racism, violence, and hatred by masses of extremist rioters.”",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751807"
-  },
-  {
-   "title": "Three arrested over suspected West Bank extremist violence, including attack on Palestinian",
-   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918955",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T06:04:39Z",
-   "summary": "The suspects, all residents of Samaria aged 19-23, were transferred to the Judea and Samaria District Police's extremist violence unit for questioning.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751779",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
+  {
+   "title": "Vampire novelist accused of inspiring woman's murder is arrested",
+   "url": "https://www.cbsnews.com/news/vampire-novelist-accused-inspiring-woman-murder-arrested-mexico/",
+   "source": "CBS News",
+   "published": "2026-12-22T11:27:36Z",
+   "summary": "Sergio Jesus Rodriguez's novel \"Expediente Is 34:14\" follows a blood-drinking killer who attacks female high school students.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/06addb28-b454-4441-b4b2-43ce5c1cad38/thumbnail/1200x630g2/d4312c93e2f49948b24bbfc3b3f30bb4/mexico-screenshot-2026-12-22-061732.png"
+  },
   {
    "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
    "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
@@ -176,14 +181,6 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
-   "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
-   "source": "CBS News",
-   "published": "2026-12-22T03:35:37Z",
-   "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2023/12/04/bcf17e65-f210-4e5b-a349-8172b2ae4f3a/thumbnail/1200x630g2/41a1e7276e51d88891148a0482834735/ap23338685614024.jpg"
-  },
-  {
    "title": "Greenland's PM says he feared Maduro-style US military capture",
    "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662",
    "source": "Sky News",
@@ -216,7 +213,7 @@
    "title": "As billionaire-bashing rises, ultra-wealthy turn to Trump Accounts",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmY2ZUc3Z0IxR21zeVVGNERZNWQ0MjdaSDlydmhGTkt2d043aE50c0xVNXVzLS04aXpLZklfU0RfelJMaUx2U0ZzbS1VS1JEX0pkMW9JaUlXVG1LTmJsTGJ6MWF0c2hRWEdwSGZWaWYyemstQVhSOUs2MnhNaXI4blc3b01IMWxnZndSUXRQT0M4OENBbEVreUpqRFFvVWVSVU9vVy14dFZIYXR3X0I0S1l4eU85UQ",
    "source": "Politico",
-   "published": "2026-12-22T10:07:30Z",
+   "published": "2026-12-22T10:12:37Z",
    "summary": ""
   },
   {
@@ -316,20 +313,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_722,w_1024/751800"
   },
   {
-   "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2oyWGI0Vml0SjNVcnBVd1BnR3JRY1l3MElfai14WmpWLUVhbjdqR2pWX3ZmTmxKdnUycjVwWFctaU1UYm9oS3p0Z3Q3dU95MTJBTy03N29PYUhEVWJCT2NDLUV0cUMzSjhpUUhMbmp2WVVZV2l5VGVGT1p3WlFwWTAyTUtQSjN3N01ocHRlbnlqeWtaY0lLcVVsWUZsblU2UUhBbjRBSS1WTncta3Z1SWM0dllIMGlxSzhVTDBrU2tzSDdoYzRTR09aZzXSAdIBQVVfeXFMT2syZmRfM3BrWElTVjlFazlGRkwzbnlweWd3SEtnMjZ3VGp6REh1cTc2WTBjZV91VDdBcUlzdHBQaUNXeVE4STlIeERmcGo2YXYtZGFEYWNORDNjSnBEc3hncVlxX3Z2LXNpU21TVFp6d09Bb3E1elc1Y1dZRjFObmh0cWhUOHRrOW50R3Mza2h0VmtNakxiM1JZN1pCdTFZVVNlQkpLWmxKdHJpQWE4Zi04STAza1NnSHpNcVpOVWF6RW1FX20xTGxvWXdhajF3U29B",
-   "source": "Al Arabiya",
-   "published": "2026-12-22T09:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran security chief vows revenge for ‘assassinations’",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW5mSndtdENzaU5mUVlKOC1IeHFzd0JhajhMYktJR0poUWNXdlp5UVFuZEo5MkttS1EzQUtLUkppWklLUEFxZG5sUkpkZ2tmVVk2Y3lSSnJ2N05ZcUhNbWFBcVZWV1pRZGlvOVVkaGEtVllRc3dCeDRfSUFGZFUwZDNEXzFGLURqY0hEVW5BSmxEVFcyOW4tQTdDcGZKS0toNGNjejNpYkNYRzFRcjJoZDB4bHo5TUVVNU82U2tzb9IBxAFBVV95cUxObm0tQTdlNWRtN0lWLWp2UmJwTGdQMTYzY0U4MFhYS2MyQ21ROWdJNTQ3bC0zRnJOT2Rtc1dJandlblk5ZnlweXpzTzczZC0yR1hrbXVmVHo3MWVCQnlvTWtLcDliczdCLUVWRlhEVUxIYVprT2VIc1VHNHBmYVRMam1QbE5INTJ4R3VobnZLSzA5cjRXUEdpM2sydkF2c043STBaWDhUZXcwMjk2RG1xQk50a3VYWUpqeG5ubjZkM2dySjMx",
-   "source": "Al Arabiya",
-   "published": "2026-12-22T09:05:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
@@ -374,6 +357,20 @@
    "published": "2026-12-21T16:51:00Z",
    "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
+  },
+  {
+   "title": "Iran says it shot down a US military drone over Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2wybS1VSkwtVW8yZkcyXzRWaG9BMHFRMkNCSFFBZWtzTFdLYmZzVGI0WXlic0U1TWhTRnVuQjExUjV3bWZvbGVEV0oxLVJLd2szMWdSaVR4RUlKeEluNmhtQmMtMUZzMmRORk14RlNlTW42eWdlU1VoZGlMSW5rM2pvalNuaHNtMUtneUg3SkhXWW9obGR2dTlyQXFaLTFE",
+   "source": "Arab News",
+   "published": "2026-12-21T16:36:47Z",
+   "summary": ""
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-21T13:36:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "saudi": [
@@ -595,6 +592,13 @@
  ],
  "ruchina": [
   {
+   "title": "Oatly Concludes Strategic Review with Agreement to Sell Greater China Business and License Brand and IP",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaERid1F5QmVRcDhfb3RBUWF4eFk5TXZtc2duYXVyMGI2SlpFamRrZFZTSXpSMEUwclhDeHc3V09DWnpvdG9VY3dBX2VQSXYyOGlaQU9KR2RFRTk1WDF3cG1ZSDB5aUloTTRMeHUyT3gybVcxLVNYTzNSOEJEOFM4QUczOXo5UFFIR0dhaE9tbGtIZkNJS0E",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-22T11:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
    "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
    "source": "CBC News",
@@ -628,13 +632,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQak5OdFA0RVhSNXBpajBOQzZTN05wa2NUNnZ4cFhyS0JldUVhTkZHSWFEWnNDbXUwc3E1X2l5SWEtM3pETmFVMGN4N2hSempNaC1QQlVXczZhUHB5VTBMMXBYbUNLN0xDZmxOUTR0djdvUFVzclNLcm1CVC10NmVqNXNPcmJRSUpxQlhxbV9iRVQ0SXF5SFRfSXU1UEszd201aVRhQ3Vjczg4WkUzaHdPVFZvQUR3UVpsbFpSQW85WnM0a0xTdnd5NUNQV2bSAdIBQVVfeXFMTzhlLUhTNTZUclh0aFFBV3o4UEUxNS15ckkzdFVtaGxveG9HYXVYOGdfMTdQckNDNlNhS3BncVRocEpVMGF6U3dqWDFWS3o1cC0tektOM0QtekFIQTQtbGNWeV9VeXJJMVB4bXRPNERNRzI1TUhoYm5OdkxrR3hiTU90LV9PTEZMLUZsNkQtUG8xYS1IRkJpQ1JQcHcxMUV5b3hxSnZzUWFQRjh6b01oNi0tTkVpRWZLbVdydHYyQTgzVmo2VWpLWFRMUkJnUXlheXpn",
    "source": "Al Arabiya",
    "published": "2026-12-22T08:28:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Reckitt warns of sharp China sales decline as online restrictions bite",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnI3eUVfbzJMY00yUHdibjRFWC02ZjJKZVR0cmp2RXpMSEVyNFVRbmtSenI5Y1QxdU5vZ3EwX2Q4clBzLUNRMlJ0YmtuQmtmVU5xLW1sT2Nnc1hrQkZFNjFqVnRfa1RQRmZ5SGptbDNreWJSdTRQaklFT2Y3NEhQNnc5M0hNQUk",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T07:27:00Z",
    "summary": ""
   },
   {
@@ -690,6 +687,14 @@
    ]
   },
   {
+   "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+   "url": "https://www.jpost.com/israel-news/article-918981",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T11:26:04Z",
+   "summary": "The data leaks came amid an increase in cyber attacks across the world, including one cyber attack on the US State Department that led it to take some of its systems offline.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3452,w_5178/751801"
+  },
+  {
    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
    "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
    "source": "NPR",
@@ -709,6 +714,13 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTdsTDA5d3hEcXFZSEhaUll1Vml5b090LW1kZmhjU1dWbFlSWkhiazN1ODRxTlZsNjJPUFJkcGxhV0RsTllNVmh6QTk2MjdFS18yUnIxQlg0dWZCRmJjS0RpT0xXbkgxclliMnpkVGVHLW8wQlhXVkJ6TnY1SFA0TG5idmNyYWJLU0dZR0taVHFzak50MlE",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-22T11:02:10Z",
+   "summary": ""
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ",
+   "source": "Yahoo Finance",
+   "published": "2026-12-22T10:58:57Z",
    "summary": ""
   },
   {
@@ -734,13 +746,6 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc",
    "source": "Yahoo Finance",
    "published": "2026-12-22T09:31:07Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA",
-   "source": "Yahoo Finance",
-   "published": "2026-12-22T09:20:12Z",
    "summary": ""
   },
   {
@@ -818,6 +823,7 @@
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
   "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
  ],
  "notes": {
@@ -1540,10 +1546,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-22T11:22:15Z",
+ "hazardsAt": "2026-12-22T11:37:57Z",
  "warnings": [],
- "checked": "2026-12-22T11:22:15Z",
+ "checked": "2026-12-22T11:37:57Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=+(site:english.alarabiya.net)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
