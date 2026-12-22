@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-22T00:07:22Z",
+ "updated": "2026-12-22T00:23:03Z",
  "items": [
-  {
-   "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
-   "url": "https://www.jpost.com/israel-news/article-918844",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T11:53:00Z",
-   "summary": "After meeting Lapid in Jerusalem, French FM Barrot said there is no reason for additional sanctions as long as Israel's political commitments are implemented. The two agreed a joint task force on Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654"
-  },
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
    "url": "https://www.jpost.com/israel-news/article-918935",
@@ -19,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Anti-government protests may be backfiring as Eisenkot's bloc gains support - poll",
+   "url": "https://www.jpost.com/israel-news/article-918936",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T00:18:36Z",
+   "summary": "Internal polling suggests support for Eisenkot's political bloc has grown amid escalating anti-government protests, with coalition officials attributing the shift to scenes of violence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_6048,w_8064/751496"
   },
   {
    "title": "Kuwait's army says it is responding to hostile drone, missile threats",
@@ -108,20 +108,28 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
   },
   {
+   "title": "German, Norwegian fans bring pride to World Juniors exhibition game in Blackfalds, Alta.",
+   "url": "https://www.cbc.ca/news/canada/edmonton/germany-norway-world-juniors-exhibition-blackfalds-9.7470739",
+   "source": "CBC News",
+   "published": "2026-12-22T00:08:03Z",
+   "summary": "Central Alberta hockey fans with German and Norwegian roots are gearing up for Monday night’s World Junior pre-tournament game in Blackfalds, Alta., with the town expecting a nearly packed arena ahead of puck drop.",
+   "image": "https://i.cbc.ca/ais/d5da780b-0ddb-40d2-9ca3-b3f3f51e8ca6,1797897441965/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
+  },
+  {
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
+  },
+  {
    "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
    "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
    "source": "ABC News",
    "published": "2026-12-21T23:37:59Z",
    "summary": "Jamaica is seeing a significant drop in its homicide rate, potentially falling below 500 for the first time since 1989",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Health officials investigate first MERS cases in China since 2015, including one death",
-   "url": "https://www.nbcnews.com/video/china-confirms-first-mers-cases-since-2015-with-one-death-275684933726",
-   "source": "NBC News",
-   "published": "2026-12-21T23:35:17Z",
-   "summary": "China confirmed three cases of Middle East respiratory syndrome in the northwestern region of Xinjiang, the nation’s first since 2015, with one death of an elderly woman. NBC News' Dr. John Torres discusses where the virus originated…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896112055_now_hallie_jto_mers_china_261221_S3_1920x1080-n9yczb.jpg"
   },
   {
    "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
@@ -148,14 +156,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"
   },
   {
-   "title": "Israel's new government is facing massive protests and violence",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-   "source": "NPR",
-   "published": "2026-12-21T22:51:28Z",
-   "summary": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
    "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0",
    "source": "AP News",
@@ -163,19 +163,11 @@
    "summary": ""
   },
   {
-   "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA",
+   "title": "Guilty verdict in hate crime killing of Black people at a New York supermarket may lead to execution",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWJZVzNHVnlvWFhyMFh3NUViOTRaT1YzUVlTUlRacEVfVG5zWnlYV2tzWk5uNmNpSUlNUC01cHAyRHF6VzYtWWRCMFNkdUttOC1mdTZ0TFNzREpJMHk3YVYzaGpkYzlGSkZCcTZBQVZyZDIyQ3JsdUV4R0lkQUxybzlsRDVHN2tmLUU1ZDhvMk9DSHRkTEE4YU4weHo",
    "source": "AP News",
-   "published": "2026-12-21T22:51:00Z",
+   "published": "2026-12-21T23:03:00Z",
    "summary": ""
-  },
-  {
-   "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-   "url": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720",
-   "source": "CBC News",
-   "published": "2026-12-21T20:41:31Z",
-   "summary": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
-   "image": "https://i.cbc.ca/ais/9873001d-1e12-4c5b-b57a-8f0ac78f485d,1797879137541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C263%2C5052%2C2841%29%3B"
   },
   {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
@@ -192,6 +184,14 @@
    "published": "2026-12-21T17:11:01Z",
    "summary": "Greenland's prime minister says he feared the United States would capture him earlier this year, similar to Venezuela's President Nicolás Maduro",
    "image": "https://s.abcnews.com/images/International/wirestory_d69d445a28ee209ac64271140e75a1bc_16x9_1600.jpg"
+  },
+  {
+   "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+   "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+   "source": "Sky News",
+   "published": "2026-12-21T16:51:00Z",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
   }
  ],
  "trump": [
@@ -207,13 +207,34 @@
    "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
    "url": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924",
    "source": "NBC News",
-   "published": "2026-12-21T23:20:30Z",
-   "summary": "President Trump urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds. NBC News' Garrett Haake discusses how the Trump administration is also proposing a new incentive to…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
+   "published": "2026-12-21T23:53:04Z",
+   "summary": ""
+  },
+  {
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "source": "CBS News",
+   "published": "2026-12-22T00:16:00Z",
+   "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
    "also": [
-    "AP News",
-    "CNN"
-   ]
+    "AP News"
+   ],
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
+  },
+  {
+   "title": "Trump pushes childhood investment accounts as sign-ups lag",
+   "url": "https://www.nbcnews.com/nightly-news/video/trump-pushes-childhood-investment-accounts-as-sign-ups-lag-275685958002",
+   "source": "NBC News",
+   "published": "2026-12-21T23:50:01Z",
+   "summary": "Children whose parents claimed their Trump Accounts by December 17th saw two shares of SpaceX stock drop into those accounts today. President Trump is urging more families to claim their accounts. 70 million children are eligible but so…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
+  },
+  {
+   "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2p5ZkV4YlMyblpFLWFwTk55dkRUS1BjdGQ2alpUYmM0OWQxMmktZFN6Q0hwQzVVRnVYd0FnZ1BZVlNabktCTkppNVlkMnpxMGRjaTd5MTJYYm9iam5nVjlDLXJVVVZjUGpsdTlleTJWQ0JibUxnWUVjNkZyU0R1TFB1X2cwVUxkNjJoamVadGdXZ1E3cFdZSDVTWG03OF9QRllJQXhHVmVfWVE",
+   "source": "AP News",
+   "published": "2026-12-21T22:56:00Z",
+   "summary": ""
   },
   {
    "title": "Two political journalists on what the next year could hold for President Trump",
@@ -256,14 +277,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
   },
   {
-   "title": "Trump admin. launching online tool for name changes after marriage",
-   "url": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
-   "source": "CBS News",
-   "published": "2026-12-21T00:26:01Z",
-   "summary": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/388241db-1ad5-4db9-b4c4-ef3430a710bd/thumbnail/1200x630/e97836df53e3134c6d8d914e987802fe/gettyimages-2261655273.jpg"
-  },
-  {
    "title": "Could Carney's Putin condemnation have a global impact?",
    "url": "https://www.cbc.ca/player/play/9.7469583",
    "source": "CBC News",
@@ -281,31 +294,15 @@
    "also": [
     "Sky News"
    ]
-  },
-  {
-   "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's DC projects",
-   "url": "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654",
-   "source": "ABC News",
-   "published": "2026-12-19T01:03:48Z",
-   "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
-   "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
-  },
-  {
-   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-   "source": "ABC News",
-   "published": "2026-12-18T13:08:51Z",
-   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
   {
-   "title": "Two vessels struck, set ablaze in Hormuz: maritime agency",
-   "url": "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
-   "source": "Arab News",
-   "published": "2026-12-20T23:52:00Z",
-   "summary": "The UK maritime agency says a bulk carrier was hit by a projectile in the Strait of Hormuz and caught fire. No one has claimed the attack."
+   "title": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike",
+   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+   "source": "Times of Israel",
+   "published": "2026-12-21T13:32:00Z",
+   "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no "
   },
   {
    "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
@@ -394,12 +391,11 @@
  ],
  "saudi": [
   {
-   "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
-   "url": "https://www.jpost.com/israel-news/article-918834",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T06:20:33Z",
-   "summary": "Eisenkot meets Trump in Florida on Tuesday; Iran, Gaza and Saudi normalization lead the agenda. The White House schedule lists the meeting at 5 PM ET, an hour later than Israel's PMO said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572"
+   "title": "Saudi Arabia – Ballistic Missile Warning and Satellite Communications System",
+   "url": "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system",
+   "source": "US State Department",
+   "published": "2026-12-21T23:52:00Z",
+   "summary": "The State Department approved a possible $12 billion sale to Saudi Arabia of a ballistic-missile warning and satellite communications system, as Houthi and Iranian fire hits the Gulf."
   },
   {
    "title": "Kuwait's army says it is responding to hostile drone, missile threats",
@@ -491,20 +487,20 @@
  ],
  "cuba": [
   {
-   "title": "New White House push to 'accelerate' change in Cuba",
-   "url": "https://www.nbcnews.com/nightly-news/video/new-white-house-push-to-accelerate-change-in-cuba-275626053656",
-   "source": "NBC News",
-   "published": "2026-12-21T11:53:00Z",
-   "summary": "NBC Nightly News reports a new White House push to accelerate change in Cuba as US pressure on Havana's leaders builds toward the year-end deadline.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797810439804_wnn_mbr_US_accelerate_change_cuba_261220_S3_1920x1080-ldzsdj.jpg"
-  },
-  {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
    "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
    "source": "CBS News",
    "published": "2026-12-21T18:20:00Z",
    "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
+  },
+  {
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   },
   {
    "title": "Cuba prepares to defend itself as tensions with US rise",
@@ -645,14 +641,6 @@
  ],
  "ruchina": [
   {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-   "source": "BBC News",
-   "published": "2026-12-20T22:19:15Z",
-   "summary": "Ukraine says new strikes on the Kerch bridge linking Russia to Crimea have stopped rail traffic, weeks after a road span was destroyed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-  },
-  {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
    "url": "https://www.nbcnews.com/video/china-confirms-first-mers-cases-since-2015-with-one-death-275684933726",
    "source": "NBC News",
@@ -745,14 +733,6 @@
  ],
  "ai": [
   {
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "source": "BBC News",
-   "published": "2026-12-21T11:21:05Z",
-   "summary": "Beijing warned of countermeasures after the US Senate passed bills to restrict exports of advanced AI chips to China, amid the Nvidia chip scandal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
-  },
-  {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
@@ -761,9 +741,19 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
     "Times of Israel",
-    "NBC News",
     "NPR",
-    "CBS News"
+    "CBS News",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "OpenAI offers some partners advanced AI models unavailable to public",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlRCTlhmeGpyRnhxWHRUdDNIUWRvdG15bVlzNVJ3aVhXOW1zb1hvZHc5TXEwXzFQQjd2MEV2M2hTWExmOEtvX1oyY1dhanFRR1R6eElGLWJsNE9TTEdadUFpSW5JbGVUTXpqYVNSSktzLTBsU0IwWHJ0bExYdGlkUXVsbHRDbXRYamc4",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-21T23:59:02Z",
+   "summary": "",
+   "also": [
+    "Yahoo"
    ]
   },
   {
@@ -807,13 +797,6 @@
    ]
   },
   {
-   "title": "Battlefield Artificial Intelligence (AI) Market Forecast to Grow from $44.07 Billion (2026) to $59.22 Billion by 2030, Profiling Lockheed Martin, RTX, Palantir & 23 Other Key Players",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2FPb2ZVMklfcW9FLXgzMHRtZVowYVQwM2dHbDRyZW9UWTNnM1BKZkNMdDB5S2JwNzFnRU43b3hXT1haQmoyODJvb1FnZmlxR2xGdFFzR1JTLVo4SmhqZFZYeGV3TEFsYkc1cWVua055T2hBbkFnLUk2RzJUN3BjZ25pSnhhQ2hjMlJxbllLcFhCR2l2SFdncmJ3",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T15:02:00Z",
-   "summary": ""
-  },
-  {
    "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejRGSXJ4WEFrbG45UVBNYlRwS0dxdjlUUmxOQU80Qy0wUjNUYXVhSkNtNFFWY3RjWDIxY3BkT2pndXBTNk14c2xDYjFDMVd2MDQ4Ymh6TUlDblRMT1lPM1l2NmFrT0FWdnB2el9rMTZvV1VxY3dMbEZzOE5CeXlUTGJSVEdBYnd3Szh4alFmZF9yN0x5MmZIUDFfRzJWOGw5TkxONFN3YjNXRVA4bENkbWdGR2lEdXdJcS1JdGxOMUc",
    "source": "Yahoo Finance Singapore",
@@ -843,6 +826,13 @@
   }
  ],
  "images": {
+  "https://www.jpost.com/middle-east/article-918925": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1800,w_2480/751744",
+  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+  "https://www.jpost.com/middle-east/iran-news/article-918937": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615",
+  "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg",
+  "https://www.jpost.com/israel-news/article-918935": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604",
+  "https://www.jpost.com/israel-news/article-918915": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_853,w_1280/723780",
+  "https://www.jpost.com/american-politics/article-918927": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749978",
   "https://www.jpost.com/israel-news/article-918834": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
   "https://www.jpost.com/american-politics/article-918854": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/727703",
   "https://www.jpost.com/israel-news/article-918844": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654",
@@ -884,60 +874,52 @@
   "https://www.timesofisrael.com/eisenkot-confirms-hundreds-of-gazans-to-undergo-police-training-in-egypt-but-doubts-theyll-succeed": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg",
   "https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts": "https://static-cdn.toi-media.com/www/uploads/2026/12/F260315AMA15.jpg",
   "https://www.jpost.com/international/article-918672": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3670,w_5500/751454",
-  "https://wsvn.com/news/politics/trump-plans-cuba-military-action": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121826-Cubas-National-Assembly-discusses-US-reported-plans-for-possible-military-action-as-South-Floridas-Cuban-community-reacts.png",
-  "https://www.jpost.com/international/article-918673": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455",
-  "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-  "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/863b6ffe-76f4-451d-b2af-ce98263a8c33/thumbnail/1200x630/c5d2c34ae0d90204da081219b0d953e6/cbsn-fusion-congress-defies-trump-over-epstein-files-bill-thumbnail.jpg",
-  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-plans-to-give-hamas-4-months-to-disarm-or-face-another-idf-op-in-gaza": "https://static-cdn.toi-media.com/www/uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.43.07.jpeg",
-  "https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26346849180347.jpg",
-  "https://www.jpost.com/israel-news/article-918670": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451",
-  "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684": "https://live-production.wcms.abc-cdn.net.au/3facc7b6296517c6e75fe4a0bd851025?impolicy=wcms_watermark_news&cropH=3510&cropW=6240&xPos=0&yPos=1&width=862&height=485&imformat=generic",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918637": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741703",
-  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+  "https://wsvn.com/news/politics/trump-plans-cuba-military-action": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121826-Cubas-National-Assembly-discusses-US-reported-plans-for-possible-military-action-as-South-Floridas-Cuban-community-reacts.png"
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
-  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011"
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+  "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
  ],
  "notes": {
-  "israel": "France says there is no reason for new sanctions on Israel while its political commitments hold, and it will form a joint task force with Israel on Iran. Paris has changed its tone within days of the new government taking office.",
-  "iran": "Two more vessels were struck and set ablaze in Hormuz, and a Houthi strike killed a worker at Saudi Arabia's Jazan port. Sheba and Dedan of Ezekiel 38:13 are already taking fire.",
-  "saudi": "Eisenkot sits down with Trump on Tuesday, and Saudi normalization is on the list beside Iran and Gaza. A first meeting can set an agenda. It does not sign anything.",
-  "cuba": "The White House wants to \"accelerate\" change in Cuba as the year-end deadline nears. The pressure keeps building before any shot is fired. Revelation 6:2 speaks of one who \"went forth conquering, and to conquer.\"",
-  "ruchina": "Ukraine says its strikes on the Crimean Bridge have stopped rail traffic. Russia's road south is now under fire. Daniel 11:40 has the king of the north coming \"like a whirlwind\"; for now his own supply line is the target.",
-  "ai": "Beijing is threatening countermeasures after the Senate voted to curb AI chip exports. Control of the most powerful machines has become a contest between the great powers."
+  "israel": "Herzog sat down with Eisenkot and with Netanyahu and asked both to condemn the violence and racism at the protests. A country this torn at home is a hard partner for any long agreement abroad.",
+  "trump": "Musk is putting SpaceX shares into the \"Trump Accounts\" opened for American children. A program in the president's name, filled by his ally. Revelation 13:12 speaks of one who works \"before him\".",
+  "iran": "Netanyahu says he had the army ready to hit Iran, with or without Washington, and that Eisenkot called it off. The White House says it knew of no such plan. The fight over Iran is now being waged inside Israel's own leadership.",
+  "saudi": "Washington has cleared a $12 billion missile-warning and satellite system for the kingdom. Protection for Riyadh is part of the price of any deal with Israel. It is not a signature.",
+  "cuba": "Mexico's president has warned Washington against any military move on Cuba. The neighbours are speaking up before a single soldier has landed.",
+  "ai": "The House voted 331 to 0 to curb AI chip exports, and the bill now goes to Trump. Congress treats the most powerful machines the way it once treated weapons."
  },
- "notesAt": "2026-12-21T11:54:44Z",
+ "notesAt": "2026-12-21T23:53:04Z",
  "noteLinks": {
   "israel": {
-   "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
+   "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918844"
+   "url": "https://www.jpost.com/israel-news/article-918935"
+  },
+  "trump": {
+   "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924"
   },
   "iran": {
-   "title": "Two vessels struck, set ablaze in Hormuz: maritime agency",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218"
+   "title": "Netanyahu confirms he was ready to attack Iran without the US; told IDF to get ready day before Eisenkot was sworn in; claims new PM canceled strike",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/"
   },
   "saudi": {
-   "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918834"
+   "title": "Saudi Arabia – Ballistic Missile Warning and Satellite Communications System",
+   "source": "US State Department",
+   "url": "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
   },
   "cuba": {
-   "title": "New White House push to 'accelerate' change in Cuba",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/nightly-news/video/new-white-house-push-to-accelerate-change-in-cuba-275626053656"
-  },
-  "ruchina": {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+   "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
   },
   "ai": {
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
   }
  },
  "week": {
@@ -1583,9 +1565,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T00:07:22Z",
+ "hazardsAt": "2026-12-22T00:23:03Z",
  "warnings": [],
- "checked": "2026-12-22T00:07:22Z",
+ "checked": "2026-12-22T00:23:03Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
