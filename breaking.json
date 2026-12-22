@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:50:51Z",
+ "updated": "2026-12-22T11:06:34Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -8,6 +8,30 @@
    "published": "2026-12-21T23:19:46Z",
    "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "Palestinian Authority public debt reaches $17 billion as Israel withholds taxes over 'pay-for-slay'",
+   "url": "https://www.jpost.com/middle-east/article-919000",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T11:05:12Z",
+   "summary": "Salameh said at a forum in Ramallah that the withheld revenues had reached NIS 22.5 billion over the past 20 months, according to PA-run news agency WAFA.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736925"
+  },
+  {
+   "title": "Jewish identity crisis poses greater threat to Diaspora communities than antisemitism, report warns",
+   "url": "https://www.jpost.com/diaspora/antisemitism/article-918997",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T10:49:04Z",
+   "summary": "The sixth annual For a Righteous Cause report, published under the title \"A Rather Jewish Journey\" by the Center for the Study of Contemporary European Jewry, was released on Tuesday.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/442213"
+  },
+  {
+   "title": "Protesters block Jerusalem’s Gaza Street over detention of Hebrew University student Mahdi Tunsi",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918996",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T10:48:21Z",
+   "summary": "Activists and Hebrew University lecturers blocked Gaza Street in Jerusalem ahead of a Supreme Court hearing on Mahdi Tunsi’s six-month administrative detention.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_398,w_745/751834"
   },
   {
    "title": "Who is the Saddam Haftar, the new leader of Libya's National Army? - explainer",
@@ -77,33 +101,17 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Greek intelligence bought Israeli Predator spyware, new court document allegedly shows",
-   "url": "https://www.jpost.com/international/article-918979",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T09:12:53Z",
-   "summary": "Lawyers for Intellexa chief Tal Dilian presented a document allegedly signed by Greece's former intelligence chief, contradicting the government's denials.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741317"
-  },
-  {
-   "title": "Are Iran's latest threats political posturing, or will they be translated to action? - analysis",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918978",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T09:08:16Z",
-   "summary": "Rezaei's comments indicate that Tehran views the latest strike in Iraq as part of a wider confrontation rather than an isolated incident.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_722,w_1024/751800"
-  },
-  {
-   "title": "Israel will maintain security zones, IDF chief says ahead of Trump-Eisenkot meeting",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918969",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T08:13:37Z",
-   "summary": "Zamir added that until Israel reached peace agreements with a particular neighbor, a security zone would need to be the standard and that he did not see any near term change in the strategy.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740457"
   }
  ],
  "world": [
+  {
+   "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
+   "source": "ABC News",
+   "published": "2026-12-22T10:46:18Z",
+   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20",
+   "image": "https://s.abcnews.com/images/International/wirestory_53b80040ca7fe4bf36746ecf25e2bfe8_16x9_1600.jpg"
+  },
   {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
    "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
@@ -119,6 +127,13 @@
    "published": "2026-12-22T09:46:14Z",
    "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries",
    "image": "https://s.abcnews.com/images/US/wirestory_ba1fe950c5155986810fb0067e1c94e3_16x9_1600.jpg"
+  },
+  {
+   "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
+   "source": "AP News",
+   "published": "2026-12-22T10:30:00Z",
+   "summary": ""
   },
   {
    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
@@ -137,13 +152,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"
   },
   {
-   "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB",
-   "source": "AP News",
-   "published": "2026-12-22T09:47:00Z",
-   "summary": ""
-  },
-  {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
    "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
    "source": "CBS News",
@@ -158,14 +166,6 @@
    "published": "2026-12-22T08:13:00Z",
    "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
-  },
-  {
-   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
-   "source": "ABC News",
-   "published": "2026-12-22T07:45:04Z",
-   "summary": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state",
-   "image": "https://s.abcnews.com/images/International/wirestory_9f565f3c2aea5b6afb7648d56a424b61_16x9_1600.jpg"
   },
   {
    "title": "UN Security Council backs interim secretary-general",
@@ -220,10 +220,10 @@
    "summary": ""
   },
   {
-   "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB",
+   "title": "This factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeC1TY3h3eTJuSUpvU3VlYjg1MG9vS0NUOUxkOUdnenN6M3VNQjI1Z25Ma2lUcjhqTjA2ZUtyR0ZYS05VdEVyeHVrR3dmN1RoMERhNkVUQ09EbF9NMmkyMHJRakNydkNwY1JiLWRldU1McEI4dlltd3B6YWFLNHRuMDZ6TFpSQWVVUXFRZWZYbHd1djg",
    "source": "AP News",
-   "published": "2026-12-22T09:47:00Z",
+   "published": "2026-12-22T10:00:00Z",
    "summary": ""
   },
   {
@@ -307,11 +307,14 @@
    "summary": ""
   },
   {
-   "title": "En route to US, Eisenkot says Netanyahu didn’t tell him during handover of Iran attack plan",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd181alFoVXRFeEk1SjJVZjJtbDVlZmFtNzlleU55Yk9iMnJfbDNtY2lLM2tuQ2lfMmMzU05TNkhsSEF1eWZzNUZ0NG9kRzlIZndIMllnZkQzbjRBdEFrUDFXZ09qVW1XUk1kXzdkdFRJaVk1VFNadmk0bUlaUHdxRTZoWC15bGItLWxldmNfbHplNC13Y2NLeGctUlRuWm1IOEZ1NDBWdUM1VkV4cWpaU0RoZUJFc0RfZnZRdg",
-   "source": "Times of Israel",
-   "published": "2026-12-22T09:56:43Z",
-   "summary": ""
+   "title": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORko3ZFE0QllsOEJlNVRoNnBVNlczdGQ5UWxYMS00blJrS2thWWROcFcyaW84bG5jMkFmREJVVU40TWRmUkctaUNDVF9INFZtXzF4Sjk4WHA0TlpNM0ppTjVld2RnSUdQU2NYN0x4cDk4MHpVeFlocWlwOUxxUE9PZlk0WHEtOFluZEx5Ti1yQlNLVFRHVUF0Y0R6N2d0WVlwTC1INktkS0pTUQ",
+   "source": "Politico",
+   "published": "2026-12-22T10:12:00Z",
+   "summary": "",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Are Iran's latest threats political posturing, or will they be translated to action? - analysis",
@@ -507,7 +510,10 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -607,16 +613,13 @@
    "source": "CBC News",
    "published": "2026-12-22T09:50:36Z",
    "summary": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
-   "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B"
   },
   {
-   "title": "China threatens 'countermeasures' over US chip restrictions",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkpKdENiVWVqVG9aeHZUTjg3SlIxaGFRU05STG5DUkw0TkNNVGZIWnJRaDhoYVhmdHRDRXEtWHVUaEFUNnFOZC1HS1owX0tjNXVWRkRxQVQzNlZiWEZYQW1HaWJMT0ZROU83S182U0R6TC03aXpJQ1BmM1E5WmFQencyUUhERk9CbmpBdFF5MVVDa3RyUWc",
-   "source": "Yahoo",
-   "published": "2026-12-22T09:37:09Z",
+   "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
+   "source": "AP News",
+   "published": "2026-12-22T10:30:00Z",
    "summary": ""
   },
   {
@@ -648,6 +651,13 @@
    "summary": ""
   },
   {
+   "title": "China threatens 'countermeasures' over new US chip restrictions",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkpKdENiVWVqVG9aeHZUTjg3SlIxaGFRU05STG5DUkw0TkNNVGZIWnJRaDhoYVhmdHRDRXEtWHVUaEFUNnFOZC1HS1owX0tjNXVWRkRxQVQzNlZiWEZYQW1HaWJMT0ZROU83S182U0R6TC03aXpJQ1BmM1E5WmFQencyUUhERk9CbmpBdFF5MVVDa3RyUWc",
+   "source": "Yahoo",
+   "published": "2026-12-22T07:21:00Z",
+   "summary": ""
+  },
+  {
    "title": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmNhS0Q3bVNrRjNXUDJzb0k0RktzVkZKNlRDMnRPZ3M2MVptaHJYUklzNDJEQVVma0RxRkg2d1JCelZCLXdYSEFBb19BU04tczhOUG04WU1yaFpqQWZpVmJFam1qY1NHWVdYVU1ybmU4WHI0emNfcUdiZVFoSks0RWpWbw",
    "source": "Yahoo Finance Singapore",
@@ -674,14 +684,6 @@
    "source": "CNN",
    "published": "2026-12-22T05:01:21Z",
    "summary": ""
-  },
-  {
-   "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
-   "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
-   "source": "CBS News",
-   "published": "2026-12-22T00:44:06Z",
-   "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   }
  ],
  "ai": [
@@ -698,6 +700,14 @@
     "NBC News",
     "NPR"
    ]
+  },
+  {
+   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+   "source": "NPR",
+   "published": "2026-12-22T11:00:00Z",
+   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg"
   },
   {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
@@ -764,13 +774,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ09QRTFKMTVfN1RRY0pRTGNQYlA3TUwwZVFVQWYyUUtjWVF4eHJyVW95Q05YRkxDai1NZE4zN1dxdy05TU82UzRJTWZqWE9mc0RTSllvNlhfT3FmRklsOXJwcHNldXprM0VqVnVNN3BJb3NiS3paMFZZSmJ0Y2lYSFNuVkQxX3FmbVAwdWZFWGN4MDdn",
    "source": "Yahoo",
    "published": "2026-12-22T03:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDk5Y213VktoQTd0RERESWd2dG9IZ2dnOWNHUldVN2htVUt0LXA2R3U1bEZ3dDFyYk5oN3E1dXFfbGRndHlDQTZUbEpBbmMyRkRGRmNPRU40Z2VJQkRGejU2TlBfbGpHWmxUMUFKR0dWVlJnQ0J1cnlfakJzb3psTTBPU3pJNUE",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T02:21:00Z",
    "summary": ""
   }
  ],
@@ -1536,25 +1539,23 @@
    ]
   },
   {
-   "id": "unrest-6b2f2d93bb72",
+   "id": "unrest-11ab048131f0",
    "category": "Unrest",
-   "headline": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
-   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
+   "headline": "Protesters block Jerusalem’s Gaza Street over detention of Hebrew University student Mahdi Tunsi",
+   "summary": "Activists and Hebrew University lecturers blocked Gaza Street in Jerusalem ahead of a Supreme Court hearing on Mahdi Tunsi’s six-month administrative detention.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-21T23:42:06Z",
-   "from": "2026-12-21T23:42:06Z",
-   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
-   "source": "NBC News (live)"
+   "at": "2026-12-22T10:48:21Z",
+   "from": "2026-12-22T10:48:21Z",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918996",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-22T10:50:51Z",
+ "hazardsAt": "2026-12-22T11:06:34Z",
  "warnings": [],
- "checked": "2026-12-22T10:50:51Z",
+ "checked": "2026-12-22T11:06:34Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
