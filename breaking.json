@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:59:55Z",
+ "updated": "2026-12-22T14:15:42Z",
  "items": [
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -10,6 +10,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751791"
   },
   {
+   "title": "Israel will maintain security zones, IDF chief says ahead of Trump-Eisenkot meeting",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-918969",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T08:13:37Z",
+   "summary": "Zamir added that until Israel reached peace agreements with a particular neighbor, a security zone would need to be the standard and that he did not see any near term change in the strategy.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740457"
+  },
+  {
    "title": "UNIFIL ends decades-long mandate, leaving southern Lebanon residents fearful of Israel",
    "url": "https://www.jpost.com/middle-east/article-919012",
    "source": "Jerusalem Post",
@@ -18,7 +26,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3543,w_5315/751854"
   },
   {
-   "title": "WATCH: Liberman tells IDF to prepare for worst-case-scenario in Gaza incase disarmament fails",
+   "title": "WATCH: Liberman tells IDF to prepare for worst-case-scenario in Gaza in case disarmament fails",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919022",
    "source": "Jerusalem Post",
    "published": "2026-12-22T13:48:05Z",
@@ -97,27 +105,67 @@
    "published": "2026-12-22T11:49:34Z",
    "summary": "In the illustration, Santa appears to have given Rudolph and the rest of his reindeer the night off, balancing on the missile with his arms outstretched as flames shoot from its tail.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1414,w_2000/751840"
-  },
-  {
-   "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
-   "url": "https://www.jpost.com/israel-news/article-918981",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T11:26:04Z",
-   "summary": "The data leaks came amid an increase in cyber attacks across the world, including one cyber attack on the US State Department that led it to take some of its systems offline.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3452,w_5178/751801"
   }
  ],
  "world": [
   {
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-   "source": "BBC News",
-   "published": "2026-12-22T12:47:13Z",
-   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "source": "NPR",
+   "published": "2026-12-22T13:19:50Z",
+   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
    "also": [
-    "AP News"
+    "CBC News"
    ]
+  },
+  {
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:07:48Z",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+  },
+  {
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:04:29Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+  },
+  {
+   "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
+   "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
+   "source": "ABC News",
+   "published": "2026-12-22T14:02:32Z",
+   "summary": "Thousands of people have flocked to Stonehenge to watch the sunrise and celebrate the end of the longest night of the year",
+   "image": "https://s.abcnews.com/images/International/wirestory_f1aeb4bde2ea65b575a001f30ecc4ae7_16x9_1600.jpg"
+  },
+  {
+   "title": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
+   "url": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
+   "source": "NBC News",
+   "published": "2026-12-22T14:00:00Z",
+   "summary": "Meningitis cases in Gaza quadrupled in 2026 compared to the previous year. Since mid-October, at least 570 cases of suspected meningitis have been reported, according to the World Health Organization.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Meningitis-Gaza-ew-238p-4a74ad.jpg"
+  },
+  {
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+   "source": "DW",
+   "published": "2026-12-22T13:58:00Z",
+   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+   "image": "https://static.dw.com/image/80187392_6.jpg"
+  },
+  {
+   "title": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+   "url": "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/",
+   "source": "CBS News",
+   "published": "2026-12-22T13:57:40Z",
+   "summary": "President Trump is gearing up for a high-stakes meeting at his Mar-a-Lago property in Florida on Tuesday with Israel's new prime minister, Gadi Eisenkot. Jonah Kaplan reports.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/270d0592-6615-4df2-b466-a46b51cb9aaa/thumbnail/1200x630/8b0aacf13ec3f807f4fdf0e8bbb64045/cbsn-fusion-trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister-thumbnail.jpg"
   },
   {
    "title": "U.S. conducts training exercises near Cuba",
@@ -136,23 +184,11 @@
    "image": "https://s.abcnews.com/images/Weird/wirestory_bd486931ac4f5d11db2bdcc9136b8c4e_16x9_1600.jpg"
   },
   {
-   "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
-   "url": "https://abcnews.com/International/wireStory/serbia-detains-belgrade-mayor-suspicion-failing-disclose-assets-139117478",
-   "source": "ABC News",
-   "published": "2026-12-22T13:35:03Z",
-   "summary": "Authorities have detained the mayor of Belgrade, Serbia, amid ongoing corruption investigations",
-   "image": "https://s.abcnews.com/images/International/wirestory_811ab89e1beb3c33eec36cf8ef1bbb23_16x9_1600.jpg"
-  },
-  {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "source": "NPR",
-   "published": "2026-12-22T13:19:50Z",
-   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-   "also": [
-    "CBC News"
-   ]
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
+   "source": "AP News",
+   "published": "2026-12-22T13:59:00Z",
+   "summary": ""
   },
   {
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
@@ -163,51 +199,12 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4061x2697+0+0/resize/4061x2697!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F7a%2Fc3809a5f4f5f953984a7474f77cc%2Fap26356021739775.jpg"
   },
   {
-   "title": "4 girls charged in fatal beating of fellow student in bullying case",
-   "url": "https://www.cbsnews.com/news/girls-charged-murder-fatal-beating-indonesia-bullying-case/",
-   "source": "CBS News",
-   "published": "2026-12-22T13:02:42Z",
-   "summary": "Indonesian authorities charged four teenagers with premeditated murder over the death of a fellow schoolgirl, a lawyer for the victim's family said.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/4aaf7ca0-ff6c-4057-8a75-733ed7c87c89/thumbnail/1200x630/326f14ddfb7cd7cc6cc480bd284972d0/gettyimages-2306987541.jpg"
-  },
-  {
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-   "source": "BBC News",
-   "published": "2026-12-22T12:57:35Z",
-   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"
-  },
-  {
-   "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw",
-   "source": "AP News",
-   "published": "2026-12-22T11:43:00Z",
-   "summary": ""
-  },
-  {
    "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
    "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
    "source": "Sky News",
    "published": "2026-12-22T08:13:00Z",
    "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
-  },
-  {
-   "title": "Greenland's PM says he feared Maduro-style US military capture",
-   "url": "https://news.sky.com/story/greenlands-pm-says-he-feared-maduro-style-us-military-capture-13626662",
-   "source": "Sky News",
-   "published": "2026-12-22T03:14:00Z",
-   "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jens-frederik-nielsen_7439681.jpg?20261222034338"
-  },
-  {
-   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "trump": [
@@ -228,6 +225,13 @@
    "url": "https://www.timesofisrael.com/in-meeting-with-eisenkot-trump-hoping-to-draft-playbook-on-middle-east-report/",
    "source": "Times of Israel",
    "published": "2026-12-22T11:54:03Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
+   "source": "AP News",
+   "published": "2026-12-22T13:59:00Z",
    "summary": ""
   },
   {
@@ -262,13 +266,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg",
    "source": "AP News",
    "published": "2026-12-22T12:32:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw",
-   "source": "AP News",
-   "published": "2026-12-22T11:43:00Z",
    "summary": ""
   },
   {
@@ -322,6 +319,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698"
   },
   {
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:07:48Z",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "also": [
+    "Al Arabiya"
+   ]
+  },
+  {
    "title": "Netanyahu says 'critical window' to stop Iran regime is closing ahead of Trump-Eisenkot meeting",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919021",
    "source": "Jerusalem Post",
@@ -331,6 +339,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
+   "source": "AP News",
+   "published": "2026-12-22T13:59:00Z",
+   "summary": ""
   },
   {
    "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
@@ -361,24 +376,6 @@
    "also": [
     "Yahoo"
    ]
-  },
-  {
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-   "source": "BBC News",
-   "published": "2026-12-22T12:11:00Z",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-   "also": [
-    "Al Arabiya"
-   ]
-  },
-  {
-   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
-   "source": "AP News",
-   "published": "2026-12-22T07:21:36Z",
-   "summary": ""
   },
   {
    "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
@@ -468,7 +465,7 @@
    "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
    "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo",
    "source": "BBC News",
-   "published": "2026-12-22T13:29:59Z",
+   "published": "2026-12-22T14:06:08Z",
    "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg"
   },
@@ -545,19 +542,19 @@
  ],
  "turkey": [
   {
+   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
+   "source": "AP News",
+   "published": "2026-12-22T13:59:00Z",
+   "summary": ""
+  },
+  {
    "title": "Golan accuses Netanyahu, Ben-Gvir of fueling racism after pregnant woman targeted by Jerusalem mob",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918992",
    "source": "Jerusalem Post",
    "published": "2026-12-22T10:32:06Z",
    "summary": "Both Golan and Ben-Gvir condemned the incident, with the Otzma chairman drawing a distinction between acts of violence and what he described as legitimate anti-government protest tactics.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_446,w_875/751821"
-  },
-  {
-   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
-   "source": "AP News",
-   "published": "2026-12-22T07:21:36Z",
-   "summary": ""
   },
   {
    "title": "Syrian Druze leader renews call for independent state, credits IDF with saving his community",
@@ -575,6 +572,13 @@
    "summary": ""
   },
   {
+   "title": "Syria’s recovery remains out of reach for millions of children, charity says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjhaLU9BSHNqakRGOEpwQ3ZXRGpoYUp6eWduWWpzZHQtZGpIUEVMMzBGbzZGSjRlZTlFQU1tNDZFb2ZMT0ZWdUJ2Mm5FMmg1djhCWkh4OEJqMzZpV2p1cHJfR2Z4STVMVVZLMmo0b245eTRGUVNkYlFqaTZ5WU1pQ2JtUU84MzlWZWs4bXdsRzZDTGpaN0pCRWFEeXFwb2JqN3hiYmlVSzVrQmRtOE9kWlViNmVpZVRYdTg4",
+   "source": "Arab News",
+   "published": "2026-12-21T19:58:30Z",
+   "summary": ""
+  },
+  {
    "title": "Turkey lobbies hard to join 'Made in Europe'",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzA0OWNhdkg1ZEJCMzZUaXNydFhhOEU0dklRVjkwc0M4LVdKU1lUQ3FZOXpwS2NPV0xtMDlzWTJQSks5MTVWNVJnZXktaU9PRXE1aFk3azRkN1oySWdIUjVUOG5HVkVVWWl3c0hXUkpOZzVZbjFRTllrdjJacEZ6b29odnk",
    "source": "Yahoo Finance UK",
@@ -589,17 +593,10 @@
    "summary": ""
   },
   {
-   "title": "New Israel FM backs Cyprus, Greece pact amid Turkiye tension",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1dIR3QxUzVqb0xvbFpkRERaSXpPZnBhT0h3S0EwNkNDZXVaOUtqRVl3NFRGdWJLeW5vMzZ4b1hScjBqekdDaE13ejA1VW5nQ0ZnUG43dnVGMkJmcG9VUHpyYkxNZ1FVRkFLV0JsbU1XRmJ3ODAtbmhZVkxyQUNtYTVkamhEMXNFS1VXcW9tV0VVTjdtbkRwdm9pcTgwN2lDc0laYjZzcw",
+   "title": "Damascus denies interior minister’s departure, prepares cabinet reshuffle with pledges to Kurdish parties",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYXVzUVhoTDA4aVV6T1ZzR29RT2t6bkV3MWdRWDloMHJJVVBKUm9GZDEtWHZDaHBsVTVnTFZjT1N2MGQ1NXROSzFnUUJOX3pReHhZc2I2NzVpNlRBZWlkUmFUUUFCN2E1T3BjdV9QSnJUZTZRNTlhWHJ2RHhJQWlYT2ZsbTBGc3JDSmp1Q1R2RjdSVXg0dV9Ha08zNWwzU0dXQThLR0w5ek1RaWxOTkJ4VGxaR0NWYUJhanZtRDBoQ1lTSnBfMms0YUEwX3ZBM09KN2RNcFFtTWRrd294UE15SU1n",
    "source": "Arab News",
-   "published": "2026-12-21T11:42:20Z",
-   "summary": ""
-  },
-  {
-   "title": "Jordan’s Capital Bank set for Syria entry with Fransabank deal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnZibXYyYUVGaXJqNzFxdEhXM3p3TUZlNUVqdGdjejJmNXN6YkRnRnM0dU1ELUxrb2dVWjZmaHdUbF9oRzY4ZmdST1RMWVZzdEtXdmo4ZmpZZjlBZHRteHlxUHUwVkNMUTQ1S3NlTWlYZ2wyRHA5Mmo0ZHJBRHpnYWhuMXEtUzJEUm1CNGxhemlPaVkxX3JXa3pBY19sakNVUUpZV3N3",
-   "source": "Arab News",
-   "published": "2026-12-21T10:56:13Z",
+   "published": "2026-12-21T11:52:48Z",
    "summary": ""
   }
  ],
@@ -629,6 +626,14 @@
    "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B"
   },
   {
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:04:29Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+  },
+  {
    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
    "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
    "source": "NPR",
@@ -652,6 +657,13 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFpXOUVZVENXejFMS0t1S0RQX21FdXVpWmQxb09BQWZ5RWxjWnIwcF91RXZnT1FJTjE3aE5ONThySUxmMzNuVVBYTzVrcG5mMThXcFFFMHZDdUY2X3RGV3haaDlpMGc2a2JqQ3VwVnF3bHFjT2U0UVFVMU5pWWxCN0t1ZEtrQ0lMbXoyeW5QdGdhdHZJY2JqZndIQXQ",
    "source": "Yahoo",
    "published": "2026-12-22T13:10:27Z",
+   "summary": ""
+  },
+  {
+   "title": "Dumplings and ancient traditions mark the winter solstice in northern China",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWFPdkdhY2FSX01ualdIMWR1WGo5VFZtRUthRWpIRDh1T2YwbGJaTFE0bkQzSEp1RHUzTGVGdmdpbF9yb1hsNHEwd1B4UUhLQnQ5LTlBRkVuRWZ1ZmIwMzY3bzVUeXd5WHFLZ0pTS1U0NnY0ck9FSjROZVdXRUZBSXRIVkxIX2NmbHNDZDg2YzN2OWc",
+   "source": "Yahoo",
+   "published": "2026-12-22T11:46:43Z",
    "summary": ""
   },
   {
@@ -695,20 +707,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-22T07:10:00Z",
    "summary": ""
-  },
-  {
-   "title": "Fact Check: FAKE Photo Shows Sergey Lavrov Taking A Selfie With Elon Musk Holding Up a V Sign -- Created With OpenAI Tools",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGxkRmdzRlcxdUZVNzFhRVBXZ2ROQXN1RUlEck9YM3FKWDRTS0ZkUWtwZ1I2LVJzbDB3TTk4Q0tUNzRfRVlNX3VDajA0Y09uLTdDNDZieXRVVUd6bHdNVlFWODMwQ2hkaTdvN3h5dEdjLVhxYU4xU3dCRXNnMFNUcFJ0MnhkUlB1TTZEeQ",
-   "source": "Yahoo",
-   "published": "2026-12-22T07:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv",
-   "source": "CNN",
-   "published": "2026-12-22T05:01:21Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -721,6 +719,17 @@
    "image": "https://images.euronews.com/articles/stories/10/04/30/66/1200x675_cmsv2_822b2dd3-add1-5de3-b77d-e7bb435f0273-10043066.jpg"
   },
   {
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:04:29Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "also": [
+    "Yahoo Finance UK"
+   ]
+  },
+  {
    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
    "source": "NPR",
@@ -728,7 +737,6 @@
    "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2667+0+0/resize/4000x2667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fc3%2Fac7ccb3d4aefa674acdb49743f4a%2Fgettyimages-2201635977.jpg",
    "also": [
-    "Yahoo Finance UK",
     "Yahoo"
    ]
   },
@@ -745,22 +753,21 @@
    ]
   },
   {
-   "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg",
-   "source": "AP News",
-   "published": "2026-12-22T12:32:00Z",
+   "title": "White House AI task force says US already has laws to protect Americans",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhT184V0NaSUxybE1nSHhRNFF3WjdrMWNlbXo2Q1g5QTUtS0EtdmQwVVg0TnQwZW1NS1oxR1hwRC1FZTdTcTRmX3h6ay1uNXlIOXhGZ3k2WkxZNGlxU19NQTdSUzN0Wjk5d0hVQVdXU040Y3Y0UGVXQmljVUZ6dkE",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T13:58:57Z",
    "summary": "",
    "also": [
-    "Yahoo! Finance Canada"
+    "AP News"
    ]
   },
   {
-   "title": "Congress passes package aimed at tightening AI chip exports",
-   "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-   "source": "CBS News",
-   "published": "2026-12-22T10:35:54Z",
-   "summary": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/0fc635a0-b7a5-4472-a49b-2ec7c4d15135/thumbnail/1200x630/96cef5790a6a981d991f1d7b8eb815bb/gettyimages-2310023448.jpg"
+   "title": "Report: Altman Pours $30 Million Into Estate Amid AI Fears",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalBXSkI0MjU3bHVHUE4zemRteFFYSUdOa1N2WVpRRkszNlBJck1jelNMT2prbGtwNUdFM3NBR2p1UmE2YmJrbExEQUtfWVdpTEdqdmRNV0M5OUhPc0dXU2lFcGhGTzJUSFBpYkg1U3o0WHJQNjF3cXVla05wVjhNOFRzVFl3dTVQN1RqQQ",
+   "source": "Yahoo",
+   "published": "2026-12-22T13:20:00Z",
+   "summary": ""
   },
   {
    "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
@@ -771,17 +778,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3452,w_5178/751801"
   },
   {
+   "title": "Under pressure on AI, Trump task force says in new memo it already has tools to protect Americans",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUtyOXZLQndScW8zQzZfOG1DNmNwV3lOYXc3ZHo3UUNucUdMZFcxT25Lc0kyUUduUC03MnMxM1JlbXlfYjQwU3dnM19QRVQtQUtGN2hDNjdXelhVdmRaa2ZucFg2dllNNnc4SDRuVDV0bDRpMlBmSWw1QjMtdWZRX09hYw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T12:01:57Z",
+   "summary": ""
+  },
+  {
    "title": "Americans have a secret shopping weapon: AI agents",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ",
    "source": "CNN",
    "published": "2026-12-22T12:00:20Z",
-   "summary": ""
-  },
-  {
-   "title": "Factbox-AI giants seek to shape US rules ahead of Democratic takeover of Congress",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVdPenctME4zbUtsWWxRLXNMMzJHc25ablYtM2U0YURwdUhtS01tQ0lseTgwTXlydFhybTB6cmpJS1haLTlUMlNQWHlUc2FVSmNtUlRhQURPUFNuOU5tVGlYaWVYd3NfRUtoWUQzenJQNVBUYmNNSjlXWHN3d2hFT1duOGtoR1pGcDZRbC15bjl4Zw",
-   "source": "Yahoo",
-   "published": "2026-12-22T11:09:52Z",
    "summary": ""
   },
   {
@@ -805,13 +812,6 @@
    "published": "2026-12-22T10:00:00Z",
    "summary": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-jensen-huang-rs-5cd7a6.jpg"
-  },
-  {
-   "title": "A very human problem is supercharging AI cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8",
-   "source": "CNN",
-   "published": "2026-12-22T10:00:21Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1591,9 +1591,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T13:59:55Z",
+ "hazardsAt": "2026-12-22T14:15:42Z",
  "warnings": [],
- "checked": "2026-12-22T13:59:55Z",
+ "checked": "2026-12-22T14:15:42Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
