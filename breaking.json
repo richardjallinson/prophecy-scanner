@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:25:48Z",
+ "updated": "2026-12-22T18:26:42Z",
  "items": [
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -384,6 +384,13 @@
  ],
  "saudi": [
   {
+   "title": "Premier Padel will begin its 2027 season in Abu Dhabi (United Arab Emirates), from February 15 to 21, instead of Riyadh (Saudi Arabia), as i",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVHA1a3phcm5xZzZSdTR5a2Q3QTllTndWU3g3aFFvTmdBR3M0ckNIS0NMZWlKQ21Tbk55b3Bjc3pXeHg4UFhuWm40bElMMlBORmoxLXhvNU1mWHpUNmw1MzFGeXZUMnVfc05tdFZhQnN5V2J4WDJELURpU0ZUOUxTTVN6M19Ldw",
+   "source": "Yahoo",
+   "published": "2026-12-22T16:14:54Z",
+   "summary": ""
+  },
+  {
    "title": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
    "url": "https://www.jpost.com/middle-east/article-919027",
    "source": "Jerusalem Post",
@@ -720,14 +727,30 @@
    "summary": ""
   },
   {
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "source": "NPR",
+   "published": "2026-12-22T13:19:50Z",
+   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+   "also": [
+    "CBC News",
+    "Sky News"
+   ]
+  },
+  {
    "title": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ",
    "source": "Politico",
    "published": "2026-12-22T16:20:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance Singapore"
-   ]
+   "summary": ""
+  },
+  {
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
+   "source": "Yahoo Finance",
+   "published": "2026-12-22T15:38:03Z",
+   "summary": ""
   },
   {
    "title": "Artificial Intelligence in Agriculture Market Forecast to Grow from $3.13 Billion (2026) to $12.99 Billion by 2033, Profiling Deere, CNH Industrial, AGCO & 7 Other Key Players",
@@ -751,25 +774,10 @@
    "summary": ""
   },
   {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T14:38:28Z",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-  },
-  {
    "title": "OpenAI to open office in Toronto",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWQtXzlGeFJocmlzY3hkY0RaTkpjb0VYbWgxS3hKZFRDMWZXbGtfQTVqRjFiU3d0c05xdWxfb1YzX1M5UGZXa2RVTzFmNEhFVUQ1bFFxcVRQVE91aC1pX3RpNWdkVHlFNEhkVEgySUJCY1NfUGRUZlpxNjRLS2YySA",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-22T15:18:40Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
-   "source": "Yahoo Finance",
-   "published": "2026-12-22T15:12:16Z",
    "summary": ""
   },
   {
@@ -1570,9 +1578,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-22T18:25:48Z",
+ "hazardsAt": "2026-12-22T18:26:42Z",
  "warnings": [],
- "checked": "2026-12-22T18:25:48Z",
+ "checked": "2026-12-22T18:26:42Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
