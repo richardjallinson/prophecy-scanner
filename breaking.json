@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:16:32Z",
+ "updated": "2026-12-22T09:32:16Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -10,12 +10,36 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
   },
   {
+   "title": "Israeli spyware chief presents evidence linking Greek intelligence service to Predator scandal",
+   "url": "https://www.jpost.com/international/article-918979",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T09:12:53Z",
+   "summary": "Lawyers for Intellexa chief Tal Dilian presented a document allegedly signed by Greece's former intelligence chief, contradicting the government's denials.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741317"
+  },
+  {
    "title": "Are Iran's latest threats political posturing, or will they be translated to action? - analysis",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918978",
    "source": "Jerusalem Post",
    "published": "2026-12-22T09:08:16Z",
    "summary": "Rezaei's comments indicate that Tehran views the latest strike in Iraq as part of a wider confrontation rather than an isolated incident.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_722,w_1024/751800"
+  },
+  {
+   "title": "India antitrust watchdog scrutinizing Meta over WhatsApp's block of rival AI agents",
+   "url": "https://www.jpost.com/business-and-innovation/article-918975",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T08:45:46Z",
+   "summary": "Meta's policy has also drawn antitrust scrutiny in the EU, Brazil, and Britain. In Britain, the competition regulator last week ordered Meta to allow rival agents while the investigation is ongoing.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_400,w_711/714501"
+  },
+  {
+   "title": "US, Danish military presence could be new cornerstone for Greenland economy, prime minister says",
+   "url": "https://www.jpost.com/international/article-918973",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T08:25:47Z",
+   "summary": "Greenland, the world's largest island, drew global attention when US President Donald Trump repeatedly threatened to take control of the semi-autonomous Danish territory.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5251,w_7894/738922"
   },
   {
    "title": "Ra'am says Eisenkot gov't to restore NIS 500m. in Arab sector funding cut by Netanyahu admin.",
@@ -32,14 +56,6 @@
    "published": "2026-12-22T08:13:37Z",
    "summary": "He added that until Israel reached peace agreements with a particular neighbor, a security zone would need to be the standard and that he did not see any near term change in the strategy.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740457"
-  },
-  {
-   "title": "Jewish mourners targeted by online antisemitism one year after Bondi Beach massacre",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-918966",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T08:03:19Z",
-   "summary": "CyberWell cited comments and posts on platforms such as Facebook, Instagram, Reddit, TikTok, X/Twitter, and YouTube which called for violence against Jews and invoked the Holocaust.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/751784"
   },
   {
    "title": "Tehran says US behind ‘terrorist’ attack that killed 3 Iranians in Iraq",
@@ -84,35 +100,27 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Iran vows 'painful revenge' after deadly explosion, accuses enemies of 'hasty assassinations'",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918960",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T06:59:23Z",
-   "summary": "Rezaei promised that a \"painful revenge\" awaited Iran's enemies, whom he also claimed had \"suffered a crushing defeat on the battlefield.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Moroccan Islamists demand severing ties with Israel after historic ambassadorial appointment",
-   "url": "https://www.jpost.com/israel-news/article-918962",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T07:02:05Z",
-   "summary": "Moroccan Islamist and pro-Palestinian groups called for renewed protests against normalization, as Israel named former welfare minister Meir Cohen as its ambassador to Morocco.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2855,w_4282/742035"
   }
  ],
  "world": [
   {
-   "title": "India bans foreigners from joining anti-government protests",
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
-   "published": "2026-12-22T07:46:08Z",
-   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
+   "published": "2026-12-22T06:54:51Z",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "also": [
+    "Sky News"
+   ]
+  },
+  {
+   "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
+   "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
+   "source": "ABC News",
+   "published": "2026-12-22T09:19:18Z",
+   "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries",
+   "image": "https://s.abcnews.com/images/US/wirestory_ba1fe950c5155986810fb0067e1c94e3_16x9_1600.jpg"
   },
   {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
@@ -123,6 +131,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
   },
   {
+   "title": "India bans foreigners from joining anti-government protests",
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+   "source": "BBC News",
+   "published": "2026-12-22T07:46:08Z",
+   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
+  },
+  {
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
    "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
    "source": "ABC News",
@@ -131,38 +147,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_9f565f3c2aea5b6afb7648d56a424b61_16x9_1600.jpg"
   },
   {
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
-   "source": "Sky News",
-   "published": "2026-12-22T01:29:00Z",
-   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T06:54:51Z",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-  },
-  {
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
    "published": "2026-12-22T07:15:00Z",
    "summary": ""
-  },
-  {
-   "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
-   "url": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
-   "source": "ABC News",
-   "published": "2026-12-22T06:19:13Z",
-   "summary": "For about 70 years, Petros the Pelican and his namesakes have been the beloved mascots of Mykonos as the Greek island transformed from a quiet fishing port into an international tourist destination",
-   "image": "https://s.abcnews.com/images/Travel/wirestory_3e4f8765aade2cafd43c0637574265f4_16x9_1600.jpg"
   },
   {
    "title": "UN Security Council backs interim secretary-general",
@@ -189,11 +178,11 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jens-frederik-nielsen_7439681.jpg?20261222034338"
   },
   {
-   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
    "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
    "source": "NBC News",
    "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq on Monday, killing multiple Iranians, according to a U.S. official.",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
@@ -203,6 +192,14 @@
    "published": "2026-12-22T00:00:22Z",
    "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
+  },
+  {
+   "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+   "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986",
+   "source": "CBC News",
+   "published": "2026-12-21T23:21:34Z",
+   "summary": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city.",
+   "image": "https://i.cbc.ca/ais/84f27878-d4c3-4931-95ad-152e50296b80,1797891385016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   }
  ],
  "trump": [
@@ -321,22 +318,15 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_722,w_1024/751800"
   },
   {
-   "title": "Tehran says US behind ‘terrorist’ attack that killed 3 Iranians in Iraq",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlzaTU0cmRBdjJpNXFyQnhKc3B0bkc5WnFNc3ZFeUpfb29CUmVBYWI2ZG1LZmtteG5UYWV4YVRWR0gtRGsyWTFQUXdRdjZYU1EwS19lREhGanRjZVpnUjFjMmNJSkZybTN6b0FvLXZfMXJQTUFXWERLSkFfSlJwUENqMFE3dUZJYlU3TWZUSjNfbDBmSkZrY2ZCTFIyOFVoYXVSYmhYd0JwZ0FIRllrTC05WXA3Zw",
-   "source": "Times of Israel",
-   "published": "2026-12-22T08:36:43Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
-  },
-  {
    "title": "Iran vows 'painful revenge' after deadly explosion, accuses enemies of 'hasty assassinations'",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918960",
    "source": "Jerusalem Post",
    "published": "2026-12-22T06:59:23Z",
    "summary": "Rezaei promised that a \"painful revenge\" awaited Iran's enemies, whom he also claimed had \"suffered a crushing defeat on the battlefield.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Eisenkot: Netanyahu didn’t inform me during handover of plan to attack Iran",
@@ -353,20 +343,23 @@
    "summary": ""
   },
   {
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg",
+   "also": [
+    "Al Arabiya"
+   ]
+  },
+  {
    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
    "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
    "source": "BBC News",
    "published": "2026-12-22T06:00:17Z",
    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg"
-  },
-  {
-   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq on Monday, killing multiple Iranians, according to a U.S. official.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
    "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
@@ -397,6 +390,13 @@
    "source": "Arab News",
    "published": "2026-12-21T16:36:47Z",
    "summary": ""
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-21T13:36:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "saudi": [
@@ -520,7 +520,10 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -622,6 +625,27 @@
  ],
  "ruchina": [
   {
+   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1I1cDE4bjBXb2N5aUJlRWZRbnNyTjRXVUhoTXBmQXRVTzRkLVdxN0VNZ1ZKSTRLN1EySjBZTkdGNVExeUJRLW94Q2dpaWh3Yld4djRGNWJsUGI4TXg3YXoxcERXdnBKV05TYVQ0X0RWQVdteFl4d0tWalJGeVVZWGZQMWo1M3kydHRRVy1iMndNZw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T09:18:08Z",
+   "summary": ""
+  },
+  {
+   "title": "Reckitt Benckiser Cuts 2026 Revenue Outlook Amid China Slowdown; Shares Fall",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUZzVVRURlJTcFpobDdNQTFqYWVROXM5dEpIb1Y1YWpsbmZqN0g2S0RxNGhtY0REc1NkTzc5VVhoMGFkclp3dE1NcUlLYXlOYVYyY1VKcl9nLUhjNlB2aUtGWUV4bFktVDlqSUpDNGRmdFZvTno0SVZfWHlpV19WMXN2MUtXZVdad1V3Mw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-22T09:16:18Z",
+   "summary": ""
+  },
+  {
+   "title": "How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGt0MmVKOVZGUzI3dm5TUjFxTHlaQkluc1c0eFdUZlA5SU91b2lyQVg5VVdjQ05XZmFGSUl2dUpmSG9lVFNRUEU1TzJOejhnRjkwWFZ0X2FJZDRjek9ocEZUR2tJNUtsM1otRlU3LWdjOW1rRDFIZnZlbERhODdLUHltQjlyZk9FMUE",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-22T09:09:53Z",
+   "summary": ""
+  },
+  {
    "title": "Russian envoy dismisses US intelligence on Serbia factory explosion as ‘nonsense’",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQak5OdFA0RVhSNXBpajBOQzZTN05wa2NUNnZ4cFhyS0JldUVhTkZHSWFEWnNDbXUwc3E1X2l5SWEtM3pETmFVMGN4N2hSempNaC1QQlVXczZhUHB5VTBMMXBYbUNLN0xDZmxOUTR0djdvUFVzclNLcm1CVC10NmVqNXNPcmJRSUpxQlhxbV9iRVQ0SXF5SFRfSXU1UEszd201aVRhQ3Vjczg4WkUzaHdPVFZvQUR3UVpsbFpSQW85WnM0a0xTdnd5NUNQV2bSAdIBQVVfeXFMTzhlLUhTNTZUclh0aFFBV3o4UEUxNS15ckkzdFVtaGxveG9HYXVYOGdfMTdQckNDNlNhS3BncVRocEpVMGF6U3dqWDFWS3o1cC0tektOM0QtekFIQTQtbGNWeV9VeXJJMVB4bXRPNERNRzI1TUhoYm5OdkxrR3hiTU90LV9PTEZMLUZsNkQtUG8xYS1IRkJpQ1JQcHcxMUV5b3hxSnZzUWFQRjh6b01oNi0tTkVpRWZLbVdydHYyQTgzVmo2VWpLWFRMUkJnUXlheXpn",
    "source": "Al Arabiya",
@@ -634,17 +658,6 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-22T07:27:00Z",
    "summary": ""
-  },
-  {
-   "title": "Asian shares mostly fall after US approves chip exports controls on China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA",
-   "source": "AP News",
-   "published": "2026-12-22T07:26:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance",
-    "Yahoo! Finance Canada"
-   ]
   },
   {
    "title": "China threatens 'countermeasures' over new US chip restrictions",
@@ -675,13 +688,6 @@
    "summary": ""
   },
   {
-   "title": "The US-China chip war in dates",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SOWZEME1HMHROaGFiVXhxd1ZzWl8yS3FWNmVrcFRYTWtMa0hpTloxc1JoeXhKMDhYVllzNURySWNPYzBfQnc3Z011c1hReE1NVVdFVFc5RjZNUlRsWkZhQTI2TklUamZZWU9CZFhETlJFc2prSW4tTHJESkE",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T06:03:00Z",
-   "summary": ""
-  },
-  {
    "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv",
    "source": "CNN",
@@ -702,14 +708,6 @@
    "published": "2026-12-22T00:44:06Z",
    "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
-  },
-  {
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-22T00:41:01Z",
-   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
   }
  ],
  "ai": [
@@ -721,11 +719,31 @@
    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
    "also": [
-    "Sky News",
     "NBC News",
-    "NPR",
     "CBS News"
    ]
+  },
+  {
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News",
+   "published": "2026-12-22T01:29:00Z",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
+   "also": [
+    "Yahoo! Finance Canada",
+    "NPR",
+    "CNN",
+    "NBC News"
+   ]
+  },
+  {
+   "title": "India antitrust watchdog scrutinizing Meta over WhatsApp's block of rival AI agents",
+   "url": "https://www.jpost.com/business-and-innovation/article-918975",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T08:45:46Z",
+   "summary": "Meta's policy has also drawn antitrust scrutiny in the EU, Brazil, and Britain. In Britain, the competition regulator last week ordered Meta to allow rival agents while the investigation is ongoing.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_400,w_711/714501"
   },
   {
    "title": "For ‘Artificial’ star Andrew Garfield, Open AI’s Sam Altman is an enigma",
@@ -782,20 +800,6 @@
    "source": "Arab News",
    "published": "2026-12-21T23:24:16Z",
    "summary": ""
-  },
-  {
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T21:48:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc",
-   "source": "Yahoo Finance",
-   "published": "2026-12-21T21:43:58Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -851,6 +855,7 @@
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
   "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
  ],
  "notes": {
@@ -1586,9 +1591,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T09:16:32Z",
+ "hazardsAt": "2026-12-22T09:32:16Z",
  "warnings": [],
- "checked": "2026-12-22T09:16:32Z",
+ "checked": "2026-12-22T09:32:16Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
