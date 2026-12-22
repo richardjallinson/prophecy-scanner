@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:56:36Z",
+ "updated": "2026-12-22T12:57:34Z",
  "items": [
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -509,7 +509,10 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -671,6 +674,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGxkRmdzRlcxdUZVNzFhRVBXZ2ROQXN1RUlEck9YM3FKWDRTS0ZkUWtwZ1I2LVJzbDB3TTk4Q0tUNzRfRVlNX3VDajA0Y09uLTdDNDZieXRVVUd6bHdNVlFWODMwQ2hkaTdvN3h5dEdjLVhxYU4xU3dCRXNnMFNUcFJ0MnhkUlB1TTZEeQ",
    "source": "Yahoo",
    "published": "2026-12-22T07:08:00Z",
+   "summary": ""
+  },
+  {
+   "title": "The US-China chip war in dates",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFVIcGRuT0hvLWRRRUVKZlN6Ym5Vb3FDZG1SZ0xMQ3NNZlY3VTVjc3F2MjJJV3M0RV9jZGdhaUNZSV9tclg2R1czeVlRcEJUU0NkaGhVVjQ2RnBSbGlCOThfalBTQ1NPcWRNclhFVERqZkM5bmNSeDkxWEd3U0o4VHpxOUFGdldiLVcw",
+   "source": "Yahoo",
+   "published": "2026-12-22T06:03:00Z",
    "summary": ""
   },
   {
@@ -1569,9 +1579,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-22T12:56:36Z",
+ "hazardsAt": "2026-12-22T12:57:34Z",
  "warnings": [],
- "checked": "2026-12-22T12:56:36Z",
+ "checked": "2026-12-22T12:57:34Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
