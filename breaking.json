@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:26:37Z",
+ "updated": "2026-12-22T07:42:17Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -10,7 +10,15 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
   },
   {
-   "title": "Iran's Rezaei accuses country's enemies of resorting to 'hasty assassinations,' vows revenge",
+   "title": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T07:31:52Z",
+   "summary": "Kyiv hopes to secure Zelensky's first visit to Israel in nearly seven years, but Ukrainian officials remain wary of Moscow's influence and Trump's position on Russia.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/733693"
+  },
+  {
+   "title": "Iran vows 'painful revenge' after deadly explosion, accuses enemies of 'hasty assassinations'",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918960",
    "source": "Jerusalem Post",
    "published": "2026-12-22T06:59:23Z",
@@ -36,7 +44,7 @@
    "summary": ""
   },
   {
-   "title": "Nir Barkat could challenge Netanyahu in primaries as Likud succession battle takes shape",
+   "title": "Nir Barkat could challenge Netanyahu in primaries as Likud succession battle takes shape - analysis",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918958",
    "source": "Jerusalem Post",
    "published": "2026-12-22T06:32:05Z",
@@ -93,14 +101,6 @@
    "published": "2026-12-21T13:19:43Z",
    "summary": "PM Eisenkot's Yashar party denied Netanyahu's claims, stating that \"Israel's defense establishment heads will attest that no preparations for an attack were canceled, and no strike was called off.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751702"
-  },
-  {
-   "title": "US bars entry to ‘far-left terrorists’ who broke into Israeli defense firm",
-   "url": "https://www.jpost.com/international/islamic-terrorism/article-918948",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T03:55:23Z",
-   "summary": "The State Department accused the banned British organization of using violence as a political tool following a 2024 break-in at an Israeli defense company's UK factory.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/751772"
   }
  ],
  "world": [
@@ -139,10 +139,10 @@
    "image": "https://s.abcnews.com/images/Travel/wirestory_3e4f8765aade2cafd43c0637574265f4_16x9_1600.jpg"
   },
   {
-   "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr",
-   "source": "AP News",
-   "published": "2026-12-22T05:36:00Z",
+   "title": "US military conducting training near Cuba, Southern Command says",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ",
+   "source": "CNN",
+   "published": "2026-12-22T06:42:28Z",
    "summary": ""
   },
   {
@@ -310,7 +310,7 @@
    "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no "
   },
   {
-   "title": "Iran's Rezaei accuses country's enemies of resorting to 'hasty assassinations,' vows revenge",
+   "title": "Iran vows 'painful revenge' after deadly explosion, accuses enemies of 'hasty assassinations'",
    "url": "https://www.jpost.com/middle-east/iran-news/article-918960",
    "source": "Jerusalem Post",
    "published": "2026-12-22T06:59:23Z",
@@ -483,6 +483,13 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
   },
   {
+   "title": "US military conducting training near Cuba, Southern Command says",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ",
+   "source": "CNN",
+   "published": "2026-12-22T06:42:28Z",
+   "summary": ""
+  },
+  {
    "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
    "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
    "source": "CBS News",
@@ -513,13 +520,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE",
    "source": "AP News",
    "published": "2026-12-21T21:12:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Cuba prepares to defend itself as tensions with US rise",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpHSGVRaTlPV0R4V0FCUVJtcWF3c2dNTGJzYnZRWE5wQ3RkaEpSUm5iNzVlcVRNQ0Q2LVpxYnUxU0N6SDl6cXB3b0N2NF9XYnVMd1ZXTmR3eWhRTEg2MFFPM2xPT1JoM25YS19zZDNKZ29UUVFIQUF6ZlRyaDhBYzhWa0cycjA2amk3eFdCaUNhRGVOVnV4Y01FLW02U3NyMWp3TDlwUDJzZXI5Rjd3",
-   "source": "CNN",
-   "published": "2026-12-21T19:34:00Z",
    "summary": ""
   },
   {
@@ -637,6 +637,13 @@
  ],
  "ruchina": [
   {
+   "title": "Reckitt warns of sharp China sales decline as online restrictions bite",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnI3eUVfbzJMY00yUHdibjRFWC02ZjJKZVR0cmp2RXpMSEVyNFVRbmtSenI5Y1QxdU5vZ3EwX2Q4clBzLUNRMlJ0YmtuQmtmVU5xLW1sT2Nnc1hrQkZFNjFqVnRfa1RQRmZ5SGptbDNreWJSdTRQaklFT2Y3NEhQNnc5M0hNQUk",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-22T07:27:00Z",
+   "summary": ""
+  },
+  {
    "title": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmNhS0Q3bVNrRjNXUDJzb0k0RktzVkZKNlRDMnRPZ3M2MVptaHJYUklzNDJEQVVma0RxRkg2d1JCelZCLXdYSEFBb19BU04tczhOUG04WU1yaFpqQWZpVmJFam1qY1NHWVdYVU1ybmU4WHI0emNfcUdiZVFoSks0RWpWbw",
    "source": "Yahoo Finance Singapore",
@@ -713,13 +720,6 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-21T22:22:25Z",
    "summary": ""
-  },
-  {
-   "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTlNwY19tdzdHU1pSRGVmcVlxM2Z1T3llekcyWk1BUWR2WmJxaDdOaWRTcWllMlg4VENQUXBlaDJHcDRRU1NkR2l1MTBrTDVtVlVnWllXUFEwMUFGc3lILTJWQjRuR09sMHh1UVVVQ25DU3JUMmxPOHdFdm10UTZYWlIyWk9KeE5GWUdRUEdreGIzZG55SmJCQWp4eXlDWFk1bWRUaWp1UTNnenN2",
-   "source": "Politico",
-   "published": "2026-12-21T21:00:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -769,7 +769,7 @@
    "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajJ1NmV2TzFYdDRlNmRBdllXSGFUVnZiSklrcXI0cm92aEJfcVBqNDVBQWdzUkZtVjRiVWVmUGQzdHdSWVBqd1EtV3RYbmZwWXVVUUI4MXlLSWZIMHlmcktoMnRreWx2T25PSUhOSWVrNHJpazMxVWozSFZRMDdNR0FRLXpUNTBQUHRHV3Z2WjJkbW0xZUJsNTdNUWtfWXpVVlc5SVB2Qm5OTUxjaUE",
    "source": "AP News",
-   "published": "2026-12-22T01:13:48Z",
+   "published": "2026-12-22T01:08:00Z",
    "summary": ""
   },
   {
@@ -1549,38 +1549,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T07:26:37Z",
- "warnings": [
-  {
-   "id": "nws-590e3579dd80f5cc7d83871d9fadb0f44c.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Snow Squall Warning · Coconino, AZ",
-   "summary": "Snow Squall Warning issued December 22 at 12:23AM MST until December 22 at 12:30AM MST by NWS Flagstaff AZ",
-   "place": "Coconino, AZ, United States",
-   "lon": -111.66,
-   "lat": 34.922,
-   "at": "2026-12-22T00:23:00-07:00",
-   "until": "2026-12-22T00:33:00-07:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  },
-  {
-   "id": "nws--ID-2b8775dd-2db0-4088-a471-59a73c2d5e7c",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Local Area Emergency · Idaho Falls",
-   "summary": "Endangered Missing Person Alert",
-   "place": "Idaho Falls, United States",
-   "lon": -112.039,
-   "lat": 43.595,
-   "at": "2026-12-21T22:32:44-07:00",
-   "until": "2026-12-22T00:32:44-07:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-22T07:26:37Z",
+ "hazardsAt": "2026-12-22T07:42:17Z",
+ "warnings": [],
+ "checked": "2026-12-22T07:42:17Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
