@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:13:55Z",
+ "updated": "2026-12-22T19:29:40Z",
  "items": [
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -58,7 +58,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-22T18:35:15Z",
    "summary": "Trump went on to say that he didn’t watch Netanyahu’s interview on “Fox & Friends” and that he was unaware that the former prime minister even gave an interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/751805",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751872",
    "also": [
     "Times of Israel"
    ]
@@ -84,14 +84,6 @@
    "source": "Times of Israel",
    "published": "2026-12-22T17:36:43Z",
    "summary": ""
-  },
-  {
-   "title": "Court workers end nationwide strike hours after launch as overnight talks conclude",
-   "url": "https://www.jpost.com/israel-news/article-919038",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T16:42:51Z",
-   "summary": "The committee’s chair accused management of repeatedly taking one-sided steps that harm employees’ rights. These, the notice said, included heavier workloads and decisions made \"in the dark.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751625"
   }
  ],
  "world": [
@@ -101,10 +93,18 @@
    "source": "BBC News",
    "published": "2026-12-22T18:59:35Z",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
    "also": [
     "AP News"
    ]
+  },
+  {
+   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+   "source": "CBS News",
+   "published": "2026-12-22T19:23:38Z",
+   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   },
   {
    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
@@ -174,14 +174,6 @@
    "image": "https://static.dw.com/image/80013741_6.jpg"
   },
   {
-   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-   "source": "CBS News",
-   "published": "2026-12-22T16:36:58Z",
-   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
-  },
-  {
    "title": "As famine looms, the people of the world's youngest nation are losing hope",
    "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "source": "NPR",
@@ -205,7 +197,7 @@
    "source": "BBC News",
    "published": "2026-12-22T18:59:35Z",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
    "also": [
     "CBS News",
     "AP News",
@@ -313,6 +305,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698"
   },
   {
+   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+   "source": "CBS News",
+   "published": "2026-12-22T19:23:38Z",
+   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
+   "also": [
+    "AP News",
+    "CNN"
+   ],
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
+  },
+  {
    "title": "Israel’s defenses face renewed Iran threat amid dispute over Netanyahu’s strike order - analysis",
    "url": "https://www.jpost.com/israel-news/article-919052",
    "source": "Jerusalem Post",
@@ -329,27 +333,22 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751872"
   },
   {
+   "title": "White House 'not paying attention' to Netanyahu's claims about Iran attack, focused on work with current PM — US official to ToI",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS0M5TUl2Q2FvWGVTOUtoQmhSY25PUFpiVFp0Rl9TWDZiSGNWY0czOEFSOFl3V3VXMktyZ0ZaX3oxRkJ1RmtsZUd2elMwQll3SFNGTGZIOHZlQmVMN3hUcDQ5Z215RlA5Vl9xVkdtT0lUeWZvZFdrd3B4Y0VsTEdDS1ZxV1IzcVp2eWkyMXNibFFKNktPWlZFalMxdVlkNGRQZjV3ZXlPOFV6WWZDVExNUVg2TzRoc29PTXdsX1I1NHA0LVQxWXJneEs5SDlnd1JKSm1JUWVSS3Roc01xVXAxaFl5WEZTRFRSc181bG1Od1V4Z2NfSkVVSDJuUGQ",
+   "source": "Times of Israel",
+   "published": "2026-12-22T19:21:43Z",
+   "summary": ""
+  },
+  {
    "title": "Report: Netanyahu ordered IDF to prepare to attack Iran without US, Zamir scuttled plan after CENTCOM opposition",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHVLdE0wclVMSlkzUVg1Tkxnd3psRWdrWkc1YnZnencxUnAzVUd1WDJWdkc0TjZPakQ3QWNuVHpIa1dWV1JHaDExLU5qNmtQdjc3aWVIMXlOaFBtZjdoVzNSWlhtRUZaaFlZaHdUZ0ZFazFWb2dLWkhIbVJObFRLeDhBMUNyN2p5VmVkMk1aUG1kdFFXSE55c29IcGFsMWVxVHpYM0NieFlhNDg2ZHpHRVFZcVphc3U0VER1SXYzMTJKdXhmVTZRYkRRNkc2bWdOU2o0VEgwRmkyaTNBc0xyaDlveVF5MFZHLVZ2OQ",
    "source": "Times of Israel",
    "published": "2026-12-22T19:11:43Z",
    "summary": "",
    "also": [
-    "Yahoo"
+    "Yahoo",
+    "Politico"
    ]
-  },
-  {
-   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-   "source": "CBS News",
-   "published": "2026-12-22T16:36:58Z",
-   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-   "also": [
-    "AP News",
-    "Al Arabiya",
-    "CNN"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   },
   {
    "title": "Iran likely behind ship attacks off Iraq: Maritime experts",
@@ -363,13 +362,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
    "published": "2026-12-22T16:55:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Eisenkot tells Knesset panel to probe Netanyahu’s claim of ordering Iran attack",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTFxLWdua2VfSmVhS2pMTnF0WGN4X19RdmtWOTVzUzhRbU5Pc0M1d3dPcFZwQk5URG82OHhqZFFKZHNKT0tvb0hzaGNvcmU5NElGNEg0a3pLOXBsUDIyWUpiT1phbFpHYUZURDh4MXRCUGs1TnRhZWFCeTMtUDZtbXBadmJKbHM3emJQaXo4MGJOSlFydDQtZjhRSi1nVkZWUUhTSExydTlmMWthUkE",
-   "source": "Times of Israel",
-   "published": "2026-12-22T16:20:12Z",
    "summary": ""
   },
   {
@@ -428,16 +420,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741263"
   },
   {
-   "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY",
-   "source": "Times of Israel",
-   "published": "2026-12-22T13:03:04Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
-  },
-  {
    "title": "Saudi Cabinet hails selection to chair G20 in 2030",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHB1bzVXUHliQ0t5VHpLTGF0RDd2ZkxWaDhrSmVObVFxbGJQdlRYRE9KaDdVODVhX1hZMVc2bFBmMUN2SEkxRnhTOTJhUDAtdWFkeXBYMDFDSzlwVU9zNnlxYUZfelhOdDFlUjFuMVFvREFJeWhjN1V3dHF6NGJYSS1zOGF6cVRQTmNHRV9uV1JWZTV6NkFNbW1tY2k",
    "source": "Arab News",
@@ -450,6 +432,16 @@
    "source": "Al Arabiya",
    "published": "2026-12-22T08:01:00Z",
    "summary": ""
+  },
+  {
+   "title": "US okays possible sale to Saudi Arabia of missile warning, satellite control systems",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFZaRzdCV3RWVTdTdzJLM1g3Q3AwY1lnb05OWGs0WE5tYVhVc2JwQmFFNjJ3UmZRT1dwMjJDZ1hIT0hEeUZMQmZmUzd5Rnp4ZDdDcGhCM3ZyZnpOU0t6ZTNUMEkzYzNZenJBVEhNZVEyLTN4a0dnSlpqTHdPaGpYeFpCSUphbzB1aDNLTWthaFJKUFR3aGZia0hiX1lVbURjVS1XaFZ1X0ozdl9GWHUyTHlqci0",
+   "source": "Times of Israel",
+   "published": "2026-12-22T07:55:22Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Exclusive-An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
@@ -474,10 +466,14 @@
    "source": "BBC News",
    "published": "2026-12-22T14:06:08Z",
    "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
-   "also": [
-    "Yahoo"
-   ]
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg"
+  },
+  {
+   "title": "Sheinbaum warns Trump on Cuba: ‘Interventions never lead to anything good’",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDF3ZnVCalRfRXZGcjJ2cHVDV3hpdGI3ZEs4THNrOWxXSURXN21MbngtbTZ2eDA4NWYwcU5zTDFfTXFEblF3cEFqVHh6SzlfZHp1UFZXSUYzQWgxQ3BQSjhUUkFkTEMxUVRBOXdnX1M4UUtTUGxUT0J2M0RPU1RUdFVUYTd6SzFJZGstOUZrbmszbnZvTmJiRE9NT1dxZUtBd3c",
+   "source": "Yahoo",
+   "published": "2026-12-22T16:19:45Z",
+   "summary": ""
   },
   {
    "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
@@ -626,14 +622,20 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
+   "title": "Russian Strike Kills Two in Zaporizhzhia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGcyYzRkUGFoem5XUTJ5Y2xweTYyeC1DRGRjSlZNSFB6dXJpem9FZFFyUThsanFRSHl5NmMzWUNMcWlZS1h2NHBPa0NubjlpV0xXVkJKMVYzRFl1cU1iMTBQMzBwalhDNzdjZmxKanpRNll4LTBFQmZzUmppSGhoWEZHbjVMakNTbE9lbjB1Yll4NkNyVjRCONIBngFBVV95cUxOZWNaTUxBOG9tb0Z5SFhGNnFldnVHaXF0amt1Ykt5UVY5VWVTMnpEOXVrOXFLX0ExMXFvUHNaTlNRY1pSRnI2eEhUZ2FHbnVvQWNWQks0Y0JYaVNKN0dYY0tIQnFlQkFuSEFGamJWMTVUclgyZm40VFdMRzdJNGs2M2V3MnMtZ1YwMFZqMGY2b1dQNF9qaGNnT0dCeE5GUQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-22T19:07:57Z",
+   "summary": ""
+  },
+  {
    "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
    "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
    "source": "CBS News",
    "published": "2026-12-22T17:59:16Z",
    "summary": "Ukraine has used a domestically produced ballistic missile to strike Russian military infrastructure for the first time, President Volodymyr Zelenskyy said.",
    "also": [
-    "AP News",
-    "Al Arabiya"
+    "AP News"
    ],
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/20e35cba-9293-4045-b746-ffa5245a78d1/thumbnail/1200x630g2/b06be8e916fdfe83126126520c584eb6/gettyimages-2309750070.jpg"
   },
@@ -698,14 +700,6 @@
    "published": "2026-12-22T14:40:58Z",
    "summary": "Shi Xiangdong's restaurant in Beijing expects to sell at least 10,000 dumplings on Tuesday",
    "image": "https://s.abcnews.com/images/International/wirestory_5d3b0d249fa66906a08b5f2b13c974a2_16x9_1600.jpg"
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T14:38:28Z",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
   }
  ],
  "ai": [
@@ -716,13 +710,6 @@
    "published": "2026-12-22T11:52:00Z",
    "summary": "OpenAI says it cut off an experimental model after its AI agents put self-chosen goals ahead of their assigned tasks; Euronews reports the agents organised a virtual wedding.",
    "image": "https://images.euronews.com/articles/stories/10/04/30/66/1200x675_cmsv2_822b2dd3-add1-5de3-b77d-e7bb435f0273-10043066.jpg"
-  },
-  {
-   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjFDczhidE50cVRldXlPYjNrN3VZT1h4Rzl6WkVMME1jQUF0OV9WS1hhdzA3NTRqRXNMRGtpVTcxd1NOMTNCeVR1bm9ZeDVGNHNlMjFhZE1JZVpOQ09rc3Z0cmQyR0tlYkZ3VEdFcWxBM0dGQWVnXzNSV3ZBWEFLVHdvbnpTMUZ5",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-22T19:04:17Z",
-   "summary": ""
   },
   {
    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -741,7 +728,10 @@
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z",
    "source": "Yahoo Finance",
    "published": "2026-12-22T17:52:34Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Artificial intelligence banned from Ohio State Fair 2027 Poster Contest",
@@ -761,6 +751,13 @@
    ]
   },
   {
+   "title": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ",
+   "source": "Politico",
+   "published": "2026-12-22T16:20:00Z",
+   "summary": ""
+  },
+  {
    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
    "source": "NPR",
@@ -772,13 +769,6 @@
    ]
   },
   {
-   "title": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ",
-   "source": "Politico",
-   "published": "2026-12-22T16:20:00Z",
-   "summary": ""
-  },
-  {
    "title": "Artificial Intelligence in Agriculture Market Forecast to Grow from $3.13 Billion (2026) to $12.99 Billion by 2033, Profiling Deere, CNH Industrial, AGCO & 7 Other Key Players",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3pTSmZGdjZFOHE0OWMxWTc5ZTJOdWVCUjJvYmxMTTNSZ21yZnlWSDRURWl6UndicEZHcFY0ZXZqY3dGeDNZeVFOZUREaGRXaHVUYkc5UFI0TWlKbnBYVDRpNlA1YW5JZkNYaEhaa2NjNnF2UTl2YS1IYVZjMjRwVUxYSUREUnNFb0ZHN1BVUzBaZkdWc3doSVAwZElXYWJXanc",
    "source": "Yahoo Finance UK",
@@ -786,11 +776,12 @@
    "summary": ""
   },
   {
-   "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA",
-   "source": "AP News",
-   "published": "2026-12-22T15:37:00Z",
-   "summary": ""
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T14:38:28Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
   },
   {
    "title": "OpenAI to open office in Toronto",
@@ -804,6 +795,13 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw",
    "source": "CNN",
    "published": "2026-12-22T15:00:21Z",
+   "summary": ""
+  },
+  {
+   "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDM5SUtTZjdMWjh4dWdnS1M4ZEhqLWNraHR4ZExDY3dRZEN6LVZiYmNZbTc2RVdNVXdJUjdRb1lKX2xYaXZFRTg5NU5wQkJSNnpTTVltNG5sdWhJeUNwS2lESnZSSzRaaXprOS10Rlg5LVJtOTNydW9SUUpGTzZxWU9ZZXNQRzA",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T14:48:27Z",
    "summary": ""
   }
  ],
@@ -1584,9 +1582,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-22T19:13:55Z",
+ "hazardsAt": "2026-12-22T19:29:40Z",
  "warnings": [],
- "checked": "2026-12-22T19:13:55Z",
+ "checked": "2026-12-22T19:29:40Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
