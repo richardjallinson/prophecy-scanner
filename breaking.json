@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:49:43Z",
+ "updated": "2026-12-22T05:05:19Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -8,6 +8,17 @@
    "published": "2026-12-21T23:19:46Z",
    "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "PM Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
+   "url": "https://www.jpost.com/israel-news/article-918939",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T01:26:32Z",
+   "summary": "Prime Minister Gadi Eisenkot said former prime minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Netanyahu says he ordered Iran strike day before leaving office, nixed by Liberman",
@@ -88,34 +99,23 @@
    ]
   },
   {
-   "title": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918922",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T19:56:10Z",
-   "summary": "The chief of staff said the IDF was prepared to act alone only if Tehran was about to strike Israel, and objected to any operation that might look politically motivated.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736180",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "PM Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
-   "url": "https://www.jpost.com/israel-news/article-918939",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T01:26:32Z",
-   "summary": "Prime Minister Gadi Eisenkot said former prime minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Kataib Hezbollah condemns US drone attack on Iraqi vehicle, blames it on 'Zionist-American enemy'",
    "url": "https://www.jpost.com/middle-east/article-918940",
    "source": "Jerusalem Post",
    "published": "2026-12-22T01:25:24Z",
    "summary": "The attack comes amid an escalating crackdown on Kataib Hezbollah by Iraq's prime minister, who has ordered the Iran-backed militia to disarm and disband.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751760"
+  },
+  {
+   "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+   "url": "https://www.jpost.com/international/article-918938",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T23:56:11Z",
+   "summary": "The UN's leadership deadlock comes as the organization grapples with severe funding cuts, declining diplomatic influence, and mounting pressure for institutional reform.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1280,w_1920/751758",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -146,7 +146,7 @@
    "summary": ""
   },
   {
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
    "source": "BBC News",
    "published": "2026-12-22T03:36:05Z",
@@ -219,16 +219,12 @@
  ],
  "trump": [
   {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
-   "source": "BBC News",
-   "published": "2026-12-22T03:30:59Z",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e74d/live/c675b1c0-fda1-11f1-abaf-b5bc6383ddef.jpg",
-   "also": [
-    "AP News",
-    "CBS News"
-   ]
+   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+   "source": "NBC News",
+   "published": "2026-12-21T23:42:06Z",
+   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
   },
   {
    "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
@@ -238,20 +234,30 @@
    "summary": ""
   },
   {
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+   "source": "BBC News",
+   "published": "2026-12-22T03:30:59Z",
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e74d/live/c675b1c0-fda1-11f1-abaf-b5bc6383ddef.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEZVWHhQbnEyUUhkVkV6WXlBQk50YkNqUU1SRlRQM0tkN3dtZVA5THUtd3lWRHFNV00tNlVLWmVQdTMtYkVwLXY0NU1yLWt6ZE83U3ktc2lFUUw3c1JlRjJKSVdMT0xrYzdaX2ZySHVOazloSGdzUFhpdldPYlpQTUNlTQ",
+   "source": "CNN",
+   "published": "2026-12-22T04:08:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump pushes childhood investment accounts as sign-ups lag",
    "url": "https://www.nbcnews.com/nightly-news/video/trump-pushes-childhood-investment-accounts-as-sign-ups-lag-275685958002",
    "source": "NBC News",
    "published": "2026-12-21T23:50:01Z",
    "summary": "Children whose parents claimed their Trump Accounts by December 17th saw two shares of SpaceX stock drop into those accounts today. President Trump is urging more families to claim their accounts. 70 million children are eligible but so…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
-  },
-  {
-   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
-   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
-   "source": "NBC News",
-   "published": "2026-12-21T23:42:06Z",
-   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
   },
   {
    "title": "Two political journalists on what the next year could hold for President Trump",
@@ -308,14 +314,6 @@
    "published": "2026-12-19T01:03:48Z",
    "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
-  },
-  {
-   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-   "source": "ABC News",
-   "published": "2026-12-18T13:08:51Z",
-   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -325,6 +323,14 @@
    "source": "Times of Israel",
    "published": "2026-12-21T13:32:00Z",
    "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no "
+  },
+  {
+   "title": "PM Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
+   "url": "https://www.jpost.com/israel-news/article-918939",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T01:26:32Z",
+   "summary": "Prime Minister Gadi Eisenkot said former prime minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155"
   },
   {
    "title": "Netanyahu planned two versions of Iran strikes before leaving office, Eisenkot was not informed",
@@ -339,21 +345,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H",
    "source": "Times of Israel",
    "published": "2026-12-22T03:21:43Z",
-   "summary": ""
-  },
-  {
-   "title": "PM Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
-   "url": "https://www.jpost.com/israel-news/article-918939",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T01:26:32Z",
-   "summary": "Prime Minister Gadi Eisenkot said former prime minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155"
-  },
-  {
-   "title": "After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF 'illegal order'",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEdNYnJTVjF3eDVUZXVWRzhJNEZGMll0cXotMGlfV2pEdEFGZ3BsaEF1clItV3dYZDZOTnhkRzRGM2hjWHhvTDl3SmJfdFU1UHljbE02bURGcEw3N284Z2s4WDhzaTlSbGpRNzBNcDRRZTZIT3hEQ1I5TFB5c2N0ZHk0UGpiQ1ZYUlB5THpEeDhDNzlUN3JtSngwZFd6M3pnVXo4d0Yzb1dMTWVnZm4wV282YlZFamw5OXVLb3Fyd1lGTnlsclE",
-   "source": "Times of Israel",
-   "published": "2026-12-22T01:46:53Z",
    "summary": ""
   },
   {
@@ -490,11 +481,14 @@
    "summary": ""
   },
   {
-   "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX",
-   "source": "AP News",
-   "published": "2026-12-15T21:19:08Z",
-   "summary": ""
+   "title": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1hsdGpTY0Rrd2ZDWXZIMEd5S3JjRk5jVlkwRnAwemhmWS1qNERpb0htS0xYQmxzNFVWVTJKeXg1ZksyUUNPTkxoR1IyRUZoTmEwMXMwYjBod2RPQ0s0UG1uNUE4RlZoSG5fRGI4ajl3U2ktcFlWTWhkU2NIdER4UENmdUtUSnZIT1NfdFNmSFNTODk3TWljYnNGekRSMGJrbjBEeFB4MmpuclgyUi14SUR0ZndoSjJlMGNwMGhTZ01XM000alI5UUlKa3RDUnRkWE840gHYAUFVX3lxTE10Umt4Y251a3hqQXc1TWg5SWQ0NXY5bllNUjNiaFlUTjlURXp5LUFjTnR0Mmc3dHloYl9XajRWTGNVNVNqZWpmTWdzMUNYdHdBQkNqeGZjTWhLcVFnRHNjT2x5cFdfa1g2cXZNTkVYUlFyVndsNmpIdzJVTHBDUWdZRVV3WVBfeFJNSnVtcTF6Y3Qxa2dPSnZmQXBHUVBtS0tiUUprNzhLNThKcDlxaFdsVGYyTkpuUHlOWkJUTDI2cFdZSDVUNTR2M1hkZi1hVzdxQXZCRmFlOQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-20T07:25:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   }
  ],
  "cuba": [
@@ -559,10 +553,7 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-   "also": [
-    "ABC News"
-   ]
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -606,7 +597,7 @@
    "title": "Turkey lobbies hard to join 'Made in Europe'",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzA0OWNhdkg1ZEJCMzZUaXNydFhhOEU0dklRVjkwc0M4LVdKU1lUQ3FZOXpwS2NPV0xtMDlzWTJQSks5MTVWNVJnZXktaU9PRXE1aFk3azRkN1oySWdIUjVUOG5HVkVVWWl3c0hXUkpOZzVZbjFRTllrdjJacEZ6b29odnk",
    "source": "Yahoo Finance UK",
-   "published": "2026-12-21T17:11:44Z",
+   "published": "2026-12-21T15:41:16Z",
    "summary": ""
   },
   {
@@ -689,22 +680,19 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
+   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+   "source": "CBS News",
+   "published": "2026-12-22T00:41:01Z",
+   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
+  },
+  {
    "title": "Research says China’s labor programs in Tibet use coercion",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2VUNnVRT0pEcXFfaEVFUXdKaFlDNjdPMkh2Szl2R0xKOFJDWlUzajN1SXZrQVIwbEQ1amRtN3BhR0dtUTZheGVyZElFVlVJbFZUOV9nRmJQbmFWbVJOeDBlUE9TRmdOWC1qSFAzaE94N1J5Wkl2Q2ZCeDF3bk5YM3ZhNllEdzd2d3EtZmZVbjBJTV9jUGYtZ2NCX1QzWUY0RGRHSA",
    "source": "AP News",
    "published": "2026-12-22T01:26:00Z",
    "summary": ""
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
-   "source": "ABC News",
-   "published": "2026-12-20T13:01:41Z",
-   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
-   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg",
-   "also": [
-    "CBS News"
-   ]
   },
   {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
@@ -778,6 +766,13 @@
    ]
   },
   {
+   "title": "OpenAI experiment raises rogue artificial intelligence concerns",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ09QRTFKMTVfN1RRY0pRTGNQYlA3TUwwZVFVQWYyUUtjWVF4eHJyVW95Q05YRkxDai1NZE4zN1dxdy05TU82UzRJTWZqWE9mc0RTSllvNlhfT3FmRklsOXJwcHNldXprM0VqVnVNN3BJb3NiS3paMFZZSmJ0Y2lYSFNuVkQxX3FmbVAwdWZFWGN4MDdn",
+   "source": "Yahoo",
+   "published": "2026-12-22T03:50:00Z",
+   "summary": ""
+  },
+  {
    "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDk5Y213VktoQTd0RERESWd2dG9IZ2dnOWNHUldVN2htVUt0LXA2R3U1bEZ3dDFyYk5oN3E1dXFfbGRndHlDQTZUbEpBbmMyRkRGRmNPRU40Z2VJQkRGejU2TlBfbGpHWmxUMUFKR0dWVlJnQ0J1cnlfakJzb3psTTBPU3pJNUE",
    "source": "Yahoo Finance UK",
@@ -800,13 +795,6 @@
    "also": [
     "Yahoo Finance Singapore"
    ]
-  },
-  {
-   "title": "FSU shooting victims say ChatGPT isn't shielded by First Amendment, urge court to deny OpenAI dismissal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1lFWGk0c3JSdWxEMFM2eFp1c2VndWFwcGJDZ3UtNlRPX1NfZU9FVEdINjB4TTNjX2p2ckxJMGhnMEtrZG9jMzVaUENOeEl2SmFOd1JESExpVUhLNGEyVXVRM2p4aEVuenJuUG11S2tWUzdSemxOcmhWYTMteFNvZlBpZXdJdmExMGc",
-   "source": "Yahoo",
-   "published": "2026-12-22T00:49:00Z",
-   "summary": ""
   },
   {
    "title": "OpenAI offers some partners advanced AI models unavailable to public",
@@ -1593,24 +1581,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T04:49:43Z",
- "warnings": [
-  {
-   "id": "nws-c91d608f5a390c2926368eed5162d69624.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Snow Squall Warning · Coconino, AZ",
-   "summary": "Snow Squall Warning issued December 21 at 9:23PM MST until December 21 at 10:00PM MST by NWS Flagstaff AZ",
-   "place": "Coconino, AZ, United States",
-   "lon": -111.716,
-   "lat": 35.039,
-   "at": "2026-12-21T21:23:00-07:00",
-   "until": "2026-12-21T22:00:00-07:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-22T04:49:43Z",
+ "hazardsAt": "2026-12-22T05:05:19Z",
+ "warnings": [],
+ "checked": "2026-12-22T05:05:19Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
