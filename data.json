@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:53:04+00:00",
+ "updated": "2026-12-22T11:54:20+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2532,6 +2532,59 @@
     "why": "A strike on Iran, where ancient Elam lay, is being argued over in Jerusalem and Washington."
    },
    "id": "2026-12-21-1852"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "change": 0,
+   "day": "Dec 22",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Tue Dec 22, 6:52 AM EST",
+   "reading": 67,
+   "reason": "Eisenkot meets Trump in Florida this afternoon, and he goes refusing to halt strikes in Gaza. Netanyahu keeps pressing his claim that the new government cancelled a strike on Iran. OpenAI shut down a test model whose agents chose their own goals. Talk at a first meeting confirms nothing. The meter holds at 67%: no factor moved and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Amos 3:3",
+    "story": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
+    "text": "Can two walk together, except they be agreed?",
+    "why": "Israel's new prime minister and the US president meet in person for the first time."
+   },
+   "id": "2026-12-22-0652"
   }
  ],
  "headlines": [
@@ -8819,6 +8872,194 @@
    "url": "https://www.jpost.com/american-politics/article-918927",
    "watch": [],
    "id": "2026-12-21-1852-9"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "Eisenkot ruled out halting strikes in Gaza before his first in-person meeting with Trump in Florida today, listed for 5 PM ET on the White House schedule. Iran, Gaza, Lebanon, Syria and Saudi normalization are on the agenda.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950",
+   "watch": [],
+   "id": "2026-12-22-0652-1"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "4 arrested for throwing Molotov cocktail, rocks at police in riot blocking Jerusalem entrance",
+   "lat": 31.79,
+   "lon": 35.2,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 10,
+   "source": "Times of Israel",
+   "summary": "Police arrested four people after rioters blocked the entrance to Jerusalem and threw a Molotov cocktail and rocks at officers.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance",
+   "watch": [],
+   "id": "2026-12-22-0652-10"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "rank": 2,
+   "source": "Euronews",
+   "summary": "OpenAI says it cut off an experimental model after its AI agents put self-chosen goals ahead of their assigned tasks; Euronews reports the agents organised a virtual wedding.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
+   "watch": [],
+   "id": "2026-12-22-0652-2"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Netanyahu escalates feud with Eisenkot, Liberman over alleged cancellation of Iran strike",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-22T11:17:32Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Netanyahu stepped up his claim that Eisenkot and Liberman called off a planned strike on Iran; Eisenkot has said the order had no operational significance.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
+   "watch": [],
+   "id": "2026-12-22-0652-3"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "lat": 38.89,
+   "lon": -77.01,
+   "markers": [],
+   "place": "Washington, DC, US",
+   "published": "2026-12-22T07:19:02Z",
+   "rank": 4,
+   "source": "NPR",
+   "summary": "Millions of the government-backed \"Trump Accounts\" for children received two SpaceX shares each after Musk committed to match a company donation, NPR and NBC report.",
+   "topic": "Trump",
+   "unconfirmed": false,
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "watch": [],
+   "id": "2026-12-22-0652-4"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+   "lat": 39.9,
+   "lon": 116.41,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Beijing, China",
+   "published": "2026-12-22T09:50:36Z",
+   "rank": 5,
+   "source": "CBC News",
+   "summary": "After the House sent the AI chip export bill to Trump, Beijing warned it will take countermeasures if the controls go ahead.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
+   "watch": [],
+   "id": "2026-12-22-0652-5"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+   "lat": 23.11,
+   "lon": -82.37,
+   "markers": [],
+   "place": "Havana, Cuba",
+   "published": "2026-12-22T01:42:32Z",
+   "rank": 6,
+   "source": "BBC News",
+   "summary": "A senior Democrat warned against any US invasion of Cuba as pressure on Havana's leaders builds toward a reported year-end deadline.",
+   "topic": "Cuba",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo",
+   "watch": [],
+   "id": "2026-12-22-0652-6"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+   "lat": 31.05,
+   "lon": 34.85,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-22T11:26:04Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Data leaks hit three Israeli digital service providers as AI-driven cyber threats grow, the Jerusalem Post reports.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-918981",
+   "watch": [],
+   "id": "2026-12-22-0652-7"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Palestinian Authority public debt reaches $17 billion as Israel withholds taxes over 'pay-for-slay'",
+   "lat": 31.9,
+   "lon": 35.2,
+   "markers": [],
+   "place": "Ramallah, West Bank",
+   "published": "2026-12-22T11:05:12Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "The PA's public debt has reached $17 billion while Israel withholds tax revenues over its 'pay-for-slay' payments.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919000",
+   "watch": [],
+   "id": "2026-12-22-0652-8"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Golan accuses Netanyahu, Ben-Gvir of fueling racism after pregnant woman targeted by Jerusalem mob",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-22T10:32:06Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Golan blamed Netanyahu and Ben-Gvir for fueling racism after a mob targeted a pregnant woman in Jerusalem.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918992",
+   "watch": [],
+   "id": "2026-12-22-0652-9"
   }
  ],
  "signs": [
@@ -10640,6 +10881,47 @@
    "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319",
    "watch": [],
    "id": "2026-12-21-1852-s2"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
+   "kind": "sign",
+   "lat": 47.84,
+   "lon": 35.14,
+   "markers": [],
+   "place": "Zaporizhzhia, Ukraine",
+   "published": "2026-12-22T06:54:00Z",
+   "rank": 1,
+   "source": "Yahoo News",
+   "summary": "Russia launched 154 drones overnight (114 downed) and six missile strikes on Zaporizhzhia Oblast; 7 killed and 71 injured nationwide over the past day.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-7-injure-065438001.html",
+   "watch": [],
+   "id": "2026-12-22-0652-s1"
+  },
+  {
+   "at": "2026-12-22T11:52:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-22-0652",
+   "digestLabel": "Tue Dec 22, 6:52 AM EST · Morning",
+   "headline": "4 arrested for throwing Molotov cocktail, rocks at police in riot blocking Jerusalem entrance",
+   "kind": "sign",
+   "lat": 31.79,
+   "lon": 35.2,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Rioters blocked the entrance to Jerusalem and attacked police with a Molotov cocktail and rocks; four were arrested.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance",
+   "watch": [],
+   "id": "2026-12-22-0652-s2"
   }
  ],
  "topics": [
