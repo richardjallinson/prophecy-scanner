@@ -292,11 +292,25 @@ SOFT = re.compile(r"\b(Hanukkah|Chanukah|menorah|candle[- ]lighting|festival|con
 
 # Off-topic stories that reach a topic list on one keyword: sport, celebrities, travel features, and crime
 # stories where a chatbot is only a detail (added Dec 20, 2026). Topic lists only.
-TOPIC_NOISE = re.compile(r"\b(Baja|rally raid|Dakar|Grand Prix|Formula (1|One)|F1|motor ?sport\w*|golf\w*|tennis|cricket|boxing|"
-                         r"wrestling|WWE|FIFA|World Cup|(Premier|Champions|Pro|Super) League|tournament|championship\w*|"
-                         r"Rihanna|Kardashian|Taylor Swift|Chalamet|SNL|Saturday Night Live|box office|album|Netflix|Oscars?|Grammys?|"
+TOPIC_NOISE = re.compile(r"\b(Baja|Rihanna|Kardashian|Taylor Swift|Chalamet|SNL|Saturday Night Live|box office|album|Netflix|Oscars?|Grammys?|"
                          r"red carpet|singing sands|mysterious sound|Chart of the Day|horoscope|quiz|"
                          r"suspect\w* (used|asked|consulted|searched)|home shooting)\b", re.I)
+# Sport, on every list (set by Richard, Dec 22, 2026). A sports story that is really news is kept: an attack on fans,
+# a boycott or ban, security, visas, a disaster, or anything about Trump.
+SPORT = re.compile(r"\b(rally raid|Dakar Rally|Grand Prix|Formula (1|One)|F1|motor ?sport\w*|golf(er|ers|ing)?|tennis|cricket\w*|"
+                   r"boxing(?! day)|boxer|wrestling|wrestler|WWE|UFC|FIFA|UEFA|World Cup|(Premier|Champions|Europa|Pro|Super) League|"
+                   r"EuroLeague|EuroBasket|NBA|WNBA|NFL|NHL|MLB|MLS|tournament|championships?|play-?offs?|semi-?finals?|quarter-?finals?|"
+                   r"Super Bowl|Stanley Cup|World Series|World Juniors|Olympics?|Paralympics?|Olympian\w*|hockey|basketball|baseball|"
+                   r"football(er|ers)?|soccer|rugby|volleyball|handball|quarterback|touchdown|goalkeeper|midfielder|striker|"
+                   r"coaching|head coach|exhibition game)\b", re.I)
+SPORT_NEWS = re.compile(r"\b(Trump|attack\w*|kill\w*|dead|dies|died|deaths?|bomb\w*|terror\w*|shooting|shot|gunm[ae]n|missiles?|drones?|war|"
+                        r"nuclear|hostages?|boycott\w*|ban|bans|banned|antisemit\w*|anti-semit\w*|protest\w*|riot\w*|sanction\w*|visas?|"
+                        r"security|police|arrest\w*|crash\w*|collapse\w*|stampede|crush|earthquake|evacuat\w*|refugees?|asylum)\b", re.I)
+SPORT_LINK = re.compile(r"/(sports?|olympics|football|soccer|hockey|nba|nfl|nhl|mlb)/", re.I)
+
+def is_sport(title, link):
+    return bool(SPORT.search(title) or SPORT_LINK.search(link)) and not SPORT_NEWS.search(title)
+
 # Yahoo sections that are not news
 YAHOO_SOFT = re.compile(r"^yahoo (lifestyle|life|sports?|entertainment|autos|style|movies|celebrity|creators|shopping|tech)\b", re.I)
 NOT_TEMPLE = re.compile(r"Aqsa (Flood|Martyrs)|Al-Aqsa (Flood|Martyrs)|Tufan al-Aqsa", re.I)
@@ -354,6 +368,8 @@ def collect(feeds, must=None, skip=None, title_only=False, drop=None, per_source
             if title_only and (NON_LATIN.search(title) or NON_LATIN.search(gsrc)):
                 continue
             if drop and drop.search(title):
+                continue
+            if is_sport(title, link):
                 continue
             if skip and skip.search(title):
                 continue
