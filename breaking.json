@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:37:57Z",
+ "updated": "2026-12-22T11:53:42Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -102,6 +102,30 @@
  ],
  "world": [
   {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T11:42:30Z",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+  },
+  {
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+   "source": "BBC News",
+   "published": "2026-12-22T11:40:09Z",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
+  },
+  {
+   "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+   "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+   "source": "CBS News",
+   "published": "2026-12-22T11:39:56Z",
+   "summary": "Iran's top security officials has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/6b94c2bf-031b-4af6-b78f-60d9ed34166b/thumbnail/1200x630/da0d7dbfc6e971d2c1eb81eed217f845/gettyimages-2310447349.jpg"
+  },
+  {
    "title": "Vampire novelist accused of inspiring woman's murder is arrested",
    "url": "https://www.cbsnews.com/news/vampire-novelist-accused-inspiring-woman-murder-arrested-mexico/",
    "source": "CBS News",
@@ -110,20 +134,20 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/06addb28-b454-4441-b4b2-43ce5c1cad38/thumbnail/1200x630g2/d4312c93e2f49948b24bbfc3b3f30bb4/mexico-screenshot-2026-12-22-061732.png"
   },
   {
-   "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
-   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
-   "source": "ABC News",
-   "published": "2026-12-22T10:46:18Z",
-   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20",
-   "image": "https://s.abcnews.com/images/International/wirestory_53b80040ca7fe4bf36746ecf25e2bfe8_16x9_1600.jpg"
-  },
-  {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
    "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
    "source": "CBC News",
    "published": "2026-12-22T09:50:36Z",
    "summary": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
    "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B"
+  },
+  {
+   "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
+   "source": "ABC News",
+   "published": "2026-12-22T10:46:18Z",
+   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20",
+   "image": "https://s.abcnews.com/images/International/wirestory_53b80040ca7fe4bf36746ecf25e2bfe8_16x9_1600.jpg"
   },
   {
    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
@@ -139,30 +163,6 @@
    "source": "AP News",
    "published": "2026-12-22T10:30:00Z",
    "summary": ""
-  },
-  {
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-   "source": "BBC News",
-   "published": "2026-12-22T09:13:47Z",
-   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
-  },
-  {
-   "title": "Singapore jails man who punched passenger for reclining seat on flight",
-   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
-   "source": "BBC News",
-   "published": "2026-12-22T09:11:43Z",
-   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"
-  },
-  {
-   "title": "Mexico warns against military action in Cuba amid U.S. pressure",
-   "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
-   "source": "CBS News",
-   "published": "2026-12-22T08:14:16Z",
-   "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
   },
   {
    "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
@@ -187,6 +187,14 @@
    "published": "2026-12-22T03:14:00Z",
    "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jens-frederik-nielsen_7439681.jpg?20261222034338"
+  },
+  {
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "trump": [
@@ -297,6 +305,14 @@
    "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no "
   },
   {
+   "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+   "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+   "source": "CBS News",
+   "published": "2026-12-22T11:39:56Z",
+   "summary": "Iran's top security officials has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/6b94c2bf-031b-4af6-b78f-60d9ed34166b/thumbnail/1200x630/da0d7dbfc6e971d2c1eb81eed217f845/gettyimages-2310447349.jpg"
+  },
+  {
    "title": "Netanyahu escalates feud with Eisenkot, Liberman over alleged cancellation of Iran strike",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
    "source": "Jerusalem Post",
@@ -313,10 +329,24 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_722,w_1024/751800"
   },
   {
+   "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2oyWGI0Vml0SjNVcnBVd1BnR3JRY1l3MElfai14WmpWLUVhbjdqR2pWX3ZmTmxKdnUycjVwWFctaU1UYm9oS3p0Z3Q3dU95MTJBTy03N29PYUhEVWJCT2NDLUV0cUMzSjhpUUhMbmp2WVVZV2l5VGVGT1p3WlFwWTAyTUtQSjN3N01ocHRlbnlqeWtaY0lLcVVsWUZsblU2UUhBbjRBSS1WTncta3Z1SWM0dllIMGlxSzhVTDBrU2tzSDdoYzRTR09aZzXSAdIBQVVfeXFMT2syZmRfM3BrWElTVjlFazlGRkwzbnlweWd3SEtnMjZ3VGp6REh1cTc2WTBjZV91VDdBcUlzdHBQaUNXeVE4STlIeERmcGo2YXYtZGFEYWNORDNjSnBEc3hncVlxX3Z2LXNpU21TVFp6d09Bb3E1elc1Y1dZRjFObmh0cWhUOHRrOW50R3Mza2h0VmtNakxiM1JZN1pCdTFZVVNlQkpLWmxKdHJpQWE4Zi04STAza1NnSHpNcVpOVWF6RW1FX20xTGxvWXdhajF3U29B",
+   "source": "Al Arabiya",
+   "published": "2026-12-22T09:44:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran security chief vows revenge for ‘assassinations’",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW5mSndtdENzaU5mUVlKOC1IeHFzd0JhajhMYktJR0poUWNXdlp5UVFuZEo5MkttS1EzQUtLUkppWklLUEFxZG5sUkpkZ2tmVVk2Y3lSSnJ2N05ZcUhNbWFBcVZWV1pRZGlvOVVkaGEtVllRc3dCeDRfSUFGZFUwZDNEXzFGLURqY0hEVW5BSmxEVFcyOW4tQTdDcGZKS0toNGNjejNpYkNYRzFRcjJoZDB4bHo5TUVVNU82U2tzb9IBxAFBVV95cUxObm0tQTdlNWRtN0lWLWp2UmJwTGdQMTYzY0U4MFhYS2MyQ21ROWdJNTQ3bC0zRnJOT2Rtc1dJandlblk5ZnlweXpzTzczZC0yR1hrbXVmVHo3MWVCQnlvTWtLcDliczdCLUVWRlhEVUxIYVprT2VIc1VHNHBmYVRMam1QbE5INTJ4R3VobnZLSzA5cjRXUEdpM2sydkF2c043STBaWDhUZXcwMjk2RG1xQk50a3VYWUpqeG5ubjZkM2dySjMx",
+   "source": "Al Arabiya",
+   "published": "2026-12-22T09:05:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
-   "published": "2026-12-22T07:15:00Z",
+   "published": "2026-12-22T07:21:36Z",
    "summary": ""
   },
   {
@@ -349,28 +379,6 @@
    "source": "Arab News",
    "published": "2026-12-21T21:56:08Z",
    "summary": ""
-  },
-  {
-   "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
-   "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
-   "source": "Sky News",
-   "published": "2026-12-21T16:51:00Z",
-   "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
-  },
-  {
-   "title": "Iran says it shot down a US military drone over Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2wybS1VSkwtVW8yZkcyXzRWaG9BMHFRMkNCSFFBZWtzTFdLYmZzVGI0WXlic0U1TWhTRnVuQjExUjV3bWZvbGVEV0oxLVJLd2szMWdSaVR4RUlKeEluNmhtQmMtMUZzMmRORk14RlNlTW42eWdlU1VoZGlMSW5rM2pvalNuaHNtMUtneUg3SkhXWW9obGR2dTlyQXFaLTFE",
-   "source": "Arab News",
-   "published": "2026-12-21T16:36:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
-   "source": "DW",
-   "published": "2026-12-21T13:36:00Z",
-   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   }
  ],
  "saudi": [
@@ -527,7 +535,7 @@
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
-   "published": "2026-12-22T07:15:00Z",
+   "published": "2026-12-22T07:21:36Z",
    "summary": ""
   },
   {
@@ -599,6 +607,16 @@
    "summary": ""
   },
   {
+   "title": "Kushner tells Europe to agree security deal with Russia before US guarantees Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2s4MFMzVklESnVGUW5uUkgyVEh5RTltY3YtbFVSTlVVNk9ubnkxcnZPcWtfMmdfQWZSUkppcHctRmJWOS1qTEdzTjg0VjluaTNxQW1JTm1LdFp0NE1kbXo1a1cxeE1oTUdWa3dZLXNqOEY5eFFublRaUk1vSmpqb1lKT1NWUTJSbmxIOVRXNmdjUGhKT0ZyeEJSUQ",
+   "source": "Yahoo",
+   "published": "2026-12-22T10:51:16Z",
+   "summary": "",
+   "also": [
+    "Politico"
+   ]
+  },
+  {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
    "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
    "source": "CBC News",
@@ -611,6 +629,13 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
    "source": "AP News",
    "published": "2026-12-22T10:30:00Z",
+   "summary": ""
+  },
+  {
+   "title": "China threatens 'countermeasures' over US chip restrictions",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkpKdENiVWVqVG9aeHZUTjg3SlIxaGFRU05STG5DUkw0TkNNVGZIWnJRaDhoYVhmdHRDRXEtWHVUaEFUNnFOZC1HS1owX0tjNXVWRkRxQVQzNlZiWEZYQW1HaWJMT0ZROU83S182U0R6TC03aXpJQ1BmM1E5WmFQencyUUhERk9CbmpBdFF5MVVDa3RyUWc",
+   "source": "Yahoo",
+   "published": "2026-12-22T09:37:09Z",
    "summary": ""
   },
   {
@@ -635,24 +660,10 @@
    "summary": ""
   },
   {
-   "title": "China threatens 'countermeasures' over new US chip restrictions",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkpKdENiVWVqVG9aeHZUTjg3SlIxaGFRU05STG5DUkw0TkNNVGZIWnJRaDhoYVhmdHRDRXEtWHVUaEFUNnFOZC1HS1owX0tjNXVWRkRxQVQzNlZiWEZYQW1HaWJMT0ZROU83S182U0R6TC03aXpJQ1BmM1E5WmFQencyUUhERk9CbmpBdFF5MVVDa3RyUWc",
-   "source": "Yahoo",
-   "published": "2026-12-22T07:21:00Z",
-   "summary": ""
-  },
-  {
    "title": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmNhS0Q3bVNrRjNXUDJzb0k0RktzVkZKNlRDMnRPZ3M2MVptaHJYUklzNDJEQVVma0RxRkg2d1JCelZCLXdYSEFBb19BU04tczhOUG04WU1yaFpqQWZpVmJFam1qY1NHWVdYVU1ybmU4WHI0emNfcUdiZVFoSks0RWpWbw",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-22T07:10:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Fact Check: FAKE Photo Shows Sergey Lavrov Taking A Selfie With Elon Musk Holding Up a V Sign -- Created With OpenAI Tools",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGxkRmdzRlcxdUZVNzFhRVBXZ2ROQXN1RUlEck9YM3FKWDRTS0ZkUWtwZ1I2LVJzbDB3TTk4Q0tUNzRfRVlNX3VDajA0Y09uLTdDNDZieXRVVUd6bHdNVlFWODMwQ2hkaTdvN3h5dEdjLVhxYU4xU3dCRXNnMFNUcFJ0MnhkUlB1TTZEeQ",
-   "source": "Yahoo",
-   "published": "2026-12-22T07:08:00Z",
    "summary": ""
   },
   {
@@ -676,7 +687,7 @@
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
-   "published": "2026-12-22T06:54:51Z",
+   "published": "2026-12-22T11:42:30Z",
    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
    "also": [
@@ -706,7 +717,7 @@
    "title": "Factbox-AI giants seek to shape US rules ahead of Democratic takeover of Congress",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVdPenctME4zbUtsWWxRLXNMMzJHc25ablYtM2U0YURwdUhtS01tQ0lseTgwTXlydFhybTB6cmpJS1haLTlUMlNQWHlUc2FVSmNtUlRhQURPUFNuOU5tVGlYaWVYd3NfRUtoWUQzenJQNVBUYmNNSjlXWHN3d2hFT1duOGtoR1pGcDZRbC15bjl4Zw",
    "source": "Yahoo",
-   "published": "2026-12-22T11:04:18Z",
+   "published": "2026-12-22T11:09:52Z",
    "summary": ""
   },
   {
@@ -823,7 +834,6 @@
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
-  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
   "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
  ],
  "notes": {
@@ -1546,11 +1556,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-22T11:37:57Z",
+ "hazardsAt": "2026-12-22T11:53:42Z",
  "warnings": [],
- "checked": "2026-12-22T11:37:57Z",
+ "checked": "2026-12-22T11:53:42Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=+(site:english.alarabiya.net)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
