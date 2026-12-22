@@ -3,6 +3,13 @@
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
+// Saves the pictures with 256 colours, about 80% smaller with no visible difference, so each scan adds far less to
+// the repository. Needs Python's Pillow (pip install pillow); without it the full-size pictures are kept.
+function shrink(files) {
+  const py = 'import sys, os\nfrom PIL import Image\nfor f in sys.argv[1:]:\n    t = f + ".tmp"\n    Image.open(f).convert("RGB").quantize(256).save(t, format="PNG", optimize=True)\n    os.replace(t, f) if os.path.getsize(t) < os.path.getsize(f) else os.remove(t)\n';
+  try { require('child_process').execFileSync('python3', ['-c', py, ...files], {stdio: 'pipe', timeout: 60000}); }
+  catch (e) { console.error('pictures kept at full size; to shrink them: pip install pillow'); }
+}
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
 const r = (data.readings || []).filter(x => x.at && !isNaN(Number(x.reading))).sort((a, b) => String(a.at).localeCompare(String(b.at)));
 if (!r.length) { console.error('no readings'); process.exit(1); }
@@ -45,5 +52,6 @@ const hash = '#' + encodeURIComponent(JSON.stringify(info));
     }
   }
   await b.close();
+  shrink(['meter.png', 'meter-og.png'].map(f => path.join(root, f)));
   console.log('rendered', lean.pct, lean.label, delta, since, days, count.label);
 })();

@@ -699,8 +699,9 @@ UNREST_WORDS = re.compile(r"\b(riot\w*|rioters?|protest(s|ers|ors)?|demonstrat(i
                           r"defy (a )?ban\w* on protest\w*)\b", re.I)
 UNREST_SKIP = re.compile(r"\b(diplomatic protest|lodged? a protest|protested (the|a) (call|decision|ruling|penalty)|"
                          r"in protest at the|football|soccer|match|fans)\b", re.I)
-_DEMONYMS = {"France": ["French"], "United Kingdom": ["British", "UK", "Britain", "England", "London"],
-             "United States of America": ["US", "U.S.", "American", "Washington"], "Germany": ["German", "Berlin"],
+_DEMONYMS = {"France": ["French", "Paris"], "United Kingdom": ["British", "UK", "Britain", "England", "London"],
+             "United States of America": ["US", "U.S.", "American", "Washington", "New England", "New Mexico", "Atlanta",
+                                          "New York", "Los Angeles", "Chicago", "Minneapolis", "Portland"], "Germany": ["German", "Berlin"],
              "Israel": ["Israeli", "Tel Aviv", "Jerusalem"], "Iran": ["Iranian", "Tehran"], "Turkey": ["Turkish", "Türkiye", "Istanbul", "Ankara"],
              "Russia": ["Russian", "Moscow"], "China": ["Chinese", "Beijing", "Hong Kong"], "Serbia": ["Serbian", "Belgrade"],
              "Georgia": ["Georgian", "Tbilisi"], "Kenya": ["Kenyan", "Nairobi"], "Pakistan": ["Pakistani"], "India": ["Indian"],
@@ -733,6 +734,28 @@ def _countries():
     out.sort(key=lambda c: -len(c[0]))
     return out
 
+_US_GEORGIA = re.compile(r"\b(Atlanta|Savannah|Augusta|Athens, Georgia|Kemp|ICE|sheriff|governor|state troopers?)\b")
+_NOT_PLACES = re.compile(r"\b(Michael|Jim|Vernon|Bella) Jordan\b", re.I)
+
+def _unrest_country(title, countries):
+    """The country a headline's unrest is in. A place that follows "in", "across", "near" and so on wins
+    ("protesters rally in London over US strikes" is the UK); otherwise the first country named."""
+    t = _NOT_PLACES.sub(lambda m: " " * len(m.group()), title)
+    us_georgia = bool(_US_GEORGIA.search(t))
+    found = []
+    for c in countries:
+        for p in c[1]:
+            for m in p.finditer(t):
+                if c[0] == "Georgia" and us_georgia:
+                    continue
+                located = re.search(r"\b(in|across|at|near|outside|through|throughout|around)\s+(the\s+|central\s+|downtown\s+)?$", t[:m.start()], re.I)
+                found.append((m.start(), m.end(), bool(located), c))
+    # "England" inside "New England", or "Mexico" inside "New Mexico", is not a separate place
+    found = [f for f in found if not any(g[0] <= f[0] and f[1] <= g[1] and g[1] - g[0] > f[1] - f[0] for g in found)]
+    if not found:
+        return None
+    return min(found, key=lambda f: (not f[2], f[0]))[3]
+
 def unrest_pins(hours=48):
     cut = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)
     countries = _countries()
@@ -750,7 +773,7 @@ def unrest_pins(hours=48):
                 continue
             if when < cut:
                 continue
-            hit = next((c for c in countries if any(p.search(t) for p in c[1])), None)
+            hit = _unrest_country(t, countries)
             if not hit:
                 continue
             name, _, lat, lon = hit
@@ -846,6 +869,22 @@ def meteoalarm_warnings():
                         "url": "https://meteoalarm.org/", "source": "MeteoAlarm (live)"})
     return out
 
+def _tsunami_level(title, text):
+    """"warning", "advisory", "watch" or "threat" when a bulletin says one is in force; otherwise None.
+    The name "Tsunami Warning Center" is not a warning, and a cancelled warning is over."""
+    text = re.sub(r"\s+", " ", html.unescape(text).lower())
+    text = re.sub(r"tsunami warning (cent(er|re)s?|system)", " ", text)
+    if re.search(r"\btest\b", title.lower()):
+        return None
+    if re.search(r"\bcancel", text) and not re.search(r"\b(remains?|still|continues?) in effect\b", text):
+        return None
+    m = re.search(r"category: ?(warning|advisory|watch)\b", text)   # the bulletin's own label settles it
+    if m:
+        return m.group(1)
+    if re.search(r"\bno (tsunami )?(threat|danger|warning|advisory|watch)\b|\bnot expected\b|information statement", text):
+        return None
+    return next((w for w in ("warning", "advisory", "watch", "threat") if ("tsunami " + w) in text), None)
+
 def tsunami_warnings():
     out, seen = [], set()
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -858,9 +897,7 @@ def tsunami_warnings():
             title = (e.findtext(_ATOM + "title") or "").strip()
             summ = re.sub(r"<[^>]+>", " ", ET.tostring(e.find(_ATOM + "summary"), encoding="unicode") if e.find(_ATOM + "summary") is not None else "")
             text = (title + " " + summ).lower()
-            if "no tsunami threat" in text or "no threat" in text or "information statement" in text or "test" in title.lower():
-                continue
-            level = next((w for w in ("warning", "advisory", "watch", "threat") if ("tsunami " + w) in text), None)
+            level = _tsunami_level(title, text)
             if not level:
                 continue
             upd = (e.findtext(_ATOM + "updated") or "").strip()

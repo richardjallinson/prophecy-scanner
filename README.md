@@ -35,6 +35,7 @@ The scans keep their data in the private Prophecy Scanner page on claude.ai
    `data/meter/readings`, `data/meter/headlines`, `data/scanner/topics`, `data/scanner/dates`, `data/scanner/weekly`.
 2. In a clone of this repository:
    ```
+   pip install pillow   # once per machine; makes the pictures about 80% smaller
    python3 tools/export.py EXPORT > data.json
    node tools/render.js
    git add data.json meter.png meter-og.png

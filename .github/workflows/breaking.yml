@@ -26,6 +26,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           end=$((SECONDS + 330 * 60))
           while true; do
+            # Start each check from the newest files, so a corrected script or new scan is used at once,
+            # even when the last check failed. If GitHub can't be reached, carry on with the files here.
+            if git fetch -q --depth=1 origin main; then git reset -q --hard origin/main; else echo "$(date -u +%H:%M) could not get the newest files"; fi
             if python3 tools/breaking.py > /tmp/breaking.json; then
               for i in 1 2 3; do
                 git fetch -q --depth=1 origin main && git reset -q --hard origin/main
