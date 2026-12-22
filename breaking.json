@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:23:15Z",
+ "updated": "2026-12-22T17:38:53Z",
  "items": [
   {
    "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
@@ -10,6 +10,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751791"
   },
   {
+   "title": "Netanyahu’s push to strike Iran became a political move when he left office - analysis",
+   "url": "https://www.jpost.com/israel-news/article-919040",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T17:32:24Z",
+   "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747982"
+  },
+  {
    "title": "Nine reported killed in southern Lebanon as IDF retaliates for Hezbollah drone launches",
    "url": "https://www.ynetnews.com/article/bykok7noze",
    "source": "Ynet",
@@ -18,7 +26,7 @@
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
   },
   {
-   "title": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests",
+   "title": "Arab Israelis live in fear after attacks that followed pro-Netanyahu protests",
    "url": "https://www.jpost.com/israel-news/article-919039",
    "source": "Jerusalem Post",
    "published": "2026-12-22T16:49:35Z",
@@ -69,14 +77,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751882"
   },
   {
-   "title": "Hezbollah-affiliated lawyers defend Christian cafe owner who levied 'Zionist' accusations at PM",
-   "url": "https://www.jpost.com/middle-east/article-919031",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T15:21:45Z",
-   "summary": "Samah Fares Itani, owner of the Galilee Cafe in downtown Beirut, was recorded joining chants during protests by Hezbollah supporters in her neighborhood, attacking \"supporters of the Jewish state.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1872/751884"
-  },
-  {
    "title": "Bucking official transplant list, Jewish settler donates kidney to 4-year-old Palestinian girl",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHNPdGpXS3J4UmxKcnFjTEplck5EOFFWeDhPRWZWYmNpWllvd3J5NTJRV1plTWNQNVhqNkp4R3N1V1NRYVNXeFRObDBGam81YUxudjRkWm9Pczl1OEVkVnVpSUFIMDJyY2NBa0dXSkxoYmdoLVdoOEtZQ0huWERoVzlfSFh1dnFWUFhOVWtXMmhTVm1EczluMDVDSEJrZEZ4bVI4bXl5bUtlQ2M4bjJsU2thYzBYQU9FbVl5MXlGZmdHQQ",
    "source": "Times of Israel",
@@ -100,20 +100,28 @@
  ],
  "world": [
   {
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-   "source": "BBC News",
-   "published": "2026-12-22T17:11:51Z",
-   "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg"
+   "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
+   "url": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+   "source": "ABC News",
+   "published": "2026-12-22T15:51:19Z",
+   "summary": "Authorities thwarted a potential arson attack on a company in Germany that manufactures components for drones used in Ukraine, and arrested two people in connection with the plot",
+   "image": "https://s.abcnews.com/images/International/wirestory_e81cdca79a157752ec4224092a7be670_16x9_1600.jpg"
   },
   {
-   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
    "source": "BBC News",
-   "published": "2026-12-22T17:17:06Z",
-   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
+   "published": "2026-12-22T17:38:10Z",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
+  },
+  {
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+   "source": "BBC News",
+   "published": "2026-12-22T17:24:24Z",
+   "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg"
   },
   {
    "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
@@ -124,30 +132,19 @@
    "image": "https://static.dw.com/image/80274305_6.jpg"
   },
   {
-   "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
-   "source": "AP News",
-   "published": "2026-12-22T16:55:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-   "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
-   "source": "ABC News",
-   "published": "2026-12-22T14:40:56Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says that Ukraine has successfully used its homemade FP-7 ballistic missile to hit a Russian military target",
-   "image": "https://s.abcnews.com/images/International/wirestory_6780ecf6eed37dc81bbe8c2d88cee46b_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
    "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800",
    "source": "DW",
    "published": "2026-12-22T16:42:00Z",
    "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
    "image": "https://static.dw.com/image/80013741_6.jpg"
+  },
+  {
+   "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr",
+   "source": "AP News",
+   "published": "2026-12-22T17:25:00Z",
+   "summary": ""
   },
   {
    "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
@@ -158,20 +155,19 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   },
   {
+   "title": "Iran grants women motorcycle licenses for the first time",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDktTTc5VndTUWV2Tk5NOUUxTlJxV013cUQ3ZzJaSnBIQjJVY1ZLMkhrMmcyZ3JVZVdUZjV4OW4xTTJoVGsydFJsT3JCX2hhbGo1Qjh0aFNFX2JkT0EtYmhQVkIyRnpTVHpjN2tDR2pwZVVteXAzdUhfUnRZSEoxMjVpTlVGcWhZdlpralJHa1VpNXB5c0VKdm53",
+   "source": "CNN",
+   "published": "2026-12-22T16:59:00Z",
+   "summary": ""
+  },
+  {
    "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
    "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520",
    "source": "CBC News",
    "published": "2026-12-22T15:57:41Z",
    "summary": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a…",
    "image": "https://i.cbc.ca/ais/e8a59eb3-8c7f-4b39-a4ca-e6ea3a61f89f,1797951905421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C310%2C5472%2C3078%29%3B"
-  },
-  {
-   "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
-   "url": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
-   "source": "ABC News",
-   "published": "2026-12-22T15:51:19Z",
-   "summary": "Authorities thwarted a potential arson attack on a company in Germany that manufactures components for drones used in Ukraine, and arrested two people in connection with the plot",
-   "image": "https://s.abcnews.com/images/International/wirestory_e81cdca79a157752ec4224092a7be670_16x9_1600.jpg"
   },
   {
    "title": "Kushner says Europe must make security compromise with Russia",
@@ -207,10 +203,10 @@
    "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
    "also": [
+    "AP News",
     "CBS News",
     "NBC News",
-    "NPR",
-    "CBC News"
+    "NPR"
    ]
   },
   {
@@ -225,13 +221,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
    "published": "2026-12-22T16:55:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ",
-   "source": "Politico",
-   "published": "2026-12-22T16:20:00Z",
    "summary": ""
   },
   {
@@ -297,6 +286,14 @@
    "published": "2026-12-18T13:08:51Z",
    "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
+  },
+  {
+   "title": "Alleged China spy Alice Huang 'to be charged soon'",
+   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
+   "source": "Sky News",
+   "published": "2026-12-17T14:34:00Z",
+   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -309,23 +306,34 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698"
   },
   {
+   "title": "Netanyahu’s push to strike Iran became a political move when he left office - analysis",
+   "url": "https://www.jpost.com/israel-news/article-919040",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T17:32:24Z",
+   "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747982"
+  },
+  {
+   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+   "source": "CBS News",
+   "published": "2026-12-22T16:36:58Z",
+   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
+  },
+  {
+   "title": "Iran grants women motorcycle licenses for the first time",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDktTTc5VndTUWV2Tk5NOUUxTlJxV013cUQ3ZzJaSnBIQjJVY1ZLMkhrMmcyZ3JVZVdUZjV4OW4xTTJoVGsydFJsT3JCX2hhbGo1Qjh0aFNFX2JkT0EtYmhQVkIyRnpTVHpjN2tDR2pwZVVteXAzdUhfUnRZSEoxMjVpTlVGcWhZdlpralJHa1VpNXB5c0VKdm53",
+   "source": "CNN",
+   "published": "2026-12-22T16:59:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
    "source": "AP News",
    "published": "2026-12-22T16:55:00Z",
    "summary": ""
-  },
-  {
-   "title": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict",
-   "url": "https://www.jpost.com/international/article-919030",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T15:59:31Z",
-   "summary": "Hegseth is expected to address the financial implications of the war, as well as the cost in US military lives, civilian casualties, and weapons stockpiles.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/751878",
-   "also": [
-    "CBS News",
-    "Times of Israel"
-   ]
   },
   {
    "title": "What is the crux of Netanyahu, Eisenkot battle about war with Iran? - analysis",
@@ -347,19 +355,20 @@
    ]
   },
   {
+   "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+   "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+   "source": "Sky News",
+   "published": "2026-12-21T16:51:00Z",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
+  },
+  {
    "title": "Iran-US conflict: Will tensions escalate again in 2027?",
    "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
    "source": "DW",
    "published": "2026-12-22T14:39:00Z",
    "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
    "image": "https://static.dw.com/image/80148568_6.jpg"
-  },
-  {
-   "title": "Netanyahu vows to appear with Katz, former aides at Knesset hearing on disputed Iran strike plan",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRmFSQ2dsalVrUTE5ZVl0aDJoQW1aSTJsVVFOOXp3X0hXSTV1Y0xxT2RzSXpNOHZOWURXZHpJdmRuekp2emJhV293MlpoRDBGeTZLbkdZcjVEM0loVloxZWF2ckY5RHhHbmRCY2M5X0dUaUdJalUyR0MtNWVyME55TU5zRmQzM0hsc1N1MFN2Q3haVmo2ZXVwZmJ5QTlMa01yY0VfSDM2X3dCOVk2NWljMjVDNTVvanU1RFNZVllhWUMwdHZSTU9xS191Qms1Q3hYSzNpN0h0Mlo",
-   "source": "Times of Israel",
-   "published": "2026-12-22T14:56:43Z",
-   "summary": ""
   },
   {
    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
@@ -384,20 +393,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGtFelZQRGxibHNTS25zNmdLVEFZZERfMXUteXhIcy1FN1VrQ1RwZzZFUGw2Y1NyVmc3MFVteEY1RWtPMlpRbmRkWHZUNngwUmdRREZkYl9zNFA4NDFkUnV6SFp2WlFDZEM4blkyZVBqSExoSklLLXZpVURLRG9SYWtTaw",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-22T12:50:13Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran says US behind ‘terrorist’ killings in Iraq, vows revenge",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW5mSndtdENzaU5mUVlKOC1IeHFzd0JhajhMYktJR0poUWNXdlp5UVFuZEo5MkttS1EzQUtLUkppWklLUEFxZG5sUkpkZ2tmVVk2Y3lSSnJ2N05ZcUhNbWFBcVZWV1pRZGlvOVVkaGEtVllRc3dCeDRfSUFGZFUwZDNEXzFGLURqY0hEVW5BSmxEVFcyOW4tQTdDcGZKS0toNGNjejNpYkNYRzFRcjJoZDB4bHo5TUVVNU82U2tzb9IBxAFBVV95cUxObm0tQTdlNWRtN0lWLWp2UmJwTGdQMTYzY0U4MFhYS2MyQ21ROWdJNTQ3bC0zRnJOT2Rtc1dJandlblk5ZnlweXpzTzczZC0yR1hrbXVmVHo3MWVCQnlvTWtLcDliczdCLUVWRlhEVUxIYVprT2VIc1VHNHBmYVRMam1QbE5INTJ4R3VobnZLSzA5cjRXUEdpM2sydkF2c043STBaWDhUZXcwMjk2RG1xQk50a3VYWUpqeG5ubjZkM2dySjMx",
-   "source": "Al Arabiya",
-   "published": "2026-12-22T09:05:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran security chief vows revenge for ‘assassinations’",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDdNSWZudnk3R2RLSEdhZndweDIyYTAyT3pjWlBiODRhOHpUY1hvci1UV3JpV3daYXExM2RLQVlxT0tpdlZVYUFnSUFROXpydnJvRXNXUUNUdE9JT2NubDkwd2thTWZnX2JaZFI4V1hwdmRNRW93Qi0wOURCRklaZnZnNnljUVB3eTFHU1dOOTdYS3IxT0xSSEtXSWc",
-   "source": "Arab News",
-   "published": "2026-12-22T07:19:33Z",
    "summary": ""
   }
  ],
@@ -477,6 +472,7 @@
    "published": "2026-12-22T14:22:48Z",
    "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
    "also": [
+    "AP News",
     "CNN"
    ],
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg"
@@ -612,6 +608,13 @@
    "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B"
   },
   {
+   "title": "China Industrial and Humanoid Robotics Assessment Examines Automation Supply Chains, Factory Validation and the Path from Humanoid Trials to Commercial Deployment",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2hZTzlMTGVqSVBGcWZLQS1MeW16ZlhKZzFiY0tUdWcxc042dThzSTUwUWZoSE8xalBTVmZkMUJtVGlwSEdZVXNnU1o2M1ZRRWFfS3gxMXVqZ0V6WDYtcG1FRldsR0RZRThFQ3NONGFsQURnYmI4Q0xnSFVieS00c19kOGxMZTllNlZMQUV6bFNtZEhhLWM5dkpB",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-22T17:18:00Z",
+   "summary": ""
+  },
+  {
    "title": "‘False news, nonsense!’ Russian Ambassador questions US intelligence on Serbia explosion",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONV9UNFFtWGI2VTRRWjdpbkJ2aERFclh4a2Z6MTZYcHExQzY2Q2tLRXBkZ1RsZ0w0NkkzMzNCOEZGOENBcWFsbE5BYlQtTE9SVkttdFVObFhtRDRpZVJLU3BkczMzNTRkQUpRNUNHUVFjTmlHNktmejF1d1I5WUN3ZXRBMXhkZkVLWE5QYTNFS3dJazB1VWFNTFBoRmtqNTh2SXBLVk5LQ0k1bW9GVktkeGdCNjlXTHBpS2xZcl80NGJBejEzd0lzWHp2bkZPSWZOY29DU0FMNkdoallzbTJrVU9R0gHnAUFVX3lxTE45bzA5ZGFFN003RXpyNHo4SGtXUzJXeDZzVkFnTlNfMG9IZElvMFJaempTZ0FIaXluQk5uNXBGU1puWjdaZHlxXzBfd2ZjeEV4ZUZhaDJaSTVQeGU0VVJ3SGR2V0I5SEd6cmw5MFBLUFZNU1hZZHpFN0FQb25IYU5PMjloTndDNm9QM3AxSzdBc05mQ2JEcmVCcU1qSm1PYlJhLVEwZmtuUzJtdzVXN0RYWUtrdjQzSEVGbGJIajA4OEV2ei1NeDlfdFFMblVUZVFnSm5PWkM1bFJiYmpPNWlOWE55VUxidw",
    "source": "Al Arabiya",
@@ -671,6 +674,14 @@
    "summary": ""
   },
   {
+   "title": "Dumplings and ancient traditions mark the winter solstice in northern China",
+   "url": "https://abcnews.com/International/wireStory/dumplings-ancient-traditions-mark-winter-solstice-northern-china-139116627",
+   "source": "ABC News",
+   "published": "2026-12-22T14:40:58Z",
+   "summary": "Shi Xiangdong's restaurant in Beijing expects to sell at least 10,000 dumplings on Tuesday",
+   "image": "https://s.abcnews.com/images/International/wirestory_5d3b0d249fa66906a08b5f2b13c974a2_16x9_1600.jpg"
+  },
+  {
    "title": "China and EU criticise US move to restrict AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
@@ -685,20 +696,6 @@
    "published": "2026-12-22T14:15:55Z",
    "summary": "Congress passed sweeping measures Monday to control AI chip exports amid Jensen Huang's affairs with foreign nationals. Nikole Killion reports.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/d93ed222-4dc4-4cba-8036-c2f954ea2ccb/thumbnail/1200x630/03430f531bf3f6e5fc1c9e31bc08edbc/cbsn-fusion-congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china-thumbnail.jpg"
-  },
-  {
-   "title": "China New Energy Commercial Vehicle 800-1000V High-Voltage Platform Research Report 2026: Sales Projected at 1.12 Million Units, Profiling Sany, BYD, Sinotruk & 26 Other Key Players",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnZkNnY0RlNXRURjTGNKenFfVlpoOG9MbzBxNXRIWHFEbHVaNWl6ejNoc0ZtTG5RZnBJemw2UlMxWDFuUWsxSFMtY1FGVUprckpFU3dvMzJxanZNSFFqbUtUREw3ZDJKeEpwVWNzTVJ6Z2taVHVlQmY2WHJhUnp2ZzBGY2FaLVlsWnUybg",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T14:33:00Z",
-   "summary": ""
-  },
-  {
-   "title": "China Charging Infrastructure and Supercharging Battery Report 2026: BYD Runs 7,018 Flash Charging Stations as Megawatt Charging and 5C+ Batteries Spread, Profiling CATL, Huawei, BYD & Other Key Players",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHM0cHcweEc1RmRRLTltbXl1RHNKNHpHZXNicGRXNDUtamV0MUt3YWlRUGlpejc2aXpqZDZWUkdhQ0d5UUloUjJSdk1Ca0hTb3RoVTh5d2VVMU5CNmlqQmVWQllrd3FoUjVzQUJocjlGbDFZRW1YTmM2eGlYYUl0QzNWdG5Melpxa040azQ5SUVQbWlpVkQzZnZhU1psMkhqTmc",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T14:20:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -735,13 +732,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3pTSmZGdjZFOHE0OWMxWTc5ZTJOdWVCUjJvYmxMTTNSZ21yZnlWSDRURWl6UndicEZHcFY0ZXZqY3dGeDNZeVFOZUREaGRXaHVUYkc5UFI0TWlKbnBYVDRpNlA1YW5JZkNYaEhaa2NjNnF2UTl2YS1IYVZjMjRwVUxYSUREUnNFb0ZHN1BVUzBaZkdWc3doSVAwZElXYWJXanc",
    "source": "Yahoo Finance UK",
    "published": "2026-12-22T15:37:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
-   "source": "Yahoo Finance",
-   "published": "2026-12-22T15:28:14Z",
    "summary": ""
   },
   {
@@ -793,6 +783,13 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA",
    "source": "AP News",
    "published": "2026-12-22T14:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDM5SUtTZjdMWjh4dWdnS1M4ZEhqLWNraHR4ZExDY3dRZEN6LVZiYmNZbTc2RVdNVXdJUjdRb1lKX2xYaXZFRTg5NU5wQkJSNnpTTVltNG5sdWhJeUNwS2lESnZSSzRaaXprOS10Rlg5LVJtOTNydW9SUUpGTzZxWU9ZZXNQRzA",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T14:48:27Z",
    "summary": ""
   }
  ],
@@ -1571,24 +1568,11 @@
    "from": "2026-12-22T17:11:00Z",
    "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
    "source": "DW (live)"
-  },
-  {
-   "id": "unrest-1c06bd662a6b",
-   "category": "Unrest",
-   "headline": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests",
-   "summary": "Baker Zoubi, an Arab journalist and analyst for the news site Local Call, said the violence had been fueled by rage against the new Eisenkot government.",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-22T16:49:35Z",
-   "from": "2026-12-22T16:49:35Z",
-   "url": "https://www.jpost.com/israel-news/article-919039",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-22T17:23:15Z",
+ "hazardsAt": "2026-12-22T17:38:53Z",
  "warnings": [],
- "checked": "2026-12-22T17:23:15Z",
+ "checked": "2026-12-22T17:38:53Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
