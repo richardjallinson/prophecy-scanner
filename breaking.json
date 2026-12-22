@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:03:43Z",
+ "updated": "2026-12-22T10:19:27Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -10,20 +10,15 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
   },
   {
-   "title": "Ra'am says Eisenkot gov't to restore NIS 500m. in Arab sector funding cut by Netanyahu admin.",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918970",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T08:13:53Z",
-   "summary": "Ra'am credited party chairman Mansour Abbas with securing the funds and is now demanding a broader five-year development plan for Arab society.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746717"
-  },
-  {
-   "title": "Reporter's Notebook: Aboard Wing of Zion with Eisenkot as he heads to his first Trump meeting",
+   "title": "Reporter's Notebook: En route to Mar-a-Lago, Eisenkot faces a test Netanyahu knows all too well",
    "url": "https://www.jpost.com/israel-news/article-918989",
    "source": "Jerusalem Post",
    "published": "2026-12-22T09:52:17Z",
    "summary": "﻿Aboard Wing of Zion, Israel’s new prime minister told us when he learned of his predecessor’s order to prepare for another strike on Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/751805"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1441,w_2048/751817",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Lapid meets Nepalese FM, offers condolences over deaths of four UN peacekeepers",
@@ -100,6 +95,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T07:31:52Z",
+   "summary": "Kyiv hopes to secure Zelensky's first visit to Israel in nearly seven years, but Ukrainian officials remain wary of Moscow's influence and Trump's position on Russia.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/733693"
   }
  ],
  "world": [
@@ -109,10 +112,7 @@
    "source": "CBC News",
    "published": "2026-12-22T09:50:36Z",
    "summary": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
-   "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
-   "also": [
-    "Sky News"
-   ]
+   "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B"
   },
   {
    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
@@ -145,6 +145,14 @@
    "published": "2026-12-22T08:14:16Z",
    "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
+  },
+  {
+   "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
+   "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+   "source": "Sky News",
+   "published": "2026-12-22T08:13:00Z",
+   "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
   },
   {
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
@@ -184,14 +192,6 @@
    "published": "2026-12-22T03:14:00Z",
    "summary": "Greenland's prime minister says he feared early this year that he could be captured in a US military operation similar to the one ordered by Donald Trump against Nicolas Maduro.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jens-frederik-nielsen_7439681.jpg?20261222034338"
-  },
-  {
-   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "trump": [
@@ -718,6 +718,14 @@
    ]
   },
   {
+   "title": "Voters outline their hopes and fears about AI in new focus groups",
+   "url": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
+   "source": "NBC News",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-jensen-huang-rs-5cd7a6.jpg"
+  },
+  {
    "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
    "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
    "source": "CBC News",
@@ -737,10 +745,24 @@
    "summary": ""
   },
   {
+   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc",
+   "source": "Yahoo Finance",
+   "published": "2026-12-22T09:31:07Z",
+   "summary": ""
+  },
+  {
    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA",
    "source": "Yahoo Finance",
    "published": "2026-12-22T09:20:12Z",
+   "summary": ""
+  },
+  {
+   "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2x3ejFzeGZ3RnZaeFhORkdWb0tmRWJHejNpZE1pRmRLRFFfTElXQ1VFTU4zRWYtRnFUbTlBbkZEV205d2hJSGNDUnlNcnZRX0ZjVVk5MGI4VzhDellxREdkY3RfYXVRbGRjR3ZlVjB3TzRDdkNaWFVHbEJuVGdxVUpaUzdjWlhwSkE",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-22T08:33:00Z",
    "summary": ""
   },
   {
@@ -769,27 +791,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ09QRTFKMTVfN1RRY0pRTGNQYlA3TUwwZVFVQWYyUUtjWVF4eHJyVW95Q05YRkxDai1NZE4zN1dxdy05TU82UzRJTWZqWE9mc0RTSllvNlhfT3FmRklsOXJwcHNldXprM0VqVnVNN3BJb3NiS3paMFZZSmJ0Y2lYSFNuVkQxX3FmbVAwdWZFWGN4MDdn",
    "source": "Yahoo",
    "published": "2026-12-22T03:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDk5Y213VktoQTd0RERESWd2dG9IZ2dnOWNHUldVN2htVUt0LXA2R3U1bEZ3dDFyYk5oN3E1dXFfbGRndHlDQTZUbEpBbmMyRkRGRmNPRU40Z2VJQkRGejU2TlBfbGpHWmxUMUFKR0dWVlJnQ0J1cnlfakJzb3psTTBPU3pJNUE",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T02:21:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajJ1NmV2TzFYdDRlNmRBdllXSGFUVnZiSklrcXI0cm92aEJfcVBqNDVBQWdzUkZtVjRiVWVmUGQzdHdSWVBqd1EtV3RYbmZwWXVVUUI4MXlLSWZIMHlmcktoMnRreWx2T25PSUhOSWVrNHJpazMxVWozSFZRMDdNR0FRLXpUNTBQUHRHV3Z2WjJkbW0xZUJsNTdNUWtfWXpVVlc5SVB2Qm5OTUxjaUE",
-   "source": "AP News",
-   "published": "2026-12-22T01:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "OpenAI offers some partners advanced AI models unavailable to public",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlRCTlhmeGpyRnhxWHRUdDNIUWRvdG15bVlzNVJ3aVhXOW1zb1hvZHc5TXEwXzFQQjd2MEV2M2hTWExmOEtvX1oyY1dhanFRR1R6eElGLWJsNE9TTEdadUFpSW5JbGVUTXpqYVNSSktzLTBsU0IwWHJ0bExYdGlkUXVsbHRDbXRYamc4",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T23:59:02Z",
    "summary": ""
   }
  ],
@@ -1568,9 +1569,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T10:03:43Z",
+ "hazardsAt": "2026-12-22T10:19:27Z",
  "warnings": [],
- "checked": "2026-12-22T10:03:43Z",
+ "checked": "2026-12-22T10:19:27Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
