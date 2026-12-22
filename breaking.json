@@ -1,16 +1,32 @@
 {
- "updated": "2026-12-22T01:25:50Z",
+ "updated": "2026-12-22T01:41:31Z",
  "items": [
   {
-   "title": "Herzog urges Eisenkot, Netanyahu to condemn violence, racism amid protests",
+   "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
    "url": "https://www.jpost.com/israel-news/article-918935",
    "source": "Jerusalem Post",
    "published": "2026-12-21T23:19:46Z",
-   "summary": "Herzog met separately with Eisenkot and Netanyahu to discuss deepening divisions in Israeli society, stressing that the right to protest does not justify violence or racism.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604",
+   "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
+   "url": "https://www.jpost.com/israel-news/article-918939",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T01:26:32Z",
+   "summary": "Prime Minister Gadi Eisenkot said former Prime Minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155",
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Kataib Hezbollah condemns US drone attack on Iraqi vehicle, blames it on 'Zionist-American enemy'",
+   "url": "https://www.jpost.com/middle-east/article-918940",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T01:25:24Z",
+   "summary": "The attack comes amid an escalating crackdown on Kataib Hezbollah by Iraq's prime minister, who has ordered the Iran-backed militia to disarm and disband.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751760"
   },
   {
    "title": "Anti-government protests may be backfiring as Eisenkot's bloc gains support - poll",
@@ -85,24 +101,6 @@
    "published": "2026-12-21T20:15:32Z",
    "summary": "Sheikh Hikmat al-Hijri called on Monday for international access to the southern Syrian province, challenging a US-backed road map that keeps it under the authority of Damascus.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1800,w_2480/751744"
-  },
-  {
-   "title": "Finance Minister says she found multi-billion-shekel shortfall in defense budget",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0E2c2xod0NWbUxONXhNOTJWeDBVTk5naE8yeDdiQklZUEFLWHZsMTFsNGJoSUxta1NETW83b25pR0JISlFMSjVwTjRGMTg4ajN4QW9ER3ZuWGtkQmxIWEhiZTR1WkExb1llX1NhbGljUjFhOEZ3M0pvQTBGZE1IQmFMMGYzWHJCUXNpRXlVak9reE1nTE9KWGd0eWVyT0RMNk12MEM5SGZlLXNzcnpWVEJzODZ2RGszcHlRaUVRS2xxb1Vo",
-   "source": "Times of Israel",
-   "published": "2026-12-21T20:41:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918922",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T19:56:10Z",
-   "summary": "The chief of staff said the IDF was prepared to act alone only if Tehran was about to strike Israel, and objected to any operation that might look politically motivated.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736180",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -113,6 +111,14 @@
    "published": "2026-12-22T00:23:46Z",
    "summary": "A U.S. airstrike targeted a vehicle in southern Iraq on Monday, killing multiple Iranians, according to a U.S. official.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T01:35:15Z",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
   },
   {
    "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
@@ -185,14 +191,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
   },
   {
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-   "source": "BBC News",
-   "published": "2026-12-21T23:02:47Z",
-   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"
-  },
-  {
    "title": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
    "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556",
    "source": "ABC News",
@@ -237,19 +235,19 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg"
   },
   {
+   "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjJEYjFQaEQ0dFVvLXN3c3BrMjdTZTMxU2d5TTVfN05pVzRaUHYxVDJLbGRJUld4RU5oLXhrdVZ3MXF0N2RQRU9nREZtRENYeEgxcEFXYm9PekZMamVIYktfX2NkOGt4VGM4OFJVT1JkZHpfT0dfX1FwVFJ4UmNIbVBmcjlGXzlzRWtkTWwyeDA",
+   "source": "Politico",
+   "published": "2026-12-22T01:11:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump pushes childhood investment accounts as sign-ups lag",
    "url": "https://www.nbcnews.com/nightly-news/video/trump-pushes-childhood-investment-accounts-as-sign-ups-lag-275685958002",
    "source": "NBC News",
    "published": "2026-12-21T23:50:01Z",
    "summary": "Children whose parents claimed their Trump Accounts by December 17th saw two shares of SpaceX stock drop into those accounts today. President Trump is urging more families to claim their accounts. 70 million children are eligible but so…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
-  },
-  {
-   "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE5BTjR6dHBicy00YWNlRHFJV3BxSEdQaE0xNy1fU18xS3ZualJaS05MQUd5bFJHRjlsRGxQeEF6RDZQM1RjOXpzV3NiRW9YU0R4b0ZwUUUtdUxfR1J5VExlU0loTndSQ3RLV2x4MGgyampsSlpLcUxLUGZvLWdlN0pITUlUVmc0MURKdw",
-   "source": "AP News",
-   "published": "2026-12-22T00:10:00Z",
-   "summary": ""
   },
   {
    "title": "Two political journalists on what the next year could hold for President Trump",
@@ -312,6 +310,14 @@
    "summary": "Netanyahu told Likud he and Katz ordered the IDF on Dec 9 to prepare to strike Iran within days, with or without the US, and says Eisenkot and Liberman cancelled it. A senior White House official later told Channel 12 Washington knew of no "
   },
   {
+   "title": "Eisenkot says Netanyahu's last-minute call to strike Iran had no operational significance",
+   "url": "https://www.jpost.com/israel-news/article-918939",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T01:26:32Z",
+   "summary": "Prime Minister Gadi Eisenkot said former Prime Minister Netanyahu failed to inform him of the directive to strike Iran during their two-hour handover meeting.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1329,w_1993/746155"
+  },
+  {
    "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
    "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
    "source": "NBC News",
@@ -339,15 +345,11 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3925,w_5888/751745"
   },
   {
-   "title": "Zamir opposed Netanyahu order to attack Iran solo, supported attack with US, sources say",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918922",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T19:56:10Z",
-   "summary": "The chief of staff said the IDF was prepared to act alone only if Tehran was about to strike Israel, and objected to any operation that might look politically motivated.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736180",
-   "also": [
-    "Times of Israel"
-   ]
+   "title": "Liberman says Netanyahu gave 'manifestly illegal order' to IDF, would have meant 'the killing of thousands of civilians and IDF soldiers,' after ex-PM claims his plan to attack Iran was canceled",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWUx4QVNwN2NnQXZMV1RKM3MybzNwcFpqWTU0M0pyYlFLTWpvRzBxTWpwTHFuUUVDNE5ieEExQ09SQjN6OHJMQnc5MjdUbk50cXdHNFRzbmtrZkRBNUxjMUQ4bEJNTy1xRGlUZUlLVy04WGNUWjlrdWhoX01JSXJ5YUgzd3FIdkVReC1JbUJLdExyYVJ1TG56UXUtb19ZZnQ1ZGMwNll5d181aDY3RXNKT1R1eEFyOGpFS1M0Wkpia0JMZEllSWRPMDFfcERFNWRCSXJTMTVmNXBSc0Y1TFFDZmVoRmNpOGdPTFlqekFVQjhiejgxaUQ4Y1RfR3hhSlA4UVBIczVjZXBUM1d2d2xjZU5KVGZpd1p2RlE0SVMxMkJ6bkFMdzJISFVKWTVqRmtrNjRDNE5HTDkzVElIckE1QmI5blM3SjFXcVk3cHlFakppQUUt",
+   "source": "Times of Israel",
+   "published": "2026-12-21T19:42:00Z",
+   "summary": ""
   },
   {
    "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
@@ -451,6 +453,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png"
   },
   {
+   "title": "Qatar sets 50% national employment target for banking sector by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlOY3FwcUNPeTRCZDhrTTlFcEZLa0NjV1pUNWY5eW9heFIxX2FKNWtFTXdObUZsUmN1d2s0TGQxZjQ2eHBNUm9jTklaNjlZSzRxMlJaSGxqUFVfa2hFUVVZWFRiNUZvVU85UzBSX1lhM1A4alZpT1JhYVl0c1VjNTV1QzEyOFliR1Zqb0c5U3JvR0NJNG9SREtfLWU4ajBSR0NMNm5wMmc4LXh5OGc",
+   "source": "Arab News",
+   "published": "2026-12-21T10:59:05Z",
+   "summary": ""
+  },
+  {
    "title": "Saudi Arabia Latest and Breaking News",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
    "source": "Al Arabiya",
@@ -462,13 +471,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFZ4RWhLVFZVcjZIaXFSamxXRlYteFN6em02NlNYcThvSWp5M0NUQXpkeUZSNEZ3MUJFVUtsdFltMml5OWZuVFo4RDVoT0pWNDFtZndRcFRyMGFubnk4UjFKbE8zYmx4ZlFYVDNDUUkxRWhsVlBLS09xN0VTOWE0aG84My1lYnpuTWxKbGVwQlc1Vm1wRkNRZVRoQkkxY0ZEdHhJeEVPWHpvQ25j",
    "source": "Arab News",
    "published": "2026-12-20T12:38:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Qatar sets 50% national employment target for banking sector by 2030",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlOY3FwcUNPeTRCZDhrTTlFcEZLa0NjV1pUNWY5eW9heFIxX2FKNWtFTXdObUZsUmN1d2s0TGQxZjQ2eHBNUm9jTklaNjlZSzRxMlJaSGxqUFVfa2hFUVVZWFRiNUZvVU85UzBSX1lhM1A4alZpT1JhYVl0c1VjNTV1QzEyOFliR1Zqb0c5U3JvR0NJNG9SREtfLWU4ajBSR0NMNm5wMmc4LXh5OGc",
-   "source": "Arab News",
-   "published": "2026-12-20T12:18:47Z",
    "summary": ""
   }
  ],
@@ -518,14 +520,14 @@
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
    "also": [
-    "AP News"
+    "ABC News"
    ]
   },
   {
-   "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
-   "source": "Politico",
-   "published": "2026-12-18T19:05:00Z",
+   "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k",
+   "source": "AP News",
+   "published": "2026-12-18T21:47:00Z",
    "summary": ""
   },
   {
@@ -636,12 +638,15 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-22T00:41:01Z",
-   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+   "source": "ABC News",
+   "published": "2026-12-20T13:01:41Z",
+   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
+   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
@@ -658,17 +663,6 @@
    "published": "2026-12-21T22:29:58Z",
    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg"
-  },
-  {
-   "title": "US lawmakers pass chip export restrictions aimed at China",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanlqVEY2UTRraUQzSkFfbDFoeEYwQmF2NnlrSUtEcC0xdGVaQ3RvWjJJUEs5Q1J6QXlvTnBKLWN4VHJkX1NndkdZc1A0VU9mYndGZTlBTVA0cUhLa0E4cllXNFA2SmRCLXpCUDhNRFI1WGVyRUNrdXVYSTVvNkVudGJEMFlERFk",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T22:22:25Z",
-   "summary": "",
-   "also": [
-    "Yahoo! Finance Canada",
-    "Yahoo"
-   ]
   },
   {
    "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
@@ -705,13 +699,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "China may be concealing quantum computing progress, US experts warn",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOek12ZThZNTFCNWF5elEtR0ZKRDctVkdYSVBhaHFzQ2VjLWNKV3A5bzAyamNLc3ZhVVExN1Zwa3JjTHBtcU1IYkF1RnpYVkRkMHV2WkRHRndpUjMxWjIyVEZRZGxIRXhDUU5jSmYtYzIzemJ6NG9zdkNuX0pxTS1nX2cxaFlkZFNOVkZwVUQ5SEIwM3JwNHFONA",
-   "source": "Politico",
-   "published": "2026-12-21T18:06:00Z",
-   "summary": ""
-  },
-  {
    "title": "AbbVie licenses China’s Raynovent obesity assets in $2.2bn deal",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTBudjlnWnIzOG5sNnJsUmhnMnlXck5CVDNBQmJET0hUVEZEaXNnRDdwQlk0Nm1ZdVFQM1ZtWm04cmtUZW1RRkZNN3lJaEYyQjRyR00wNzJrSkNNR3F1ZjhtSTZ2SkZ4WWoxelp6enFXR28xN2FsdjJrVWR3ak1nczNMak40RlJxNlNmUGF3",
    "source": "Yahoo Finance",
@@ -727,6 +714,14 @@
    "also": [
     "Yahoo Finance Australia"
    ]
+  },
+  {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC News",
+   "published": "2026-12-21T15:54:41Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
   }
  ],
  "ai": [
@@ -734,7 +729,7 @@
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC News",
-   "published": "2026-12-21T22:52:24Z",
+   "published": "2026-12-22T01:35:15Z",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
@@ -743,6 +738,13 @@
     "NPR",
     "CBS News"
    ]
+  },
+  {
+   "title": "FSU shooting victims say ChatGPT isn't shielded by First Amendment, urge court to deny OpenAI dismissal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1lFWGk0c3JSdWxEMFM2eFp1c2VndWFwcGJDZ3UtNlRPX1NfZU9FVEdINjB4TTNjX2p2ckxJMGhnMEtrZG9jMzVaUENOeEl2SmFOd1JESExpVUhLNGEyVXVRM2p4aEVuenJuUG11S2tWUzdSemxOcmhWYTMteFNvZlBpZXdJdmExMGc",
+   "source": "Yahoo",
+   "published": "2026-12-22T00:49:00Z",
+   "summary": ""
   },
   {
    "title": "Fact Check: FAKE Photo Shows Costco Selling Female Companion Robot Dolls For $2,100 -- Image Is AI-Generated",
@@ -759,12 +761,11 @@
    "summary": ""
   },
   {
-   "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
-   "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
-   "source": "CBS News",
-   "published": "2026-12-21T21:09:09Z",
-   "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA",
+   "source": "Yahoo Finance",
+   "published": "2026-12-21T21:48:47Z",
+   "summary": ""
   },
   {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
@@ -772,6 +773,22 @@
    "source": "Yahoo Finance",
    "published": "2026-12-21T21:43:58Z",
    "summary": ""
+  },
+  {
+   "title": "Police recover $200m worth of Nvidia chips after chasing stolen lorry",
+   "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
+   "source": "Sky News",
+   "published": "2026-12-16T14:00:00Z",
+   "summary": "Police have recovered $200m worth of stolen Nvidia chips in the US.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-chips_7434653.jpg?20261216142107"
+  },
+  {
+   "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
+   "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
+   "source": "CBS News",
+   "published": "2026-12-21T21:09:09Z",
+   "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
   },
   {
    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -786,7 +803,10 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXZ0Z0cwZnNWczd0ZHNXOVVMVlJHcVh1ejJSaTF3NG1vUE9HbUJmZ2RBQjFscXlaSDVkVVFwZzJMYmJqRXAyOFRNSkJ2QVNGOEJOZkZLTm4tM2FpZ2twdmQ5X1NfcjQ5RG1KWDBIcVA4OWwwUHhvdzRWRUFTUQ",
    "source": "CNN",
    "published": "2026-12-21T20:58:12Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "NBC News"
+   ]
   },
   {
    "title": "Embodied AI and Humanoid Robot Market 2026: Technology, Forecast, and Supply Chain Analysis | Mass Production and China's 71.9% CAGR Unlock Growth through 2030",
@@ -803,20 +823,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rT3hNRUhtckNqM3VtX2JfSjVDNzJfWnhMSTRFTHB6dHkxVGlZQUI4THVNazFxdTFMN1g0bkl4ZmJyUUtpNmw3RXAwa0gzYlZ5Znl5UE5NcjM",
    "source": "AP News",
    "published": "2026-12-21T13:24:58Z",
-   "summary": ""
-  },
-  {
-   "title": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFRFZnlUMWpZdFhzU0FCSkRKWDRNY1IwbV84R01MblZFaVZkOV9wT2dxUG91Q2FNU0V6MW9taXlUV04xUFh1SHRJU3U0YUFyUDJkOEZ2U2VuNjdkYWFDMG05V1lTUEpXVFdNRVRQcjk5TU82NF9xYV9aQnJ6a1pnRlM4QTloUFYwQk1uUENOTFZiNDB6LUxESXpDZVA1cVNaalZ2V09vdkw",
-   "source": "Arab News",
-   "published": "2026-12-21T12:21:07Z",
-   "summary": ""
-  },
-  {
-   "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn",
-   "source": "CNN",
-   "published": "2026-12-21T09:00:21Z",
    "summary": ""
   }
  ],
@@ -1560,11 +1566,10 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T01:25:50Z",
+ "hazardsAt": "2026-12-22T01:41:31Z",
  "warnings": [],
- "checked": "2026-12-22T01:25:50Z",
+ "checked": "2026-12-22T01:41:31Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
