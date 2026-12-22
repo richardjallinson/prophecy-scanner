@@ -689,6 +689,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 
     <div class="cm-card cov-card" id="cov-banner" style="display:none"></div>
     <div class="cm-card gos-card" id="gospel" style="display:none"></div>
+    <div id="cv-cx"></div>
 
     <div class="cm-card" id="lead" data-draw="lead" data-source="headlines" style="display:none"></div>
 
@@ -2336,7 +2337,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     sec.classList.toggle('ac', m === 'antichrist'); sec.classList.toggle('rp', m === 'rapture');
     view.style.display = m === 'antichrist' ? '' : 'none'; rview.style.display = m === 'rapture' ? '' : 'none';
     if (m === 'antichrist' && AC) draw(); if (m === 'rapture' && RP) drawRP();
-    chips(); if (m === 'covenant') window.dispatchEvent(new Event('resize'));
+    chips(); if (m === 'covenant') { covenantCard(); window.dispatchEvent(new Event('resize')); }
   }
   function chips() {
     sw.replaceChildren();
@@ -2370,6 +2371,11 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       row.append(more, nx); card.append(row);
     }
     fill(); return card;
+  }
+  /* The Covenant Meter's passage sits below the meter and its factors. */
+  function covenantCard() {
+    var box = document.getElementById('cv-cx'), c = box && excerptCard('covenant');
+    if (c) box.replaceChildren(c);
   }
   function score() {
     var sc = AC.scoring || {}, r = AC.results || {}, v = Number(sc.start || 0), parts = [];
@@ -2521,7 +2527,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   var get = function (f) { return fetch(f + '?t=' + Date.now(), {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
   Promise.all([get('antichrist.json'), get('rapture.json'), get('commentaries.json')]).then(function (res) {
     AC = res[0]; RP = res[1]; CX = res[2]; ready = true;
-    setup();
+    setup(); if (cur === 'covenant') covenantCard();
   });
   function setup() {
     window.__acOpen = acOpen(); window.__rpOpen = rpOpen();

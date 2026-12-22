@@ -1,5 +1,5 @@
 {
-  "note": "Short passages from the author's published commentaries, each with its scripture (KJV). Shown in rotation on the Rapture and Antichrist Meters. Add new ones here; the website and app pick them up without a new build.",
+  "note": "Short passages from the author's published commentaries, each with its scripture (KJV). Shown in rotation on the Rapture and Antichrist Meters, and on the Covenant Meter on the website. Add new ones here; the website and app pick them up without a new build.",
   "book": "https://a.co/d/0cahgXG0",
   "items": [
     {
@@ -476,6 +476,71 @@
       ],
       "step": 0,
       "text": "Because the window comes round every year, the calendar can tell you where in a year to watch. It can never tell you which year.",
+      "ref": "Daniel 12:12",
+      "verse": "Blessed is he that waiteth, and cometh to the thousand three hundred and five and thirty days.",
+      "title": "The Tribulation Experiment: The 8–24 Tishri Window",
+      "url": "https://www.facebook.com/share/p/1ELy8WrXc7/",
+      "chapter": ""
+    },
+    {
+      "id": "cv-many",
+      "meters": [
+        "covenant"
+      ],
+      "step": 0,
+      "text": "Daniel 9:27 describes a covenant confirmed with many. Not a bilateral treaty, but a broad, multi-party agreement that serves as the starting gun for the final seven years.",
+      "ref": "Daniel 9:27",
+      "verse": "And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation, and that determined shall be poured upon the desolate.",
+      "title": "No Limits: The Beast and His Authority",
+      "url": "https://www.facebook.com/share/p/1Jq1nmoHjC/",
+      "chapter": ""
+    },
+    {
+      "id": "cv-weigh",
+      "meters": [
+        "covenant"
+      ],
+      "step": 0,
+      "text": "Not every peace deal is Daniel 9:27, so weigh each one on its terms.",
+      "ref": "Daniel 9:27",
+      "verse": "And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation, and that determined shall be poured upon the desolate.",
+      "title": "Gog and Magog: The Invasion from the North",
+      "url": "",
+      "chapter": ""
+    },
+    {
+      "id": "cv-count",
+      "meters": [
+        "covenant"
+      ],
+      "step": 0,
+      "text": "A statement of intent will not count, and neither will a deal without the Jerusalem terms.",
+      "ref": "Daniel 9:27",
+      "verse": "And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation, and that determined shall be poured upon the desolate.",
+      "title": "The Tribulation Experiment: The 8–24 Tishri Window",
+      "url": "https://www.facebook.com/share/p/1ELy8WrXc7/",
+      "chapter": ""
+    },
+    {
+      "id": "cv-higbir",
+      "meters": [
+        "covenant"
+      ],
+      "step": 0,
+      "text": "The Hebrew word used here, higbir, is standard treaty language. It fits diplomacy, not redemption.",
+      "ref": "Daniel 9:27",
+      "verse": "And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease, and for the overspreading of abominations he shall make it desolate, even until the consummation, and that determined shall be poured upon the desolate.",
+      "title": "Daniel 9:27, Christ or Antichrist",
+      "url": "https://www.facebook.com/share/p/1K9jLRrWsk/",
+      "chapter": ""
+    },
+    {
+      "id": "cv-waits",
+      "meters": [
+        "covenant"
+      ],
+      "step": 0,
+      "text": "The blessing rests on the one who waits, not on the one who calculates.",
       "ref": "Daniel 12:12",
       "verse": "Blessed is he that waiteth, and cometh to the thousand three hundred and five and thirty days.",
       "title": "The Tribulation Experiment: The 8–24 Tishri Window",
