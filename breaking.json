@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:32:16Z",
+ "updated": "2026-12-22T09:47:59Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -8,6 +8,33 @@
    "published": "2026-12-21T23:19:46Z",
    "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "Lapid meets Nepalese FM, offers condolences over deaths of four UN peacekeepers",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918984",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T09:39:01Z",
+   "summary": "Deputy Foreign Minister Devorah Sharifian Bachar will travel to Nepal to present the findings of Israel's investigation into the incident.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751806"
+  },
+  {
+   "title": "Former judges call for Eisenkot to act against wave of racism, incitement against Arabs",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918985",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T09:38:17Z",
+   "summary": "In a letter, the judges expressed “revulsion and disgust at the displays of racism, violence, and hatred by masses of extremist rioters.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751807"
+  },
+  {
+   "title": "Three arrested over suspected West Bank extremist violence, including attack on Palestinian",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-918955",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T06:04:39Z",
+   "summary": "The suspects, all residents of Samaria aged 19-23, were transferred to the Judea and Samaria District Police's extremist violence unit for questioning.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751779",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israeli spyware chief presents evidence linking Greek intelligence service to Predator scandal",
@@ -70,57 +97,43 @@
    "source": "Times of Israel",
    "published": "2026-12-22T07:51:43Z",
    "summary": ""
-  },
-  {
-   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
-   "url": "https://www.jpost.com/middle-east/article-918945",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T03:08:19Z",
-   "summary": "The proposed $12 billion deal comes as intensified fighting between Saudi Arabia and Yemen's Iran-backed Houthis threatens regional stability and Saudi energy infrastructure.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751768",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T07:31:52Z",
-   "summary": "Kyiv hopes to secure Zelensky's first visit to Israel in nearly seven years, but Ukrainian officials remain wary of Moscow's influence and Trump's position on Russia.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/733693"
-  },
-  {
-   "title": "Netanyahu planned two versions of Iran strikes before leaving office, Eisenkot was not informed",
-   "url": "https://www.jpost.com/israel-news/article-918941",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T03:57:51Z",
-   "summary": "Eisenkot only learned of Netanyahu’s order following the opposition leader’s public remarks, despite Zamir having previously informed Defense Minister Avigdor Liberman.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3417,w_5125/751699",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T06:54:51Z",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News",
+   "published": "2026-12-22T01:29:00Z",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
    "also": [
-    "Sky News"
+    "AP News"
    ]
   },
   {
    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
    "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
    "source": "ABC News",
-   "published": "2026-12-22T09:19:18Z",
+   "published": "2026-12-22T09:38:20Z",
    "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries",
    "image": "https://s.abcnews.com/images/US/wirestory_ba1fe950c5155986810fb0067e1c94e3_16x9_1600.jpg"
+  },
+  {
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+   "source": "BBC News",
+   "published": "2026-12-22T09:13:47Z",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
+  },
+  {
+   "title": "Singapore jails man who punched passenger for reclining seat on flight",
+   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+   "source": "BBC News",
+   "published": "2026-12-22T09:11:43Z",
+   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"
   },
   {
    "title": "Mexico warns against military action in Cuba amid U.S. pressure",
@@ -129,14 +142,6 @@
    "published": "2026-12-22T08:14:16Z",
    "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg"
-  },
-  {
-   "title": "India bans foreigners from joining anti-government protests",
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
-   "source": "BBC News",
-   "published": "2026-12-22T07:46:08Z",
-   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
   },
   {
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
@@ -192,14 +197,6 @@
    "published": "2026-12-22T00:00:22Z",
    "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
-  },
-  {
-   "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
-   "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986",
-   "source": "CBC News",
-   "published": "2026-12-21T23:21:34Z",
-   "summary": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city.",
-   "image": "https://i.cbc.ca/ais/84f27878-d4c3-4931-95ad-152e50296b80,1797891385016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   }
  ],
  "trump": [
@@ -1565,19 +1562,6 @@
    ]
   },
   {
-   "id": "unrest-23cc1021b8d4",
-   "category": "Unrest",
-   "headline": "India bans foreigners from joining anti-government protests",
-   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-   "place": "India",
-   "lat": 22.7,
-   "lon": 79.4,
-   "at": "2026-12-22T07:46:08Z",
-   "from": "2026-12-22T07:46:08Z",
-   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
-   "source": "BBC News (live)"
-  },
-  {
    "id": "unrest-6b2f2d93bb72",
    "category": "Unrest",
    "headline": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
@@ -1591,9 +1575,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T09:32:16Z",
+ "hazardsAt": "2026-12-22T09:47:59Z",
  "warnings": [],
- "checked": "2026-12-22T09:32:16Z",
+ "checked": "2026-12-22T09:47:59Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
