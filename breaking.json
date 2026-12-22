@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:57:58Z",
+ "updated": "2026-12-22T08:13:39Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -108,14 +108,14 @@
  ],
  "world": [
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC News",
-   "published": "2026-12-22T06:54:51Z",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News",
+   "published": "2026-12-22T01:29:00Z",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
    "also": [
-    "Sky News"
+    "AP News"
    ]
   },
   {
@@ -125,6 +125,14 @@
    "published": "2026-12-22T07:45:04Z",
    "summary": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state",
    "image": "https://s.abcnews.com/images/International/wirestory_9f565f3c2aea5b6afb7648d56a424b61_16x9_1600.jpg"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "source": "BBC News",
+   "published": "2026-12-22T06:54:51Z",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
   },
   {
    "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
@@ -148,13 +156,6 @@
    "published": "2026-12-22T06:00:17Z",
    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg"
-  },
-  {
-   "title": "US military conducting training near Cuba, Southern Command says",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ",
-   "source": "CNN",
-   "published": "2026-12-22T06:42:28Z",
-   "summary": ""
   },
   {
    "title": "UN Security Council backs interim secretary-general",
@@ -373,6 +374,13 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
   },
   {
+   "title": "2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWpPdXFsc1pTQXRaSUw1OExxU0xMbUhibGRQQjh2YWppdjBzYVFvOG5fdTFzY0wxUEZUSlMwN0E0dm5wVDlwRlhFcjdjdHFMVFppQzZXRjlRWU04NE5rX0RyOFQwZ0kta3kwV2FlTTZSd2pxcnZSWFpaWVVmanZVY0tWck85RFNPOVpLZkt5Y1JqaW0yVXRKdVRoRnZQZW1nZ1l2N0I0YTd5MEV1d0JUT01SRXFHZUdBV0pfNi1Gc3RjNXdLOUJJRFRNU08",
+   "source": "Arab News",
+   "published": "2026-12-21T21:56:08Z",
+   "summary": ""
+  },
+  {
    "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
    "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
    "source": "Sky News",
@@ -385,13 +393,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2wybS1VSkwtVW8yZkcyXzRWaG9BMHFRMkNCSFFBZWtzTFdLYmZzVGI0WXlic0U1TWhTRnVuQjExUjV3bWZvbGVEV0oxLVJLd2szMWdSaVR4RUlKeEluNmhtQmMtMUZzMmRORk14RlNlTW42eWdlU1VoZGlMSW5rM2pvalNuaHNtMUtneUg3SkhXWW9obGR2dTlyQXFaLTFE",
    "source": "Arab News",
    "published": "2026-12-21T16:36:47Z",
-   "summary": ""
-  },
-  {
-   "title": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXMtSkNsUUVBOEM0b0E1aWFlakFhOUVLQnp5Q2dDRl9LczVCN0M5TUd3eUtkdHFUNERabjJrZTQ1NmY3VnRGbV9vbVFCYzBMOXJXY2ltS1hvazM1OGhpakF4ZW9xcWh6VG1temtrOWJQQi1BMDBKN1dVODNjR2VCaFpxaVhMN0ZKNHZlazV6azJjLVpZU2dzX3YzMC1kT2NIY0ZpWUstVnRCR09QM09zUjVFaEN4QQ",
-   "source": "Arab News",
-   "published": "2026-12-21T14:44:31Z",
    "summary": ""
   },
   {
@@ -475,6 +476,13 @@
    "source": "Arab News",
    "published": "2026-12-21T10:59:05Z",
    "summary": ""
+  },
+  {
+   "title": "The Saudi-led coalition says it intercepted and destroyed a drone launched",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMFNhbGs2SFM4M3RfQllDaHFDVi11c2ZJZWlQUlpvUzNCTjduZ0RaakZyWE0xX3l4RjZUWkZBaXNrSkNlNTJ6VlBHRTBORC02QWxCMklsRVZCejFkYkVrSC0tV1hhQk9JZVdXdGpYTm9PRGJBRmFDRE5neVg4cTlxNURRY0dPLWlBTDlwZ2ZnSm1sYWR6UDNkMF85akhiNnZ5eFRsblc5MkdrSk1rNGVKZUlTb21jYVJzWUdlZkFObjBWQ1Ru0gHKAUFVX3lxTFByRzNCVDB2RFJzSHVFY3RPSDF5aV9icHZnUjFkbFEteW9tcXlHeGdIRjY1M2JWSVE4b3BqbjJ3QXdNRUtjTnRHYzlnbHlWY3p5Szg1OG45S3VuXzZERWJFNDZVM2VON0pHRDNYSmlYbzRJcmxfYlZMVFdjTW51cUs1LW00QjBhUURLNjZQVmV5M1JUYVFVb3otRHg3bGV0blNxRlRLaGdBNEhiWnBKbzVyQ1N4azNhVjQyQ3dDamlTQmcyQUt0RUZPYlE",
+   "source": "Al Arabiya",
+   "published": "2026-12-20T21:17:03Z",
+   "summary": ""
   }
  ],
  "cuba": [
@@ -539,10 +547,7 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-   "also": [
-    "ABC News"
-   ]
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -651,6 +656,17 @@
    "summary": ""
   },
   {
+   "title": "Asian shares mostly fall after US approves chip exports controls on China",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA",
+   "source": "AP News",
+   "published": "2026-12-22T07:26:00Z",
+   "summary": "",
+   "also": [
+    "Yahoo Finance",
+    "Yahoo! Finance Canada"
+   ]
+  },
+  {
    "title": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmNhS0Q3bVNrRjNXUDJzb0k0RktzVkZKNlRDMnRPZ3M2MVptaHJYUklzNDJEQVVma0RxRkg2d1JCelZCLXdYSEFBb19BU04tczhOUG04WU1yaFpqQWZpVmJFam1qY1NHWVdYVU1ybmU4WHI0emNfcUdiZVFoSks0RWpWbw",
    "source": "Yahoo Finance Singapore",
@@ -686,17 +702,6 @@
    "summary": ""
   },
   {
-   "title": "Asian shares mostly fall after US approves chip exports controls on China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA",
-   "source": "AP News",
-   "published": "2026-12-22T04:18:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance",
-    "Yahoo! Finance Canada"
-   ]
-  },
-  {
    "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY",
    "source": "AP News",
@@ -712,15 +717,12 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
-   "source": "ABC News",
-   "published": "2026-12-20T13:01:41Z",
-   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
-   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg",
-   "also": [
-    "CBS News"
-   ]
+   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+   "source": "CBS News",
+   "published": "2026-12-22T00:41:01Z",
+   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
   },
   {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
@@ -748,9 +750,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
    "also": [
     "Sky News",
+    "NBC News",
     "NPR",
-    "CBS News",
-    "NBC News"
+    "CBS News"
    ]
   },
   {
@@ -765,6 +767,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGxkRmdzRlcxdUZVNzFhRVBXZ2ROQXN1RUlEck9YM3FKWDRTS0ZkUWtwZ1I2LVJzbDB3TTk4Q0tUNzRfRVlNX3VDajA0Y09uLTdDNDZieXRVVUd6bHdNVlFWODMwQ2hkaTdvN3h5dEdjLVhxYU4xU3dCRXNnMFNUcFJ0MnhkUlB1TTZEeQ",
    "source": "Yahoo",
    "published": "2026-12-22T07:08:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Unity Software (U) Keeps Climbing as This AI Firm Draws Attention",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNU04OV9EQWhXM01WQlNaN1ZOM3JkQTJmYnM3ZG95X3NrVm9OSUszR1prejhROE9CbU1TY1J0LUZxQ09XM253elY5MU1lYjgzUDF1QUtpeUhjT0c2ZUUzOHVES2V3MWpYMHhqdkFaV1RmTXNPaURoOXRUMnhieGlEYUdEVDE5LWs",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-22T04:36:00Z",
    "summary": ""
   },
   {
@@ -801,14 +810,6 @@
    "source": "Arab News",
    "published": "2026-12-21T23:24:16Z",
    "summary": ""
-  },
-  {
-   "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
-   "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
-   "source": "CBS News",
-   "published": "2026-12-21T21:09:09Z",
-   "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg"
   },
   {
    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
@@ -1565,9 +1566,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T07:57:58Z",
+ "hazardsAt": "2026-12-22T08:13:39Z",
  "warnings": [],
- "checked": "2026-12-22T07:57:58Z",
+ "checked": "2026-12-22T08:13:39Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
