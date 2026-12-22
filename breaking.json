@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:42:17Z",
+ "updated": "2026-12-22T07:57:58Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -8,6 +8,17 @@
    "published": "2026-12-21T23:19:46Z",
    "summary": "President Herzog met Eisenkot and Netanyahu separately and urged both to condemn violence and racism as protests against the new government continue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604"
+  },
+  {
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "url": "https://www.jpost.com/middle-east/article-918945",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T03:08:19Z",
+   "summary": "The proposed $12 billion deal comes as intensified fighting between Saudi Arabia and Yemen's Iran-backed Houthis threatens regional stability and Saudi energy infrastructure.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751768",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Ukraine eyes renewed ties with Israel under Eisenkot, seeks first Zelensky visit since 2020",
@@ -40,7 +51,7 @@
    "title": "IDF denies it hit UN site in Gaza yesterday, but acknowledges civilians may have been harmed in strike",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGp2XzBOQkJBcTY1UUh2Nk1vTGxDekl6azJ3Sk55cElmalVXUGJPVVR3VWJoYzBMMXZGRlhCWDM2NGNyTHRqbi1rcTZOM3BnbXh5TUxISDBDNWZOMjNZR3p2aC1GbkFTRWktWDY4bzVJREZtUjB0aHU4T2JJbTdtaUZGQnBqSFQ5SXF0RUtHYzBOUFZLdkNRR2tMLXVYclJYdlFhRF9LWnlNV2dYek0zWkdXLWVOLXd6bDU1WWtpc2FoQk0wOWpQTzl3dzRZZWdzR1lFSlVvNGJPZ0lhMk5pag",
    "source": "Times of Israel",
-   "published": "2026-12-22T07:21:43Z",
+   "published": "2026-12-22T07:22:36Z",
    "summary": ""
   },
   {
@@ -81,7 +92,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-22T05:14:07Z",
    "summary": "The prime minister reaffirmed Israel's freedom of military action ahead of his first meeting with Trump and addressed his dispute with Netanyahu over preparations for a strike on Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4791,w_7183/751594"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_574,w_892/751791"
   },
   {
    "title": "Netanyahu planned two versions of Iran strikes before leaving office, Eisenkot was not informed",
@@ -93,14 +104,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Netanyahu says he ordered Iran strike day before leaving office, nixed by Liberman",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918885",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T13:19:43Z",
-   "summary": "PM Eisenkot's Yashar party denied Netanyahu's claims, stating that \"Israel's defense establishment heads will attest that no preparations for an attack were canceled, and no strike was called off.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751702"
   }
  ],
  "world": [
@@ -119,7 +122,7 @@
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
    "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
    "source": "ABC News",
-   "published": "2026-12-22T06:49:41Z",
+   "published": "2026-12-22T07:45:04Z",
    "summary": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state",
    "image": "https://s.abcnews.com/images/International/wirestory_9f565f3c2aea5b6afb7648d56a424b61_16x9_1600.jpg"
   },
@@ -139,6 +142,14 @@
    "image": "https://s.abcnews.com/images/Travel/wirestory_3e4f8765aade2cafd43c0637574265f4_16x9_1600.jpg"
   },
   {
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+   "source": "BBC News",
+   "published": "2026-12-22T06:00:17Z",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
    "title": "US military conducting training near Cuba, Southern Command says",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ",
    "source": "CNN",
@@ -152,14 +163,6 @@
    "published": "2026-12-22T04:12:42Z",
    "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-   "source": "BBC News",
-   "published": "2026-12-22T03:36:05Z",
-   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
@@ -328,12 +331,20 @@
    "summary": ""
   },
   {
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+   "source": "BBC News",
+   "published": "2026-12-22T06:00:17Z",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
    "title": "Gaza strikes, Iran threat at forefront as Eisenkot departs for first meeting with Trump",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950",
    "source": "Jerusalem Post",
    "published": "2026-12-22T05:14:07Z",
    "summary": "The prime minister reaffirmed Israel's freedom of military action ahead of his first meeting with Trump and addressed his dispute with Netanyahu over preparations for a strike on Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4791,w_7183/751594"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_574,w_892/751791"
   },
   {
    "title": "Eisenkot: Netanyahu didn’t inform me of Iran attack plans during handover",
@@ -389,14 +400,6 @@
    "source": "DW",
    "published": "2026-12-21T13:36:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
-  },
-  {
-   "title": "Iran orders one-day government shutdown to save energy",
-   "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-   "source": "CBS News",
-   "published": "2026-12-20T19:57:48Z",
-   "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg"
   }
  ],
  "saudi": [
@@ -408,23 +411,24 @@
    "summary": "The State Department approved a possible $12 billion sale to Saudi Arabia of a ballistic-missile warning and satellite communications system, as Houthi and Iranian fire hits the Gulf."
   },
   {
-   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
-   "source": "Jerusalem Post",
-   "published": "2026-12-21T23:03:10Z",
-   "summary": "The threats come amid heightened tensions in the Gulf as the conflict between Iran, Israel, and the US continues to spill into neighboring countries.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
    "url": "https://www.jpost.com/middle-east/article-918945",
    "source": "Jerusalem Post",
    "published": "2026-12-22T03:08:19Z",
    "summary": "The proposed $12 billion deal comes as intensified fighting between Saudi Arabia and Yemen's Iran-backed Houthis threatens regional stability and Saudi energy infrastructure.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751768",
+   "also": [
+    "Al Arabiya",
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
+   "source": "Jerusalem Post",
+   "published": "2026-12-21T23:03:10Z",
+   "summary": "The threats come amid heightened tensions in the Gulf as the conflict between Iran, Israel, and the US continues to spill into neighboring countries.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615",
    "also": [
     "Times of Israel"
    ]
@@ -535,7 +539,10 @@
    "source": "NPR",
    "published": "2026-12-20T14:12:40Z",
    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
@@ -658,12 +665,18 @@
    "summary": ""
   },
   {
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-   "source": "NPR",
-   "published": "2026-12-21T22:29:58Z",
-   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg"
+   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXdOdDVXT3NsRVpreVFQTi01RThpSEUyNXpwbHREaXZXLUJvc1ZKYl9kS2I2T0FScExLeTd2YXhOMElGOGw4MmM4QmJ2SGlpOEhkaUhuZlliRzFHQUFjY1NPeGJkZUUtUnQ4SVNOZDN3c0Vva3BvTGxvTTlfa2U3NS1oNElkVEwz",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-22T06:32:51Z",
+   "summary": ""
+  },
+  {
+   "title": "The US-China chip war in dates",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SOWZEME1HMHROaGFiVXhxd1ZzWl8yS3FWNmVrcFRYTWtMa0hpTloxc1JoeXhKMDhYVllzNURySWNPYzBfQnc3Z011c1hReE1NVVdFVFc5RjZNUlRsWkZhQTI2TklUamZZWU9CZFhETlJFc2prSW4tTHJESkE",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-22T06:03:00Z",
+   "summary": ""
   },
   {
    "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
@@ -699,12 +712,15 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg"
   },
   {
-   "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-   "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-22T00:41:01Z",
-   "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg"
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+   "url": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+   "source": "ABC News",
+   "published": "2026-12-20T13:01:41Z",
+   "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon",
+   "image": "https://s.abcnews.com/images/International/wirestory_f33bf3ab8b3c7c2524795e94ae2dfa36_16x9_1600.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Health officials investigate first MERS cases in China since 2015, including one death",
@@ -715,10 +731,10 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896112055_now_hallie_jto_mers_china_261221_S3_1920x1080-n9yczb.jpg"
   },
   {
-   "title": "US lawmakers pass chip export restrictions aimed at China",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanlqVEY2UTRraUQzSkFfbDFoeEYwQmF2NnlrSUtEcC0xdGVaQ3RvWjJJUEs5Q1J6QXlvTnBKLWN4VHJkX1NndkdZc1A0VU9mYndGZTlBTVA0cUhLa0E4cllXNFA2SmRCLXpCUDhNRFI1WGVyRUNrdXVYSTVvNkVudGJEMFlERFk",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-21T22:22:25Z",
+   "title": "China's Next Aircraft Carrier Is Taking Shape. New Satellite Images Suggest Beijing Is Closing The Gap With US Supercarriers.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDg5WklkVHR3dl9ZNE1LRkczZTlTYUdZeTZEclhUbHRTWHNpNlBpc19IOVhEdTdXQTZiTmRHLXUta1Eya2xkX2swS0NqYlY1V3RCaDNxUk93VTJRQkdOb0wyc1ZXQndaZUd4LXpSQU5mWmtNVGdRTEpFTF9KbVVGM19ERjZSVGtrTDZzZ0dhUGJHQ1pXUzJz",
+   "source": "Yahoo",
+   "published": "2026-12-21T23:35:01Z",
    "summary": ""
   }
  ],
@@ -738,17 +754,17 @@
    ]
   },
   {
+   "title": "For ‘Artificial’ star Andrew Garfield, Open AI’s Sam Altman is an enigma",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXJzOFktYjZIdkhsTzgwQlROMV9KdTBmeDJITFc2Z0F3WDFJYVhGajFwSkplY2NremNIWXN0cEpJOUx6Mk1oQmxyOXh5RmZNc0E3R1ZVcGJubUZXdC1tbUZEdlVYbGZDc1BUVjhxeEFNaEJGSXRxMmxwMDgyOXFnQWZ6ckI0Vm5obW5zZzlPVVBlMWZveVR2LXZMWXNXVEUt",
+   "source": "Times of Israel",
+   "published": "2026-12-22T07:46:02Z",
+   "summary": ""
+  },
+  {
    "title": "Fact Check: FAKE Photo Shows Sergey Lavrov Taking A Selfie With Elon Musk Holding Up a V Sign -- Created With OpenAI Tools",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGxkRmdzRlcxdUZVNzFhRVBXZ2ROQXN1RUlEck9YM3FKWDRTS0ZkUWtwZ1I2LVJzbDB3TTk4Q0tUNzRfRVlNX3VDajA0Y09uLTdDNDZieXRVVUd6bHdNVlFWODMwQ2hkaTdvN3h5dEdjLVhxYU4xU3dCRXNnMFNUcFJ0MnhkUlB1TTZEeQ",
    "source": "Yahoo",
    "published": "2026-12-22T07:08:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Unity Software (U) Keeps Climbing as This AI Firm Draws Attention",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNU04OV9EQWhXM01WQlNaN1ZOM3JkQTJmYnM3ZG95X3NrVm9OSUszR1prejhROE9CbU1TY1J0LUZxQ09XM253elY5MU1lYjgzUDF1QUtpeUhjT0c2ZUUzOHVES2V3MWpYMHhqdkFaV1RmTXNPaURoOXRUMnhieGlEYUdEVDE5LWs",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-22T04:36:00Z",
    "summary": ""
   },
   {
@@ -1549,9 +1565,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T07:42:17Z",
+ "hazardsAt": "2026-12-22T07:57:58Z",
  "warnings": [],
- "checked": "2026-12-22T07:42:17Z",
+ "checked": "2026-12-22T07:57:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
