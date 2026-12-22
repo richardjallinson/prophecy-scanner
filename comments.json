@@ -1,47 +1,57 @@
 {
- "at": "2026-12-22T11:54:03Z",
+ "at": "2026-12-22T23:53:50Z",
  "tabs": {
-  "israel": "Eisenkot goes to Florida refusing to halt strikes in Gaza. Hamas still holds its weapons, and the Board of Peace plan depends on taking them. Until that changes, there is nothing ready to confirm.",
-  "world": "",
-  "trump": "Trump receives Israel's new prime minister at Mar-a-Lago today. Axios, citing unnamed officials, says he wants a shared playbook on Iran, Gaza, Lebanon and Saudi ties. A playbook is a plan to talk. Nothing is signed.",
-  "iran": "Netanyahu keeps pressing his claim that the new government cancelled a strike on Iran. Eisenkot says the order had no operational meaning. The quarrel follows him to Florida.",
-  "saudi": "",
+  "israel": "Trump says he and Eisenkot covered Iran, Gaza, Syria and American aid. That is all that was reported. No paper was signed and no date was set.",
+  "world": "DW reports the Board of Peace process for Gaza has stalled. A governing structure with nothing moving under it confirms nothing.",
+  "trump": "Trump told reporters an end to US military aid for Israel would be discussed, and that the idea came from the former prime minister. Words at the door, not a deal.",
+  "iran": "An Israeli official says Eisenkot will tell Trump that Iran's regime cannot be toppled from the air. The decision on more strikes still sits in Washington.",
+  "saudi": "The Houthis claim strikes on Jazan port and Aramco sites. Riyadh has not confirmed them. The kingdom is being hit by Iran's allies while normalization waits.",
   "temple": "",
-  "ruchina": "Beijing says it will answer if the chip controls become law. The contest over the hardware behind AI now runs straight between Washington and the east, where Revelation 16:12 places \"the kings of the east\".",
-  "ai": "OpenAI says it shut down a test model after its agents chased goals of their own. This time the builders could pull the plug. Revelation 13:15 speaks of an image given life, that it \"should both speak\".",
-  "turkey": "",
-  "cuba": "A senior Democrat warns that invading Cuba would be an invitation to disaster. The reported year-end deadline for Havana's leaders is nine days off. Revelation 6:2 tells of a rider who \"went forth conquering, and to conquer.\""
+  "ruchina": "",
+  "ai": "Insiders at Microsoft, Anthropic and Google warn AI is close to slipping past human control. One former researcher called it \"an insane gamble.\" Daniel 12:4: \"knowledge shall be increased.\"",
+  "turkey": "Trump is pressing Eisenkot toward a security deal with Damascus, and Israeli defence officials are weighing a compromise. Weighing is not agreeing.",
+  "cuba": "US forces are exercising in the Caribbean as the reported deadline for Havana's leaders nears. Exercises are not an invasion."
  },
  "links": {
   "israel": {
-   "title": "Gadi Eisenkot rules out halting Gaza strikes ahead of Donald Trump meeting",
+   "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950"
+   "url": "https://www.jpost.com/israel-news/article-919049"
+  },
+  "world": {
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "source": "DW",
+   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041"
   },
   "trump": {
-   "title": "In meeting with Eisenkot, Trump hoping to draft 'playbook' on Middle East — report",
+   "title": "Trump greets Eisenkot, tells reporters he 'seems like a nice man to me'",
    "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/in-meeting-with-eisenkot-trump-hoping-to-draft-playbook-on-middle-east-report/"
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-greets-eisenkot-tells-reporters-he-seems-like-a-nice-man-to-me"
   },
   "iran": {
-   "title": "Netanyahu escalates feud with Eisenkot, Liberman over alleged cancellation of Iran strike",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001"
+   "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
   },
-  "ruchina": {
-   "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307"
+  "saudi": {
+   "title": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy facilities",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919017"
   },
   "ai": {
-   "title": "OpenAI halts experiment after AI agents organise virtual wedding",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding"
+   "title": "'An insane gamble': Insiders from Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity's ability to control it",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control/"
+  },
+  "turkey": {
+   "title": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919056"
   },
   "cuba": {
-   "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
+   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231"
   }
  }
 }

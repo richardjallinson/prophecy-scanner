@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:54:20+00:00",
+ "updated": "2026-12-22T23:54:08+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2585,6 +2585,59 @@
     "why": "Israel's new prime minister and the US president meet in person for the first time."
    },
    "id": "2026-12-22-0652"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "change": 0,
+   "day": "Dec 22",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Tue Dec 22, 6:52 PM EST",
+   "reading": 67,
+   "reason": "Eisenkot met Trump at Mar-a-Lago for the first time. Trump called him plenty tough and said an end to US military aid would be talked over. No agreement was announced. Before the talks Trump said Netanyahu is trying to sabotage the new government, while the Houthis claimed strikes on Saudi ports and Aramco sites. The meter holds at 67%: nothing was signed and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Isaiah 31:1",
+    "story": "Trump greets Eisenkot, tells reporters he 'seems like a nice man to me'",
+    "text": "Woe to them that go down to Egypt for help; and stay on horses, and trust in chariots, because they are many; and in horsemen, because they are very strong; but they look not unto the Holy One of Israel, neither seek the LORD!",
+    "why": "Israel's new prime minister met the US president as the future of American military aid to Israel came up for talks."
+   },
+   "id": "2026-12-22-1852"
   }
  ],
  "headlines": [
@@ -9060,6 +9113,182 @@
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918992",
    "watch": [],
    "id": "2026-12-22-0652-9"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Trump greets Eisenkot, tells reporters he 'seems like a nice man to me'",
+   "lat": 26.68,
+   "lon": -80.04,
+   "markers": [],
+   "place": "Palm Beach, Florida, US",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Trump welcomed Israel's new prime minister to Mar-a-Lago for their first face-to-face talks, saying he hears Eisenkot is \"plenty tough\" and that ending US military aid to Israel would be discussed. No agreement or joint statement had been reported.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-greets-eisenkot-tells-reporters-he-seems-like-a-nice-man-to-me",
+   "watch": [],
+   "id": "2026-12-22-1852-1"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Avigdor Liberman's new timeline for disarming Hamas in Gaza: How will it work?",
+   "lat": 31.5,
+   "lon": 34.47,
+   "markers": [],
+   "place": "Gaza",
+   "published": "2026-12-22T13:29:00Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Analysis of Liberman's three-month deadline, given to the Board of Peace, for Hamas to disarm before Israel acts; it notes basic terms of disarmament are still undefined.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919020",
+   "watch": [],
+   "id": "2026-12-22-1852-10"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Trump: I didn't watch Netanyahu on Fox, clear ex-PM is 'trying to sabotage new government'",
+   "markers": [],
+   "published": "2026-12-22T18:11:00Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Trump told Axios that Netanyahu is \"certainly trying to sabotage the new government\" and said regime change in Iran is \"tough.\"",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-i-didnt-watch-netanyahu-on-fox-clear-ex-pm-is-trying-to-sabotage-new-government/",
+   "watch": [],
+   "id": "2026-12-22-1852-2"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy facilities",
+   "lat": 16.89,
+   "lon": 42.55,
+   "markers": [],
+   "place": "Jazan, Saudi Arabia",
+   "published": "2026-12-22T13:10:31Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "The Iran-backed Houthis claimed attacks on Jazan port, the Uthmaniyah gas plant and Aramco sites in Riyadh; the Saudi-led coalition said a drone was intercepted. The claims are unconfirmed and no casualties were reported.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-919017",
+   "watch": [],
+   "id": "2026-12-22-1852-3"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "'An insane gamble': Insiders from Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity's ability to control it",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "published": "2026-12-22T11:17:00Z",
+   "rank": 4,
+   "source": "Fortune",
+   "summary": "Fortune reports insiders warning that AI is outpacing control, citing Satya Nadella's warning that AI cyberattacks are breaking systems faster than they can be fixed and a former Google researcher who called the race \"an insane gamble.\"",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control/",
+   "watch": [],
+   "id": "2026-12-22-1852-4"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
+   "markers": [],
+   "published": "2026-12-22T20:51:56Z",
+   "rank": 5,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post reports Israeli defense officials are weighing a compromise with Syria as Trump presses Eisenkot toward a security deal with Damascus. Nothing has been agreed.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919056",
+   "watch": [],
+   "id": "2026-12-22-1852-5"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+   "markers": [],
+   "published": "2026-12-22T20:57:32Z",
+   "rank": 6,
+   "source": "CBC News",
+   "summary": "CBC reports US forces are holding exercises in the Caribbean as tensions with Havana worsen ahead of a reported year-end deadline for Cuba's leaders.",
+   "topic": "Cuba",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
+   "watch": [],
+   "id": "2026-12-22-1852-6"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Eisenkot tells Knesset panel to probe Netanyahu's claim of ordering Iran attack",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-22T16:14:00Z",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Eisenkot asked the Foreign Affairs and Defense Committee chair for an urgent intelligence subcommittee hearing on Netanyahu's claim he ordered Iran strike preparations; Eisenkot says he was never told of an imminent attack.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-tells-knesset-panel-to-probe-netanyahus-claim-of-ordering-iran-attack/",
+   "watch": [],
+   "id": "2026-12-22-1852-7"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Israel, US may decide on Iran strike plan after scientist killing, officials say",
+   "markers": [],
+   "published": "2026-12-22T17:59:00Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Israeli defense officials assess a decision on a strike plan against Iran may be near, but fear Washington may limit itself to defensive help. Based on unnamed officials.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919041",
+   "watch": [],
+   "id": "2026-12-22-1852-8"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Southern Lebanon faces security vacuum as UNIFIL mandate nears expiration",
+   "lat": 33.35,
+   "lon": 35.73,
+   "markers": [],
+   "place": "Shebaa, Lebanon",
+   "published": "2026-12-22T13:58:00Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "The UN force's mandate in southern Lebanon lapses at year's end and it must begin withdrawing, leaving residents fearful with Israeli troops still deep in the south.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919012",
+   "watch": [],
+   "id": "2026-12-22-1852-9"
   }
  ],
  "signs": [
@@ -10922,6 +11151,48 @@
    "url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance",
    "watch": [],
    "id": "2026-12-22-0652-s2"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy facilities",
+   "kind": "sign",
+   "lat": 16.89,
+   "lon": 42.55,
+   "markers": [],
+   "place": "Jazan, Saudi Arabia",
+   "published": "2026-12-22T13:10:31Z",
+   "rank": 1,
+   "source": "Jerusalem Post",
+   "summary": "The Houthis claim strikes on Jazan port, a gas plant and Aramco sites; the coalition says it intercepted a drone. Unconfirmed; no casualties reported.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-919017",
+   "watch": [],
+   "id": "2026-12-22-1852-s1"
+  },
+  {
+   "at": "2026-12-22T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-22-1852",
+   "digestLabel": "Tue Dec 22, 6:52 PM EST · Evening",
+   "headline": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "kind": "sign",
+   "lat": 30.51,
+   "lon": 47.81,
+   "markers": [],
+   "place": "Basra, Iraq",
+   "published": "2026-12-22T14:57:48Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "Tankers were hit by drones and projectiles at Basra and off Khor Fakkan, UAE; no injuries reported and no group claimed responsibility.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919027",
+   "watch": [],
+   "id": "2026-12-22-1852-s2"
   }
  ],
  "topics": [
