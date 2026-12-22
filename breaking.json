@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:57:12Z",
+ "updated": "2026-12-22T01:58:04Z",
  "items": [
   {
    "title": "Herzog meets Eisenkot, Netanyahu, urges leaders to condemn violence, racism amid protests",
@@ -736,10 +736,10 @@
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
    "also": [
-    "Times of Israel",
     "AP News",
     "NPR",
-    "CBS News"
+    "CBS News",
+    "NBC News"
    ]
   },
   {
@@ -1569,9 +1569,9 @@
    "source": "NBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-22T01:57:12Z",
+ "hazardsAt": "2026-12-22T01:58:04Z",
  "warnings": [],
- "checked": "2026-12-22T01:57:12Z",
+ "checked": "2026-12-22T01:58:04Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
