@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:21:55Z",
+ "updated": "2026-12-23T14:37:38Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -8,6 +8,17 @@
    "published": "2026-12-23T10:01:31Z",
    "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992"
+  },
+  {
+   "title": "Eisenkot coalition secures approval of Knesset committees, Arab MKs to chair three",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919151",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T14:23:29Z",
+   "summary": "The Arab parties are not part of Eisenkot’s government. However, the formation of the government with the external backing of Ra’am and the Joint List has drawn sharp criticism from the Right.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/738557",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
@@ -91,14 +102,6 @@
    "published": "2026-12-23T10:27:59Z",
    "summary": "Tounsi, 26, a Palestinian student from east Jerusalem, was arrested at the Hebrew University dormitories last month and has not been charged with a crime.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_960,w_1280/751998"
-  },
-  {
-   "title": "Hezbollah supporters burn Beirut Christmas tree as claims that 'non-sectarian' riots go up in smoke",
-   "url": "https://www.jpost.com/middle-east/article-919109",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T10:03:27Z",
-   "summary": "Fouad Makhzoumi, founder of the National Dialogue Party and a member of the Renewal Bloc, condemned the burning on X/Twitter, describing the scene as “deeply painful.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2713,w_4062/751988"
   }
  ],
  "world": [
@@ -120,6 +123,22 @@
    "source": "DW",
    "published": "2026-12-23T11:52:00Z",
    "summary": ""
+  },
+  {
+   "title": "Balochistan attack hits Pakistan's mineral ambitions",
+   "url": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877",
+   "source": "DW",
+   "published": "2026-12-23T14:15:00Z",
+   "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+   "image": "https://static.dw.com/image/80152666_6.jpg"
+  },
+  {
+   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+   "source": "BBC News",
+   "published": "2026-12-23T14:08:12Z",
+   "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
   },
   {
    "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
@@ -168,25 +187,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5207x2929+0+271/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F5d%2F34d9e8c44e74aad7126018f3f61d%2Fgettyimages-2311279774.jpg"
   },
   {
-   "title": "Can the US and China preserve their brittle truce in 2027?",
-   "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283",
-   "source": "DW",
-   "published": "2026-12-23T12:09:00Z",
-   "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
-   "image": "https://static.dw.com/image/80276179_6.jpg"
-  },
-  {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
-   "source": "BBC News",
-   "published": "2026-12-23T11:09:01Z",
-   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
    "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
    "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
    "source": "CBS News",
@@ -195,12 +195,12 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
   },
   {
-   "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-   "source": "NPR",
-   "published": "2026-12-23T09:41:29Z",
-   "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+   "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785",
+   "source": "CBC News",
+   "published": "2026-12-23T09:54:41Z",
+   "summary": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally.",
+   "image": "https://i.cbc.ca/ais/cd072648-4c37-454b-8c84-98202a9edfb3,1798006209377/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C557%2C6000%2C3375%29%3B"
   }
  ],
  "trump": [
@@ -224,6 +224,17 @@
    "published": "2026-12-23T10:59:03Z",
    "summary": "After his first meeting with Prime Minister Eisenkot at Mar-a-Lago, Trump said there is no immediate plan for further US military action against Iran. Times of Israel reports he also said he would back Israel resuming fighting in Gaza if Ha",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479",
+   "source": "CBC News",
+   "published": "2026-12-22T23:12:40Z",
+   "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
+   "image": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
@@ -260,27 +271,12 @@
    "summary": ""
   },
   {
-   "title": "‘The process is the punishment’: Former Trump officials apply lessons of Jan. 6 fallout to coming oversight",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0hHNnptVDltRDFtWjJpbVhaV2hXUG8xeWNhN1FObjA0a2NsNVhpTS0wV0tJanptVDc3X2RqdDhhU0hXcHZ0RVUySkFsaUVhcHN4M1lOT2dRZjRZWS1PYzZPbFhHc21jNXpPb2ZyemtMcWZ4YkZxTmRvMmdXOWFTZ2MwekctbFoweUtjLTh6QnVJSzNUUTRscGRKUHU0cTFRX0VuZ0FJUDZIMHI1dEcwbi13NWE4YWpEblFwbEpTRUt4S0IwUTRRSE9hRHBibWF5cnRLMDk1akxuTUJlWks1U2ZmdnFtZGV3",
-   "source": "Politico",
-   "published": "2026-12-23T11:19:00Z",
-   "summary": ""
-  },
-  {
    "title": "The U.S. is deporting detainees despite serious health risks",
    "url": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/",
    "source": "CBS News",
    "published": "2026-12-23T10:00:00Z",
    "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/67398a86-16e0-4501-9b3a-dd8ea89d7e1f/thumbnail/1200x630/66ea6524edc168544523a01c6d437559/zuraw-medical-limbo-3840x2560.jpg"
-  },
-  {
-   "title": "Trump is caught between China and Congress on chip control bill",
-   "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479",
-   "source": "CBC News",
-   "published": "2026-12-22T23:12:40Z",
-   "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
-   "image": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B"
   },
   {
    "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
@@ -305,6 +301,14 @@
    "published": "2026-12-18T13:08:51Z",
    "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
    "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
+  },
+  {
+   "title": "Alleged China spy Alice Huang 'to be charged soon'",
+   "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
+   "source": "Sky News",
+   "published": "2026-12-17T14:34:00Z",
+   "summary": "Alice Huang, the businesswoman alleged to be a Chinese spy who Nvidia's founder admitted having an affair with, will soon be indicted, Donald Trump's commerce secretary Howard Lutnick has said.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-jensen-huang-alice-huang_7414258.jpg?20261123102506"
   }
  ],
  "iran": [
@@ -354,7 +358,7 @@
    "also": [
     "BBC News",
     "NPR",
-    "Sky News",
+    "Yahoo",
     "CBC News"
    ]
   },
@@ -370,13 +374,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGpuYWZEVUlFMEtHRnFvSXBLcnFSQUNVMUltc2pyeWZ4YUpHazZhX09jYldZZmpZTUxkTGNwS0NMdmZQMVhENmFwbHFoNko1TGhyX3U3N1djTEI1YllfMTczN2RKMlFjaTRYcXFEN09MdUk1RTdfbTdaSi12ZDF3NlpmZ1Z1bWE1YjdzTkcwSWNSRHJTZkhOYUhIaUtIeUpESGNlWHNJVDh5cm9NdmdwSS1qV3Q3UXNw0gG-AUFVX3lxTFBWYlZPeXFsSGppWFk2SGlFYkxXV3p0RmtpWV9wTjd6RG1laHRXVUlQNGYtWlVCaXVCZUVTM3BacEtyNm8wU2t1MzhVVVVtajFDLWVxRUpMcXNqS3RXQXNMR3JUdnAxR2lGUU1TSUZfOVg5bGd5ZUpPZHRHN2Z5ci1idC1PT1lLMDdwRHZDb3k5N1ZDcjhqbTBBdTIxMW11c0JINGluRFd4ZWI5YVNFaU5ENmRPNnI3MGl0VVBXQWc",
    "source": "Al Arabiya",
    "published": "2026-12-23T10:36:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
-   "source": "CNN",
-   "published": "2026-12-23T09:00:21Z",
    "summary": ""
   },
   {
@@ -405,6 +402,13 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczAxUzgzQXMybDBCWDhRQ0tOTHp3clJHM1VhRDFIbUN5d1UyUVNIX3h2YV83bC1tR1hER19tcmJGQ2tkbzdvSFEwcmpRbGUwWEVnRFJyd3l0YzAyMklLRTZudG4xcEpBb2kwSkFwY1ZKal9tU1UyQ0pfWjh4aXJESE5IcTZNdDI0ektLT1F2anV0UQ",
    "source": "Arab News",
    "published": "2026-12-23T00:55:57Z",
+   "summary": ""
+  },
+  {
+   "title": "Eisenkot warns Iran of ‘heavy price’ over chemical weapons after Trump talks",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1pVX21oeXRrMzlfSm9Hbkp4Y2VEeDFPZmlsY1Z6ZEtMeTUxT1pMX3RuVTNadEJ5a25FbU81cnJEbUFhSExMSzVLZXZhQlk4NGtuZ2VNZGtUZmxuaVJfWjdJTUI4ZXBVdjlvWVNBa1l5VmFHbW8zSXUxOUZmem9JNERINDRsQlBVd1lGZ1Y2c3dxSnB3U3Z5dkJ3dHVuMm9uVXdhN28zeGdjMUEyOWdJOFNIV0tlSElpUk5r",
+   "source": "Arab News",
+   "published": "2026-12-22T23:03:14Z",
    "summary": ""
   }
  ],
@@ -468,6 +472,13 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUFNVDFlSmRlWVBZUlctQXdsemd0dW9KLVFLdzQ4Ukh1X29MVlFtTmpKU0tpT2ZKaW5VaWtfTFR6cGlna1BCRGlfa0NSQUNSTUxfMUx3U1FhdmFTc2E2ajBwYTFYTG52NDNEdEhoMTQ2TTlCWmtsVGZPanlaNXQ4dkxKUFJGU0VLcFVSWlRnZkhvOEplTWhlN0lETEl4eWts",
    "source": "Arab News",
    "published": "2026-12-22T21:05:44Z",
+   "summary": ""
+  },
+  {
+   "title": "Premier Padel will begin its 2027 season in Abu Dhabi (United Arab Emirates), from February 15 to 21, instead of Riyadh (Saudi Arabia), as i",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVHA1a3phcm5xZzZSdTR5a2Q3QTllTndWU3g3aFFvTmdBR3M0ckNIS0NMZWlKQ21Tbk55b3Bjc3pXeHg4UFhuWm40bElMMlBORmoxLXhvNU1mWHpUNmw1MzFGeXZUMnVfc05tdFZhQnN5V2J4WDJELURpU0ZUOUxTTVN6M19Ldw",
+   "source": "Yahoo",
+   "published": "2026-12-22T16:14:54Z",
    "summary": ""
   },
   {
@@ -657,13 +668,6 @@
    "summary": ""
   },
   {
-   "title": "Trump claims Turkey’s anti-Israel Erdogan is ‘on my side, and therefore he’s on Israel’s side’",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ1UwR19nbjNqZXN4ZndEajRHSTZkVFVQLUVNX3hneHlPUXVTLVdnbVlzd1J5dWFlLXE4cTF2dVJsanRJM25TT2h3dFMzV2o3X0JkTlhUVlNKcVBXUFY2YWpUNm5WRnUzZDlvdXI3eTdEQ01DZmN6TUFhRTYtUWtfZEtoQnRkUERiaGk1dmxvYzJncEkySXdPNFZSdjU1aDFfNzJRb1hxTy1YeEhLaFFCejh5bkhjWUdmSG00TTVUTWdXZ2Y1VHBaZEt4eV80b0k",
-   "source": "Times of Israel",
-   "published": "2026-12-23T00:41:43Z",
-   "summary": ""
-  },
-  {
    "title": "Police: Several minors arrested after hurling stones following rally outside Golan’s home",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM21mLTlhQVJlelBKVEZBYUYxajZEc1FqMlNEdGVHYUx4RUtGOE9CbjU2WkVmU29tV2VwTWptU18tWDl6NEo0WG5vWHM0UEdrdVoyQnF0amRYU1NpaXpJVGRfRWFWczh3MVFQc1RnUjRjR1VXZW1keWp1TTNRcDM2VWVoemkySE05azE3c1U4VEE3T3JaMndqZTFqdDhHeXhaZG54TGZNajVubENHWThCQTRWRU1uOGdIUTVXWmdLblFtY1pFbjJWbUhDVEJUdw",
    "source": "Times of Israel",
@@ -710,12 +714,30 @@
    ]
   },
   {
+   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+   "source": "BBC News",
+   "published": "2026-12-23T14:08:12Z",
+   "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+  },
+  {
    "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
    "url": "https://abcnews.com/International/wireStory/thailand-seeks-russias-tracing-39-thais-reportedly-lured-139144759",
    "source": "ABC News",
    "published": "2026-12-23T13:54:29Z",
    "summary": "Thailand's foreign minister has met with Russia's ambassador to seek help tracing more than three dozen Thai nationals reportedly recruited or deceived into fighting for Russia in Ukraine",
    "image": "https://s.abcnews.com/images/International/wirestory_a1d2fb9799a06400ee12702d2254756e_16x9_1600.jpg"
+  },
+  {
+   "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU19kZXRfREVLaEg1SGdPQlhfRVVKSlQtVUdGWlNoXzYyem53R213eGtybk1uYzVmeHpQZzh3cy1KNDBmQkRaSWJ6dllCcm1acVRFM3ppbU93SXM0VTFhOUxyZ0w4N0ZDQjdQUDJxSE5OSnNSZTBiaWhDeUZwNW9YS2N0eDE",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-23T13:57:10Z",
+   "summary": "",
+   "also": [
+    "Yahoo Finance Singapore"
+   ]
   },
   {
    "title": "Exclusive-Russia's oil and gas revenue seen at six-year low despite price surge",
@@ -737,10 +759,7 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVd0bnpfQjdEX21uclViQVRNbnJJQlZPMC1ZRkw1ZHY1WkItWHpZVFRHbmJvY3I3cjVOSWhpUWEyZGtMdWpzVHpGRnctdnlPRTAzbmFQUWF0cGJiZWdEZHlINVF6em85SWlkb3NFcGJPamlnUEtLSktPMEJQWVRJRk94cndGUQ",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-23T12:28:44Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance Singapore"
-   ]
+   "summary": ""
   },
   {
    "title": "Russia's top steel pipemaker TMK seeks state aid, debt restructuring",
@@ -777,20 +796,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T08:47:24Z",
    "summary": ""
-  },
-  {
-   "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3h4TGNraUxEQVZXS1JvdDJGV3JSLUFiZVNRNVBxaFBsQlBIT2J6aGUzakgtb282MjV1bUdGSEg5RGR1UXFTbW1hQTV1MHc2Yl9VTldqVGM5OGxCN0FMdFVtR2dwSlNDVVVsZnRzX01VaFZnbHp4YmFQcUtCWC0zTTREbENTRi01M04yUw",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T08:39:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Incessant Russian bombardment turns major Ukrainian city into ‘a living hell’",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnhNbjlFZkFORm9uaDdMdGFSV0RxZHBwQV8yWU5oR1dXNGNESkxGLVBZeTJSR2JMNWswWTV4MWczNktndHMzMVNIWU5xd251aVZmT0QyVEljelhzYkw4V005dWtzamZYMTZ6VHBOZVgwZnZCNW5YQ3Bra2dROUJIaVBrVTFFUW1mc1lMOQ",
-   "source": "CNN",
-   "published": "2026-12-23T05:01:21Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -803,11 +808,11 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
   },
   {
-   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
    "source": "BBC News",
    "published": "2026-12-23T12:36:17Z",
-   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
   },
   {
@@ -815,6 +820,13 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw",
    "source": "Yahoo Finance",
    "published": "2026-12-23T13:09:48Z",
+   "summary": ""
+  },
+  {
+   "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0R5TW1Gdll6aFBQVnlvRTdvUFM2VmhId056WDJITDJDWWl2cjZ3dXl5Q0Q0aGREdGp6bF9HZ1l3VDZKRG12WlREOFFteWh2SDJyeHpLcGN1ZDk4Mm5uem4xXzhleEdNYzJVcUNlMGlidlczNXNEOTUtcV9HWUNkTmUwM3pUT2VvX0VjV050eFZiQWs",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T12:00:00Z",
    "summary": ""
   },
   {
@@ -833,17 +845,17 @@
    "summary": ""
   },
   {
+   "title": "Is artificial intelligence destroying God's creation?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVE1SWNmdXY2dEpNRzNEanlxQ2MxcURhUzJ4dzdDb0h4ZnR3eFZNbDNiZVRfSlhPTmp6MEo1V2FpdmlMR3JBZWJtNTZRR0pUT0JUcVE4N2thbG1zTDZRNEtjU0V6WHI3ZXgxRUpnQW85Z0VrLW40SUt3WmNiY2k5dGV2U2JzWmpHZzZXRnlpNUQtb3dSY1phdE9hUGRJR2Vvb1hBNDV0RVYtVEk",
+   "source": "Yahoo",
+   "published": "2026-12-23T11:01:23Z",
+   "summary": ""
+  },
+  {
    "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObVNFNzRMQlRUM244NE9qbi1YYlVkMjRRSE5SVExrNUo2SThSazFLQ2hFbXVWdUcxTkV0ZkhwWk0zcTFlTWJNZ3NxZ3pDWVNxanhSQk9yd1N6M2VjUkVZYzVSNnVXODFtdXV1NGFtbC02SVlyXzV5Zll1NGhsc09tblp2UEtGaHFubDNxZ3ZWS2tIalN6cll5UlZYYVpYZEduNmNRS1NtZmE5Z055dXZoNURZeUZVTjNPaFZmbzRYS3JHbmxBQlZKZVEyT2c1V25jNXZmdUUwR05pdXh5SWZ0M1lvWnU",
    "source": "Yahoo Finance",
    "published": "2026-12-23T11:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "OpenAI's latest mishap: Is the technology becoming uncontrollable? | Jesse Weber Live",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVFsNUVBY0w0QmxtTUswb2dWUXFYNno5b1NieUdOYmFpRWlZbnJMaWdaT1NXbmhCeTZFRVZYS1RmdVQtWi1SWTVMaTYyUVlGN3M1cHRIalU0UHpvQ2JKcjFzOW5vamFtVG5GQjBOeVE4Z0JtRVFMV2V4Ynd2ZTBMV1JuTFJhWlJva0FtM0NtelY1bU9o",
-   "source": "Yahoo",
-   "published": "2026-12-23T08:00:00Z",
    "summary": ""
   },
   {
@@ -872,13 +884,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjhWZ3JRTFpYWlJzUmhsV01SbUZIMDl0cDJQTVNqaVd5Qm51TXNMR2J3NjQ3c3gyNFdYMmV4Q3AtZEZ6RWF4ZkhNVy1NajhQamhjY3FDV3o4NHdDWWZ3YjlYYTYzQmkyeHBuOGVOZ1NqZW1qMi05Uld4T1FOS2Rrckp3",
    "source": "Yahoo Finance Australia",
    "published": "2026-12-23T04:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic CEO Dario Amodei named Time’s Person of the Year as AI race intensifies",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2lId051bWNrT3pmZlBrTFNMei1NQjdRcDVWR01ua3hldGtHMkVUWVJ6Zk5oMkFmUl8tZXZCazBCU0VZeGhaRUc0alRjaWNlRTVFaFFBZHFScjlIQWJ4VHE4ZEdFMDczb0VXY2ZucE1QWkw1MVIxTnBBVnBjcWpoM3VRZnItdUZq",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-23T00:56:00Z",
    "summary": ""
   }
  ],
@@ -1663,28 +1668,13 @@
    "from": "2026-12-23T10:36:00Z",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGpuYWZEVUlFMEtHRnFvSXBLcnFSQUNVMUltc2pyeWZ4YUpHazZhX09jYldZZmpZTUxkTGNwS0NMdmZQMVhENmFwbHFoNko1TGhyX3U3N1djTEI1YllfMTczN2RKMlFjaTRYcXFEN09MdUk1RTdfbTdaSi12ZDF3NlpmZ1Z1bWE1YjdzTkcwSWNSRHJTZkhOYUhIaUtIeUpESGNlWHNJVDh5cm9NdmdwSS1qV3Q3UXNw0gG-AUFVX3lxTFBWYlZPeXFsSGppWFk2SGlFYkxXV3p0RmtpWV9wTjd6RG1laHRXVUlQNGYtWlVCaXVCZUVTM3BacEtyNm8wU2t1MzhVVVVtajF",
    "source": "Al Arabiya (live)"
-  },
-  {
-   "id": "unrest-7fdc61c0a483",
-   "category": "Unrest",
-   "headline": "Hezbollah supporters burn Beirut Christmas tree as claims that 'non-sectarian' riots go up in smoke",
-   "summary": "Fouad Makhzoumi, founder of the National Dialogue Party and a member of the Renewal Bloc, condemned the burning on X/Twitter, describing the scene as “deeply painful.”",
-   "place": "Lebanon",
-   "lat": 34.1,
-   "lon": 36.0,
-   "at": "2026-12-23T10:03:27Z",
-   "from": "2026-12-23T10:03:27Z",
-   "url": "https://www.jpost.com/middle-east/article-919109",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T14:21:55Z",
+ "hazardsAt": "2026-12-23T14:37:38Z",
  "warnings": [],
- "checked": "2026-12-23T14:21:55Z",
+ "checked": "2026-12-23T14:37:38Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
