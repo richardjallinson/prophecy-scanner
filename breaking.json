@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:32:37Z",
+ "updated": "2026-12-23T22:48:18Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -8,6 +8,38 @@
    "published": "2026-12-23T10:01:31Z",
    "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992"
+  },
+  {
+   "title": "Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
+   "url": "https://www.jpost.com/middle-east/article-919192",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T22:32:04Z",
+   "summary": "Kabul alleges the site was used to gather the locations of civilian homes in Afghanistan for Pakistani airstrikes.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3359,w_5038/752075"
+  },
+  {
+   "title": "UN appoints Catherine Pollard as temporary caretaker after deadlock on Guterres replacement",
+   "url": "https://www.jpost.com/international/article-919189",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T20:55:45Z",
+   "summary": "UN experts described Pollard as an astute, straight-talking administrator who has helped the organization cope with ​a liquidity crunch and who could keep it afloat until Guterres is replaced.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3131,w_4889/752071"
+  },
+  {
+   "title": "Jewish conservatives say JD Vance placating far right as US vice president gets hit from both sides",
+   "url": "https://www.jpost.com/diaspora/antisemitism/article-919190",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T20:52:32Z",
+   "summary": "Pro-Israel critics said Turning Point USA’s AmericaFest reception exposed the failure of Vance’s attempt to appeal to the groyper wing and threatened his ability to build a formidable coalition.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1492,w_2560/752070"
+  },
+  {
+   "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+   "url": "https://www.jpost.com/international/article-919187",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T20:43:12Z",
+   "summary": "The policy announced last week applies to thousands of Somalis who had entered the US as refugees since 2021 but who had yet to acquire lawful permanent residency, also known as a green card.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/717680"
   },
   {
    "title": "Former Netanyahu chief of staff Braverman withdraws his appointment as envoy to UK",
@@ -71,38 +103,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Modi meets ‘hero’ pilot who helped foil 9/11-style attack on Ben-Gurion Airport",
-   "url": "https://www.jpost.com/international/article-919183",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:57:15Z",
-   "summary": "“I knew I was not going to let others die,” Capt. Smit Machchhar told Modi from his hospital bed two days after his co-pilot attacked him with an ax.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752057"
-  },
-  {
-   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
-   "url": "https://www.jpost.com/middle-east/article-919172",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:06:17Z",
-   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
-  },
-  {
-   "title": "Border Police officer charged with indecent act against sleeping female soldier",
-   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919177",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:00:52Z",
-   "summary": "Prosecutors notified the court that they may seek prison time if the officer is convicted.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/664668"
-  },
-  {
-   "title": "Netanyahu still has access to Washington, but does he still have influence? - analysis",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919175",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T17:41:19Z",
-   "summary": "Was it seemly for Netanyahu to try and undercut Eisenkot? Obviously not. But was taking domestic Israeli political battles overseas unprecedented? Not in the least.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752054"
   }
  ],
  "world": [
@@ -161,7 +161,7 @@
    "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
    "source": "NBC News",
    "published": "2026-12-23T21:03:54Z",
-   "summary": "The United States and China agreed to a 6-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
+   "summary": "The United States and China agreed to a six-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg"
   },
   {
@@ -415,13 +415,6 @@
    "summary": "Trump told reporters Saudi Arabia is \"very close\" to normalizing ties with Israel. Riyadh announced nothing, and Eisenkot did not take questions."
   },
   {
-   "title": "Manchester United transfer targets clash over red card appeal in Saudi Super Cup final",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTBHVF9UTFVmalFKenNLckE5WVh1bzRWeTl6cEQ4RVoxVjNPdlBVTllsdGx0S0VJSU5ZSXo4UUxYVmU5c0dnOTVHUGk1SDVIRHA0bngwazNfMlFTOWZjU2szMUdYd3UybURmdkx0bjgxUUFHT3VJdm92Q09Id0xHdXRNY3N1aUN6Z1Zrb054bFV2QQ",
-   "source": "Yahoo",
-   "published": "2026-12-23T21:57:22Z",
-   "summary": ""
-  },
-  {
    "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "url": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
    "source": "NBC News",
@@ -478,16 +471,12 @@
  ],
  "cuba": [
   {
-   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
-   "source": "CBC News",
-   "published": "2026-12-22T20:57:32Z",
-   "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
-   "also": [
-    "Al Arabiya",
-    "AP News"
-   ]
+   "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+   "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
+   "source": "CBS News",
+   "published": "2026-12-23T22:09:07Z",
+   "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -505,11 +494,18 @@
    "summary": ""
   },
   {
-   "title": "Analysis: Trump’s bid for a new ‘win’ puts Cuba in a dicey spot | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd01uSEhTR20xNS1mcGFqdWpPOERRdmFUcG5HTFd1SnJxU01FU1lmUmZ1S3N5WGhDV2hEY25WRlpRRnBYVWdjSm5sdmY2TU5USk5TVERiRExEOW9USWRScDBuNjlyNmExbEI1dEFDZTFBVm5wbXZuWVlGQ0M1UlRDYVFn",
-   "source": "CNN",
-   "published": "2026-12-23T05:35:28Z",
-   "summary": ""
+   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
+   "source": "CBC News",
+   "published": "2026-12-22T20:57:32Z",
+   "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
+   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
+   "also": [
+    "CBS News",
+    "CNN",
+    "Al Arabiya",
+    "AP News"
+   ]
   },
   {
    "title": "Trump Downplays Imminent Cuba Strike, With One Exception",
@@ -532,13 +528,6 @@
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ",
-   "source": "AP News",
-   "published": "2026-12-22T02:35:00Z",
-   "summary": ""
   },
   {
    "title": "Cuban regime’s new threats to U.S.",
@@ -693,7 +682,7 @@
     "NPR",
     "AP News",
     "CBS News",
-    "DW"
+    "Arab News"
    ]
   },
   {
@@ -701,13 +690,13 @@
    "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
    "source": "NBC News",
    "published": "2026-12-23T21:03:54Z",
-   "summary": "The United States and China agreed to a 6-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
+   "summary": "The United States and China agreed to a six-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg",
    "also": [
     "CBS News",
     "AP News",
-    "Yahoo Finance Singapore",
-    "Yahoo Finance Australia"
+    "Yahoo Finance Australia",
+    "Yahoo Finance Singapore"
    ]
   },
   {
@@ -1661,24 +1650,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T22:32:37Z",
- "warnings": [
-  {
-   "id": "nws-3394cea133c6eb0966c1e688880ed54d81.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Brooks, GA",
-   "summary": "Tornado Warning issued December 23 at 5:18PM EST until December 23 at 6:00PM EST by NWS Tallahassee FL",
-   "place": "Brooks, GA, United States",
-   "lon": -83.844,
-   "lat": 30.935,
-   "at": "2026-12-23T17:18:00-05:00",
-   "until": "2026-12-23T18:00:00-05:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-23T22:32:37Z",
+ "hazardsAt": "2026-12-23T22:48:18Z",
+ "warnings": [],
+ "checked": "2026-12-23T22:48:18Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
