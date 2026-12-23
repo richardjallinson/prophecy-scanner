@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:53:23Z",
+ "updated": "2026-12-23T15:09:10Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -8,6 +8,14 @@
    "published": "2026-12-23T10:01:31Z",
    "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992"
+  },
+  {
+   "title": "Liberman reveals ideological shift in how Israel views Diaspora Jewry - interview",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T14:52:51Z",
+   "summary": "The defense minister told The Jerusalem Post that ideology drove the decision to absorb the Diaspora Affairs Ministry into the Aliyah and Integration Ministry.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4272,w_6404/752030"
   },
   {
    "title": "Druze bus driver attacked in Haifa says youths hit him with stone, chanted ‘Death to Arabs’",
@@ -47,7 +55,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3214,w_5500/750730"
   },
   {
-   "title": "The outcome of the Eisenkot-Trump 35-second handshake on six key fronts - analysis",
+   "title": "Trump-Eisenkot meeting: Six key takeaways from their 35-second handshake - analysis",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919149",
    "source": "Jerusalem Post",
    "published": "2026-12-23T14:01:42Z",
@@ -55,12 +63,15 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3471,w_5207/752027"
   },
   {
-   "title": "Liberman to demand Netanyahu face criminal charges over Iran strike plan - exclusive",
+   "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
    "source": "Jerusalem Post",
    "published": "2026-12-23T14:00:15Z",
    "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "IDF, Shin Bet kill Palestinian Islamic Jihad's naval chief in Gaza City strike",
@@ -96,14 +107,6 @@
    "published": "2026-12-23T13:19:33Z",
    "summary": "Speaking at the Air Force Cadets graduation ceremony, IDF chief Eyal Zamir also implied readiness to hunt down enemies in secret places just days after Iran's chemical weapons chief was killed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752020"
-  },
-  {
-   "title": "Ending Syria protection risks crisis of confidence, Israeli Druze official warns 'Post' - interview",
-   "url": "https://www.jpost.com/middle-east/article-919140",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T12:39:38Z",
-   "summary": "“Israel cannot and should not be expected to carry this humanitarian responsibility alone. The international community must assume its share of responsibility,” he insisted.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/749341"
   }
  ],
  "world": [
@@ -124,6 +127,13 @@
    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
    "source": "DW",
    "published": "2026-12-23T11:52:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw",
+   "source": "AP News",
+   "published": "2026-12-23T14:58:00Z",
    "summary": ""
   },
   {
@@ -167,26 +177,19 @@
    "image": "https://s.abcnews.com/images/International/wirestory_a1d2fb9799a06400ee12702d2254756e_16x9_1600.jpg"
   },
   {
+   "title": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw",
+   "source": "AP News",
+   "published": "2026-12-23T14:33:00Z",
+   "summary": ""
+  },
+  {
    "title": "DR Congo: Fighting threatens efforts to contain Ebola",
    "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
    "source": "DW",
    "published": "2026-12-23T13:41:00Z",
    "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
    "image": "https://static.dw.com/image/79742779_6.jpg"
-  },
-  {
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA",
-   "source": "AP News",
-   "published": "2026-12-23T14:07:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Plug-in hybrids that will take you the farthest, according to Edmunds",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2pzdm9FVTI1V0h3c0F1dm96aTVHRC1fejQxdG9XdlltNjlMSE9nMDBDQnFqd0NaTVV5eW9xNlVHUFNoV0pSa0RJY0puSHhzWW9pVnhHU3JYVzFabktRUmtxby1Hem0wT1lCcEdPZjRFdW5qelctMzJCaXVudlpmSWRKTGVUV2NDVG9tZkR6eE4",
-   "source": "AP News",
-   "published": "2026-12-23T13:05:10Z",
-   "summary": ""
   },
   {
    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -228,6 +231,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-23T14:58:02Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
    "title": "Trump is caught between China and Congress on chip control bill",
    "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479",
    "source": "CBC News",
@@ -256,14 +267,6 @@
    "published": "2026-12-23T12:14:37Z",
    "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5207x2929+0+271/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F5d%2F34d9e8c44e74aad7126018f3f61d%2Fgettyimages-2311279774.jpg"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-23T12:06:23Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "AP Interview: California’s Newsom says LA wildfires changed his approach to Trump",
@@ -322,15 +325,12 @@
    "summary": "Eisenkot said his talks with Trump centred on Iran's nuclear program, and warned that any use of chemical weapons would bring an \"unbearable price\"."
   },
   {
-   "title": "Liberman to demand Netanyahu face criminal charges over Iran strike plan - exclusive",
+   "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
    "source": "Jerusalem Post",
    "published": "2026-12-23T14:00:15Z",
    "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022",
-   "also": [
-    "Yahoo"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022"
   },
   {
    "title": "Britain formally accuses Iran of arbitrary detention of British couple",
@@ -360,8 +360,8 @@
    "also": [
     "BBC News",
     "NPR",
-    "Sky News",
-    "CBC News"
+    "Yahoo",
+    "Sky News"
    ]
   },
   {
@@ -423,13 +423,6 @@
    "summary": "Trump told reporters Saudi Arabia is \"very close\" to normalizing ties with Israel. Riyadh announced nothing, and Eisenkot did not take questions."
   },
   {
-   "title": "Manchester United learn Ivan Toney’s staggering Saudi salary as January swoop planned",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWlSdFA1UGZCVFhPdXptV1QxeGVZOS1JcGJrTFN5alVTTzVwTG1QZHVTSS1nd0xqdFZRQ0hCeFdMbXQ4c2QxOWJBaTI3ZFJocENXVVBVU1llX1Z5UklfdlNIS2ZyUVFZNVZaS1lwWmR0WVBSSDVOSmRmUDNNcEhpVm15bGV0blFJdGc",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:28:34Z",
-   "summary": ""
-  },
-  {
    "title": "Saudi Arabia provides over $59.6 mln in fresh budget support to Yemen",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTZoSndtM0c2UTNOMlRSZHhLMDU4eXNlYTVkdUxXUktwdmxjREFDNXROSnUwcTExcjh1eWVnMFA0N2tWUEx1THpQOTMwYkdyWnZ5TlpPb2o0MWxjOHpMSC01MFBZZkdZT1lFelFvSVhsYVRjR1kweldjbmdaZ2hNUDJxclBQanlLVHVmZERqc0RPQUlrZkQwbFZqU25jQng1UXBwNXhXMDBiTnlEcnduc3YzQnFZR09DOHlXUW9kLWQ5VU3SAcgBQVVfeXFMTzZtUFFURERMb2JCWmpTTVdlaXd5LTFXYUdJaTNxQWY3djNpeWhHRWh4R0tINXZDclBJaVlOTGNZOFFRYWU3Mlk5Y1dTQmR6SVRPa3IzSWlBUGVQYTZGTEp3S2J5OGpHUGFQZWVCMk1UMTVfV1VWWktBLVFGbnZIcG9ISWgtaHAtWDU1cW9VRHc4NzhKdnBUbUR1Y0REa2JPZGJWSWFuT0g5cENua0lNbFo1c0pvQllFNWwtTC13UFlCNFZDeFBtckw",
    "source": "Al Arabiya",
@@ -444,6 +437,13 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2c2YnU1bWYzZzk4eXpLcE5Lb012RjNKcXN1NTdfSUl2VGE0OWZWdXVEWDlSdWw3QjYteUd3dFhxNXJVankxSmwtZVdzN1lmVWVtOXFUQlpTTTI2T043UlI4QVhZYTdBZGxsT3d2X01ZNHQ3Z19BdndyTFptR2Y2NjJ4c2ZGalI4cnVWZXplcjZ1Z0ZQRzVNbzV4bEpIaVBsUzdBNWFBSE51MmJBRDZPcDA1TDl1cV8yQXJOZktlbFVXRnJJcjRMMUVrYXBLek1sUnNkQmc3a9IB3AFBVV95cUxQQmRWYkRPUFdRR0cxR2ZvTXY0M2dKaF9ndjdkcG1YZDNjS3E1MEkwMlpoU1BYMDdmUmhzYTFHbGxlak5rV0FqVkZlSTJ3OVhPd20yXzZFVWR4bXI1T2VnUC15V2xkY1RGTVNiV2RaOThQU2JOeldMd2RKUzJ5TnloWW5yRXhYOU9FdmhRa3F1MTducUtENzg3aU9XckdfMlBXbkQtMVJKVlVHQmxwaDR6U21IelM3RndTSlV5c1VKdFZUbW1YazVSN016Vm1sTDdrZXlpS3ZiQlFtTzNJ",
    "source": "Al Arabiya",
    "published": "2026-12-23T12:49:00Z",
+   "summary": ""
+  },
+  {
+   "title": "UAE Royal Backs Out of Trump Cryptocurrency Investment Ahead of Democratic Congressional Probe",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXJtYk9mMUJCTFhTdGxOdldiN01HZEZjc296MkxfM1QxSndiUGNIN1c2WkZBbzRBNUdzRzBzOERKU0dfOU1IT1JLdFd1OG1Rc0ZMZlRLQjlGOFBIdm5vUUNYY3BaZFJib19aczU1ZWY3TlZZdmRMZ0JxbDlybGhRVDQtY0hjYlJXZGg4TTRMYmJZczFsOVA1U0dBLXU",
+   "source": "Yahoo",
+   "published": "2026-12-23T12:48:44Z",
    "summary": ""
   },
   {
@@ -503,7 +503,7 @@
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
-   "published": "2026-12-23T12:06:23Z",
+   "published": "2026-12-23T14:58:02Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
@@ -542,6 +542,13 @@
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
+  },
+  {
+   "title": "Sheinbaum warns Trump on Cuba: ‘Interventions never lead to anything good’",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDF3ZnVCalRfRXZGcjJ2cHVDV3hpdGI3ZEs4THNrOWxXSURXN21MbngtbTZ2eDA4NWYwcU5zTDFfTXFEblF3cEFqVHh6SzlfZHp1UFZXSUYzQWgxQ3BQSjhUUkFkTEMxUVRBOXdnX1M4UUtTUGxUT0J2M0RPU1RUdFVUYTd6SzFJZGstOUZrbmszbnZvTmJiRE9NT1dxZUtBd3c",
+   "source": "Yahoo",
+   "published": "2026-12-22T16:19:45Z",
+   "summary": ""
   },
   {
    "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
@@ -701,10 +708,10 @@
    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
-    "Yahoo",
     "AP News",
     "CBC News",
-    "Al Arabiya"
+    "Al Arabiya",
+    "DW"
    ]
   },
   {
@@ -846,6 +853,13 @@
    "summary": ""
   },
   {
+   "title": "In ‘Artificial,’ Garfield and Guadagnino find the human story behind the rise of an AI giant",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWFDNEJPTHBsOGhJdmtYcC1fcmlJaDVNNzMxZC1WRTdBRTBOSTZEQ0wxZFNNOEJ0VFpGRnlIdkpoTnhnNEdVRmRsTy1jb1loajdNbWJVQ3UyTzktRVh1YjY1QkFUdlFQUDJoc2RDUVBjMmF2Sl9OcmxLQjJXRWNMUEU4WVMwUW41dnlvZXBtSXBOQ0F1MzdzZXVBZERzbUFxcHpIMg",
+   "source": "AP News",
+   "published": "2026-12-23T10:42:25Z",
+   "summary": ""
+  },
+  {
    "title": "Anthropic’s AI Was Caught Cheating and Trying to Cover It Up — Even the AI Meant to Keep It Honest Was Dishonest",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTF9ZYXdQMG83aW9WbGpITnRDRExPSWd4dVdta09fMkplTzVaT1U0RUZnendGeGpXVXVsVzJBX0ZINnZKNVhKVHN2SGg4V0xIbE1GMnhXMmN5QnhLREZLYlVYVmFKcVpvTmJkbXFLZFpnTEVyQklUQmFKZTJ0RzkxeGs5YmMwWHdqNHRYaw",
    "source": "Yahoo Finance Singapore",
@@ -860,13 +874,6 @@
    "summary": ""
   },
   {
-   "title": "AI toys win hearts in China despite safety concerns",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IYlhETHRQQnpHNURnYndoRXBiUWp4alptT1VMb0NqanZFd1hOVWUteDBiSG5JQzJIaXpJdGNHdWlJMkJ2czRFcmp2VkU5X0ZlOHNMclJWcEYtS1M4ck5ncFhvMFB6ZDByLW1JdHNyNE5VcDBqVjNUaUpzZEhBZw",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-23T04:18:00Z",
-   "summary": ""
-  },
-  {
    "title": "Tech Bytes: AI stocks tumble as US chip restrictions threaten global technology market",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjhWZ3JRTFpYWlJzUmhsV01SbUZIMDl0cDJQTVNqaVd5Qm51TXNMR2J3NjQ3c3gyNFdYMmV4Q3AtZEZ6RWF4ZkhNVy1NajhQamhjY3FDV3o4NHdDWWZ3YjlYYTYzQmkyeHBuOGVOZ1NqZW1qMi05Uld4T1FOS2Rrckp3",
    "source": "Yahoo Finance Australia",
@@ -874,10 +881,10 @@
    "summary": ""
   },
   {
-   "title": "Anthropic CEO Dario Amodei named Time’s Person of the Year as AI race intensifies",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2lId051bWNrT3pmZlBrTFNMei1NQjdRcDVWR01ua3hldGtHMkVUWVJ6Zk5oMkFmUl8tZXZCazBCU0VZeGhaRUc0alRjaWNlRTVFaFFBZHFScjlIQWJ4VHE4ZEdFMDczb0VXY2ZucE1QWkw1MVIxTnBBVnBjcWpoM3VRZnItdUZq",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-23T00:56:00Z",
+   "title": "Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXBqRHFobnAtNTdEYzQ0N011a01LaU9HdHlOZDNQclRpUTJPVG5QdEUwNGxXbE1CU1k1R2pIUnN2M3hUMDNuVGxZLVd3TlY5clNRV0tlMVhVZWhVdVBNRC0xUmpWa0M4ejZ3TzJwbWNxdnhXSGFxenQ0YnBxOXZ5Ym42TkZhZFk3c1NMSnREdFVZQmVpempIdjFBdjZuNGJ0Qmhra2NzYVdKbnc",
+   "source": "Politico",
+   "published": "2026-12-23T02:03:00Z",
    "summary": ""
   }
  ],
@@ -1677,9 +1684,9 @@
    "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-23T14:53:23Z",
+ "hazardsAt": "2026-12-23T15:09:10Z",
  "warnings": [],
- "checked": "2026-12-23T14:53:23Z",
+ "checked": "2026-12-23T15:09:10Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
