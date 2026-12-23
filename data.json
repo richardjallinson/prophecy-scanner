@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:52:26+00:00",
+ "updated": "2026-12-23T23:53:13+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2691,6 +2691,59 @@
     "why": "Arabia's place beside Israel is again being talked up in Washington."
    },
    "id": "2026-12-23-0651"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "change": 0,
+   "day": "Dec 23",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Wed Dec 23, 6:51 PM EST",
+   "reading": 67,
+   "reason": "Eisenkot flew home after thirteen hours in Florida, and reports say he and Trump agreed on red lines for Iran. Israeli officials say Washington backs disarming Hamas by force if it will not hand over its weapons. Red lines and backing are not terms on paper, and the kingdom has still signed nothing. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "1 Thessalonians 5:3",
+    "story": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
+    "text": "For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.",
+    "why": "Israel's security against Iran was again the centre of talks between its prime minister and Washington."
+   },
+   "id": "2026-12-23-1851"
   }
  ],
  "headlines": [
@@ -9535,6 +9588,170 @@
    "url": "https://www.jpost.com/middle-east/iran-news/article-919118",
    "watch": [],
    "id": "2026-12-23-0651-9"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump",
+   "watch": [],
+   "id": "2026-12-23-1851-1"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Israeli officials hail Trump-Eisenkot meeting, say US backs forced disarmament of Hamas",
+   "lat": 31.42,
+   "lon": 34.36,
+   "markers": [],
+   "place": "Gaza Strip",
+   "rank": 2,
+   "source": "Ynet",
+   "summary": "Israeli officials told Ynet the United States backs disarming Hamas by force if it does not give up its weapons. Washington has not said so on the record.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": true,
+   "url": "https://www.ynetnews.com/article/rju70tyzxg",
+   "watch": [],
+   "id": "2026-12-23-1851-2"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+   "lat": 38.907,
+   "lon": -77.037,
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "place": "Washington, DC, USA",
+   "rank": 3,
+   "source": "TechCrunch",
+   "summary": "OpenAI's chief executive called this an \"urgent moment for AI\" and proposed a federal agency that could limit how capable advanced AI systems become relative to people.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "watch": [],
+   "id": "2026-12-23-1851-3"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot holding off on adding Ra'am to coalition amid anti-government riots",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 4,
+   "source": "Times of Israel",
+   "summary": "According to a report carried by the Times of Israel, Eisenkot is delaying bringing the Arab party Ra'am into his coalition while anti-government protests turn violent.",
+   "topic": "Israel's government",
+   "unconfirmed": true,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report",
+   "watch": [],
+   "id": "2026-12-23-1851-4"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot: Israel does not want to turn Turkey into an enemy",
+   "lat": 39.934,
+   "lon": 32.86,
+   "markers": [],
+   "place": "Ankara, Turkey",
+   "rank": 5,
+   "source": "Jerusalem Post",
+   "summary": "Eisenkot called for a reset with Turkey and said Israel does not want Ankara as an enemy, the Jerusalem Post reports. He said he has not decided his stance toward Qatar.",
+   "topic": "Turkey & Syria",
+   "unconfirmed": false,
+   "url": "https://jpost.com/middle-east/article-919172",
+   "watch": [],
+   "id": "2026-12-23-1851-5"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead",
+   "lat": 31,
+   "lon": -99,
+   "markers": [],
+   "place": "Texas, USA",
+   "rank": 6,
+   "source": "ABC News",
+   "summary": "A cross-country Christmas storm brought blizzards to the Midwest and a deadly tornado in Texas, with about 150 million Americans under weather alerts.",
+   "topic": "World",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056",
+   "watch": [],
+   "id": "2026-12-23-1851-6"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot says he took no questions at Trump presser to avoid issues he hasn't fully reviewed, not because of his English",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 7,
+   "source": "Times of Israel",
+   "summary": "Eisenkot told Israeli reporters his silence at the Mar-a-Lago appearance was because some subjects were not yet fully reviewed.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-reporters-awkward-silence-was-due-to-unfamiliarity-with-some-subjects-not-english-proficiency/",
+   "watch": [],
+   "id": "2026-12-23-1851-7"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot says Netanyahu claims of planned Iran attack 'fictitious'",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 8,
+   "source": "Times of Israel",
+   "summary": "Eisenkot rejected Netanyahu's claim that he called off a planned major strike on Iran.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-netanyahu-claims-of-planned-iran-attack-fictitious/",
+   "watch": [],
+   "id": "2026-12-23-1851-8"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Eisenkot updates coalition partners about meeting with Trump",
+   "lat": 31.778,
+   "lon": 35.235,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 9,
+   "source": "Times of Israel",
+   "summary": "Eisenkot briefed his coalition partners on his talks with Trump after landing.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-updates-coalition-partners-about-meeting-with-trump",
+   "watch": [],
+   "id": "2026-12-23-1851-9"
   }
  ],
  "signs": [
@@ -11481,6 +11698,86 @@
    "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
    "watch": [],
    "id": "2026-12-23-0651-s2"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "category": "Weather",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Texas tornado kills 1 as Christmas storm brings blizzards",
+   "kind": "sign",
+   "lat": 31,
+   "lon": -99,
+   "markers": [],
+   "place": "Texas, USA",
+   "rank": 1,
+   "source": "ABC News",
+   "summary": "A tornado in Texas killed one person as a cross-country storm shut highways with blizzards in the Midwest.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056",
+   "watch": [],
+   "id": "2026-12-23-1851-s1"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "14 arrested as anti-government protesters block roads, attack cops, set trash fires in Israel",
+   "kind": "sign",
+   "lat": 31.5,
+   "lon": 34.9,
+   "markers": [],
+   "place": "Israel",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Israeli police said 14 people were arrested as anti-government protesters blocked roads, attacked officers and set fires.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog-december-23-2026/",
+   "watch": [],
+   "id": "2026-12-23-1851-s2"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
+   "kind": "sign",
+   "lat": 32.3,
+   "lon": 69.9,
+   "markers": [],
+   "place": "North Waziristan, Pakistan",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "Afghan forces struck a facility in North Waziristan after Pakistani airstrikes killed 12 people in Afghanistan, the Jerusalem Post reports.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919192",
+   "watch": [],
+   "id": "2026-12-23-1851-s3"
+  },
+  {
+   "at": "2026-12-23T23:51:00Z",
+   "category": "Cyber",
+   "digest": "2026-12-23-1851",
+   "digestLabel": "Wed Dec 23, 6:51 PM EST · Evening",
+   "headline": "Report sources Omaha-Douglas County ransomware attack to dark web site",
+   "kind": "sign",
+   "lat": 41.257,
+   "lon": -95.995,
+   "markers": [],
+   "place": "Omaha, Nebraska, USA",
+   "rank": 4,
+   "source": "WOWT",
+   "summary": "A report traced the ransomware attack on Omaha and Douglas County government systems to a dark web site.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.wowt.com/2026/12/23/report-sources-omaha-douglas-county-ransomware-attack-dark-web-site/",
+   "watch": [],
+   "id": "2026-12-23-1851-s4"
   }
  ],
  "topics": [
