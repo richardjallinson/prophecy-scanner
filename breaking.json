@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:19:33Z",
+ "updated": "2026-12-23T18:35:21Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -105,12 +105,15 @@
  ],
  "world": [
   {
-   "title": "French government moves presidential election up 1 week after candidates complain",
-   "url": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
-   "source": "ABC News",
-   "published": "2026-12-23T18:13:16Z",
-   "summary": "France’s government has decided to move next year’s presidential election dates forward by a week",
-   "image": "https://s.abcnews.com/images/International/wirestory_74736d73915f5c116636f1e6e7b106aa_16x9_1600.jpg"
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "source": "BBC News",
+   "published": "2026-12-23T18:21:04Z",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
@@ -118,6 +121,14 @@
    "source": "DW",
    "published": "2026-12-23T11:52:00Z",
    "summary": ""
+  },
+  {
+   "title": "Reality TV star Bam Margera arrested for suspected DUI at Florida gas station",
+   "url": "https://www.cbc.ca/news/entertainment/bam-margera-dui-9.7473333",
+   "source": "CBC News",
+   "published": "2026-12-23T18:18:28Z",
+   "summary": "Brandon Cole Margera, better known as Bam from the reality TV series Jackass, was arrested at a Circle K gas station in Marion County, Fla., on Tuesday, after police received reports that he may have been intoxicated while driving.",
+   "image": "https://i.cbc.ca/ais/9816a0be-df1e-4b32-8cfe-3b86d1996850,1798048053958/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C483%2C3333%2C1874%29%3B"
   },
   {
    "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
@@ -128,12 +139,12 @@
    "image": "https://s.abcnews.com/images/International/wirestory_40e77de3bef9784df343a5c8995e11bb_16x9_1600.jpg"
   },
   {
-   "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-23T17:46:05Z",
-   "summary": "Russian overnight strikes across Ukraine killed at least 17 people and wounded dozens more, including an 8-year-old girl, authorities said.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/91634343-75bb-4e62-9d65-a3dc4209903c/thumbnail/1200x630/0d99128d8b5ade0b074394966f30fff4/gettyimages-2310585696.jpg"
+   "title": "French government moves presidential election up 1 week after candidates complain",
+   "url": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
+   "source": "ABC News",
+   "published": "2026-12-23T18:13:16Z",
+   "summary": "France’s government has decided to move next year’s presidential election dates forward by a week",
+   "image": "https://s.abcnews.com/images/International/wirestory_74736d73915f5c116636f1e6e7b106aa_16x9_1600.jpg"
   },
   {
    "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
@@ -152,18 +163,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
   },
   {
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-   "source": "BBC News",
-   "published": "2026-12-23T16:54:36Z",
-   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
+   "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVRpUzFFd1I0cDh2QjFpOGVHWFgtTkdPalRUekl5YmdDQnduZE5VdEU4YnQ5SXZaUTZaWUR2OUdGQTQxMW1jUXctZC1xOWVjWmFnaGlnaTJFaDAtbGlBcmlHMnpaTFNHdUxkTDkxLUNpZDVYQkc3R21ZTWpLeGl1Vk9qWTFBNmxNWG5Xc2tfUk5GTzkz",
+   "source": "AP News",
+   "published": "2026-12-23T17:37:42Z",
+   "summary": ""
   },
   {
-   "title": "6 major revelations from Apple TV’s Justin Timberlake docuseries",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2ZqaEZDRkdVLVhEZF9waktZdnVnR211ZG1uNWg2T2paQXR5bjRJZHFJWUd6cEpXYncwOHJEVzBabXprd2R4ZlpCTkZYQlE5X0dNeXVBT19ma0NOTVZUM05lU01lOUhXTzUwcFJXMXQ2Mll1UjRKb2RySVdfZFFEZ0FPMjhaV3BoandKQ1hvSzkxSTVXRXhobXVDU1ZTc25DRVFB",
+   "title": "Mississippi AG has cleared nearly every officer who shot a civilian. The public rarely learns why",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU9qazdGREw3SzZpVDh0bklxeW1GM1h0Q182dUY0ajVnejQzQlYwY3l2OVFwRHlGSHpUWDFtcmE5VXBZcDdKSnRPSHhEbWUwbUpnWnZyYjQwdjNoaW5fM0cwR2VOTXVveGwwUmJCak93RzFBc3ZRS0RMSkZrWHVuc0JGMEotWGhoU1pheUxrTC1XXzMtcG1PQXlnZjR1QkhOd2l2LXlTNFo",
    "source": "AP News",
-   "published": "2026-12-23T17:10:00Z",
+   "published": "2026-12-23T17:21:00Z",
    "summary": ""
   },
   {
@@ -189,14 +199,6 @@
    "published": "2026-12-23T13:41:00Z",
    "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
    "image": "https://static.dw.com/image/79742779_6.jpg"
-  },
-  {
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "source": "NPR",
-   "published": "2026-12-23T12:14:37Z",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5207x2929+0+271/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F5d%2F34d9e8c44e74aad7126018f3f61d%2Fgettyimages-2311279774.jpg"
   }
  ],
  "trump": [
@@ -344,10 +346,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-23T14:00:15Z",
    "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022",
-   "also": [
-    "Yahoo"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022"
   },
   {
    "title": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
@@ -572,6 +571,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/30e22226-ca04-452a-94f5-24bf2279d223/thumbnail/1200x630/cb0d5e2d79a3b8842f3b89b436867664/ap26348578908020.jpg"
   },
   {
+   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
+   "source": "ABC News",
+   "published": "2026-12-17T07:46:21Z",
+   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
+   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
+  },
+  {
    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTBlR2VQN2ljdFpPUmREajlMbFptQnZVdnZrMUI3U3JQLUJ4Q3M1LURnZnk2TGdENUg4c0M0b0QwUG56YWNOTVdwSTREOUJyOXZZVmFrV0FmTUpBWTJVUEZkS1ZPVUtYM09TM0J4dTBPdU55a1RyTmxxbVI2VTFOdHlrZ0dnamNoYk8wcFhUaHlSU1l5SFU5MlFQUldrN3dnVHJwOFRWdElQOWs",
    "source": "NBC News",
@@ -672,33 +679,18 @@
  ],
  "ruchina": [
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
    "source": "BBC News",
-   "published": "2026-12-23T11:52:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-23T17:46:05Z",
-   "summary": "Russian overnight strikes across Ukraine killed at least 17 people and wounded dozens more, including an 8-year-old girl, authorities said.",
+   "published": "2026-12-23T18:21:04Z",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
+    "Al Arabiya",
+    "CBS News",
     "AP News",
-    "Yahoo",
-    "CNN",
-    "DW"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/91634343-75bb-4e62-9d65-a3dc4209903c/thumbnail/1200x630/0d99128d8b5ade0b074394966f30fff4/gettyimages-2310585696.jpg"
-  },
-  {
-   "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-   "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792",
-   "source": "CBC News",
-   "published": "2026-12-23T09:53:41Z",
-   "summary": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\" On Wednesday, Russia launched…",
-   "image": "https://i.cbc.ca/ais/ed899ceb-ee71-4eda-b36c-f56d170817a0,1798045050589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+    "Yahoo"
+   ]
   },
   {
    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -737,21 +729,6 @@
    "summary": ""
   },
   {
-   "title": "Some Thais ‘Went Voluntarily' to Fight for Russia: Thai FM",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTlFMRHlZTjhuZmdESldKdFlmendnVHpPWnBFaDVuZ1FFTnJ3c2Utc1RyVEQzdlZNRThQTS15NERIZ3hxRl81alE3UkNYYUlwQVFGWVRFb3ZxMldDTmJPSWMyclMxLXZDS3JVck5ZMllYbEx1cmtqTnVtN0RYeUxaaWNJTnlpRDFDWkRGUXFIekJhU05CSUh0THp5U2Ixc0RMQjhCN3BtNkVlMDM10gGyAUFVX3lxTE9aVm8wOVhPb2g3WmY0cGhwRDVyb3pQVVNqaG5MX1VtUlhWUlIzVU5ITGVtaVJUbHFSWk45U1dGdVZJOHFPNlJpYU8zc3NCeWFCSy1qTFl0MXVRcERaZlV0YWdNWWU5am5ZdDh6QlFoMEpzdS1Cc3Rob2F2WWgxd2p1UlYtdFY2elBxN2tSM3g3YmhaWlhqVklzWkxITjk4WDZQV21UMG01eHU2T3pqcENUMHc",
-   "source": "Al Arabiya",
-   "published": "2026-12-23T15:11:12Z",
-   "summary": ""
-  },
-  {
-   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
-   "source": "BBC News",
-   "published": "2026-12-23T14:08:12Z",
-   "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
    "url": "https://abcnews.com/International/wireStory/thailand-seeks-russias-tracing-39-thais-reportedly-lured-139144759",
    "source": "ABC News",
@@ -774,6 +751,28 @@
    "published": "2026-12-23T11:00:10Z",
    "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
+   "title": "Russia unveils monument honoring North Korean soldiers killed fighting Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWUY5TDVydWlBbElYQ3dWZ0wyYTNnU0F3NTc0b0tBNHE0WkxzRnBSTFY3WDdWMDNWVkJtWTNHUmlCQk0yQ2ZENFNYM0NCd2FyNFhTYWMxTWxkR2w1Z3BnR184UlJxRTA2ZENySmIwRWJoR1I4VFFNdVVPa2JNN2l1Zkl0WThfbl9US3pfeUdNUG1RX25JV1N5d2F1WDZ3aW9fcWdBNnpXQnB4N3laaEtiMFZEcFZnbnZvZld3SkFpVEVmTElo",
+   "source": "CNN",
+   "published": "2026-12-23T11:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+   "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792",
+   "source": "CBC News",
+   "published": "2026-12-23T09:53:41Z",
+   "summary": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\" On Wednesday, Russia launched…",
+   "image": "https://i.cbc.ca/ais/8900e158-43f0-4e84-9d6c-bf851a8bcc31,1798049089678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C106%2C800%2C450%29%3B"
+  },
+  {
+   "title": "China fines Japanese companies over exports of critical mineral for military technology",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr",
+   "source": "AP News",
+   "published": "2026-12-23T09:37:00Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -790,6 +789,13 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHlNaHVCVXpGOUdWVVh2TTcxMTk3dmZfNUREcUc3bURNZ2tGcjhUalM2NzZoSkFMNWRqN3VsX3l6c2N4TUxLLWxZWTctSjlkOHRNQjlRRlVfWE4zUUdHM1ZEYzVXa2RLaS1RM3ZITy1RSWk0d044c2F0MnNXdE9qOG5IVQ",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-23T17:53:57Z",
+   "summary": ""
+  },
+  {
+   "title": "Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGllazgzSEJfSDdIVF9CQmJCVEZ5UGVWMDBqQUpBN2FhZVY3b3pKcUQwQThkMUhTREp2YUp4YXhJQ09OR3N2S3NreDk0Ymx0TjBwdnhRUmRmRVN3Y3ptWnlZaGN2cWktMmtqRm9rbUZ3Y1RFQ3phamZZb1JZekl1LTFMbUppY2JRc2cyUWZ6TQ",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-23T16:29:00Z",
    "summary": ""
   },
   {
@@ -856,20 +862,13 @@
    "source": "Yahoo Finance",
    "published": "2026-12-23T11:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Anthropic’s AI Was Caught Cheating and Trying to Cover It Up — Even the AI Meant to Keep It Honest Was Dishonest",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTF9ZYXdQMG83aW9WbGpITnRDRExPSWd4dVdta09fMkplTzVaT1U0RUZnendGeGpXVXVsVzJBX0ZINnZKNVhKVHN2SGg4V0xIbE1GMnhXMmN5QnhLREZLYlVYVmFKcVpvTmJkbXFLZFpnTEVyQklUQmFKZTJ0RzkxeGs5YmMwWHdqNHRYaw",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T05:36:00Z",
-   "summary": ""
   }
  ],
  "images": {
   "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
   "https://www.jpost.com/middle-east/article-919109": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2713,w_4062/751988",
   "https://www.jpost.com/israel-news/article-919107": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992",
-  "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792": "https://i.cbc.ca/ais/ed899ceb-ee71-4eda-b36c-f56d170817a0,1798045050589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+  "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792": "https://i.cbc.ca/ais/8900e158-43f0-4e84-9d6c-bf851a8bcc31,1798049089678/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C106%2C800%2C450%29%3B",
   "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
   "https://www.jpost.com/israel-news/article-919128": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751852",
   "https://www.jpost.com/international/article-919065": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968",
@@ -1687,9 +1686,24 @@
    "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-23T18:19:33Z",
- "warnings": [],
- "checked": "2026-12-23T18:19:33Z",
+ "hazardsAt": "2026-12-23T18:35:21Z",
+ "warnings": [
+  {
+   "id": "nws-9e3ad08161f99b544d6821e8757a9da833.002.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Tornado Warning · Grady, GA",
+   "summary": "Tornado Warning issued December 23 at 1:32PM EST until December 23 at 2:00PM EST by NWS Tallahassee FL",
+   "place": "Grady, GA, United States",
+   "lon": -84.145,
+   "lat": 31.117,
+   "at": "2026-12-23T13:32:00-05:00",
+   "until": "2026-12-23T14:00:00-05:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  }
+ ],
+ "checked": "2026-12-23T18:35:21Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
