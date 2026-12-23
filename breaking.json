@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:40:40Z",
+ "updated": "2026-12-23T15:41:38Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -144,7 +144,7 @@
    "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
    "source": "DW",
    "published": "2026-12-23T14:15:00Z",
-   "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+   "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
    "image": "https://static.dw.com/image/80152666_6.jpg"
   },
   {
@@ -721,17 +721,20 @@
    "image": "https://s.abcnews.com/images/International/wirestory_a1d2fb9799a06400ee12702d2254756e_16x9_1600.jpg"
   },
   {
+   "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU19kZXRfREVLaEg1SGdPQlhfRVVKSlQtVUdGWlNoXzYyem53R213eGtybk1uYzVmeHpQZzh3cy1KNDBmQkRaSWJ6dllCcm1acVRFM3ppbU93SXM0VTFhOUxyZ0w4N0ZDQjdQUDJxSE5OSnNSZTBiaWhDeUZwNW9YS2N0eDE",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-23T13:57:10Z",
+   "summary": "",
+   "also": [
+    "Yahoo Finance Singapore"
+   ]
+  },
+  {
    "title": "Exclusive-Russia's oil and gas revenue seen at six-year low despite price surge",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXZMbnoxRVA2UXRHcGFMUnNuc1pLUHd0RWstSXVqd3I2RFQ1ZHM2WjRQUDV5b2lEeXFMUDM5ajl3YVlFeDZBVXdKQmMtQS1HRmJVdWhybDNzU1pFMVlwN1ZTTDFPZ3dqTVpiQklPeTVyTE5KbGlMWm9sQm9WWUd6WktxVFVqWWhFZVE",
    "source": "Yahoo Finance UK",
    "published": "2026-12-23T13:29:07Z",
-   "summary": ""
-  },
-  {
-   "title": "Industrial & Commercial Bank of China (IDCBY) Is a Great Choice for 'Trend' Investors, Here's Why",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUZ6OU1xaEZ4SUNrbzYtcVEwQ29HZWZqaUNXeDVtMXJWSVdMdmpuQWNWY3hvREl0QXZ5bm9JTFNZaGFkM1NlQkI3U0pKWDFFYU56dHEzMlhoQm0xZTlSQk1NQjZuOXZhcVZCX0Y1cWd3aEcyZlBUMGstODdRMWFBQUJmOFdoZGxMcTdIV1JYaFE",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T12:55:02Z",
    "summary": ""
   },
   {
@@ -1677,7 +1680,7 @@
    "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-23T15:40:40Z",
+ "hazardsAt": "2026-12-23T15:41:38Z",
  "warnings": [
   {
    "id": "nws-688eac3bc8b4d41b0bea18e837b073af72.001.1",
@@ -1708,9 +1711,8 @@
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-23T15:40:40Z",
+ "checked": "2026-12-23T15:41:38Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
