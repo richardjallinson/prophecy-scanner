@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:10:10Z",
+ "updated": "2026-12-23T20:25:59Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -8,6 +8,13 @@
    "published": "2026-12-23T10:01:31Z",
    "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992"
+  },
+  {
+   "title": "Former Netanyahu chief of staff Braverman withdraws his appointment as envoy to UK",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUVRQ0xDbkJfTzR6Qk91NHd6WnptMlhoNDZobWxRMS1mTjMwVE0tOGY3RFpzWUNlZkxjUnRhWXNGUFFDQXN6NDVPZ0M5Tmp6aHhWUzlpYS14X0RCV09uWWhSekdFVGRjRThqU1dZV1BhMHgybnVDYzl2SmNCc05menNXdGpVS1prWmY5X3RHSE51RVN1MnhDYVZ3Q0UwU3Z0al9QRTlsUjM3aVJnOW5yUzdmcDFHR0JwMXFFMUNfQVM2YTZyM3dZ",
+   "source": "Times of Israel",
+   "published": "2026-12-23T20:11:48Z",
+   "summary": ""
   },
   {
    "title": "With eye on long-term fix, Israel poised to grant brief relief to Palestinian banking sector",
@@ -96,14 +103,6 @@
    "published": "2026-12-23T17:17:16Z",
    "summary": "Sources familiar with Tuesday’s meeting between Trump and Eisenkot told Walla that the US president showed particular interest in Netanyahu’s role in fueling tensions.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3706,w_5559/752053"
-  },
-  {
-   "title": "Three oil tankers attacked near Iraq's Basra port as shipping strikes escalate",
-   "url": "https://www.jpost.com/middle-east/article-919169",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T17:15:14Z",
-   "summary": "At least four oil tankers were hit on Tuesday in separate attacks off Iraq and the United Arab Emirates, as the Iran war continues to rattle energy markets.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1698,w_3018/751879"
   }
  ],
  "world": [
@@ -134,17 +133,17 @@
    "image": "https://i.cbc.ca/ais/8743ad46-905c-454c-970c-71afb98c8ea5,1798051667044/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C282%2C5416%2C3046%29%3B"
   },
   {
+   "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E",
+   "source": "AP News",
+   "published": "2026-12-23T19:56:00Z",
+   "summary": ""
+  },
+  {
    "title": "Photos of Santa Claus turning up in unexpected places around the world this Christmas",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWU4M2QwUFJoNjJhV0g5VE16NEtNYzA2Q196Tmhub280S2xJZm9KcTFReHJlMjhWak4zLXVqTWk0MXJDcWZOT3l4UjU3SHExME1Rb2U0Z0ZGTExoUE9UdjVjRFl1V2MzN3RyTzZCRlA0Qjd2T1RGckE0dFZ1SGh6cHhvVkRTb1JXQmVmaW9DY2MwZExsRVJnb1JmMkZoNGIyZFQ3VW1zSjF0Q21NNkRua1ZGaWFTOXJVZ1FMRnZ4RVJBcmVpTU9GbkpSU2ZNdw",
    "source": "AP News",
    "published": "2026-12-23T19:49:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Wall Street drifts higher in its last full day of trading this week",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw",
-   "source": "AP News",
-   "published": "2026-12-23T19:39:00Z",
    "summary": ""
   },
   {
@@ -223,6 +222,9 @@
    "source": "CBS News",
    "published": "2026-12-23T19:52:00Z",
    "summary": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
+   "also": [
+    "AP News"
+   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/58fcaa96-abd5-4ba9-849f-d9e6b050bf35/thumbnail/1200x630g2/b31f854fdfb51c08f98243fa09b93b8e/gettyimages-2310537446.jpg"
   },
   {
@@ -238,13 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3",
    "source": "AP News",
    "published": "2026-12-23T17:59:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump will sign SNAP error enforcement executive order",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMmNwVGVNRGIyOW54NTFtMVU1U1Y3bE11TERxSmJJN0tWWW9HQnpQVnUyZ2tneGZYcmd0NFR4eWhIY2VvT1FlNXB1MENCTWVFNnh5bkJWbUlfTEVSU3Q0NWd1eFZjN0lyLWdHNDRrMjlhTGRFWWE0dDdKSG9GWnpZeEl4UldUN1o5",
-   "source": "Politico",
-   "published": "2026-12-23T17:16:00Z",
    "summary": ""
   },
   {
@@ -302,6 +297,14 @@
    "published": "2026-12-19T21:05:00Z",
    "summary": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
+  },
+  {
+   "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's DC projects",
+   "url": "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654",
+   "source": "ABC News",
+   "published": "2026-12-19T01:03:48Z",
+   "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
+   "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -559,15 +562,12 @@
    "summary": ""
   },
   {
-   "title": "What to know about the G20 summit at Trump's Doral resort",
-   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-   "source": "CBS News",
-   "published": "2026-12-15T12:37:00Z",
-   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/30e22226-ca04-452a-94f5-24bf2279d223/thumbnail/1200x630/cb0d5e2d79a3b8842f3b89b436867664/ap26348578908020.jpg"
+   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
+   "source": "ABC News",
+   "published": "2026-12-17T07:46:21Z",
+   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
+   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   },
   {
    "title": "How far can Lula’s G20 defiance go?",
@@ -582,6 +582,14 @@
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
+  },
+  {
+   "title": "What to know about the G20 summit at Trump's Doral resort",
+   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "published": "2026-12-15T12:37:00Z",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/30e22226-ca04-452a-94f5-24bf2279d223/thumbnail/1200x630/cb0d5e2d79a3b8842f3b89b436867664/ap26348578908020.jpg"
   },
   {
    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
@@ -838,17 +846,17 @@
    "summary": ""
   },
   {
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T17:10:27Z",
+   "summary": ""
+  },
+  {
    "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ",
    "source": "CBS News",
    "published": "2026-12-23T15:34:48Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T14:17:55Z",
    "summary": ""
   },
   {
@@ -1690,24 +1698,24 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T20:10:10Z",
+ "hazardsAt": "2026-12-23T20:25:59Z",
  "warnings": [
   {
-   "id": "nws-6794490fa0031b45a3803b7c44ff11b42f.002.1",
+   "id": "nws-aae76e968d1378273ea67414f629e2c05b.001.1",
    "category": "Weather",
    "warning": true,
-   "headline": "Tornado Warning · Muhlenberg, KY",
-   "summary": "Tornado Warning issued December 23 at 2:05PM CST until December 23 at 2:30PM CST by NWS Paducah KY",
-   "place": "Muhlenberg, KY, United States",
-   "lon": -87.21,
-   "lat": 37.297,
-   "at": "2026-12-23T14:05:00-06:00",
-   "until": "2026-12-23T14:30:00-06:00",
+   "headline": "Tornado Warning · Berrien, GA",
+   "summary": "Tornado Warning issued December 23 at 3:21PM EST until December 23 at 4:00PM EST by NWS Tallahassee FL",
+   "place": "Berrien, GA, United States",
+   "lon": -83.538,
+   "lat": 31.118,
+   "at": "2026-12-23T15:21:00-05:00",
+   "until": "2026-12-23T16:00:00-05:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-23T20:10:10Z",
+ "checked": "2026-12-23T20:25:59Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
