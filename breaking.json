@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:05:23Z",
+ "updated": "2026-12-23T08:20:53Z",
  "items": [
   {
    "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
@@ -7,6 +7,25 @@
    "source": "Jerusalem Post",
    "published": "2026-12-22T23:53:50Z",
    "summary": ""
+  },
+  {
+   "title": "Pakistani airstrike in Afghanistan kills a dozen people, Taliban says civilians killed",
+   "url": "https://www.jpost.com/middle-east/article-919092",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T08:14:34Z",
+   "summary": "The strike comes a day after Pakistan's military said it had evidence of Afghanistan's involvement in the December 4 attack on the Reko Diq copper-gold mine that killed eight people.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3783,w_5674/751970"
+  },
+  {
+   "title": "Arab Israeli bus driver injured in Haifa stone attack amid wave of racist unrest",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919060",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T20:30:32Z",
+   "summary": "Police have opened an investigation into the incident and are working to locate the suspects, referring to the motive as \"bullying.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_405,w_720/751909",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Hezbollah blocks roads across Lebanon in widest protest yet against arms crackdown",
@@ -33,12 +52,12 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/737947"
   },
   {
-   "title": "Inside Netanyahu's battle to topple Eisenkot's government and exploit coalition divisions",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919078",
+   "title": "Iran strike scandal puts Netanyahu, Eisenkot, and Liberman’s credibility under scrutiny - analysis",
+   "url": "https://www.jpost.com/israel-news/article-919047",
    "source": "Jerusalem Post",
-   "published": "2026-12-23T05:52:40Z",
-   "summary": "Netanyahu's associates believe the Iran strike controversy damaged Eisenkot and Liberman's security credentials while overshadowing the prime minister's first meeting with Trump.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748612"
+   "published": "2026-12-22T18:11:57Z",
+   "summary": "Beyond what this episode says about the judgment of each of these three men, it exposes a deeper problem: a yawning credibility gap between the country’s political leadership and the public.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1708,w_2560/750051"
   },
   {
    "title": "Russia's cooperation with Afghanistan's Taliban government raises counterterrorism concerns",
@@ -85,33 +104,17 @@
    "published": "2026-12-22T17:32:24Z",
    "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747982"
-  },
-  {
-   "title": "IDF will disarm Hamas by force if Board of Peace plans fail, PM says he told Trump",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGg0TFBCUm0takhWYUtNelRvOUo5Tm9RQlZHTUNqdmdiUEw2UE9DeVVjRTdYQXZTbUdJanBMQ05QWUh2MjgtaVJ3YnpyV3FSa2hGbXdPNHFuWGNESVZGMWNWb0JYRmNKdzFXWjU0Z0ZhR25WNFJGdHRJN19RNlJxdV82Uk8tYmNOeDNSZVdWYlRnTUxoLWRIZlFFVzkxa3BMU2JhVG83UjBVVE5iVEM1VnhiU0IwZWxDUWJNN05kZFZlUEktT2c",
-   "source": "Times of Israel",
-   "published": "2026-12-23T06:34:56Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump: Netanyahu is ‘certainly trying to sabotage' gov’t, says he looks forward to seeing Eisenkot",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919048",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T18:35:15Z",
-   "summary": "Trump went on to say that he didn’t watch Netanyahu’s interview on “Fox & Friends” and that he was unaware that the former prime minister even gave an interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1441,w_2048/751817"
   }
  ],
  "world": [
   {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "source": "BBC News",
-   "published": "2026-12-23T06:15:28Z",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "source": "NPR",
+   "published": "2026-12-23T06:11:14Z",
+   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
    "also": [
-    "NPR",
     "Sky News"
    ]
   },
@@ -123,6 +126,38 @@
    "summary": ""
   },
   {
+   "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+   "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
+   "source": "ABC News",
+   "published": "2026-12-23T08:13:05Z",
+   "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
+   "image": "https://s.abcnews.com/images/International/wirestory_29daca18d9ffca2a9829b2743cac7e1d_16x9_1600.jpg"
+  },
+  {
+   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+   "source": "BBC News",
+   "published": "2026-12-23T08:04:26Z",
+   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
+  },
+  {
+   "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+   "source": "BBC News",
+   "published": "2026-12-23T08:03:46Z",
+   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Hollywood monument Clint Eastwood has died",
+   "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173",
+   "source": "DW",
+   "published": "2026-12-23T07:57:00Z",
+   "summary": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+   "image": "https://static.dw.com/image/80282814_6.jpg"
+  },
+  {
    "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
    "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263",
    "source": "ABC News",
@@ -131,23 +166,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_da28c4cb3c5ddf58817cbd51cd6d2111_16x9_1600.jpg"
   },
   {
-   "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
-   "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
-   "source": "ABC News",
-   "published": "2026-12-23T07:40:39Z",
-   "summary": "Afghan officials say Pakistan’s military carried out airstrikes on civilian homes in eastern Afghanistan, killing 12 people, mostly women and children",
-   "image": "https://s.abcnews.com/images/International/wirestory_dd9fcdd4d49f620ac556dcf2e74ca467_16x9_1600.jpg"
-  },
-  {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "source": "BBC News",
-   "published": "2026-12-23T07:21:26Z",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-   "also": [
-    "DW"
-   ]
+   "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw",
+   "source": "AP News",
+   "published": "2026-12-23T07:44:00Z",
+   "summary": ""
   },
   {
    "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
@@ -157,9 +180,16 @@
    "summary": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other…",
    "image": "https://i.cbc.ca/ais/78745508-c918-41b6-9aeb-dee5fffe25fa,1797990104426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C2248%2C1264%29%3B",
    "also": [
-    "DW",
     "AP News"
    ]
+  },
+  {
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
+   "source": "DW",
+   "published": "2026-12-23T06:02:00Z",
+   "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+   "image": "https://static.dw.com/image/75225060_6.jpg"
   },
   {
    "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
@@ -167,9 +197,6 @@
    "source": "CBS News",
    "published": "2026-12-23T04:34:00Z",
    "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-   "also": [
-    "CNN"
-   ],
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg"
   },
   {
@@ -179,38 +206,6 @@
    "published": "2026-12-23T01:28:19Z",
    "summary": "At least 23 people have been killed after a landslide in San Gaban in Peru’s southern Puno department. This is the second major landslide to hit the country in two weeks following heavy rains linked to El Niño.",
    "image": "https://i.cbc.ca/ais/b2532146-1f2b-4340-a465-1e5546fd39bd,1797989248464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C336%2C6455%2C3630%29%3B"
-  },
-  {
-   "title": "Eisenkot holds first face-to-face meeting with Trump",
-   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-   "source": "CBS News",
-   "published": "2026-12-23T01:14:00Z",
-   "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg"
-  },
-  {
-   "title": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
-   "url": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
-   "source": "NBC News",
-   "published": "2026-12-23T00:13:14Z",
-   "summary": "President Trump met with Israeli Prime Minister Gadi Eisenkot for the first time after the latter replaced Benjamin Netanyahu. NBC News' Matt Bradley and Garrett Haake discuss how the leaders' new partnership could affect relations with…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg"
-  },
-  {
-   "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
-   "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
-   "source": "NBC News",
-   "published": "2026-12-22T20:15:00Z",
-   "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "source": "NPR",
-   "published": "2026-12-22T14:43:21Z",
-   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg"
   }
  ],
  "trump": [
@@ -508,7 +503,6 @@
    "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
    "also": [
     "CBS News",
-    "CNN",
     "Al Arabiya",
     "AP News"
    ]
@@ -591,12 +585,15 @@
    "summary": ""
   },
   {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
+   "title": "What to know about the G20 summit at Trump's Doral resort",
+   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "published": "2026-12-15T12:37:00Z",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/30e22226-ca04-452a-94f5-24bf2279d223/thumbnail/1200x630/cb0d5e2d79a3b8842f3b89b436867664/ap26348578908020.jpg"
   },
   {
    "title": "How far can Lula’s G20 defiance go?",
@@ -611,14 +608,6 @@
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
-  },
-  {
-   "title": "What to know about the G20 summit at Trump's Doral resort",
-   "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-   "source": "CBS News",
-   "published": "2026-12-15T12:37:00Z",
-   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/30e22226-ca04-452a-94f5-24bf2279d223/thumbnail/1200x630/cb0d5e2d79a3b8842f3b89b436867664/ap26348578908020.jpg"
   },
   {
    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
@@ -791,13 +780,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2hxdC1ja1o5YmdXQUJrLXgteUNtWXVrc0JuMXVaUEwxbDVuSkVXcVJyQjU2a0c2UEdWaTB4V3d5R2lLeW1NRTlFTjJzd2ctNlN3QzJfRUs5Q0Q2NlpoZVdGalIxRlVqd1VGSEJKck1WbjRONkpOUk1OeHR4TkIxRXJZRmVBdjQ",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-22T20:57:27Z",
-   "summary": ""
-  },
-  {
-   "title": "2026 laid bare the race between the US and China for AI dominance",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTVfY3JLUndLVGptTGdwRGk2eDRwUEdlODBPLUltejB3dktmV0hFSmpsbWRvWkR6cG5GRnM0REFvSzhDcEdmODZ3YmxNU2o2TElEblc5Z2NVeUhJWlBXWXpaQWc4bF9Jb1JFaE41b3dVTU9PdFpaN3ZMNTdRRjBNUnZaZlhYN293Um5OV2doX0QwVmVycWJDcF9fWXJ4MWtmUzVROTdLMWlUNF8yTWNSV0JTdVE2OG13VEp1eUl1Zw",
-   "source": "Yahoo Finance",
-   "published": "2026-12-22T19:37:31Z",
    "summary": ""
   }
  ],
@@ -1686,11 +1668,24 @@
    "from": "2026-12-23T07:41:40Z",
    "url": "https://www.jpost.com/middle-east/article-919089",
    "source": "Jerusalem Post (live)"
+  },
+  {
+   "id": "unrest-89d0521104cf",
+   "category": "Unrest",
+   "headline": "Arab Israeli bus driver injured in Haifa stone attack amid wave of racist unrest",
+   "summary": "Police have opened an investigation into the incident and are working to locate the suspects, referring to the motive as \"bullying.\"",
+   "place": "Israel",
+   "lat": 30.9,
+   "lon": 34.8,
+   "at": "2026-12-22T20:30:32Z",
+   "from": "2026-12-22T20:30:32Z",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919060",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T08:05:23Z",
+ "hazardsAt": "2026-12-23T08:20:53Z",
  "warnings": [],
- "checked": "2026-12-23T08:05:23Z",
+ "checked": "2026-12-23T08:20:53Z",
  "feedsFailed": [
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
