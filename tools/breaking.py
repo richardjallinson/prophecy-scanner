@@ -6,7 +6,7 @@
   trump  = stories that name Trump (NBC, NPR, CBS, ABC, Politico, BBC, Sky News, CBC, plus AP, CNN via Google News)
 Stories with a picture are preferred: on the same story, a full article with a photo replaces a Google News link or a
 Times of Israel live-blog entry, and a pictured story moves ahead of an unpictured one about as new.
-  iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), cuba, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
+  iran, saudi (Saudi / Gulf), turkey (Turkey / Syria), cuba, g7, temple, ruchina, ai = topic lists drawn from all the feeds above plus a Google News search per topic
 Keeps the newest KEEP items in each (no more than SAME_STORY on one story); older ones drop off.
 usage: python3 tools/breaking.py > breaking.json   (run from the repository folder)"""
 import json, hashlib, sys, urllib.request, datetime, email.utils, re, html
@@ -170,6 +170,9 @@ TOPICS = {
     # Cuba (added Dec 18, 2026): US pressure on Cuba, Guantanamo, the blockade and the exile ultimatum.
     "cuba": (re.compile(r"\b(Cuba\w*|Havana|Guant[aá]namo|D[ií]az-Canel|Ra[uú]l Castro)\b", re.I),
              [gnews("Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22", 2)]),
+    # G7 (added Dec 23, 2026): the Group of Seven, its presidency, summits and any move to enlarge it. Rarer, so it reaches back 30 days.
+    "g7": (re.compile(r"\b(G-?7|G-?8|G-?10|G-?20|Group of (Seven|Eight|Ten|Twenty|7|8|10|20))\b"),
+           [gnews("G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20", 14)]),
     "turkey": (re.compile(r"\b(Turkey|T[uü]rkiye|Turkish|Ankara|Erdo[gğ]an|Fidan|Syria\w*|Damascus|al-Sharaa|Sharaa|Kurd\w*|SDF|PKK|Idlib|Aleppo|Golan)\b", re.I),
                [gnews("Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa", 2)]),
     "temple": (re.compile(r"\b(Temple Mount|Temple Institute|Third Temple|Al-Aqsa|Aqsa|Haram al-Sharif|red heifers?|Western Wall)\b", re.I),
@@ -422,8 +425,8 @@ now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 out = {"updated": now, "items": collect(FEEDS, ISRAEL, SOFT), "world": collect(WORLD_FEEDS, per_source=2, max_gnews=2), "trump": collect(TRUMP_FEEDS, TRUMP, per_source=2, max_gnews=2)}
 for k, (rx, extra) in TOPICS.items():
     out[k] = collect(ALL_FEEDS + extra, rx, None if k == "temple" else SOFT, title_only=True,
-                     drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k == "temple" else 2,
-                     max_days=30 if k == "temple" else 7)
+                     drop=NOT_TEMPLE if k == "temple" else None, per_source=3 if k in ("temple", "g7") else 2,
+                     max_days=30 if k in ("temple", "g7") else 7)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
 
 # ---- top story: the weightiest recent story with a picture leads each list (set by Richard, Dec 19, 2026) ----
@@ -543,7 +546,7 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
     if (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds() < 30 * 3600:
-        tabs = ("israel", "world", "trump", "iran", "saudi", "turkey", "cuba", "temple", "ruchina", "ai")
+        tabs = ("israel", "world", "trump", "g7", "iran", "saudi", "turkey", "cuba", "temple", "ruchina", "ai")
         notes = {k: str((c.get("tabs") or {}).get(k) or "").strip()[:700] for k in tabs}
         notes = {k: v for k, v in notes.items() if v}
         if notes:
