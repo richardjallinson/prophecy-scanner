@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:54:08+00:00",
+ "updated": "2026-12-23T11:52:26+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2638,6 +2638,59 @@
     "why": "Israel's new prime minister met the US president as the future of American military aid to Israel came up for talks."
    },
    "id": "2026-12-22-1852"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "change": 0,
+   "day": "Dec 23",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Wed Dec 23, 6:51 AM EST",
+   "reading": 67,
+   "reason": "Trump told reporters the Saudis are \"very close\" to normalization with Israel. Eisenkot took no questions, and nothing was signed. A Jerusalem Post report, not yet confirmed, says Riyadh would host Eisenkot and Abbas to push a two-state path. Sheba and Dedan are back at the table (Ezekiel 38:13), but a claim is not a covenant. The meter holds at 67%: no factor moved and no checkpoint was met or missed.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Ezekiel 38:13",
+    "story": "Trump claims Saudis 'very close' to normalization with Israel; Eisenkot opts not to take questions",
+    "text": "Sheba, and Dedan, and the merchants of Tarshish, with all the young lions thereof, shall say unto thee, Art thou come to take a spoil? hast thou gathered thy company to take a prey? to carry away silver and gold, to take away cattle and goods, to take a great spoil?",
+    "why": "Arabia's place beside Israel is again being talked up in Washington."
+   },
+   "id": "2026-12-23-0651"
   }
  ],
  "headlines": [
@@ -9289,6 +9342,199 @@
    "url": "https://www.jpost.com/middle-east/article-919012",
    "watch": [],
    "id": "2026-12-22-1852-9"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "lat": 26.677,
+   "lon": -80.037,
+   "markers": [],
+   "place": "Palm Beach, Florida, USA",
+   "published": "2026-12-23T10:59:03Z",
+   "rank": 1,
+   "source": "BBC News",
+   "summary": "After his first meeting with Prime Minister Eisenkot at Mar-a-Lago, Trump said there is no immediate plan for further US military action against Iran. Times of Israel reports he also said he would back Israel resuming fighting in Gaza if Hamas does not disarm.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "watch": [],
+   "id": "2026-12-23-0651-1"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Hezbollah supporters burn Beirut Christmas tree as claims that 'non-sectarian' riots go up in smoke",
+   "lat": 33.894,
+   "lon": 35.502,
+   "markers": [],
+   "place": "Beirut, Lebanon",
+   "published": "2026-12-23T10:03:27Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "Hezbollah supporters set fire to a Christmas tree in Beirut during unrest, the Jerusalem Post reports.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919109",
+   "watch": [],
+   "id": "2026-12-23-0651-10"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Trump claims Saudis 'very close' to normalization with Israel; Eisenkot opts not to take questions",
+   "lat": 26.677,
+   "lon": -80.037,
+   "markers": [],
+   "place": "Palm Beach, Florida, USA",
+   "published": "2026-12-23T00:06:43Z",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Trump told reporters Saudi Arabia is \"very close\" to normalizing ties with Israel. Riyadh announced nothing, and Eisenkot did not take questions.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions",
+   "watch": [],
+   "id": "2026-12-23-0651-2"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Saudi prepared to host talks between Eisenkot, PA's Abbas to advance two-state solution - report",
+   "lat": 24.713,
+   "lon": 46.675,
+   "markers": [],
+   "place": "Riyadh, Saudi Arabia",
+   "published": "2026-12-23T10:01:31Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
+   "topic": "Saudi–Israel normalization",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/israel-news/article-919107",
+   "watch": [],
+   "id": "2026-12-23-0651-3"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+   "lat": 49,
+   "lon": 31.4,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Ukraine",
+   "published": "2026-12-23T09:53:41Z",
+   "rank": 4,
+   "source": "CBC News",
+   "summary": "Russian strikes killed at least 12 people in Ukraine hours before the holiday ceasefire Moscow announced was due to begin.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792",
+   "watch": [],
+   "id": "2026-12-23-0651-4"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "lat": 35.86,
+   "lon": 104.2,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "China",
+   "published": "2026-12-23T11:00:10Z",
+   "rank": 5,
+   "source": "CBS News",
+   "summary": "CBS News reports corporate filings show how Chinese buyers pursued restricted Nvidia AI chips in the open, as Washington tightens export controls.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+   "watch": [],
+   "id": "2026-12-23-0651-5"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Eisenkot says Trump meet focused on Iran nukes, warns use of chemical arms will exact 'unbearable price'",
+   "lat": 26.677,
+   "lon": -80.037,
+   "markers": [],
+   "place": "Palm Beach, Florida, USA",
+   "published": "2026-12-23T10:50:36Z",
+   "rank": 6,
+   "source": "Times of Israel",
+   "summary": "Eisenkot said his talks with Trump centred on Iran's nuclear program, and warned that any use of chemical weapons would bring an \"unbearable price\".",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price",
+   "watch": [],
+   "id": "2026-12-23-0651-6"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Man accused of plotting to murder PM Eisenkot set to face indictment after Shin Bet probe",
+   "lat": 31.5,
+   "lon": 34.9,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-23T11:24:37Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "A man suspected of plotting to kill Prime Minister Eisenkot is to be indicted after a Shin Bet investigation, the Jerusalem Post reports.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-919128",
+   "watch": [],
+   "id": "2026-12-23-0651-7"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
+   "markers": [
+    "Image of the beast (AI)"
+   ],
+   "published": "2026-12-23T00:46:13Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "US agencies found Nvidia chips in AI-guided Iranian drones aimed at American forces, according to a report carried by the Jerusalem Post.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/international/article-919065",
+   "watch": [],
+   "id": "2026-12-23-0651-8"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
+   "lat": 33.315,
+   "lon": 44.366,
+   "markers": [],
+   "place": "Baghdad, Iraq",
+   "published": "2026-12-23T10:41:46Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "Baghdad has turned to an Iran-allied militia leader to help stop the growing attacks on oil tankers off Iraq and the Gulf, a Jerusalem Post analysis says.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919118",
+   "watch": [],
+   "id": "2026-12-23-0651-9"
   }
  ],
  "signs": [
@@ -11193,6 +11439,48 @@
    "url": "https://www.jpost.com/middle-east/article-919027",
    "watch": [],
    "id": "2026-12-22-1852-s2"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+   "kind": "sign",
+   "lat": 49,
+   "lon": 31.4,
+   "markers": [],
+   "place": "Ukraine",
+   "published": "2026-12-23T09:53:41Z",
+   "rank": 1,
+   "source": "CBC News",
+   "summary": "Russian strikes across Ukraine killed at least 12 people on the eve of the holiday ceasefire.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792",
+   "watch": [],
+   "id": "2026-12-23-0651-s1"
+  },
+  {
+   "at": "2026-12-23T11:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-23-0651",
+   "digestLabel": "Wed Dec 23, 6:51 AM EST · Morning",
+   "headline": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
+   "kind": "sign",
+   "lat": 33.94,
+   "lon": 67.71,
+   "markers": [],
+   "place": "Afghanistan",
+   "published": "2026-12-23T09:46:13Z",
+   "rank": 2,
+   "source": "ABC News",
+   "summary": "Afghan officials say new Pakistani airstrikes killed 12 people, most of them women and children.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
+   "watch": [],
+   "id": "2026-12-23-0651-s2"
   }
  ],
  "topics": [

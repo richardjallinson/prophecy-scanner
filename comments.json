@@ -1,22 +1,23 @@
 {
- "at": "2026-12-22T23:53:50Z",
+ "at": "2026-12-23T11:52:00Z",
  "tabs": {
-  "israel": "Trump says he and Eisenkot covered Iran, Gaza, Syria and American aid. That is all that was reported. No paper was signed and no date was set.",
-  "world": "DW reports the Board of Peace process for Gaza has stalled. A governing structure with nothing moving under it confirms nothing.",
-  "trump": "Trump told reporters an end to US military aid for Israel would be discussed, and that the idea came from the former prime minister. Words at the door, not a deal.",
-  "iran": "An Israeli official says Eisenkot will tell Trump that Iran's regime cannot be toppled from the air. The decision on more strikes still sits in Washington.",
-  "saudi": "The Houthis claim strikes on Jazan port and Aramco sites. Riyadh has not confirmed them. The kingdom is being hit by Iran's allies while normalization waits.",
+  "israel": "A Jerusalem Post report, not yet confirmed, says Riyadh is ready to host Eisenkot and Abbas to push a two-state solution. That is the price the kingdom has named all along. Joel 3:2 speaks of nations that \"parted my land.\"",
+  "world": "DW reports the Board of Peace ceasefire process in Gaza is stuck in political deadlock. A body that cannot get Hamas to disarm is in no position to carry a wider settlement.",
+  "trump": "After meeting Eisenkot, Trump said there is no immediate plan for more strikes on Iran, and claimed the Saudis are very close to normalization. A covenant brokered with many is the thing to watch (compare Daniel 9:27). Nothing was signed.",
+  "iran": "Eisenkot says the Mar-a-Lago talks centred on Iran's nuclear program, and warns any use of chemical arms will bring an \"unbearable price.\" Persia is named among Gog's company in Ezekiel 38:5.",
+  "saudi": "Trump says the Saudis are \"very close\" to normalization. Riyadh announced nothing, and Eisenkot took no questions. Closeness claimed at a press stand is still not a signature.",
   "temple": "",
-  "ruchina": "",
-  "ai": "Insiders at Microsoft, Anthropic and Google warn AI is close to slipping past human control. One former researcher called it \"an insane gamble.\" Daniel 12:4: \"knowledge shall be increased.\"",
-  "turkey": "Trump is pressing Eisenkot toward a security deal with Damascus, and Israeli defence officials are weighing a compromise. Weighing is not agreeing.",
-  "cuba": "US forces are exercising in the Caribbean as the reported deadline for Havana's leaders nears. Exercises are not an invasion."
+  "ruchina": "Russian strikes killed at least 10 in Ukraine on the eve of a Christmas ceasefire Moscow itself declared. \"Peace, peace; when there is no peace\" (Jeremiah 6:14).",
+  "ai": "US agencies found Nvidia chips inside AI-guided Iranian drones aimed at American forces, a report says, not yet confirmed. Machines that choose their own path to a target are already in the field.",
+  "g7": "",
+  "turkey": "",
+  "cuba": ""
  },
  "links": {
   "israel": {
-   "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
+   "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-919049"
+   "url": "https://www.jpost.com/israel-news/article-919107"
   },
   "world": {
    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
@@ -24,34 +25,29 @@
    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041"
   },
   "trump": {
-   "title": "Trump greets Eisenkot, tells reporters he 'seems like a nice man to me'",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/trump-greets-eisenkot-tells-reporters-he-seems-like-a-nice-man-to-me"
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
   },
   "iran": {
-   "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+   "title": "Eisenkot says Trump meet focused on Iran nukes, warns use of chemical arms will exact 'unbearable price'",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price"
   },
   "saudi": {
-   "title": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy facilities",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919017"
+   "title": "Trump claims Saudis 'very close' to normalization with Israel; Eisenkot opts not to take questions",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions"
+  },
+  "ruchina": {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
   },
   "ai": {
-   "title": "'An insane gamble': Insiders from Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity's ability to control it",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control/"
-  },
-  "turkey": {
-   "title": "Israeli defense officials weigh Syria compromise as Trump urges Eisenkot on deal",
+   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919056"
-  },
-  "cuba": {
-   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231"
+   "url": "https://www.jpost.com/international/article-919065"
   }
  }
 }
