@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:57:35Z",
+ "updated": "2026-12-23T20:58:34Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -1668,18 +1668,18 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T20:57:35Z",
+ "hazardsAt": "2026-12-23T20:58:34Z",
  "warnings": [
   {
-   "id": "nws-030a13d8ad9ac341a7ad0c0f87481dbace.001.1",
+   "id": "nws-654c230720b0e7522a6203f0459a92baf1.001.1",
    "category": "Weather",
    "warning": true,
    "headline": "Tornado Warning · Glynn, GA",
-   "summary": "Tornado Warning issued December 23 at 3:46PM EST until December 23 at 4:15PM EST by NWS Jacksonville FL",
+   "summary": "Tornado Warning issued December 23 at 3:57PM EST until December 23 at 4:15PM EST by NWS Jacksonville FL",
    "place": "Glynn, GA, United States",
-   "lon": -81.413,
-   "lat": 31.251,
-   "at": "2026-12-23T15:46:00-05:00",
+   "lon": -81.396,
+   "lat": 31.268,
+   "at": "2026-12-23T15:57:00-05:00",
    "until": "2026-12-23T16:15:00-05:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
@@ -1699,7 +1699,7 @@
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-23T20:57:35Z",
+ "checked": "2026-12-23T20:58:34Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
