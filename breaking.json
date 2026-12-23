@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:41:46Z",
+ "updated": "2026-12-23T20:57:35Z",
  "items": [
   {
    "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
@@ -8,6 +8,14 @@
    "published": "2026-12-23T10:01:31Z",
    "summary": "The Jerusalem Post cites a report that Saudi Arabia is ready to host talks between Eisenkot and Palestinian Authority leader Abbas aimed at a two-state solution. Neither government has confirmed it.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992"
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919186",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T20:01:58Z",
+   "summary": "Elon Musk's space company said it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for drone warfare.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742325"
   },
   {
    "title": "Former Netanyahu chief of staff Braverman withdraws his appointment as envoy to UK",
@@ -95,14 +103,6 @@
    "published": "2026-12-23T17:41:19Z",
    "summary": "Was it seemly for Netanyahu to try and undercut Eisenkot? Obviously not. But was taking domestic Israeli political battles overseas unprecedented? Not in the least.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752054"
-  },
-  {
-   "title": "Trump admin. concerned over Netanyahu’s role in protests, efforts to destabilize Israeli government",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919173",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T17:17:16Z",
-   "summary": "Sources familiar with Tuesday’s meeting between Trump and Eisenkot told Walla that the US president showed particular interest in Netanyahu’s role in fueling tensions.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3706,w_5559/752053"
   }
  ],
  "world": [
@@ -140,10 +140,10 @@
    "summary": ""
   },
   {
-   "title": "Wall Street drifts higher in its last full day of trading this week",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw",
+   "title": "Photos of Santa Claus turning up in unexpected places around the world this Christmas",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWU4M2QwUFJoNjJhV0g5VE16NEtNYzA2Q196Tmhub280S2xJZm9KcTFReHJlMjhWak4zLXVqTWk0MXJDcWZOT3l4UjU3SHExME1Rb2U0Z0ZGTExoUE9UdjVjRFl1V2MzN3RyTzZCRlA0Qjd2T1RGckE0dFZ1SGh6cHhvVkRTb1JXQmVmaW9DY2MwZExsRVJnb1JmMkZoNGIyZFQ3VW1zSjF0Q21NNkRua1ZGaWFTOXJVZ1FMRnZ4RVJBcmVpTU9GbkpSU2ZNdw",
    "source": "AP News",
-   "published": "2026-12-23T19:39:00Z",
+   "published": "2026-12-23T19:49:00Z",
    "summary": ""
   },
   {
@@ -441,10 +441,10 @@
    ]
   },
   {
-   "title": "Manchester United learn Ivan Toney’s staggering Saudi salary as January swoop planned",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWlSdFA1UGZCVFhPdXptV1QxeGVZOS1JcGJrTFN5alVTTzVwTG1QZHVTSS1nd0xqdFZRQ0hCeFdMbXQ4c2QxOWJBaTI3ZFJocENXVVBVU1llX1Z5UklfdlNIS2ZyUVFZNVZaS1lwWmR0WVBSSDVOSmRmUDNNcEhpVm15bGV0blFJdGc",
+   "title": "Opinion - Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWZYZ2JvRkpOVDVFVG9FeWpER0lFbVlkZEgwNGlZT2FzRzVVVTJNYjN2U3d0T0Vwd2EzX21raVh3WUwzeFVfa1NpdjlCTUd0U0dhQkcwVDROV1BJcWJzU24tUGF2Z1h6LUtSNTd2Nk9nVUFIbmpZdDFQa21oN3dMU3RjdjM2NGRQU01PUVl4dlJiQW5mV280",
    "source": "Yahoo",
-   "published": "2026-12-23T13:28:34Z",
+   "published": "2026-12-23T15:30:00Z",
    "summary": ""
   },
   {
@@ -482,6 +482,19 @@
  ],
  "cuba": [
   {
+   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
+   "source": "CBC News",
+   "published": "2026-12-22T20:57:32Z",
+   "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
+   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
+   "also": [
+    "CBS News",
+    "Al Arabiya",
+    "AP News"
+   ]
+  },
+  {
    "title": "Miami-Dade tax collector reviewing businesses for Cuba transactions",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGpEUm83ZVlxS3hUd3ZEdXpRMlVncEtKVDduajN4X3k5MHA4SFBGMlNQZWkzU3hndkk3MU5HUXduNTM4LXdoMjA0NjRIcTlJSEo5ZXdWVjdWdnVsenl3b3pLVURETU9tOG4ydm0zSzlkdllRSVRqZVVVRGZOSnhDdzNXZFllMm84OUFGVktycDYxeDhNR3d5QnRn",
    "source": "Yahoo",
@@ -495,20 +508,6 @@
    "published": "2026-12-23T14:58:02Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
-   "source": "CBC News",
-   "published": "2026-12-22T20:57:32Z",
-   "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
-   "also": [
-    "CBS News",
-    "CNN",
-    "Al Arabiya",
-    "AP News"
-   ]
   },
   {
    "title": "Trump Downplays Imminent Cuba Strike, With One Exception",
@@ -1643,19 +1642,6 @@
    ]
   },
   {
-   "id": "unrest-bf2107b1421a",
-   "category": "Unrest",
-   "headline": "Trump admin. concerned over Netanyahu’s role in protests, efforts to destabilize Israeli government",
-   "summary": "Sources familiar with Tuesday’s meeting between Trump and Eisenkot told Walla that the US president showed particular interest in Netanyahu’s role in fueling tensions.",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-23T17:17:16Z",
-   "from": "2026-12-23T17:17:16Z",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919173",
-   "source": "Jerusalem Post (live)"
-  },
-  {
    "id": "unrest-a77ba2cf5819",
    "category": "Unrest",
    "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
@@ -1682,8 +1668,22 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T20:41:46Z",
+ "hazardsAt": "2026-12-23T20:57:35Z",
  "warnings": [
+  {
+   "id": "nws-030a13d8ad9ac341a7ad0c0f87481dbace.001.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Tornado Warning · Glynn, GA",
+   "summary": "Tornado Warning issued December 23 at 3:46PM EST until December 23 at 4:15PM EST by NWS Jacksonville FL",
+   "place": "Glynn, GA, United States",
+   "lon": -81.413,
+   "lat": 31.251,
+   "at": "2026-12-23T15:46:00-05:00",
+   "until": "2026-12-23T16:15:00-05:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  },
   {
    "id": "nws-e16e4f6b02f3f2c259f080d5b0a93c5477.002.1",
    "category": "Weather",
@@ -1699,9 +1699,8 @@
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-23T20:41:46Z",
+ "checked": "2026-12-23T20:57:35Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
