@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:57:03Z",
+ "updated": "2026-12-23T11:12:47Z",
  "items": [
   {
    "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
@@ -23,6 +23,13 @@
    "published": "2026-12-23T10:27:59Z",
    "summary": "Tounsi, 26, a Palestinian student from east Jerusalem, was arrested at the Hebrew University dormitories last month and has not been charged with a crime.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_960,w_1280/751998"
+  },
+  {
+   "title": "Eisenkot says Trump meet focused on Iranian nukes, threatens ‘unbearable price’ over chemical arms",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGtzMm94b21yQTF4ZDhLV0ZRamNyWFJaMWd0N3FPMC05SVhCbFd1c1RpX0FnX0Rpa2l3R1ZGMWpIcXg3THlGdXZxUFZyQ3FSTy15TnRhVzlaalBGdXlES2ctRExRa29Pa2tTYkNHcUFpanlWOVlmRmE2V2pPZHU4QTR4MlRxa3djTzhUb0x1eDY1WVc4ZHplY0wxSjJ3dG9ORWxEcWJvLUYtVFZuV0RLcnRwWG9iTFRzYVo2N2VaWEQ5MWVHOU9EQXRZZVE",
+   "source": "Times of Israel",
+   "published": "2026-12-23T10:50:36Z",
+   "summary": ""
   },
   {
    "title": "Hezbollah supporters burn Beirut Christmas tree as claims that 'non-sectarian' riots go up in smoke",
@@ -89,23 +96,16 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakhYcWk3cGdOS1hBNFA1WnktN1BwTEhCSmh5aV9UXzh6d1RVbnYxbEZGc0RzTmJweVQ3X3BLOXZxb1lkbnBlQmZSbTVpcm1LZUJyWVUwdFE1V0o0NXJQaFIyQkJKSU94UVZjblpOcDZGREtCSGRPN1QyRWdfVzRUYUJlUG9zbXJ4MlJEV203STlldE5JOHd3bE5FSTAwWlNYRFpFbVZmV055RkNid1RjZUtfdmtFRy1zVXZERkRqdFBVZjVPVlA2QV85aEQ5SWZlcXJScHpFNWlZTXAzV3BBXzFOeWJVdw",
-   "source": "Times of Israel",
-   "published": "2026-12-23T08:26:48Z",
-   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "source": "BBC News",
-   "published": "2026-12-23T10:15:38Z",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+   "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099",
+   "source": "NBC News",
+   "published": "2026-12-23T10:59:51Z",
+   "summary": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities, hours before a Christmas ceasefire.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-ukraine-mb-1038-ca7e1b.jpg",
    "also": [
     "CBC News",
     "DW"
@@ -119,20 +119,34 @@
    "summary": ""
   },
   {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
    "source": "BBC News",
-   "published": "2026-12-23T10:54:54Z",
-   "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+   "published": "2026-12-23T11:09:01Z",
+   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/97d6/live/ff938440-fea6-11f1-9254-ef00a0bb8b1e.jpg",
+   "also": [
+    "CBC News"
+   ]
   },
   {
-   "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
-   "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785",
-   "source": "CBC News",
-   "published": "2026-12-23T09:54:41Z",
-   "summary": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally.",
-   "image": "https://i.cbc.ca/ais/cd072648-4c37-454b-8c84-98202a9edfb3,1798006209377/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C557%2C6000%2C3375%29%3B"
+   "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+   "source": "CBS News",
+   "published": "2026-12-23T11:00:10Z",
+   "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T10:59:03Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "NPR"
+   ]
   },
   {
    "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
@@ -151,10 +165,10 @@
    "image": "https://s.abcnews.com/images/International/wirestory_dd9fcdd4d49f620ac556dcf2e74ca467_16x9_1600.jpg"
   },
   {
-   "title": "China fines Japanese companies over exports of critical mineral for military technology",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr",
+   "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw",
    "source": "AP News",
-   "published": "2026-12-23T08:50:00Z",
+   "published": "2026-12-23T09:59:00Z",
    "summary": ""
   },
   {
@@ -174,14 +188,6 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658"
   },
   {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "source": "NPR",
-   "published": "2026-12-23T06:11:14Z",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg"
-  },
-  {
    "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
    "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
    "source": "CBS News",
@@ -190,12 +196,12 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg"
   },
   {
-   "title": "Eisenkot holds first face-to-face meeting with Trump",
-   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-   "source": "CBS News",
-   "published": "2026-12-23T01:14:00Z",
-   "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg"
+   "title": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
+   "url": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
+   "source": "NBC News",
+   "published": "2026-12-23T00:13:14Z",
+   "summary": "President Trump met with Israeli Prime Minister Gadi Eisenkot for the first time after the latter replaced Benjamin Netanyahu. NBC News' Matt Bradley and Garrett Haake discuss how the leaders' new partnership could affect relations with…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg"
   }
  ],
  "trump": [
@@ -203,7 +209,7 @@
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
    "source": "BBC News",
-   "published": "2026-12-23T06:15:28Z",
+   "published": "2026-12-23T10:59:03Z",
    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "also": [
@@ -242,19 +248,19 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg"
   },
   {
+   "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLW13OTZrNVFCTDNrM0FZMU5oUDd2M0JSODQ5M1RMWDBrUXdLWlJPcUppZkh4SXRKSlB6czBDRml2VkZseGpZMHdIcDRCaGlYZVdTbWVkWElmOGR6bUJtT2dWSG5JNGROaWxzZmx0a2VtSXFzSG1xaEMybEFDc0VZRVd4R3FPM1lt",
+   "source": "Politico",
+   "published": "2026-12-23T09:45:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump faces Democratic backlash over Red Cross building sale",
    "url": "https://www.nbcnews.com/nightly-news/video/trump-faces-democratic-backlash-over-red-cross-building-sale-275755077678",
    "source": "NBC News",
    "published": "2026-12-23T00:17:05Z",
    "summary": "President Trump is facing backlash over the proposed sale of a government building used by the Red Cross to the Trump presidential library foundation. The President also held a high-stakes meeting with Israel’s new Prime Minister. NBC…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797985019692_nn_gha_trump_faces_democratic_backlash_over_red_cross_building_sale_261222_S3_1920x1080-46mw05.jpg"
-  },
-  {
-   "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLW13OTZrNVFCTDNrM0FZMU5oUDd2M0JSODQ5M1RMWDBrUXdLWlJPcUppZkh4SXRKSlB6czBDRml2VkZseGpZMHdIcDRCaGlYZVdTbWVkWElmOGR6bUJtT2dWSG5JNGROaWxzZmx0a2VtSXFzSG1xaEMybEFDc0VZRVd4R3FPM1lt",
-   "source": "Politico",
-   "published": "2026-12-23T09:45:00Z",
-   "summary": ""
   },
   {
    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -306,6 +312,20 @@
    "summary": ""
   },
   {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T10:59:03Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "NPR",
+    "Politico",
+    "Sky News",
+    "CBC News"
+   ]
+  },
+  {
    "title": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919118",
    "source": "Jerusalem Post",
@@ -340,41 +360,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2391,w_3586/751843"
   },
   {
+   "title": "White House 'not paying attention' to Netanyahu's claims about Iran attack, focused on work with current PM — US official to ToI",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS0M5TUl2Q2FvWGVTOUtoQmhSY25PUFpiVFp0Rl9TWDZiSGNWY0czOEFSOFl3V3VXMktyZ0ZaX3oxRkJ1RmtsZUd2elMwQll3SFNGTGZIOHZlQmVMN3hUcDQ5Z215RlA5Vl9xVkdtT0lUeWZvZFdrd3B4Y0VsTEdDS1ZxV1IzcVp2eWkyMXNibFFKNktPWlZFalMxdVlkNGRQZjV3ZXlPOFV6WWZDVExNUVg2TzRoc29PTXdsX1I1NHA0LVQxWXJneEs5SDlnd1JKSm1JUWVSS3Roc01xVXAxaFl5WEZTRFRSc181bG1Od1V4Z2NfSkVVSDJuUGQ",
+   "source": "Times of Israel",
+   "published": "2026-12-23T07:25:23Z",
+   "summary": ""
+  },
+  {
    "title": "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmhmUDdvSHh4YndmNHkyZTZvSjdGSjdabGFNTkxsQlg5dU5ZYUhSQ2RQQmsyczhRTE1MVUVBWE9zN3pCQ0NucmpVME5oMG4yNnBLTlJBRHJDRkQ0UXZhblY0NDRqRGRtS2p1OGZjREtnNVYwbUxsVFRaWHJfTHVkaTl6RHlKUU5sVmFDeg",
    "source": "Yahoo Finance UK",
    "published": "2026-12-23T07:24:15Z",
-   "summary": ""
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "source": "BBC News",
-   "published": "2026-12-23T06:15:28Z",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "NPR",
-    "Politico",
-    "Sky News",
-    "CBC News"
-   ]
-  },
-  {
-   "title": "Eisenkot says Netanyahu claims of planned Iran attack ‘fictitious’",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGxkTGs5SUhkckhiX1lpdXB2aVFpUmsxTTNWRDYza1Q3bTk0Q1VDRHlMbjd5T1pCeUR4emJjcExsZmNidUdXLWdfV0lpdGc3X0ZvbUFkTFlreE1kU2o4d2NaRHNBNDhqbmdzaHdJTEowcGx5ZlYwZVlhYUVhazM5YVZIZ3gwdXQxZ2FKSF9CZ3VkcDBtdldtdjZtcHFVUlYxZGt1RWVpT1hwdXhZSC0w",
-   "source": "Times of Israel",
-   "published": "2026-12-23T06:21:48Z",
-   "summary": "",
-   "also": [
-    "Politico"
-   ]
-  },
-  {
-   "title": "Eisenkot says air campaign won't bring down Iranian regime, tempering predecessor's war goals",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3AtYlhUQXI0NktCVEpUUEVNZm9pVGRVUTZDckptNEVGRWVKYnZLdlpZY28tRHFQM0psLVpueXA5bnFhWm85V01WNW5EWVk4d2h1ZEVJZ1U2Y0cyZnp4enFqQ0dZWS1ONFR1UVJQa3hrUk1PNGRfdHpGODUxa1Y4RnBFWE9pM1hPNVRXZTByZnR5UDR1QmNYQjVjVGltVjR5TGRGOFJ4Y2tjTVRUaE1OUzFicno4MmNoWUdKc3QyRTJSRkxVWllTNnNKUXV1aVhpRFE",
-   "source": "Times of Israel",
-   "published": "2026-12-23T06:16:48Z",
    "summary": ""
   },
   {
@@ -392,11 +388,12 @@
    "summary": ""
   },
   {
-   "title": "Eisenkot warns Iran of ‘heavy price’ over chemical weapons after Trump talks",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1pVX21oeXRrMzlfSm9Hbkp4Y2VEeDFPZmlsY1Z6ZEtMeTUxT1pMX3RuVTNadEJ5a25FbU81cnJEbUFhSExMSzVLZXZhQlk4NGtuZ2VNZGtUZmxuaVJfWjdJTUI4ZXBVdjlvWVNBa1l5VmFHbW8zSXUxOUZmem9JNERINDRsQlBVd1lGZ1Y2c3dxSnB3U3Z5dkJ3dHVuMm9uVXdhN28zeGdjMUEyOWdJOFNIV0tlSElpUk5r",
-   "source": "Arab News",
-   "published": "2026-12-22T23:03:14Z",
-   "summary": ""
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+   "source": "BBC News",
+   "published": "2026-12-22T22:17:03Z",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg"
   }
  ],
  "saudi": [
@@ -688,17 +685,25 @@
  ],
  "ruchina": [
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "source": "BBC News",
-   "published": "2026-12-23T10:15:38Z",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+   "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+   "source": "CBS News",
+   "published": "2026-12-23T11:00:10Z",
+   "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
+   "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099",
+   "source": "NBC News",
+   "published": "2026-12-23T10:59:51Z",
+   "summary": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities, hours before a Christmas ceasefire.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-ukraine-mb-1038-ca7e1b.jpg",
    "also": [
+    "BBC News",
     "CBC News",
     "Al Arabiya",
-    "DW",
-    "Yahoo"
+    "DW"
    ]
   },
   {
@@ -713,13 +718,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSGZnM3hmS3gzRGJQSnhsUkhpNllZRVhPdlZmOHBLV0pIMnRHQ0ZnUWszNDc2LUpOWlhkNTc1aG9ydWNjSVE0bzkta29sWE5xeWJJdTZFUlNjN0ktSi1Ud3Rnb2djWks4c3BwMEtWWDMwMXQtdGhFUm5BUUt2eHVPLUFUSGlqLVU",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T08:47:24Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmhmUDdvSHh4YndmNHkyZTZvSjdGSjdabGFNTkxsQlg5dU5ZYUhSQ2RQQmsyczhRTE1MVUVBWE9zN3pCQ0NucmpVME5oMG4yNnBLTlJBRHJDRkQ0UXZhblY0NDRqRGRtS2p1OGZjREtnNVYwbUxsVFRaWHJfTHVkaTl6RHlKUU5sVmFDeg",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-23T07:24:15Z",
    "summary": ""
   },
   {
@@ -752,11 +750,12 @@
    "image": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B"
   },
   {
-   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSm1ZZWdiMnpPRlVyQTZhNDZNNE9pMk4zcTV2REZ3bWhSVHVfUDd6VEpXQXdiQzN3ZUViUWlVbkhRVVU1clVvMTNlNTFYREh5c1o4M1JBLTE1VGxYSzBORVdIMldGNFV2UzEwQ3ZZZ3RoZlRQZGFsU3VnYnVmWkM0Zy1EWEFRcGkwd0Y3cUhsM1c3RlhXNHd6T3FzMXhrYzVPVGl3b0pQXzV4Qzd2M016a0NsX2dISEFnV1E",
-   "source": "Arab News",
-   "published": "2026-12-22T23:06:44Z",
-   "summary": ""
+   "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+   "source": "CBS News",
+   "published": "2026-12-22T17:59:16Z",
+   "summary": "Ukraine has used a domestically produced ballistic missile to strike Russian military infrastructure for the first time, President Volodymyr Zelenskyy said.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/20e35cba-9293-4045-b746-ffa5245a78d1/thumbnail/1200x630g2/b06be8e916fdfe83126126520c584eb6/gettyimages-2309750070.jpg"
   },
   {
    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
@@ -768,13 +767,6 @@
    "also": [
     "AP News"
    ]
-  },
-  {
-   "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajB2a1NkWjBTRkJ6dkpYd05EUWJ2cUotMEl4aUphZGFXcHNoSG4zLTFLOWNPTnNuemxXaWNySTFWcDZsZzRhcEJmSTVxaU9RaHloeFRrdXFicGRLU09kUnZsSzI0M0l4TENVT2xoMjV3YWxRYTF0Z3Z5TUhzOGdMSlQ0TWdPT2VoWVE",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-22T22:00:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -787,11 +779,27 @@
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299101894.jpg?resize=1200,600"
   },
   {
+   "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+   "source": "CBS News",
+   "published": "2026-12-23T11:00:10Z",
+   "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
    "title": "OpenAI's latest mishap: Is the technology becoming uncontrollable? | Jesse Weber Live",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVFsNUVBY0w0QmxtTUswb2dWUXFYNno5b1NieUdOYmFpRWlZbnJMaWdaT1NXbmhCeTZFRVZYS1RmdVQtWi1SWTVMaTYyUVlGN3M1cHRIalU0UHpvQ2JKcjFzOW5vamFtVG5GQjBOeVE4Z0JtRVFMV2V4Ynd2ZTBMV1JuTFJhWlJva0FtM0NtelY1bU9o",
    "source": "Yahoo",
    "published": "2026-12-23T08:00:00Z",
    "summary": ""
+  },
+  {
+   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
+   "url": "https://www.jpost.com/international/article-919065",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T00:46:13Z",
+   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
   },
   {
    "title": "Anthropic’s AI Was Caught Cheating and Trying to Cover It Up — Even the AI Meant to Keep It Honest Was Dishonest",
@@ -820,17 +828,6 @@
    "source": "Yahoo Finance Australia",
    "published": "2026-12-23T04:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
-   "url": "https://www.jpost.com/international/article-919065",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T00:46:13Z",
-   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968",
-   "also": [
-    "Arab News"
-   ]
   },
   {
    "title": "Anthropic CEO Dario Amodei named Time’s Person of the Year as AI race intensifies",
@@ -863,13 +860,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVdoZ3NZNHEwSGJBbFJkemN4TW1RVjAwWXU0Vmc4TS1lcGx2Z0NkOWZuejZ1Vm4tSE94dld0eHFvT3NZNnFsV2xtZ1FURHlqUVhCODZJRFkzYVZ6QjJYSkJVM25DR0piYmNaOU1pSkhzRS1PX3lyXzQ4WHZiYWhkcG81RDYwV2s4Z0Q3ZGpqbFQwRDlTa2E3Z0o3Q092V0ZheURRcnhEMXNrRjg",
    "source": "NBC News",
    "published": "2026-12-22T22:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3",
-   "source": "Yahoo Finance",
-   "published": "2026-12-22T20:39:37Z",
    "summary": ""
   }
  ],
@@ -1676,9 +1666,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T10:57:03Z",
+ "hazardsAt": "2026-12-23T11:12:47Z",
  "warnings": [],
- "checked": "2026-12-23T10:57:03Z",
+ "checked": "2026-12-23T11:12:47Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
