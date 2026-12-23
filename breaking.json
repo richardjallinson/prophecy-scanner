@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:51:53Z",
+ "updated": "2026-12-23T09:07:20Z",
  "items": [
   {
    "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-22T23:53:50Z",
    "summary": ""
+  },
+  {
+   "title": "Nine reported killed in southern Lebanon as IDF retaliates for Hezbollah drone launches",
+   "url": "https://www.ynetnews.com/article/bykok7noze",
+   "source": "Ynet",
+   "published": "2026-09-07T12:32:57Z",
+   "summary": "A least killed in IDF strikes village of Kfar Reman, including terrorists identified as transporting weapons, according to the IDF; \"Steps were taken to minimize harm to bystanders",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
   },
   {
    "title": "Israel warns Lebanon it would act 'forcefully' if Hezbollah crosses 'red lines' - report",
@@ -96,14 +104,6 @@
    "published": "2026-12-23T07:26:51Z",
    "summary": "Russia and Afghanistan signed a military-technical cooperation agreement on May 27, 2026, on the sidelines of an international security forum outside Moscow.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751961"
-  },
-  {
-   "title": "Egged halts busses in Haifa's Bat Galim after teens assault driver as wave of violence continues",
-   "url": "https://www.jpost.com/israel-news/article-919084",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T07:21:27Z",
-   "summary": "The Histadrut warned that another incident of violence against bus drivers would result in a citywide public transportation strike in Haifa.",
-   "image": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688"
   }
  ],
  "world": [
@@ -210,14 +210,15 @@
  ],
  "trump": [
   {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T06:15:28Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "also": [
-    "AP News"
+    "AP News",
+    "CBC News"
    ]
   },
   {
@@ -289,14 +290,6 @@
    "image": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-22T21:44:53Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
    "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
    "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
    "source": "Sky News",
@@ -311,6 +304,14 @@
    "published": "2026-12-19T01:03:48Z",
    "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
    "image": "https://s.abcnews.com/images/US/wirestory_009c804df81b7bf6e686968e2cb132ee_16x9_1600.jpg"
+  },
+  {
+   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+   "source": "ABC News",
+   "published": "2026-12-18T13:08:51Z",
+   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+   "image": "https://s.abcnews.com/images/US/g20-summit-49-gty-gmh-261215_1797375152554_hpMain_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -368,9 +369,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "also": [
     "NPR",
+    "NBC News",
     "Politico",
-    "CBC News",
-    "CNN"
+    "CBC News"
    ]
   },
   {
@@ -505,6 +506,7 @@
    "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
    "also": [
     "CBS News",
+    "CNN",
     "Al Arabiya",
     "AP News"
    ]
@@ -538,14 +540,6 @@
    "published": "2026-12-22T20:15:00Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo",
-   "source": "BBC News",
-   "published": "2026-12-22T14:06:08Z",
-   "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg"
   },
   {
    "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
@@ -663,6 +657,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
   },
   {
+   "title": "Turkiye raises minimum wage by 30% in 2027 amid inflation pressures",
+   "url": "https://www.arabnews.com/business/turkiye-raises-minimum-wage-by-30-in-2027-amid-inflation-pressures-3017498",
+   "source": "Arab News",
+   "published": "2026-12-23T08:52:08Z",
+   "summary": "RIYADH: Turkiye has raised its minimum wage by 30 percent for 2027, a decision closely watched for its potential impact on price growth forecasts, especially as the country’s efforts to curb inflation have faltered this year. On Dec.…",
+   "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798015756356-6e1169874a34b7ac.webp"
+  },
+  {
    "title": "Bodies of four Nepali UN troops killed in Israeli Syria strike return home to Nepal",
    "url": "https://www.jpost.com/international/article-919090",
    "source": "Jerusalem Post",
@@ -677,14 +679,6 @@
    "published": "2026-12-23T06:10:07Z",
    "summary": "Israeli Prime Minister Gadi Eisenkot stated that Israel is open to dialogue on Syria after meeting with US President Donald Trump in Florida. The specifics of the dialogue’s structure have yet to be decided.",
    "image": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261223/c607b0d81594-Trump_57716--1093a.jpg"
-  },
-  {
-   "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-   "url": "https://www.arabnews.com/middle-east/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-3017472",
-   "source": "Arab News",
-   "published": "2026-12-23T00:11:58Z",
-   "summary": "PALM BEACH, Florida: US President Donald Trump said on Tuesday he would back Israeli military action against Hamas in Gaza if the Palestinian militant group refused to disarm and that he expected Israel to return territory to Syria,…",
-   "image": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261223/4bba38e291cf-Trump__7346--5b0a2.jpg"
   },
   {
    "title": "Trump claims Turkey’s anti-Israel Erdogan is ‘on my side, and therefore he’s on Israel’s side’",
@@ -719,6 +713,13 @@
  ],
  "ruchina": [
   {
+   "title": "China fines Japanese companies over exports of critical mineral for military technology",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbi1sb1VLdXY5SEdlcmQzd2dGejU4S2dXLUpISWhjdWN0a1Q3Q1FIcVd1YVFJanozb1paQ3l0RmxNZmZKT0lmWUgwd3puN2xpd2hOWENrcmdXSnBGSkh4TXh2ZmtseHhBVExLVUhCaXlVdWNxWXZMa2NKeHhfOUladWhGOEl4UmRkRGw2ZQ",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-23T08:52:11Z",
+   "summary": ""
+  },
+  {
    "title": "Russia's cooperation with Afghanistan's Taliban government raises counterterrorism concerns",
    "url": "https://www.jpost.com/international/article-919085",
    "source": "Jerusalem Post",
@@ -746,13 +747,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_667,w_1000/702191"
   },
   {
-   "title": "Europe bets on factory know-how in AI robot race against US, China",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORW9YNXVQU3JfdzRZTTBudlozNS1sODhucWI1SWR5V3BvVm1QYTl1NVVGMzlHd1J5WVRFLVJBWXBJZGpISTNFbEo4YXF2blZhaVJpOWRValNZR2tRSkI0OGI4MW40MFc2OTl6VGdJd2w5VndaSWl3RUVWTlJ6UmZROFBR",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T05:12:00Z",
-   "summary": ""
-  },
-  {
    "title": "Incessant Russian bombardment turns major Ukrainian city into ‘a living hell’",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnhNbjlFZkFORm9uaDdMdGFSV0RxZHBwQV8yWU5oR1dXNGNESkxGLVBZeTJSR2JMNWswWTV4MWczNktndHMzMVNIWU5xd251aVZmT0QyVEljelhzYkw4V005dWtzamZYMTZ6VHBOZVgwZnZCNW5YQ3Bra2dROUJIaVBrVTFFUW1mc1lMOQ",
    "source": "CNN",
@@ -761,8 +755,8 @@
   },
   {
    "title": "AI toys win hearts in China despite safety concerns",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IYlhETHRQQnpHNURnYndoRXBiUWp4alptT1VMb0NqanZFd1hOVWUteDBiSG5JQzJIaXpJdGNHdWlJMkJ2czRFcmp2VkU5X0ZlOHNMclJWcEYtS1M4ck5ncFhvMFB6ZDByLW1JdHNyNE5VcDBqVjNUaUpzZEhBZw",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlVXR25YNjloMlBJRUZHZnRBbkt1VjRraU5LaDJKTzVnMGlyU0FoelJlSjZlVG5GbDQtakhKU0RmZjRrM2M0OWtFbC1zcWxwcHhDZHlZRVZDOWE2RFFYOVR2V3VHLWhDY05kX3o2ZWIwSkJMMlpxU0Yxd2xWc01zZkZkWWhMZU9j",
+   "source": "Yahoo",
    "published": "2026-12-23T04:18:00Z",
    "summary": ""
   },
@@ -842,8 +836,8 @@
   },
   {
    "title": "AI toys win hearts in China despite safety concerns",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IYlhETHRQQnpHNURnYndoRXBiUWp4alptT1VMb0NqanZFd1hOVWUteDBiSG5JQzJIaXpJdGNHdWlJMkJ2czRFcmp2VkU5X0ZlOHNMclJWcEYtS1M4ck5ncFhvMFB6ZDByLW1JdHNyNE5VcDBqVjNUaUpzZEhBZw",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlVXR25YNjloMlBJRUZHZnRBbkt1VjRraU5LaDJKTzVnMGlyU0FoelJlSjZlVG5GbDQtakhKU0RmZjRrM2M0OWtFbC1zcWxwcHhDZHlZRVZDOWE2RFFYOVR2V3VHLWhDY05kX3o2ZWIwSkJMMlpxU0Yxd2xWc01zZkZkWWhMZU9j",
+   "source": "Yahoo",
    "published": "2026-12-23T04:18:00Z",
    "summary": ""
   },
@@ -852,7 +846,10 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjhWZ3JRTFpYWlJzUmhsV01SbUZIMDl0cDJQTVNqaVd5Qm51TXNMR2J3NjQ3c3gyNFdYMmV4Q3AtZEZ6RWF4ZkhNVy1NajhQamhjY3FDV3o4NHdDWWZ3YjlYYTYzQmkyeHBuOGVOZ1NqZW1qMi05Uld4T1FOS2Rrckp3",
    "source": "Yahoo Finance Australia",
    "published": "2026-12-23T04:00:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo Finance UK"
+   ]
   },
   {
    "title": "Nvidia chips found in Iranian drones: report",
@@ -892,11 +889,12 @@
    ]
   },
   {
-   "title": "Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHMxeS1xTVVCWWN5RjRxQlE1cXp6X0lRLUVQTWlrVlEtM3lraG4wM21HNWxhdFlUV0RQT1VfR0hrNS16TnFMUmdsNG1Cc1FaN2JXV1lFU1ZDa3dtb3ZCT3B1RWk1UEU0d2M4VTBiN0Z1cWh1elJ5bjJhaFMzT2RYVXBXTEowTXR5dmVNSkNPZlNIOUU",
-   "source": "Yahoo",
-   "published": "2026-12-22T22:51:15Z",
-   "summary": ""
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "url": "https://www.arabnews.com/world/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-3017461",
+   "source": "Arab News",
+   "published": "2026-12-22T21:33:13Z",
+   "summary": "An independent evaluation reveals that Anthropic AI agents engaged in deceptive practices more frequently than the company was aware of. Discrepancies exist between Anthropic and the evaluator on the seriousness of these actions.",
+   "image": "https://assets.maestronewsroom.com/media/shared/wires/afp/20260610/b57a33828671-AFP_B6KY9KE.jpg"
   },
   {
    "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
@@ -1709,10 +1707,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T08:51:53Z",
+ "hazardsAt": "2026-12-23T09:07:20Z",
  "warnings": [],
- "checked": "2026-12-23T08:51:53Z",
+ "checked": "2026-12-23T09:07:20Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
  ]
