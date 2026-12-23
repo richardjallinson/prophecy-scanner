@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:39:14Z",
+ "updated": "2026-12-23T03:54:59Z",
  "items": [
   {
    "title": "Trump, Eisenkot discussed Iran, Gaza, Syria, US aid to Israel in first meeting, Trump says",
@@ -602,10 +602,10 @@
    "summary": ""
   },
   {
-   "title": "New Israeli government — a new approach to Syria?",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmYxdzRnYUw4RkZLYW10dm1kLUFfcGN4eFJmckNlZmRneDd2dmx0Z09kbVgyU2FodmY3R1BScG13QUZZLTU1Ukl5RGFsOUVaX25NS3RfRmxNbl9UQi1Ic2JOaGlMRGJfejNnQjJJQ0stRHFVUDhLajBOODBheVpsMThGRldxcTlQWE5LcjBocVU",
+   "title": "Syria’s recovery remains out of reach for millions of children, charity says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjhaLU9BSHNqakRGOEpwQ3ZXRGpoYUp6eWduWWpzZHQtZGpIUEVMMzBGbzZGSjRlZTlFQU1tNDZFb2ZMT0ZWdUJ2Mm5FMmg1djhCWkh4OEJqMzZpV2p1cHJfR2Z4STVMVVZLMmo0b245eTRGUVNkYlFqaTZ5WU1pQ2JtUU84MzlWZWs4bXdsRzZDTGpaN0pCRWFEeXFwb2JqN3hiYmlVSzVrQmRtOE9kWlViNmVpZVRYdTg4",
    "source": "Arab News",
-   "published": "2026-12-22T14:14:01Z",
+   "published": "2026-12-21T19:58:30Z",
    "summary": ""
   }
  ],
@@ -1599,38 +1599,38 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-23T03:39:14Z",
+ "hazardsAt": "2026-12-23T03:54:59Z",
  "warnings": [
   {
-   "id": "nws-e81ce4485917c05001802168e25cab6434.001.1",
+   "id": "nws-c92c35117b559708705f7846160fe5a59d.002.1",
    "category": "Weather",
    "warning": true,
    "headline": "Tornado Warning · Adair, OK",
-   "summary": "Tornado Warning issued December 22 at 9:32PM CST until December 22 at 10:00PM CST by NWS Tulsa OK",
+   "summary": "Tornado Warning issued December 22 at 9:52PM CST until December 22 at 10:00PM CST by NWS Tulsa OK",
    "place": "Adair, OK, United States",
-   "lon": -95.078,
-   "lat": 35.695,
-   "at": "2026-12-22T21:32:00-06:00",
+   "lon": -95.005,
+   "lat": 35.765,
+   "at": "2026-12-22T21:52:00-06:00",
    "until": "2026-12-22T22:00:00-06:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   },
   {
-   "id": "nws-18a6f5533c6d8d86fca0fc749d873b90dd.001.1",
+   "id": "nws-8b43aba75254c8547ca8c0be156b475571.001.1",
    "category": "Weather",
    "warning": true,
-   "headline": "Tornado Warning · Mayes, OK",
-   "summary": "Tornado Warning issued December 22 at 9:16PM CST until December 22 at 9:45PM CST by NWS Tulsa OK",
-   "place": "Mayes, OK, United States",
-   "lon": -95.562,
-   "lat": 36.42,
-   "at": "2026-12-22T21:16:00-06:00",
-   "until": "2026-12-22T21:45:00-06:00",
+   "headline": "Tornado Warning · Craig, OK",
+   "summary": "Tornado Warning issued December 22 at 9:44PM CST until December 22 at 10:30PM CST by NWS Tulsa OK",
+   "place": "Craig, OK, United States",
+   "lon": -95.074,
+   "lat": 36.554,
+   "at": "2026-12-22T21:44:00-06:00",
+   "until": "2026-12-22T22:30:00-06:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-23T03:39:14Z",
+ "checked": "2026-12-23T03:54:59Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
