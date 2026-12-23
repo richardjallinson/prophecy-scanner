@@ -542,6 +542,10 @@ try:  # keep the old "updated" time when nothing changed, so the file only chang
         out["updated"] = old.get("updated", now)
 except Exception:
     pass
+def _tkey(t):
+    """A headline without case or punctuation, to tell that two links carry the same story."""
+    return re.sub(r"\W+", " ", str(t or "").lower()).strip()
+
 try:  # comments the scans write for each tab (comments.json); dropped when older than 30 hours
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
@@ -567,9 +571,12 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
                 for k, l in links.items():  # the article a comment is about always leads its list
                     lk = "items" if k == "israel" else k
                     key = l["url"].rstrip("/").lower()
-                    rest = [it for it in out.get(lk, []) if str(it.get("url") or "").rstrip("/").lower() != key]
-                    same = [it for it in out.get(lk, []) if str(it.get("url") or "").rstrip("/").lower() == key]
                     h = known.get(key, {})
+                    # the same story can also arrive by another link (Google News), so the headline is compared too (Dec 23, 2026)
+                    names = {_tkey(l["title"]), _tkey(h.get("headline"))} - {""}
+                    twin = [it for it in out.get(lk, []) if str(it.get("url") or "").rstrip("/").lower() == key or _tkey(it.get("title")) in names]
+                    rest = [it for it in out.get(lk, []) if not any(it is t for t in twin)]
+                    same = [it for it in twin if str(it.get("url") or "").rstrip("/").lower() == key]
                     top = same[0] if same else {"title": l["title"] or str(h.get("headline") or ""), "url": l["url"],
                                                 "source": l["source"] or str(h.get("source") or ""),
                                                 "published": h.get("published") or h.get("at") or c.get("at"),
