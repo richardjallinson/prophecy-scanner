@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:40:19Z",
+ "updated": "2026-12-24T01:55:54Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -99,6 +99,41 @@
  ],
  "world": [
   {
+   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+   "source": "ABC News",
+   "published": "2026-12-24T00:55:56Z",
+   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
+   "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+   "source": "CBS News",
+   "published": "2026-12-24T01:50:06Z",
+   "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg"
+  },
+  {
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "source": "BBC News",
+   "published": "2026-12-24T01:46:12Z",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
+  },
+  {
+   "title": "Russian missiles slam Ukraine before Christmas ceasefire",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+   "source": "CBS News",
+   "published": "2026-12-24T01:21:04Z",
+   "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/7a914b9d-a7fb-4a49-b5b3-bdcad3c72488/thumbnail/1200x630/3f1660eeacae5d57847ed09665acd452/gettyimages-2310605321.jpg"
+  },
+  {
    "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
    "source": "BBC News",
@@ -110,52 +145,18 @@
    ]
   },
   {
-   "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-24T01:21:04Z",
-   "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/7a914b9d-a7fb-4a49-b5b3-bdcad3c72488/thumbnail/1200x630/3f1660eeacae5d57847ed09665acd452/gettyimages-2310605321.jpg"
-  },
-  {
-   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-   "source": "ABC News",
-   "published": "2026-12-24T00:55:56Z",
-   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
    "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
    "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
    "source": "CBC News",
    "published": "2026-12-23T23:49:56Z",
    "summary": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.",
-   "image": "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3B",
-   "also": [
-    "CBS News"
-   ]
-  },
-  {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "source": "BBC News",
-   "published": "2026-12-23T23:54:02Z",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg"
+   "image": "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3B"
   },
   {
    "title": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2NUWTRFYTNiNWliUkZjOHBqazhaVTNDU2x2UkdKRmlwelhCTWRscUgwTGVocllxc2ZXQXBVQ05faHZBQ2Mxb09LWUloX1JJSWluWWl2NVNUcVRwWlY1d0YzMjFucVVpOG1jdng3S3ZzSTc1VEhKbUJ5akxyQTBmT0hETUlBTGFR",
    "source": "AP News",
-   "published": "2026-12-24T00:27:32Z",
-   "summary": ""
-  },
-  {
-   "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c",
-   "source": "AP News",
-   "published": "2026-12-23T23:51:00Z",
+   "published": "2026-12-24T00:18:00Z",
    "summary": ""
   },
   {
@@ -220,20 +221,20 @@
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/HyZiG4JK11Xl/HyZiG4JK11Xl_1_165_1600_901_0_large.jpg"
   },
   {
+   "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+   "source": "CBS News",
+   "published": "2026-12-24T01:50:06Z",
+   "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg"
+  },
+  {
    "title": "Trump signs sweeping farm bill",
    "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
    "source": "CBS News",
    "published": "2026-12-24T01:20:20Z",
    "summary": "It's the first farm bill to be signed into law since 2018.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/f8b9a11f-5309-4037-bf03-680d3ec20549/thumbnail/1200x630/15d1ca3becf0777b58f07cee3e050bd9/ap26357744158964.jpg"
-  },
-  {
-   "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-   "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
-   "source": "CBS News",
-   "published": "2026-12-24T00:25:29Z",
-   "summary": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/dd4ec1f6-eb9c-4196-ac29-704c5da16469/thumbnail/1200x630/adc1553dbbe35373d5372a903ba15a57/cbsn-fusion-trump-signs-farm-bill-thanking-democrats-republicans-passage-thumbnail.jpg"
   },
   {
    "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
@@ -461,20 +462,20 @@
  ],
  "cuba": [
   {
-   "title": "Cuban regime’s new threats to U.S.",
-   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
-   "source": "NBC News",
-   "published": "2026-12-22T00:00:22Z",
-   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
-  },
-  {
    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
    "source": "CBS News",
    "published": "2026-12-23T22:09:07Z",
    "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
+  },
+  {
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   },
   {
    "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
@@ -558,14 +559,6 @@
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
-  },
-  {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   },
   {
    "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
@@ -676,6 +669,7 @@
    "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
+    "AP News",
     "Al Arabiya"
    ]
   },
@@ -687,10 +681,10 @@
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
-    "Yahoo Finance",
     "Yahoo! Finance Canada",
-    "AP News",
-    "Politico"
+    "Politico",
+    "Yahoo Finance Australia",
+    "CNN"
    ]
   },
   {
@@ -813,19 +807,20 @@
    "summary": ""
   },
   {
-   "title": "Wall Street veteran issues warning on buying the AI stock dip",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQk91SUVURDNwYXIzZXRvY3FSTU52eXZndWNESUVOaWh1S084bTZkTWFELWRnQ29CSWNWUjB5S2V6NmEyamdoWGoyR2VBZVE5RzRHWnZNR2MwWVhoNkZqUV9DYU9VQ0Q0X0xsNHRCdFQzMU9Namh0SFJIYXJPRGhzVmpWX0pxbDRhb2Ew",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T21:34:04Z",
-   "summary": ""
-  },
-  {
    "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
    "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
    "source": "CBS News",
    "published": "2026-12-23T11:00:00Z",
    "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
+   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
+   "url": "https://www.jpost.com/international/article-919065",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T00:46:13Z",
+   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
   },
   {
    "title": "Entry-level workers are already feeling AI in the job market",
@@ -842,18 +837,17 @@
    "summary": ""
   },
   {
-   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
-   "url": "https://www.jpost.com/international/article-919065",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T00:46:13Z",
-   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
-  },
-  {
    "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
    "source": "Yahoo Finance",
    "published": "2026-12-23T17:12:30Z",
+   "summary": ""
+  },
+  {
+   "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ",
+   "source": "CBS News",
+   "published": "2026-12-23T15:34:48Z",
    "summary": ""
   }
  ],
@@ -1505,9 +1499,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T01:40:19Z",
+ "hazardsAt": "2026-12-24T01:55:54Z",
  "warnings": [],
- "checked": "2026-12-24T01:40:19Z",
+ "checked": "2026-12-24T01:55:54Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
