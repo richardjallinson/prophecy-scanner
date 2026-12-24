@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T23:43:22Z",
+ "updated": "2026-12-24T23:59:08Z",
  "items": [
   {
-   "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+   "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T10:13:41Z",
-   "summary": "The Jerusalem Post's analysis says Eisenkot secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid. Nothing was signed.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+   "published": "2026-12-24T15:03:48Z",
+   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
   },
   {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -69,14 +69,6 @@
    "summary": ""
   },
   {
-   "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T15:03:48Z",
-   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
-  },
-  {
    "title": "Barnea: Hezbollah was ordering more beepers than we could produce",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMURra05WSk5PT05LM3ZnS2t3SFNtVXRhWU1Ib0U0TXo0LXBBLTU1NWRYR2dpT01acWsxcS15ai1Ga0p4ajlnQkJGcGVWQ1ZPeTlOMFFSX1VFTlR4dmlMR01URXlOWVlrakh6SGtpZE1JQ3FESlJKOGZpSkF5eFZteXJ5WF9ZZFdCUGFpTG1oeXh1V1hoTlR6R2hwWUhtaFVVSDljVzE0ZkpzRmU3TlM4",
    "source": "Times of Israel",
@@ -100,6 +92,14 @@
    "source": "Times of Israel",
    "published": "2026-12-24T21:04:56Z",
    "summary": ""
+  },
+  {
+   "title": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T19:46:59Z",
+   "summary": "The incoming US House speaker reaffirmed his commitment to Israel's right to exist as a Jewish and democratic state and to Palestinian self-determination.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2667,w_4000/736562"
   }
  ],
  "world": [
@@ -112,12 +112,23 @@
    "image": "https://s.abcnews.com/images/International/wirestory_91d8e043e8760a68902b659ddaf03b6e_16x9_1600.jpg"
   },
   {
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+   "source": "BBC News",
+   "published": "2026-12-24T23:45:25Z",
+   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
+  },
+  {
    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
    "source": "BBC News",
    "published": "2026-12-24T23:14:29Z",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
@@ -126,22 +137,6 @@
    "published": "2026-12-24T22:59:00Z",
    "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/ce0b0675-bb9b-48f7-b4bc-80ee4ae2a8f4/thumbnail/1200x630/def6c2fc1db6d440ecc58f1f08c0aac5/cbsn-fusion-cuban-un-ambassador-on-potential-us-operation-in-cuba-thumbnail.jpg"
-  },
-  {
-   "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-   "source": "BBC News",
-   "published": "2026-12-24T22:55:49Z",
-   "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-   "source": "Sky News",
-   "published": "2026-12-24T15:13:00Z",
-   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
   },
   {
    "title": "Cubans find little to celebrate this holiday season as hardships mount",
@@ -184,6 +179,14 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-kyiv-ukraine_7441102.jpg?20261224213431"
   },
   {
+   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+   "source": "Sky News",
+   "published": "2026-12-24T15:13:00Z",
+   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
+  },
+  {
    "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
    "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
    "source": "NBC News",
@@ -204,14 +207,6 @@
     "CBS News",
     "Politico"
    ]
-  },
-  {
-   "title": "Incoming Texas attorney general replaces decades of GOP control",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6071975/incoming-texas-attorney-general-replaces-decades-of-gop-control",
-   "source": "NPR",
-   "published": "2026-12-24T23:15:20Z",
-   "summary": "In an interview with Houston Public Media, Texas Attorney General-elect Nathan Johnson discussed how he'll undo his state's role as the national trailblazer for the legal aspects of the Trump agenda.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
@@ -273,6 +268,14 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+   "source": "NPR",
+   "published": "2026-12-23T15:15:40Z",
+   "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
    "title": "Hollywood stars - and Trump - pay tribute to Clint Eastwood after his death",
    "url": "https://news.sky.com/story/hollywood-stars-and-trump-pay-tribute-to-clint-eastwood-after-his-death-13626938",
    "source": "Sky News",
@@ -299,12 +302,12 @@
  ],
  "iran": [
   {
-   "title": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
-   "url": "https://www.jpost.com/middle-east/article-919235",
+   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
+   "url": "https://www.jpost.com/international/article-919334",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T10:22:33Z",
-   "summary": "Defense Minister Liberman ordered the seizure of more than $6 million in digital-currency wallets. The Defense Ministry says the money bought weapons and equipment for terror activity, including smuggling.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956"
+   "published": "2026-12-24T22:41:40Z",
+   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -316,14 +319,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
-   "url": "https://www.jpost.com/international/article-919334",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T22:41:40Z",
-   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
@@ -449,13 +444,6 @@
    ]
   },
   {
-   "title": "Real Madrid congratulate Cristiano Ronaldo on Saudi Super Cup win",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQnVwRFFNeHRMcFRiNGhuWkh1WlJwYVlYSTh0bDJ5RENXUTVVVWVzVnJGT1Jtc1BVNEc3VEhMczRxS2VtUDNQcHJLMFpTYmtrYW8zNzQ0YTNFTlcweGdsM3l4TjJubFJmZVdxWDB1WWc1THF3UXZUSE5DUkREOTROZ0RjQ3laZm15WjhaU0EyWk5yRWRo",
-   "source": "Yahoo",
-   "published": "2026-12-23T19:48:00Z",
-   "summary": ""
-  },
-  {
    "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3",
    "source": "NBC News",
@@ -522,13 +510,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
-   "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3BOd0RMVXItTUpGTkRYZWtEdlJvUDZuWThFTC1FdncyUnhCOXZPSXA0T0JxRGFTWkFxRzJKajVsVnJvOWZiVGMtcHpqM00xNUFJd2tlSGVHX3RRcER6U2V2ZGxYYl9JcHRQSnVfMWQwZlFoX0w1U25sTlloQ1E1NDA4OHdVM0lhRkN3b3BLenpfVWVhaFMyNXNTRQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:56:22Z",
-   "summary": ""
-  },
-  {
    "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs",
    "source": "Politico",
@@ -541,14 +522,6 @@
    "source": "CNN",
    "published": "2026-12-24T18:14:46Z",
    "summary": ""
-  },
-  {
-   "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-   "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
-   "source": "CBS News",
-   "published": "2026-12-23T22:09:00Z",
-   "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
   },
   {
    "title": "Trump downplays immediate Cuba operation",
@@ -722,11 +695,12 @@
  ],
  "ruchina": [
   {
-   "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-   "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-   "source": "Sky News",
-   "published": "2026-12-24T11:53:17Z",
-   "summary": ""
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "source": "BBC News",
+   "published": "2026-12-24T17:14:35Z",
+   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Turkey starts transferring Russian S-400s to Indonesia, paving way for purchase of US F-35s",
@@ -746,21 +720,6 @@
    ]
   },
   {
-   "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3BOd0RMVXItTUpGTkRYZWtEdlJvUDZuWThFTC1FdncyUnhCOXZPSXA0T0JxRGFTWkFxRzJKajVsVnJvOWZiVGMtcHpqM00xNUFJd2tlSGVHX3RRcER6U2V2ZGxYYl9JcHRQSnVfMWQwZlFoX0w1U25sTlloQ1E1NDA4OHdVM0lhRkN3b3BLenpfVWVhaFMyNXNTRQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:56:22Z",
-   "summary": ""
-  },
-  {
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "source": "BBC News",
-   "published": "2026-12-24T17:14:35Z",
-   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
    "title": "Report: China interested in taking part in Gaza’s reconstruction",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1hDRlhKNEZ2NGJDN1RmY1RnYmtyTl9wdHcyb0hCb01Bb0pwbXI0THFGV1dYeEtaYVJQbEFVY3gyb2l3b2JtdElSSWJZRExEQ1BiUWV0TnhLNS1jbDZBeUU2Y2pQWHA3Z0hXSTFrOVFSN1lZMW5LYmYyYW9WQnFPc0gxNUdGT3VrSS14eTM1b0liMVBic04yNzVJOTRod2phSElzUzJTZlJ4Ml9n",
    "source": "Times of Israel",
@@ -776,6 +735,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
     "AP News",
+    "Yahoo",
     "NBC News",
     "Yahoo Finance"
    ]
@@ -826,6 +786,14 @@
  ],
  "ai": [
   {
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "url": "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "source": "CNBC",
+   "published": "2026-12-24T23:52:00Z",
+   "summary": "Security experts told CNBC that AI is speeding up cyberattacks and expect even more damage in 2027 as defenders struggle to keep pace.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080"
+  },
+  {
    "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
    "url": "https://www.jpost.com/international/article-919334",
    "source": "Jerusalem Post",
@@ -837,20 +805,14 @@
    ]
   },
   {
-   "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3BOd0RMVXItTUpGTkRYZWtEdlJvUDZuWThFTC1FdncyUnhCOXZPSXA0T0JxRGFTWkFxRzJKajVsVnJvOWZiVGMtcHpqM00xNUFJd2tlSGVHX3RRcER6U2V2ZGxYYl9JcHRQSnVfMWQwZlFoX0w1U25sTlloQ1E1NDA4OHdVM0lhRkN3b3BLenpfVWVhaFMyNXNTRQ",
+   "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\"",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGxFdktMU3JJODJwdi1DcmlVNXQ0bjRleVhxSVZlM1RMV3NLb3RhZjhheVFOVnZXOG9VelBoeWNHUjlFWEZ0UGk0cDJIeU9VMzF3eEEyNW1CZ2xZUU1tUjU0T3FfNUthUHdNUTA4aEY2T1BvMTRuOW1veVk1MHBUWHczU2llc01JYU94d2t0Vmo",
    "source": "Yahoo",
-   "published": "2026-12-24T20:56:22Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:29:05Z",
+   "published": "2026-12-24T19:05:00Z",
    "summary": "",
    "also": [
-    "Yahoo Finance"
+    "AP News",
+    "Times of Israel"
    ]
   },
   {
@@ -864,14 +826,7 @@
    "title": "Some AI creators seek legitimacy as Canadian musicians fight for their livelihoods",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVGs3UlNNOW4wUDZqa3ZMX01rVzFBaWhVdU9zc211dEZxUm1DbDAwX2Z4UFFvRmJtd2o2alBGRDlwOGNwZng2czlpVTdGNmxpRDNOS1RVUFBhODZGa0ZuQldlbWxPaXNGTnZqd3BNNTBNWmk5N2k3enVjZHNoR2wzeEdR",
    "source": "CBC News",
-   "published": "2026-12-24T17:28:39Z",
-   "summary": ""
-  },
-  {
-   "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE",
-   "source": "AP News",
-   "published": "2026-12-24T17:18:00Z",
+   "published": "2026-12-24T17:32:46Z",
    "summary": ""
   },
   {
@@ -910,6 +865,14 @@
    "summary": ""
   },
   {
+   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "source": "NBC News",
+   "published": "2026-12-24T12:28:31Z",
+   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
+  },
+  {
    "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu",
    "source": "CNN",
@@ -918,6 +881,15 @@
   }
  ],
  "images": {
+  "https://www.jpost.com/israel-news/defense-news/article-919287": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752232",
+  "https://www.jpost.com/israel-news/article-919301": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752243",
+  "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg",
+  "https://www.jpost.com/international/article-919334": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
+  "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+  "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+  "https://www.jpost.com/israel-news/article-919333": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631",
+  "https://www.jpost.com/israel-news/article-919332": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5409,w_8113/752310",
+  "https://www.jpost.com/middle-east/article-919326": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291",
   "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg",
   "https://www.jpost.com/middle-east/iran-news/article-919248": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751563",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935",
@@ -955,41 +927,38 @@
   "https://www.bbc.co.uk/news/articles/ckddd7d41nljo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
   "https://www.jpost.com/israel-news/article-918981": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3452,w_5178/751801",
   "https://www.jpost.com/middle-east/article-919000": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736925",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918992": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_446,w_875/751821",
-  "https://www.jpost.com/middle-east/article-918925": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1800,w_2480/751744",
-  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-  "https://www.jpost.com/middle-east/iran-news/article-918937": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/750615",
-  "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/03/06/4777bb9f-feb8-4db2-8203-23d2bef38168/thumbnail/1200x630/ba9bbfa6519c7d7b535bf1b63f852d34/cbsn-fusion-trump-announces-some-mexico-tariffs-pause-after-sheinbaum-conversation-thumbnail.jpg",
-  "https://www.jpost.com/israel-news/article-918935": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744604",
-  "https://www.jpost.com/israel-news/article-918915": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_853,w_1280/723780",
-  "https://www.jpost.com/american-politics/article-918927": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749978",
-  "https://www.jpost.com/israel-news/article-918834": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918992": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_446,w_875/751821"
  },
  "noImage": [
-  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
-  "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011"
  ],
  "notes": {
-  "israel": "Eisenkot came home with American backing to move on Hamas if it will not disarm, and little said about military aid. Backing for a fight is a long way from terms on paper.",
-  "iran": "Israel seized more than $6 million in crypto wallets it ties to the IRGC, Hezbollah and Hamas. Persia's reach runs through money as much as missiles.",
-  "ruchina": "Russia and Ukraine hold their fire for two days, each warning it will answer any breach. The guns stay where they are. Daniel 11:40 still speaks of the king of the north coming like a whirlwind."
+  "israel": "The Shin Bet says Iran is using the right-wing protests to stir violence and widen divisions inside Israel. A government fighting its own streets has little room to sign anything.",
+  "iran": "Nvidia chips were found in Iranian drones, and the president waved it off while threatening Tehran again. Persia stands in the line-up of Ezekiel 38:5, whatever parts it flies.",
+  "ruchina": "Moscow and Kyiv both say the Christmas truce is mostly holding, and Ukraine's allies want it extended. A pause for the holidays leaves every army where it stands.",
+  "ai": "Experts warn that AI is speeding up cyberattacks and expect worse damage in 2027. Systems that can break other systems faster than people can defend them are hard to keep in human hands."
  },
- "notesAt": "2026-12-24T11:53:17Z",
+ "notesAt": "2026-12-24T23:54:17Z",
  "noteLinks": {
   "israel": {
-   "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+   "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234"
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919298"
   },
   "iran": {
-   "title": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
+   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919235"
+   "url": "https://www.jpost.com/international/article-919334"
   },
   "ruchina": {
-   "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-   "source": "Sky News",
-   "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+  },
+  "ai": {
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "source": "CNBC",
+   "url": "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
   }
  },
  "week": {
@@ -1574,9 +1543,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T23:43:22Z",
+ "hazardsAt": "2026-12-24T23:59:08Z",
  "warnings": [],
- "checked": "2026-12-24T23:43:22Z",
+ "checked": "2026-12-24T23:59:08Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
