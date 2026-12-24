@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:42:12Z",
+ "updated": "2026-12-24T12:58:06Z",
  "items": [
   {
    "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot",
@@ -103,31 +103,34 @@
  ],
  "world": [
   {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "source": "NPR",
-   "published": "2026-12-24T11:13:06Z",
-   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg"
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-   "source": "BBC News",
-   "published": "2026-12-24T12:32:00Z",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da41/live/7948c190-ff94-11f1-857b-116d6e26972c.jpg",
+   "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+   "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143",
+   "source": "CBC News",
+   "published": "2026-12-24T12:43:45Z",
+   "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said.",
+   "image": "https://i.cbc.ca/ais/fc992dfb-55f0-495f-833c-c5adab2a77b6,1798114832094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C2735%2C1538%29%3B",
    "also": [
-    "ABC News"
+    "NPR"
    ]
   },
   {
-   "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
    "source": "BBC News",
-   "published": "2026-12-24T12:22:55Z",
-   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61ba/live/6bb91390-ff94-11f1-857b-116d6e26972c.jpg"
+   "published": "2026-12-24T12:52:12Z",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+   "source": "BBC News",
+   "published": "2026-12-24T12:46:02Z",
+   "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
   },
   {
    "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
@@ -141,6 +144,21 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
   },
   {
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+   "source": "ABC News",
+   "published": "2026-12-24T12:16:05Z",
+   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands",
+   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-24T12:47:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+  },
+  {
    "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
    "url": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
    "source": "ABC News",
@@ -149,17 +167,17 @@
    "image": "https://s.abcnews.com/images/International/wirestory_6ae4a3520af9a8aaa34751d4d660ae86_16x9_1600.jpg"
   },
   {
+   "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjJMZWREcUdWTVFrS1MxaHZxbVowZ2I3ZHFYQmN5U3J3c0Y5MWhQeGhRdGdVTkNwdms0a1BGVmJZSFZIWGl2OUZmWE10OF91RTctOUhMSW1ab2kwY1F2UWdLV2dUN2VZaHNTeGxGNTRNOW9OZkN1SjU3cUtMYUhOR05KWEpRc3NVLUtBUndzdlFCdTF4NWctb2c2UUxOZU41eVhoNHp2WEpubzhwRzI0",
+   "source": "AP News",
+   "published": "2026-12-24T12:02:00Z",
+   "summary": ""
+  },
+  {
    "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw",
    "source": "AP News",
    "published": "2026-12-24T11:30:00Z",
-   "summary": ""
-  },
-  {
-   "title": "One Extraordinary Photo: Moonlighting",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS195aDE4ZlVxYzdEU2YzMmZXQXBERmlUTHN5LVU5TkFUVXpqY3Ntc3cxel9SWm5PVTlSbG5KMHFTdlVEUDZxMDNxZ3pNem83YjNVM2RWYWF3Y3IzNFhLZS1qcHVvdGpVOExraUZsbVRHaUVXTmlLZmt3Z0lLcUtMS2w0R0I",
-   "source": "AP News",
-   "published": "2026-12-24T11:23:00Z",
    "summary": ""
   },
   {
@@ -179,28 +197,12 @@
    "image": "https://i.cbc.ca/ais/1511bb14-c596-4c2a-9e76-ae655d79b9ac,1798023440717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C2775%2C1560%29%3B"
   },
   {
-   "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-   "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
-   "source": "CBC News",
-   "published": "2026-12-24T09:00:00Z",
-   "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and…",
-   "image": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B"
-  },
-  {
    "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
    "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
    "source": "Sky News",
    "published": "2026-12-24T07:18:00Z",
    "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255"
-  },
-  {
-   "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-   "source": "CBS News",
-   "published": "2026-12-24T01:50:06Z",
-   "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg"
   }
  ],
  "trump": [
@@ -235,6 +237,13 @@
    "published": "2026-12-24T04:50:47Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
+  },
+  {
+   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
+   "source": "CNN",
+   "published": "2026-12-24T05:27:06Z",
+   "summary": ""
   },
   {
    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -283,22 +292,6 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
-  },
-  {
-   "title": "Trump’s Trumpiest era?",
-   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
-   "source": "Politico",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -317,6 +310,13 @@
    "published": "2026-12-24T12:18:00Z",
    "summary": "The case concerns alleged crimes against humanity committed by officials of the Islamic Republic during the 2022 Woman, Life, Freedom protests.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3679,w_5832/703828"
+  },
+  {
+   "title": "Why are Iran's top universities slipping in the rankings?",
+   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+   "source": "DW",
+   "published": "2026-12-24T12:47:00Z",
+   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   },
   {
    "title": "Assassinated Iranian chemist worked on covert nuclear, missile programs, documents show",
@@ -383,22 +383,11 @@
    "summary": ""
   },
   {
-   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war | CNN Business",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
    "source": "CNN",
-   "published": "2026-12-23T09:00:21Z",
+   "published": "2026-12-23T09:00:44Z",
    "summary": ""
-  },
-  {
-   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-   "source": "CBS News",
-   "published": "2026-12-22T19:23:38Z",
-   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   }
  ],
  "saudi": [
@@ -775,14 +764,6 @@
  ],
  "ai": [
   {
-   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
-   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
-   "source": "NBC News",
-   "published": "2026-12-24T12:28:31Z",
-   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
-  },
-  {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
    "url": "https://www.jpost.com/israel-news/article-919191",
    "source": "Jerusalem Post",
@@ -793,6 +774,14 @@
     "Yahoo",
     "Times of Israel"
    ]
+  },
+  {
+   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "source": "NBC News",
+   "published": "2026-12-24T12:28:31Z",
+   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
   },
   {
    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
@@ -901,6 +890,7 @@
   "https://www.jpost.com/israel-news/article-918834": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572"
  },
  "noImage": [
+  "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
   "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system"
  ],
  "notes": {
@@ -1495,11 +1485,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T12:42:12Z",
+ "hazardsAt": "2026-12-24T12:58:06Z",
  "warnings": [],
- "checked": "2026-12-24T12:42:12Z",
+ "checked": "2026-12-24T12:58:06Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
