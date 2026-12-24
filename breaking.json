@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:19:56Z",
+ "updated": "2026-12-24T05:35:35Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -9,7 +9,7 @@
    "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced."
   },
   {
-   "title": "Iran says all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+   "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
    "source": "Jerusalem Post",
    "published": "2026-12-24T04:24:57Z",
@@ -131,10 +131,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
   },
   {
-   "title": "Court closes case against Mexican vampire author accused of inciting real-life murder",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRLcUFtWThGcm5GMkVWbkZoeWY5TGxWVnpFa1pac1UyU2F2RHc5a1g0SWdUR3hnN3hpQlpUQkVUSU9jNFNESllJQUZTc3doVXZuY090ZkZ1dnlIWHRGR1poaHhxUGhUM3dYMWQxU1hBZGRFaFBPLV9TVnBmTHhjdkRkMmtXVHV0WTh2U0diZDVoNHJVZFhoYm5oTzVQRFVtREljWU94R2FTWXpy",
+   "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw",
    "source": "AP News",
-   "published": "2026-12-24T02:38:00Z",
+   "published": "2026-12-24T03:48:00Z",
    "summary": ""
   },
   {
@@ -302,7 +302,7 @@
  ],
  "iran": [
   {
-   "title": "Iran says all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+   "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
    "source": "Jerusalem Post",
    "published": "2026-12-24T04:24:57Z",
@@ -543,14 +543,6 @@
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
-  },
-  {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   },
   {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
@@ -832,19 +824,18 @@
    ]
   },
   {
+   "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-23T16:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ",
    "source": "CBS News",
    "published": "2026-12-23T15:34:48Z",
    "summary": ""
-  },
-  {
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "source": "BBC News",
-   "published": "2026-12-23T12:36:17Z",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
   }
  ],
  "images": {
@@ -1495,9 +1486,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T05:19:56Z",
+ "hazardsAt": "2026-12-24T05:35:35Z",
  "warnings": [],
- "checked": "2026-12-24T05:19:56Z",
+ "checked": "2026-12-24T05:35:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
