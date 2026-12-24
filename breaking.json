@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-24T12:26:23Z",
+ "updated": "2026-12-24T12:42:12Z",
  "items": [
   {
-   "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot - analysis",
+   "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
    "source": "Jerusalem Post",
    "published": "2026-12-24T10:13:41Z",
    "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+  },
+  {
+   "title": "Syria sentences former military police chief to death for complicity in Sednaya Prison torture",
+   "url": "https://www.jpost.com/middle-east/article-919270",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T12:34:01Z",
+   "summary": "Syrian state television reported that al-Abdullah signed and stamped falsified reports attributing detainees’ deaths to natural causes despite visible signs of torture on their bodies.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3409,w_5113/752200"
   },
   {
    "title": "Argentine court advances landmark crimes against humanity case against Iranian officials",
@@ -91,14 +99,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T08:08:58Z",
    "summary": ""
-  },
-  {
-   "title": "IDF kills Hamas terrorist linked to kidnapping three soldiers during Oct. 7 massacre",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919207",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T07:13:47Z",
-   "summary": "Abu Mahdi took part in kidnapping Sgt. Ron Sherman, Cpl. Nik Beizer, and St.-Sgt. Tamir Nimrodi from the Gaza Coordination and Liaison Administration offices during the October 7 massacre.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2560/752105"
   }
  ],
  "world": [
@@ -109,6 +109,17 @@
    "published": "2026-12-24T11:13:06Z",
    "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+   "source": "BBC News",
+   "published": "2026-12-24T12:32:00Z",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da41/live/7948c190-ff94-11f1-857b-116d6e26972c.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
@@ -128,22 +139,6 @@
     "NPR"
    ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
-  },
-  {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-   "source": "ABC News",
-   "published": "2026-12-24T12:16:05Z",
-   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands",
-   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
-  },
-  {
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "source": "BBC News",
-   "published": "2026-12-24T12:14:10Z",
-   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
@@ -198,9 +193,25 @@
    "published": "2026-12-24T07:18:00Z",
    "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255"
+  },
+  {
+   "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+   "source": "CBS News",
+   "published": "2026-12-24T01:50:06Z",
+   "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "source": "NBC News",
+   "published": "2026-12-24T12:28:31Z",
+   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
+  },
   {
    "title": "Trump signs sweeping 5-year farm bill",
    "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
@@ -224,13 +235,6 @@
    "published": "2026-12-24T04:50:47Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-  },
-  {
-   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
-   "source": "CNN",
-   "published": "2026-12-24T05:27:06Z",
-   "summary": ""
   },
   {
    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -257,14 +261,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-maura-healey-bf-1703-f32e5d.jpg"
   },
   {
-   "title": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
-   "url": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
-   "source": "NBC News",
-   "published": "2026-12-23T21:18:42Z",
-   "summary": "President Trump expresses uncertainty about signing the chip export bill that Congress unanimously passed. NBC News’ Julie Tsirkin, Brian Cheung and Jared Perlo discuss the national security and economic implications.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798061020507_now_mtp_clip_ablock_261223_S3_1920x1080-5dp7n1.jpg"
-  },
-  {
    "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
    "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
    "source": "BBC News",
@@ -287,6 +283,22 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
+  },
+  {
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+  },
+  {
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -595,6 +607,14 @@
  ],
  "turkey": [
   {
+   "title": "Syria sentences former military police chief to death for complicity in Sednaya Prison torture",
+   "url": "https://www.jpost.com/middle-east/article-919270",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T12:34:01Z",
+   "summary": "Syrian state television reported that al-Abdullah signed and stamped falsified reports attributing detainees’ deaths to natural causes despite visible signs of torture on their bodies.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3409,w_5113/752200"
+  },
+  {
    "title": "Turkey farms investigated by RSPCA after abuse claims",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnh1b0ptb3dvN01qNkZZUTA5dzFueU1mQTg5ZHpEbmx6ODVxdExMQXpnUC1MaXlHLXdyRVVtdHZWdnpyRW9lTVhobTA1eGRGVXRmT1pZRkpPRERkMXV6Wk5BMzhkQlNQeTlUbmxyaUx0bDE0Zlp1enRfXy1Kelk1Tm9wLThUWmZUSEhqZTQtZjZBdjExb1pqdzFn",
    "source": "Yahoo",
@@ -623,27 +643,12 @@
    "summary": ""
   },
   {
-   "title": "Syria, Russia hold fresh talks over future of Moscow’s military presence",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdThqbjJEUTc1WG5GVWZiakQ0YjhvSXl3eWFUMndaemQ3RXUzZ3k2RDV1Zmg2VE14ajFUMTF4V3hrdnlBdHFyVWV3dnhoM0tyRlNPLWVmN0FoWER2bU5KR0pQT2d6eFdaM3lvM0JFMGhPaVYxejhOdmEyNXFMVEw0UlpWekJwbG9GdHBZb2U2MHRzbVZGZHJyT0llS0dPc1BRQ0JGaXJaNlNPdXdac0FYQzhkX0pvZw",
-   "source": "Arab News",
-   "published": "2026-12-24T08:45:56Z",
-   "summary": ""
-  },
-  {
    "title": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
    "url": "https://www.jpost.com/israel-news/article-919180",
    "source": "Jerusalem Post",
    "published": "2026-12-23T20:38:01Z",
    "summary": "Golan praised cooperation between Jewish, Muslim, Christian, and Druze police officers, calling it vital to a healthy and functioning Israeli society.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752059"
-  },
-  {
-   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
-   "url": "https://www.jpost.com/middle-east/article-919172",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:06:17Z",
-   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   },
   {
    "title": "Child, 13, Dies After Eighth-Floor Fall in Turkey",
@@ -685,6 +690,20 @@
    "summary": ""
   },
   {
+   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "source": "NBC News",
+   "published": "2026-12-24T12:28:31Z",
+   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg",
+   "also": [
+    "AP News",
+    "NPR",
+    "BBC News",
+    "Yahoo Finance"
+   ]
+  },
+  {
    "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
    "source": "CBS News",
@@ -710,31 +729,17 @@
    "summary": ""
   },
   {
-   "title": "U.S. and China agree to extend their trade truce for 6 months",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "source": "NPR",
-   "published": "2026-12-24T06:33:05Z",
-   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
-   "also": [
-    "AP News",
-    "BBC News",
-    "Yahoo Finance",
-    "Politico"
-   ]
+   "title": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTXI0b0hKZWM2SGpoNVZGSXV5NTNfVkZnZnowWFI4YWdVdUdIM3N5RHBUUGFrVGFCVUhMZU5CczVVN3JRVktMa3p2NFZpOEpMMmlPcDVhQzBCMEhkcXd2MDFRT3Q2NG54Uk5YV2VHVF9ja2NLOHUyQXlsaHQ3UTdzTTZYWFFkZw",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-24T08:46:52Z",
+   "summary": ""
   },
   {
    "title": "Syria, Russia hold fresh talks over future of Moscow’s military presence",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdThqbjJEUTc1WG5GVWZiakQ0YjhvSXl3eWFUMndaemQ3RXUzZ3k2RDV1Zmg2VE14ajFUMTF4V3hrdnlBdHFyVWV3dnhoM0tyRlNPLWVmN0FoWER2bU5KR0pQT2d6eFdaM3lvM0JFMGhPaVYxejhOdmEyNXFMVEw0UlpWekJwbG9GdHBZb2U2MHRzbVZGZHJyT0llS0dPc1BRQ0JGaXJaNlNPdXdac0FYQzhkX0pvZw",
    "source": "Arab News",
    "published": "2026-12-24T08:45:56Z",
-   "summary": ""
-  },
-  {
-   "title": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGFzdmNpUThMQ0JoWk9HLUNqc0Zub2FlRkxhOTQ5V2FDUTE5eDloeFE4Z0p5WlJjR0dmWmtxYVdqZ0dSMXBGa0hndW1KZWNLaFhVdHg5OGFLeWdNUW84SU9DOG9MQllVeG9KcmpRQUFGQTRveDBIXy1MY2duY2VYMTR1NmdiX0YwaVVJ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T08:04:00Z",
    "summary": ""
   },
   {
@@ -766,16 +771,29 @@
    "source": "Arab News",
    "published": "2026-12-24T02:32:10Z",
    "summary": ""
-  },
-  {
-   "title": "China says US violated WTO obligations in annual compliance report",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVNVX21hX284VF8xVDZzOVAySTVmdFdoTVVjR3E4ZTNrLVRNemVlRE42WXN6RzZWQ3hvZVZXNkVJVGI3bTlTRXN3Vy1OVkt3ZlFLa0hVRDJIVTJGVzJRUVhtWFJ2dUlLcmZ5N0k1UWNxbV95dGxZaVFCeG85ejlmVWt6bVhhcUxGNnB4aTJtRQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T02:23:00Z",
-   "summary": ""
   }
  ],
  "ai": [
+  {
+   "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "source": "NBC News",
+   "published": "2026-12-24T12:28:31Z",
+   "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
+  },
+  {
+   "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
+   "url": "https://www.jpost.com/israel-news/article-919191",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T22:07:01Z",
+   "summary": "OpenAI has approached several major Israeli tech companies to set up meetings with their senior executives, though a final date has not been set.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3219,w_4828/752074",
+   "also": [
+    "Yahoo",
+    "Times of Israel"
+   ]
+  },
   {
    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMHpydkV1dlhiUVVoSjhsUENyOHBmRjYtODg0Yk9BUXMyOGNWOGVxSmJMdGVXdzY2NFF5dzZTSDdxcDVWXzZsU3FzcEpzbjRkU3JQdnRXcUhfZHJEa0dtczdRX0tLUDVWeXBsdUhKV3dFdUthQTcwd1A4UmNkZw",
@@ -797,31 +815,6 @@
    "published": "2026-12-24T10:00:00Z",
    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg"
-  },
-  {
-   "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2pRemFMeWk2STczUjFHVVhRSGFUS2tpVlR6RmlTdXZZY29aZjZDZ2lVUkl4NzVXYlhCYmZocjJ2MHQ2Q21sel9MQXN0bjhSTE1vbmtGckl5Qk5TZTNTYUFvRkdONG1jSWI2MHZyTDN4X0hDb0RqdkZsdkJSdGNDTl9zdDdWa2V3aEtxOWt0b0ZmUlZzc1BtQnFscWQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGFzdmNpUThMQ0JoWk9HLUNqc0Zub2FlRkxhOTQ5V2FDUTE5eDloeFE4Z0p5WlJjR0dmWmtxYVdqZ0dSMXBGa0hndW1KZWNLaFhVdHg5OGFLeWdNUW84SU9DOG9MQllVeG9KcmpRQUFGQTRveDBIXy1MY2duY2VYMTR1NmdiX0YwaVVJ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T08:04:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
-   "url": "https://www.jpost.com/israel-news/article-919191",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T22:07:01Z",
-   "summary": "OpenAI has approached several major Israeli tech companies to set up meetings with their senior executives, though a final date has not been set.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3219,w_4828/752074",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
@@ -852,10 +845,10 @@
    "summary": ""
   },
   {
-   "title": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWw1NTNVTWhhdU53MHVsUTN5UGZEakxKUjB5WjFKNGxtR0FqeXJKaEZvX3J5UXNEYXRVR2pPX3R1ZkdHTllRUHlteGoyZmxFNm44TnBhSlc1ZGh3TFNIZDhFLUJudmlJMFRUWFJXUWtxSzZlN2pBLUhZVnQyQWdJX0VCWXctcnJq",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T17:48:52Z",
+   "title": "Entry-level workers are already feeling AI in the job market",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw",
+   "source": "NBC News",
+   "published": "2026-12-23T17:30:23Z",
    "summary": ""
   }
  ],
@@ -1502,10 +1495,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T12:26:23Z",
+ "hazardsAt": "2026-12-24T12:42:12Z",
  "warnings": [],
- "checked": "2026-12-24T12:26:23Z",
+ "checked": "2026-12-24T12:42:12Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
