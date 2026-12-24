@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:22:37Z",
+ "updated": "2026-12-24T06:38:14Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -111,6 +111,7 @@
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
+    "AP News",
     "NBC News"
    ]
   },
@@ -195,6 +196,14 @@
    "published": "2026-12-23T13:41:00Z",
    "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
    "image": "https://static.dw.com/image/79742779_6.jpg"
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "source": "NPR",
+   "published": "2026-12-23T12:14:37Z",
+   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5207x2929+0+271/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F5d%2F34d9e8c44e74aad7126018f3f61d%2Fgettyimages-2311279774.jpg"
   }
  ],
  "trump": [
@@ -541,6 +550,14 @@
    "summary": ""
   },
   {
+   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
+   "source": "ABC News",
+   "published": "2026-12-17T07:46:21Z",
+   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
+   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
+  },
+  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
@@ -662,6 +679,13 @@
    ]
   },
   {
+   "title": "Australian Shares Close Higher; Fortescue Concludes Sales Talks With China Mineral Resources Group",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQblM3VkRxVExxRzFHQml6YW13dmd2eFN1RGYzRHRZVGNyZWlBakxLbUh0eEVKTWtZMlp0Y0VUSHAybG5kVmpIM2dqdGl4TzNTS1ZRTjZRSjF4Rm1wQ1V0S1BDZ0tsSUYzdDRJOE9tRnh6aHZkWWQ0cTJKVXhmdC1ySUt5OXk1SnpCNVZPeWp2Nkk3SzQ",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-24T04:24:00Z",
+   "summary": ""
+  },
+  {
    "title": "China says US violated WTO obligations in annual compliance report",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVNVX21hX284VF8xVDZzOVAySTVmdFdoTVVjR3E4ZTNrLVRNemVlRE42WXN6RzZWQ3hvZVZXNkVJVGI3bTlTRXN3Vy1OVkt3ZlFLa0hVRDJIVTJGVzJRUVhtWFJ2dUlLcmZ5N0k1UWNxbV95dGxZaVFCeG85ejlmVWt6bVhhcUxGNnB4aTJtRQ",
    "source": "Yahoo",
@@ -722,13 +746,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUZJaTJNUHZQMXU1R2ZNMWliV2kwdEl3RmFwTHowUW00eDFPejdsZHpTRnpnbVpRSFhFR3hCMm1hWUpuSVBUWTJlazExbEtxb0tlanlaOGN6cXFudjM2Z24xNVNSVVdUOEhsR1lqYXhSdF8wSTl5UExwS0VuRWN4dTljcGtoZTEwb3c",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T20:32:35Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHliSllab2xubk9SVWNfRjM3MlBQTGkyMkoyRkw1cEFjVURaNEZzVURZRTNIRlpoaUJDTTd4Zk9qNFlzb0l0eV9zSXdVcWdUSGloZHlJOTZjWDBMcW5hQ211c1JYNzFTeGxPZUZ0M3FvQUF1STcyeF90M2xCYW5nVVpieWFwbUY4blE",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T20:21:44Z",
    "summary": ""
   }
  ],
@@ -1475,24 +1492,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T06:22:37Z",
- "warnings": [
-  {
-   "id": "nws-6f36e94fc138072f61d7eb19d365810571.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Camden, NC",
-   "summary": "Tornado Warning issued December 24 at 1:22AM EST until December 24 at 1:30AM EST by NWS Wakefield VA",
-   "place": "Camden, NC, United States",
-   "lon": -76.357,
-   "lat": 36.457,
-   "at": "2026-12-24T01:22:00-05:00",
-   "until": "2026-12-24T01:32:00-05:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2026-12-24T06:22:37Z",
+ "hazardsAt": "2026-12-24T06:38:14Z",
+ "warnings": [],
+ "checked": "2026-12-24T06:38:14Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
