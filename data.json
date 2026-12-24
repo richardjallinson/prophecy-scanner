@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:53:13+00:00",
+ "updated": "2026-12-24T11:53:31+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2744,6 +2744,59 @@
     "why": "Israel's security against Iran was again the centre of talks between its prime minister and Washington."
    },
    "id": "2026-12-23-1851"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "change": 0,
+   "day": "Dec 24",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Thu Dec 24, 6:51 AM EST",
+   "reading": 67,
+   "reason": "A holiday truce between Russia and Ukraine began on Christmas Eve, brokered by Washington, a day after Russian missiles killed at least 17. \"Peace, peace; when there is no peace\" (Jeremiah 6:14). Eisenkot came home from Florida with American backing to move on Hamas if it will not disarm, and nothing signed. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Morning",
+   "verse": {
+    "ref": "Jeremiah 6:14",
+    "story": "U.S.-brokered holiday truce begins between Ukraine and Russia",
+    "text": "They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace.",
+    "why": "A short truce began between two warring nations a day after one of the war's deadly strikes."
+   },
+   "id": "2026-12-24-0651"
   }
  ],
  "headlines": [
@@ -9752,6 +9805,194 @@
    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-updates-coalition-partners-about-meeting-with-trump",
    "watch": [],
    "id": "2026-12-23-1851-9"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "U.S.-brokered holiday truce begins between Ukraine and Russia",
+   "lat": 48.38,
+   "lon": 31.17,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Ukraine",
+   "published": "2026-12-24T11:35:16Z",
+   "rank": 1,
+   "source": "CBS News",
+   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over Catholic Christmas, New Year and Orthodox Christmas; the first began Christmas Eve. CBS reports Russian missile and drone strikes, including on a Red Cross compound in Kyiv, killed at least 17 people just before it started.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "watch": [],
+   "id": "2026-12-24-0651-1"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Assassinated Iranian chemist worked on covert nuclear, missile programs, documents show",
+   "lat": 35.69,
+   "lon": 51.39,
+   "markers": [],
+   "place": "Tehran, Iran",
+   "published": "2026-12-24T11:34:43Z",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "An Iran International investigation links Reza Shahrabi Farahani, killed in a car bombing near Tehran, to Iran's covert nuclear and IRGC missile programs. Single-source documents; unconfirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919248",
+   "watch": [],
+   "id": "2026-12-24-0651-10"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "published": "2026-12-24T10:13:41Z",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post's analysis says Eisenkot secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid. Nothing was signed.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+   "watch": [],
+   "id": "2026-12-24-0651-2"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "U.S. and China agree to extend their trade truce for 6 months",
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "published": "2026-12-24T06:33:05Z",
+   "rank": 3,
+   "source": "NPR",
+   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, including on China's rare earth elements. The BBC notes the move comes as Trump weighs tighter US chip restrictions, which Beijing has criticised.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "watch": [],
+   "id": "2026-12-24-0651-3"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+   "lat": 34.5,
+   "lon": 72,
+   "markers": [],
+   "place": "Khyber Pakhtunkhwa, Pakistan",
+   "published": "2026-12-24T11:14:25Z",
+   "rank": 4,
+   "source": "ABC News",
+   "summary": "A suicide bomber detonated an explosive vest at a funeral in northwestern Pakistan. AP's updated report on ABC News puts the toll at at least 27 dead and about 20 wounded.",
+   "topic": "World",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+   "watch": [],
+   "id": "2026-12-24-0651-4"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+   "lat": 48.38,
+   "lon": 31.17,
+   "markers": [],
+   "place": "Ukraine",
+   "published": "2026-12-24T01:50:06Z",
+   "rank": 5,
+   "source": "CBS News",
+   "summary": "SpaceX gave a new explanation for why Ukraine lost full access to Starlink. CBS calls it the latest in a series of contradictory explanations from SpaceX and the Trump administration.",
+   "topic": "Musk & Project Meridian",
+   "unconfirmed": false,
+   "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+   "watch": [],
+   "id": "2026-12-24-0651-5"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "markers": [],
+   "published": "2026-12-24T10:00:00Z",
+   "rank": 6,
+   "source": "NPR",
+   "summary": "NPR reports experts' warnings that AI is threatening online security and encryption. Shortwave 'number stations' that broadcast coded signals remain unbreakable, experts say.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "watch": [],
+   "id": "2026-12-24-0651-6"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
+   "lat": 32.07,
+   "lon": 34.79,
+   "markers": [],
+   "place": "Tel Aviv, Israel",
+   "published": "2026-12-24T10:22:33Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "Defense Minister Liberman ordered the seizure of more than $6 million in digital-currency wallets. The Defense Ministry says the money bought weapons and equipment for terror activity, including smuggling.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919235",
+   "watch": [],
+   "id": "2026-12-24-0651-7"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Hezbollah pauses protests for Christmas as Lebanon's top church leader backs disarming terror group",
+   "lat": 33.89,
+   "lon": 35.5,
+   "markers": [],
+   "place": "Beirut, Lebanon",
+   "published": "2026-12-24T08:42:24Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Hezbollah said its demonstrations will resume after Christmas, as Lebanon's top church leader backed disarming the group amid sectarian tension over its weapons.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919220",
+   "watch": [],
+   "id": "2026-12-24-0651-8"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Iran greenlit Hezbollah protests in Lebanon, pledged support against Israeli intervention - report",
+   "lat": 33.89,
+   "lon": 35.5,
+   "markers": [],
+   "place": "Beirut, Lebanon",
+   "published": "2026-12-24T08:16:44Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "A report cited by the Jerusalem Post says Iran approved Hezbollah's protests in Lebanon and pledged support against any Israeli intervention. Unnamed sources; unconfirmed.",
+   "topic": "Iran war",
+   "unconfirmed": true,
+   "url": "https://www.jpost.com/middle-east/article-919214",
+   "watch": [],
+   "id": "2026-12-24-0651-9"
   }
  ],
  "signs": [
@@ -11778,6 +12019,65 @@
    "url": "https://www.wowt.com/2026/12/23/report-sources-omaha-douglas-county-ransomware-attack-dark-web-site/",
    "watch": [],
    "id": "2026-12-23-1851-s4"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+   "kind": "sign",
+   "lat": 34.5,
+   "lon": 72,
+   "markers": [],
+   "place": "Khyber Pakhtunkhwa, Pakistan",
+   "published": "2026-12-24T11:14:25Z",
+   "rank": 1,
+   "source": "ABC News",
+   "summary": "A suicide bomber struck a funeral in northwestern Pakistan; AP's updated count is at least 27 dead and about 20 wounded.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+   "watch": [],
+   "id": "2026-12-24-0651-s1"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "category": "Fire",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "Chemical plant explosion rips through northern China, leaving 5 missing",
+   "kind": "sign",
+   "markers": [],
+   "place": "Northern China",
+   "published": "2026-12-24T05:30:20Z",
+   "rank": 2,
+   "source": "ABC News",
+   "summary": "Chinese state media say an explosion tore through a chemical plant in northern China, leaving at least five people missing and one injured.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+   "watch": [],
+   "id": "2026-12-24-0651-s2"
+  },
+  {
+   "at": "2026-12-24T11:51:00Z",
+   "category": "Weather",
+   "digest": "2026-12-24-0651",
+   "digestLabel": "Thu Dec 24, 6:51 AM EST · Morning",
+   "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+   "kind": "sign",
+   "markers": [],
+   "place": "Northeast and Northwest US",
+   "published": "2026-12-24T11:15:33Z",
+   "rank": 3,
+   "source": "BBC News",
+   "summary": "Heavy rain and flood warnings hit the US Northeast and Northwest on Christmas Eve, with hundreds more flights delayed or cancelled.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "watch": [],
+   "id": "2026-12-24-0651-s3"
   }
  ],
  "topics": [
