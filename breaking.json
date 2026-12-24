@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:40:46Z",
+ "updated": "2026-12-24T07:56:24Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -15,13 +15,6 @@
    "published": "2026-12-24T07:13:47Z",
    "summary": "Abu Mahdi took part in kidnapping Sgt. Ron Sherman, Cpl. Nik Beizer, and St.-Sgt. Tamir Nimrodi from the Gaza Coordination and Liaison Administration offices during the October 7 massacre.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2560/752105"
-  },
-  {
-   "title": "Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOFc0Y2ZNSWM2bWdlR2J4elB0TGxxVG1PTTBwRU95eXVhYkxka0MwWmMxX1BaZjBvUUx2M19ocGhxUWhEanlXblZhTXNjc0h6bnNkVmNTNjFvZ2tOWG91bm1XUXR0Z1U",
-   "source": "Times of Israel",
-   "published": "2026-12-24T06:16:21Z",
-   "summary": ""
   },
   {
    "title": "IDF, Shin Bet kill Palestinian Islamic Jihad's naval chief in Gaza City strike",
@@ -41,6 +34,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOFc0Y2ZNSWM2bWdlR2J4elB0TGxxVG1PTTBwRU95eXVhYkxka0MwWmMxX1BaZjBvUUx2M19ocGhxUWhEanlXblZhTXNjc0h6bnNkVmNTNjFvZ2tOWG91bm1XUXR0Z1U",
+   "source": "Times of Israel",
+   "published": "2026-12-24T00:16:21Z",
+   "summary": ""
   },
   {
    "title": "UN approves caretaker secretary-general after failing to pick new leader",
@@ -120,7 +120,7 @@
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
    "source": "BBC News",
-   "published": "2026-12-24T07:09:37Z",
+   "published": "2026-12-24T07:48:00Z",
    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "also": [
@@ -548,14 +548,6 @@
    "summary": ""
   },
   {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
-  },
-  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
@@ -654,11 +646,12 @@
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
    "source": "BBC News",
-   "published": "2026-12-24T07:09:37Z",
+   "published": "2026-12-24T07:48:00Z",
    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "also": [
     "CBS News",
+    "Times of Israel",
     "DW"
    ]
   },
@@ -925,14 +918,14 @@
    "id": "gdacs-TC-1001357",
    "category": "Weather",
    "headline": "Tropical Cyclone ZITA-26",
-   "summary": "Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h)",
+   "summary": "Tropical Storm (maximum wind speed of 120 km/h)",
    "place": "French Polynesia",
    "lon": -149.0,
-   "lat": -13.6,
-   "at": "2026-12-23T18:00:00Z",
+   "lat": -14.6,
+   "at": "2026-12-24T06:00:00Z",
    "from": "2026-12-22T06:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=4&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=5&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
    "name": "ZITA-26",
@@ -954,24 +947,24 @@
      -13.6
     ],
     [
-     -149.4,
-     -14.4
+     -149.0,
+     -14.6
     ],
     [
-     -149.5,
-     -15.2
+     -148.9,
+     -15.4
     ],
     [
-     -149.5,
-     -15.9
+     -148.8,
+     -16.2
     ],
     [
-     -149.4,
-     -16.7
+     -148.6,
+     -17.0
     ],
     [
-     -149.3,
-     -17.4
+     -148.1,
+     -18.2
     ]
    ]
   },
@@ -1483,9 +1476,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T07:40:46Z",
+ "hazardsAt": "2026-12-24T07:56:24Z",
  "warnings": [],
- "checked": "2026-12-24T07:40:46Z",
+ "checked": "2026-12-24T07:56:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
