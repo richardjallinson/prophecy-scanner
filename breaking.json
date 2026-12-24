@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:31:19Z",
+ "updated": "2026-12-24T19:47:04Z",
  "items": [
   {
    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
@@ -8,6 +8,14 @@
    "published": "2026-12-24T10:13:41Z",
    "summary": "The Jerusalem Post's analysis says Eisenkot secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid. Nothing was signed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+  },
+  {
+   "title": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T19:46:59Z",
+   "summary": "The incoming US House speaker reaffirmed his commitment to Israel's right to exist as a Jewish and democratic state and to Palestinian self-determination.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2667,w_4000/736562"
   },
   {
    "title": "In Christmas message, Herzog pledges to 'protect and defend' Israel's Christian communities",
@@ -32,13 +40,6 @@
    "published": "2026-12-24T18:35:09Z",
    "summary": "Seeking to reverse a January 2025 policy halted by Netanyahu and Katz, Liberman told The Post that violent Jewish extremists have \"burned through all of our last strongholds of support.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2159,w_3238/752280"
-  },
-  {
-   "title": "Eisenkot holds phone call with incoming US House Speaker Hakeem Jeffries",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXy01UGZiU3ltSFppQ00tdGxqcml1R05aTVI0ejUza1piTzl1Nl94MkJKcHQ1MVFuTWVqUHVJUUpObEdKLTVid1J3RXRtT0ZVRjlmMDZnQlg5SVNKTlVETjkwMXJnRGFreGlIS1NFX0R3ak1FN3E1M2kwVWZvNmkybm9GWVlrUldtRTk4aFpaWnotTnV3b0dGakIzVjZ2c0NfTFdpSjVIS0JpWVd6LXppeF9RNi0tM1RIT3c",
-   "source": "Times of Israel",
-   "published": "2026-12-24T19:19:56Z",
-   "summary": ""
   },
   {
    "title": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
@@ -96,12 +97,12 @@
  ],
  "world": [
   {
-   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
-   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
-   "source": "NBC News",
-   "published": "2026-12-24T14:40:44Z",
-   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+   "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+   "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+   "source": "ABC News",
+   "published": "2026-12-24T19:46:34Z",
+   "summary": "Authorities in Congo say days of flooding in the capital have killed at least 115 people",
+   "image": "https://s.abcnews.com/images/International/wirestory_91d8e043e8760a68902b659ddaf03b6e_16x9_1600.jpg"
   },
   {
    "title": "Why talk of US military action against Cuba is growing",
@@ -161,12 +162,12 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-   "source": "ABC News",
-   "published": "2026-12-24T14:34:39Z",
-   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
-   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
   },
   {
    "title": "Megaspeed to face criminal charges in Singapore",
@@ -202,7 +203,9 @@
    "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg",
    "also": [
-    "CBS News"
+    "AP News",
+    "CBS News",
+    "CNN"
    ]
   },
   {
@@ -286,12 +289,12 @@
    "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
-   "title": "Trump’s Trumpiest era?",
-   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
-   "source": "Politico",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
+   "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
+   "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
+   "source": "Sky News",
+   "published": "2026-12-19T21:05:00Z",
+   "summary": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
   }
  ],
  "iran": [
@@ -318,6 +321,13 @@
    "published": "2026-12-24T17:48:04Z",
    "summary": "Iranian scientist Reza Shahrabi Farahani was killed in an explosion targeting his car on Sunday, with Iranian authorities and media blaming Israel for the incident.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/719741"
+  },
+  {
+   "title": "Iran shows off drone workshops as war threat lingers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWllaN3g1eGNUYkJxeFhUdlI0Y3ZZREdLcy1hRTBCTm9IN05TMVlUS0FleDc1ckRhLVNBMkMzSzhwVmlRVkdGLU5iVlFqQ3FvTk5TaktTX19yVVZBNVFQRl9RcTVXc0V6N09XX2QxSlRwYTJVZE5wSURERjBjM0N6SEJlTi1QTzRBM3Q2LWVQV1RZU2hQTE14aEYwMWNZZw",
+   "source": "Arab News",
+   "published": "2026-12-24T16:43:18Z",
+   "summary": ""
   },
   {
    "title": "Shin Bet: Iran has been acting covertly to ‘instigate violent acts’ in Israel amid protests",
@@ -376,13 +386,6 @@
     "Sky News",
     "CBC News"
    ]
-  },
-  {
-   "title": "Iraq orders team to Iran, implying blame for tanker attacks",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU9Ma0xPYmhJY3VrVTFhZnJxQ2ZFak9XVlNXcXlUZFU1ckFucWNCbFBqdTBuekhYbjFHRmc1NmZadmoxSWZCN0NZaE9KSmVYRXhGWlZvcHVpajZlLXlHSkczZHlmbVN1WkxQajIweVdkanRjM24tT2xhQ3J6ZlNvdjBFWHV2UnNuWGNBMVh2akdHOEZMVHN0cVhPcDRmT2FUTUw4SlRn",
-   "source": "Arab News",
-   "published": "2026-12-23T10:33:40Z",
-   "summary": ""
   },
   {
    "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
@@ -763,6 +766,13 @@
     "CBS News",
     "DW"
    ]
+  },
+  {
+   "title": "Ukraine receives 251 bodies in swap with Russia",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0ljTUwyMWdWXzU5R3d5b0xOUmc5M0tZUEZHeGJKdUMxcDc0RjFvX2xsN1B2Mm5NbVZYVHlmbUlXWTh6UUFPby1OU3BCUmJrUk14dXhCV1k0UUowWDlYS2doY0ZEZ2FtVFExZjdIR2RTQzdGbVNGT1BZTkdwYWlVMVMxMlFIWGpmUmt5WUx1SQ",
+   "source": "Arab News",
+   "published": "2026-12-24T15:12:43Z",
+   "summary": ""
   },
   {
    "title": "US and China agree to extend trade truce by six months",
@@ -1540,14 +1550,10 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2026-12-24T19:31:19Z",
+ "hazardsAt": "2026-12-24T19:47:04Z",
  "warnings": [],
- "checked": "2026-12-24T19:31:19Z",
+ "checked": "2026-12-24T19:47:04Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
