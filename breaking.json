@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:04:00Z",
+ "updated": "2026-12-24T10:19:48Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -9,12 +9,23 @@
    "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced."
   },
   {
-   "title": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
-   "url": "https://www.jpost.com/israel-news/article-919167",
+   "title": "'I am ashamed': IDF commander admits failure to tackle extremist settler violence in West Bank",
+   "url": "https://www.jpost.com/israel-news/article-919233",
    "source": "Jerusalem Post",
-   "published": "2026-12-23T16:30:43Z",
-   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3553,w_5329/670220"
+   "published": "2026-12-24T10:17:57Z",
+   "summary": "\"I am ashamed, and I am also here because of the statements that the IDF acted because of court statements. We know how to do amazing things and also deal with this phenomenon,\" Heller said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2632,w_3936/743882",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T10:13:41Z",
+   "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
   },
   {
    "title": "IDF overhauls armored vehicle maintenance network following lessons from war",
@@ -88,16 +99,24 @@
  ],
  "world": [
   {
-   "title": "U.S. and China agree to extend their trade truce for 6 months",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "source": "NPR",
-   "published": "2026-12-24T06:33:05Z",
-   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T04:50:47Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
-    "BBC News",
+    "AP News",
     "NBC News"
    ]
+  },
+  {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "source": "NPR",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg"
   },
   {
    "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
@@ -133,13 +152,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "US judge dismisses lawsuit to block Trump’s presidential library in Florida",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGJ0YkhCT3VvczdDU2lMY1BuYVh1VXBxSXBITDBpNjBOZDJnWktwLVhDTmcwVUlWQm5oVlFWd2IxX24tN0JfVjZhT245aTFoUllIQTZES2hiREU4dy1CalVIR3BsZDJ1U25tbHVxWFp4ZTk4YkM5dXV0UXUyMmZzU2t0SGszVzFBUWVV",
-   "source": "CNN",
-   "published": "2026-12-24T08:07:31Z",
-   "summary": ""
   },
   {
    "title": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges",
@@ -383,6 +395,13 @@
  ],
  "saudi": [
   {
+   "title": "State Street steps up Saudi wealth push – report",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3haVE9kdC1OT3lndzR4TlY5Z3B4dkg1X0NKOVdZUFRSVmpDNWtncW1SVnBTa0dwcVZoSmJFNFRUbVBPWWJHbXVJdjBNYll5MFZpdVRlZWw0YUMydkY0UVFsSXRpQktRYU9Ba2JmS2tPSjRWMUZtc19OUmlsRnZBZkxIWQ",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T10:11:43Z",
+   "summary": ""
+  },
+  {
    "title": "Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk5raUNJblZRZFp4ZnhhcjBKdG9ESEJaV3RYYUFlMnUwVWlmRzNVdGNWNVBQZ2hsRDhIUXlPTGZUV2p0WF9iNE5TV0szYUJRRk9zY2xqLXk1NTRQVG9sVGlPWXhkNTBnM3dpZHJoYlRFU2xvRWZ5aEpUQlZJNzhVbndtV3JsY1BrTGw5cWJMa09qTi1BSldyN0VLYnFFZ0xoeWlsdXQwaDRGM3c0eGxXV0ln",
    "source": "Times of Israel",
@@ -531,14 +550,6 @@
    "summary": ""
   },
   {
-   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
-   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
-   "source": "ABC News",
-   "published": "2026-12-17T07:46:21Z",
-   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
-   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
-  },
-  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
@@ -651,7 +662,7 @@
     "AP News",
     "BBC News",
     "Yahoo Finance",
-    "Politico"
+    "Arab News"
    ]
   },
   {
@@ -719,6 +730,13 @@
    "published": "2026-12-23T22:56:00Z",
    "summary": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206"
+  },
+  {
+   "title": "ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUZJaTJNUHZQMXU1R2ZNMWliV2kwdEl3RmFwTHowUW00eDFPejdsZHpTRnpnbVpRSFhFR3hCMm1hWUpuSVBUWTJlazExbEtxb0tlanlaOGN6cXFudjM2Z24xNVNSVVdUOEhsR1lqYXhSdF8wSTl5UExwS0VuRWN4dTljcGtoZTEwb3c",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T20:32:35Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -739,6 +757,20 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg"
   },
   {
+   "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2pRemFMeWk2STczUjFHVVhRSGFUS2tpVlR6RmlTdXZZY29aZjZDZ2lVUkl4NzVXYlhCYmZocjJ2MHQ2Q21sel9MQXN0bjhSTE1vbmtGckl5Qk5TZTNTYUFvRkdONG1jSWI2MHZyTDN4X0hDb0RqdkZsdkJSdGNDTl9zdDdWa2V3aEtxOWt0b0ZmUlZzc1BtQnFscWQ",
+   "source": "Yahoo",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "‘Strange organization’: How Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ",
+   "source": "CNN",
+   "published": "2026-12-24T09:00:22Z",
+   "summary": ""
+  },
+  {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
    "url": "https://www.jpost.com/israel-news/article-919191",
    "source": "Jerusalem Post",
@@ -746,7 +778,6 @@
    "summary": "OpenAI has approached several major Israeli tech companies to set up meetings with their senior executives, though a final date has not been set.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3219,w_4828/752074",
    "also": [
-    "Yahoo",
     "Times of Israel"
    ]
   },
@@ -798,23 +829,6 @@
    "source": "NBC News",
    "published": "2026-12-23T17:30:23Z",
    "summary": ""
-  },
-  {
-   "title": "AI can help manage your finances. Banks have concerns",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy1DeENfSUVadFp5MGtMVFdpRlpDdGJybzVSbmdpQVFzRWg3cU5Oa1RRcTlBUi1EUkI4WmpNdzF1Ymc5VlcySldoekY3Q18wYlZoYjNjU1NNQmFDTmxYUEEyNUtoXzVrX2R4VEd6V3NoektyQnhYeG9TVnJNdDBPVVRvbG9SQ0JGalJkZXRYMEIxczNaTUh2R01FanhhVWx0MmViQlhncmxLWVJTU0g4",
-   "source": "AP News",
-   "published": "2026-12-23T17:23:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGllazgzSEJfSDdIVF9CQmJCVEZ5UGVWMDBqQUpBN2FhZVY3b3pKcUQwQThkMUhTREp2YUp4YXhJQ09OR3N2S3NreDk0Ymx0TjBwdnhRUmRmRVN3Y3ptWnlZaGN2cWktMmtqRm9rbUZ3Y1RFQ3phamZZb1JZekl1LTFMbUppY2JRc2cyUWZ6TQ",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-23T16:29:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance UK"
-   ]
   }
  ],
  "images": {
@@ -1463,24 +1477,11 @@
    "from": "2026-12-24T08:42:24Z",
    "url": "https://www.jpost.com/middle-east/article-919220",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-619c6bdfe985",
-   "category": "Unrest",
-   "headline": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
-   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
-   "place": "Palestine",
-   "lat": 32.0,
-   "lon": 35.3,
-   "at": "2026-12-23T16:30:43Z",
-   "from": "2026-12-23T16:30:43Z",
-   "url": "https://www.jpost.com/israel-news/article-919167",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T10:04:00Z",
+ "hazardsAt": "2026-12-24T10:19:48Z",
  "warnings": [],
- "checked": "2026-12-24T10:04:00Z",
+ "checked": "2026-12-24T10:19:48Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
