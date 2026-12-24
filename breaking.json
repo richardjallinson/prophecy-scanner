@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:04:19Z",
+ "updated": "2026-12-24T05:19:56Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -20,7 +20,7 @@
    ]
   },
   {
-   "title": "US, China extend trade truce by 6 months as Beijing weighs curbing mineral access",
+   "title": "US, China extend trade truce by six months as Beijing weighs curbing mineral access",
    "url": "https://www.jpost.com/international/article-919200",
    "source": "Jerusalem Post",
    "published": "2026-12-24T01:37:27Z",
@@ -33,14 +33,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T00:13:17Z",
    "summary": ""
-  },
-  {
-   "title": "Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
-   "url": "https://www.jpost.com/middle-east/article-919192",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T22:32:04Z",
-   "summary": "Kabul alleges the site was used to gather the locations of civilian homes in Afghanistan for Pakistani airstrikes.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3359,w_5038/752075"
   },
   {
    "title": "UN approves caretaker secretary-general after failing to pick new leader",
@@ -100,6 +92,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
+   "url": "https://www.jpost.com/middle-east/article-919172",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T18:06:17Z",
+   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   }
  ],
  "world": [
@@ -375,10 +375,14 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORy1vVG1PVDhzcVNscDRseWUtQ19jTFQxNXlldU5ZMXUwNnU1OTVfd3dXSVVHV1I4MGJ1djBfcXR0eWtJdTlXcUNvOUN1a1o2dGFnTGktc1p5RHpJSVh6R29tdG43S3Eydm1BaHJzMGVCNWg2WV9YYkdSeUlZSGw2WnpmM1NVUkFMNmgwR2duQ1g",
    "source": "Yahoo",
    "published": "2026-12-23T10:50:25Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "summary": ""
+  },
+  {
+   "title": "Iraq orders team to Iran, implying blame for tanker attacks",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU9Ma0xPYmhJY3VrVTFhZnJxQ2ZFak9XVlNXcXlUZFU1ckFucWNCbFBqdTBuekhYbjFHRmc1NmZadmoxSWZCN0NZaE9KSmVYRXhGWlZvcHVpajZlLXlHSkczZHlmbVN1WkxQajIweVdkanRjM24tT2xhQ3J6ZlNvdjBFWHV2UnNuWGNBMVh2akdHOEZMVHN0cVhPcDRmT2FUTUw4SlRn",
+   "source": "Arab News",
+   "published": "2026-12-23T10:33:40Z",
+   "summary": ""
   },
   {
    "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
@@ -651,10 +655,10 @@
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
+    "AP News",
     "Jerusalem Post",
     "Yahoo Finance",
-    "AP News",
-    "Politico"
+    "Yahoo! Finance Canada"
    ]
   },
   {
@@ -742,13 +746,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T20:21:44Z",
    "summary": ""
-  },
-  {
-   "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg",
-   "source": "CNN",
-   "published": "2026-12-23T19:58:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -835,18 +832,19 @@
    ]
   },
   {
-   "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T16:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ",
    "source": "CBS News",
    "published": "2026-12-23T15:34:48Z",
    "summary": ""
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "source": "BBC News",
+   "published": "2026-12-23T12:36:17Z",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
   }
  ],
  "images": {
@@ -990,6 +988,34 @@
    ]
   },
   {
+   "id": "gdacs-DR-1018545",
+   "category": "Drought",
+   "headline": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+   "summary": "Medium impact for agricultural drought in 860054 km2",
+   "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+   "lon": 107.999,
+   "lat": 13.746,
+   "at": "2026-12-22T00:00:00Z",
+   "from": "2026-03-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
+   "id": "gdacs-DR-1023877",
+   "category": "Drought",
+   "headline": "Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela",
+   "summary": "Medium impact for agricultural drought in 3207231 km2",
+   "place": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
+   "lon": -79.547,
+   "lat": 9.161,
+   "at": "2026-12-22T00:00:00Z",
+   "from": "2026-04-21T00:00:00Z",
+   "alert": "orange",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR",
+   "source": "GDACS (live)"
+  },
+  {
    "id": "gdacs-DR-1027449",
    "category": "Drought",
    "headline": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
@@ -997,7 +1023,7 @@
    "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
    "lon": -88.561,
    "lat": 14.402,
-   "at": "2026-12-23T14:18:36Z",
+   "at": "2026-12-22T00:00:00Z",
    "from": "2026-05-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR",
@@ -1011,38 +1037,10 @@
    "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
    "lon": 31.169,
    "lat": 8.351,
-   "at": "2026-12-23T14:18:32Z",
+   "at": "2026-12-22T00:00:00Z",
    "from": "2026-05-21T00:00:00Z",
    "alert": "orange",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1023877",
-   "category": "Drought",
-   "headline": "Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela",
-   "summary": "Medium impact for agricultural drought in 3207231 km2",
-   "place": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
-   "lon": -79.547,
-   "lat": 9.161,
-   "at": "2026-12-23T14:18:09Z",
-   "from": "2026-04-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR",
-   "source": "GDACS (live)"
-  },
-  {
-   "id": "gdacs-DR-1018545",
-   "category": "Drought",
-   "headline": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-   "summary": "Medium impact for agricultural drought in 860054 km2",
-   "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-   "lon": 107.999,
-   "lat": 13.746,
-   "at": "2026-12-23T14:17:57Z",
-   "from": "2026-03-21T00:00:00Z",
-   "alert": "orange",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR",
    "source": "GDACS (live)"
   },
   {
@@ -1497,9 +1495,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T05:04:19Z",
+ "hazardsAt": "2026-12-24T05:19:56Z",
  "warnings": [],
- "checked": "2026-12-24T05:04:19Z",
+ "checked": "2026-12-24T05:19:56Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
