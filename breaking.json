@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:38:15Z",
+ "updated": "2026-12-24T16:53:52Z",
  "items": [
   {
    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
@@ -96,14 +96,22 @@
  ],
  "world": [
   {
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
    "source": "BBC News",
-   "published": "2026-12-24T15:31:12Z",
-   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+   "published": "2026-12-24T16:40:54Z",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
    "also": [
-    "CBC News"
+    "ABC News"
    ]
   },
   {
@@ -115,22 +123,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw",
+   "title": "US and China agree to extend their trade truce for 6 months",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw",
    "source": "AP News",
-   "published": "2026-12-24T15:50:00Z",
+   "published": "2026-12-24T16:36:00Z",
    "summary": ""
-  },
-  {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-   "source": "ABC News",
-   "published": "2026-12-24T14:34:39Z",
-   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
-   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
   },
   {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -144,20 +141,20 @@
    ]
   },
   {
+   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+   "source": "Sky News",
+   "published": "2026-12-24T15:13:00Z",
+   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
+  },
+  {
    "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
    "url": "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133",
    "source": "ABC News",
    "published": "2026-12-24T14:51:55Z",
    "summary": "Officials in South Africa say that a lightning strike has killed six people including amateur soccer players during a tournament in the northern part of the country",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
-   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
-   "source": "NBC News",
-   "published": "2026-12-24T14:40:44Z",
-   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
   },
   {
    "title": "Megaspeed to face criminal charges in Singapore",
@@ -184,20 +181,12 @@
    "image": "https://static.dw.com/image/69606368_6.jpg"
   },
   {
-   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "source": "NPR",
-   "published": "2026-12-24T11:30:18Z",
-   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5217x2935+0+272/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2F04%2F2f90f8484854856f500072897a6c%2Fgettyimages-2310594876.jpg"
-  },
-  {
-   "title": "Messi ad agency VCCP to land Goldman as investor",
-   "url": "https://news.sky.com/story/messi-ad-agency-vccp-to-land-goldman-as-investor-13627206",
-   "source": "Sky News",
-   "published": "2026-12-24T09:08:00Z",
-   "summary": "The advertising agency which created marketing campaigns for Lionel Messi's drinks brand is to be sold to a new investment vehicle backed by Goldman Sachs, the Wall Street banking giant.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lionel-messi_7440958.jpg?20261224110459"
+   "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+   "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143",
+   "source": "CBC News",
+   "published": "2026-12-24T12:43:45Z",
+   "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said. President Asif Ali…",
+   "image": "https://i.cbc.ca/ais/fc992dfb-55f0-495f-833c-c5adab2a77b6,1798114832094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C2735%2C1538%29%3B"
   }
  ],
  "trump": [
@@ -411,6 +400,13 @@
    "summary": ""
   },
   {
+   "title": "Saudi prince explores human mind through cinema",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHhWQ0tySzBqdERvTGpoQWY4b3V4Mzl4bEZQaWhHUktuOVZ1RXdxeE9fdFNMSi1Sb3phM1hRTXBYTU1NZ3F6em1lc0tVR3ZRSEdPOVZvZzJraW5lekpwbnVQb01EZy1ObGdvTHB4TWRXcUlMemIwUGxkTVZOUFl5YVozZHp4VGlXOXROTkEtU28wbG9Fc00xSQ",
+   "source": "Arab News",
+   "published": "2026-12-24T11:32:15Z",
+   "summary": ""
+  },
+  {
    "title": "State Street steps up Saudi wealth push – report",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3haVE9kdC1OT3lndzR4TlY5Z3B4dkg1X0NKOVdZUFRSVmpDNWtncW1SVnBTa0dwcVZoSmJFNFRUbVBPWWJHbXVJdjBNYll5MFZpdVRlZWw0YUMydkY0UVFsSXRpQktRYU9Ba2JmS2tPSjRWMUZtc19OUmlsRnZBZkxIWQ",
    "source": "Yahoo Finance",
@@ -465,13 +461,6 @@
    "published": "2026-12-23T16:38:17Z",
    "summary": "Kuwait, home to several US military bases, has foiled previous plots targeting Shi'ite places of worship, including in 2024, when authorities arrested three people suspected of planning attacks.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/724993"
-  },
-  {
-   "title": "Saudi Arabia hosts Arab digital government talks",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEFHblF5c0Uzd2x2RkE3bEo3T1ZvYmJuSm1wX0dlb2F6WTZ0Y2d6SkdZWTJhdUR1WFE1dUNmTWY3TnhzWlBmcndSX2w1VG5xaXh3N1hLN3hrdEthMGRMX3BuOUlOZXpqaDJFc21Vdjc2QWtLMnVxU2preGVLVFlzVnFrRmZqVlhKOUFjWUxIWGZDMkxWaXF5NkNB",
-   "source": "Arab News",
-   "published": "2026-12-23T16:56:58Z",
-   "summary": ""
   },
   {
    "title": "What Saudi Arabia, Turkey, and Syria want from the Trump-Eisenkot meeting - analysis",
@@ -640,6 +629,13 @@
  ],
  "turkey": [
   {
+   "title": "Syria, Nepal Seek UN Probe into Peacekeepers’ Deaths",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0U3Um4zSzJ4SERKazU3WmExeHR6Z2N2TkxMbHV3dWF5TFZaYTBCUGtHZ0NYaUQ3aDk3NzNCc3IyazZqUWh0UEtXNzlqTUhGeklhUmtKcjZrbklvYUtfNWlrOVU3eUpnTWdRU2FsUFVqTjdBTFJPUm5PdWlvU2tQTjVtVlZFM0VHYlhlUVVRMjZqLTM3NVJGeGV2dXJTQVVERFBCdU5B0gGrAUFVX3lxTE5RMjl4M1pHY2lmNHBaclFBMG5xY2RNSVFrcjV1WnJOeFBUMnVscmxIQmpVSmRZckdtUWpPUkZyTVk0X1VVcXU4cmF0aktManU5QklXMjhZbmI2Z1pUVGxRazRaT0lmeTR6TFZyaklHdTRQSkpiWEhWTkxpZXE5ZmU5Q2gyS052M01COGExRU1xdkNmWThNT3NtRnFqN09QQmlEMHNrclBOYU9JNA",
+   "source": "Al Arabiya",
+   "published": "2026-12-24T16:45:47Z",
+   "summary": ""
+  },
+  {
    "title": "'I'm here to stay': Police spokesperson defies Golan as Ben-Gvir threatens High Court petition",
    "url": "https://www.jpost.com/israel-news/article-919297",
    "source": "Jerusalem Post",
@@ -674,13 +670,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnh1b0ptb3dvN01qNkZZUTA5dzFueU1mQTg5ZHpEbmx6ODVxdExMQXpnUC1MaXlHLXdyRVVtdHZWdnpyRW9lTVhobTA1eGRGVXRmT1pZRkpPRERkMXV6Wk5BMzhkQlNQeTlUbmxyaUx0bDE0Zlp1enRfXy1Kelk1Tm9wLThUWmZUSEhqZTQtZjZBdjExb1pqdzFn",
    "source": "Yahoo",
    "published": "2026-12-24T12:00:06Z",
-   "summary": ""
-  },
-  {
-   "title": "Turkey says begun process of relinquishing ownership of its Russian S-400 systems",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVktEd0ZEMFVLNW43cHozT0pNSW5jUDJRb0UxWEdqZ0Y1OGNoTzRmQ29kVkJLOXZzcXdiQlhSU2lfcVpFYjNkYjB3YWVNNUQ0YW1FVlJYbnh5UG1sa3MtSC1EMnRVXzRKLWdIbDBsTnd0cm9WZEhlS1AyaDE1NjZYTUJYX1dNWkFSb3VsTHp1azZmclhHREx6OGxfUnByZU5sSl92WHVwRDJEOWZVME5HZ2IxYk9WakV2QkVFdDdueEFTcU9ULUlBVXdOLUtNOTJRaUpYedIB2gFBVV95cUxQMUpwZkt2MTl3Z3J5NDB4VGlkNkc5cUh1UkVzeFJhTUhwMmhwQy1WZ190bW01SXVBV1RLd2pZUDc3RUlGWTMta0FMamJlbW1DcUhwOUZ0MFo4ZjVJRUlVbFV5OVlhcmN0TFczSHNoR3R0MGlLS0k1aDBnbTVadG5ZTnhMaW91NmttZk1ZTmNWMGFUTEJ3cEpnY0g0Yms1bEZtemc1dHdEbGphTzdEdlVxRWNPcXJqR0R2MG1fSGdzdUJPekZsY2VJUGRSNW9CQVkwcHZXMUZkTk56QQ",
-   "source": "Al Arabiya",
-   "published": "2026-12-24T11:27:00Z",
    "summary": ""
   },
   {
@@ -748,6 +737,20 @@
    ]
   },
   {
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T14:25:11Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "also": [
+    "AP News",
+    "NBC News",
+    "Yahoo Finance",
+    "Politico"
+   ]
+  },
+  {
    "title": "Ukraine receives the bodies of 251 presumed soldiers from Russia in a repatriation",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGdsSHdSdWRoNjZVY21lWGdNNlBab3FxWEdobkhlZHNoVEYxNzNUWUVJd1VocTlkNFdfN3FRNHU2aWx5VThwMTZfZnFOWmVMaVhMX2ZQZThOQUhXR2ttZG1pNEIyN3ljOHgwRVBzVzlySmVCQzdWRlIxdmhSNFNoRWhNTG5JblB4WkdDMzlHMzBNSG5ISFo3Y0lsUy1wVFZqTWdhcjBkajlveTJWbDJfOXN2aW9YemNsYWhaZmlvVlJ0S0xEcDlzaFp1Q3hpd0h10gHWAUFVX3lxTE5fUHh4bllEdXdMcGgwTHBUTTRpNldULUh1cWtCbV9sREg0UXNlZEgzVzFJdVhVRTZyTjJ2X3FOLVdGbWt5aHJhU2NWMG1DV0U1cEtoWW52eHQzckdjTENEZHVkQTJqMGJ4RnVzdmpoZW16Qy1tN1NvT0FzRzlYQUxETUNKN1lsdGlESW5LVGNxWEhVZjZvTEVTWEo1UjR2T0xhRzcwbnFtQzk2Tl84a0lOQVp4RUk4ajBtVDBmcTZzZlVEYmtBNmhMbkplTDNydHBfS0ZGTHc",
    "source": "Al Arabiya",
@@ -768,18 +771,11 @@
    ]
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-24T14:25:11Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "also": [
-    "AP News",
-    "NBC News",
-    "Yahoo Finance",
-    "Politico"
-   ]
+   "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOEdzc0I5eWVDVlpZNlI3RTBvdEpzVzBRZXZVYXYyMC01OFk3YzB6akc1U3BVZ252Z3Rlb2JsZDNYMW9xY2NDcjZTTkZ3N0NHaVZ3RFpCenNOVEppR0x4ZHdTQWFCdnB3YmhxNEpEcXBjMjdkNWlSNEVQMGlTVjdNcWxnZ2U4Zw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-24T14:57:02Z",
+   "summary": ""
   },
   {
    "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
@@ -817,21 +813,28 @@
    "source": "Arab News",
    "published": "2026-12-24T08:45:56Z",
    "summary": ""
-  },
-  {
-   "title": "Suspended sentence for Japanese 'patriot' who stormed China embassy",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaktKbURLeUlaNnYxRDBWLUNOQlpMdWJPb2ZLNkh2TVltSUdYRVB4Rk4yQ1NyRTRKdzRVSUpGUDhDZHB5S1lFcm40ZkJNMjY2STVaRXhBS3NrZm1Ya1UyRllicHQtQkdOZUxhODQ1d1FKcG1CMW1KSDVxcEdmZElaa0g3NVlwZktTUzdWYmd6ZjdQTDU1dDZxYTlNTWIxLVZIMGc",
-   "source": "Yahoo",
-   "published": "2026-12-24T08:25:58Z",
-   "summary": ""
   }
  ],
  "ai": [
+  {
+   "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T15:48:03Z",
+   "summary": ""
+  },
   {
    "title": "Human oversight should be the first feature of any AI health tool",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGptcGRPZ2dDODVxbVZueVo0Ri1JQ0RldnNTLXFxWGFIbnhnN21OLXFIVUlRQ2RBbmhweEQ3X2ZQd1FXQzJYYV9tWldkNlhkZE53ZmwyMUhZbTVMcGFYODdiSE40eW5zSTRneHRwNVROZUtjOXk5UDRTVFhhdTFCWmZqbmxUS0hBX083RVBKX1prcUJ1Y3dyWDc3ZDNvM3hjUlJneUVXc2J1dw",
    "source": "Arab News",
    "published": "2026-12-24T15:26:57Z",
+   "summary": ""
+  },
+  {
+   "title": "'UNCHARTED TERRITORY': OpenAI CEO issues WARNING as AI advances",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM3JUWUVVMngtZ19lR1o5eTNyMkF1eHVaZUxnUU1LSEtTeUFaQUtsQm5MNXJJdnQzbEhsamRYcWNzTU9KOEM1Q3JXbUlpR2ladFRNX0xQMnVjX21pN0lWcHRXdzE0UmZ5WWphcXY0clkxeUtLamcyUm9CUmdtbmdvdlBlQzZvQXNFdTBqTFg5OA",
+   "source": "Yahoo",
+   "published": "2026-12-24T14:38:12Z",
    "summary": ""
   },
   {
@@ -903,13 +906,6 @@
    "published": "2026-12-24T10:00:00Z",
    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg"
-  },
-  {
-   "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ",
-   "source": "CNN",
-   "published": "2026-12-24T09:00:22Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1569,9 +1565,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T16:38:15Z",
+ "hazardsAt": "2026-12-24T16:53:52Z",
  "warnings": [],
- "checked": "2026-12-24T16:38:15Z",
+ "checked": "2026-12-24T16:53:52Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
