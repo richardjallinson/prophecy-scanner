@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:15:02Z",
+ "updated": "2026-12-24T13:30:38Z",
  "items": [
   {
    "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot",
@@ -8,6 +8,14 @@
    "published": "2026-12-24T10:13:41Z",
    "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+  },
+  {
+   "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
+   "url": "https://www.jpost.com/middle-east/article-919280",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T13:21:26Z",
+   "summary": "Detainees described torture and severe beatings, with most documented cases involving Alawite men, including former security personnel who went through reconciliation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214"
   },
   {
    "title": "The loneliest man in the Knesset: How Naftali Bennett can become Israel's kingmaker - analysis",
@@ -92,14 +100,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T09:24:56Z",
    "summary": ""
-  },
-  {
-   "title": "Iran greenlit Hezbollah protests in Lebanon, pledged support against Israeli intervention - report",
-   "url": "https://www.jpost.com/middle-east/article-919214",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T08:16:44Z",
-   "summary": "Sources also linked developments in Lebanon to tensions between Iran and the US, as well as the conflict between the Houthis in Yemen and Saudi Arabia.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/750145"
   }
  ],
  "world": [
@@ -115,34 +115,20 @@
    ]
   },
   {
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "source": "BBC News",
+   "published": "2026-12-24T13:27:00Z",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
    "source": "BBC News",
    "published": "2026-12-24T13:07:54Z",
    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
-  },
-  {
-   "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
-   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-   "source": "CBS News",
-   "published": "2026-12-24T13:07:50Z",
-   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
-   "also": [
-    "NPR"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
-  },
-  {
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "source": "BBC News",
-   "published": "2026-12-24T12:52:12Z",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-   "also": [
-    "CBS News"
-   ]
   },
   {
    "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
@@ -153,6 +139,22 @@
    "image": "https://i.cbc.ca/ais/201eee62-ea79-4f78-adb8-5455f2ef06ee,1798115787340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C235%2C4500%2C2531%29%3B"
   },
   {
+   "title": "India and Pakistan close 2026 with old rows, new accusations",
+   "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
+   "source": "DW",
+   "published": "2026-12-24T12:56:00Z",
+   "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+   "image": "https://static.dw.com/image/80246920_6.jpg"
+  },
+  {
+   "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+   "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315",
+   "source": "DW",
+   "published": "2026-12-24T12:55:00Z",
+   "summary": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+   "image": "https://static.dw.com/image/69606368_6.jpg"
+  },
+  {
    "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
    "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
    "source": "ABC News",
@@ -161,19 +163,20 @@
    "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
   },
   {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
-   "source": "DW",
-   "published": "2026-12-24T12:47:00Z",
-   "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
-  },
-  {
    "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
    "url": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
    "source": "ABC News",
    "published": "2026-12-24T11:36:41Z",
    "summary": "Serbia's student movement is set to form a new government that will face the challenge of resolving the Kosovo dispute",
    "image": "https://s.abcnews.com/images/International/wirestory_6ae4a3520af9a8aaa34751d4d660ae86_16x9_1600.jpg"
+  },
+  {
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "source": "NPR",
+   "published": "2026-12-24T11:30:18Z",
+   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5217x2935+0+272/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2F04%2F2f90f8484854856f500072897a6c%2Fgettyimages-2310594876.jpg"
   },
   {
    "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
@@ -196,14 +199,6 @@
    "published": "2026-12-24T09:08:00Z",
    "summary": "The advertising agency which created marketing campaigns for Lionel Messi's drinks brand is to be sold to a new investment vehicle backed by Goldman Sachs, the Wall Street banking giant.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lionel-messi_7440958.jpg?20261224110459"
-  },
-  {
-   "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-   "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
-   "source": "Sky News",
-   "published": "2026-12-24T07:18:00Z",
-   "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255"
   }
  ],
  "trump": [
@@ -491,6 +486,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
+   "title": "6 US Detainees in Cuba as Trump Increases Pressure",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0FOTUVUT3ZDWHlWdllxRFQ2ZG0zWFd4bTA0ZGpLMjZHc0hmbE1rcVh6d0FUUGxMN3J1YXhyc2Z3VDk5TlcwbkZZRTZ5aVNVcVJBb0tmN041OV9POThkYzNnV0lFSV84eGVwZXlKWmtlaXBzWEZncl9YVHd5T1hRdzRBaFdJQQ",
+   "source": "Yahoo",
+   "published": "2026-12-24T01:02:00Z",
+   "summary": ""
+  },
+  {
    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
    "source": "CBS News",
@@ -517,13 +519,6 @@
     "Al Arabiya",
     "AP News"
    ]
-  },
-  {
-   "title": "How Trump views his Cuba path",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmlZNmR3NTBMdFRNZTVpVUtKTEFRVGdseTdsZl9BMUxsbVUxcXhwNjl2Szc0NGFZOEZNdDZCMWh6WG9OVW45V2E1TEVvWG03THF4LTVVTFBLam1VVlB3R1YxSlNBZjZXWlNWb2dWSXVqUnZsZlVadzdfV19tUzVScjh4OV8ydDcy",
-   "source": "Yahoo",
-   "published": "2026-12-23T21:00:30Z",
-   "summary": ""
   },
   {
    "title": "Trump downplays immediate Cuba operation",
@@ -611,6 +606,14 @@
  ],
  "turkey": [
   {
+   "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
+   "url": "https://www.jpost.com/middle-east/article-919280",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T13:21:26Z",
+   "summary": "Detainees described torture and severe beatings, with most documented cases involving Alawite men, including former security personnel who went through reconciliation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214"
+  },
+  {
    "title": "Syria sentences former military police chief to death for complicity in Sednaya Prison torture",
    "url": "https://www.jpost.com/middle-east/article-919270",
    "source": "Jerusalem Post",
@@ -645,14 +648,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T09:24:56Z",
    "summary": ""
-  },
-  {
-   "title": "Yair Golan tours Jerusalem with police chiefs, stresses freedom of worship ahead of Christmas",
-   "url": "https://www.jpost.com/israel-news/article-919180",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T20:38:01Z",
-   "summary": "Golan praised cooperation between Jewish, Muslim, Christian, and Druze police officers, calling it vital to a healthy and functioning Israeli society.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752059"
   },
   {
    "title": "Child, 13, Dies After Eighth-Floor Fall in Turkey",
@@ -783,6 +778,13 @@
  ],
  "ai": [
   {
+   "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T13:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
    "url": "https://www.jpost.com/israel-news/article-919191",
    "source": "Jerusalem Post",
@@ -811,8 +813,8 @@
   },
   {
    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVJDV3BvQ0NneDBoanVIZnVHUnF1MnhPTy0xdVVUa053azFIZmNvejlkSGJCWWJLMTBpRy1QYUpMd1RDNnMzbXhLLUlkM3NETk9NUF80MmlwR1lPYWpnU2JsZWRIUXBfQ0hsV1hoVGQ3M1ZUb3Z5T25LMXpFZw",
-   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMHpydkV1dlhiUVVoSjhsUENyOHBmRjYtODg0Yk9BUXMyOGNWOGVxSmJMdGVXdzY2NFF5dzZTSDdxcDVWXzZsU3FzcEpzbjRkU3JQdnRXcUhfZHJEa0dtczdRX0tLUDVWeXBsdUhKV3dFdUthQTcwd1A4UmNkZw",
+   "source": "Yahoo Finance Australia",
    "published": "2026-12-24T11:56:00Z",
    "summary": ""
   },
@@ -839,24 +841,17 @@
    "summary": ""
   },
   {
+   "title": "ChatGPT faces backlash over a change to its $20 subscription",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGdmSldrc3I1TXVkbXJtbjRhWWpNaHF1ZElocGdwZzBxajN2ZW9zeklqOUMyWnppby1jTGs0enRTN01JOGJrdEZ1blZBRVpDejY0S0JaYkF3aXAwNzRaeldMTXJjQ2M0cUY1bEpqN1hod2pNTEdOVTc3YktjN2kzNHBReTQyWGRaNHFv",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T22:47:00Z",
+   "summary": ""
+  },
+  {
    "title": "‘A Lot of Jobs Will Be Lost’ Due to AI",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNaa0VtV05pTEY3TDVVQ3hnOXZ3X1VkSXNyUHQ2QlF5ZFBFcGFrNTVRQW1EcEdJcXNMR3lKNDNoQU52Vm4tNjhNTVVMSjhrNEY0MjJ2RWt2bkxNTVN2OFM5Mld2LW8yLU9URkFYREd2c3ZUMkc2VDJEVmdTOUtDX2RsUWdVbTV4RHc1OE9vdnJzZ2Fn0gGaAUFVX3lxTE1fUWt2bGtFX3kzZ0FUMVFVNkR6c0luYmFhdTR4aHg5LS1ETncyX3NibExjVDFGaXRjV0poa2RBQzJQNm9kSEtGN2tvbmlBOGN4b3NxbXc2ZzRWSHFNMU9GX1BfaTJRWWlXNnphYTZBLUUyNWVQdVFoYXpJcGQ2OTg3Nnh5X0wzMFBfbGNKbHFhRjVhMEJtSGhFYlE",
    "source": "Al Arabiya",
    "published": "2026-12-23T21:35:10Z",
-   "summary": ""
-  },
-  {
-   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHlNaHVCVXpGOUdWVVh2TTcxMTk3dmZfNUREcUc3bURNZ2tGcjhUalM2NzZoSkFMNWRqN3VsX3l6c2N4TUxLLWxZWTctSjlkOHRNQjlRRlVfWE4zUUdHM1ZEYzVXa2RLaS1RM3ZITy1RSWk0d044c2F0MnNXdE9qOG5IVQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T17:53:57Z",
-   "summary": ""
-  },
-  {
-   "title": "Entry-level workers are already feeling AI in the job market",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw",
-   "source": "NBC News",
-   "published": "2026-12-23T17:30:23Z",
    "summary": ""
   }
  ],
@@ -1504,9 +1499,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T13:15:02Z",
+ "hazardsAt": "2026-12-24T13:30:38Z",
  "warnings": [],
- "checked": "2026-12-24T13:15:02Z",
+ "checked": "2026-12-24T13:30:38Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
