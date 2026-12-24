@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:21:35Z",
+ "updated": "2026-12-24T21:37:18Z",
  "items": [
   {
    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
@@ -8,6 +8,17 @@
    "published": "2026-12-24T10:13:41Z",
    "summary": "The Jerusalem Post's analysis says Eisenkot secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid. Nothing was signed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+  },
+  {
+   "title": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "url": "https://www.jpost.com/middle-east/article-919027",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T14:57:48Z",
+   "summary": "The Panama-flagged OPHELIA1 was struck on Tuesday by an unidentified projectile in the port of Basra, but there were no reported injuries, and damage was limited to some shattered glass.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1698,w_3018/751879",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "US restricts psych association’s accreditation arm due to handling of antisemitism",
@@ -75,14 +86,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2159,w_3238/752280"
   },
   {
-   "title": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919321",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T18:31:45Z",
-   "summary": "France, others can deploy peacekeepers on Lebanon-Syria border to stop smuggling • No new int’l force in Lebanon after UNIFIL",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4272,w_6404/752030"
-  },
-  {
    "title": "Report: China interested in taking part in Gaza’s reconstruction",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1hDRlhKNEZ2NGJDN1RmY1RnYmtyTl9wdHcyb0hCb01Bb0pwbXI0THFGV1dYeEtaYVJQbEFVY3gyb2l3b2JtdElSSWJZRExEQ1BiUWV0TnhLNS1jbDZBeUU2Y2pQWHA3Z0hXSTFrOVFSN1lZMW5LYmYyYW9WQnFPc0gxNUdGT3VrSS14eTM1b0liMVBic04yNzVJOTRod2phSElzUzJTZlJ4Ml9n",
    "source": "Times of Israel",
@@ -100,6 +103,38 @@
    "image": "https://s.abcnews.com/images/International/wirestory_91d8e043e8760a68902b659ddaf03b6e_16x9_1600.jpg"
   },
   {
+   "title": "Megaspeed to face criminal charges in Singapore",
+   "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+   "source": "CBS News",
+   "published": "2026-12-24T21:32:15Z",
+   "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg"
+  },
+  {
+   "title": "Storms spark US holiday travel chaos",
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+   "source": "DW",
+   "published": "2026-12-24T21:31:00Z",
+   "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+   "image": "https://static.dw.com/image/80293456_6.jpg"
+  },
+  {
+   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "source": "NPR",
+   "published": "2026-12-24T21:27:24Z",
+   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "source": "BBC News",
+   "published": "2026-12-24T21:22:33Z",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+  },
+  {
    "title": "In Nazareth, Christmas and a new Israeli government bring some hope",
    "url": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
    "source": "CBS News",
@@ -108,18 +143,21 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/ad3c973f-3862-4c59-980c-2984c98a18f7/thumbnail/1200x630/3519dbc795fd884a2f9674dec37f5af6/gettyimages-2310605145.jpg"
   },
   {
-   "title": "Megaspeed to face criminal charges in Singapore",
-   "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-   "source": "CBS News",
-   "published": "2026-12-24T20:36:23Z",
-   "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg"
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+   "source": "BBC News",
+   "published": "2026-12-24T20:56:02Z",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+   "also": [
+    "NPR"
+   ]
   },
   {
    "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw",
    "source": "AP News",
-   "published": "2026-12-24T20:37:00Z",
+   "published": "2026-12-24T20:41:55Z",
    "summary": ""
   },
   {
@@ -128,22 +166,6 @@
    "source": "CNN",
    "published": "2026-12-24T20:33:49Z",
    "summary": ""
-  },
-  {
-   "title": "Why talk of US military action against Cuba is growing",
-   "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
-   "source": "BBC News",
-   "published": "2026-12-24T19:30:36Z",
-   "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-   "source": "BBC News",
-   "published": "2026-12-24T18:08:52Z",
-   "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Thousands gather to mark Christmas Eve in Bethlehem",
@@ -168,22 +190,6 @@
    "published": "2026-12-24T14:40:44Z",
    "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
-  },
-  {
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "source": "NPR",
-   "published": "2026-12-24T14:40:34Z",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
-  },
-  {
-   "title": "India and Pakistan close 2026 with old rows, new accusations",
-   "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
-   "source": "DW",
-   "published": "2026-12-24T12:56:00Z",
-   "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
-   "image": "https://static.dw.com/image/80246920_6.jpg"
   }
  ],
  "trump": [
@@ -376,20 +382,16 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T20:40:16Z",
    "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291",
+   "also": [
+    "Arab News"
+   ]
   },
   {
    "title": "Saudi Arabia condemns terror attack on funeral in Pakistan",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUpUVlExQm1PZFBrSXVrMXlrS29Ca2tRWEpwOExBSG90eHQ1VXFodW10TFRNcHRvM3E1bXJOcjJDUFJQTS15ZUNQTG1Xb0pZWHBLT3ZDZTNvSW04ZU0wQjFvelc3X3Ytd3p4SjlxcnNGRkJCMExSMFRPVTRFMlBKRnVCRTUtSEtHVWc5WWdZd3A0M044SUU0YzJRSm1IS0RwSEtnUHRDcw",
    "source": "Arab News",
    "published": "2026-12-24T18:06:43Z",
-   "summary": ""
-  },
-  {
-   "title": "Kuwait army says intercepting hostile drones",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXBzYTExS09XbFNCTEdFU2k2Z3VRS283R0d3UG1pR0xHU05aUFFEUEJFSElVZ1pPTml3SjB1V3haRmhWNlEyeTRRV3BhbXZNSG5odTA5Yjh5NElfYVZodUc1NEU5WFRBVkNIQ3pQeTNRa3NWVDRUZlBJS1lZcjBQcklSbkl5V2g4RVB6bUdsMXNPT0k",
-   "source": "Arab News",
-   "published": "2026-12-24T17:20:55Z",
    "summary": ""
   },
   {
@@ -526,7 +528,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-23T03:46:00Z",
+   "published": "2026-12-22T23:50:00Z",
    "summary": ""
   },
   {
@@ -731,9 +733,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
     "AP News",
+    "Yahoo",
     "NBC News",
-    "Yahoo Finance",
-    "Politico"
+    "Yahoo Finance"
    ]
   },
   {
@@ -777,10 +779,10 @@
    "summary": ""
   },
   {
-   "title": "Promised fruit picking in Australia, killed in Russia's war against Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUxUZzZ3ay16SG5qb0d0Y2l0X0J1aEhGZ3dNOHFtNVBWVzhDNnBIa0RNREtHdDQ4bG1ibUNzdU1Vc3BRc2lqVDVVOTZKWUpydUt6NjB2eFNQXzVkdWs1QlBTdnc5alZtLXRfYmtvUUtzV20zSFU1RGdHbXJVTEF4X0xOSXJ2WEprUmdTTXU0SkFhT0NQRWNuV1ZlUjA",
-   "source": "Yahoo",
-   "published": "2026-12-24T08:51:24Z",
+   "title": "Syria, Russia hold fresh talks over future of Moscow’s military presence",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdThqbjJEUTc1WG5GVWZiakQ0YjhvSXl3eWFUMndaemQ3RXUzZ3k2RDV1Zmg2VE14ajFUMTF4V3hrdnlBdHFyVWV3dnhoM0tyRlNPLWVmN0FoWER2bU5KR0pQT2d6eFdaM3lvM0JFMGhPaVYxejhOdmEyNXFMVEw0UlpWekJwbG9GdHBZb2U2MHRzbVZGZHJyT0llS0dPc1BRQ0JGaXJaNlNPdXdac0FYQzhkX0pvZw",
+   "source": "Arab News",
+   "published": "2026-12-24T08:45:56Z",
    "summary": ""
   }
  ],
@@ -1512,9 +1514,9 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2026-12-24T21:21:35Z",
+ "hazardsAt": "2026-12-24T21:37:18Z",
  "warnings": [],
- "checked": "2026-12-24T21:21:35Z",
+ "checked": "2026-12-24T21:37:18Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
