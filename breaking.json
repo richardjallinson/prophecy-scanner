@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:48:10Z",
+ "updated": "2026-12-24T10:04:00Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -9,19 +9,20 @@
    "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced."
   },
   {
+   "title": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
+   "url": "https://www.jpost.com/israel-news/article-919167",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T16:30:43Z",
+   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3553,w_5329/670220"
+  },
+  {
    "title": "IDF overhauls armored vehicle maintenance network following lessons from war",
    "url": "https://www.jpost.com/defense-and-tech/article-919223",
    "source": "Jerusalem Post",
    "published": "2026-12-24T09:00:19Z",
    "summary": "Behind every tank crossing into enemy territory, every armored personnel carrier transporting infantry troops, and every self-propelled artillery system lies a critical logistical network.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_606,w_1080/752143"
-  },
-  {
-   "title": "IDF West Bank commander says he’s ashamed over failure to stop settler violence",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmlUaU4tUVdxUWQ4MEZGMGFNT0RYOWUtcjF3cWRhZGNOQm5xSjR3SnBJTjFsOGwzSVpfaDdRVk9NcDF1NWU4N2NTRTlmd2swanlTQXV4OTRuMkpYY19YZ2ZVZkdUMWtReC1SY1V2b3oxa25IbXdXUmRRQkZJY1lTNmVmTnllQmxfQzNUTWRpNThTeTVlTFprLXRIYUIzRnNGZHFGRVNDRDJ4THlzNjZZZUFQeV9GUGlfU2xobExhZE1YUQ",
-   "source": "Times of Israel",
-   "published": "2026-12-24T09:44:03Z",
-   "summary": ""
   },
   {
    "title": "Hezbollah pauses protests for Christmas as Lebanon's top church leader backs disarming terror group",
@@ -82,17 +83,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T04:24:57Z",
    "summary": "Iraq's prime minister called the drone attack on a vehicle in Dhi Qar a 'flagrant violation' of international law.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1694,w_3022/752089",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOFc0Y2ZNSWM2bWdlR2J4elB0TGxxVG1PTTBwRU95eXVhYkxka0MwWmMxX1BaZjBvUUx2M19ocGhxUWhEanlXblZhTXNjc0h6bnNkVmNTNjFvZ2tOWG91bm1XUXR0Z1U",
-   "source": "Times of Israel",
-   "published": "2026-12-24T00:16:21Z",
-   "summary": ""
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1694,w_3022/752089"
   }
  ],
  "world": [
@@ -109,12 +100,28 @@
    ]
   },
   {
-   "title": "Singapore police kill bus driver after he rams 45 vehicles and injures 21 people",
-   "url": "https://abcnews.com/International/wireStory/singapore-police-kill-indian-bus-driver-after-rams-139163465",
+   "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+   "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
    "source": "ABC News",
-   "published": "2026-12-24T08:44:30Z",
-   "summary": "Police in Singapore have shot and killed an Indian national after he rammed a bus into 45 vehicles across several expressways and injured 21 people",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "published": "2026-12-24T09:52:17Z",
+   "summary": "Bangladesh’s ousted Prime Minister Sheikh Hasina will return to the country through a land border with India to end two years of exile",
+   "image": "https://s.abcnews.com/images/International/wirestory_782193e60273326953ca2cadad1e4a23_16x9_1600.jpg"
+  },
+  {
+   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "source": "NPR",
+   "published": "2026-12-24T09:46:32Z",
+   "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+   "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+   "source": "ABC News",
+   "published": "2026-12-24T09:30:30Z",
+   "summary": "A suicide bomber has detonated his explosive vest at a funeral in northwestern Pakistan, killing at least 14 people and wounding 32 others",
+   "image": "https://s.abcnews.com/images/International/wirestory_85b9b651ac246fdf24edbb4fc076f188_16x9_1600.jpg"
   },
   {
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -126,14 +133,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
-   "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
-   "source": "ABC News",
-   "published": "2026-12-24T08:43:24Z",
-   "summary": "A suicide bomber has detonated his explosive vest at a funeral in northwestern Pakistan, killing at least 14 people and wounding 32 others",
-   "image": "https://s.abcnews.com/images/International/wirestory_85b9b651ac246fdf24edbb4fc076f188_16x9_1600.jpg"
   },
   {
    "title": "US judge dismisses lawsuit to block Trump’s presidential library in Florida",
@@ -181,14 +180,6 @@
    "published": "2026-12-23T21:25:00Z",
    "summary": "On Dec. 23 and Dec. 24, you'll get to see the biggest full moon of the year. The moon doesn't orbit Earth in a perfect circle but rather oval-shaped. A supermoon occurs when a full moon coincides with or comes close to perigee, the…",
    "image": "https://i.cbc.ca/ais/958cbf5c-26e6-4562-a7ea-21b094374e56,1798054718567/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
-  },
-  {
-   "title": "Pakistan's mineral ambitions hampered by division, violence",
-   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
-   "source": "DW",
-   "published": "2026-12-23T14:15:00Z",
-   "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
-   "image": "https://static.dw.com/image/80152666_6.jpg"
   }
  ],
  "trump": [
@@ -423,10 +414,7 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc045YmFEclplVm1FQzBHZVg4eHl4Q1h6M295c3p6dzNkbjlrdzRweXctb0lGeER3RFBncDNhWkdBVldJVUFRNWc3Q0FJOTIzS2Q0eDRlOTFuMVFDMHFwWkwtWENBem9lYV9peUVMVWJBRFNqbDQ3MTZfa0NwUEptekxadVdoTzg4RktCNTRrVFhGNy00Y3Y3SHlSYXpYM1B0Yng2YV8xTkpzQy01N3hr0gG0AUFVX3lxTE9sMTZEYXI3ZHhhV2JWeEI0bWxac1MzSXdNLUlJRGswTnlUR3o5cXFkMEdEbDZGMnAtMzlodWFSVDRxWC1OYWRrUkNhTE9LdFpwT3Zxa2dmdXhoSVc5ODNlV3kyTFR4SV9QNnBUOHdVcG1RTnZHTVBnWmdHTnpWY25ySnlKNlBoRi1fS2NZbDJZTlhLZFBldFBvMURodjJZMVVEYnNQNVV4aEJvWDBCbjRsN3MyQw",
    "source": "Al Arabiya",
    "published": "2026-12-23T20:59:32Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "summary": ""
   },
   {
    "title": "Kuwait arrests two suspects over Islamic State, al-Qaeda terrorist plots",
@@ -696,6 +684,14 @@
    "image": "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3B"
   },
   {
+   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+   "source": "ABC News",
+   "published": "2026-12-24T05:30:20Z",
+   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
+   "image": "https://s.abcnews.com/images/International/wirestory_d01b7036356b9b1ea9f406787e017bca_16x9_1600.jpg"
+  },
+  {
    "title": "Australian Shares Close Higher; Fortescue Concludes Sales Talks With China Mineral Resources Group",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQblM3VkRxVExxRzFHQml6YW13dmd2eFN1RGYzRHRZVGNyZWlBakxLbUh0eEVKTWtZMlp0Y0VUSHAybG5kVmpIM2dqdGl4TzNTS1ZRTjZRSjF4Rm1wQ1V0S1BDZ0tsSUYzdDRJOE9tRnh6aHZkWWQ0cTJKVXhmdC1ySUt5OXk1SnpCNVZPeWp2Nkk3SzQ",
    "source": "Yahoo Finance Australia",
@@ -708,14 +704,6 @@
    "source": "Yahoo",
    "published": "2026-12-24T02:23:00Z",
    "summary": ""
-  },
-  {
-   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-   "source": "ABC News",
-   "published": "2026-12-24T00:55:56Z",
-   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "ASX big caps digest: Woodside strikes Browse deal, Fortescue resolves China iron ore negotiations",
@@ -741,6 +729,14 @@
    "published": "2026-12-23T23:51:00Z",
    "summary": "OpenAI's chief executive called this an \"urgent moment for AI\" and proposed a federal agency that could limit how capable advanced AI systems become relative to people.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+  },
+  {
+   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "source": "NPR",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2735+0+0/resize/3914x2735!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg"
   },
   {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
@@ -819,13 +815,6 @@
    "also": [
     "Yahoo Finance UK"
    ]
-  },
-  {
-   "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T16:00:00Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1474,11 +1463,24 @@
    "from": "2026-12-24T08:42:24Z",
    "url": "https://www.jpost.com/middle-east/article-919220",
    "source": "Jerusalem Post (live)"
+  },
+  {
+   "id": "unrest-619c6bdfe985",
+   "category": "Unrest",
+   "headline": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
+   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
+   "place": "Palestine",
+   "lat": 32.0,
+   "lon": 35.3,
+   "at": "2026-12-23T16:30:43Z",
+   "from": "2026-12-23T16:30:43Z",
+   "url": "https://www.jpost.com/israel-news/article-919167",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T09:48:10Z",
+ "hazardsAt": "2026-12-24T10:04:00Z",
  "warnings": [],
- "checked": "2026-12-24T09:48:10Z",
+ "checked": "2026-12-24T10:04:00Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
