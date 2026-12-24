@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:43:07Z",
+ "updated": "2026-12-24T18:43:57Z",
  "items": [
   {
    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
@@ -367,7 +367,6 @@
    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "also": [
-    "AP News",
     "Politico",
     "Sky News",
     "CBC News"
@@ -394,7 +393,8 @@
    "published": "2026-12-22T19:23:38Z",
    "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
    "also": [
-    "AP News"
+    "AP News",
+    "CNN"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   }
@@ -579,21 +579,19 @@
  ],
  "g7": [
   {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
    "source": "Politico",
    "published": "2026-12-17T19:09:00Z",
    "summary": ""
+  },
+  {
+   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
+   "source": "ABC News",
+   "published": "2026-12-17T07:46:21Z",
+   "summary": "President Donald Trump used his platform at this year’s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
+   "image": "https://s.abcnews.com/images/US/wirestory_aa0693d38f0e05d25677f99c7855631d_16x9_1600.jpg"
   },
   {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
@@ -602,13 +600,6 @@
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
-  },
-  {
-   "title": "G20 leaders put differences with Trump on full display at summit",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmUWdWTHk4SjBkQVM4bElkZGpjeGZRQ25hREJ4eC16MEppbC1UT2VnSmh6SlBmVURObWdsc2Z4Z19kWHhGSkxtNndyZTAzMl9jZFlFZGQtUE9wVkFCM0ttNjZUUU95Ync",
-   "source": "CBC News",
-   "published": "2026-12-16T08:00:00Z",
-   "summary": ""
   },
   {
    "title": "As Vance weighs a 2028 run, it's Rubio generating G20 buzz",
@@ -767,8 +758,8 @@
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
-    "AP News",
     "NBC News",
+    "AP News",
     "Yahoo Finance",
     "Politico"
    ]
@@ -1554,9 +1545,9 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2026-12-24T18:43:07Z",
+ "hazardsAt": "2026-12-24T18:43:57Z",
  "warnings": [],
- "checked": "2026-12-24T18:43:07Z",
+ "checked": "2026-12-24T18:43:57Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
