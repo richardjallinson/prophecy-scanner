@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-24T12:10:31Z",
+ "updated": "2026-12-24T12:26:23Z",
  "items": [
   {
-   "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+   "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot - analysis",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
    "source": "Jerusalem Post",
    "published": "2026-12-24T10:13:41Z",
    "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
+  },
+  {
+   "title": "Argentine court advances landmark crimes against humanity case against Iranian officials",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919265",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T12:18:00Z",
+   "summary": "The case concerns alleged crimes against humanity committed by officials of the Islamic Republic during the 2022 Woman, Life, Freedom protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3679,w_5832/703828"
   },
   {
    "title": "Assassinated Iranian chemist worked on covert nuclear, missile programs, documents show",
@@ -91,26 +99,51 @@
    "published": "2026-12-24T07:13:47Z",
    "summary": "Abu Mahdi took part in kidnapping Sgt. Ron Sherman, Cpl. Nik Beizer, and St.-Sgt. Tamir Nimrodi from the Gaza Coordination and Liaison Administration offices during the October 7 massacre.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2560/752105"
-  },
-  {
-   "title": "Palestinians say one killed in Gaza strike",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWZ4R3VDS1J5Y3VpR2docmdnak00RXN3ekxHanBZTTZhRkFFQkFqOWF2bE1QYTRleXdOUmFqODMyN1VVUktOekRCV2o0TGxITjVMd2NFLVpDYzY0QWNIdDQtbGFqMkJkS05hLVEzYWtSd254dGhyb25NNXB2UHNBNGVWVFFvNUtDdi0yXzVJWlhFUQ",
-   "source": "Times of Israel",
-   "published": "2026-12-24T05:24:56Z",
-   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "source": "NPR",
+   "published": "2026-12-24T11:13:06Z",
+   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg"
+  },
+  {
+   "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
    "source": "BBC News",
-   "published": "2026-12-24T12:04:53Z",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+   "published": "2026-12-24T12:22:55Z",
+   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61ba/live/6bb91390-ff94-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "source": "CBS News",
+   "published": "2026-12-24T12:19:38Z",
+   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
    "also": [
-    "CBS News"
-   ]
+    "NPR"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
+  },
+  {
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+   "source": "ABC News",
+   "published": "2026-12-24T12:16:05Z",
+   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands",
+   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
+  },
+  {
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "source": "BBC News",
+   "published": "2026-12-24T12:14:10Z",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
@@ -121,52 +154,17 @@
    "image": "https://s.abcnews.com/images/International/wirestory_6ae4a3520af9a8aaa34751d4d660ae86_16x9_1600.jpg"
   },
   {
-   "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
-   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-   "source": "CBS News",
-   "published": "2026-12-24T11:35:00Z",
-   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
-   "also": [
-    "NPR"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
-  },
-  {
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-   "source": "BBC News",
-   "published": "2026-12-24T11:29:05Z",
-   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png"
-  },
-  {
-   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-   "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
-   "source": "ABC News",
-   "published": "2026-12-24T11:14:31Z",
-   "summary": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict",
-   "image": "https://s.abcnews.com/images/International/wirestory_33ce245cdd17082c8544603ff3b6232a_16x9_1600.jpg"
-  },
-  {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "source": "NPR",
-   "published": "2026-12-24T11:13:06Z",
-   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg"
-  },
-  {
-   "title": "Former prisoners describe torture and starvation in RSF detention after el-Fasher’s fall",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlNTbGtMREk3Ql84SHRSQkJHc09QeU12Tzh3alg3THE5R2ctdkRXQlJXcG9zX3E2bUxNSFlWOG0wQm5VVHYzcjNJV2UxcXk5TGhJTjNyVDM3Qnp4c0xOczdDdmNCVmlzZWtkQjdvM0hjdU1zWlJ0QlBSRFRXM2JBdW1oN2VpaHhGQ2JwUEt0MXM3bVd2NlhrcC1VMWNOZFpET25hZmphSFV1MlYzVVY0",
+   "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw",
    "source": "AP News",
-   "published": "2026-12-24T10:50:00Z",
+   "published": "2026-12-24T11:30:00Z",
    "summary": ""
   },
   {
-   "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXlnT1NRN09yRTEtUk1KU041dlE2X0VEM29OOUhXaWl2QWM4azlKN3RfUGlCTGdCN1B2RHhTdzV1UTlHaURTSGJTLTBRTlkyN08tLWIyMUJZQWVYd2FsZXUwcmQxQTlhZHpXd253dnU3ZjFTYlJ1WnNiT1JadUNGYVB2dG9wMlc3ajdZZVA0cXN0ODFMSWdhOVI1OEJldw",
+   "title": "One Extraordinary Photo: Moonlighting",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS195aDE4ZlVxYzdEU2YzMmZXQXBERmlUTHN5LVU5TkFUVXpqY3Ntc3cxel9SWm5PVTlSbG5KMHFTdlVEUDZxMDNxZ3pNem83YjNVM2RWYWF3Y3IzNFhLZS1qcHVvdGpVOExraUZsbVRHaUVXTmlLZmt3Z0lLcUtMS2w0R0I",
    "source": "AP News",
-   "published": "2026-12-24T10:04:00Z",
+   "published": "2026-12-24T11:23:00Z",
    "summary": ""
   },
   {
@@ -195,7 +193,7 @@
   },
   {
    "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-   "url": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
+   "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
    "source": "Sky News",
    "published": "2026-12-24T07:18:00Z",
    "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
@@ -297,11 +295,16 @@
    "url": "https://www.jpost.com/middle-east/article-919235",
    "source": "Jerusalem Post",
    "published": "2026-12-24T10:22:33Z",
-   "summary": "According to the Defense Ministry, money held in the targeted wallets was used to purchase weapons and equipment for terrorist activity, including smuggling operations.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956",
-   "also": [
-    "Times of Israel"
-   ]
+   "summary": "Defense Minister Liberman ordered the seizure of more than $6 million in digital-currency wallets. The Defense Ministry says the money bought weapons and equipment for terror activity, including smuggling.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956"
+  },
+  {
+   "title": "Argentine court advances landmark crimes against humanity case against Iranian officials",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919265",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T12:18:00Z",
+   "summary": "The case concerns alleged crimes against humanity committed by officials of the Islamic Republic during the 2022 Woman, Life, Freedom protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3679,w_5832/703828"
   },
   {
    "title": "Assassinated Iranian chemist worked on covert nuclear, missile programs, documents show",
@@ -310,6 +313,13 @@
    "published": "2026-12-24T11:34:43Z",
    "summary": "An Iran International investigation links Reza Shahrabi Farahani, killed in a car bombing near Tehran, to Iran's covert nuclear and IRGC missile programs.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751563"
+  },
+  {
+   "title": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01yaDNlV3FDTGtLUVFGenNjSGZfaU1Yal9CZTlBaHRMNzNJTTJBSmM3d0xSa1BpSWFiZFJsaXBRZ3FGTWhPbkFUdVJJc3BkS1BSUUtrMzZkMUd4OW00ZkpQSEFfRmNuUm9ZRzd4T1ZXVjJwd042NG1LdVY1XzkxZzBleFZvcHhrZTN1QlNja05WRnZYUU0wRF9Rak80bzlMN3NORGxwa3BWYmY1QWg0YklCZ1h3bjI0bml4a0F0UQ",
+   "source": "Times of Israel",
+   "published": "2026-12-24T08:19:56Z",
+   "summary": ""
   },
   {
    "title": "Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
@@ -413,6 +423,13 @@
    "also": [
     "Al Arabiya"
    ]
+  },
+  {
+   "title": "Saudi defense minister arrives in China",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSk5fdzEtc1RtS3JHcVFQUVJLYWx3TEVZd2I2WmtxVTZ4dWV2TnliNFhBZ29Qa1NaRExNS3pvbHY4V0ZVQlh6M1JoRWlULWdoT1V0dnJBUDZiYjlNZnhrSEthWmI2VDZKUXB2RlB3YklpM0IzbGltcjZpUXlOYjgxYUpETHlPb24tZlJQbS13",
+   "source": "Arab News",
+   "published": "2026-12-24T02:32:10Z",
+   "summary": ""
   },
   {
    "title": "Manchester United transfer targets clash over red card appeal in Saudi Super Cup final",
@@ -664,9 +681,19 @@
    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
    "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
    "source": "Sky News",
-   "published": "2026-12-23T22:56:00Z",
-   "summary": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206"
+   "published": "2026-12-24T11:53:17Z",
+   "summary": ""
+  },
+  {
+   "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "source": "CBS News",
+   "published": "2026-12-24T12:19:38Z",
+   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+   "also": [
+    "NPR"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
   },
   {
    "title": "Turkey says begun process of relinquishing ownership of its Russian S-400 systems",
@@ -693,7 +720,7 @@
     "AP News",
     "BBC News",
     "Yahoo Finance",
-    "Arab News"
+    "Politico"
    ]
   },
   {
@@ -712,7 +739,7 @@
   },
   {
    "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-   "url": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
+   "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
    "source": "Sky News",
    "published": "2026-12-24T07:18:00Z",
    "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
@@ -734,30 +761,25 @@
    "summary": ""
   },
   {
+   "title": "Saudi defense minister arrives in China",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSk5fdzEtc1RtS3JHcVFQUVJLYWx3TEVZd2I2WmtxVTZ4dWV2TnliNFhBZ29Qa1NaRExNS3pvbHY4V0ZVQlh6M1JoRWlULWdoT1V0dnJBUDZiYjlNZnhrSEthWmI2VDZKUXB2RlB3YklpM0IzbGltcjZpUXlOYjgxYUpETHlPb24tZlJQbS13",
+   "source": "Arab News",
+   "published": "2026-12-24T02:32:10Z",
+   "summary": ""
+  },
+  {
    "title": "China says US violated WTO obligations in annual compliance report",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVNVX21hX284VF8xVDZzOVAySTVmdFdoTVVjR3E4ZTNrLVRNemVlRE42WXN6RzZWQ3hvZVZXNkVJVGI3bTlTRXN3Vy1OVkt3ZlFLa0hVRDJIVTJGVzJRUVhtWFJ2dUlLcmZ5N0k1UWNxbV95dGxZaVFCeG85ejlmVWt6bVhhcUxGNnB4aTJtRQ",
    "source": "Yahoo",
    "published": "2026-12-24T02:23:00Z",
    "summary": ""
-  },
-  {
-   "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-   "source": "CBS News",
-   "published": "2026-12-24T01:21:04Z",
-   "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
-   "also": [
-    "Times of Israel",
-    "DW"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/7a914b9d-a7fb-4a49-b5b3-bdcad3c72488/thumbnail/1200x630/3f1660eeacae5d57847ed09665acd452/gettyimages-2310605321.jpg"
   }
  ],
  "ai": [
   {
    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1keVhIaHRTUzNvQVVETFFUUHhwS2dYY25DMGlQb0tXbWg3ZEdOczFKY3dLdmVULWFsQ2FQdm5qZjNMSnVLbHZRc2l0eXA4QTNncjlYZWZDa24ydld5WWdqTDV4QWlBeDVVX2x0YTRESDJKU2hiZGlBN2RsTEoyQQ",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMHpydkV1dlhiUVVoSjhsUENyOHBmRjYtODg0Yk9BUXMyOGNWOGVxSmJMdGVXdzY2NFF5dzZTSDdxcDVWXzZsU3FzcEpzbjRkU3JQdnRXcUhfZHJEa0dtczdRX0tLUDVWeXBsdUhKV3dFdUthQTcwd1A4UmNkZw",
+   "source": "Yahoo Finance Australia",
    "published": "2026-12-24T11:56:00Z",
    "summary": ""
   },
@@ -1480,9 +1502,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T12:10:31Z",
+ "hazardsAt": "2026-12-24T12:26:23Z",
  "warnings": [],
- "checked": "2026-12-24T12:10:31Z",
+ "checked": "2026-12-24T12:26:23Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
