@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:53:31+00:00",
+ "updated": "2026-12-24T23:54:17+00:00",
  "readings": [
   {
    "at": "2026-12-01T12:00:00Z",
@@ -2797,109 +2797,62 @@
     "why": "A short truce began between two warring nations a day after one of the war's deadly strikes."
    },
    "id": "2026-12-24-0651"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "change": 0,
+   "day": "Dec 24",
+   "factors": [
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Saudi talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Board of Peace / Gaza"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "Iran"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Israeli coalition talks"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "US political clock"
+    },
+    {
+     "changed": false,
+     "direction": "Toward 2027",
+     "name": "Abraham Accords"
+    },
+    {
+     "changed": false,
+     "direction": "Mixed",
+     "name": "G7 toward ten"
+    }
+   ],
+   "label": "Thu Dec 24, 6:52 PM EST",
+   "reading": 67,
+   "reason": "Rioters against the new government attacked police and journalists in Jerusalem, and 13 were arrested. The Shin Bet says Iran is working covertly to stir violence in Israel's streets. A house divided against itself shall not stand (Matthew 12:25), and a covenant needs a government that stands. Handing withheld Palestinian tax money to the Board of Peace is still only being weighed. The meter holds at 67%: no factor moved and no checkpoint was met.",
+   "run": "Evening",
+   "verse": {
+    "ref": "Matthew 12:25",
+    "story": "13 arrested at right-wing riot in Jerusalem, as protesters attack police, journalists",
+    "text": "And Jesus knew their thoughts, and said unto them, Every kingdom divided against itself is brought to desolation; and every city or house divided against itself shall not stand.",
+    "why": "Israel's new government faces violent protests in its capital, and its security service says Iran is feeding the division."
+   },
+   "id": "2026-12-24-1852"
   }
  ],
  "headlines": [
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "Eisenkot close to forming Israel's 38th government",
-   "rank": 1,
-   "source": "Times of Israel",
-   "summary": "Coalition deals signed with bloc partners; Ra'am says it will vote for the government. Mandate reportedly expires Sunday, Monday swearing-in targeted; UTJ rabbis still reviewing draft framework.",
-   "topic": "Israel's government",
-   "unconfirmed": false,
-   "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
-   "id": "2026-12-03-2326-1"
-  },
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "Gaza stabilization force to enter Rafah within 60 days",
-   "rank": 2,
-   "source": "Times of Israel",
-   "summary": "ISF commander Maj. Gen. Jasper Jeffers says up to 500 troops (Kosovo, Morocco, Albania, Egypt, Jordan) will deploy; no Hamas disarmament deadline.",
-   "topic": "Board of Peace / Gaza",
-   "unconfirmed": false,
-   "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/",
-   "id": "2026-12-03-2326-2"
-  },
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "Iran threatens Gulf oil exports; Trump \"not looking\" for a deal",
-   "rank": 3,
-   "source": "Al Jazeera",
-   "summary": "Ghalibaf threatened to block Gulf exports if the US blockade continues; IRGC claims three tankers hit mines. Qatar says contacts continue.",
-   "topic": "Iran war",
-   "unconfirmed": false,
-   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-   "id": "2026-12-03-2326-3"
-  },
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "Houthi missile intercepted over Riyadh",
-   "rank": 4,
-   "source": "Times of Israel / Reuters",
-   "summary": "Saudi-led coalition says it destroyed a cruise missile; debris injured four. No new normalization movement reported.",
-   "topic": "Saudi–Israel normalization",
-   "unconfirmed": false,
-   "url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
-   "id": "2026-12-03-2326-4"
-  },
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "US hosts UK, French and German advisers on Ukraine",
-   "markers": [
-    "King of the north (Russia)",
-    "Mystery Babylon (EU)"
-   ],
-   "rank": 5,
-   "source": "Malay Mail / AFP",
-   "summary": "Witkoff and Kushner called the talks productive; a meeting with Rubio reportedly follows Friday.",
-   "topic": "Russia",
-   "unconfirmed": false,
-   "url": "https://www.malaymail.com/news/world/2026/12/04/us-hosts-uk-french-and-german-officials-for-talks-on-ending-ukraine-war/245872",
-   "id": "2026-12-03-2326-5"
-  },
-  {
-   "at": "2026-12-04T04:26:00Z",
-   "digest": "2026-12-03-2326",
-   "digestLabel": "Thu Dec 3, 11:26 PM EST · Test run",
-   "headline": "Jensen Huang questioned by Congress over Megaspeed",
-   "markers": [
-    "Kings of the east (China)"
-   ],
-   "rank": 6,
-   "source": "CNBC",
-   "summary": "Headlines say Huang acknowledged chips were likely smuggled into China; lawmakers accused him of \"willful blindness.\" Based on headlines only.",
-   "topic": "China",
-   "unconfirmed": true,
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "id": "2026-12-03-2326-6"
-  },
-  {
-   "at": "2026-12-04T06:05:00Z",
-   "digest": "2026-12-04-0105",
-   "digestLabel": "Fri Dec 4, 1:05 AM EST · On demand",
-   "headline": "Eisenkot coalition still waiting on two UTJ rabbis",
-   "markers": [],
-   "rank": 1,
-   "source": "AP via WSB-TV",
-   "summary": "Haaretz reports an Eisenkot–UTJ deal pending approval by Rabbis Lando and Hirsch; AP says Eisenkot has until Sunday to present a government or seek a two-week extension.",
-   "topic": "Israel's government",
-   "unconfirmed": false,
-   "url": "https://www.wsbtv.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/",
-   "watch": [],
-   "id": "2026-12-04-0105-1"
-  },
   {
    "at": "2026-12-04T06:05:00Z",
    "digest": "2026-12-04-0105",
@@ -9993,6 +9946,187 @@
    "url": "https://www.jpost.com/middle-east/article-919214",
    "watch": [],
    "id": "2026-12-24-0651-9"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "13 arrested at right-wing riot in Jerusalem, as protesters attack police, journalists",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 1,
+   "source": "Times of Israel",
+   "summary": "Anti-government protesters clashed with police and attacked journalists in Jerusalem as protests were held nationwide, including outside lawmakers' homes. The Shin Bet separately said Iran has been acting covertly to instigate violence in Israel amid the protests.",
+   "topic": "Israel's government",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists",
+   "watch": [],
+   "id": "2026-12-24-1852-1"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "IDF warns another Israel-Hezbollah war could erupt before long",
+   "lat": 33.85,
+   "lon": 35.86,
+   "markers": [],
+   "place": "Lebanon",
+   "rank": 10,
+   "source": "Jerusalem Post",
+   "summary": "The IDF warned that another war with Hezbollah could break out before long, the Jerusalem Post reports.",
+   "topic": "Times of Israel & Jerusalem Post",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919287",
+   "watch": [],
+   "id": "2026-12-24-1852-10"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Israel weighs sending withheld Palestinian Authority taxes to Board of Peace",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 2,
+   "source": "Jerusalem Post",
+   "summary": "The Jerusalem Post reports Israel is considering transferring Palestinian tax revenues it has withheld to the Board of Peace. No decision has been reported.",
+   "topic": "Board of Peace / Gaza",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-919301",
+   "watch": [],
+   "id": "2026-12-24-1852-2"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Trump will sign sweeping export controls bill despite reservations",
+   "lat": 38.9,
+   "lon": -77.04,
+   "markers": [
+    "Kings of the east (China)"
+   ],
+   "place": "Washington, DC, USA",
+   "published": "2026-12-24T17:38:30Z",
+   "rank": 3,
+   "source": "NBC News",
+   "summary": "Trump told NBC News he will not veto a bill tightening export controls that curbs China's access to advanced US computing chips. Beijing has warned of countermeasures.",
+   "topic": "China",
+   "unconfirmed": false,
+   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+   "watch": [],
+   "id": "2026-12-24-1852-3"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
+   "markers": [],
+   "published": "2026-12-24T22:41:40Z",
+   "rank": 4,
+   "source": "Jerusalem Post",
+   "summary": "Trump played down reports that Nvidia chips were found in Iranian drones and issued a fresh threat against Iran, the Jerusalem Post reports.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/international/article-919334",
+   "watch": [],
+   "id": "2026-12-24-1852-4"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "AI is accelerating cyberattacks, experts warn of even more damage in 2027",
+   "markers": [],
+   "rank": 5,
+   "source": "CNBC",
+   "summary": "Security experts told CNBC that AI is speeding up cyberattacks and expect even more damage in 2027 as defenders struggle to keep pace.",
+   "topic": "AI, cyber attacks & Nvidia",
+   "unconfirmed": false,
+   "url": "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "watch": [],
+   "id": "2026-12-24-1852-5"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "lat": 48.38,
+   "lon": 31.17,
+   "markers": [
+    "King of the north (Russia)"
+   ],
+   "place": "Ukraine",
+   "published": "2026-12-24T17:14:35Z",
+   "rank": 6,
+   "source": "BBC News",
+   "summary": "Both leaders said the US-brokered Christmas ceasefire was largely being observed, though each side accused the other of violations. Ukraine and its allies called for the truce to be extended.",
+   "topic": "Russia",
+   "unconfirmed": false,
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "watch": [],
+   "id": "2026-12-24-1852-6"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Shin Bet probing Iranian involvement in fabricated calls to protest outside MK Tibi's home",
+   "lat": 31.5,
+   "lon": 34.9,
+   "markers": [],
+   "place": "Israel",
+   "published": "2026-12-24T23:01:37Z",
+   "rank": 7,
+   "source": "Jerusalem Post",
+   "summary": "The Shin Bet is investigating whether Iran was behind fabricated calls urging people to protest outside the home of Arab lawmaker Ahmad Tibi.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-919333",
+   "watch": [],
+   "id": "2026-12-24-1852-7"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "After Trump meeting, Eisenkot, Lapid speak with Jeffries, Schumer to rebuild ties with US Democrats",
+   "markers": [],
+   "published": "2026-12-24T22:11:18Z",
+   "rank": 8,
+   "source": "Jerusalem Post",
+   "summary": "Prime Minister Eisenkot and Yair Lapid spoke with Democratic leaders Hakeem Jeffries and Chuck Schumer in a bid to rebuild Israel's ties with the party.",
+   "topic": "Trump & Israel security terms",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/israel-news/article-919332",
+   "watch": [],
+   "id": "2026-12-24-1852-8"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "lat": 33.22,
+   "lon": 43.68,
+   "markers": [],
+   "place": "Iraq",
+   "published": "2026-12-24T20:40:16Z",
+   "rank": 9,
+   "source": "Jerusalem Post",
+   "summary": "An attack on the Iran-backed Kataib Hezbollah militia in Iraq killed five, and two sailors went missing in the Strait of Hormuz near Oman, the Jerusalem Post reports.",
+   "topic": "Iran war",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919326",
+   "watch": [],
+   "id": "2026-12-24-1852-9"
   }
  ],
  "signs": [
@@ -12078,6 +12212,68 @@
    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
    "watch": [],
    "id": "2026-12-24-0651-s3"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "category": "Flooding",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+   "kind": "sign",
+   "lat": -4.32,
+   "lon": 15.31,
+   "markers": [],
+   "place": "Kinshasa, DR Congo",
+   "published": "2026-12-24T19:47:07Z",
+   "rank": 1,
+   "source": "ABC News",
+   "summary": "Days of flooding in Kinshasa have killed at least 115 people, ABC News reports from the AP.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+   "watch": [],
+   "id": "2026-12-24-1852-s1"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "category": "Unrest",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "13 arrested at right-wing riot in Jerusalem, as protesters attack police, journalists",
+   "kind": "sign",
+   "lat": 31.78,
+   "lon": 35.22,
+   "markers": [],
+   "place": "Jerusalem, Israel",
+   "rank": 2,
+   "source": "Times of Israel",
+   "summary": "Anti-government rioters attacked police and journalists in Jerusalem as protests were held across Israel; 13 were arrested.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists",
+   "watch": [],
+   "id": "2026-12-24-1852-s2"
+  },
+  {
+   "at": "2026-12-24T23:52:00Z",
+   "category": "Conflict",
+   "digest": "2026-12-24-1852",
+   "digestLabel": "Thu Dec 24, 6:52 PM EST · Evening",
+   "headline": "Attack on Iraqi Kataib Hezbollah kills five",
+   "kind": "sign",
+   "lat": 33.22,
+   "lon": 43.68,
+   "markers": [],
+   "place": "Iraq",
+   "published": "2026-12-24T20:40:16Z",
+   "rank": 3,
+   "source": "Jerusalem Post",
+   "summary": "An attack on the Iran-backed Kataib Hezbollah militia in Iraq killed five people, the Jerusalem Post reports.",
+   "topic": "Signs: disasters & unrest",
+   "unconfirmed": false,
+   "url": "https://www.jpost.com/middle-east/article-919326",
+   "watch": [],
+   "id": "2026-12-24-1852-s3"
   }
  ],
  "topics": [
