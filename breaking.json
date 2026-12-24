@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:04:23Z",
+ "updated": "2026-12-24T15:19:57Z",
  "items": [
   {
    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
@@ -10,12 +10,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
   },
   {
+   "title": "UN warns Iran is expanding death sentences, hiding true toll of protest crackdown",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919299",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T15:09:28Z",
+   "summary": "Ahead of the first anniversary of Iran's economic protests, a UN mission accused Tehran of using the US-Israel conflict to fast-track executions, silence dissent, and obscure the death toll.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2666,w_4000/752241"
+  },
+  {
    "title": "Iran using Israeli protests to covertly incite violence, deepening social divisions, Shin Bet warns",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
    "published": "2026-12-24T15:03:48Z",
    "summary": "The security agency stated that Tehran was seeking to exploit existing tensions within Israeli society amid the demonstrations.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/712535"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "'I'm here to stay': Police spokesperson defies Golan as Ben-Gvir threatens High Court petition",
@@ -34,11 +45,11 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752237"
   },
   {
-   "title": "Netanyahu ordered IDF to prepare Iran strike before handover, Liberman told Zamir to ignore it",
+   "title": "Inside Netanyahu's final hours in office - and the last-minute Iran strike that never was",
    "url": "https://www.jpost.com/middle-east/article-919294",
    "source": "Jerusalem Post",
    "published": "2026-12-24T14:25:59Z",
-   "summary": "The US quickly ruled out a joint operation, leaving only an independent Israeli strike, which Zamir said would take days to prepare.",
+   "summary": "Netanyahu's directive called for activating preparations for a possible Iran strike and setting an \"H-hour\" for the operation, less than 24 hours before Gadi Eisenkot took office.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4715,w_7069/743661"
   },
   {
@@ -50,15 +61,12 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751766"
   },
   {
-   "title": "Macron speaks with Iran's Pezeshkian, reiterates condemnation of actions hostile to France",
-   "url": "https://www.jpost.com/international/article-919291",
+   "title": "Supreme Court President Amit denounces violence against Arabs, defends fundamental right to protest",
+   "url": "https://www.jpost.com/israel-news/article-919182",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T13:53:26Z",
-   "summary": "The EU this month sanctioned three IRGC-linked Iranians and one entity over a cyberattack on French supermarkets.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/742529",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-23T19:07:29Z",
+   "summary": "\"These serious acts are not consistent with the values ​​of the State of Israel as a Jewish and democratic state, they must be condemned, and they must be stopped,\" he said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751615"
   },
   {
    "title": "Israel Police brace for nationwide protests against Eisenkot gov't",
@@ -91,24 +99,19 @@
    "published": "2026-12-24T12:34:01Z",
    "summary": "Syrian state television reported that al-Abdullah signed and stamped falsified reports attributing detainees’ deaths to natural causes despite visible signs of torture on their bodies.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3409,w_5113/752200"
-  },
-  {
-   "title": "Argentine court advances landmark crimes against humanity case against Iranian officials",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919265",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T12:18:00Z",
-   "summary": "The case concerns alleged crimes against humanity committed by officials of the Islamic Republic during the 2022 Woman, Life, Freedom protests.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3679,w_5832/703828"
   }
  ],
  "world": [
   {
-   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
-   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
-   "source": "NBC News",
-   "published": "2026-12-24T14:40:44Z",
-   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T14:25:11Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
@@ -127,6 +130,14 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+  },
+  {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "source": "NPR",
@@ -141,14 +152,6 @@
    "published": "2026-12-24T14:34:39Z",
    "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
    "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
-  },
-  {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-24T14:25:11Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
   },
   {
    "title": "Megaspeed to face criminal charges in Singapore",
@@ -188,6 +191,14 @@
    "source": "AP News",
    "published": "2026-12-24T13:34:00Z",
    "summary": ""
+  },
+  {
+   "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+   "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143",
+   "source": "CBC News",
+   "published": "2026-12-24T12:43:45Z",
+   "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said.",
+   "image": "https://i.cbc.ca/ais/fc992dfb-55f0-495f-833c-c5adab2a77b6,1798114832094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C2735%2C1538%29%3B"
   }
  ],
  "trump": [
@@ -289,20 +300,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5874/751956"
   },
   {
+   "title": "UN warns Iran is expanding death sentences, hiding true toll of protest crackdown",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919299",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T15:09:28Z",
+   "summary": "Ahead of the first anniversary of Iran's economic protests, a UN mission accused Tehran of using the US-Israel conflict to fast-track executions, silence dissent, and obscure the death toll.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2666,w_4000/752241"
+  },
+  {
    "title": "Iran using Israeli protests to covertly incite violence, deepening social divisions, Shin Bet warns",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
    "published": "2026-12-24T15:03:48Z",
    "summary": "The security agency stated that Tehran was seeking to exploit existing tensions within Israeli society amid the demonstrations.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/712535"
-  },
-  {
-   "title": "Netanyahu ordered IDF to prepare Iran strike before handover, Liberman told Zamir to ignore it",
-   "url": "https://www.jpost.com/middle-east/article-919294",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T14:25:59Z",
-   "summary": "The US quickly ruled out a joint operation, leaving only an independent Israeli strike, which Zamir said would take days to prepare.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4715,w_7069/743661"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
@@ -323,13 +337,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMk5RMnloYnVGWEowOVg5UEJvczhyZ2xLM0Q0dTdfMGJZU3huYmYtdHlZSlhUVm0zMzN2X0dtVVFldFhMYjM4dkJkcVJTa3NiT3Bjc0RWZS1tbVJwWnotVThCdmxzTkg4UnYxaGlWS2lZZk5YaC1rcWFrMXR2MHdzMDlNdWN2cjE0eW9uMzNXLVhXUExBQVRCaERZR3NSdw",
    "source": "Yahoo",
    "published": "2026-12-24T12:38:41Z",
-   "summary": ""
-  },
-  {
-   "title": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01yaDNlV3FDTGtLUVFGenNjSGZfaU1Yal9CZTlBaHRMNzNJTTJBSmM3d0xSa1BpSWFiZFJsaXBRZ3FGTWhPbkFUdVJJc3BkS1BSUUtrMzZkMUd4OW00ZkpQSEFfRmNuUm9ZRzd4T1ZXVjJwd042NG1LdVY1XzkxZzBleFZvcHhrZTN1QlNja05WRnZYUU0wRF9Rak80bzlMN3NORGxwa3BWYmY1QWg0YklCZ1h3bjI0bml4a0F0UQ",
-   "source": "Times of Israel",
-   "published": "2026-12-24T08:19:56Z",
    "summary": ""
   },
   {
@@ -373,6 +380,13 @@
    "source": "Arab News",
    "published": "2026-12-23T10:33:40Z",
    "summary": ""
+  },
+  {
+   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war | CNN Business",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
+   "source": "CNN",
+   "published": "2026-12-23T09:00:44Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -384,17 +398,17 @@
    "summary": ""
   },
   {
-   "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3",
-   "source": "AP News",
-   "published": "2026-12-24T12:04:56Z",
-   "summary": ""
-  },
-  {
    "title": "State Street steps up Saudi wealth push – report",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3haVE9kdC1OT3lndzR4TlY5Z3B4dkg1X0NKOVdZUFRSVmpDNWtncW1SVnBTa0dwcVZoSmJFNFRUbVBPWWJHbXVJdjBNYll5MFZpdVRlZWw0YUMydkY0UVFsSXRpQktRYU9Ba2JmS2tPSjRWMUZtc19OUmlsRnZBZkxIWQ",
    "source": "Yahoo Finance",
    "published": "2026-12-24T10:11:43Z",
+   "summary": ""
+  },
+  {
+   "title": "Attacks hit Gaza and Saudi Arabia as Christmas celebrations start, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3",
+   "source": "AP News",
+   "published": "2026-12-24T09:55:00Z",
    "summary": ""
   },
   {
@@ -699,6 +713,20 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206"
   },
   {
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T14:25:11Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "also": [
+    "AP News",
+    "NBC News",
+    "Yahoo Finance",
+    "Politico"
+   ]
+  },
+  {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "source": "NPR",
@@ -712,29 +740,12 @@
    ]
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-24T14:25:11Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "also": [
-    "NBC News",
-    "Yahoo Finance",
-    "Politico",
-    "CNN"
-   ]
-  },
-  {
    "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
    "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142",
    "source": "CBC News",
    "published": "2026-12-24T12:51:56Z",
    "summary": "The first of three U.S.-brokered holiday ceasefires in Ukraine's war with Russia appeared to be mostly holding on Thursday, a day after Russian air strikes killed at least 20 people and dampened hopes for broader peace.",
-   "image": "https://i.cbc.ca/ais/201eee62-ea79-4f78-adb8-5455f2ef06ee,1798115787340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C235%2C4500%2C2531%29%3B",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://i.cbc.ca/ais/201eee62-ea79-4f78-adb8-5455f2ef06ee,1798115787340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C235%2C4500%2C2531%29%3B"
   },
   {
    "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
@@ -766,17 +777,17 @@
    "summary": ""
   },
   {
+   "title": "Janus Henderson China Equity Active Core UCITS ETF - Net Asset Value(s)",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTYxT2xxMGl1S1lrMHJqRHJ1aksxYUJZdEZoVHYzOVRzSUtrQmRUd3UyNHREWllPSjYwOHVmY25VOENxRThTZlFIVlhzTXZibTFDSzlrY29RelJGQXpNOVNoaGxiRFptWFlmbDBCQjlmUWRKS1dTNTdxa0JvVmJva2JBam50Y3hURHNwYg",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-24T08:41:00Z",
+   "summary": ""
+  },
+  {
    "title": "Suspended sentence for Japanese 'patriot' who stormed China embassy",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaktKbURLeUlaNnYxRDBWLUNOQlpMdWJPb2ZLNkh2TVltSUdYRVB4Rk4yQ1NyRTRKdzRVSUpGUDhDZHB5S1lFcm40ZkJNMjY2STVaRXhBS3NrZm1Ya1UyRllicHQtQkdOZUxhODQ1d1FKcG1CMW1KSDVxcEdmZElaa0g3NVlwZktTUzdWYmd6ZjdQTDU1dDZxYTlNTWIxLVZIMGc",
    "source": "Yahoo",
    "published": "2026-12-24T08:25:58Z",
-   "summary": ""
-  },
-  {
-   "title": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGFzdmNpUThMQ0JoWk9HLUNqc0Zub2FlRkxhOTQ5V2FDUTE5eDloeFE4Z0p5WlJjR0dmWmtxYVdqZ0dSMXBGa0hndW1KZWNLaFhVdHg5OGFLeWdNUW84SU9DOG9MQllVeG9KcmpRQUFGQTRveDBIXy1MY2duY2VYMTR1NmdiX0YwaVVJ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T08:04:00Z",
    "summary": ""
   }
  ],
@@ -1490,16 +1501,16 @@
    ]
   },
   {
-   "id": "unrest-d0ba94aaa607",
+   "id": "unrest-28fa86dd65f0",
    "category": "Unrest",
-   "headline": "Iran using Israeli protests to covertly incite violence, deepening social divisions, Shin Bet warns",
-   "summary": "The security agency stated that Tehran was seeking to exploit existing tensions within Israeli society amid the demonstrations.",
+   "headline": "UN warns Iran is expanding death sentences, hiding true toll of protest crackdown",
+   "summary": "Ahead of the first anniversary of Iran's economic protests, a UN mission accused Tehran of using the US-Israel conflict to fast-track executions, silence dissent, and obscure the death toll.",
    "place": "Iran",
    "lat": 32.2,
    "lon": 54.9,
-   "at": "2026-12-24T15:03:48Z",
-   "from": "2026-12-24T15:03:48Z",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
+   "at": "2026-12-24T15:09:28Z",
+   "from": "2026-12-24T15:09:28Z",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919299",
    "source": "Jerusalem Post (live)"
   },
   {
@@ -1516,9 +1527,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T15:04:23Z",
+ "hazardsAt": "2026-12-24T15:19:57Z",
  "warnings": [],
- "checked": "2026-12-24T15:04:23Z",
+ "checked": "2026-12-24T15:19:57Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
