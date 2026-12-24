@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:37:50Z",
+ "updated": "2026-12-24T00:53:27Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -201,9 +201,9 @@
    "title": "US-China trade truce extended by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
    "source": "BBC News",
-   "published": "2026-12-23T23:38:51Z",
+   "published": "2026-12-24T00:39:29Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
     "AP News"
    ]
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "title": "Is the left in NYC finally fed up with Mamdani’s Trump bromance?",
+   "title": "The left’s patience with Mamdani-Trump is wearing thin",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWtRdmViT0t0ZlpOS2JTS3FaT3lTVlBIUUdTclpuQmpSbGxsVjFDd0daek9aY01DaVNiaFJIYktNSTZXdGlfeF9GbU9GdV9FLWJfM3NiXzJ3YXZOV0NzbXBwaEpSNC1LTzN5TmdDcWYySnl1VVV0d1pLVjlCZ05RMXFlTkRwTWtvTGFzc08zSTFMMURCQlRPWGllMkNJUkhkZ3V5eGZNZ2VKUmJKQlY2Y2FR",
    "source": "Politico",
    "published": "2026-12-23T21:42:00Z",
@@ -359,13 +359,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022"
   },
   {
-   "title": "Iran detention 'arbitrary', Foreign Office says",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmxNcUVPWEx1RnhaME1kQUROaDVmdzV0cmpfTnhkakhpcjcwRjhWcDhHd1JJcms1eGtoUUNBbHlSZUpoalcyUVY0bkdjNHRNYklGdWxpVjhBeEV5YTRjY1FzWVg3MFZHNTNxUEpjWWp4TnJiOXR1OE85WGVNTXVyN0o4ZmNxSE9NZUd6MkVYOHBETTVkY2twZU1OQVQ",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:54:32Z",
-   "summary": ""
-  },
-  {
    "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa09LTVBsSDZIc3E3b01sZEloODdRSGlDTFlIVmZNUjVsQ00td25HeWZSTGFmSzZZT1NpcmNndU5vSFVtcTJTakkwTnpQTDNjSmJRcWU2bkZ1Y3V4UkYwdmZhd210Nm0taXhXTTBMeVhTSmxuT1h1SUhPVXdkTUxiNGRaVW15b2NJZk4w",
    "source": "Yahoo! Finance Canada",
@@ -391,6 +384,13 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1VzaW1QZXh2bEdxbWlUMnlKLUxHWFd1a3BLLVlmOGNTVnRuRERFMTFBRkN3NFo1UjdLZmt4eFlkajFPSkNKOG5vSlc2S2xVMVBhbUZ2MFNXMXhGMlFWQTg0TWRmSnVBcndSMjl3Rl9tVGxpSUNfM1FWd3NhTTFhR1E4dTk",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-23T05:38:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Nvidia chips found in Iranian drones: report",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczAxUzgzQXMybDBCWDhRQ0tOTHp3clJHM1VhRDFIbUN5d1UyUVNIX3h2YV83bC1tR1hER19tcmJGQ2tkbzdvSFEwcmpRbGUwWEVnRFJyd3l0YzAyMklLRTZudG4xcEpBb2kwSkFwY1ZKal9tU1UyQ0pfWjh4aXJESE5IcTZNdDI0ektLT1F2anV0UQ",
+   "source": "Arab News",
+   "published": "2026-12-23T00:55:57Z",
    "summary": ""
   }
  ],
@@ -631,13 +631,6 @@
    "source": "Arab News",
    "published": "2026-12-23T00:42:54Z",
    "summary": ""
-  },
-  {
-   "title": "Trump claims Turkey’s anti-Israel Erdogan is ‘on my side, and therefore he’s on Israel’s side’",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ1UwR19nbjNqZXN4ZndEajRHSTZkVFVQLUVNX3hneHlPUXVTLVdnbVlzd1J5dWFlLXE4cTF2dVJsanRJM25TT2h3dFMzV2o3X0JkTlhUVlNKcVBXUFY2YWpUNm5WRnUzZDlvdXI3eTdEQ01DZmN6TUFhRTYtUWtfZEtoQnRkUERiaGk1dmxvYzJncEkySXdPNFZSdjU1aDFfNzJRb1hxTy1YeEhLaFFCejh5bkhjWUdmSG00TTVUTWdXZ2Y1VHBaZEt4eV80b0k",
-   "source": "Times of Israel",
-   "published": "2026-12-23T00:41:43Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -657,6 +650,27 @@
   }
  ],
  "ruchina": [
+  {
+   "title": "US-China trade truce extended by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T00:39:29Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "also": [
+    "Yahoo! Finance Canada",
+    "AP News",
+    "Politico",
+    "Yahoo Finance Australia"
+   ]
+  },
+  {
+   "title": "Ukraine truce starts after day of massive Russian attacks",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHRERE92Mm9IT3d3MkJmeGp4LXlaVGU2bUptTHNUcU9FZ09xTG52cFM2ZW0yX2ZRNjBQaGkyX1pVem83Nnl3NFNqQ2ZFLXcyUnRFTEpvSHA1WGxCWTJfVGVLZTRpd1lfa0hHVWY5THVqeVVfcW9LVWNvWkoxN3ZZamxYQVBMeXgyX2ZxampLWmtqbk0",
+   "source": "Yahoo",
+   "published": "2026-12-24T00:36:00Z",
+   "summary": ""
+  },
   {
    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
@@ -683,20 +697,6 @@
    ]
   },
   {
-   "title": "US-China trade truce extended by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-23T23:38:51Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
-   "also": [
-    "AP News",
-    "Politico",
-    "Yahoo Finance Australia",
-    "Yahoo Finance Singapore"
-   ]
-  },
-  {
    "title": "Trump Announces China Trade Extension",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGtwQThYMUMzUWwtYl9aQ3cxMWlyWVZkcllfb2ZURFQ2QUlKZjBkeVZNRGZJM2pqc3JaWGJwMUVPQ2E4WjE0Q2FheGtlZFpRUUZMRE05ZFpyT1dHcm9zMXBPc3pZU1AtSktGZHFVSEJlYnpxUGZsQkdFNFdObzBKTjA4U2hyUnN0UlFvRGJtRGZObjRJ0gGaAUFVX3lxTE9vNlVlREJyb1NVUmRXeWp3OGdkc29UVGlzZklKb3d0bUVDWGhnQl9CcFBqM2NoeDUyMkdfcVdwcG9UcThKMHRFaHhMQmk0MDZNcTRnaXcyZW1od1BqWGtmcXdTRVo3cERXVGdhY1ZLdE5keEZCZ2twTDV2V25JUDhJRVo2YmM5TDZUYU1NRVhyN1Z5b2FTay0zZ1E",
    "source": "Al Arabiya",
@@ -708,13 +708,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE",
    "source": "AP News",
    "published": "2026-12-23T22:33:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump signals growing willingness to veto AI chip export controls to China",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHNMT0xnRUNPYlZWY0UwLU16djBFNW9QOElNSEQtUEMyWEc3aTlKdlh3Z2NLdVpOVlJlc1RYYXFlT3ExcFlFSnFobGhBb3lBTHlhbG44QXZoeUNLc1AzdC1QUmozUDNMNWlXU3d0MXIydUhmbHVtb3V5bS1SQ253WHhzQU9rMmtyYVR6Y0RmME9RM0R0WG16MEZhVlJkdEk",
-   "source": "Yahoo",
-   "published": "2026-12-23T22:03:28Z",
    "summary": ""
   },
   {
@@ -732,22 +725,18 @@
    "summary": ""
   },
   {
+   "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHliSllab2xubk9SVWNfRjM3MlBQTGkyMkoyRkw1cEFjVURaNEZzVURZRTNIRlpoaUJDTTd4Zk9qNFlzb0l0eV9zSXdVcWdUSGloZHlJOTZjWDBMcW5hQ211c1JYNzFTeGxPZUZ0M3FvQUF1STcyeF90M2xCYW5nVVpieWFwbUY4blE",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T20:21:44Z",
+   "summary": ""
+  },
+  {
    "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg",
    "source": "CNN",
    "published": "2026-12-23T19:58:00Z",
    "summary": ""
-  },
-  {
-   "title": "US rare earth miners rally after Reuters report on China export curbs",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDVwMlpIbkktaDFOblFFbjY2NkRheWV4SjBwV2FCYzYxTTBEcXVlS0tFSFpJZXZrTlpKMmxSWnVFdXRNSVJNZGQyZ1l6OHFrR0NfUmxUQWtEdnl2WW5MdE91RE9XU2RGNkdITUIwNlJwbkpPNjhzcGMxOFQzS3hUaA",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T18:44:23Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance",
-    "Yahoo Finance Australia"
-   ]
   },
   {
    "title": "Ottawa summons Russia envoy after Canada diplomatic building struck in Kyiv",
@@ -774,13 +763,6 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
   },
   {
-   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJhelM1VWc1d3JvczhBbVlNNnY2MGw5VXhfVEptOC0zYTZzT2l5bUhRUVBuSnlBX0F5cmpjenVER280LUI5Rmtoa2JvTVRvNENNeGh0YWJvemhtdVk1MkNYaUVhZTlrbGxwdEhrQy1iMHhlZ0RjZlZqaWZmcTFqT2ZqTGZ6N2c",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T23:35:01Z",
-   "summary": ""
-  },
-  {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
    "url": "https://www.jpost.com/israel-news/article-919191",
    "source": "Jerusalem Post",
@@ -799,20 +781,17 @@
    ]
   },
   {
-   "title": "Trump signals growing willingness to veto AI chip export controls to China",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHNMT0xnRUNPYlZWY0UwLU16djBFNW9QOElNSEQtUEMyWEc3aTlKdlh3Z2NLdVpOVlJlc1RYYXFlT3ExcFlFSnFobGhBb3lBTHlhbG44QXZoeUNLc1AzdC1QUmozUDNMNWlXU3d0MXIydUhmbHVtb3V5bS1SQ253WHhzQU9rMmtyYVR6Y0RmME9RM0R0WG16MEZhVlJkdEk",
-   "source": "Yahoo",
-   "published": "2026-12-23T22:03:28Z",
-   "summary": "",
-   "also": [
-    "Yahoo! Finance Canada"
-   ]
-  },
-  {
    "title": "‘A Lot of Jobs Will Be Lost’ Due to AI",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNaa0VtV05pTEY3TDVVQ3hnOXZ3X1VkSXNyUHQ2QlF5ZFBFcGFrNTVRQW1EcEdJcXNMR3lKNDNoQU52Vm4tNjhNTVVMSjhrNEY0MjJ2RWt2bkxNTVN2OFM5Mld2LW8yLU9URkFYREd2c3ZUMkc2VDJEVmdTOUtDX2RsUWdVbTV4RHc1OE9vdnJzZ2Fn0gGaAUFVX3lxTE1fUWt2bGtFX3kzZ0FUMVFVNkR6c0luYmFhdTR4aHg5LS1ETncyX3NibExjVDFGaXRjV0poa2RBQzJQNm9kSEtGN2tvbmlBOGN4b3NxbXc2ZzRWSHFNMU9GX1BfaTJRWWlXNnphYTZBLUUyNWVQdVFoYXpJcGQ2OTg3Nnh5X0wzMFBfbGNKbHFhRjVhMEJtSGhFYlE",
    "source": "Al Arabiya",
    "published": "2026-12-23T21:35:10Z",
+   "summary": ""
+  },
+  {
+   "title": "Wall Street veteran issues warning on buying the AI stock dip",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQk91SUVURDNwYXIzZXRvY3FSTU52eXZndWNESUVOaWh1S084bTZkTWFELWRnQ29CSWNWUjB5S2V6NmEyamdoWGoyR2VBZVE5RzRHWnZNR2MwWVhoNkZqUV9DYU9VQ0Q0X0xsNHRCdFQzMU9Namh0SFJIYXJPRGhzVmpWX0pxbDRhb2Ew",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T21:34:04Z",
    "summary": ""
   },
   {
@@ -822,6 +801,21 @@
    "published": "2026-12-23T11:00:00Z",
    "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg"
+  },
+  {
+   "title": "Commentary: Arizona should cap what AI agents and their operators can do",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnJWLXUwZXNWR1RBbENiZHNEM0lrMlNXY1EzNkdGbFdTVXZDSlFhelAwTGdCa3E3dHMtYThNOGpnMzIzOUdXelF4SzJJOHoxSjFkOXhjY0R0VUlRUENycUlMS0Q5LXJPYUx6YmNMX3dpdHp2S3ZSXzA4SWN1UTBzTjV6b3NhQWhmSWRYTnpkaF9UNjFVdFJv",
+   "source": "Yahoo",
+   "published": "2026-12-23T18:36:30Z",
+   "summary": ""
+  },
+  {
+   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
+   "url": "https://www.jpost.com/international/article-919065",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T00:46:13Z",
+   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
   },
   {
    "title": "Entry-level workers are already feeling AI in the job market",
@@ -838,14 +832,6 @@
    "summary": ""
   },
   {
-   "title": "US agencies find Nvidia chips inside AI-guided Iranian drones used to target US forces - report",
-   "url": "https://www.jpost.com/international/article-919065",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T00:46:13Z",
-   "summary": "NVIDIA condemned the misuse of its products, saying the company \"opposed use of our products by any adverse military, and supports efforts to combat diversion and misuse.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968"
-  },
-  {
    "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
    "source": "Yahoo Finance",
@@ -853,10 +839,10 @@
    "summary": ""
   },
   {
-   "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ",
-   "source": "CBS News",
-   "published": "2026-12-23T15:34:48Z",
+   "title": "Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGllazgzSEJfSDdIVF9CQmJCVEZ5UGVWMDBqQUpBN2FhZVY3b3pKcUQwQThkMUhTREp2YUp4YXhJQ09OR3N2S3NreDk0Ymx0TjBwdnhRUmRmRVN3Y3ptWnlZaGN2cWktMmtqRm9rbUZ3Y1RFQ3phamZZb1JZekl1LTFMbUppY2JRc2cyUWZ6TQ",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-23T16:29:00Z",
    "summary": ""
   }
  ],
@@ -1508,9 +1494,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T00:37:50Z",
+ "hazardsAt": "2026-12-24T00:53:27Z",
  "warnings": [],
- "checked": "2026-12-24T00:37:50Z",
+ "checked": "2026-12-24T00:53:27Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
