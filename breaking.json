@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:59:11Z",
+ "updated": "2026-12-24T03:14:49Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -17,14 +17,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2668,w_4000/752088"
   },
   {
-   "title": "Zaporizhzhia's Jewish community prepares emergency evacuation as Russian attacks intensify",
-   "url": "https://www.jpost.com/diaspora/article-919193",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T23:08:23Z",
-   "summary": "With the city's bridges badly bombed, evacuees will have to cross muddy fields and unpaved roads to reach Dnipro.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3851,w_5777/752077"
-  },
-  {
    "title": "Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
    "url": "https://www.jpost.com/middle-east/article-919192",
    "source": "Jerusalem Post",
@@ -38,14 +30,6 @@
    "source": "Times of Israel",
    "published": "2026-12-23T23:06:52Z",
    "summary": ""
-  },
-  {
-   "title": "Jewish conservatives say JD Vance placating far right as US vice president gets hit from both sides",
-   "url": "https://www.jpost.com/diaspora/antisemitism/article-919190",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T20:52:32Z",
-   "summary": "Pro-Israel critics said Turning Point USA’s AmericaFest reception exposed the failure of Vance’s attempt to appeal to the groyper wing and threatened his ability to build a formidable coalition.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1492,w_2560/752070"
   },
   {
    "title": "Former Netanyahu chief of staff Braverman withdraws his appointment as envoy to UK",
@@ -95,6 +79,25 @@
    "published": "2026-12-23T19:07:29Z",
    "summary": "\"These serious acts are not consistent with the values ​​of the State of Israel as a Jewish and democratic state, they must be condemned, and they must be stopped,\" he said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751615"
+  },
+  {
+   "title": "Israeli bus drivers threaten strike, demand greater protection amid surge in racist attacks",
+   "url": "https://www.jpost.com/israel-news/article-919178",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T19:02:53Z",
+   "summary": "The National Labor Federation declared a labor dispute, paving the way for a potential strike from January 10 as drivers demand greater protection from violent attacks.",
+   "image": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
+   "url": "https://www.jpost.com/middle-east/article-919172",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T18:06:17Z",
+   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   }
  ],
  "world": [
@@ -455,20 +458,20 @@
  ],
  "cuba": [
   {
-   "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-   "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
-   "source": "CBS News",
-   "published": "2026-12-23T22:09:07Z",
-   "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
-  },
-  {
    "title": "Cuban regime’s new threats to U.S.",
    "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
    "source": "NBC News",
    "published": "2026-12-22T00:00:22Z",
    "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
+  },
+  {
+   "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+   "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
+   "source": "CBS News",
+   "published": "2026-12-23T22:09:00Z",
+   "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
   },
   {
    "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
@@ -518,13 +521,6 @@
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTM3Y2VuZm9aODJKRzFITkd1bUoxSG1QZkhReWxYME9fYXNHV3pQQXNHVVVNVlY0RWtfaFJMZDlBQUhaQVMzN2pIY0E5ME9lWUt4QUlJbm5OZXhaWEEzSFRHdFFiYkdMQzhDUmZVb2l6V05zMG4zcEJkTVU0eU5OQnRhd0oybDBSN0dsLXVHaw",
-   "source": "Politico",
-   "published": "2026-12-18T19:05:00Z",
-   "summary": ""
   }
  ],
  "g7": [
@@ -712,21 +708,6 @@
    ]
   },
   {
-   "title": "Zaporizhzhia's Jewish community prepares emergency evacuation as Russian attacks intensify",
-   "url": "https://www.jpost.com/diaspora/article-919193",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T23:08:23Z",
-   "summary": "With the city's bridges badly bombed, evacuees will have to cross muddy fields and unpaved roads to reach Dnipro.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3851,w_5777/752077"
-  },
-  {
-   "title": "ASX big caps digest: Woodside strikes Browse deal, Fortescue resolves China iron ore negotiations",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVg0TVNNaDEyTzR1Z0J2ZFZRckFkZ1JNUDYwM0tzcFZITlRFd2h5X2pVQ0V6eGZpbjl6U3FBY2U2QWtVdEVRUE4zdEtELXVYb3VKX2hEWVNvT21ZdVdoR29lc0lXMlhkb0xLUXRtb3pRV2s5aVVGakk2WDRMLVFYd1E1Yw",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-23T23:44:00Z",
-   "summary": ""
-  },
-  {
    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
    "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
    "source": "Sky News",
@@ -760,6 +741,20 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg",
    "source": "CNN",
    "published": "2026-12-23T19:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Ottawa summons Russia envoy after Canada diplomatic building struck in Kyiv",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmhDQ2hqeXhmN0QwanhmejFpMVRSdFlmV3gxajFUTGlVcko3WTJoUU5pOVJOU295VFR1U3FNOVAxLThqMzNWLTIzSFJqWGc0eWhKbllNNEY2YWQwSTZveHB3TnVIZTYyNlBpSGlaYVpCVVd6ZngydF9ZQlA4S3FTVG15eEV2Q0VHZHAyS2NKb2x2VlNERDZVQm1ieGFicFFWT3gzeVJ5U3h4Zi1qOUVPRW53bWJoaU5fUm9YdXFB",
+   "source": "Times of Israel",
+   "published": "2026-12-23T17:36:48Z",
+   "summary": ""
+  },
+  {
+   "title": "China Alkylene Amines Industry Report Puts 2025 Domestic Consumption at 183,442 Tonnes Worth $426.15 Million, Profiling BASF-YPC, Shandong Lianmeng, Shaoxing Xingxin & 4 Other Key Players",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2ZRVFdFSC1qYXJIOVhTaU9xN0lQM1B4TlYzb2dQV1NDUlZZM3B6TEpyR29sMEVteXFaUkt5cUtEcHBnYS1KYmwtbUtFT1N0XzJFUHdSRW42Z1F4MjV3akZoVmhMcE5kcjFIdmlBTkI2c2d1SUQ2ZnBVa2VoTndadDlhSGhtRkx0N2dFcGhzdw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-23T17:00:00Z",
    "summary": ""
   }
  ],
@@ -1507,9 +1502,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T02:59:11Z",
+ "hazardsAt": "2026-12-24T03:14:49Z",
  "warnings": [],
- "checked": "2026-12-24T02:59:11Z",
+ "checked": "2026-12-24T03:14:49Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
