@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:33:06Z",
+ "updated": "2026-12-24T04:48:42Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -104,6 +104,17 @@
  ],
  "world": [
   {
+   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+   "source": "ABC News",
+   "published": "2026-12-24T00:55:56Z",
+   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
    "source": "BBC News",
@@ -134,21 +145,6 @@
    "published": "2026-12-24T01:21:04Z",
    "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/7a914b9d-a7fb-4a49-b5b3-bdcad3c72488/thumbnail/1200x630/3f1660eeacae5d57847ed09665acd452/gettyimages-2310605321.jpg"
-  },
-  {
-   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-   "source": "ABC News",
-   "published": "2026-12-24T00:55:56Z",
-   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RM0ltNFljLVg1eHE2X19ocV9mMGNOWEwzTlFSc3QtbzJweVYxeER4ZEotaWNNV0RaQXRJZFdZbWZCakwzWWZoZV9UZkFVMER6dlYzM3hoTFRrVWdraS1adXlTR2xZVjE2eVBHd0g2U291cmpV",
-   "source": "CNN",
-   "published": "2026-12-24T01:09:00Z",
-   "summary": ""
   },
   {
    "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
@@ -196,18 +192,26 @@
    "published": "2026-12-23T21:03:54Z",
    "summary": "The United States and China agreed to a six-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg"
+  },
+  {
+   "title": "Pakistan's mineral ambitions hampered by division, violence",
+   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
+   "source": "DW",
+   "published": "2026-12-23T14:15:00Z",
+   "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+   "image": "https://static.dw.com/image/80152666_6.jpg"
   }
  ],
  "trump": [
   {
-   "title": "US-China trade truce extended by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-24T00:39:29Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "title": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
+   "url": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
+   "source": "NBC News",
+   "published": "2026-12-23T21:18:42Z",
+   "summary": "President Trump expresses uncertainty about signing the chip export bill that Congress unanimously passed. NBC News’ Julie Tsirkin, Brian Cheung and Jared Perlo discuss the national security and economic implications.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798061020507_now_mtp_clip_ablock_261223_S3_1920x1080-5dp7n1.jpg",
    "also": [
-    "AP News"
+    "CBC News"
    ]
   },
   {
@@ -217,6 +221,13 @@
    "published": "2026-12-23T23:51:00Z",
    "summary": "Israeli officials told Ynet the United States backs disarming Hamas by force if it does not give up its weapons. Washington has not said so on the record.",
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/HyZiG4JK11Xl/HyZiG4JK11Xl_1_165_1600_901_0_large.jpg"
+  },
+  {
+   "title": "Federal judge pauses Trump’s Somali refugee deportation plan",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkVIaDVScUt3YXRGN1h2VXlIc0FGMVJoRHFnd0prYmNnNzlJMzdtZGU1emtLNnBibVkwM25SRDZWd05IeHN0T0pmUHRLMmRlZ1dYOHZpUGRHR0NaQ2lJM05xLW43aE82aGRpSHlsS1pXYWJ1REEyTlZsRnFlYlFtZnM4MExQUE5DMHVpTlQ4eE5oUQ",
+   "source": "Politico",
+   "published": "2026-12-24T02:53:00Z",
+   "summary": ""
   },
   {
    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -233,6 +244,14 @@
    "published": "2026-12-24T01:50:06Z",
    "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg"
+  },
+  {
+   "title": "US-China trade truce extended by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T00:39:29Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
   },
   {
    "title": "Trump is diverting dollars to the Everglades. This Florida Democrat is mad.",
@@ -258,17 +277,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-maura-healey-bf-1703-f32e5d.jpg"
   },
   {
-   "title": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
-   "url": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
-   "source": "NBC News",
-   "published": "2026-12-23T21:18:42Z",
-   "summary": "President Trump expresses uncertainty about signing the chip export bill that Congress unanimously passed. NBC News’ Julie Tsirkin, Brian Cheung and Jared Perlo discuss the national security and economic implications.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798061020507_now_mtp_clip_ablock_261223_S3_1920x1080-5dp7n1.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
    "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
    "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
    "source": "BBC News",
@@ -291,14 +299,6 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   }
  ],
  "iran": [
@@ -645,6 +645,13 @@
  ],
  "ruchina": [
   {
+   "title": "China says US violated WTO obligations in annual compliance report",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVNVX21hX284VF8xVDZzOVAySTVmdFdoTVVjR3E4ZTNrLVRNemVlRE42WXN6RzZWQ3hvZVZXNkVJVGI3bTlTRXN3Vy1OVkt3ZlFLa0hVRDJIVTJGVzJRUVhtWFJ2dUlLcmZ5N0k1UWNxbV95dGxZaVFCeG85ejlmVWt6bVhhcUxGNnB4aTJtRQ",
+   "source": "Yahoo",
+   "published": "2026-12-24T02:23:00Z",
+   "summary": ""
+  },
+  {
    "title": "US, China extend trade truce by 6 months as Beijing weighs curbing mineral access",
    "url": "https://www.jpost.com/international/article-919200",
    "source": "Jerusalem Post",
@@ -667,7 +674,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
     "CBS News",
-    "Yahoo",
     "Arab News",
     "DW"
    ]
@@ -744,13 +750,6 @@
    "source": "CNN",
    "published": "2026-12-23T19:58:00Z",
    "summary": ""
-  },
-  {
-   "title": "Ottawa summons Russia envoy after Canada diplomatic building struck in Kyiv",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmhDQ2hqeXhmN0QwanhmejFpMVRSdFlmV3gxajFUTGlVcko3WTJoUU5pOVJOU295VFR1U3FNOVAxLThqMzNWLTIzSFJqWGc0eWhKbllNNEY2YWQwSTZveHB3TnVIZTYyNlBpSGlaYVpCVVd6ZngydF9ZQlA4S3FTVG15eEV2Q0VHZHAyS2NKb2x2VlNERDZVQm1ieGFicFFWT3gzeVJ5U3h4Zi1qOUVPRW53bWJoaU5fUm9YdXFB",
-   "source": "Times of Israel",
-   "published": "2026-12-23T17:36:48Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -779,13 +778,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJhelM1VWc1d3JvczhBbVlNNnY2MGw5VXhfVEptOC0zYTZzT2l5bUhRUVBuSnlBX0F5cmpjenVER280LUI5Rmtoa2JvTVRvNENNeGh0YWJvemhtdVk1MkNYaUVhZTlrbGxwdEhrQy1iMHhlZ0RjZlZqaWZmcTFqT2ZqTGZ6N2c",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-23T23:35:01Z",
-   "summary": ""
   },
   {
    "title": "Senator Blumenthal Warns Meta, Google, OpenAI, SpaceX Chiefs Against Silencing Whistleblowers",
@@ -849,6 +841,14 @@
    "source": "CBS News",
    "published": "2026-12-23T15:34:48Z",
    "summary": ""
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "source": "BBC News",
+   "published": "2026-12-23T12:36:17Z",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
   }
  ],
  "images": {
@@ -1499,9 +1499,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T04:33:06Z",
+ "hazardsAt": "2026-12-24T04:48:42Z",
  "warnings": [],
- "checked": "2026-12-24T04:33:06Z",
+ "checked": "2026-12-24T04:48:42Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
