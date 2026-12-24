@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:17:28Z",
+ "updated": "2026-12-24T04:33:06Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -7,6 +7,17 @@
    "source": "Times of Israel",
    "published": "2026-12-23T23:51:00Z",
    "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced."
+  },
+  {
+   "title": "Iran says all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T04:24:57Z",
+   "summary": "Iraq's prime minister called the drone attack on a vehicle in Dhi Qar a 'flagrant violation' of international law.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1694,w_3022/752089",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "US, China extend trade truce by 6 months as Beijing weighs curbing mineral access",
@@ -89,14 +100,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
-   "url": "https://www.jpost.com/middle-east/article-919172",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:06:17Z",
-   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   }
  ],
  "world": [
@@ -300,6 +303,18 @@
  ],
  "iran": [
   {
+   "title": "Iran says all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T04:24:57Z",
+   "summary": "Iraq's prime minister called the drone attack on a vehicle in Dhi Qar a 'flagrant violation' of international law.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1694,w_3022/752089",
+   "also": [
+    "AP News",
+    "NBC News"
+   ]
+  },
+  {
    "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf breaks down in tears",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhyTzltZWx0TEdzNGJxV3hHTVhIVm5yMWNISVZIOG43Z1hDYmhRczhaN3VtTW9vNkgweFhIaGNqNzZkREEydW9wMzRBSmVVSjJTdFloV1hoSWJFVktiX1lUamlCd25keEhPcnVQMndSY0hyelVoWVNrRFNaUWZNcXJWdFNfZ3RxMm1Eek9sVGEtaHVzVGVkbjdwR24wakdKNkdJY1JrVTducFhtUThqaFV5VXRpQU5JS1M3TUpyS19kcTDSAcgBQVVfeXFMT0R6QWtBM3ZsLXgyRGxMQW05UXFIR1ZOdEVVdTVVaFVFRHJhNnJfcnJBdUQ0WG5vUE1fbjg4TzNJSk5wVkgwYnF0d2t1a1NRZVZGNWVMamNzaW5CbmZHejBXcGVMcU0tWUcyRmktZjZHUXdITDdTMVRKanl6MWV6eWdXZWl1R0stamtNZ2FQNDA4MFhEZXExUkdreWRyM1NKdzR3ZXM4QVZLOVpPTkxHZGVLa0xSTExMbjJmVk9pWVJLS21DQzFVZjY",
    "source": "Al Arabiya",
@@ -348,14 +363,6 @@
    "source": "Times of Israel",
    "published": "2026-12-23T16:04:00Z",
    "summary": ""
-  },
-  {
-   "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T14:00:15Z",
-   "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022"
   },
   {
    "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall",
@@ -453,6 +460,14 @@
  ],
  "cuba": [
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-23T14:58:02Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
    "source": "CBS News",
@@ -486,21 +501,6 @@
    "source": "Yahoo",
    "published": "2026-12-23T21:00:30Z",
    "summary": ""
-  },
-  {
-   "title": "Miami-Dade tax collector reviewing businesses for Cuba transactions",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGpEUm83ZVlxS3hUd3ZEdXpRMlVncEtKVDduajN4X3k5MHA4SFBGMlNQZWkzU3hndkk3MU5HUXduNTM4LXdoMjA0NjRIcTlJSEo5ZXdWVjdWdnVsenl3b3pLVURETU9tOG4ydm0zSzlkdllRSVRqZVVVRGZOSnhDdzNXZFllMm84OUFGVktycDYxeDhNR3d5QnRn",
-   "source": "Yahoo",
-   "published": "2026-12-23T18:44:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-23T14:58:02Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "Trump downplays immediate Cuba operation",
@@ -781,6 +781,13 @@
    ]
   },
   {
+   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJhelM1VWc1d3JvczhBbVlNNnY2MGw5VXhfVEptOC0zYTZzT2l5bUhRUVBuSnlBX0F5cmpjenVER280LUI5Rmtoa2JvTVRvNENNeGh0YWJvemhtdVk1MkNYaUVhZTlrbGxwdEhrQy1iMHhlZ0RjZlZqaWZmcTFqT2ZqTGZ6N2c",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-23T23:35:01Z",
+   "summary": ""
+  },
+  {
    "title": "Senator Blumenthal Warns Meta, Google, OpenAI, SpaceX Chiefs Against Silencing Whistleblowers",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTWV3amcxNzg3Qmh2SjgzNGhQRWFMQ0kwNHlHeGZTR2lMOEJoWU1vOUpocUpWaTZSOFVSMnhYWmxzZUY3Sm1SbHNRcE9CVzAzSzhZUjFqdzNSWkpMQ2tVNVFZbU5SNVg3T3pMMzlINm1NSDZQYVBySnIwWXlwc2hCNHZrWjBPTmhLcHIzTldiVmpPdGFsM2owSENGOGI",
    "source": "Yahoo",
@@ -835,13 +842,6 @@
    "also": [
     "Yahoo Finance UK"
    ]
-  },
-  {
-   "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T16:00:00Z",
-   "summary": ""
   },
   {
    "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
@@ -1499,9 +1499,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T04:17:28Z",
+ "hazardsAt": "2026-12-24T04:33:06Z",
  "warnings": [],
- "checked": "2026-12-24T04:17:28Z",
+ "checked": "2026-12-24T04:33:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
