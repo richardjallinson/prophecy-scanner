@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T14:33:09Z",
+ "updated": "2026-12-24T14:48:45Z",
  "items": [
   {
-   "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot",
+   "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
    "source": "Jerusalem Post",
    "published": "2026-12-24T10:13:41Z",
-   "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
+   "summary": "The Jerusalem Post's analysis says Eisenkot secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid. Nothing was signed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935"
   },
   {
@@ -15,15 +15,26 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T14:25:59Z",
    "summary": "The US quickly ruled out a joint operation, leaving only an independent Israeli strike, which Zamir said would take days to prepare.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3564,w_5344/715116"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4715,w_7069/743661"
   },
   {
-   "title": "Supreme Court President Amit denounces violence against Arabs, defends fundamental right to protest",
-   "url": "https://www.jpost.com/israel-news/article-919182",
+   "title": "Eisenkot is a welcome change from Netanyahu, but quiet competence isn't enough - opinion",
+   "url": "https://www.jpost.com/international/article-919289",
    "source": "Jerusalem Post",
-   "published": "2026-12-23T19:07:29Z",
-   "summary": "\"These serious acts are not consistent with the values ​​of the State of Israel as a Jewish and democratic state, they must be condemned, and they must be stopped,\" he said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/751615"
+   "published": "2026-12-24T14:09:34Z",
+   "summary": "From a gray campaign to sweeping haredi concessions, the new government is already piling up missed opportunities.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751766"
+  },
+  {
+   "title": "Macron speaks with Iran's Pezeshkian, reiterates condemnation of actions hostile to France",
+   "url": "https://www.jpost.com/international/article-919291",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T13:53:26Z",
+   "summary": "The EU this month sanctioned three IRGC-linked Iranians and one entity over a cyberattack on French supermarkets.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/742529",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israel Police brace for nationwide protests against Eisenkot gov't",
@@ -94,26 +105,32 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Minister urges TV regulator to probe incitement on airwaves after complaint",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGhUanpGaTNwNkM1ajlHQS1Ra205R2JpQnhlSDExb0dmcHVzV09ralk3TGtEU2w5X3NZTzVPdWs4RnF0WXF6UF9JLU45SFJGOWZKMDRyWVEybEJDTnZ2NGc0TWVBU3FDM2ZwaHFNSUdFaU9zNVVnZ3NSSTNFRmMzSF91WFc2TDU3ZUd2UloyaFdtMm0tV0FDU013YmpLbnZhOUhmeU1iMGNiQUNMeDZlallvSkF4YzNlTmNKSGdB",
-   "source": "Times of Israel",
-   "published": "2026-12-24T10:19:56Z",
-   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-   "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143",
-   "source": "CBC News",
-   "published": "2026-12-24T12:43:45Z",
-   "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said.",
-   "image": "https://i.cbc.ca/ais/fc992dfb-55f0-495f-833c-c5adab2a77b6,1798114832094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C2735%2C1538%29%3B",
-   "also": [
-    "NPR"
-   ]
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "published": "2026-12-24T14:40:34Z",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
+  },
+  {
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+   "source": "ABC News",
+   "published": "2026-12-24T14:34:39Z",
+   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
+   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
   },
   {
    "title": "US and China agree to extend trade truce by six months",
@@ -124,6 +141,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
   },
   {
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "source": "BBC News",
+   "published": "2026-12-24T14:22:48Z",
+   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+  },
+  {
    "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
    "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
    "source": "ABC News",
@@ -132,28 +157,12 @@
    "image": "https://s.abcnews.com/images/International/wirestory_33ce245cdd17082c8544603ff3b6232a_16x9_1600.jpg"
   },
   {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-   "source": "ABC News",
-   "published": "2026-12-24T14:02:26Z",
-   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
-   "image": "https://s.abcnews.com/images/International/wirestory_18dbbeb3bfd5f4401945d70ae9c43b5f_16x9_1600.jpg"
-  },
-  {
    "title": "Megaspeed to face criminal charges in Singapore",
    "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
    "source": "CBS News",
    "published": "2026-12-24T13:55:01Z",
    "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg"
-  },
-  {
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "source": "BBC News",
-   "published": "2026-12-24T13:27:00Z",
-   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
@@ -185,14 +194,6 @@
    "source": "AP News",
    "published": "2026-12-24T13:34:00Z",
    "summary": ""
-  },
-  {
-   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "source": "NPR",
-   "published": "2026-12-24T11:30:18Z",
-   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5217x2935+0+272/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2F04%2F2f90f8484854856f500072897a6c%2Fgettyimages-2310594876.jpg"
   }
  ],
  "trump": [
@@ -227,6 +228,13 @@
    "published": "2026-12-24T09:00:00Z",
    "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and…",
    "image": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B"
+  },
+  {
+   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
+   "source": "CNN",
+   "published": "2026-12-24T05:27:06Z",
+   "summary": ""
   },
   {
    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -275,22 +283,6 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
-  },
-  {
-   "title": "Trump’s Trumpiest era?",
-   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
-   "source": "Politico",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -308,22 +300,18 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T14:25:59Z",
    "summary": "The US quickly ruled out a joint operation, leaving only an independent Israeli strike, which Zamir said would take days to prepare.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3564,w_5344/715116"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4715,w_7069/743661"
   },
   {
-   "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFFFdDJyaGhieVNNQkJwcFc3dEg4YlZSQ2QxMmtaNkhIbjVTdzI2MU1ITkplWWhFYXl2TkpFcXVXUTNNcm9xRWpFWjU1TnRqUjA5SlE5MDZKOU9rYnBRTGVycUhHUVJialBrNmFBaDNjbW83NTlrdnVSM3RqOXE5ZmtFcUhUYTRXRm92LUhqa09maThPaUFKUkJzMDl1MnFmNUUxYWNLc1JHbkZwblVucFB5ekRXd2NCdFJVX1dlSkE",
-   "source": "Times of Israel",
-   "published": "2026-12-24T14:04:56Z",
-   "summary": ""
-  },
-  {
-   "title": "Argentine court advances landmark crimes against humanity case against Iranian officials",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919265",
+   "title": "Macron speaks with Iran's Pezeshkian, reiterates condemnation of actions hostile to France",
+   "url": "https://www.jpost.com/international/article-919291",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T12:18:00Z",
-   "summary": "The case concerns alleged crimes against humanity committed by officials of the Islamic Republic during the 2022 Woman, Life, Freedom protests.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3679,w_5832/703828"
+   "published": "2026-12-24T13:53:26Z",
+   "summary": "The EU this month sanctioned three IRGC-linked Iranians and one entity over a cyberattack on French supermarkets.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/742529",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -363,8 +351,8 @@
    "also": [
     "Yahoo Finance Singapore",
     "AP News",
-    "NPR",
-    "Politico"
+    "Politico",
+    "Sky News"
    ]
   },
   {
@@ -388,7 +376,8 @@
    "published": "2026-12-22T19:23:38Z",
    "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
    "also": [
-    "AP News"
+    "AP News",
+    "CNN"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   }
@@ -496,13 +485,6 @@
    "summary": ""
   },
   {
-   "title": "6 US Detainees in Cuba as Trump Increases Pressure",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0FOTUVUT3ZDWHlWdllxRFQ2ZG0zWFd4bTA0ZGpLMjZHc0hmbE1rcVh6d0FUUGxMN3J1YXhyc2Z3VDk5TlcwbkZZRTZ5aVNVcVJBb0tmN041OV9POThkYzNnV0lFSV84eGVwZXlKWmtlaXBzWEZncl9YVHd5T1hRdzRBaFdJQQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T01:02:00Z",
-   "summary": ""
-  },
-  {
    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
    "source": "CBS News",
@@ -529,6 +511,13 @@
     "Al Arabiya",
     "AP News"
    ]
+  },
+  {
+   "title": "How Trump views his Cuba path",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmlZNmR3NTBMdFRNZTVpVUtKTEFRVGdseTdsZl9BMUxsbVUxcXhwNjl2Szc0NGFZOEZNdDZCMWh6WG9OVW45V2E1TEVvWG03THF4LTVVTFBLam1VVlB3R1YxSlNBZjZXWlNWb2dWSXVqUnZsZlVadzdfV19tUzVScjh4OV8ydDcy",
+   "source": "Yahoo",
+   "published": "2026-12-23T21:00:30Z",
+   "summary": ""
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -703,8 +692,22 @@
    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
    "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
    "source": "Sky News",
-   "published": "2026-12-24T11:53:17Z",
-   "summary": ""
+   "published": "2026-12-23T22:56:00Z",
+   "summary": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7440622.jpg?20261223153206"
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "published": "2026-12-24T14:40:34Z",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "also": [
+    "CBS News",
+    "Times of Israel",
+    "DW"
+   ]
   },
   {
    "title": "US and China agree to extend trade truce by six months",
@@ -715,9 +718,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
     "NBC News",
-    "NPR",
     "Yahoo Finance",
-    "Politico"
+    "Politico",
+    "CNN"
    ]
   },
   {
@@ -728,8 +731,7 @@
    "summary": "The first of three U.S.-brokered holiday ceasefires in Ukraine's war with Russia appeared to be mostly holding on Thursday, a day after Russian air strikes killed at least 20 people and dampened hopes for broader peace.",
    "image": "https://i.cbc.ca/ais/201eee62-ea79-4f78-adb8-5455f2ef06ee,1798115787340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C235%2C4500%2C2531%29%3B",
    "also": [
-    "AP News",
-    "DW"
+    "AP News"
    ]
   },
   {
@@ -739,17 +741,6 @@
    "published": "2026-12-24T13:22:27Z",
    "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "U.S.-brokered holiday truce begins between Ukraine and Russia",
-   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-   "source": "CBS News",
-   "published": "2026-12-24T13:07:50Z",
-   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
-   "also": [
-    "NPR"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
   },
   {
    "title": "Turkey says begun process of relinquishing ownership of its Russian S-400 systems",
@@ -773,30 +764,28 @@
    "summary": ""
   },
   {
+   "title": "Suspended sentence for Japanese 'patriot' who stormed China embassy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaktKbURLeUlaNnYxRDBWLUNOQlpMdWJPb2ZLNkh2TVltSUdYRVB4Rk4yQ1NyRTRKdzRVSUpGUDhDZHB5S1lFcm40ZkJNMjY2STVaRXhBS3NrZm1Ya1UyRllicHQtQkdOZUxhODQ1d1FKcG1CMW1KSDVxcEdmZElaa0g3NVlwZktTUzdWYmd6ZjdQTDU1dDZxYTlNTWIxLVZIMGc",
+   "source": "Yahoo",
+   "published": "2026-12-24T08:25:58Z",
+   "summary": ""
+  },
+  {
    "title": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVGFzdmNpUThMQ0JoWk9HLUNqc0Zub2FlRkxhOTQ5V2FDUTE5eDloeFE4Z0p5WlJjR0dmWmtxYVdqZ0dSMXBGa0hndW1KZWNLaFhVdHg5OGFLeWdNUW84SU9DOG9MQllVeG9KcmpRQUFGQTRveDBIXy1MY2duY2VYMTR1NmdiX0YwaVVJ",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-24T08:04:00Z",
    "summary": ""
-  },
-  {
-   "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-   "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
-   "source": "Sky News",
-   "published": "2026-12-24T07:18:00Z",
-   "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255"
-  },
-  {
-   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-   "source": "ABC News",
-   "published": "2026-12-24T05:30:20Z",
-   "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured",
-   "image": "https://s.abcnews.com/images/International/wirestory_d01b7036356b9b1ea9f406787e017bca_16x9_1600.jpg"
   }
  ],
  "ai": [
+  {
+   "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poQy05NWtvT0lwcUN0YUlNa05kQkFTengzaXN1cDJFNHluZTFCM2Y0dkh2QTkzVUNXcmVhVTBtVV94NFpNSTMwQWdidWgyWXkycjloWGVSUXlVNkhKSXFRbVFZbHlBQjJaRDJMaFl5R0IxdkluYmlnZDc0bjlQLUZXTU5ZWk9neXJfY0xfTUF4MC1PVWNFMDZkN2FtLV84WUdqTDRrZ0FaUXpaYWlzM0F0TEZFODY4QUdTTC1OcEZ2QQ",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T14:10:00Z",
+   "summary": ""
+  },
   {
    "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI",
@@ -865,13 +854,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJhelM1VWc1d3JvczhBbVlNNnY2MGw5VXhfVEptOC0zYTZzT2l5bUhRUVBuSnlBX0F5cmpjenVER280LUI5Rmtoa2JvTVRvNENNeGh0YWJvemhtdVk1MkNYaUVhZTlrbGxwdEhrQy1iMHhlZ0RjZlZqaWZmcTFqT2ZqTGZ6N2c",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T23:35:01Z",
-   "summary": ""
-  },
-  {
-   "title": "‘A Lot of Jobs Will Be Lost’ Due to AI",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNaa0VtV05pTEY3TDVVQ3hnOXZ3X1VkSXNyUHQ2QlF5ZFBFcGFrNTVRQW1EcEdJcXNMR3lKNDNoQU52Vm4tNjhNTVVMSjhrNEY0MjJ2RWt2bkxNTVN2OFM5Mld2LW8yLU9URkFYREd2c3ZUMkc2VDJEVmdTOUtDX2RsUWdVbTV4RHc1OE9vdnJzZ2Fn0gGaAUFVX3lxTE1fUWt2bGtFX3kzZ0FUMVFVNkR6c0luYmFhdTR4aHg5LS1ETncyX3NibExjVDFGaXRjV0poa2RBQzJQNm9kSEtGN2tvbmlBOGN4b3NxbXc2ZzRWSHFNMU9GX1BfaTJRWWlXNnphYTZBLUUyNWVQdVFoYXpJcGQ2OTg3Nnh5X0wzMFBfbGNKbHFhRjVhMEJtSGhFYlE",
-   "source": "Al Arabiya",
-   "published": "2026-12-23T21:35:10Z",
    "summary": ""
   }
  ],
@@ -1519,11 +1501,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T14:33:09Z",
+ "hazardsAt": "2026-12-24T14:48:45Z",
  "warnings": [],
- "checked": "2026-12-24T14:33:09Z",
+ "checked": "2026-12-24T14:48:45Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
