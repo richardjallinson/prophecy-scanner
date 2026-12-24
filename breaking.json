@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:09:31Z",
+ "updated": "2026-12-24T07:25:08Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -9,11 +9,27 @@
    "summary": "Prime Minister Eisenkot returned from a 13-hour trip to Florida and thanked Trump for his support. The Times of Israel reports the two are said to have agreed on red lines for Iran; no written agreement was announced."
   },
   {
+   "title": "IDF kills Hamas terrorist linked to kidnapping three soldiers during Oct. 7 massacre",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919207",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T07:13:47Z",
+   "summary": "Abu Mahdi took part in kidnapping Sgt. Ron Sherman, Cpl. Nik Beizer, and St.-Sgt. Tamir Nimrodi from the Gaza Coordination and Liaison Administration offices during the October 7 massacre.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2560/752105"
+  },
+  {
    "title": "Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOFc0Y2ZNSWM2bWdlR2J4elB0TGxxVG1PTTBwRU95eXVhYkxka0MwWmMxX1BaZjBvUUx2M19ocGhxUWhEanlXblZhTXNjc0h6bnNkVmNTNjFvZ2tOWG91bm1XUXR0Z1U",
    "source": "Times of Israel",
    "published": "2026-12-24T06:16:21Z",
    "summary": ""
+  },
+  {
+   "title": "IDF, Shin Bet kill Palestinian Islamic Jihad's naval chief in Gaza City strike",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919148",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T13:57:06Z",
+   "summary": "Aayed Mansour Abdullah Abed also served as the PIJ's deputy military chief in the Gaza City area and was in charge of PIJ's finances in the northern Gaza Strip.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752025"
   },
   {
    "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
@@ -25,14 +41,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "US, China extend trade truce by six months as Beijing weighs curbing mineral access",
-   "url": "https://www.jpost.com/international/article-919200",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T01:37:27Z",
-   "summary": "The US and China agreed to extend their tariff-capping trade truce to July 10, though tensions linger as Beijing considers rare mineral export bans over new US legislation curbing AI chips.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2668,w_4000/752088"
   },
   {
    "title": "UN approves caretaker secretary-general after failing to pick new leader",
@@ -92,14 +100,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
-   "url": "https://www.jpost.com/middle-east/article-919172",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T18:06:17Z",
-   "summary": "Eisenkot recalled historically warm military relations between Israel and Turkey, while warning against Ankara replacing Tehran as the dominant foreign influence in Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   }
  ],
  "world": [
@@ -120,7 +120,7 @@
    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
    "source": "BBC News",
-   "published": "2026-12-24T05:21:40Z",
+   "published": "2026-12-24T07:09:37Z",
    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "also": [
@@ -396,13 +396,6 @@
    "source": "CNN",
    "published": "2026-12-23T09:00:21Z",
    "summary": ""
-  },
-  {
-   "title": "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmhmUDdvSHh4YndmNHkyZTZvSjdGSjdabGFNTkxsQlg5dU5ZYUhSQ2RQQmsyczhRTE1MVUVBWE9zN3pCQ0NucmpVME5oMG4yNnBLTlJBRHJDRkQ0UXZhblY0NDRqRGRtS2p1OGZjREtnNVYwbUxsVFRaWHJfTHVkaTl6RHlKUU5sVmFDeg",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-23T07:24:15Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -473,6 +466,14 @@
  ],
  "cuba": [
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-23T14:58:02Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
    "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
    "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
    "source": "CBS News",
@@ -481,12 +482,12 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/28b6b730-5c62-45fa-8383-c06795923bc0/thumbnail/1200x630/86d6558768b5049e1555bad1f55b62be/amijailsanchezgonzalez-copy.jpg"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-23T14:58:02Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   },
   {
    "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
@@ -521,14 +522,6 @@
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "Cuban regime’s new threats to U.S.",
-   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
-   "source": "NBC News",
-   "published": "2026-12-22T00:00:22Z",
-   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   }
  ],
  "g7": [
@@ -650,6 +643,18 @@
  ],
  "ruchina": [
   {
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+   "source": "BBC News",
+   "published": "2026-12-24T07:09:37Z",
+   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+   "also": [
+    "CBS News",
+    "DW"
+   ]
+  },
+  {
    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
    "source": "NPR",
@@ -659,20 +664,8 @@
    "also": [
     "AP News",
     "BBC News",
-    "Jerusalem Post",
-    "Yahoo Finance"
-   ]
-  },
-  {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-   "source": "BBC News",
-   "published": "2026-12-24T05:21:40Z",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
-   "also": [
-    "CBS News",
-    "DW"
+    "Yahoo Finance",
+    "Yahoo! Finance Canada"
    ]
   },
   {
@@ -1482,9 +1475,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T07:09:31Z",
+ "hazardsAt": "2026-12-24T07:25:08Z",
  "warnings": [],
- "checked": "2026-12-24T07:09:31Z",
+ "checked": "2026-12-24T07:25:08Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
