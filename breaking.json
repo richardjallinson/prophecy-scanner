@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:24:41Z",
+ "updated": "2026-12-24T01:40:19Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -99,7 +99,7 @@
  ],
  "world": [
   {
-   "title": "US-China trade truce extended by six months",
+   "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
    "source": "BBC News",
    "published": "2026-12-24T00:39:29Z",
@@ -680,17 +680,17 @@
    ]
   },
   {
-   "title": "US-China trade truce extended by six months",
+   "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
    "source": "BBC News",
    "published": "2026-12-24T00:39:29Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
+    "Yahoo Finance",
     "Yahoo! Finance Canada",
     "AP News",
-    "Politico",
-    "Yahoo Finance Australia"
+    "Politico"
    ]
   },
   {
@@ -771,6 +771,13 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
   },
   {
+   "title": "OpenAI chief calls for US federal agency to oversee AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejFYNlNLSHF3d2x2NXJ6RFRuRTh2REsxMmxrRFV1ZDRkbzRmczhsaWs3RU9KZ2piN3o0bzVPaUlMRGR0ZmFQWGtOVVJWb09LTmctenVGaXRMRktmSGM2WXdDS1FINTdoUVlZbzFTOFpVallMQkVWeFlUZFEwOGFJZEJVemlVclNzdGpEUVpzZVhlZGs",
+   "source": "Yahoo",
+   "published": "2026-12-24T01:33:00Z",
+   "summary": ""
+  },
+  {
    "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report",
    "url": "https://www.jpost.com/israel-news/article-919191",
    "source": "Jerusalem Post",
@@ -810,13 +817,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQk91SUVURDNwYXIzZXRvY3FSTU52eXZndWNESUVOaWh1S084bTZkTWFELWRnQ29CSWNWUjB5S2V6NmEyamdoWGoyR2VBZVE5RzRHWnZNR2MwWVhoNkZqUV9DYU9VQ0Q0X0xsNHRCdFQzMU9Namh0SFJIYXJPRGhzVmpWX0pxbDRhb2Ew",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-23T21:34:04Z",
-   "summary": ""
-  },
-  {
-   "title": "Commentary: Arizona should cap what AI agents and their operators can do",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnJWLXUwZXNWR1RBbENiZHNEM0lrMlNXY1EzNkdGbFdTVXZDSlFhelAwTGdCa3E3dHMtYThNOGpnMzIzOUdXelF4SzJJOHoxSjFkOXhjY0R0VUlRUENycUlMS0Q5LXJPYUx6YmNMX3dpdHp2S3ZSXzA4SWN1UTBzTjV6b3NhQWhmSWRYTnpkaF9UNjFVdFJv",
-   "source": "Yahoo",
-   "published": "2026-12-23T18:36:30Z",
    "summary": ""
   },
   {
@@ -1505,9 +1505,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T01:24:41Z",
+ "hazardsAt": "2026-12-24T01:40:19Z",
  "warnings": [],
- "checked": "2026-12-24T01:24:41Z",
+ "checked": "2026-12-24T01:40:19Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
