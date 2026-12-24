@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:27:08Z",
+ "updated": "2026-12-24T02:27:56Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -698,6 +698,13 @@
    ]
   },
   {
+   "title": "ASX big caps digest: Woodside strikes Browse deal, Fortescue resolves China iron ore negotiations",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVg0TVNNaDEyTzR1Z0J2ZFZRckFkZ1JNUDYwM0tzcFZITlRFd2h5X2pVQ0V6eGZpbjl6U3FBY2U2QWtVdEVRUE4zdEtELXVYb3VKX2hEWVNvT21ZdVdoR29lc0lXMlhkb0xLUXRtb3pRV2s5aVVGakk2WDRMLVFYd1E1Yw",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-23T23:44:00Z",
+   "summary": ""
+  },
+  {
    "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
    "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
    "source": "Sky News",
@@ -738,13 +745,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg",
    "source": "CNN",
    "published": "2026-12-23T19:58:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Ottawa summons Russia envoy after Canada diplomatic building struck in Kyiv",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmhDQ2hqeXhmN0QwanhmejFpMVRSdFlmV3gxajFUTGlVcko3WTJoUU5pOVJOU295VFR1U3FNOVAxLThqMzNWLTIzSFJqWGc0eWhKbllNNEY2YWQwSTZveHB3TnVIZTYyNlBpSGlaYVpCVVd6ZngydF9ZQlA4S3FTVG15eEV2Q0VHZHAyS2NKb2x2VlNERDZVQm1ieGFicFFWT3gzeVJ5U3h4Zi1qOUVPRW53bWJoaU5fUm9YdXFB",
-   "source": "Times of Israel",
-   "published": "2026-12-23T17:36:48Z",
    "summary": ""
   }
  ],
@@ -1492,7 +1492,7 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T02:27:08Z",
+ "hazardsAt": "2026-12-24T02:27:56Z",
  "warnings": [
   {
    "id": "nws-794560c5859ce73dfe3cfc5bd337ac7300.001.1",
@@ -1509,7 +1509,7 @@
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2026-12-24T02:27:08Z",
+ "checked": "2026-12-24T02:27:56Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
