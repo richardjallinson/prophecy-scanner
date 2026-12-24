@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:00:40Z",
+ "updated": "2026-12-24T09:16:30Z",
  "items": [
   {
    "title": "Eisenkot lands in Israel following US trip; said to agree on Iran 'red lines' with Trump",
@@ -47,14 +47,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1440,w_2560/752105"
   },
   {
-   "title": "IDF, Shin Bet kill Palestinian Islamic Jihad's naval chief in Gaza City strike",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919148",
-   "source": "Jerusalem Post",
-   "published": "2026-12-23T13:57:06Z",
-   "summary": "Aayed Mansour Abdullah Abed also served as the PIJ's deputy military chief in the Gaza City area and was in charge of PIJ's finances in the northern Gaza Strip.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752025"
-  },
-  {
    "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
    "source": "Jerusalem Post",
@@ -92,6 +84,17 @@
    "source": "Times of Israel",
    "published": "2026-12-23T19:54:00Z",
    "summary": ""
+  },
+  {
+   "title": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
+   "url": "https://www.jpost.com/israel-news/article-919167",
+   "source": "Jerusalem Post",
+   "published": "2026-12-23T16:30:43Z",
+   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3553,w_5329/670220",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -366,9 +369,9 @@
   },
   {
    "title": "New Israel PM warns Iran after Trump says no war plans",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUtQTkctOVdsWXdxTzlJTkNQNE90U3ZTcEVsOVNpQ2l4bnc3Y001ZEZ0Zl9lN2NkMTQ1NjRxcTJVd0ZfUkRHZ0MtNlg0QlM4azY1cWVKM1V0TTJaTUdwTUhPTE44X2xOdHd5ZFhPSkkyVE9lbXFWN1RtV2tJdFUtY014MmZvZHZva0pPT0RVam4xMDFXUzIteFBIYXZKYTNp",
-   "source": "Arab News",
-   "published": "2026-12-23T17:10:46Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb1ljaWdnUjNJa3VxTnpRVVp6QjZCVE1rTGljN0FkanlIS0lreVRURGxDcHZRTTRuaGlNV1UwZjdIU1paZVRXUGZpZWNuaUs3VER6cC10Z2JmMVlubGJFSHc4YWRFZFQwbTZ0Z0U1OHpJeUMwQ25vYXFxSnlYX3Jmd2NqdHFHNHc",
+   "source": "Yahoo",
+   "published": "2026-12-23T15:02:48Z",
    "summary": ""
   },
   {
@@ -379,25 +382,22 @@
    "summary": ""
   },
   {
-   "title": "Nvidia chips found in Iranian drones used against US",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORy1vVG1PVDhzcVNscDRseWUtQ19jTFQxNXlldU5ZMXUwNnU1OTVfd3dXSVVHV1I4MGJ1djBfcXR0eWtJdTlXcUNvOUN1a1o2dGFnTGktc1p5RHpJSVh6R29tdG43S3Eydm1BaHJzMGVCNWg2WV9YYkdSeUlZSGw2WnpmM1NVUkFMNmgwR2duQ1g",
-   "source": "Yahoo",
-   "published": "2026-12-23T10:50:25Z",
-   "summary": ""
-  },
-  {
-   "title": "Iraq orders team to Iran, implying blame for tanker attacks",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU9Ma0xPYmhJY3VrVTFhZnJxQ2ZFak9XVlNXcXlUZFU1ckFucWNCbFBqdTBuekhYbjFHRmc1NmZadmoxSWZCN0NZaE9KSmVYRXhGWlZvcHVpajZlLXlHSkczZHlmbVN1WkxQajIweVdkanRjM24tT2xhQ3J6ZlNvdjBFWHV2UnNuWGNBMVh2akdHOEZMVHN0cVhPcDRmT2FUTUw4SlRn",
-   "source": "Arab News",
-   "published": "2026-12-23T10:33:40Z",
-   "summary": ""
-  },
-  {
    "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
    "source": "CNN",
    "published": "2026-12-23T09:00:21Z",
    "summary": ""
+  },
+  {
+   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+   "source": "CBS News",
+   "published": "2026-12-22T19:23:38Z",
+   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
   }
  ],
  "saudi": [
@@ -423,10 +423,7 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3",
    "source": "AP News",
    "published": "2026-12-23T21:00:00Z",
-   "summary": "",
-   "also": [
-    "NBC News"
-   ]
+   "summary": ""
   },
   {
    "title": "Al-Nassr Wins Saudi Super Cup as Ronaldo Lifts 38th Trophy",
@@ -460,13 +457,6 @@
    "published": "2026-12-23T09:07:36Z",
    "summary": "Regional powers are closely watching the new US-Israel dynamic, weighing what the meeting could mean for Iran, Syria, Hezbollah, and the region's shifting alliances.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751945"
-  },
-  {
-   "title": "U.K tells Saudi Arabia its diplomats must respect the law as 2 reportedly flee the country after rape claims",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZERKOTg4X2NNUXlRQkJDRUxWQzlYdEtydlZlMHlsZ3FqQjhTb2lyWkdnWmtoWGZyZlhxcGs4S1VfN0JCeDdsQXAxSU9aZHNpUXhnc1FUWjlyWl9HNFhHZDFGX1hKaXhQcUVZX1dVSDl6czd6ZlYxQUlFSW9KTnVJcEFPa1I1UU1yWlEzb3RGZ0xkbUl4ZGgw",
-   "source": "CBS News",
-   "published": "2026-12-21T12:46:05Z",
-   "summary": ""
   }
  ],
  "cuba": [
@@ -659,7 +649,7 @@
     "AP News",
     "BBC News",
     "Yahoo Finance",
-    "Politico"
+    "Yahoo Finance UK"
    ]
   },
   {
@@ -671,6 +661,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "also": [
     "CBS News",
+    "Times of Israel",
     "DW"
    ]
   },
@@ -1483,12 +1474,27 @@
    "from": "2026-12-24T08:42:24Z",
    "url": "https://www.jpost.com/middle-east/article-919220",
    "source": "Jerusalem Post (live)"
+  },
+  {
+   "id": "unrest-619c6bdfe985",
+   "category": "Unrest",
+   "headline": "Rioters block roads, set fires near Ariel as security forces raid illegal West Bank outpost",
+   "summary": "Dozens of rioters blocked roads, poured oil, and set fires near Ariel during the overnight operation in Area B, and later attacked a Palestinian, police said.",
+   "place": "Palestine",
+   "lat": 32.0,
+   "lon": 35.3,
+   "at": "2026-12-23T16:30:43Z",
+   "from": "2026-12-23T16:30:43Z",
+   "url": "https://www.jpost.com/israel-news/article-919167",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-24T09:00:40Z",
+ "hazardsAt": "2026-12-24T09:16:30Z",
  "warnings": [],
- "checked": "2026-12-24T09:00:40Z",
+ "checked": "2026-12-24T09:16:30Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
