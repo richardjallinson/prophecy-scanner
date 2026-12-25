@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:32:51Z",
+ "updated": "2026-12-25T18:48:32Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -61,14 +61,6 @@
    ]
   },
   {
-   "title": "Libya reopens Tripoli International Airport to commercial flights after more than a decade",
-   "url": "https://www.jpost.com/international/article-919363",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T15:18:45Z",
-   "summary": "Prime Minister Abdulhamid al-Dbeibah said a Libyan-Qatari-Turkish partnership will build Terminal 2, bringing total annual capacity to 20 million passengers.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752357"
-  },
-  {
    "title": "Eisenkot tells protesters to avoid 'racist riots,' announces NSC-led discussion on violence",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361",
    "source": "Jerusalem Post",
@@ -99,6 +91,17 @@
    "published": "2026-12-25T13:45:16Z",
    "summary": "Both suspects were Jerusalem residents in their 20s and have been taken for questioning by the Judea and Samaria District Police's Central Investigative Unit.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/748287"
+  },
+  {
+   "title": "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919356",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T13:08:05Z",
+   "summary": "The IDF said the complex demolition neutralized underground living quarters and guard posts built for extended stays, adding it remains committed to the ceasefire while removing threats.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_726,w_995/752351",
+   "also": [
+    "Ynet"
+   ]
   }
  ],
  "world": [
@@ -109,6 +112,22 @@
    "published": "2026-12-25T15:48:26Z",
    "summary": "Japan's defense minister has acknowledged failures in communication over a widening army scandal",
    "image": "https://s.abcnews.com/images/International/wirestory_847c171aa2a96fb5233bd0955cd20d0e_16x9_1600.jpg"
+  },
+  {
+   "title": "Saudi pop music is thriving — but for the right reasons?",
+   "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
+   "source": "DW",
+   "published": "2026-12-25T18:30:00Z",
+   "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
+   "image": "https://static.dw.com/image/80038396_6.jpg"
+  },
+  {
+   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
+   "source": "DW",
+   "published": "2026-12-25T18:28:00Z",
+   "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+   "image": "https://static.dw.com/image/79701498_6.jpg"
   },
   {
    "title": "Politics: Latest and breaking political news today",
@@ -142,7 +161,7 @@
    "source": "BBC News",
    "published": "2026-12-25T17:00:53Z",
    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
   },
   {
    "title": "King Charles says tech must not eclipse humanity, compassion",
@@ -183,22 +202,6 @@
    "published": "2026-12-25T13:59:48Z",
    "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
-  },
-  {
-   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-   "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
-   "source": "DW",
-   "published": "2026-12-25T13:34:00Z",
-   "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
-   "image": "https://static.dw.com/image/80103754_6.jpg"
-  },
-  {
-   "title": "Iran: Victims without justice one year after protests",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW",
-   "published": "2026-12-25T13:20:00Z",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "image": "https://static.dw.com/image/75869372_6.jpg"
   }
  ],
  "trump": [
@@ -213,6 +216,14 @@
     "NPR",
     "CBS News"
    ]
+  },
+  {
+   "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+   "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+   "source": "NBC News",
+   "published": "2026-12-25T18:31:56Z",
+   "summary": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-donald-trump-vl-1245p-3b5f4b.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -235,14 +246,6 @@
    "source": "AP News",
    "published": "2026-12-25T09:30:00Z",
    "summary": ""
-  },
-  {
-   "title": "Trump says he will sign chips export control bill",
-   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
-   "source": "NBC News",
-   "published": "2026-12-24T23:52:34Z",
-   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg"
   },
   {
    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -394,6 +397,14 @@
   }
  ],
  "saudi": [
+  {
+   "title": "Saudi pop music is thriving — but for the right reasons?",
+   "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
+   "source": "DW",
+   "published": "2026-12-25T18:30:00Z",
+   "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
+   "image": "https://static.dw.com/image/80038396_6.jpg"
+  },
   {
    "title": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
    "url": "https://www.jpost.com/middle-east/article-919365",
@@ -679,6 +690,14 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
+   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
+   "source": "DW",
+   "published": "2026-12-25T18:28:00Z",
+   "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+   "image": "https://static.dw.com/image/79701498_6.jpg"
+  },
+  {
    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "source": "BBC News",
@@ -806,8 +825,7 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg",
    "also": [
     "Yahoo",
-    "Arab News",
-    "Yahoo Finance"
+    "Arab News"
    ]
   },
   {
@@ -820,9 +838,16 @@
   },
   {
    "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczlXZUJIS2loamZNcjR3aVlXNWw5VjJ2VEg5Z2dQV0NlWVFZQVVXY0w0SGdsV0h1Q1puamE2eVR0endmclFfWC1uN2kwaDlmOWs4YXVSTUdiVU85d1BadUYwREtjdlRxbGtjLVpGYV8zS2VwYUpqYmkwZ2RnMmRRZ2ZJNkt2T1E",
-   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDJOMDFlUEVvSXF1ZXEwcFdTZ200aEdjYmtvOERSUldsbllFakxyX3BqZHdpOUhsMGNiTzhIcVotXzI1dmhFRGYxVloyTW9hRllzTV93WXZWTXhxZFBVYkMySnpXaFlfRExfOFRYSHhiSFlXb0MtNllQOF9xd2Q4LXBCUnVXZzV6Ri1XUHFZN0pOUjRPVy1v",
+   "source": "Yahoo Finance",
    "published": "2026-12-25T15:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T11:23:20Z",
    "summary": ""
   },
   {
@@ -853,13 +878,6 @@
    "published": "2026-12-22T01:29:00Z",
    "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
-  },
-  {
-   "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUpOQUtvUDlzUE8wdThPcEIycXBKb250S1NhcUNPUFlXRWtEZEpYVk9PWGRsQUZPZnY2Z2dnNGRHVnktNmVmanVTNnc3Z3cxWkxBRzQ0MXN2cHJoY09zMTRCR1VGWjg0RlF2MUk3RFVnMzZVT0JVWUpIek5kaUhoUHdKOA",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-25T04:22:00Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1469,9 +1487,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T18:32:51Z",
+ "hazardsAt": "2026-12-25T18:48:32Z",
  "warnings": [],
- "checked": "2026-12-25T18:32:51Z",
+ "checked": "2026-12-25T18:48:32Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
