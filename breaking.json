@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:04:31Z",
+ "updated": "2026-12-25T07:20:07Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -10,23 +10,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
   },
   {
-   "title": "Shin Bet chief continues push for mandatory electronic ankle cuffs on extremist West Bank settlers",
-   "url": "https://www.jpost.com/israel-news/article-919340",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T06:41:44Z",
-   "summary": "Past attempts to implement electronic monitoring have been blocked by legal rulings requiring the detainee's consent, which most activists objected to.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/729565",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919347",
    "source": "Jerusalem Post",
    "published": "2026-12-25T06:14:44Z",
    "summary": "Nimrodi was a soldier at the Gaza Coordination and Liaison Administration offices who was kidnapped during the October 7 massacre, and likely killed on October 9 that year, the IDF found.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Shin Bet chief continues push for mandatory electronic ankle cuffs on extremist West Bank settlers",
+   "url": "https://www.jpost.com/israel-news/article-919340",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T06:41:44Z",
+   "summary": "Past attempts to implement electronic monitoring have been blocked by legal rulings requiring the detainee's consent, which most activists objected to.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/729565",
    "also": [
     "Times of Israel"
    ]
@@ -563,7 +563,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
+   "published": "2026-12-23T03:46:00Z",
    "summary": ""
   },
   {
@@ -738,8 +738,8 @@
   },
   {
    "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWi1aOGRGektxSlVfN20zSmVnc2kteFpXRVVpT1F5N3ZRcTZXcmc2MVdScWtmc0NzYTBDUnhkMjh1WnE0NlB2RkpSc0RMMVJ1aU9JYUpjZi05WmhnbVlFYlMzTmlLZjhTdTFPRmZKZF9ScjlaZzVJZUZoTllHcDMwdWhVaw",
-   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTS1tcTJjQnZ1U2lIdG5TZFcwbzVtd015T2hnb0VGbXZZN1Y3VDlCTjh5azhKdGlxYmk5eVNpREF4Yy02TU1YUXJJdENJWHMtMmpiX0pNQjJXcFp1cWE3ZHVhcVcycU1BNVgzMC1UQWZyLXpmcFBiZmtfWmtabk4yaVZpOFZCTms",
+   "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T05:06:00Z",
    "summary": "",
    "also": [
@@ -747,13 +747,6 @@
     "AP News",
     "Arab News"
    ]
-  },
-  {
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFJ1aGgzNmMzUnY0THJzeWxLTHk1Q2FoSURQVzhHaUM2d281cnN1LVpCTXhOX0pacUg1cV9OWGNlam1fM3k5cGxBcUZuSFExVUFnbUkxVWJRVUthSFZnTHM3VENWSHJmY08wSVJxNHNRcm5ta055dmtCSGhWTHlQckFSTktJZTVqSTNKQnYtMFI1dkdEazduN3lR",
-   "source": "Yahoo",
-   "published": "2026-12-25T04:52:00Z",
-   "summary": ""
   },
   {
    "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
@@ -767,6 +760,13 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RSdDcxOUVHQmhFZjdXRjJNSDhTaWxSYUZ3dURCSWloR3hlSElENWlud1BoZEJaaENhSll5ZVJJaVlJRG5Qa3h2d2paR1FrVzZBMmY5UzUyM3hwYzFJVHZ5bXNEOWpzTWhSZktkMHZvMDY3UEF4X0lHTVBHQ1l0c2RpVQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-25T03:02:00Z",
+   "summary": ""
+  },
+  {
+   "title": "'Well, Who Is Involved, Then?' Adam Schiff Grills Howard Lutnick Over Nvidia-China Chip Controversy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBYVE5WR2sxMWtpZ2s5bmhVMXZIdTRyeHkwVW0zbHQtdFQ4MmxOLUhDeUphU3huakU2dnZaQWJ5Tkk5VTZ0T0w3Y0x1RWRCbE9SdDQzc3A2WmJJSnpjNkZkRWVrNFRMVU15SlV0bldPTXhaTGVEVXRiWlV4clJIVEdZRktKZE9aMFhVSURrcnZLSHA2",
+   "source": "Yahoo",
+   "published": "2026-12-25T02:30:00Z",
    "summary": ""
   },
   {
@@ -897,6 +897,13 @@
    "summary": ""
   },
   {
+   "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm5XYXVKTHF5T2FLM1RmczBqUHJhMlZQWnVTbHlvSEJSbkIyZGZXZzZzazAtaDNfQXdFUzJQNUc0aVh2WGQ2MldqRlJubU84UXByVE9jYks4SDJNWXdGT2YweDA5cFE2LUJRUktBTjl5Ui04djRZZXk3cEtJdXJSaVVVTWY5YjdleVRRai1ma1ZrN1o0bjNXSGg2SjlHRkdTSThVWkZfS042bmN4b0NYNlg3RlQyRHpXaWxLWS1sc1k",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T16:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
    "source": "Yahoo! Finance Canada",
@@ -908,13 +915,6 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M",
    "source": "CNN",
    "published": "2026-12-24T15:00:20Z",
-   "summary": ""
-  },
-  {
-   "title": "Poll: Americans prefer presidential candidates who don’t use AI",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzVTOThKaUlicmVXcFJWUDdUT0NPdHJPYTNVaDhoS3AyT1o5aGVwOUdacTNaRTNUbFJYU3RWaTU2bTZEOFRCQjJrUS1CNmtxQ2JmSmx0RWlFTnJxbXAxeDNzMmtBeExBWUpwc3dBZXltVXJ3ekJjY1JDbnNSVVotYnVGRlZucTF3WVN6WllVOHJTVnBCTkxpckItYmgyMnBQWjFnckNwcE4zejR4OVdjRg",
-   "source": "Politico",
-   "published": "2026-12-24T12:00:00Z",
    "summary": ""
   }
  ],
@@ -1535,9 +1535,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T07:04:31Z",
+ "hazardsAt": "2026-12-25T07:20:07Z",
  "warnings": [],
- "checked": "2026-12-25T07:04:31Z",
+ "checked": "2026-12-25T07:20:07Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
