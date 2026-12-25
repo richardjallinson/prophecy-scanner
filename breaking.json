@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:30:13Z",
+ "updated": "2026-12-25T11:45:46Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T23:54:17Z",
    "summary": ""
+  },
+  {
+   "title": "Extremist settlers pepper-spray driver, eight-year-old boy during olive planting",
+   "url": "https://www.jpost.com/israel-news/article-919355",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T11:42:53Z",
+   "summary": "The Jewish human rights organization, Rabbis for Human Rights, said that settlers drove goats into a Palestinian greenhouse in Baytillu and pepper-sprayed a driver and an eight-year-old boy.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752349"
   },
   {
    "title": "Trump and Eisenkot hit it off in Florida - but are they really on the same page?",
@@ -101,13 +109,6 @@
    "published": "2026-12-25T03:59:08Z",
    "summary": "Netanyahu finally called out the racist nature of the protests on Thursday, but a joint appeal with Eisenkot for calm remains all but impossible.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752293"
-  },
-  {
-   "title": "APA barred from accrediting new programs after antisemitism investigation",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTZrNk9nNXdsUzF0WnA0aWdvTDI4aFcwRU9pYTNNNFpNMmVHYTA2NTZGdTFiRElNVktlOGVJUUxMZXM1M3hZNndUNHZQN2k1aVNPT1dYODJPVkNCdjdMS3dwSlJMYXIzTnAtZWpaMlhtSGpObi1xd0F6NjduVW0zNGk0SVFIOTI3U3N0SVBBNTNoaWFmWjNXOEpoRVBqOU04VXMyVU1tck9RMDNlSXhCWkVGWXZaMDA",
-   "source": "The Pittsburgh Jewish Chronicle",
-   "published": "2026-12-25T02:59:57Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -118,6 +119,26 @@
    "published": "2026-12-25T10:38:25Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+  },
+  {
+   "title": "Camilla misses U.K. royal family's Christmas Day service due to flu",
+   "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+   "source": "CBS News",
+   "published": "2026-12-25T11:31:32Z",
+   "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg"
+  },
+  {
+   "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "source": "NBC News",
+   "published": "2026-12-25T11:20:31Z",
+   "summary": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg",
+   "also": [
+    "BBC News",
+    "CBC News"
+   ]
   },
   {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
@@ -136,29 +157,18 @@
    "image": "https://static.dw.com/image/61447203_6.jpg"
   },
   {
-   "title": "The British royal family arrives to attend church service at Sandringham estate Friday morning",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3hERkkzT2R2c0VTbVNsVVJncEl0dHdnckl3MVNMNzIxd3B2U2NtcktGNi14bHVSZ1RLN3NMajB6QVhnbTF3bmZIa05Od2Frc1BscU9IaGxWSTQwMTktSlpTOEFfTXdNMFVOQ0ZnU2VfNWdDNjRkVWQ0QXVRYklCM256ekswSWdTdi1haWhTWGZ3NGJjRXNUOWRCMGxIV05KbkJkX1ktMVFpUlU",
-   "source": "CNN",
-   "published": "2026-12-25T11:18:14Z",
-   "summary": ""
-  },
-  {
-   "title": "Africa News Reports | Latest News in Africa",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
+   "title": "Latin American News | Latest Latin American News",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
    "source": "AP News",
-   "published": "2026-12-25T10:54:14Z",
+   "published": "2026-12-25T11:32:24Z",
    "summary": ""
   },
   {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "source": "BBC News",
-   "published": "2026-12-25T09:57:25Z",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-   "also": [
-    "CBC News"
-   ]
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-25T11:31:13Z",
+   "summary": ""
   },
   {
    "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
@@ -191,14 +201,6 @@
    "published": "2026-12-25T00:59:17Z",
    "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/3a6b21bc-b4ca-491d-a8d7-703cb1dd1869/thumbnail/1200x630/aa97bf2ae7993c43760e7322d97f9a5a/cbsn-fusion-cuban-ambassador-on-talks-with-us-potential-military-action-thumbnail.jpg"
-  },
-  {
-   "title": "12/24: CBS Evening News",
-   "url": "https://www.cbsnews.com/video/122426-cbs-evening-news/",
-   "source": "CBS News",
-   "published": "2026-12-24T23:30:00Z",
-   "summary": "Major cross-country Christmas storm snarling holiday travel plans for millions; Trump says he'll sign bill to tighten AI chip export restrictions.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/1bd65344-19af-479b-b9ce-5967f7557310/thumbnail/1200x630/32f038f448ddbc652902a8332cbcd317/en122426.jpg"
   },
   {
    "title": "Storms spark US holiday travel chaos",
@@ -306,12 +308,12 @@
    "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
-   "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
-   "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
-   "source": "Sky News",
-   "published": "2026-12-19T21:05:00Z",
-   "summary": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -335,10 +337,7 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEhjeDhhR2RQX1dFang1YW8zTEt4VE56R3ZPSDNHdzZYSVU2bV9ONU85SkJ3NXo2VTJ5MHJRZjhXOHY2YVBLc1dMQVlnU2hKcUxNOTFWM09oRjk4X25OTzhhc2lVWEdZbWxubjIzdWt3RkVLYjlBLU5uTEwzN2JMR0lkYnY",
    "source": "CNN",
    "published": "2026-12-25T01:54:05Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "summary": ""
   },
   {
    "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
@@ -364,13 +363,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Trump Tells Troops Deployed in Iran War They’re ‘Loving Every Moment of It’",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFF0YjNfcWNKSGw2RjR2b3VGMzdOUnhKUDJscjlfX01qVEc1b2pyRTE4cU1vSU9SLW9LRVRZZVFsUV9oRC0zRlpxSGRKYVBDbEN0eXJabndVWWJrOVRJaUhDQXRoZS1hZ3Bpc21VY2xNYTgtWTlyX2xEbUh5eDhBUGFLR1hQMDg0YXhwUGYwek5sX2l6QzZz",
-   "source": "Yahoo",
-   "published": "2026-12-24T23:34:56Z",
-   "summary": ""
   },
   {
    "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
@@ -706,6 +698,20 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "source": "NBC News",
+   "published": "2026-12-25T11:20:31Z",
+   "summary": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg",
+   "also": [
+    "BBC News",
+    "Al Arabiya",
+    "CBC News",
+    "DW"
+   ]
+  },
+  {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
    "source": "NPR",
@@ -724,10 +730,7 @@
    "source": "ABC News",
    "published": "2026-12-25T10:38:25Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
    "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
@@ -735,19 +738,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T10:48:56Z",
    "summary": ""
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "source": "BBC News",
-   "published": "2026-12-25T09:57:25Z",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-   "also": [
-    "Al Arabiya",
-    "CBC News",
-    "DW"
-   ]
   },
   {
    "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
@@ -815,6 +805,16 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080"
   },
   {
+   "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw",
+   "source": "CNN",
+   "published": "2026-12-25T11:18:12Z",
+   "summary": "",
+   "also": [
+    "Yahoo News"
+   ]
+  },
+  {
    "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0VKT3JjeFhmcUdCd0QzSEZBckxNLUJFVTNISFFodHUyUWxHY1o4ZG1tR1JDNW9QM2pCa29JOE84cWZRZFlrc0IwRkdfWXBIc2ZxanNJSDdzQWJWX2ViWFBvLUoydGFObEJ4Y1h5OHpaLW1JOWVkYU1QaGk5LWg5SzRENy1QUFZuTXZTYTRMOVl1QzJpekdFSm95b1o1ZF9kanZkU1RTeC0wcEZrekk2TE50TlVfdw",
    "source": "Times of Israel",
@@ -880,13 +880,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-24T15:38:00Z",
-   "summary": ""
-  },
-  {
-   "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M",
-   "source": "CNN",
-   "published": "2026-12-24T15:00:20Z",
    "summary": ""
   },
   {
@@ -1510,10 +1503,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T11:30:13Z",
+ "hazardsAt": "2026-12-25T11:45:46Z",
  "warnings": [],
- "checked": "2026-12-25T11:30:13Z",
+ "checked": "2026-12-25T11:45:46Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=Trump+OR+Israel+OR+Iran+OR+Cuba+OR+Saudi+OR+Russia+OR+China+OR+Syria+OR+Turkey+site:yahoo.com/news+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
