@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:40:20Z",
+ "updated": "2026-12-25T09:55:54Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -127,17 +127,33 @@
    ]
   },
   {
-   "title": "Latin American News | Latest Latin American News",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
-   "source": "AP News",
-   "published": "2026-12-25T09:33:34Z",
-   "summary": ""
+   "title": "Palestinian Christians share what Christmas is like in Israeli occupied West Bank",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6069888/palestinian-christians-share-what-christmas-is-like-in-israeli-occupied-west-bank",
+   "source": "NPR",
+   "published": "2026-12-25T09:47:31Z",
+   "summary": "NPR's Leila Fadel speaks with Reverend Munther Isaac, pastor at the Evangelical Lutheran Church of Hope in Ramallah where they are celebrating their fourth Christmas since the Israel-Gaza war began.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Catherine Pollard to become first woman UN secretary general -- temporarily",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+   "source": "NPR",
+   "published": "2026-12-25T09:47:23Z",
+   "summary": "The UN names its first female Secretary-General — but only for two months.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Africa News Reports | Latest News in Africa",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
    "source": "AP News",
-   "published": "2026-12-25T08:51:55Z",
+   "published": "2026-12-25T09:53:50Z",
+   "summary": ""
+  },
+  {
+   "title": "Latin American News | Latest Latin American News",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
+   "source": "AP News",
+   "published": "2026-12-25T09:33:34Z",
    "summary": ""
   },
   {
@@ -189,28 +205,12 @@
    "image": "https://static.dw.com/image/80293456_6.jpg"
   },
   {
-   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "source": "NPR",
-   "published": "2026-12-24T21:27:24Z",
-   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg"
-  },
-  {
    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
    "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
    "source": "Sky News",
    "published": "2026-12-24T18:25:00Z",
    "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249"
-  },
-  {
-   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-   "source": "Sky News",
-   "published": "2026-12-24T15:13:00Z",
-   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
   }
  ],
  "trump": [
@@ -222,7 +222,8 @@
    "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
    "also": [
-    "CBS News"
+    "CBS News",
+    "AP News"
    ]
   },
   {
@@ -230,13 +231,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
    "source": "CNN",
    "published": "2026-12-25T02:24:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
-   "source": "AP News",
-   "published": "2026-12-25T02:10:00Z",
    "summary": ""
   },
   {
@@ -313,6 +307,14 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
+  },
+  {
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   }
  ],
  "iran": [
@@ -444,17 +446,20 @@
    "summary": ""
   },
   {
+   "title": "UAE Exits Trump Family's Crypto Venture Ahead of Democratic Takeover",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1F4M0hLbkVHRFJTTW40U3c5bWJCRVFUc3A4WWZhME9OVkxYaHRoTlhvdDBPbndVUHlkaGJ2dk15UHk3dWtpaDlraGtNRUxVZUs2VzNpZTFLRjVhWEFnQUNRN1B2TUxLUzBLRXBuY2Y2TnoyWThKWm9xZ043dzg2b2dOZmFlUQ",
+   "source": "Yahoo",
+   "published": "2026-12-24T13:30:00Z",
+   "summary": "",
+   "also": [
+    "NBC News"
+   ]
+  },
+  {
    "title": "State Street steps up Saudi wealth push – report",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3haVE9kdC1OT3lndzR4TlY5Z3B4dkg1X0NKOVdZUFRSVmpDNWtncW1SVnBTa0dwcVZoSmJFNFRUbVBPWWJHbXVJdjBNYll5MFZpdVRlZWw0YUMydkY0UVFsSXRpQktRYU9Ba2JmS2tPSjRWMUZtc19OUmlsRnZBZkxIWQ",
    "source": "Yahoo Finance",
    "published": "2026-12-24T10:11:43Z",
-   "summary": ""
-  },
-  {
-   "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3",
-   "source": "NBC News",
-   "published": "2026-12-23T17:58:35Z",
    "summary": ""
   },
   {
@@ -541,7 +546,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
+   "published": "2026-12-23T03:46:00Z",
    "summary": ""
   },
   {
@@ -627,6 +632,13 @@
    "summary": ""
   },
   {
+   "title": "Turkey farm investigated by RSPCA over ‘staff kicking birds’ claims",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkNpamhOOWJ4S25wb0ZCbm5PLV94bVRmSTZybEktcU9BU1ZzMlBlSTdRTHlmeFpLQ2NXTHdjdS12QWRSakZ2RGdMS0NSTE03OUtHLUwzRk9ieVFzSUs5ZGhOU0hQZzljaVUweHctcDRyWkF5Q3ZWc0xka3l1UTlpM2sxYmo3NWJpX0MxRy1yR0huM2p4UDlF",
+   "source": "Yahoo",
+   "published": "2026-12-24T20:31:09Z",
+   "summary": ""
+  },
+  {
    "title": "New Footage Shows Damascus Blast",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1NINGw1a0pZVnNSb29oMU4wR2J1SkhzUGpvc0NPckJfc3p4QlJfa1lZODNaellPWVd3WDNrNm1uVFd3a1Z3QXA5S3lFRDgwekVLQUxvRjdHT1RtZlZ5cmpxU1JHM09nc3RjZ3diM3J1TzMxeHBPRktJX25jdmFEOThSRjFkZ1VEakpBNFJB0gGTAUFVX3lxTE1kaTVsOTdCc1MwdUI4NkE0Q1ViWFpsa3VyWlhLaEdTeTZxWHFnQWQySDFUTl9Mb2dDeXpMSHZ0MlZPSmpOZGNBQzJxR0ZUZ0Y1Vk92V0ZXamR3NzlVZjhfSnFDaGw3enZXVGpzUzdxaFo2dXJva0V6ZnNmYy1xSndLZWlaR1dmOTQ4OEplMlQxdkVSTQ",
    "source": "Al Arabiya",
@@ -696,6 +708,25 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "source": "BBC News",
+   "published": "2026-12-24T14:25:11Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "also": [
+    "NPR"
+   ]
+  },
+  {
+   "title": "Expert discusses U.S. and China extending their trade agreement",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6091258/expert-discusses-u-s-and-china-extending-their-trade-agreement",
+   "source": "NPR",
+   "published": "2026-12-25T09:46:50Z",
+   "summary": "NPR's Leila Fadel speaks with Scott Kennedy of the Center for Strategic and International Studies about the U.S. and China extending their trade truce for another six months.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "source": "BBC News",
@@ -723,12 +754,13 @@
    "summary": ""
   },
   {
-   "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTS1tcTJjQnZ1U2lIdG5TZFcwbzVtd015T2hnb0VGbXZZN1Y3VDlCTjh5azhKdGlxYmk5eVNpREF4Yy02TU1YUXJJdENJWHMtMmpiX0pNQjJXcFp1cWE3ZHVhcVcycU1BNVgzMC1UQWZyLXpmcFBiZmtfWmtabk4yaVZpOFZCTms",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-25T05:06:00Z",
+   "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw",
+   "source": "AP News",
+   "published": "2026-12-25T08:08:00Z",
    "summary": "",
    "also": [
+    "Yahoo Finance Singapore",
     "Yahoo",
     "Arab News"
    ]
@@ -739,23 +771,6 @@
    "source": "Yahoo",
    "published": "2026-12-25T03:30:00Z",
    "summary": ""
-  },
-  {
-   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RSdDcxOUVHQmhFZjdXRjJNSDhTaWxSYUZ3dURCSWloR3hlSElENWlud1BoZEJaaENhSll5ZVJJaVlJRG5Qa3h2d2paR1FrVzZBMmY5UzUyM3hwYzFJVHZ5bXNEOWpzTWhSZktkMHZvMDY3UEF4X0lHTVBHQ1l0c2RpVQ",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-25T03:02:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
-   "source": "AP News",
-   "published": "2026-12-25T01:28:00Z",
-   "summary": "",
-   "also": [
-    "NBC News"
-   ]
   },
   {
    "title": "Turkey starting transfer of Russian S-400s to Indonesia, paving way for purchase of US F-35s",
@@ -772,24 +787,22 @@
    "summary": ""
   },
   {
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "source": "NPR",
-   "published": "2026-12-24T14:40:34Z",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "title": "Ukraine and Russia accuse each other of violating holiday truce",
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "source": "CBS News",
+   "published": "2026-12-24T17:54:25Z",
+   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
    "also": [
-    "CBS News",
     "Politico"
-   ]
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
   },
   {
-   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-   "source": "Sky News",
-   "published": "2026-12-24T18:25:00Z",
-   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249"
+   "title": "Report: China interested in taking part in Gaza’s reconstruction",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1hDRlhKNEZ2NGJDN1RmY1RnYmtyTl9wdHcyb0hCb01Bb0pwbXI0THFGV1dYeEtaYVJQbEFVY3gyb2l3b2JtdElSSWJZRExEQ1BiUWV0TnhLNS1jbDZBeUU2Y2pQWHA3Z0hXSTFrOVFSN1lZMW5LYmYyYW9WQnFPc0gxNUdGT3VrSS14eTM1b0liMVBic04yNzVJOTRod2phSElzUzJTZlJ4Ml9n",
+   "source": "Times of Israel",
+   "published": "2026-12-24T19:04:56Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1502,9 +1515,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T09:40:20Z",
+ "hazardsAt": "2026-12-25T09:55:54Z",
  "warnings": [],
- "checked": "2026-12-25T09:40:20Z",
+ "checked": "2026-12-25T09:55:54Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
