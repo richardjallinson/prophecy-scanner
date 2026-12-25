@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-25T02:05:54Z",
+ "updated": "2026-12-25T02:21:51Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T23:54:17Z",
-   "summary": ""
+   "published": "2026-12-24T15:03:48Z",
+   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
+  },
+  {
+   "title": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
+   "url": "https://www.jpost.com/israel-news/article-919337",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T00:18:56Z",
+   "summary": "In an interview with Channel 12’s Uvda, Former Mossad chief David Barnea shared that he has not spoken with current Mossad Director Roman Gofman in the six months since Gofman succeeded him.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5031,w_7543/747649",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "American Psychological Association barred from accrediting new programs after antisemitism probe",
@@ -23,24 +35,6 @@
    "published": "2026-12-25T00:28:39Z",
    "summary": "The soldiers, seated around a table in the southern Zaporizhzhia region, said the 48-hour ceasefire certainly made their daily lives easier after weeks of particularly heavy Russian fire.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1655,w_2379/752321"
-  },
-  {
-   "title": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
-   "url": "https://www.jpost.com/israel-news/article-919337",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T00:18:56Z",
-   "summary": "In an interview with Channel 12’s Uvda, Former Mossad chief David Barnea shared that he has not spoken with current Mossad Director Roman Gofman in the six months since Gofman succeeded him.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5031,w_7543/747649",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "13 arrested at right-wing riot in Jerusalem, as protesters attack police, journalists",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1lMMllVamZYeGM5WkVmZWRYRFl2Wk5lN2s2cF9aV0U5Z0pLMVJ6MmFjd09oTVRRNDJVakFtRk0xWllHZXBTNnVmZFlDMkZZY25pMlE2OVF6NTd1S2hjMUhrRUV3RWg0VDZNVDFsQVFwcm9kN3N3R0E4TWRpb3JOaGhaU21OcGl5eGoxU2REZV9rNXBvcjZsUjdJLWlrTmFScDZueHBPRnZaX1Nqak1iOUJnQXU",
-   "source": "Times of Israel",
-   "published": "2026-12-25T00:29:56Z",
-   "summary": ""
   },
   {
    "title": "Trump calls Cuba a ‘failed nation,’ says US in talks but does not rule out regime change",
@@ -101,6 +95,17 @@
    "source": "Times of Israel",
    "published": "2026-12-24T21:53:00Z",
    "summary": ""
+  },
+  {
+   "title": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
+   "url": "https://www.jpost.com/middle-east/article-919027",
+   "source": "Jerusalem Post",
+   "published": "2026-12-22T14:57:48Z",
+   "summary": "The Panama-flagged OPHELIA1 was struck on Tuesday by an unidentified projectile in the port of Basra, but there were no reported injuries, and damage was limited to some shattered glass.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1698,w_3018/751879",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -194,12 +199,12 @@
  ],
  "trump": [
   {
-   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
-   "source": "ABC News",
-   "published": "2026-12-24T20:41:07Z",
-   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
-   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg",
+   "title": "Trump says he will sign chips export control bill",
+   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+   "source": "NBC News",
+   "published": "2026-12-24T23:52:34Z",
+   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
    "also": [
     "CBS News"
    ]
@@ -219,12 +224,12 @@
    "summary": ""
   },
   {
-   "title": "Trump says he will sign chips export control bill",
-   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+   "title": "Trump tells NBC News he won't veto chip export controls bill",
+   "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
    "source": "NBC News",
-   "published": "2026-12-24T23:52:34Z",
-   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
+   "published": "2026-12-24T18:45:53Z",
+   "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg",
    "also": [
     "CBS News"
    ]
@@ -254,12 +259,12 @@
    "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
   },
   {
-   "title": "Trump tells NBC News he won't veto chip export controls bill",
-   "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
-   "source": "NBC News",
-   "published": "2026-12-24T18:45:53Z",
-   "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg"
+   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
+   "source": "ABC News",
+   "published": "2026-12-24T20:41:07Z",
+   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
+   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   },
   {
    "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
@@ -333,13 +338,6 @@
    "also": [
     "Al Arabiya"
    ]
-  },
-  {
-   "title": "When Iranian scientists see this pickup truck, they fear they’re about to die",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEVzTnNwZlFjOFlYd3BCeTdrOHFUU3VwNk1oMEhIektNWTF5NDE2emNUdTNOVWU5d3hxT2VJRVM2QmdqNURqN3p0MGdVRmFLazZXSWZjWVRUakdWdl9BRmRCLVNmbHBrRDc0WjJUOGpETUxlT3p4YXo5WDlWaF9iWVp0MzdlYzhxWE9jWFo5SG9fanhfeXFr",
-   "source": "Yahoo",
-   "published": "2026-12-24T13:01:31Z",
-   "summary": ""
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -482,8 +480,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
     "CBS News",
-    "NBC News",
-    "Yahoo"
+    "NBC News"
    ]
   },
   {
@@ -493,6 +490,13 @@
    "published": "2026-12-24T23:27:46Z",
    "summary": "“Cuba is a failed nation. We talk to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Secretary of State Marco Rubio.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
+  },
+  {
+   "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUx4WVE1S1RhV2ZtNDRGOXBuVXJVWVNIZ3A0NWR4al90VTdmVFlOVklOV1ZneVE3eEJPQlhSSGRhb0p6aUhlQVNSNW5YQlRiQ2hHbFh3cUc5emN1NjhRUDE3WVFfQzRGUzJGejdGdW1Hd0I2UUlZUDFiMG9LZV82cWZwX2tiSU1MRHpIWm13RDlMblM0",
+   "source": "Yahoo",
+   "published": "2026-12-25T00:03:00Z",
+   "summary": ""
   },
   {
    "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
@@ -532,10 +536,10 @@
    "summary": ""
   },
   {
-   "title": "Trump’s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw",
+   "title": "Cubans face anxious Christmas amid escalating US pressure",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0FmVkp3YXZNeEhKQ09iVFdqcXdfX2pBeXlMZURQT2h6S08tWGlfSGhtcmRxVl9pZ0l1REpMOXpxOWZiT3Q0bV92MlZGNHE4S21NTXl6QVo5dWNPYUhVQmlLb3NkQWNQbExRRHVzLXdfZ0J5ZWRCV1h0VTYwZExfdVVjaVFJdVN6V0VpTDlWNjlHekxBTVFnamRheXg2QlB0Wm9JSk53Z2tsZw",
    "source": "CNN",
-   "published": "2026-12-23T09:00:20Z",
+   "published": "2026-12-24T18:14:46Z",
    "summary": ""
   },
   {
@@ -1482,19 +1486,6 @@
    ]
   },
   {
-   "id": "unrest-84f2e0913483",
-   "category": "Unrest",
-   "headline": "13 arrested at right-wing riot in Jerusalem, as protesters attack police, journalists",
-   "summary": "",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-25T00:29:56Z",
-   "from": "2026-12-25T00:29:56Z",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1lMMllVamZYeGM5WkVmZWRYRFl2Wk5lN2s2cF9aV0U5Z0pLMVJ6MmFjd09oTVRRNDJVakFtRk0xWllHZXBTNnVmZFlDMkZZY25pMlE2OVF6NTd1S2hjMUhrRUV3RWg0VDZNVDFsQVFwcm9kN3N3R0E4TWRpb3JOaGhaU21OcGl5eGoxU2REZV9rNXBvcjZsUjdJLWlrTmFScDZueHBPRnZaX1Nqak1iOUJnQXU",
-   "source": "Times of Israel (live)"
-  },
-  {
    "id": "unrest-90b00f7acb6b",
    "category": "Unrest",
    "headline": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -1506,14 +1497,26 @@
    "from": "2026-12-24T23:01:37Z",
    "url": "https://www.jpost.com/israel-news/article-919333",
    "source": "Jerusalem Post (live)"
+  },
+  {
+   "id": "unrest-d0ba94aaa607",
+   "category": "Unrest",
+   "headline": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
+   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
+   "place": "Israel",
+   "lat": 30.9,
+   "lon": 34.8,
+   "at": "2026-12-24T15:03:48Z",
+   "from": "2026-12-24T15:03:48Z",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
+   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T02:05:54Z",
+ "hazardsAt": "2026-12-25T02:21:51Z",
  "warnings": [],
- "checked": "2026-12-25T02:05:54Z",
+ "checked": "2026-12-25T02:21:51Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
-  "https://www.jpost.com/rss/rssfeedsisraelnews.aspx | Jerusalem Post: The read operation timed out",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
  ]
