@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:46:31Z",
+ "updated": "2026-12-25T06:02:07Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -10,7 +10,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
   },
   {
-   "title": "BBC appeals to UN over Iranian military threats, death threats against journalists - report",
+   "title": "BBC appeals to UN over Iranian military threats, 'unprecedented' death threats against journalists",
    "url": "https://www.jpost.com/international/article-919345",
    "source": "Jerusalem Post",
    "published": "2026-12-25T04:13:48Z",
@@ -110,11 +110,22 @@
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "source": "BBC News",
-   "published": "2026-12-25T03:16:22Z",
+   "published": "2026-12-25T05:56:40Z",
    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
    "also": [
     "CBC News"
+   ]
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "source": "BBC News",
+   "published": "2026-12-25T01:21:15Z",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "also": [
+    "AP News"
    ]
   },
   {
@@ -130,21 +141,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
    "published": "2026-12-25T02:10:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "source": "BBC News",
-   "published": "2026-12-25T01:21:15Z",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-  },
-  {
-   "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkxLdnBpbDhFMXdqUUwxTkdzX3ZlOXo3ckVHNFkzdHQtR0dkQ0FwaDJtemx5alJhWE1YbkNfN2Ezb2J1aDd1dEtaZVlfZlJTdXJIX0dGNU1jZzJQaFhQcE9PZW8xQWlvdU1GNUJrbGVhU05WcEMwcjNoQ0t5Rk9ZOTBwdXhoWnFjTFZCQmJzRQ",
-   "source": "AP News",
-   "published": "2026-12-25T01:47:00Z",
    "summary": ""
   },
   {
@@ -202,6 +198,14 @@
    "published": "2026-12-24T15:13:00Z",
    "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
+  },
+  {
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
   }
  ],
  "trump": [
@@ -316,7 +320,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
-   "title": "BBC appeals to UN over Iranian military threats, death threats against journalists - report",
+   "title": "BBC appeals to UN over Iranian military threats, 'unprecedented' death threats against journalists",
    "url": "https://www.jpost.com/international/article-919345",
    "source": "Jerusalem Post",
    "published": "2026-12-25T04:13:48Z",
@@ -359,13 +363,6 @@
    ]
   },
   {
-   "title": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
-   "source": "Yahoo",
-   "published": "2026-12-24T19:34:12Z",
-   "summary": ""
-  },
-  {
    "title": "Iran shows off drone workshops as war threat lingers",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWllaN3g1eGNUYkJxeFhUdlI0Y3ZZREdLcy1hRTBCTm9IN05TMVlUS0FleDc1ckRhLVNBMkMzSzhwVmlRVkdGLU5iVlFqQ3FvTk5TaktTX19yVVZBNVFQRl9RcTVXc0V6N09XX2QxSlRwYTJVZE5wSURERjBjM0N6SEJlTi1QTzRBM3Q2LWVQV1RZU2hQTE14aEYwMWNZZw",
    "source": "Arab News",
@@ -406,6 +403,13 @@
     "CBC News",
     "CNN"
    ]
+  },
+  {
+   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
+   "source": "CNN",
+   "published": "2026-12-23T09:00:21Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -502,10 +506,7 @@
    "source": "CBC News",
    "published": "2026-12-22T20:57:32Z",
    "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B"
   },
   {
    "title": "Why talk of US military action against Cuba is growing",
@@ -515,8 +516,7 @@
    "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
-    "CBS News",
-    "NBC News"
+    "CBS News"
    ]
   },
   {
@@ -560,19 +560,20 @@
    "summary": ""
   },
   {
-   "title": "Trump downplays immediate Cuba operation",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
-   "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
-   "summary": ""
-  },
-  {
    "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
    "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
    "source": "NBC News",
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
+  },
+  {
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   }
  ],
  "g7": [
@@ -725,6 +726,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+   "source": "BBC News",
+   "published": "2026-12-25T05:56:40Z",
+   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "also": [
+    "CBC News",
+    "DW"
+   ]
+  },
+  {
    "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWi1aOGRGektxSlVfN20zSmVnc2kteFpXRVVpT1F5N3ZRcTZXcmc2MVdScWtmc0NzYTBDUnhkMjh1WnE0NlB2RkpSc0RMMVJ1aU9JYUpjZi05WmhnbVlFYlMzTmlLZjhTdTFPRmZKZF9ScjlaZzVJZUZoTllHcDMwdWhVaw",
    "source": "Yahoo Finance",
@@ -749,18 +762,6 @@
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-25T04:35:00Z",
    "summary": ""
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "source": "BBC News",
-   "published": "2026-12-25T03:16:22Z",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-   "also": [
-    "CBC News",
-    "DW"
-   ]
   },
   {
    "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
@@ -871,9 +872,15 @@
    "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
    "also": [
-    "CBS News",
-    "Yahoo Finance"
+    "CBS News"
    ]
+  },
+  {
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T20:16:54Z",
+   "summary": ""
   },
   {
    "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
@@ -908,13 +915,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-24T15:38:00Z",
-   "summary": ""
-  },
-  {
-   "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M",
-   "source": "CNN",
-   "published": "2026-12-24T15:00:20Z",
    "summary": ""
   }
  ],
@@ -1535,10 +1535,13 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T05:46:31Z",
+ "hazardsAt": "2026-12-25T06:02:07Z",
  "warnings": [],
- "checked": "2026-12-25T05:46:31Z",
+ "checked": "2026-12-25T06:02:07Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Trump+OR+Israel+OR+Iran+OR+Cuba+OR+Saudi+OR+Russia+OR+China+OR+Syria+OR+Turkey+site:yahoo.com/news+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
