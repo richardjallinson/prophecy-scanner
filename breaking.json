@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-25T09:55:54Z",
+ "updated": "2026-12-25T10:11:30Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
    "published": "2026-12-24T23:54:17Z",
+   "summary": ""
+  },
+  {
+   "title": "Eisenkot says he held meeting with Netanyahu to update him on US visit",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1FkSkVRcnlNREZRMmQ4bElMeUtZLXRsM2hmQm02Z1BFRHNDUHpzOWlfV2w2UFo0STNTMlBsU1VYTEpRU0JkVFlLQ2NzbVVMdVhJOXFJOHFXRG1NZldsZkVET2M0b3dsTDh5NzRXZHo4eFk1Yk5iSGoyaVlvX0g0SE5yZ0VwRTRhYnV6VUx4LWs5WVFmVG1IbkxTTzFoZW5KNFNBSmxfQ1pYYnVqTko3YV9OdDZwcEk",
+   "source": "Times of Israel",
+   "published": "2026-12-25T10:03:26Z",
    "summary": ""
   },
   {
@@ -101,17 +108,6 @@
    "published": "2026-12-25T02:47:59Z",
    "summary": "UN peacekeepers joined Christmas celebrations in southern Lebanon as local communities grapple with the economic consequences of war and the impending expiration of UNIFIL's mandate.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752324"
-  },
-  {
-   "title": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
-   "url": "https://www.jpost.com/israel-news/article-919337",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T00:18:56Z",
-   "summary": "In an interview with Channel 12’s Uvda, Former Mossad chief David Barnea shared that he has not spoken with current Mossad Director Roman Gofman in the six months since Gofman succeeded him.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5031,w_7543/747649",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -119,7 +115,7 @@
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "source": "BBC News",
-   "published": "2026-12-25T09:02:53Z",
+   "published": "2026-12-25T09:57:25Z",
    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
    "also": [
@@ -127,15 +123,7 @@
    ]
   },
   {
-   "title": "Palestinian Christians share what Christmas is like in Israeli occupied West Bank",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6069888/palestinian-christians-share-what-christmas-is-like-in-israeli-occupied-west-bank",
-   "source": "NPR",
-   "published": "2026-12-25T09:47:31Z",
-   "summary": "NPR's Leila Fadel speaks with Reverend Munther Isaac, pastor at the Evangelical Lutheran Church of Hope in Ramallah where they are celebrating their fourth Christmas since the Israel-Gaza war began.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Catherine Pollard to become first woman UN secretary general -- temporarily",
+   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
    "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
    "source": "NPR",
    "published": "2026-12-25T09:47:23Z",
@@ -203,6 +191,14 @@
    "published": "2026-12-24T21:31:00Z",
    "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
    "image": "https://static.dw.com/image/80293456_6.jpg"
+  },
+  {
+   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "source": "NPR",
+   "published": "2026-12-24T21:27:24Z",
+   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg"
   },
   {
    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
@@ -326,7 +322,8 @@
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
    "also": [
-    "CNN"
+    "CNN",
+    "Yahoo"
    ]
   },
   {
@@ -369,19 +366,11 @@
    "summary": ""
   },
   {
-   "title": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
-   "source": "Yahoo",
-   "published": "2026-12-24T19:34:12Z",
+   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
+   "source": "Al Arabiya",
+   "published": "2026-12-24T13:48:00Z",
    "summary": ""
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -391,11 +380,31 @@
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
   },
   {
+   "title": "BBC files UN appeal against Iran over 'military target' designation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmQ5bkNQR2EwWjNGUHgyVWVEWGplZUFfaTN6c3hDUjBCdjI2UjV6RTBId3V6QlloRW9GLWhnLU9qUGVLU3BQNHpSbFBYQjBQMGJ2czFqdVJvaFY3Q1Bvc3ZSVUtWLTFLcW10YTRwa3NzeE5RbWh6OTFDTkxYMlVhYmpHOWFsZE5BbUJRUXRYQmZiTWo5M3hKdk9mbm43cGl2SGNqMlI3UQ",
+   "source": "Arab News",
+   "published": "2026-12-24T12:23:18Z",
+   "summary": ""
+  },
+  {
    "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf breaks down in tears",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhyTzltZWx0TEdzNGJxV3hHTVhIVm5yMWNISVZIOG43Z1hDYmhRczhaN3VtTW9vNkgweFhIaGNqNzZkREEydW9wMzRBSmVVSjJTdFloV1hoSWJFVktiX1lUamlCd25keEhPcnVQMndSY0hyelVoWVNrRFNaUWZNcXJWdFNfZ3RxMm1Eek9sVGEtaHVzVGVkbjdwR24wakdKNkdJY1JrVTducFhtUThqaFV5VXRpQU5JS1M3TUpyS19kcTDSAcgBQVVfeXFMT0R6QWtBM3ZsLXgyRGxMQW05UXFIR1ZOdEVVdTVVaFVFRHJhNnJfcnJBdUQ0WG5vUE1fbjg4TzNJSk5wVkgwYnF0d2t1a1NRZVZGNWVMamNzaW5CbmZHejBXcGVMcU0tWUcyRmktZjZHUXdITDdTMVRKanl6MWV6eWdXZWl1R0stamtNZ2FQNDA4MFhEZXExUkdreWRyM1NKdzR3ZXM4QVZLOVpPTkxHZGVLa0xSTExMbjJmVk9pWVJLS21DQzFVZjY",
    "source": "Al Arabiya",
    "published": "2026-12-23T20:44:24Z",
    "summary": ""
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T15:26:37Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "Politico",
+    "Sky News",
+    "CBC News"
+   ]
   }
  ],
  "saudi": [
@@ -501,13 +510,6 @@
     "CBS News",
     "NBC News"
    ]
-  },
-  {
-   "title": "Trump issues new Cuba warning after Christmas calls to children",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXJlVno3dDBHMlR5M0RlSDBXbXNXVVAtOGVsZ3pWcDg5V2tMTU5GUmpOQ2JZYTIxbzlyTFoxQUlrNkY2VWlhanRUR1lkMjAxSW1HbV9SSEV2QUgtRjN5TjM4VC02WG53SWdxcVB1MUFsSkppN2VaYlROUlhCR3BNYnZ0b3JNQlVBaTY1OXA2akZtRG9QLTNWR01LZw",
-   "source": "Yahoo",
-   "published": "2026-12-24T23:30:25Z",
-   "summary": ""
   },
   {
    "title": "Cubans find little to celebrate this holiday season as hardships mount",
@@ -632,13 +634,6 @@
    "summary": ""
   },
   {
-   "title": "Turkey farm investigated by RSPCA over ‘staff kicking birds’ claims",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkNpamhOOWJ4S25wb0ZCbm5PLV94bVRmSTZybEktcU9BU1ZzMlBlSTdRTHlmeFpLQ2NXTHdjdS12QWRSakZ2RGdMS0NSTE03OUtHLUwzRk9ieVFzSUs5ZGhOU0hQZzljaVUweHctcDRyWkF5Q3ZWc0xka3l1UTlpM2sxYmo3NWJpX0MxRy1yR0huM2p4UDlF",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:31:09Z",
-   "summary": ""
-  },
-  {
    "title": "New Footage Shows Damascus Blast",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1NINGw1a0pZVnNSb29oMU4wR2J1SkhzUGpvc0NPckJfc3p4QlJfa1lZODNaellPWVd3WDNrNm1uVFd3a1Z3QXA5S3lFRDgwekVLQUxvRjdHT1RtZlZ5cmpxU1JHM09nc3RjZ3diM3J1TzMxeHBPRktJX25jdmFEOThSRjFkZ1VEakpBNFJB0gGTAUFVX3lxTE1kaTVsOTdCc1MwdUI4NkE0Q1ViWFpsa3VyWlhLaEdTeTZxWHFnQWQySDFUTl9Mb2dDeXpMSHZ0MlZPSmpOZGNBQzJxR0ZUZ0Y1Vk92V0ZXamR3NzlVZjhfSnFDaGw3enZXVGpzUzdxaFo2dXJva0V6ZnNmYy1xSndLZWlaR1dmOTQ4OEplMlQxdkVSTQ",
    "source": "Al Arabiya",
@@ -708,29 +703,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "source": "BBC News",
-   "published": "2026-12-24T14:25:11Z",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "also": [
-    "NPR"
-   ]
-  },
-  {
-   "title": "Expert discusses U.S. and China extending their trade agreement",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6091258/expert-discusses-u-s-and-china-extending-their-trade-agreement",
-   "source": "NPR",
-   "published": "2026-12-25T09:46:50Z",
-   "summary": "NPR's Leila Fadel speaks with Scott Kennedy of the Center for Strategic and International Studies about the U.S. and China extending their trade truce for another six months.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "source": "BBC News",
-   "published": "2026-12-25T09:02:53Z",
+   "published": "2026-12-25T09:57:25Z",
    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
    "also": [
@@ -766,10 +742,10 @@
    ]
   },
   {
-   "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnNCeWlBQWF6RzdhUkwyUXQ1LXB6WTA5YTU4QkNneWQyM2VDemkxV29rRlViTmRlLUh3RjV3Yjg5bkVGT2JWVjZDaVRuYzlySkFIU3BISDBfZUpOaXYtVG5WVDZha2JKajhHOFZXV29aRFEyNThEVEU1TTNBVDdueHRCai1wMk1INzVWTE0teFFQX2gzc0xiY2p3",
-   "source": "Yahoo",
-   "published": "2026-12-25T03:30:00Z",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RSdDcxOUVHQmhFZjdXRjJNSDhTaWxSYUZ3dURCSWloR3hlSElENWlud1BoZEJaaENhSll5ZVJJaVlJRG5Qa3h2d2paR1FrVzZBMmY5UzUyM3hwYzFJVHZ5bXNEOWpzTWhSZktkMHZvMDY3UEF4X0lHTVBHQ1l0c2RpVQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T03:02:00Z",
    "summary": ""
   },
   {
@@ -787,21 +763,37 @@
    "summary": ""
   },
   {
-   "title": "Ukraine and Russia accuse each other of violating holiday truce",
-   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-   "source": "CBS News",
-   "published": "2026-12-24T17:54:25Z",
-   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "published": "2026-12-24T14:40:34Z",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
    "also": [
+    "CBS News",
     "Politico"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg"
+   ]
+  },
+  {
+   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+   "source": "Sky News",
+   "published": "2026-12-24T18:25:00Z",
+   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249"
   },
   {
    "title": "Report: China interested in taking part in Gaza’s reconstruction",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1hDRlhKNEZ2NGJDN1RmY1RnYmtyTl9wdHcyb0hCb01Bb0pwbXI0THFGV1dYeEtaYVJQbEFVY3gyb2l3b2JtdElSSWJZRExEQ1BiUWV0TnhLNS1jbDZBeUU2Y2pQWHA3Z0hXSTFrOVFSN1lZMW5LYmYyYW9WQnFPc0gxNUdGT3VrSS14eTM1b0liMVBic04yNzVJOTRod2phSElzUzJTZlJ4Ml9n",
    "source": "Times of Israel",
    "published": "2026-12-24T19:04:56Z",
+   "summary": ""
+  },
+  {
+   "title": "Ukraine receives 251 bodies in swap with Russia",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0ljTUwyMWdWXzU5R3d5b0xOUmc5M0tZUEZHeGJKdUMxcDc0RjFvX2xsN1B2Mm5NbVZYVHlmbUlXWTh6UUFPby1OU3BCUmJrUk14dXhCV1k0UUowWDlYS2doY0ZEZ2FtVFExZjdIR2RTQzdGbVNGT1BZTkdwYWlVMVMxMlFIWGpmUmt5WUx1SQ",
+   "source": "Arab News",
+   "published": "2026-12-24T15:12:43Z",
    "summary": ""
   }
  ],
@@ -874,6 +866,13 @@
    "summary": ""
   },
   {
+   "title": "Some AI creators seek legitimacy as Canadian musicians fight for their livelihoods",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVGs3UlNNOW4wUDZqa3ZMX01rVzFBaWhVdU9zc211dEZxUm1DbDAwX2Z4UFFvRmJtd2o2alBGRDlwOGNwZng2czlpVTdGNmxpRDNOS1RVUFBhODZGa0ZuQldlbWxPaXNGTnZqd3BNNTBNWmk5N2k3enVjZHNoR2wzeEdR",
+   "source": "CBC News",
+   "published": "2026-12-24T17:32:46Z",
+   "summary": ""
+  },
+  {
    "title": "AI cyber risks go from bad to worse for the holidays",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0plLXhLVTNqai1IcVpaOFludk1jUjN3ZHg4dW14S1Q5N1Z2WjB4SkZYdnMxX0FkNjlUbkdqR0VzejczN1AzTDYtelRqWDE1RDZjcmVuQnMwNWp5RzJsbFFsOG16bmd4Y1JpLW1vODBsOGo3LURrOHhyTTg4c0kxbUI2SmxPUnJNdmtITQ",
    "source": "Politico",
@@ -892,13 +891,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm5XYXVKTHF5T2FLM1RmczBqUHJhMlZQWnVTbHlvSEJSbkIyZGZXZzZzazAtaDNfQXdFUzJQNUc0aVh2WGQ2MldqRlJubU84UXByVE9jYks4SDJNWXdGT2YweDA5cFE2LUJRUktBTjl5Ui04djRZZXk3cEtJdXJSaVVVTWY5YjdleVRRai1ma1ZrN1o0bjNXSGg2SjlHRkdTSThVWkZfS042bmN4b0NYNlg3RlQyRHpXaWxLWS1sc1k",
    "source": "Yahoo Finance",
    "published": "2026-12-24T16:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T15:38:00Z",
    "summary": ""
   }
  ],
@@ -1515,9 +1507,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T09:55:54Z",
+ "hazardsAt": "2026-12-25T10:11:30Z",
  "warnings": [],
- "checked": "2026-12-25T09:55:54Z",
+ "checked": "2026-12-25T10:11:30Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
