@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:29:52Z",
+ "updated": "2026-12-25T05:30:57Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -217,20 +217,6 @@
    ]
   },
   {
-   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
-   "source": "CNN",
-   "published": "2026-12-25T02:24:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
-   "source": "AP News",
-   "published": "2026-12-25T02:10:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump tells NBC News he won't veto chip export controls bill",
    "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
    "source": "NBC News",
@@ -304,6 +290,22 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
+  },
+  {
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+  },
+  {
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -496,10 +498,7 @@
    "source": "CBC News",
    "published": "2026-12-22T20:57:32Z",
    "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B"
   },
   {
    "title": "Why talk of US military action against Cuba is growing",
@@ -509,8 +508,7 @@
    "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
-    "CBS News",
-    "NBC News"
+    "CBS News"
    ]
   },
   {
@@ -554,19 +552,20 @@
    "summary": ""
   },
   {
-   "title": "Trump downplays immediate Cuba operation",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
-   "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
-   "summary": ""
-  },
-  {
    "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
    "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
    "source": "NBC News",
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
+  },
+  {
+   "title": "Cuban regime’s new threats to U.S.",
+   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+   "source": "NBC News",
+   "published": "2026-12-22T00:00:22Z",
+   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   }
  ],
  "g7": [
@@ -664,15 +663,15 @@
    "summary": ""
   },
   {
-   "title": "Landmark flight for Turkiye’s homemade fighter jet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVYa0xuYUM3NnpMVDJmeFVrT215SG1EODZNa2ZMS1pZMVB1MWdNR3llSTF3OGs5R05HSWFZNC02R1Zpa1RJb2p1NEdoU1RmZU04RTNrc1JOV2NNTzBlRGItc1V1UWo3TWVOU1VIMWYwNFFRZUZBbk45SThpR0ZZUnpPYk90S3dORHpwck9sU0JVdHRPWVNMUnVR",
+   "title": "US mulls building warships in Turkiye: defense ministry",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0NWMDFzclBvTjdyV0w4aXpyVFl6TEFwWEx5ajNrQVdmdl8yRE9nV0hhVVAtdFdTSnV0WW9qb05kc1JZTmFFbGlNQzktcGU5UmZKOFJnNV9XLWpXek1JcEhVa1UzcFc2dUkzcmNtbEtXOFNWeGRKYWc4WkJfYllzM1oyNlNtLThYMXgzNXZ3eXp1UUNYY0xFOFlGZHB0dkJK",
    "source": "Arab News",
-   "published": "2026-12-24T17:01:22Z",
+   "published": "2026-12-24T17:19:23Z",
    "summary": ""
   },
   {
-   "title": "First flight for Turkiye’s latest fighter jet",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjk0anVmTVJnblFsSHRWLTh6Yk5YczBfZ2o5MUVzUW01Zk9ScUVnSWt5T3cwU24xbFg1blBhN09yeEhGNTFTRmsxam1Bckl4TVk1UFN2VzcycVRQQU9VeTVRSGRxbWd2c2lReXFXRUNDUm9pOVRRY2thQUpRcVlBMWd5TDV5R3dZSG1YMlVJTExUb0k",
+   "title": "Landmark flight for Turkiye’s homemade fighter jet",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVYa0xuYUM3NnpMVDJmeFVrT215SG1EODZNa2ZMS1pZMVB1MWdNR3llSTF3OGs5R05HSWFZNC02R1Zpa1RJb2p1NEdoU1RmZU04RTNrc1JOV2NNTzBlRGItc1V1UWo3TWVOU1VIMWYwNFFRZUZBbk45SThpR0ZZUnpPYk90S3dORHpwck9sU0JVdHRPWVNMUnVR",
    "source": "Arab News",
    "published": "2026-12-24T17:01:22Z",
    "summary": ""
@@ -1531,11 +1530,13 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T05:29:52Z",
+ "hazardsAt": "2026-12-25T05:30:57Z",
  "warnings": [],
- "checked": "2026-12-25T05:29:52Z",
+ "checked": "2026-12-25T05:30:57Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
