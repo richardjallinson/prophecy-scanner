@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:34:54Z",
+ "updated": "2026-12-25T13:50:32Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -11,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Police arrest two people, including suspect in attack on Israel Electric Corporation employees",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919358",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T13:45:16Z",
+   "summary": "Both suspects were Jerusalem residents in their 20s and have been taken for questioning by the Judea and Samaria District Police's Central Investigative Unit.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/748287"
   },
   {
    "title": "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
@@ -87,17 +95,6 @@
    "source": "Times of Israel",
    "published": "2026-12-25T08:18:58Z",
    "summary": ""
-  },
-  {
-   "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919347",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T06:14:44Z",
-   "summary": "Nimrodi was a soldier at the Gaza Coordination and Liaison Administration offices who was kidnapped during the October 7 massacre, and likely killed on October 9 that year, the IDF found.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -108,6 +105,14 @@
    "published": "2026-12-25T12:14:08Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+  },
+  {
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW",
+   "published": "2026-12-25T13:20:00Z",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
@@ -148,7 +153,7 @@
    "title": "Camilla misses U.K. royal family's Christmas Day service due to flu",
    "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
    "source": "CBS News",
-   "published": "2026-12-25T11:31:32Z",
+   "published": "2026-12-25T11:31:00Z",
    "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg"
   },
@@ -175,14 +180,6 @@
    "published": "2026-12-25T01:21:15Z",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-  },
-  {
-   "title": "Storms spark US holiday travel chaos",
-   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
-   "source": "DW",
-   "published": "2026-12-24T21:31:00Z",
-   "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
-   "image": "https://static.dw.com/image/80293456_6.jpg"
   },
   {
    "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
@@ -295,6 +292,14 @@
  ],
  "iran": [
   {
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW",
+   "published": "2026-12-25T13:20:00Z",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "image": "https://static.dw.com/image/75869372_6.jpg"
+  },
+  {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
@@ -372,13 +377,6 @@
    "source": "DW",
    "published": "2026-12-24T12:47:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
-  },
-  {
-   "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf breaks down in tears",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhyTzltZWx0TEdzNGJxV3hHTVhIVm5yMWNISVZIOG43Z1hDYmhRczhaN3VtTW9vNkgweFhIaGNqNzZkREEydW9wMzRBSmVVSjJTdFloV1hoSWJFVktiX1lUamlCd25keEhPcnVQMndSY0hyelVoWVNrRFNaUWZNcXJWdFNfZ3RxMm1Eek9sVGEtaHVzVGVkbjdwR24wakdKNkdJY1JrVTducFhtUThqaFV5VXRpQU5JS1M3TUpyS19kcTDSAcgBQVVfeXFMT0R6QWtBM3ZsLXgyRGxMQW05UXFIR1ZOdEVVdTVVaFVFRHJhNnJfcnJBdUQ0WG5vUE1fbjg4TzNJSk5wVkgwYnF0d2t1a1NRZVZGNWVMamNzaW5CbmZHejBXcGVMcU0tWUcyRmktZjZHUXdITDdTMVRKanl6MWV6eWdXZWl1R0stamtNZ2FQNDA4MFhEZXExUkdreWRyM1NKdzR3ZXM4QVZLOVpPTkxHZGVLa0xSTExMbjJmVk9pWVJLS21DQzFVZjY",
-   "source": "Al Arabiya",
-   "published": "2026-12-23T20:44:24Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -620,19 +618,19 @@
    "summary": ""
   },
   {
-   "title": "'I'm here to stay': Police spokesperson defies Golan as Ben-Gvir threatens High Court petition",
-   "url": "https://www.jpost.com/israel-news/article-919297",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T15:02:35Z",
-   "summary": "\"Yair Golan's announcement cannot be ignored. I am here to stay. Period. Pass that on to the minister,\" Doron told police spokespersons in a conversation on Thursday, according to N12.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/704413"
-  },
-  {
    "title": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMW15cVQ3TkdweGZyTFJHZXRLNktGMGJZbjZyOXBONU9zclJkSUZoVVJiZ3h0REJLMVFxU244WG5yd3UzVzJWcHhOc1VYakd5UUpBVGJ3U0VRUmlLOUcxZkRBOHhNalB2dmZYOVdRejl1cFpyS3I3M05pLWpIZ2VpVA",
    "source": "Yahoo Finance UK",
    "published": "2026-12-24T15:05:43Z",
    "summary": ""
+  },
+  {
+   "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
+   "url": "https://www.jpost.com/middle-east/article-919280",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T13:21:26Z",
+   "summary": "Detainees described torture and severe beatings, with most documented cases involving Alawite men, including former security personnel who went through reconciliation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214"
   }
  ],
  "temple": [
@@ -676,6 +674,13 @@
     "CBC News",
     "DW"
    ]
+  },
+  {
+   "title": "Russian government says new equipment at oil plants will boost fuel supply",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeksxOGliN2VpcU5CUm5jd0daQWZrMm1nMkhnUy01VnV4MVMyZFYyWGN1SDhUYUVaLUdLM21LTlJsSUZseTRQQ09od2FlVHQxOU1tc25QN0FXdGFHSEd4LWl1UGctYnJfYUhBRGgtTi1xNjBtX2M1eFQxSlhvXzRXRW9RVElDSTRNdHRZUjkxTQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T13:40:16Z",
+   "summary": ""
   },
   {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
@@ -737,13 +742,6 @@
    "published": "2026-12-24T14:25:11Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-  },
-  {
-   "title": "Turkey starting transfer of Russian S-400s to Indonesia, paving way for purchase of US F-35s",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFl0REI2MXF3cDM3bWFtQzhxeUdTREtoZWk4c2szZ1FCX3ZLZksyX1dZbUk4TUNmZ0lUMWlESHpuWDZHVDhOYi16LURHUmlIOFNzVW5yOW1sRy0zOV9PUmkyajh6aFZnYWV3MlhsX1A2ZVNHV3h6bTlEYXdhYkMxN3VKZGFvcTRWcGZ2OGZVWWV6eVJlQUdfcGRHakNmclJrT25tWTBVR3BuTVBMRDhYcnA0ZkhteFMwZV9LdA",
-   "source": "Times of Israel",
-   "published": "2026-12-24T21:53:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -1420,6 +1418,19 @@
    ]
   },
   {
+   "id": "unrest-f7f172546f28",
+   "category": "Unrest",
+   "headline": "Iran: Victims without justice one year after protests",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "place": "Iran",
+   "lat": 32.2,
+   "lon": 54.9,
+   "at": "2026-12-25T13:20:00Z",
+   "from": "2026-12-25T13:20:00Z",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW (live)"
+  },
+  {
    "id": "unrest-191e36c395ec",
    "category": "Unrest",
    "headline": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
@@ -1431,24 +1442,11 @@
    "from": "2026-12-25T09:09:09Z",
    "url": "https://www.jpost.com/israel-news/article-919350",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-90b00f7acb6b",
-   "category": "Unrest",
-   "headline": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
-   "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government protests.",
-   "place": "Iran",
-   "lat": 32.2,
-   "lon": 54.9,
-   "at": "2026-12-24T23:01:37Z",
-   "from": "2026-12-24T23:01:37Z",
-   "url": "https://www.jpost.com/israel-news/article-919333",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T13:34:54Z",
+ "hazardsAt": "2026-12-25T13:50:32Z",
  "warnings": [],
- "checked": "2026-12-25T13:34:54Z",
+ "checked": "2026-12-25T13:50:32Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
