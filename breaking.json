@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:32:32Z",
+ "updated": "2026-12-25T12:48:08Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -8,6 +8,17 @@
    "published": "2026-12-25T10:31:12Z",
    "summary": "Despite voting against PM Gadi Eisenkot's government, UTJ MK Meir Porush has not ruled out joining the coalition, facing pressure from his sons to return and Chabad warnings to stay out.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752347",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
+   "url": "https://www.jpost.com/israel-news/article-919333",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T23:01:37Z",
+   "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631",
    "also": [
     "Times of Israel"
    ]
@@ -52,10 +63,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T16:10:06Z",
    "summary": "Security intelligence indicates that dozens of Jewish rioters previously involved in attacks against Palestinians in the West Bank have participated in violent incidents within Israel.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/700059",
-   "also": [
-    "Times of Israel"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/700059"
   },
   {
    "title": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
@@ -93,14 +101,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Syrian national indicted for participation in arms smuggling scheme involving IDF personnel",
-   "url": "https://www.jpost.com/israel-news/article-919342",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T04:02:38Z",
-   "summary": "The indictment comes after dozens of suspects, including IDF personnel and other Syrian nationals, were arrested in connection with the smuggling operation on December 13.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752328"
   }
  ],
  "world": [
@@ -156,10 +156,10 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg"
   },
   {
-   "title": "Africa News Reports | Latest News in Africa",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
-   "source": "AP News",
-   "published": "2026-12-25T11:56:19Z",
+   "title": "Trump faces latest deadline in Canada trade war",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw",
+   "source": "Politico",
+   "published": "2026-12-25T12:00:00Z",
    "summary": ""
   },
   {
@@ -639,10 +639,10 @@
    "summary": ""
   },
   {
-   "title": "Landmark flight for Turkiye’s homemade fighter jet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVYa0xuYUM3NnpMVDJmeFVrT215SG1EODZNa2ZMS1pZMVB1MWdNR3llSTF3OGs5R05HSWFZNC02R1Zpa1RJb2p1NEdoU1RmZU04RTNrc1JOV2NNTzBlRGItc1V1UWo3TWVOU1VIMWYwNFFRZUZBbk45SThpR0ZZUnpPYk90S3dORHpwck9sU0JVdHRPWVNMUnVR",
+   "title": "US mulls building warships in Turkiye: defense ministry",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0NWMDFzclBvTjdyV0w4aXpyVFl6TEFwWEx5ajNrQVdmdl8yRE9nV0hhVVAtdFdTSnV0WW9qb05kc1JZTmFFbGlNQzktcGU5UmZKOFJnNV9XLWpXek1JcEhVa1UzcFc2dUkzcmNtbEtXOFNWeGRKYWc4WkJfYllzM1oyNlNtLThYMXgzNXZ3eXp1UUNYY0xFOFlGZHB0dkJK",
    "source": "Arab News",
-   "published": "2026-12-24T17:01:22Z",
+   "published": "2026-12-24T17:19:23Z",
    "summary": ""
   },
   {
@@ -690,6 +690,19 @@
    ]
   },
   {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR",
+   "published": "2026-12-25T10:56:42Z",
+   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+   "also": [
+    "Yahoo",
+    "Yahoo Finance Singapore",
+    "Arab News"
+   ]
+  },
+  {
    "title": "Finnish president says downed object was likely a Russian cruise missile",
    "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
    "source": "ABC News",
@@ -709,21 +722,9 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
    "also": [
     "NBC News",
+    "Yahoo",
     "CBC News",
     "DW"
-   ]
-  },
-  {
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "source": "NPR",
-   "published": "2026-12-25T10:56:42Z",
-   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-   "also": [
-    "Yahoo Finance Singapore",
-    "Yahoo",
-    "Arab News"
    ]
   },
   {
@@ -805,9 +806,16 @@
   },
   {
    "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3M3R3VTVGZvLUdjOVRZOVFxVEpnWFhfa1hTOGFpX0l3enhKdjRJQmdLZGpSWEd0RWpDQkdMX0JILTVacDZvd3lvMmpENmh1emhydEM0U3NCM3lRTmR3R0dnenFDN0s5NGxWNjEzWHRHUjFHUG95aTJhUnF4SzZfUQ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw",
    "source": "CNN",
    "published": "2026-12-25T11:18:12Z",
+   "summary": ""
+  },
+  {
+   "title": "The hottest AI safety job pays up to $688,000, and the field still can't hire fast enough",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUNJcUl5eVdBVFl5UkhXVElvaWpCbVg2UDZSOTJyYXR0ZW5nTjZNbGFlT2VBWmpRUkZNR2pUbUttdVppOVdWZ3Nlc3d3VzItT2VWWjNySHVEVzg2R3JSZktJcFJINXBtdjRQTW1tUXU1aHg4VVdBcW1QZWtqeFNuWQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T10:00:02Z",
    "summary": ""
   },
   {
@@ -872,13 +880,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm5XYXVKTHF5T2FLM1RmczBqUHJhMlZQWnVTbHlvSEJSbkIyZGZXZzZzazAtaDNfQXdFUzJQNUc0aVh2WGQ2MldqRlJubU84UXByVE9jYks4SDJNWXdGT2YweDA5cFE2LUJRUktBTjl5Ui04djRZZXk3cEtJdXJSaVVVTWY5YjdleVRRai1ma1ZrN1o0bjNXSGg2SjlHRkdTSThVWkZfS042bmN4b0NYNlg3RlQyRHpXaWxLWS1sc1k",
    "source": "Yahoo Finance",
    "published": "2026-12-24T16:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T15:38:00Z",
    "summary": ""
   }
  ],
@@ -1490,9 +1491,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T12:32:32Z",
+ "hazardsAt": "2026-12-25T12:48:08Z",
  "warnings": [],
- "checked": "2026-12-25T12:32:32Z",
+ "checked": "2026-12-25T12:48:08Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
