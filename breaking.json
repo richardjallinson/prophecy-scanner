@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:32:29Z",
+ "updated": "2026-12-25T23:48:17Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -432,6 +432,13 @@
    "published": "2026-12-25T18:30:00Z",
    "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
    "image": "https://static.dw.com/image/80038396_6.jpg"
+  },
+  {
+   "title": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
+   "source": "Yahoo",
+   "published": "2026-12-25T18:55:59Z",
+   "summary": ""
   },
   {
    "title": "Kuwait says ‘heinous’ drone attack that targeted it yesterday came from Iraqi territory",
@@ -1526,9 +1533,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-25T23:32:29Z",
+ "hazardsAt": "2026-12-25T23:48:17Z",
  "warnings": [],
- "checked": "2026-12-25T23:32:29Z",
+ "checked": "2026-12-25T23:48:17Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
