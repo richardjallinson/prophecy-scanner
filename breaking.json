@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:17:43Z",
+ "updated": "2026-12-25T06:33:19Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -14,8 +14,11 @@
    "url": "https://www.jpost.com/israel-news/defense-news/article-919347",
    "source": "Jerusalem Post",
    "published": "2026-12-25T06:14:44Z",
-   "summary": "Nimrodi was a soldier at the Gaza Coordination and Liaison Administration offices who was kidnapped during the October 7 massacre, and killed on October 9 that year, the IDF found.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334"
+   "summary": "Nimrodi was a soldier at the Gaza Coordination and Liaison Administration offices who was kidnapped during the October 7 massacre, and likely killed on October 9 that year, the IDF found.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "BBC appeals to UN over Iranian military threats, 'unprecedented' death threats against journalists",
@@ -563,7 +566,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-23T03:46:00Z",
+   "published": "2026-12-22T23:50:00Z",
    "summary": ""
   },
   {
@@ -1534,9 +1537,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T06:17:43Z",
+ "hazardsAt": "2026-12-25T06:33:19Z",
  "warnings": [],
- "checked": "2026-12-25T06:17:43Z",
+ "checked": "2026-12-25T06:33:19Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
