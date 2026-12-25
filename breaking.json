@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:29:19Z",
+ "updated": "2026-12-25T22:45:06Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -118,10 +118,29 @@
    ]
   },
   {
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+   "source": "CBC News",
+   "published": "2026-12-25T12:11:28Z",
+   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
+   "also": [
+    "Sky News"
+   ]
+  },
+  {
+   "title": "Ukrainian mother determined to keep holiday spirit despite war",
+   "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+   "source": "CBS News",
+   "published": "2026-12-25T22:35:34Z",
+   "summary": "A brief holiday ceasefire for Ukraine followed a devastating series of Russian attacks in the fourth year of war.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg"
+  },
+  {
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-25T22:26:56Z",
+   "published": "2026-12-25T22:36:55Z",
    "summary": ""
   },
   {
@@ -154,10 +173,7 @@
    "source": "NBC News",
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
-   "also": [
-    "CBS News"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   },
   {
    "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
@@ -190,17 +206,6 @@
    "published": "2026-12-25T15:01:40Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
-  },
-  {
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "source": "CBC News",
-   "published": "2026-12-25T12:11:28Z",
-   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
-   "also": [
-    "Sky News"
-   ]
   }
  ],
  "trump": [
@@ -818,13 +823,6 @@
    ]
   },
   {
-   "title": "Sen. Angela Paxton wants Texas to follow other states and ban legal personhood for AI",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmpkVVRrX3ppN0hLWlA1RXlrM1d4amNhajNkYklWTWFZeVNQdTVraldsal83RVRkZEE4ci1YX3RhYkVGNU85ckJpczNHSlE2VHlELTZfaDEzam8tcXJacXNrU3prbWtpa1hBODhpa2JKR3FaMGx6R3djS3FDMUNqM1E2TlYxendOdElMaHdHcTQ3Szg",
-   "source": "Yahoo",
-   "published": "2026-12-25T20:18:44Z",
-   "summary": ""
-  },
-  {
    "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368",
    "source": "Jerusalem Post",
@@ -896,6 +894,14 @@
    "source": "Times of Israel",
    "published": "2026-12-25T08:23:58Z",
    "summary": ""
+  },
+  {
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News",
+   "published": "2026-12-22T01:29:00Z",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
   }
  ],
  "images": {
@@ -1493,9 +1499,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-25T22:29:19Z",
+ "hazardsAt": "2026-12-25T22:45:06Z",
  "warnings": [],
- "checked": "2026-12-25T22:29:19Z",
+ "checked": "2026-12-25T22:45:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
