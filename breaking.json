@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:24:45Z",
+ "updated": "2026-12-25T09:40:20Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -7,6 +7,17 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T23:54:17Z",
    "summary": ""
+  },
+  {
+   "title": "Shin Bet links violent Jewish extremists in West Bank to attacks on Arabs inside Israel - report",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919303",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T16:10:06Z",
+   "summary": "Security intelligence indicates that dozens of Jewish rioters previously involved in attacks against Palestinians in the West Bank have participated in violent incidents within Israel.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/700059",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
@@ -101,14 +112,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T00:28:39Z",
-   "summary": "The soldiers, seated around a table in the southern Zaporizhzhia region, said the 48-hour ceasefire certainly made their daily lives easier after weeks of particularly heavy Russian fire.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1655,w_2379/752321"
   }
  ],
  "world": [
@@ -124,17 +127,17 @@
    ]
   },
   {
+   "title": "Latin American News | Latest Latin American News",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
+   "source": "AP News",
+   "published": "2026-12-25T09:33:34Z",
+   "summary": ""
+  },
+  {
    "title": "Africa News Reports | Latest News in Africa",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
    "source": "AP News",
    "published": "2026-12-25T08:51:55Z",
-   "summary": ""
-  },
-  {
-   "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE5tVndUUjM3Rms0VlVKS2JvVVhGcFM0WkRjV0dzTUtrOWxybTFtZGhWeE1KSG0yWGZEZUFhREpCN0JtZTFEVk03ZGkxYkVYaVhlS05BSXB3TFRMVVhPMW45d01rMGQtenNsUWNBV1NOR2t4b0Z3TXo1V20zMzdjVjVyVmNBLUhlZEdiOVZuWmszY2RCQmlsekZxTWxha2ZvQWxoMUhORmJBNmFs",
-   "source": "AP News",
-   "published": "2026-12-25T08:47:00Z",
    "summary": ""
   },
   {
@@ -731,14 +734,11 @@
    ]
   },
   {
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFJ1aGgzNmMzUnY0THJzeWxLTHk1Q2FoSURQVzhHaUM2d281cnN1LVpCTXhOX0pacUg1cV9OWGNlam1fM3k5cGxBcUZuSFExVUFnbUkxVWJRVUthSFZnTHM3VENWSHJmY08wSVJxNHNRcm5ta055dmtCSGhWTHlQckFSTktJZTVqSTNKQnYtMFI1dkdEazduN3lR",
+   "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnNCeWlBQWF6RzdhUkwyUXQ1LXB6WTA5YTU4QkNneWQyM2VDemkxV29rRlViTmRlLUh3RjV3Yjg5bkVGT2JWVjZDaVRuYzlySkFIU3BISDBfZUpOaXYtVG5WVDZha2JKajhHOFZXV29aRFEyNThEVEU1TTNBVDdueHRCai1wMk1INzVWTE0teFFQX2gzc0xiY2p3",
    "source": "Yahoo",
-   "published": "2026-12-25T04:52:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo! Finance Canada"
-   ]
+   "published": "2026-12-25T03:30:00Z",
+   "summary": ""
   },
   {
    "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
@@ -1502,9 +1502,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T09:24:45Z",
+ "hazardsAt": "2026-12-25T09:40:20Z",
  "warnings": [],
- "checked": "2026-12-25T09:24:45Z",
+ "checked": "2026-12-25T09:40:20Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
