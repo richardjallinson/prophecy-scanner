@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:51:19Z",
+ "updated": "2026-12-25T08:06:53Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -19,14 +19,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Nine reported killed in southern Lebanon as IDF retaliates for Hezbollah drone launches",
-   "url": "https://www.ynetnews.com/article/bykok7noze",
-   "source": "Ynet",
-   "published": "2026-09-07T12:32:57Z",
-   "summary": "A least killed in IDF strikes village of Kfar Reman, including terrorists identified as transporting weapons, according to the IDF; \"Steps were taken to minimize harm to bystanders",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/ByLaeCiuMx/ByLaeCiuMx_0_271_720_406_0_medium.jpg"
   },
   {
    "title": "Shin Bet chief continues push for mandatory electronic ankle cuffs on extremist West Bank settlers",
@@ -103,6 +95,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
+   "url": "https://www.jpost.com/international/article-919334",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T22:41:40Z",
+   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "Extremist rabbis recorded planning to inflame country in order to topple government",
@@ -320,7 +320,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T22:41:40Z",
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
@@ -402,8 +405,7 @@
    "also": [
     "Politico",
     "Sky News",
-    "CBC News",
-    "CNN"
+    "CBC News"
    ]
   }
  ],
@@ -576,12 +578,36 @@
  ],
  "g7": [
   {
+   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
+   "source": "CBS News",
+   "published": "2026-12-22T15:15:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
+  },
+  {
+   "title": "As Vance weighs a 2028 run, it's Rubio generating G20 buzz",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yU0hZQVN6V1BrcENjSmxNamd5WG5ZaDBFdUdVM3lfck5WdEczWktoWmhLc0kwaWNMZ01yR281OThXZzhoeFZ5clpiN0Z1Z2lSMmhOQjVqZXpBaDU5TV9uLThJVUo4bDJjOG9sQkplcElrWHlPNlg5RkJR",
+   "source": "Politico",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdNZ0RONTRCbGROR1dNQWJCOTIwTWNZRjBuREl5UGZKMlZJbnlpUVhzTDlPbThOX1JidlltQjAzRE1MaGNsVWRHemF1ZkFHQnpTTWF6ejBOU2U3enNOMnF1bFdHRW9LWks5alNNcGZ6ZUNvb0RGb2dOVElNTUR1RE5wVF9PNnlW",
+   "source": "CNN",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -799,15 +825,19 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080"
   },
   {
+   "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkQxUWp1SmlYRFYtQk5iS3Q1akZNaUhhaE9BZkoxUXpVYzBBSjZ4TkNkcUp4UEE5OURyUFlpZHVGZE5FV2FCNy1YMEJ6REVWdWxjdGFwRV8yV3c0WXpMVVhsQnNhTDFET1R3aTBhV3k4ekktSXlqdDl1UTZyMGRYNUx0S0RGTVlxaHluUGEyTmUxUQ",
+   "source": "Yahoo",
+   "published": "2026-12-25T06:02:00Z",
+   "summary": ""
+  },
+  {
    "title": "Singapore to launch criminal charges against former Nvidia partner Megaspeed",
    "url": "https://www.jpost.com/international/article-919346",
    "source": "Jerusalem Post",
    "published": "2026-12-25T04:29:38Z",
    "summary": "Singapore widened its probe into Megaspeed earlier this week to cover more companies, appointing an inspector to examine their affairs alongside an investigation into potential criminal offenses.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332"
   },
   {
    "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
@@ -822,7 +852,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T22:41:40Z",
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
@@ -876,13 +909,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-24T15:38:00Z",
-   "summary": ""
-  },
-  {
-   "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M",
-   "source": "CNN",
-   "published": "2026-12-24T15:00:20Z",
    "summary": ""
   }
  ],
@@ -1499,11 +1525,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T07:51:19Z",
+ "hazardsAt": "2026-12-25T08:06:53Z",
  "warnings": [],
- "checked": "2026-12-25T07:51:19Z",
+ "checked": "2026-12-25T08:06:53Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
