@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:08:29Z",
+ "updated": "2026-12-25T15:24:01Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -7,7 +7,18 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T10:31:12Z",
    "summary": "Despite voting against PM Gadi Eisenkot's government, UTJ MK Meir Porush has not ruled out joining the coalition, facing pressure from his sons to return and Chabad warnings to stay out.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752347"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752347",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Eisenkot tells protesters to avoid 'racist riots,' will hold NSC-led discussion on violence",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T15:12:43Z",
+   "summary": "The prime minister said violence and incitement were \"not a localized problem for the Israel Police\" and that the education minister would join Sunday's discussion.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3061,w_4592/751910"
   },
   {
    "title": "Eisenkot coalition fears protests, racist violence could cost government its Arab support",
@@ -15,10 +26,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T14:58:22Z",
    "summary": "Coalition officials fear escalating protests could prompt right-wing MKs to defect, while racist attacks could cost the government the backing of Arab parties.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052",
-   "also": [
-    "Times of Israel"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5138,w_7704/752052"
   },
   {
    "title": "Matan Kahana is trying to bridge Israel's divides - and repair ties with US Democrats",
@@ -70,13 +78,6 @@
    "published": "2026-12-25T11:42:53Z",
    "summary": "The Jewish human rights organization, Rabbis for Human Rights, said that settlers drove goats into a Palestinian greenhouse in Baytillu and pepper-sprayed a driver and an eight-year-old boy.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1536,w_2048/752356"
-  },
-  {
-   "title": "Iran designates Australian navy as ‘terrorist organization’ in reciprocal move",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjlHdnBZRjN5NmxUSDh0c2t5Q3ZYalBjbGd6dlJBTUVTTmtmWmZMbFR5Y1lrc0Q3azU2Mkc5d3ZjcEIwOFFYUFhCZU5hRHhoS1RCR1BId2xYemRZSWlwSHNleE9MTjVjX19iSWlyNzI1TVNrNzV3UkFCYnNJdlF5T25jeWxUNGU3MWp4ZGozSTFnVXBpYUZNTE94dEJ1aC1xVWN4SmdiWjJ4Z0xUTWtmcXhxekRfSUVjanprVUF0MA",
-   "source": "Times of Israel",
-   "published": "2026-12-25T11:54:56Z",
-   "summary": ""
   },
   {
    "title": "Trump and Eisenkot hit it off in Florida - but are they really on the same page?",
@@ -137,6 +138,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg"
   },
   {
+   "title": "King Charles delivers Christmas message from his home for the first time",
+   "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+   "source": "NBC News",
+   "published": "2026-12-25T15:01:00Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
+  },
+  {
    "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
    "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
    "source": "CBS News",
@@ -145,10 +154,10 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
   {
-   "title": "Christmas Day brings action, inspiration, and horror to theaters",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbllyTHJTejc2dk1LZ0dBNE1XaTBBZ3FJUDJtdlZ0ZzVSRERRQ0VwRG5kNWF1NHQwT2w0VFZoNy00Qkd5eWcyQlhyZWtTTDI5NG1vQkNnXzExR3NEZkQySnFNVE5vVHNnOHZxYllNdGk4STlpMm9qeld0MDBuUVJHY3QxalVQblFGaXdyUzZxbGYzVDcwaXNfVW5LR3VRWWJYUEJmVl9lVnR1UUpoZnBBc3A3UHlNald2LUo5dlM5aFhlTlpWcjlaOXJPU1c4dzNmSU1MOHlxM3AtbExva1E",
+   "title": "Cubans face anxious Christmas amid US pressure",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
    "source": "CNN",
-   "published": "2026-12-25T15:00:00Z",
+   "published": "2026-12-25T15:02:00Z",
    "summary": ""
   },
   {
@@ -198,17 +207,6 @@
    "published": "2026-12-25T12:14:08Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
-  },
-  {
-   "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
-   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-   "source": "NBC News",
-   "published": "2026-12-25T11:20:31Z",
-   "summary": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg",
-   "also": [
-    "CBC News"
-   ]
   }
  ],
  "trump": [
@@ -321,10 +319,10 @@
    "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
-   "title": "Iran designates Australian navy as ‘terrorist organization’ in reciprocal move",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjlHdnBZRjN5NmxUSDh0c2t5Q3ZYalBjbGd6dlJBTUVTTmtmWmZMbFR5Y1lrc0Q3azU2Mkc5d3ZjcEIwOFFYUFhCZU5hRHhoS1RCR1BId2xYemRZSWlwSHNleE9MTjVjX19iSWlyNzI1TVNrNzV3UkFCYnNJdlF5T25jeWxUNGU3MWp4ZGozSTFnVXBpYUZNTE94dEJ1aC1xVWN4SmdiWjJ4Z0xUTWtmcXhxekRfSUVjanprVUF0MA",
-   "source": "Times of Israel",
-   "published": "2026-12-25T11:54:56Z",
+   "title": "Iran says facilitated Chinese ships’ passage through Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB",
+   "source": "Arab News",
+   "published": "2026-12-25T11:56:29Z",
    "summary": ""
   },
   {
@@ -361,7 +359,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T23:01:37Z",
    "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government protests.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Trump Tells Troops Deployed in Iran War They’re ‘Loving Every Moment of It’",
@@ -386,14 +387,11 @@
    "summary": ""
   },
   {
-   "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczA5LWtobjYzZjBFY1c5TXBaME00UzNPc244MHdCSmgzenVlaGFzM1RtWGtKSlJhX2FiZF9VRjRxYkN4bV9KY1JoaWdfTDNZNXBtc2lRNGxNVHlLQUljNldETUF0OGFMeG5RYTNWb1pmU2dxZW9aQi1XeWE1NHQ0VWNEaWJpcVZvYTYyaVMyYWhOUDBXQUpwaENKb2UyT3IxNzlMRnVMcHdTOERmcVlrN2VLeFNCeFk",
-   "source": "Arab News",
-   "published": "2026-12-24T13:57:29Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
+   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
+   "source": "Al Arabiya",
+   "published": "2026-12-24T13:48:00Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -463,6 +461,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
+   "title": "Cubans face anxious Christmas amid US pressure",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
+   "source": "CNN",
+   "published": "2026-12-25T15:02:00Z",
+   "summary": ""
+  },
+  {
    "title": "Why talk of US military action against Cuba is growing",
    "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
    "source": "BBC News",
@@ -470,23 +475,24 @@
    "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
    "also": [
-    "CBS News"
+    "CBS News",
+    "NBC News"
    ]
   },
   {
-   "title": "Cubans face anxious Christmas amid US pressure",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
-   "source": "CNN",
-   "published": "2026-12-25T14:09:00Z",
-   "summary": ""
+   "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+   "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+   "source": "CBS News",
+   "published": "2026-12-24T22:59:00Z",
+   "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/ce0b0675-bb9b-48f7-b4bc-80ee4ae2a8f4/thumbnail/1200x630/def6c2fc1db6d440ecc58f1f08c0aac5/cbsn-fusion-cuban-un-ambassador-on-potential-us-operation-in-cuba-thumbnail.jpg"
   },
   {
-   "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-   "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
-   "source": "CBC News",
-   "published": "2026-12-22T20:57:32Z",
-   "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-   "image": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B"
+   "title": "How Trump could topple Cuban regime",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkV1SkY1MEpXa05JQ0lFU09aUXNGRXM2Zmlod2VsRTBRdnV1MzlVNmY5aGJsdDlJelVjUlBEeDBfR1F2QjhvcG83SFNWRXlONWhRSzJyUTJ3c3BRX0lXcjYzQ1NpVWp0M0gwRzdlc3I3bmRyczBEZng2OFZ4X2N4cy1HS2xZY2tCOVFJbGVmNjdrR0Z3N2c",
+   "source": "Yahoo",
+   "published": "2026-12-25T09:45:08Z",
+   "summary": ""
   },
   {
    "title": "Cubans find little to celebrate this holiday season as hardships mount",
@@ -500,17 +506,17 @@
    ]
   },
   {
-   "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs",
-   "source": "Politico",
-   "published": "2026-12-24T18:39:00Z",
-   "summary": ""
-  },
-  {
    "title": "Cubans face anxious Christmas amid escalating US pressure",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ",
    "source": "CNN",
    "published": "2026-12-24T18:14:46Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump downplays immediate Cuba operation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
+   "source": "Politico",
+   "published": "2026-12-22T23:50:00Z",
    "summary": ""
   },
   {
@@ -520,14 +526,6 @@
    "published": "2026-12-22T20:15:40Z",
    "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
-  },
-  {
-   "title": "Cuban regime’s new threats to U.S.",
-   "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
-   "source": "NBC News",
-   "published": "2026-12-22T00:00:22Z",
-   "summary": "The authoritarian leader of Cuba’s Communist regime vowed to unleash ‘hell on earth’ if the U.S invaded the island. NBC News’ Garrett Haake reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg"
   }
  ],
  "g7": [
@@ -677,7 +675,6 @@
    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
    "also": [
-    "NBC News",
     "CBC News",
     "DW"
    ]
@@ -717,6 +714,7 @@
    "image": "https://s.abcnews.com/images/International/wirestory_bb36b7a2ce3ce3b6762454b486165257_16x9_1600.jpg",
    "also": [
     "CBS News",
+    "Arab News",
     "Al Arabiya",
     "Sky News"
    ]
@@ -727,6 +725,18 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-25T13:40:16Z",
    "summary": ""
+  },
+  {
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+   "source": "CBC News",
+   "published": "2026-12-25T12:11:28Z",
+   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
+   "also": [
+    "Sky News",
+    "NPR"
+   ]
   },
   {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
@@ -746,14 +756,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T10:48:56Z",
    "summary": ""
-  },
-  {
-   "title": "China's amb. signals Beijing's interest in joining potential Gaza reconstruction project - report",
-   "url": "https://www.jpost.com/middle-east/article-919348",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T08:09:22Z",
-   "summary": "Presented with a 400,000-unit Gaza housing plan, Beijing's envoy ties potential involvement to a full ceasefire and worker safety while urging independent Israel-China relations.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1388,w_1998/745751"
   }
  ],
  "ai": [
@@ -815,13 +817,6 @@
    "summary": ""
   },
   {
-   "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnNCeWlBQWF6RzdhUkwyUXQ1LXB6WTA5YTU4QkNneWQyM2VDemkxV29rRlViTmRlLUh3RjV3Yjg5bkVGT2JWVjZDaVRuYzlySkFIU3BISDBfZUpOaXYtVG5WVDZha2JKajhHOFZXV29aRFEyNThEVEU1TTNBVDdueHRCai1wMk1INzVWTE0teFFQX2gzc0xiY2p3",
-   "source": "Yahoo",
-   "published": "2026-12-25T03:30:00Z",
-   "summary": ""
-  },
-  {
    "title": "Take AI course, keep some cash: Federal messages leave some in N.B. unsure",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlRsa215R1hpRlA1cXg5dGtFbzdmbUhscXZXVkgwelJBek5OVUhIOUtoVFFjbDR0SXZPWnRkdDhWd3ZwRVZyZjI1MlhKNmVxYjVXcHBJRmZHdDcyQWFWOGZEeUVrTUlfd1dtR1BGS3lvQTNXcFBJU0x0ME96QTYtbmxPWF9Cd09ISlFPbWpR",
    "source": "CBC News",
@@ -840,6 +835,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0plLXhLVTNqai1IcVpaOFludk1jUjN3ZHg4dW14S1Q5N1Z2WjB4SkZYdnMxX0FkNjlUbkdqR0VzejczN1AzTDYtelRqWDE1RDZjcmVuQnMwNWp5RzJsbFFsOG16bmd4Y1JpLW1vODBsOGo3LURrOHhyTTg4c0kxbUI2SmxPUnJNdmtITQ",
    "source": "Politico",
    "published": "2026-12-24T17:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "OpenAI job post reveals it's building an AI 'transformation academy'",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmVHTkRkNTJRZHlJOGZnXzM4ZERrVVJyYTdrVmZncGphZnBvRnV4bjRnS0xQTU9ETFdmcmR6UjNqaU4tYWRpcEdyY0VHcEplWG84ZjY5aGtmbWVZeUF0TEJHTTBfWUhuMVNnRHowZUNBcnpqRVkzcW4wOWdMclV5Z3RkYmNfTk1h",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-24T16:49:22Z",
    "summary": ""
   }
  ],
@@ -1437,11 +1439,10 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-25T15:08:29Z",
+ "hazardsAt": "2026-12-25T15:24:01Z",
  "warnings": [],
- "checked": "2026-12-25T15:08:29Z",
+ "checked": "2026-12-25T15:24:01Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
