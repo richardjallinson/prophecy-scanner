@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:18:50Z",
+ "updated": "2026-12-25T01:34:33Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -116,23 +116,23 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/3a6b21bc-b4ca-491d-a8d7-703cb1dd1869/thumbnail/1200x630/aa97bf2ae7993c43760e7322d97f9a5a/cbsn-fusion-cuban-ambassador-on-talks-with-us-potential-military-action-thumbnail.jpg"
   },
   {
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "source": "BBC News",
+   "published": "2026-12-25T01:21:15Z",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Australian mainland set for first white Christmas in 20 years",
    "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
    "source": "BBC News",
    "published": "2026-12-24T23:45:25Z",
    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
-  },
-  {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "source": "BBC News",
-   "published": "2026-12-24T23:14:29Z",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "also": [
-    "AP News"
-   ]
   },
   {
    "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
@@ -306,12 +306,12 @@
    "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
-   "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
-   "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
-   "source": "Sky News",
-   "published": "2026-12-19T21:05:00Z",
-   "summary": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -322,6 +322,13 @@
    "published": "2026-12-24T22:41:40Z",
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
+  },
+  {
+   "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGVnbXNrdU8wYkV1OUxTcnJUNDBqdEhMVnFXSXEydmI5Um04a3pINDRGWDdWNWFnQmNXRlVLQjdiVHJzODA0aGRJaklhTVZMVURWOXQ5Ml83M24tR0FoLW94YjhWT0oxNjd3YThJckEyUnhSbUxrcFdMVnZ4UmR2X1pEbGpOY0VYMmh2VEdn",
+   "source": "Yahoo",
+   "published": "2026-12-25T01:23:00Z",
+   "summary": ""
   },
   {
    "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
@@ -493,13 +500,6 @@
    ]
   },
   {
-   "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUx4WVE1S1RhV2ZtNDRGOXBuVXJVWVNIZ3A0NWR4al90VTdmVFlOVklOV1ZneVE3eEJPQlhSSGRhb0p6aUhlQVNSNW5YQlRiQ2hHbFh3cUc5emN1NjhRUDE3WVFfQzRGUzJGejdGdW1Hd0I2UUlZUDFiMG9LZV82cWZwX2tiSU1MRHpIWm13RDlMblM0",
-   "source": "Yahoo",
-   "published": "2026-12-25T00:03:00Z",
-   "summary": ""
-  },
-  {
    "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
    "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231",
    "source": "CBC News",
@@ -530,6 +530,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
+   "title": "Trump: Decision on Cuba Within Weeks",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFsMnJrVXptN1Fyal9WRUtrQXZ4MUxnSl9jQl9RckZLWjNuajlvd1F5STFLalQxZzdON0NYMnRBWmVJN1VEdFpXZWhwLVp5MWlEN2x5UEFaRjk0dlh5YjFCZU9pZ0s1eG9XU0hUcDhZVlhyVVA4ZFR3WEktMHRYV1RncUk1cjBZQ1MzbXlaeG1PaDZCTms0",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:17:44Z",
+   "summary": ""
+  },
+  {
    "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs",
    "source": "Politico",
@@ -538,7 +545,7 @@
   },
   {
    "title": "Cubans face anxious Christmas amid escalating US pressure",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0FmVkp3YXZNeEhKQ09iVFdqcXdfX2pBeXlMZURQT2h6S08tWGlfSGhtcmRxVl9pZ0l1REpMOXpxOWZiT3Q0bV92MlZGNHE4S21NTXl6QVo5dWNPYUhVQmlLb3NkQWNQbExRRHVzLXdfZ0J5ZWRCV1h0VTYwZExfdVVjaVFJdVN6V0VpTDlWNjlHekxBTVFnamRheXg2QlB0Wm9JSk53Z2tsZw",
    "source": "CNN",
    "published": "2026-12-24T18:14:46Z",
    "summary": ""
@@ -547,7 +554,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
+   "published": "2026-12-23T03:46:00Z",
    "summary": ""
   },
   {
@@ -1505,9 +1512,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T01:18:50Z",
+ "hazardsAt": "2026-12-25T01:34:33Z",
  "warnings": [],
- "checked": "2026-12-25T01:18:50Z",
+ "checked": "2026-12-25T01:34:33Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
