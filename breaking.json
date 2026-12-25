@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:35:41Z",
+ "updated": "2026-12-25T07:51:19Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -75,14 +75,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752324"
   },
   {
-   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T00:28:39Z",
-   "summary": "The soldiers, seated around a table in the southern Zaporizhzhia region, said the 48-hour ceasefire certainly made their daily lives easier after weeks of particularly heavy Russian fire.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1655,w_2379/752321"
-  },
-  {
    "title": "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
    "url": "https://www.jpost.com/israel-news/article-919337",
    "source": "Jerusalem Post",
@@ -92,6 +84,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T00:28:39Z",
+   "summary": "The soldiers, seated around a table in the southern Zaporizhzhia region, said the 48-hour ceasefire certainly made their daily lives easier after weeks of particularly heavy Russian fire.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1655,w_2379/752321"
   },
   {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -320,10 +320,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T22:41:40Z",
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
@@ -405,7 +402,8 @@
    "also": [
     "Politico",
     "Sky News",
-    "CBC News"
+    "CBC News",
+    "CNN"
    ]
   }
  ],
@@ -555,7 +553,7 @@
   },
   {
    "title": "Cubans face anxious Christmas amid escalating US pressure",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0FmVkp3YXZNeEhKQ09iVFdqcXdfX2pBeXlMZURQT2h6S08tWGlfSGhtcmRxVl9pZ0l1REpMOXpxOWZiT3Q0bV92MlZGNHE4S21NTXl6QVo5dWNPYUhVQmlLb3NkQWNQbExRRHVzLXdfZ0J5ZWRCV1h0VTYwZExfdVVjaVFJdVN6V0VpTDlWNjlHekxBTVFnamRheXg2QlB0Wm9JSk53Z2tsZw",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ",
    "source": "CNN",
    "published": "2026-12-24T18:14:46Z",
    "summary": ""
@@ -564,7 +562,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
+   "published": "2026-12-23T03:46:00Z",
    "summary": ""
   },
   {
@@ -578,43 +576,12 @@
  ],
  "g7": [
   {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
-   "title": "Republicans rebuke Trump’s Russia overtures at G20",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
-   "source": "Politico",
-   "published": "2026-12-17T19:09:00Z",
-   "summary": ""
-  },
-  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
-  },
-  {
-   "title": "As Vance weighs a 2028 run, it's Rubio generating G20 buzz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yU0hZQVN6V1BrcENjSmxNamd5WG5ZaDBFdUdVM3lfck5WdEczWktoWmhLc0kwaWNMZ01yR281OThXZzhoeFZ5clpiN0Z1Z2lSMmhOQjVqZXpBaDU5TV9uLThJVUo4bDJjOG9sQkplcElrWHlPNlg5RkJR",
-   "source": "Politico",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Leaders get increasingly blunt to Trump’s face at G20",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdNZ0RONTRCbGROR1dNQWJCOTIwTWNZRjBuREl5UGZKMlZJbnlpUVhzTDlPbThOX1JidlltQjAzRE1MaGNsVWRHemF1ZkFHQnpTTWF6ejBOU2U3enNOMnF1bFdHRW9LWks5alNNcGZ6ZUNvb0RGb2dOVElNTUR1RE5wVF9PNnlW",
-   "source": "CNN",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -750,6 +717,13 @@
    ]
   },
   {
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFJ1aGgzNmMzUnY0THJzeWxLTHk1Q2FoSURQVzhHaUM2d281cnN1LVpCTXhOX0pacUg1cV9OWGNlam1fM3k5cGxBcUZuSFExVUFnbUkxVWJRVUthSFZnTHM3VENWSHJmY08wSVJxNHNRcm5ta055dmtCSGhWTHlQckFSTktJZTVqSTNKQnYtMFI1dkdEazduN3lR",
+   "source": "Yahoo",
+   "published": "2026-12-25T04:52:00Z",
+   "summary": ""
+  },
+  {
    "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQlpjMWRkWmZVa2REX3B5S0l4eXcyV2p1U2NsNEVPbVZfR0tpeVNOZV8tQnhBaWt6T3lUTlYxVkJma0ZySklPVHlQWFg5M1M3a1FISV9BOFNQcnJzekdqQ0ItYXF0RXFadmFXUE11OTgyb0Zra2F4OWxjbnJaQ3BDTw",
    "source": "Yahoo! Finance Canada",
@@ -761,13 +735,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RSdDcxOUVHQmhFZjdXRjJNSDhTaWxSYUZ3dURCSWloR3hlSElENWlud1BoZEJaaENhSll5ZVJJaVlJRG5Qa3h2d2paR1FrVzZBMmY5UzUyM3hwYzFJVHZ5bXNEOWpzTWhSZktkMHZvMDY3UEF4X0lHTVBHQ1l0c2RpVQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-25T03:02:00Z",
-   "summary": ""
-  },
-  {
-   "title": "'Well, Who Is Involved, Then?' Adam Schiff Grills Howard Lutnick Over Nvidia-China Chip Controversy",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBYVE5WR2sxMWtpZ2s5bmhVMXZIdTRyeHkwVW0zbHQtdFQ4MmxOLUhDeUphU3huakU2dnZaQWJ5Tkk5VTZ0T0w3Y0x1RWRCbE9SdDQzc3A2WmJJSnpjNkZkRWVrNFRMVU15SlV0bldPTXhaTGVEVXRiWlV4clJIVEdZRktKZE9aMFhVSURrcnZLSHA2",
-   "source": "Yahoo",
-   "published": "2026-12-25T02:30:00Z",
    "summary": ""
   },
   {
@@ -837,7 +804,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T04:29:38Z",
    "summary": "Singapore widened its probe into Megaspeed earlier this week to cover more companies, appointing an inspector to examine their affairs alongside an investigation into potential criminal offenses.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
@@ -852,10 +822,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-24T22:41:40Z",
    "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
@@ -909,6 +876,13 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHQ4N0c5a01PWlJmVHZ4YWdXWkdUZmd0ZHZ4WUpSWUpnd2loaHgwcU43bDZwRHZNR0JvZDg1NnlacXFKb1JLN28zMG5PZ3hySFctcnRDSjROWHBVMXJQcWJQcnNqcTJzXzJ2VnZvS2Z2YlRQLUMwa1RvZnRoYmpzY3EzYjNJTFhXdzk5MTA5WF9icHZEQ1hYbnIxalBfZ2R5",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-24T15:38:00Z",
+   "summary": ""
+  },
+  {
+   "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M",
+   "source": "CNN",
+   "published": "2026-12-24T15:00:20Z",
    "summary": ""
   }
  ],
@@ -1007,11 +981,11 @@
    "summary": "Tropical Storm (maximum wind speed of 120 km/h)",
    "place": "French Polynesia",
    "lon": -148.9,
-   "lat": -14.9,
-   "at": "2026-12-24T18:00:00Z",
+   "lat": -15.3,
+   "at": "2026-12-25T06:00:00Z",
    "from": "2026-12-22T06:00:00Z",
    "alert": "green",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=6&eventtype=TC",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=7&eventtype=TC",
    "source": "GDACS (live)",
    "storm": true,
    "name": "ZITA-26",
@@ -1041,16 +1015,12 @@
      -14.9
     ],
     [
-     -148.7,
-     -15.6
+     -148.9,
+     -15.3
     ],
     [
-     -148.6,
-     -16.3
-    ],
-    [
-     -148.4,
-     -17.2
+     -149.0,
+     -16.1
     ]
    ]
   },
@@ -1529,10 +1499,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T07:35:41Z",
+ "hazardsAt": "2026-12-25T07:51:19Z",
  "warnings": [],
- "checked": "2026-12-25T07:35:41Z",
+ "checked": "2026-12-25T07:51:19Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
