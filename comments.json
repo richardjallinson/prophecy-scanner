@@ -1,35 +1,33 @@
 {
- "at": "2026-12-24T23:54:17Z",
+ "at": "2026-12-25T11:51:57Z",
  "tabs": {
-  "israel": "The Shin Bet says Iran is using the right-wing protests to stir violence and widen divisions inside Israel. A government fighting its own streets has little room to sign anything.",
+  "israel": "Porush is under pressure from his family and from Netanyahu as he weighs joining the Eisenkot government. Nothing is decided. One more Haredi vote would steady a coalition that would one day have to sign.",
   "world": "",
   "trump": "",
-  "iran": "Nvidia chips were found in Iranian drones, and the president waved it off while threatening Tehran again. Persia stands in the line-up of Ezekiel 38:5, whatever parts it flies.",
+  "iran": "",
   "saudi": "",
   "temple": "",
-  "ruchina": "Moscow and Kyiv both say the Christmas truce is mostly holding, and Ukraine's allies want it extended. A pause for the holidays leaves every army where it stands.",
-  "ai": "Experts warn that AI is speeding up cyberattacks and expect worse damage in 2027. Systems that can break other systems faster than people can defend them are hard to keep in human hands."
+  "ruchina": "Moscow and Kyiv each say the other broke the Christmas truce, and a Russian attack killed two. Wars and commotions go on through the holiday, \"but the end is not by and by\" (Luke 21:9).",
+  "ai": "",
+  "cuba": "",
+  "g7": "",
+  "turkey": "A car bomb killed three people in Damascus on Christmas Day, a Syrian security source says. Isaiah 17 opens with \"the burden of Damascus\"."
  },
  "links": {
   "israel": {
-   "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
+   "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919298"
-  },
-  "iran": {
-   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/international/article-919334"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
   },
   "ruchina": {
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
   },
-  "ai": {
-   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "source": "CNBC",
-   "url": "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+  "turkey": {
+   "title": "Three dead as Syria security source reports Damascus car bomb",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669"
   }
  }
 }
