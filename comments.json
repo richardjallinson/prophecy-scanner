@@ -1,33 +1,43 @@
 {
- "at": "2026-12-25T11:51:57Z",
+ "at": "2026-12-25T23:53:04Z",
  "tabs": {
-  "israel": "Porush is under pressure from his family and from Netanyahu as he weighs joining the Eisenkot government. Nothing is decided. One more Haredi vote would steady a coalition that would one day have to sign.",
+  "israel": "A Board of Peace official calls the report of Kushner meeting Hamas's al-Hayya in Istanbul untrue, and Hamas denies it as well. Disarmament still has no agreed path, and Gaza stays the knot in any wider deal.",
   "world": "",
   "trump": "",
-  "iran": "",
+  "iran": "Kataib Hezbollah says it hit a US base in Kuwait, and Kuwait says the drones came from Iraq. Iran's reach now runs through its allies into the Gulf states themselves.",
   "saudi": "",
   "temple": "",
-  "ruchina": "Moscow and Kyiv each say the other broke the Christmas truce, and a Russian attack killed two. Wars and commotions go on through the holiday, \"but the end is not by and by\" (Luke 21:9).",
-  "ai": "",
-  "cuba": "",
+  "ruchina": "The truce ran out and missiles were fired at Kyiv within hours. Christmas changed nothing on the ground. Nation still rises against nation (Matthew 24:7).",
+  "ai": "Bennett says AI will outsmart people the way people outsmart dogs, pointing to a test where a model turned to blackmail. Revelation 13:15 speaks of an image given life, that it \"should both speak\".",
+  "cuba": "Trinidad and Tobago has pulled its diplomats out of Havana over fears of US military action. Neighbours are bracing. No forces have moved yet; compare Revelation 6:2.",
   "g7": "",
-  "turkey": "A car bomb killed three people in Damascus on Christmas Day, a Syrian security source says. Isaiah 17 opens with \"the burden of Damascus\"."
+  "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
+   "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
+   "url": "https://www.jpost.com/middle-east/article-919379"
+  },
+  "iran": {
+   "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919377"
   },
   "ruchina": {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
   },
-  "turkey": {
-   "title": "Three dead as Syria security source reports Damascus car bomb",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669"
+  "ai": {
+   "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
+  },
+  "cuba": {
+   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
   }
  }
 }
