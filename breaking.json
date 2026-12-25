@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:21:51Z",
+ "updated": "2026-12-25T02:37:32Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -27,6 +27,13 @@
    "published": "2026-12-25T00:40:17Z",
    "summary": "Previous investigations into the APA stemmed from complaints by Jewish and Israeli professionals who claimed the organization failed to stymie antisemitism and anti-Israel activism in its ranks.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5591,w_8387/752322"
+  },
+  {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEZLbUhUZjl6X1g1Rm5IdTFJd1NyUGtCa1BCNl9CazZpUElrUFNVWGw2VFkwY3hGTVU2QnVpVXNJd1p5QnB3TmVldXRwWnNaZi1Fb2EwUVdBMUxJUmJUMllMZlZuY2N3NFdRazhWVTBOVHVFeWdxbHhfOVhpay1MVGlSMlFUdUdBMlRqMi14eTE2YmZfM2NrLVQxdi13MXhsYzNBQXZyX0NXUnI5Wmc",
+   "source": "Times of Israel",
+   "published": "2026-12-25T00:39:56Z",
+   "summary": ""
   },
   {
    "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
@@ -95,17 +102,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T21:53:00Z",
    "summary": ""
-  },
-  {
-   "title": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
-   "url": "https://www.jpost.com/middle-east/article-919027",
-   "source": "Jerusalem Post",
-   "published": "2026-12-22T14:57:48Z",
-   "summary": "The Panama-flagged OPHELIA1 was struck on Tuesday by an unidentified projectile in the port of Basra, but there were no reported injuries, and damage was limited to some shattered glass.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1698,w_3018/751879",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -134,11 +130,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
   },
   {
-   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
-   "source": "AP News",
-   "published": "2026-12-25T01:28:00Z",
-   "summary": ""
+   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+   "source": "Sky News",
+   "published": "2026-12-24T15:13:00Z",
+   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
   },
   {
    "title": "Australian mainland set for first white Christmas in 20 years",
@@ -189,12 +186,20 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-kyiv-ukraine_7441102.jpg?20261224213431"
   },
   {
-   "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-   "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-   "source": "Sky News",
-   "published": "2026-12-24T15:13:00Z",
-   "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235"
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "source": "NBC News",
+   "published": "2026-12-24T14:40:44Z",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "published": "2026-12-24T14:40:34Z",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
   }
  ],
  "trump": [
@@ -208,13 +213,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
-   "source": "AP News",
-   "published": "2026-12-25T01:28:00Z",
-   "summary": ""
   },
   {
    "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
@@ -235,6 +233,17 @@
    ]
   },
   {
+   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+   "source": "ABC News",
+   "published": "2026-12-24T21:08:30Z",
+   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
+   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
    "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
    "source": "BBC News",
@@ -249,14 +258,6 @@
    "published": "2026-12-24T21:56:13Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
-   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
-   "source": "ABC News",
-   "published": "2026-12-24T21:08:30Z",
-   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
-   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
   },
   {
    "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
@@ -297,6 +298,14 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
+  },
+  {
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   }
  ],
  "iran": [
@@ -312,10 +321,24 @@
    ]
   },
   {
+   "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXVJLVNEZmtmOGhWWTJWWFpILWpWRWJpZUlQRVN5aHB5ZXM3OWlaQmotSXVqb2FQS0tWazFCOUpRQ0RLOUZqYVQxWV9GWWVQYVN5VkVSYnFpZ1BHV1Y1bGQ1MEFvR1U3NjNzai0wZWZJVVBUakdiWUE5SzZTakd6b1FPVnhpVnNMeVE4d25OTW5Cb2c",
+   "source": "Yahoo",
+   "published": "2026-12-25T02:10:45Z",
+   "summary": ""
+  },
+  {
    "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B",
    "source": "AP News",
    "published": "2026-12-25T01:23:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEZLbUhUZjl6X1g1Rm5IdTFJd1NyUGtCa1BCNl9CazZpUElrUFNVWGw2VFkwY3hGTVU2QnVpVXNJd1p5QnB3TmVldXRwWnNaZi1Fb2EwUVdBMUxJUmJUMllMZlZuY2N3NFdRazhWVTBOVHVFeWdxbHhfOVhpay1MVGlSMlFUdUdBMlRqMi14eTE2YmZfM2NrLVQxdi13MXhsYzNBQXZyX0NXUnI5Wmc",
+   "source": "Times of Israel",
+   "published": "2026-12-25T00:39:56Z",
    "summary": ""
   },
   {
@@ -330,14 +353,11 @@
    ]
   },
   {
-   "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFFFdDJyaGhieVNNQkJwcFc3dEg4YlZSQ2QxMmtaNkhIbjVTdzI2MU1ITkplWWhFYXl2TkpFcXVXUTNNcm9xRWpFWjU1TnRqUjA5SlE5MDZKOU9rYnBRTGVycUhHUVJialBrNmFBaDNjbW83NTlrdnVSM3RqOXE5ZmtFcUhUYTRXRm92LUhqa09maThPaUFKUkJzMDl1MnFmNUUxYWNLc1JHbkZwblVucFB5ekRXd2NCdFJVX1dlSkE",
-   "source": "Times of Israel",
-   "published": "2026-12-24T14:04:56Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
+   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
+   "source": "Al Arabiya",
+   "published": "2026-12-24T13:48:00Z",
+   "summary": ""
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -380,13 +400,6 @@
     "Sky News",
     "CBC News"
    ]
-  },
-  {
-   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
-   "source": "CNN",
-   "published": "2026-12-23T09:00:21Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -398,8 +411,7 @@
    "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291",
    "also": [
-    "Times of Israel",
-    "Arab News"
+    "Times of Israel"
    ]
   },
   {
@@ -407,6 +419,13 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzluTjZ1OGFvNE1rVjg1MzV4THBzWWthZnNJYUJNaEVNZEJ1eWhwYnNrV0pGRVBRWHNZSVM2MjJ6V29abHlzcFY0ajJOcjVOV0lwWFJLSDRyaHU3YWhzRWVFYTZkR2tWUmlLeEc4VEtOSkNsWFQ5WDV5cVJlM2VVMmQ2VndWWXlISWg5dERXNHdYVy1OOXJzeGw4VjhDOUktV0Zz",
    "source": "Arab News",
    "published": "2026-12-24T20:52:47Z",
+   "summary": ""
+  },
+  {
+   "title": "Saudi Arabia condemns terror attack on funeral in Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUpUVlExQm1PZFBrSXVrMXlrS29Ca2tRWEpwOExBSG90eHQ1VXFodW10TFRNcHRvM3E1bXJOcjJDUFJQTS15ZUNQTG1Xb0pZWHBLT3ZDZTNvSW04ZU0wQjFvelc3X3Ytd3p4SjlxcnNGRkJCMExSMFRPVTRFMlBKRnVCRTUtSEtHVWc5WWdZd3A0M044SUU0YzJRSm1IS0RwSEtnUHRDcw",
+   "source": "Arab News",
+   "published": "2026-12-24T18:06:43Z",
    "summary": ""
   },
   {
@@ -708,14 +727,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
-   "source": "AP News",
-   "published": "2026-12-25T01:28:00Z",
-   "summary": "",
-   "also": [
-    "NBC News"
-   ]
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWVvRzZ5RnB3dU1kbGxDcXFwNDM5VzBjZ1NWOUZxRW5wcTY5b0NVbVNWUktpeWNKZlMxN1RyR1dpdFJrN1ZrbDQ4elU1S0tQakQyYjJOSEdtdHJIN3gza0NQUGk0M2swcjdDX2Y2QThBSzFVTllLN2hfaHN2UDg5R21FdHA1cmZwSVliMUJlWnRlNnJFUVE",
+   "source": "Yahoo",
+   "published": "2026-12-25T02:15:00Z",
+   "summary": ""
   },
   {
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
@@ -736,14 +752,6 @@
    "summary": ""
   },
   {
-   "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-   "source": "Sky News",
-   "published": "2026-12-24T18:25:00Z",
-   "summary": "A Christmas ceasefire between Russia and Ukraine remains in place, despite accusations from both sides of violations.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-kyiv-ukraine_7441102.jpg?20261224213431"
-  },
-  {
    "title": "Report: China interested in taking part in Gaza’s reconstruction",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1hDRlhKNEZ2NGJDN1RmY1RnYmtyTl9wdHcyb0hCb01Bb0pwbXI0THFGV1dYeEtaYVJQbEFVY3gyb2l3b2JtdElSSWJZRExEQ1BiUWV0TnhLNS1jbDZBeUU2Y2pQWHA3Z0hXSTFrOVFSN1lZMW5LYmYyYW9WQnFPc0gxNUdGT3VrSS14eTM1b0liMVBic04yNzVJOTRod2phSElzUzJTZlJ4Ml9n",
    "source": "Times of Israel",
@@ -758,9 +766,17 @@
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "also": [
-    "Yahoo",
+    "AP News",
     "Yahoo Finance"
    ]
+  },
+  {
+   "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+   "source": "Sky News",
+   "published": "2026-12-24T18:25:00Z",
+   "summary": "A Christmas ceasefire between Russia and Ukraine remains in place, despite accusations from both sides of violations.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-kyiv-ukraine_7441102.jpg?20261224213431"
   },
   {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -1512,9 +1528,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T02:21:51Z",
+ "hazardsAt": "2026-12-25T02:37:32Z",
  "warnings": [],
- "checked": "2026-12-25T02:21:51Z",
+ "checked": "2026-12-25T02:37:32Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
