@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:42:50Z",
+ "updated": "2026-12-25T04:58:32Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -34,13 +34,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752293"
   },
   {
-   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42anZZU3NKdkpoSFU5NHVrX200emZIT2JESVZOT3d1ZzlRbjc5S0tsUThVdnpocEdVTlpMQTNXVWM1Um1vWG5Ob1MtX0l6T0IxQkpSektvazR2Rzh1TVFfaHB4Z1duZGs",
-   "source": "Times of Israel",
-   "published": "2026-12-25T03:20:32Z",
-   "summary": ""
-  },
-  {
    "title": "American Psychological Association barred from accrediting new programs after antisemitism probe",
    "url": "https://www.jpost.com/diaspora/antisemitism/article-919338",
    "source": "Jerusalem Post",
@@ -69,6 +62,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42anZZU3NKdkpoSFU5NHVrX200emZIT2JESVZOT3d1ZzlRbjc5S0tsUThVdnpocEdVTlpMQTNXVWM1Um1vWG5Ob1MtX0l6T0IxQkpSektvazR2Rzh1TVFfaHB4Z1duZGs",
+   "source": "Times of Israel",
+   "published": "2026-12-25T01:57:28Z",
+   "summary": ""
   },
   {
    "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
@@ -217,6 +217,20 @@
    ]
   },
   {
+   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ",
+   "source": "CNN",
+   "published": "2026-12-25T02:24:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
+   "source": "AP News",
+   "published": "2026-12-25T02:10:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump tells NBC News he won't veto chip export controls bill",
    "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
    "source": "NBC News",
@@ -290,22 +304,6 @@
    "published": "2026-12-23T01:41:00Z",
    "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
-  },
-  {
-   "title": "Trump’s Trumpiest era?",
-   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
-   "source": "Politico",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
@@ -329,17 +327,24 @@
    ]
   },
   {
-   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42anZZU3NKdkpoSFU5NHVrX200emZIT2JESVZOT3d1ZzlRbjc5S0tsUThVdnpocEdVTlpMQTNXVWM1Um1vWG5Ob1MtX0l6T0IxQkpSektvazR2Rzh1TVFfaHB4Z1duZGs",
-   "source": "Times of Israel",
-   "published": "2026-12-25T03:20:32Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
    "published": "2026-12-25T02:10:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42anZZU3NKdkpoSFU5NHVrX200emZIT2JESVZOT3d1ZzlRbjc5S0tsUThVdnpocEdVTlpMQTNXVWM1Um1vWG5Ob1MtX0l6T0IxQkpSektvazR2Rzh1TVFfaHB4Z1duZGs",
+   "source": "Times of Israel",
+   "published": "2026-12-25T01:57:28Z",
+   "summary": ""
+  },
+  {
+   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkF3RlB2aE5nS0tKdldnSk1rYmFLTVliOXBIQUVBQlduby03aGZFNU5ObzlkQUF2YnRmQVR3WS1MbE9pVXhnTnNmM09ObmtacTFXRmFDa3QzYXg3QVA1NThDUWRWUUs5OHJheVN2dVh5YXROWEwyN2x6LXd6VG8",
+   "source": "CNN",
+   "published": "2026-12-25T01:52:00Z",
    "summary": ""
   },
   {
@@ -375,11 +380,12 @@
    "summary": ""
   },
   {
-   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
-   "source": "Al Arabiya",
-   "published": "2026-12-24T13:48:00Z",
-   "summary": ""
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -394,17 +400,6 @@
    "source": "Al Arabiya",
    "published": "2026-12-23T20:44:24Z",
    "summary": ""
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "source": "BBC News",
-   "published": "2026-12-23T15:26:37Z",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "CBC News"
-   ]
   }
  ],
  "saudi": [
@@ -655,13 +650,6 @@
    "summary": ""
   },
   {
-   "title": "Turkey farm investigated by RSPCA over ‘staff kicking birds’ claims",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkNpamhOOWJ4S25wb0ZCbm5PLV94bVRmSTZybEktcU9BU1ZzMlBlSTdRTHlmeFpLQ2NXTHdjdS12QWRSakZ2RGdMS0NSTE03OUtHLUwzRk9ieVFzSUs5ZGhOU0hQZzljaVUweHctcDRyWkF5Q3ZWc0xka3l1UTlpM2sxYmo3NWJpX0MxRy1yR0huM2p4UDlF",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:31:09Z",
-   "summary": ""
-  },
-  {
    "title": "New Footage Shows Damascus Blast",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1NINGw1a0pZVnNSb29oMU4wR2J1SkhzUGpvc0NPckJfc3p4QlJfa1lZODNaellPWVd3WDNrNm1uVFd3a1Z3QXA5S3lFRDgwekVLQUxvRjdHT1RtZlZ5cmpxU1JHM09nc3RjZ3diM3J1TzMxeHBPRktJX25jdmFEOThSRjFkZ1VEakpBNFJB0gGTAUFVX3lxTE1kaTVsOTdCc1MwdUI4NkE0Q1ViWFpsa3VyWlhLaEdTeTZxWHFnQWQySDFUTl9Mb2dDeXpMSHZ0MlZPSmpOZGNBQzJxR0ZUZ0Y1Vk92V0ZXamR3NzlVZjhfSnFDaGw3enZXVGpzUzdxaFo2dXJva0V6ZnNmYy1xSndLZWlaR1dmOTQ4OEplMlQxdkVSTQ",
    "source": "Al Arabiya",
@@ -676,15 +664,15 @@
    "summary": ""
   },
   {
-   "title": "US mulls building warships in Turkiye: defense ministry",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0NWMDFzclBvTjdyV0w4aXpyVFl6TEFwWEx5ajNrQVdmdl8yRE9nV0hhVVAtdFdTSnV0WW9qb05kc1JZTmFFbGlNQzktcGU5UmZKOFJnNV9XLWpXek1JcEhVa1UzcFc2dUkzcmNtbEtXOFNWeGRKYWc4WkJfYllzM1oyNlNtLThYMXgzNXZ3eXp1UUNYY0xFOFlGZHB0dkJK",
+   "title": "Landmark flight for Turkiye’s homemade fighter jet",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVYa0xuYUM3NnpMVDJmeFVrT215SG1EODZNa2ZMS1pZMVB1MWdNR3llSTF3OGs5R05HSWFZNC02R1Zpa1RJb2p1NEdoU1RmZU04RTNrc1JOV2NNTzBlRGItc1V1UWo3TWVOU1VIMWYwNFFRZUZBbk45SThpR0ZZUnpPYk90S3dORHpwck9sU0JVdHRPWVNMUnVR",
    "source": "Arab News",
-   "published": "2026-12-24T17:19:23Z",
+   "published": "2026-12-24T17:01:22Z",
    "summary": ""
   },
   {
-   "title": "Landmark flight for Turkiye’s homemade fighter jet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVYa0xuYUM3NnpMVDJmeFVrT215SG1EODZNa2ZMS1pZMVB1MWdNR3llSTF3OGs5R05HSWFZNC02R1Zpa1RJb2p1NEdoU1RmZU04RTNrc1JOV2NNTzBlRGItc1V1UWo3TWVOU1VIMWYwNFFRZUZBbk45SThpR0ZZUnpPYk90S3dORHpwck9sU0JVdHRPWVNMUnVR",
+   "title": "First flight for Turkiye’s latest fighter jet",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjk0anVmTVJnblFsSHRWLTh6Yk5YczBfZ2o5MUVzUW01Zk9ScUVnSWt5T3cwU24xbFg1blBhN09yeEhGNTFTRmsxam1Bckl4TVk1UFN2VzcycVRQQU9VeTVRSGRxbWd2c2lReXFXRUNDUm9pOVRRY2thQUpRcVlBMWd5TDV5R3dZSG1YMlVJTExUb0k",
    "source": "Arab News",
    "published": "2026-12-24T17:01:22Z",
    "summary": ""
@@ -731,6 +719,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
+   "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQlpjMWRkWmZVa2REX3B5S0l4eXcyV2p1U2NsNEVPbVZfR0tpeVNOZV8tQnhBaWt6T3lUTlYxVkJma0ZySklPVHlQWFg5M1M3a1FISV9BOFNQcnJzekdqQ0ItYXF0RXFadmFXUE11OTgyb0Zra2F4OWxjbnJaQ3BDTw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-25T04:43:45Z",
+   "summary": ""
+  },
+  {
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc",
    "source": "Yahoo",
@@ -761,6 +756,13 @@
    "summary": ""
   },
   {
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWVvRzZ5RnB3dU1kbGxDcXFwNDM5VzBjZ1NWOUZxRW5wcTY5b0NVbVNWUktpeWNKZlMxN1RyR1dpdFJrN1ZrbDQ4elU1S0tQakQyYjJOSEdtdHJIN3gza0NQUGk0M2swcjdDX2Y2QThBSzFVTllLN2hfaHN2UDg5R21FdHA1cmZwSVliMUJlWnRlNnJFUVE",
+   "source": "Yahoo",
+   "published": "2026-12-25T02:15:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
    "source": "AP News",
@@ -775,13 +777,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFl0REI2MXF3cDM3bWFtQzhxeUdTREtoZWk4c2szZ1FCX3ZLZksyX1dZbUk4TUNmZ0lUMWlESHpuWDZHVDhOYi16LURHUmlIOFNzVW5yOW1sRy0zOV9PUmkyajh6aFZnYWV3MlhsX1A2ZVNHV3h6bTlEYXdhYkMxN3VKZGFvcTRWcGZ2OGZVWWV6eVJlQUdfcGRHakNmclJrT25tWTBVR3BuTVBMRDhYcnA0ZkhteFMwZV9LdA",
    "source": "Times of Israel",
    "published": "2026-12-24T21:53:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3BOd0RMVXItTUpGTkRYZWtEdlJvUDZuWThFTC1FdncyUnhCOXZPSXA0T0JxRGFTWkFxRzJKajVsVnJvOWZiVGMtcHpqM00xNUFJd2tlSGVHX3RRcER6U2V2ZGxYYl9JcHRQSnVfMWQwZlFoX0w1U25sTlloQ1E1NDA4OHdVM0lhRkN3b3BLenpfVWVhaFMyNXNTRQ",
-   "source": "Yahoo",
-   "published": "2026-12-24T20:56:22Z",
    "summary": ""
   },
   {
@@ -817,13 +812,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T19:04:56Z",
    "summary": ""
-  },
-  {
-   "title": "Ukraine receives 251 bodies in swap with Russia",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0ljTUwyMWdWXzU5R3d5b0xOUmc5M0tZUEZHeGJKdUMxcDc0RjFvX2xsN1B2Mm5NbVZYVHlmbUlXWTh6UUFPby1OU3BCUmJrUk14dXhCV1k0UUowWDlYS2doY0ZEZ2FtVFExZjdIR2RTQzdGbVNGT1BZTkdwYWlVMVMxMlFIWGpmUmt5WUx1SQ",
-   "source": "Arab News",
-   "published": "2026-12-24T15:12:43Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -841,10 +829,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T04:29:38Z",
    "summary": "Singapore widened its probe into Megaspeed earlier this week to cover more companies, appointing an inspector to examine their affairs alongside an investigation into potential criminal offenses.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752332"
   },
   {
    "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
@@ -868,6 +853,17 @@
    "summary": ""
   },
   {
+   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
+   "url": "https://www.jpost.com/international/article-919334",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T22:41:40Z",
+   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
+   "also": [
+    "CNN"
+   ]
+  },
+  {
    "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE",
    "source": "AP News",
@@ -876,14 +872,6 @@
    "also": [
     "Yahoo"
    ]
-  },
-  {
-   "title": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
-   "url": "https://www.jpost.com/international/article-919334",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T22:41:40Z",
-   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working very well.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
    "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
@@ -1545,13 +1533,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T04:42:50Z",
+ "hazardsAt": "2026-12-25T04:58:32Z",
  "warnings": [],
- "checked": "2026-12-25T04:42:50Z",
+ "checked": "2026-12-25T04:58:32Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
