@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:55:14Z",
+ "updated": "2026-12-25T16:10:49Z",
  "items": [
   {
    "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
@@ -112,6 +112,14 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+   "source": "BBC News",
+   "published": "2026-12-25T16:07:43Z",
+   "summary": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+  },
+  {
    "title": "Japan defense minister admits communication failures as army death scandal widens",
    "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
    "source": "ABC News",
@@ -120,23 +128,20 @@
    "image": "https://s.abcnews.com/images/International/wirestory_847c171aa2a96fb5233bd0955cd20d0e_16x9_1600.jpg"
   },
   {
-   "title": "King Charles delivers Christmas message from his home for the first time",
-   "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
-   "source": "NBC News",
-   "published": "2026-12-25T15:01:40Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Camilla misses U.K. royal family's Christmas Day service due to flu",
    "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
    "source": "CBS News",
    "published": "2026-12-25T15:03:33Z",
    "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg"
+  },
+  {
+   "title": "King Charles delivers Christmas message from his home for the first time",
+   "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+   "source": "NBC News",
+   "published": "2026-12-25T15:01:40Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -162,14 +167,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg"
   },
   {
-   "title": "China warns of global economic chaos over US chip law",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "source": "BBC News",
-   "published": "2026-12-25T14:01:20Z",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
    "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
    "source": "NBC News",
@@ -192,17 +189,6 @@
    "published": "2026-12-25T13:20:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
-  },
-  {
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "source": "CBC News",
-   "published": "2026-12-25T12:11:28Z",
-   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
-   "also": [
-    "Sky News"
-   ]
   }
  ],
  "trump": [
@@ -400,6 +386,13 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObFo3MUNocHVzTEVneHFtN2d5ejRTSTB3THhpbEpXbjhTZTB4QjdOcDVPMkxIYVl2MFBWT29NMHJma3E3alZ2eFZSdzhjMDkwX3ZwRVA3bFR1OWtPck12SmpObGRGNmt1cS1JSDhLUGxZYl8ybFBZSVJPRmg0QlQzeXVSUzRoaHEtdWhhYkFNVHR6TXJNT0xkT1FhQ2RNUFRuTGdPRUhXck0xS0YtaEMxclhrQncyMGtnYUFCWUJKQTkwaXVGYkN3Vk5qUXVvdmpXdnfSAdcBQVVfeXFMUFE0bU1HaS1nUHI3cmp3NnB0NlgzRFRpZGlDVkJlanc1SlRSZUo0dmk3d3plMEtuNVNWWm1OZDY4MlJkN001SzNZTE5GSHVVWUJ4ZkhFSVdycEszYktCb2dTaWJneGV3U1o1M0I3QjFVeGg2aXZHNkR2aFYzY244WGJraDBWcGkzWnNFY2xoYlhEQnp1TnZ3ZXBIZE1zb2JtemYzOVBzNHZISVRnT1dxMlBCR1JyMTh6NW5fOGlZLUN6MGpwRHRKWk96MjVLUXRKUjZqd0VsOFU",
    "source": "Al Arabiya",
    "published": "2026-12-25T07:55:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3",
+   "source": "AP News",
+   "published": "2026-12-25T00:02:00Z",
    "summary": ""
   },
   {
@@ -790,6 +783,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
   {
+   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+   "source": "CBS News",
+   "published": "2026-12-25T14:19:27Z",
+   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
+  },
+  {
    "title": "The hottest AI safety job pays up to $688,000, and the field still can't hire fast enough",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUNJcUl5eVdBVFl5UkhXVElvaWpCbVg2UDZSOTJyYXR0ZW5nTjZNbGFlT2VBWmpRUkZNR2pUbUttdVppOVdWZ3Nlc3d3VzItT2VWWjNySHVEVzg2R3JSZktJcFJINXBtdjRQTW1tUXU1aHg4VVdBcW1QZWtqeFNuWQ",
    "source": "Yahoo Finance UK",
@@ -837,13 +838,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
    "source": "Yahoo Finance",
    "published": "2026-12-24T17:20:12Z",
-   "summary": ""
-  },
-  {
-   "title": "AI cyber risks go from bad to worse for the holidays",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0plLXhLVTNqai1IcVpaOFludk1jUjN3ZHg4dW14S1Q5N1Z2WjB4SkZYdnMxX0FkNjlUbkdqR0VzejczN1AzTDYtelRqWDE1RDZjcmVuQnMwNWp5RzJsbFFsOG16bmd4Y1JpLW1vODBsOGo3LURrOHhyTTg4c0kxbUI2SmxPUnJNdmtITQ",
-   "source": "Politico",
-   "published": "2026-12-24T17:00:00Z",
    "summary": ""
   }
  ],
@@ -1441,9 +1435,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-25T15:55:14Z",
+ "hazardsAt": "2026-12-25T16:10:49Z",
  "warnings": [],
- "checked": "2026-12-25T15:55:14Z",
+ "checked": "2026-12-25T16:10:49Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
