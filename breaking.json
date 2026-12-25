@@ -1,13 +1,23 @@
 {
- "updated": "2026-12-25T09:09:12Z",
+ "updated": "2026-12-25T09:24:45Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T15:03:48Z",
-   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3937/752154"
+   "published": "2026-12-24T23:54:17Z",
+   "summary": ""
+  },
+  {
+   "title": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
+   "url": "https://www.jpost.com/israel-news/article-919350",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T09:09:09Z",
+   "summary": "Police Commissioner Daniel Levi confirmed the ban days after Public Security Minister Yair Golan vowed that there would be no more \"Hamas-style face coverings\" at protests.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4866,w_7299/752339",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "China's amb. signals Beijing's interest in joining potential Gaza reconstruction project - report",
@@ -91,13 +101,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEZLbUhUZjl6X1g1Rm5IdTFJd1NyUGtCa1BCNl9CazZpUElrUFNVWGw2VFkwY3hGTVU2QnVpVXNJd1p5QnB3TmVldXRwWnNaZi1Fb2EwUVdBMUxJUmJUMllMZlZuY2N3NFdRazhWVTBOVHVFeWdxbHhfOVhpay1MVGlSMlFUdUdBMlRqMi14eTE2YmZfM2NrLVQxdi13MXhsYzNBQXZyX0NXUnI5Wmc",
-   "source": "Times of Israel",
-   "published": "2026-12-25T00:39:56Z",
-   "summary": ""
   },
   {
    "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
@@ -535,7 +538,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-23T03:46:00Z",
+   "published": "2026-12-22T23:50:00Z",
    "summary": ""
   },
   {
@@ -1473,6 +1476,19 @@
    ]
   },
   {
+   "id": "unrest-191e36c395ec",
+   "category": "Unrest",
+   "headline": "Israel Police to enforce mask ban during right-wing protests from Saturday, police chief confirms",
+   "summary": "Police Commissioner Daniel Levi confirmed the ban days after Public Security Minister Yair Golan vowed that there would be no more \"Hamas-style face coverings\" at protests.",
+   "place": "Israel",
+   "lat": 30.9,
+   "lon": 34.8,
+   "at": "2026-12-25T09:09:09Z",
+   "from": "2026-12-25T09:09:09Z",
+   "url": "https://www.jpost.com/israel-news/article-919350",
+   "source": "Jerusalem Post (live)"
+  },
+  {
    "id": "unrest-90b00f7acb6b",
    "category": "Unrest",
    "headline": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -1484,24 +1500,11 @@
    "from": "2026-12-24T23:01:37Z",
    "url": "https://www.jpost.com/israel-news/article-919333",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-d0ba94aaa607",
-   "category": "Unrest",
-   "headline": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
-   "summary": "The Shin Bet warned that Tehran is exploiting domestic tensions through inflammatory social media posts, disinformation, and attempts to encourage Israelis to commit acts of violence.",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-24T15:03:48Z",
-   "from": "2026-12-24T15:03:48Z",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919298",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T09:09:12Z",
+ "hazardsAt": "2026-12-25T09:24:45Z",
  "warnings": [],
- "checked": "2026-12-25T09:09:12Z",
+ "checked": "2026-12-25T09:24:45Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
