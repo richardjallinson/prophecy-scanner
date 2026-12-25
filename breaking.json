@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:31:50Z",
+ "updated": "2026-12-25T00:47:33Z",
  "items": [
   {
    "title": "Shin Bet: Iran exploiting right-wing protests to incite violence, deepen divisions across Israel",
@@ -19,6 +19,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEZLbUhUZjl6X1g1Rm5IdTFJd1NyUGtCa1BCNl9CazZpUElrUFNVWGw2VFkwY3hGTVU2QnVpVXNJd1p5QnB3TmVldXRwWnNaZi1Fb2EwUVdBMUxJUmJUMllMZlZuY2N3NFdRazhWVTBOVHVFeWdxbHhfOVhpay1MVGlSMlFUdUdBMlRqMi14eTE2YmZfM2NrLVQxdi13MXhsYzNBQXZyX0NXUnI5Wmc",
+   "source": "Times of Israel",
+   "published": "2026-12-25T00:39:56Z",
+   "summary": ""
   },
   {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
@@ -89,14 +96,6 @@
    "source": "Times of Israel",
    "published": "2026-12-24T21:04:56Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot, Jeffries discuss dismantling Hamas, ending settler violence in first talks",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T19:46:59Z",
-   "summary": "The incoming US House speaker reaffirmed his commitment to Israel's right to exist as a Jewish and democratic state and to Palestinian self-determination.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2667,w_4000/736562"
   }
  ],
  "world": [
@@ -122,7 +121,10 @@
    "source": "BBC News",
    "published": "2026-12-24T23:14:29Z",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
@@ -131,6 +133,13 @@
    "published": "2026-12-24T22:59:00Z",
    "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/ce0b0675-bb9b-48f7-b4bc-80ee4ae2a8f4/thumbnail/1200x630/def6c2fc1db6d440ecc58f1f08c0aac5/cbsn-fusion-cuban-un-ambassador-on-potential-us-operation-in-cuba-thumbnail.jpg"
+  },
+  {
+   "title": "Venezuelans still serach for remains of victims six months afterdouble earthquake",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMTNXaXJpRDIwNnc4S0lFZlR0U0I2VUZZTGo0V1FnaUI1aS1IeTBhU3BwYUZHRlRrRzNqazVXU3pMQi1BUHp6V2h3RlRNNjBLVWxJWFdKdkhFYlMzMk5NQUI2dHZSTHBja3lkWmpMelpLaXQtZE9QcGhSZjdQc1ppUUh0bmtrNFVfWDVFZi1nNHhUVmYzc1lkejM1aEdCTENpSFJaUGZzY20",
+   "source": "CNN",
+   "published": "2026-12-24T23:17:01Z",
+   "summary": ""
   },
   {
    "title": "Cubans find little to celebrate this holiday season as hardships mount",
@@ -187,17 +196,21 @@
    "published": "2026-12-24T14:40:44Z",
    "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg"
-  },
-  {
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "source": "NPR",
-   "published": "2026-12-24T14:40:34Z",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "Trump says he will sign chips export control bill",
+   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+   "source": "NBC News",
+   "published": "2026-12-24T23:52:34Z",
+   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
+   "also": [
+    "CBS News",
+    "AP News"
+   ]
+  },
   {
    "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
    "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
@@ -210,14 +223,14 @@
    ]
   },
   {
-   "title": "Trump says he will sign chips export control bill",
-   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
-   "source": "NBC News",
-   "published": "2026-12-24T23:52:34Z",
-   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
+   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+   "source": "ABC News",
+   "published": "2026-12-24T21:08:30Z",
+   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
+   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg",
    "also": [
-    "CBS News"
+    "AP News"
    ]
   },
   {
@@ -235,14 +248,6 @@
    "published": "2026-12-24T21:56:13Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
-   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
-   "source": "ABC News",
-   "published": "2026-12-24T21:08:30Z",
-   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
-   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
   },
   {
    "title": "Trump tells NBC News he won't veto chip export controls bill",
@@ -293,12 +298,12 @@
    "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
-   "title": "Trump’s Trumpiest era?",
-   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
-   "source": "Politico",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "",
-   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
+   "title": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
+   "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
+   "source": "Sky News",
+   "published": "2026-12-19T21:05:00Z",
+   "summary": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
   }
  ],
  "iran": [
@@ -311,6 +316,16 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311"
   },
   {
+   "title": "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEZLbUhUZjl6X1g1Rm5IdTFJd1NyUGtCa1BCNl9CazZpUElrUFNVWGw2VFkwY3hGTVU2QnVpVXNJd1p5QnB3TmVldXRwWnNaZi1Fb2EwUVdBMUxJUmJUMllMZlZuY2N3NFdRazhWVTBOVHVFeWdxbHhfOVhpay1MVGlSMlFUdUdBMlRqMi14eTE2YmZfM2NrLVQxdi13MXhsYzNBQXZyX0NXUnI5Wmc",
+   "source": "Times of Israel",
+   "published": "2026-12-25T00:39:56Z",
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
+  },
+  {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
    "url": "https://www.jpost.com/israel-news/article-919333",
    "source": "Jerusalem Post",
@@ -320,6 +335,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
+   "source": "Al Arabiya",
+   "published": "2026-12-24T13:48:00Z",
+   "summary": ""
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -343,6 +365,13 @@
    "summary": ""
   },
   {
+   "title": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf breaks down in tears",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhyTzltZWx0TEdzNGJxV3hHTVhIVm5yMWNISVZIOG43Z1hDYmhRczhaN3VtTW9vNkgweFhIaGNqNzZkREEydW9wMzRBSmVVSjJTdFloV1hoSWJFVktiX1lUamlCd25keEhPcnVQMndSY0hyelVoWVNrRFNaUWZNcXJWdFNfZ3RxMm1Eek9sVGEtaHVzVGVkbjdwR24wakdKNkdJY1JrVTducFhtUThqaFV5VXRpQU5JS1M3TUpyS19kcTDSAcgBQVVfeXFMT0R6QWtBM3ZsLXgyRGxMQW05UXFIR1ZOdEVVdTVVaFVFRHJhNnJfcnJBdUQ0WG5vUE1fbjg4TzNJSk5wVkgwYnF0d2t1a1NRZVZGNWVMamNzaW5CbmZHejBXcGVMcU0tWUcyRmktZjZHUXdITDdTMVRKanl6MWV6eWdXZWl1R0stamtNZ2FQNDA4MFhEZXExUkdreWRyM1NKdzR3ZXM4QVZLOVpPTkxHZGVLa0xSTExMbjJmVk9pWVJLS21DQzFVZjY",
+   "source": "Al Arabiya",
+   "published": "2026-12-23T20:44:24Z",
+   "summary": ""
+  },
+  {
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
    "source": "BBC News",
@@ -350,40 +379,18 @@
    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "also": [
+    "AP News",
+    "Politico",
+    "Sky News",
     "CBC News"
    ]
   },
   {
-   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-   "source": "CBS News",
-   "published": "2026-12-22T19:23:38Z",
-   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg"
-  },
-  {
-   "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-   "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-   "source": "CBS News",
-   "published": "2026-12-22T12:48:00Z",
-   "summary": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/6b94c2bf-031b-4af6-b78f-60d9ed34166b/thumbnail/1200x630/da0d7dbfc6e971d2c1eb81eed217f845/gettyimages-2310447349.jpg"
-  },
-  {
-   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
-  },
-  {
-   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
-   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
-   "source": "NBC News",
-   "published": "2026-12-21T23:42:06Z",
-   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
+   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war | CNN Business",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
+   "source": "CNN",
+   "published": "2026-12-23T09:00:44Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -445,12 +452,26 @@
    ]
   },
   {
+   "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3",
+   "source": "NBC News",
+   "published": "2026-12-23T17:58:35Z",
+   "summary": ""
+  },
+  {
    "title": "Kuwait arrests two suspects over Islamic State, al-Qaeda terrorist plots",
    "url": "https://www.jpost.com/middle-east/article-919166",
    "source": "Jerusalem Post",
    "published": "2026-12-23T16:38:17Z",
    "summary": "Kuwait, home to several US military bases, has foiled previous plots targeting Shi'ite places of worship, including in 2024, when authorities arrested three people suspected of planning attacks.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/724993"
+  },
+  {
+   "title": "U.K tells Saudi Arabia its diplomats must respect the law as 2 reportedly flee the country after rape claims",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZERKOTg4X2NNUXlRQkJDRUxWQzlYdEtydlZlMHlsZ3FqQjhTb2lyWkdnWmtoWGZyZlhxcGs4S1VfN0JCeDdsQXAxSU9aZHNpUXhnc1FUWjlyWl9HNFhHZDFGX1hKaXhQcUVZX1dVSDl6czd6ZlYxQUlFSW9KTnVJcEFPa1I1UU1yWlEzb3RGZ0xkbUl4ZGgw",
+   "source": "CBS News",
+   "published": "2026-12-21T12:46:05Z",
+   "summary": ""
   }
  ],
  "cuba": [
@@ -528,12 +549,50 @@
  ],
  "g7": [
   {
+   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
+   "source": "CBS News",
+   "published": "2026-12-22T15:15:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
+   "title": "Republicans rebuke Trump’s Russia overtures at G20",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
+   "source": "Politico",
+   "published": "2026-12-17T19:09:00Z",
+   "summary": ""
+  },
+  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
+  },
+  {
+   "title": "G20 leaders put differences with Trump on full display at summit",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmUWdWTHk4SjBkQVM4bElkZGpjeGZRQ25hREJ4eC16MEppbC1UT2VnSmh6SlBmVURObWdsc2Z4Z19kWHhGSkxtNndyZTAzMl9jZFlFZGQtUE9wVkFCM0ttNjZUUU95Ync",
+   "source": "CBC News",
+   "published": "2026-12-16T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "As Vance weighs a 2028 run, it's Rubio generating G20 buzz",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yU0hZQVN6V1BrcENjSmxNamd5WG5ZaDBFdUdVM3lfck5WdEczWktoWmhLc0kwaWNMZ01yR281OThXZzhoeFZ5clpiN0Z1Z2lSMmhOQjVqZXpBaDU5TV9uLThJVUo4bDJjOG9sQkplcElrWHlPNlg5RkJR",
+   "source": "Politico",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdNZ0RONTRCbGROR1dNQWJCOTIwTWNZRjBuREl5UGZKMlZJbnlpUVhzTDlPbThOX1JidlltQjAzRE1MaGNsVWRHemF1ZkFHQnpTTWF6ejBOU2U3enNOMnF1bFdHRW9LWks5alNNcGZ6ZUNvb0RGb2dOVElNTUR1RE5wVF9PNnlW",
+   "source": "CNN",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -736,6 +795,16 @@
    "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080"
   },
   {
+   "title": "Sam Altman Issues 'Urgent' AI Warning In Plea For Federal Oversight",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVpxU0lDcDFHMHA3SWQ5di1OZ0J0U2pUTVkxbjVYNTA5WHEzbGVLaHB2eTV2MU54N1J0dUQ5Q1JPVnFGTE9PcjBOdUdDZDQ3VmpoQjJNbXNvejJaYnhYeTdyMGlwc2dzMkRwN2cyQXB2SkNPcmVKamZnR1Q5ZlNZdDlESXVQVV9mSFFoQXZNMGo",
+   "source": "Yahoo",
+   "published": "2026-12-25T00:24:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc",
    "source": "Yahoo",
@@ -763,17 +832,6 @@
    "source": "Yahoo Finance",
    "published": "2026-12-24T20:21:33Z",
    "summary": ""
-  },
-  {
-   "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\"",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGxFdktMU3JJODJwdi1DcmlVNXQ0bjRleVhxSVZlM1RMV3NLb3RhZjhheVFOVnZXOG9VelBoeWNHUjlFWEZ0UGk0cDJIeU9VMzF3eEEyNW1CZ2xZUU1tUjU0T3FfNUthUHdNUTA4aEY2T1BvMTRuOW1veVk1MHBUWHczU2llc01JYU94d2t0Vmo",
-   "source": "Yahoo",
-   "published": "2026-12-24T19:05:00Z",
-   "summary": "",
-   "also": [
-    "AP News",
-    "Times of Israel"
-   ]
   },
   {
    "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
@@ -1442,16 +1500,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-25T00:31:50Z",
+ "hazardsAt": "2026-12-25T00:47:33Z",
  "warnings": [],
- "checked": "2026-12-25T00:31:50Z",
+ "checked": "2026-12-25T00:47:33Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=+(site:english.alarabiya.net)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
