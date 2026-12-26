@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:59:07Z",
+ "updated": "2026-12-26T09:14:53Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -98,16 +98,32 @@
  ],
  "world": [
   {
-   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-26T07:32:20Z",
-   "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
-    "AP News"
+    "BBC News"
    ]
+  },
+  {
+   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
+   "url": "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756",
+   "source": "ABC News",
+   "published": "2026-12-26T09:14:23Z",
+   "summary": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines",
+   "image": "https://s.abcnews.com/images/International/wirestory_b2e6060ae007352edc6ad246608eb213_16x9_1600.jpg"
+  },
+  {
+   "title": "John McEntee drew cheers at a Turning Point USA event. Could the former Trump aide be a contender in 2028?",
+   "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122",
+   "source": "CBC News",
+   "published": "2026-12-26T09:00:00Z",
+   "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
+   "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
   },
   {
    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -118,19 +134,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
   },
   {
-   "title": "US warship off Cuba as fears of military strike mount",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVJZcEVGY0s2dmZOOVlVcVdMeGNxR042YmZGSkNrbGEtRlJYMnU5QzN6cUU4ODZ2ejZZbG9JYXExaHpPZmNSb0N0UDdrSkJZbFg5WHdZdDZNN3dQSmlpU3BVSE1CaklFOERvZmd0QTY1QXI4Wk1wRmk5cldKRzRYc0huZ0NKRnZITVpvRjdxQkVseW5QQzBQRXZQTEJ0M0pLY1h5ckk5STZRYV8tNm8zUVhR",
-   "source": "CNN",
-   "published": "2026-12-26T08:50:00Z",
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-26T09:13:09Z",
    "summary": ""
   },
   {
-   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-   "url": "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756",
-   "source": "ABC News",
-   "published": "2026-12-26T08:11:54Z",
-   "summary": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2e6060ae007352edc6ad246608eb213_16x9_1600.jpg"
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM",
+   "source": "AP News",
+   "published": "2026-12-26T09:00:00Z",
+   "summary": ""
   },
   {
    "title": "Iran: Victims without justice one year after protests",
@@ -179,25 +194,17 @@
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
-  },
-  {
-   "title": "Saudi pop music is thriving — but for the right reasons?",
-   "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
-   "source": "DW",
-   "published": "2026-12-25T18:30:00Z",
-   "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
-   "image": "https://static.dw.com/image/80038396_6.jpg"
-  },
-  {
-   "title": "King Charles delivers Christmas message from his home for the first time",
-   "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
-   "source": "NBC News",
-   "published": "2026-12-25T15:01:40Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "John McEntee drew cheers at a Turning Point USA event. Could the former Trump aide be a contender in 2028?",
+   "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122",
+   "source": "CBC News",
+   "published": "2026-12-26T09:00:00Z",
+   "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
+   "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
+  },
   {
    "title": "Trump marks Christmas with holiday greetings and political grievances",
    "url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
@@ -283,14 +290,6 @@
    "published": "2026-12-24T20:41:07Z",
    "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
    "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
-  },
-  {
-   "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-   "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
-   "source": "CBC News",
-   "published": "2026-12-24T09:00:00Z",
-   "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and…",
-   "image": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B"
   }
  ],
  "iran": [
@@ -360,9 +359,9 @@
   },
   {
    "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEhjeDhhR2RQX1dFang1YW8zTEt4VE56R3ZPSDNHdzZYSVU2bV9ONU85SkJ3NXo2VTJ5MHJRZjhXOHY2YVBLc1dMQVlnU2hKcUxNOTFWM09oRjk4X25OTzhhc2lVWEdZbWxubjIzdWt3RkVLYjlBLU5uTEwzN2JMR0lkYnY",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkF3RlB2aE5nS0tKdldnSk1rYmFLTVliOXBIQUVBQlduby03aGZFNU5ObzlkQUF2YnRmQVR3WS1MbE9pVXhnTnNmM09ObmtacTFXRmFDa3QzYXg3QVA1NThDUWRWUUs5OHJheVN2dVh5YXROWEwyN2x6LXd6VG8",
    "source": "CNN",
-   "published": "2026-12-25T01:54:05Z",
+   "published": "2026-12-25T01:52:00Z",
    "summary": ""
   },
   {
@@ -619,13 +618,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
   },
   {
-   "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFc4R0Q0NEZOOGFlLTdFa2hYeVZQX056cndMZ1pyVmtwbTJWMEE3aTJvVVNrZkFSOHh2MVFudGFPWWJDdUk0LWdTMlRJX0k0RzJPSDNHamVxUkQzclNCRzRFMUI5Z3MwSWFxeERxbWZ3QU9qeEFGVlM2b3ljbTY3UEJvSjFYNGFIUlRYeXVTbmZScGs",
-   "source": "Yahoo",
-   "published": "2026-12-26T03:19:00Z",
-   "summary": ""
-  },
-  {
    "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw",
    "source": "AP News",
@@ -689,26 +681,26 @@
  ],
  "ruchina": [
   {
-   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
-   "published": "2026-12-26T07:32:20Z",
-   "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "published": "2026-12-25T23:21:36Z",
+   "summary": "Russia fired ballistic missiles at Kyiv shortly after the Christmas ceasefire ran out, the BBC and the Kyiv Independent report.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+  },
+  {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "Times of Israel",
     "AP News",
-    "Al Arabiya",
-    "CNN"
+    "CBS News",
+    "BBC News"
    ]
-  },
-  {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-   "source": "ABC News",
-   "published": "2026-12-25T12:14:08Z",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
@@ -1512,9 +1504,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T08:59:07Z",
+ "hazardsAt": "2026-12-26T09:14:53Z",
  "warnings": [],
- "checked": "2026-12-26T08:59:07Z",
+ "checked": "2026-12-26T09:14:53Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
