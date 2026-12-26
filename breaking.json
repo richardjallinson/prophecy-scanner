@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:32:46Z",
+ "updated": "2026-12-26T21:48:20Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -8,6 +8,17 @@
    "published": "2026-12-26T11:08:18Z",
    "summary": "The military said the pair posed an immediate threat after approaching Israeli forces deployed under the ceasefire agreement, adding that troops acted immediately upon identification.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736215",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "IDF strikes senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T18:57:34Z",
+   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5387,w_8077/752425",
    "also": [
     "Times of Israel"
    ]
@@ -58,15 +69,12 @@
    ]
   },
   {
-   "title": "IDF strikes senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
+   "title": "Hezbollah pauses protests for Christmas as Lebanon's top church leader backs disarming terror group",
+   "url": "https://www.jpost.com/middle-east/article-919220",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T18:57:34Z",
-   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5387,w_8077/752425",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-24T08:42:24Z",
+   "summary": "The Iran-backed terror group said demonstrations would resume after Christmas, as Lebanon grapples with growing sectarian tensions over Hezbollah's weapons.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3619,w_5429/752137"
   },
   {
    "title": "LIVE: Netanyahu addresses anti-government demonstration in Tel Aviv",
@@ -103,26 +111,18 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "EU moves to restore ties with Israel as Eisenkot government commits to Gaza peace plan",
-   "url": "https://www.jpost.com/israel-news/article-919412",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T17:46:23Z",
-   "summary": "European Commission President Ursula von der Leyen said the incoming government presented an opportunity to reset relations, while the EU reaffirmed its \"unwavering commitment to Israel's security.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4160,w_5418/752415"
   }
  ],
  "world": [
   {
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "source": "NPR",
-   "published": "2026-12-26T17:13:16Z",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "source": "BBC News",
+   "published": "2026-12-26T21:38:10Z",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
    "also": [
-    "ABC News"
+    "CNN"
    ]
   },
   {
@@ -134,6 +134,18 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR",
+   "published": "2026-12-26T17:13:16Z",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "also": [
+    "AP News",
+    "ABC News"
+   ]
+  },
+  {
    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
    "source": "BBC News",
@@ -143,28 +155,6 @@
    "also": [
     "ABC News"
    ]
-  },
-  {
-   "title": "Watch: Landslide captured on CCTV in Indonesia",
-   "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-   "source": "BBC News",
-   "published": "2026-12-26T20:33:37Z",
-   "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-26T21:03:54Z",
-   "summary": ""
-  },
-  {
-   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V",
-   "source": "AP News",
-   "published": "2026-12-26T20:52:00Z",
-   "summary": ""
   },
   {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -213,6 +203,22 @@
    "published": "2026-12-26T16:03:00Z",
    "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
    "image": "https://static.dw.com/image/78236479_6.jpg"
+  },
+  {
+   "title": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
+   "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012",
+   "source": "CBC News",
+   "published": "2026-12-26T15:54:48Z",
+   "summary": "Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza.",
+   "image": "https://i.cbc.ca/ais/f5c6cad5-9984-4155-8096-89cf3e0b6153,1798299757061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C144%2C3194%2C1796%29%3B"
+  },
+  {
+   "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+   "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
+   "source": "CBC News",
+   "published": "2026-12-26T15:38:10Z",
+   "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime…",
+   "image": "https://i.cbc.ca/ais/bf29769e-ac2a-45f9-86b4-3636a5f8a85b,1798297894190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
   }
  ],
  "trump": [
@@ -222,10 +228,7 @@
    "source": "NBC News",
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -412,10 +415,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-26T13:30:06Z",
    "summary": "Two women were killed, and 24 people were injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia's Riyadh region, the Saudi Civil Defence said on Saturday.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752401",
-   "also": [
-    "Times of Israel"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752401"
   },
   {
    "title": "Abu Dhabi AI firm to expand into North American sports market",
@@ -463,13 +463,6 @@
    "source": "NBC News",
    "published": "2026-12-23T17:58:35Z",
    "summary": ""
-  },
-  {
-   "title": "U.K tells Saudi Arabia its diplomats must respect the law as 2 reportedly flee the country after rape claims",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZERKOTg4X2NNUXlRQkJDRUxWQzlYdEtydlZlMHlsZ3FqQjhTb2lyWkdnWmtoWGZyZlhxcGs4S1VfN0JCeDdsQXAxSU9aZHNpUXhnc1FUWjlyWl9HNFhHZDFGX1hKaXhQcUVZX1dVSDl6czd6ZlYxQUlFSW9KTnVJcEFPa1I1UU1yWlEzb3RGZ0xkbUl4ZGgw",
-   "source": "CBS News",
-   "published": "2026-12-21T12:46:05Z",
-   "summary": ""
   }
  ],
  "cuba": [
@@ -497,10 +490,10 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
-    "CNN",
     "Jerusalem Post",
     "Times of Israel",
-    "Al Arabiya"
+    "Al Arabiya",
+    "CNN"
    ]
   },
   {
@@ -631,6 +624,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
   },
   {
+   "title": "Report: Mother, daughter leave Munich Airport transit area for Syria",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXNLWkFBV004UklGOFJUMXZlaTlhaldqa293SVFiRUZHMWRwU0ZfNWJ1ZG5IaDl3R09xdVFhaGEtUHJnaUFyRmhBNzRDaUotdGlxOFlxWnYzNWpLTE1reVNwdEt4UnhUbDItdURWUmpVdW96bzNxRm8zenc2QWczX3JTVGU0cG9vb19sM0xpSGNIR29kOEkw",
+   "source": "Yahoo",
+   "published": "2026-12-26T15:33:34Z",
+   "summary": ""
+  },
+  {
    "title": "Al-Zaidi: Kurdistan Is Part of Iraq",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFZZUExxVDlHeUM4UkRLcndHcXNEVDZGblRYUDhubDFyQkEwM0F1ZGtEdDF3X1ppSFBtZnZjejR5eWpxczEzUVhjbFE1WnlwXy1MQVpKVWd4Y3FKZmpURW5TMWt6VExhbTNpUjJPMXowbS1ySlNFUExqZFNKdXNaei0yeFltVUJCSXlQeTRQSdIBlAFBVV95cUxQWVFfSlpvS2h3Z21OVFppLUUtRm5XNFNidXhxQzZFWTFzUW9Hc0xoMGJQd1BseDc1Q2NyYmlGbWhaTGI1TF9RckoxSHlHamlmd1FoY1llZnNGUjZxZmQwMnVaVFdxUkdManh1YkFBeHNpeS15eTZqdVZBYjhrdy1Rb2ZYQ21FNW1JSlNiT3V1c1M2Q1Bn",
    "source": "Al Arabiya",
@@ -748,7 +748,10 @@
    "source": "BBC News",
    "published": "2026-12-26T13:05:14Z",
    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
@@ -783,17 +786,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
   },
   {
-   "title": "One Bot Proposes To Another The Same Day Texas Senator Files Bill To Ban AI Marriage",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWpycWVvSklhVUhCc2pqTXRfZW5WeUhUTkxiMzB5aEwtS1VEOC1ETFRNaU03dmZla1ZsZjZqbDRES1NsX3dVbmFJR2tZYkhPb1k0ZGRyQk1RekJfY2YyRlJoaWlNbk43ZlE5UnFUczFzU3R4eU41dE1mXzRRbW82bWMxN0NOWHpwN3FWR2xkendXZ3c",
-   "source": "Yahoo",
-   "published": "2026-12-26T20:00:18Z",
-   "summary": ""
-  },
-  {
    "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenMwT3FxVHM5ZWdBYkFKSzlRQkJQMGxKNjhENGFCV1R2RDVvTDR2MmRCTVJHM24wczBlY2Jhc3VKY3Y5ODRkRlpKaHprRjBuV3d1ZVdvS2laOHlyY1hFQWVnVkpXeE5rd2hvWUs5Q3IxdUhDaGZtVnAwTE5nWEdDbDA2Nkt6WTRBNFRoQm9mQTFVYXVKUHc",
    "source": "Yahoo",
    "published": "2026-12-26T18:49:38Z",
+   "summary": ""
+  },
+  {
+   "title": "Report: North Korean Hackers Used US AI in $400M Crypto Scam",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjgwMEFERl9qdnY4dEdJa1lremo4Q3BwemtSakJVNUhjMjRPbVItc1M1X1JFbHpNd1dGQk1NLUVXb1ljc3dMb21pUnlsTmtVWjlJX1NYamlDay1jWFVyMUxqX0xsNVUwX29SOXI5RDRYRFBjWVBKQzNRNTVRR3MwcThPaTBkcUtHMFFIMjl0cw",
+   "source": "Yahoo",
+   "published": "2026-12-26T17:49:22Z",
    "summary": ""
   },
   {
@@ -815,13 +818,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg",
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
-   "summary": ""
-  },
-  {
-   "title": "HelloFresh says hackers used AI to access customer data across its brands",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-25T21:59:54Z",
    "summary": ""
   },
   {
@@ -862,6 +858,17 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T15:00:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+   "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+   "source": "NBC News",
+   "published": "2026-12-25T12:05:44Z",
+   "summary": "President Donald Trump said he’ll sign the bipartisan bill passed by Congress designed to keep the United States’ most powerful AI chips out of the hands of adversaries. NBC’s Julie Tsirkin reports for TODAY.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg",
+   "also": [
+    "Arab News"
+   ]
   }
  ],
  "images": {
@@ -1491,9 +1498,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T21:32:46Z",
+ "hazardsAt": "2026-12-26T21:48:20Z",
  "warnings": [],
- "checked": "2026-12-26T21:32:46Z",
+ "checked": "2026-12-26T21:48:20Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
