@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:18:02Z",
+ "updated": "2026-12-26T10:33:53Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -18,6 +18,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ",
+   "source": "Times of Israel",
+   "published": "2026-12-26T10:25:38Z",
+   "summary": ""
   },
   {
    "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
@@ -101,14 +108,6 @@
    "published": "2026-12-26T05:54:15Z",
    "summary": "Instead of being a single fixed ideology, populism is a political strategy that can span left-wing, right-wing, or centrist movements – and it can function in both democratic and authoritarian ways.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2565,w_3890/752219"
-  },
-  {
-   "title": "Emirati official pulls investment from Trump-linked cryptocurrency firm - report",
-   "url": "https://www.jpost.com/international/article-919386",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T04:13:43Z",
-   "summary": "The value of the 49% stake relinquished by Nahyan will be transferred to a trust directed by former Iowa senator Tom Harkin, who said he believed the investment should never have been made.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2800,w_4200/752390"
   }
  ],
  "world": [
@@ -132,6 +131,14 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+   "source": "DW",
+   "published": "2026-12-26T10:10:00Z",
+   "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+   "image": "https://static.dw.com/image/79659416_6.jpg"
+  },
+  {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
@@ -140,10 +147,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
   },
   {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-26T10:11:23Z",
+   "title": "Europe News | Breaking European News Today",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
+   "source": "AP News",
+   "published": "2026-12-26T10:18:36Z",
+   "summary": ""
+  },
+  {
+   "title": "Fireworks explode during large fire in Philippines",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDVYTUxHNTY3Y3Y5Y1kzV05uYnNyOTdmYXJqRm5IUERhRWstTTZlY0dMNW8tVTRkdmppNmRBbmZ2QlgyRFZhOVloUHJ5cGVFX3B5cUkzX0NhRkRHZ0J1MXdzdHVEVnMybWpRcFNrR1FtZnlmWldpV1pZMnlWU0d3eUZvTjNwdlZRQlBEbnItNGJvSEhaeHFEbnBMeTRITmhQeEdwU3J2azltc0h4NEE",
+   "source": "CNN",
+   "published": "2026-12-26T10:18:00Z",
    "summary": ""
   },
   {
@@ -155,19 +169,20 @@
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
   },
   {
-   "title": "Europe News | Breaking European News Today",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
-   "source": "AP News",
-   "published": "2026-12-26T09:19:48Z",
-   "summary": ""
-  },
-  {
    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
    "source": "BBC News",
    "published": "2026-12-26T08:34:20Z",
    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+  },
+  {
+   "title": "Landslides in South America kill dozens",
+   "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+   "source": "Sky News",
+   "published": "2026-12-26T07:45:00Z",
+   "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
   },
   {
    "title": "Iran: Victims without justice one year after protests",
@@ -186,28 +201,12 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg"
   },
   {
-   "title": "Ecuador landslides triggered by heavy rain leave 17 dead",
-   "url": "https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434",
-   "source": "Sky News",
-   "published": "2026-12-26T04:55:00Z",
-   "summary": "At least 17 ​people have been killed in landslides triggered by ‌heavy rain in northern Ecuador, authorities have said.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912"
-  },
-  {
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
    "source": "CBC News",
    "published": "2026-12-25T20:41:35Z",
    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
    "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B"
-  },
-  {
-   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
-   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-   "source": "NBC News",
-   "published": "2026-12-25T20:06:18Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -1528,9 +1527,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T10:18:02Z",
+ "hazardsAt": "2026-12-26T10:33:53Z",
  "warnings": [],
- "checked": "2026-12-26T10:18:02Z",
+ "checked": "2026-12-26T10:33:53Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
