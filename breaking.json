@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:33:53Z",
+ "updated": "2026-12-26T10:49:40Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -7,6 +7,17 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T23:53:04Z",
    "summary": ""
+  },
+  {
+   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919395",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T10:43:15Z",
+   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
@@ -44,6 +55,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
+   "url": "https://www.jpost.com/international/article-919385",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T01:32:38Z",
+   "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
   },
   {
    "title": "Boko Haram attack kills 56 Chadian soldiers, wounds 145 near Niger border",
@@ -89,28 +108,28 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
-   "url": "https://www.jpost.com/international/article-919385",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T01:32:38Z",
-   "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Populist leaders are more likely to threaten military force, Israeli-led study finds",
-   "url": "https://www.jpost.com/science/article-919276",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T05:54:15Z",
-   "summary": "Instead of being a single fixed ideology, populism is a political strategy that can span left-wing, right-wing, or centrist movements – and it can function in both democratic and authoritarian ways.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2565,w_3890/752219"
   }
  ],
  "world": [
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "source": "BBC News",
+   "published": "2026-12-26T08:34:20Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+   "source": "ABC News",
+   "published": "2026-12-26T10:13:23Z",
+   "summary": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people",
+   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+  },
   {
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
@@ -121,14 +140,6 @@
    "also": [
     "NPR"
    ]
-  },
-  {
-   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
-   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
-   "source": "ABC News",
-   "published": "2026-12-26T10:13:23Z",
-   "summary": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
@@ -169,14 +180,6 @@
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
   },
   {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "source": "BBC News",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
-  },
-  {
    "title": "Landslides in South America kill dozens",
    "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
    "source": "Sky News",
@@ -193,20 +196,20 @@
    "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
-   "title": "Ukrainian mother determined to keep holiday spirit despite war",
-   "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-   "source": "CBS News",
-   "published": "2026-12-26T05:15:20Z",
-   "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg"
-  },
-  {
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
    "source": "CBC News",
    "published": "2026-12-25T20:41:35Z",
    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
    "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B"
+  },
+  {
+   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "source": "NBC News",
+   "published": "2026-12-25T20:06:18Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -315,6 +318,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
   },
   {
+   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919395",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T10:43:15Z",
+   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410"
+  },
+  {
    "title": "Iran: Victims without justice one year after protests",
    "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
    "source": "DW",
@@ -378,19 +389,12 @@
    "summary": ""
   },
   {
-   "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
-   "url": "https://www.jpost.com/israel-news/article-919333",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T23:01:37Z",
-   "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government protests.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631"
-  },
-  {
-   "title": "Macron condemns Iran’s ‘hostile actions’ against France in call with Pezeshkian",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHVzWEZCR3RpYVdIMmV6eUVkaVZDOW80QUNQRFp0VFlLcGJrZThvbTdlU1VwbDNNWVQzVWJpV1VMT1JDYXB1Z2NmdkZ6c3F6dndLa2ZzZGxFcUJ4UWhRUFdGZmNWYWNOVDNBekFDZ0ppVWNpY3pyS1dXUWZoMWtzOEhIZU5HNHkxLThsck9qZHpDN0RYZl9yMGdubXFtcWNXcnNnVTY5cnBhNHVITFZVUjZmRVJaMUtXdkJKNkFpc0VJXzZ5M2VRUNIBzgFBVV95cUxQQ0dGMjhlYUJ5Szg0eHRmdGVsejJ2UlRhT1R3X2U1bnVfYWdrekpvc2Z2aTlmZ3BOX0ZGX3Vjc0FDRXRES210bC1oRkl4dHg1YU1xZ3RRaFowT3gwWDY1bTA5VnR4QXByXzhwM3BkSDVXaW52Vm85Zndjei01MUZMZnQ2bXFqNmxnUE04Q0Vpd3BhSzcxTUw2YmRNWmltaFVWSHgwekhOLXd0YVhidTQwd0hDYWVfZTNtNGU3RE5tdnVUblFUdG94OFNvd1JGdw",
-   "source": "Al Arabiya",
-   "published": "2026-12-24T13:48:00Z",
-   "summary": ""
+   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+   "source": "CBC News",
+   "published": "2026-12-23T01:08:56Z",
+   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
   },
   {
    "title": "Why are Iran's top universities slipping in the rankings?",
@@ -401,6 +405,13 @@
   }
  ],
  "saudi": [
+  {
+   "title": "Saudi Arabia Latest and Breaking News",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
+   "source": "Al Arabiya",
+   "published": "2026-12-26T09:05:41Z",
+   "summary": ""
+  },
   {
    "title": "Gulf, Arab states condemn drone attacks on Kuwait",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGhIWGo2VmFCcHdqZnNKU0JVLUNQTENKb2FnRURxMXBZTnF2bU0tdTFoaUEwOGxqNFE1WVFRUEFXTWxxWU1kTVdsUDZnU2ZkSWt5d21jdEwzMVdsTTBCenRLTmVXUzNaQkZsb1dYbWlmTVFrR3JSNko2ZUV3eExyaG44djlqQ0dVYVMyUGRTWWxCcnpxYXZKenR3",
@@ -454,13 +465,6 @@
    "summary": ""
   },
   {
-   "title": "Saudi Arabia Latest and Breaking News",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
-   "source": "Al Arabiya",
-   "published": "2026-12-25T08:27:31Z",
-   "summary": ""
-  },
-  {
    "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3",
    "source": "NBC News",
@@ -483,6 +487,20 @@
    "published": "2026-12-25T21:23:10Z",
    "summary": "Trinidad and Tobago withdrew its diplomats from Cuba, citing fears of US military action against the island.",
    "image": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg"
+  },
+  {
+   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919395",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T10:43:15Z",
+   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410",
+   "also": [
+    "Times of Israel",
+    "Al Arabiya",
+    "Arab News",
+    "NBC News"
+   ]
   },
   {
    "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
@@ -755,7 +773,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-26T01:43:32Z",
+   "published": "2026-12-26T02:34:04Z",
    "summary": ""
   },
   {
@@ -1527,9 +1545,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T10:33:53Z",
+ "hazardsAt": "2026-12-26T10:49:40Z",
  "warnings": [],
- "checked": "2026-12-26T10:33:53Z",
+ "checked": "2026-12-26T10:49:40Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
