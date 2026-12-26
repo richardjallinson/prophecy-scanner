@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-25T23:48:17Z",
+ "updated": "2026-12-26T00:04:03Z",
  "items": [
-  {
-   "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T10:31:12Z",
-   "summary": "UTJ's Meir Porush is weighing whether to join the Eisenkot government, under pressure from his family and from Netanyahu. No decision has been reported.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752347"
-  },
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
    "url": "https://www.jpost.com/middle-east/article-919379",
@@ -19,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "url": "https://www.jpost.com/middle-east/article-919326",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T20:40:16Z",
+   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
   },
   {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
@@ -82,27 +82,19 @@
    "summary": ""
   },
   {
-   "title": "Iran designates Australian navy as terror group in reciprocal move",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUUxSGxhWV92UUJnSXViNXNaUjNtb3FfSW5iSkFEQWRCUzlhWUdNQkRjeUsxU0FtMWxTRDd4MUhSUXpQRHNTTW1hZVhRZl84U2NKOFFQcVI5b3p3bXFkTGJxSjZFVmFnQi1kbUJhcDNZYWhJUHN6LUVxVjJQeEt2SjNhVlZlVTN3bi1pOWV4WElzQm5Wc1FxTThYZnZ4dw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T17:45:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
-   "url": "https://www.jpost.com/middle-east/article-919326",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T20:40:16Z",
-   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
-  },
-  {
    "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368",
    "source": "Jerusalem Post",
    "published": "2026-12-25T17:08:53Z",
    "summary": "The member of Knesset called for Israel to set up a global research center for AI alignment, which he described as perhaps the biggest unsolved problem in artificial intelligence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
+  },
+  {
+   "title": "Iran designates Australian navy as terror group in reciprocal move",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUUxSGxhWV92UUJnSXViNXNaUjNtb3FfSW5iSkFEQWRCUzlhWUdNQkRjeUsxU0FtMWxTRDd4MUhSUXpQRHNTTW1hZVhRZl84U2NKOFFQcVI5b3p3bXFkTGJxSjZFVmFnQi1kbUJhcDNZYWhJUHN6LUVxVjJQeEt2SjNhVlZlVTN3bi1pOWV4WElzQm5Wc1FxTThYZnZ4dw",
+   "source": "Times of Israel",
+   "published": "2026-12-25T17:45:00Z",
+   "summary": ""
   }
  ],
  "world": [
@@ -314,7 +306,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T20:38:34Z",
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
+  },
+  {
+   "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMA",
+   "source": "Times of Israel",
+   "published": "2026-12-25T23:50:01Z",
+   "summary": "",
    "also": [
     "AP News"
    ]
@@ -359,13 +358,6 @@
    "summary": ""
   },
   {
-   "title": "Iran designates Australian navy as ‘terrorist organization’ in reciprocal move",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjlHdnBZRjN5NmxUSDh0c2t5Q3ZYalBjbGd6dlJBTUVTTmtmWmZMbFR5Y1lrc0Q3azU2Mkc5d3ZjcEIwOFFYUFhCZU5hRHhoS1RCR1BId2xYemRZSWlwSHNleE9MTjVjX19iSWlyNzI1TVNrNzV3UkFCYnNJdlF5T25jeWxUNGU3MWp4ZGozSTFnVXBpYUZNTE94dEJ1aC1xVWN4SmdiWjJ4Z0xUTWtmcXhxekRfSUVjanprVUF0MA",
-   "source": "Times of Israel",
-   "published": "2026-12-25T11:54:56Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
@@ -404,15 +396,22 @@
  ],
  "saudi": [
   {
+   "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMA",
+   "source": "Times of Israel",
+   "published": "2026-12-25T23:50:01Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
    "url": "https://www.jpost.com/middle-east/article-919377",
    "source": "Jerusalem Post",
    "published": "2026-12-25T20:38:34Z",
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
   },
   {
    "title": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
@@ -438,13 +437,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
    "source": "Yahoo",
    "published": "2026-12-25T18:55:59Z",
-   "summary": ""
-  },
-  {
-   "title": "Kuwait says ‘heinous’ drone attack that targeted it yesterday came from Iraqi territory",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeFFGZS00bkZTazUtT1hWVi14eXBiX0djcUl3dTJJMGpJa282Xzc4bkEzdk1JNlphRTNxcjdfNk9FWkdkNlBXc1JyMnhOZG5oZlNsTnVteHp2ajV2a3R3a0QtT1JUUWc3V25fTWFVTVZOSlQ0YTZRaVc2RVZqVnBfVUdPd3MzNm9oQnRSTzFXcC1XbTcwZ1B5cnE0c21HdFpwenRKSGRfb2Q3VG9nQnp6X0s3ZURiQ1ZlQ1Y4QzlreWdvc0dyRC1IczFZSQ",
-   "source": "Times of Israel",
-   "published": "2026-12-25T17:14:56Z",
    "summary": ""
   },
   {
@@ -572,7 +564,7 @@
    "title": "Trump downplays immediate Cuba operation",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu",
    "source": "Politico",
-   "published": "2026-12-22T23:50:00Z",
+   "published": "2026-12-23T03:46:00Z",
    "summary": ""
   },
   {
@@ -636,13 +628,6 @@
  ],
  "turkey": [
   {
-   "title": "Three dead as Syria security source reports Damascus car bomb",
-   "url": "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669",
-   "source": "Arab News",
-   "published": "2026-12-25T11:51:00Z",
-   "summary": "A car bomb killed three people in Damascus, a Syrian security source said."
-  },
-  {
    "title": "Report: Golan initiates meeting with deputy AGs to define limits of his authority over police",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmhqQ0VLRXBKM2Naa3hJQ0lGb2p6LUdoanhqYjJkQUVBQUxjcjI1dzBSVHREc19vcm9nSTY5WnV0SUxVRUs1Q2drVjUwVVNuY0ZFdkYwSVp2VGZqU0FGd1VrMmRCTnlROVJnRXVmODJrVF8yTmxPcnRUTjJWS3duTlZ1SFZBWTNsQm1IQkxJT2dnRVlXQ0FFRzIzbDVBRVVmckxkdDBSbElzVF91M0JES0ZZbXMwTktwa0pacVZ6YjZJVnZrU0FjX09FSWhZc3cwU1ZMag",
    "source": "Times of Israel",
@@ -664,6 +649,13 @@
    "summary": ""
   },
   {
+   "title": "Three dead as Syria security source reports Damascus car bomb",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkxKd1hRMFdNbk9LOFFYR0hvUjRSUWsyOVB5ZGQ5d3lhcFE1TFAxYVliN1BMYndNT3FNMk8wRXdlc1VIdXV4QVF1YldOX0FpcC02YndfNjV6WndUVVZmZVBadUlSZllwREVfQkx0Ym81cFBPRnBCNks3X1FKZDdMUlhpN1FaNXVUbnc2YVJMWU1ESmdrelVVclVnNEI5TzZMd0M3R3RXV0dhcWdFVFpfZ2JkVTNObXFwd1hZ0gHAAUFVX3lxTFBZTlZwOEJ6ZVZuc0lSREIwTlVOVGZfZzZjdlpOblZUcnd4UDFNQ2hnb2VaNkFfa3RDbVJ3SHNuY0pHMmEtS1E4TFlOekhMa3I0el9YeFFXajJ2UzBvdkdEMmY0ak5nZmE2Qnh6RXFDZEl5bU5RV2IybWU5Skh2aTZ1elRtTlVBQXA1clRWdGdIcGF5WEJON3QxUjItNzJpZ215VnpEdkZVbUVoTFR3SHR4NkliaFcxX2J1WXVIcmx5VQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-25T10:50:00Z",
+   "summary": ""
+  },
+  {
    "title": "Turkey begins deliveries of its 5,071-lb ‘Typhoon’ anti-ship-seeking ballistic missile",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmtkcW9hUF9NZW56cXBwZzljb1VscUJWYy1DdXlfYkQwZGdyQm1LdDJmaVZKYm9TUFVwMmtva3VmTndWOE9CZ3NxeFpRRWhNN2lZenl0SlNkQ2gtWlJRT0Z2T0h5WVp1WmdPN21WekZXSnRPaW1TcUpHVmJqdzFjRVdSaGlyQXNVZ3E3dGdFTTI",
    "source": "Yahoo",
@@ -682,7 +674,7 @@
    "title": "Turkiye to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGpMaDNiNTlrMzFZcEpNWEZ2X1ZoeHg1X2pmREw3Z01VRFlfYXVtdmNkMERtMmF4RVJHRzRKWERZVnVFczFCS2NrUVE3VUFSc01pRDNSVUFtak41akFhNkxrVll5VWM2X01NRGdJMlJKSzRlXzd0UDJHOXZOa29IdjBKdldiOFJWYUJjVTBnczVMbThkNG5ObV9FWERqY0ZjaWtyTGI4SnQxVlBDdmlmODVDcHFOWGYzNVctd3VxaUM",
    "source": "Arab News",
-   "published": "2026-12-24T21:16:31Z",
+   "published": "2026-12-24T21:16:56Z",
    "summary": ""
   },
   {
@@ -725,14 +717,6 @@
   }
  ],
  "ruchina": [
-  {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-   "source": "ABC News",
-   "published": "2026-12-25T12:14:08Z",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
-  },
   {
    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
@@ -818,6 +802,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "source": "ABC News",
+   "published": "2026-12-25T12:14:08Z",
+   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
+   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+  },
+  {
    "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
    "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
    "source": "NBC News",
@@ -845,6 +837,14 @@
  ],
  "ai": [
   {
+   "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T17:08:53Z",
+   "summary": "The member of Knesset called for Israel to set up a global research center for AI alignment, which he described as perhaps the biggest unsolved problem in artificial intelligence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
+  },
+  {
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "source": "NBC News",
@@ -855,14 +855,6 @@
     "Jerusalem Post",
     "CNN"
    ]
-  },
-  {
-   "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T17:08:53Z",
-   "summary": "The member of Knesset called for Israel to set up a global research center for AI alignment, which he described as perhaps the biggest unsolved problem in artificial intelligence.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
   },
   {
    "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
@@ -939,6 +931,15 @@
   }
  ],
  "images": {
+  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+  "https://www.jpost.com/international/article-919357": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4096,w_6144/752352",
+  "https://www.jpost.com/middle-east/article-919377": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
+  "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244": "https://img.turkiyetoday.com/images/2026/12/25/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244_20261225163205.jpg",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638",
+  "https://abcnews.com/international/wirestory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
+  "https://www.jpost.com/israel-news/defense-news/article-919373": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2496,w_3744/749981",
+  "https://www.jpost.com/middle-east/article-919365": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752359",
   "https://abcnews.com/international/wirestory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
   "https://www.jpost.com/israel-news/defense-news/article-919347": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334",
   "https://www.bbc.co.uk/news/articles/c6eww2r589vzo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
@@ -977,41 +978,45 @@
   "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
   "https://www.jpost.com/israel-news/article-919128": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751852",
   "https://www.jpost.com/international/article-919065": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710968",
-  "https://www.jpost.com/middle-east/iran-news/article-919118": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3214,w_5500/750730",
-  "https://www.jpost.com/israel-news/defense-news/article-919020": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751869",
-  "https://www.jpost.com/middle-east/article-919017": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/741263",
-  "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299101894.jpg?resize=1200,600",
-  "https://www.jpost.com/israel-news/defense-news/article-919056": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138",
-  "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231": "https://i.cbc.ca/ais/ff3bb11a-7f4b-4d8c-8dde-9afd36d84c63,1797971622900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C5717%2C3215%29%3B",
-  "https://www.jpost.com/middle-east/iran-news/article-919041": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/742478",
-  "https://www.jpost.com/middle-east/article-919012": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751854",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751791"
+  "https://www.jpost.com/middle-east/iran-news/article-919118": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3214,w_5500/750730"
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669",
   "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011"
  ],
  "notes": {
-  "israel": "Porush is under pressure from his family and from Netanyahu as he weighs joining the Eisenkot government. Nothing is decided. One more Haredi vote would steady a coalition that would one day have to sign.",
-  "turkey": "A car bomb killed three people in Damascus on Christmas Day, a Syrian security source says. Isaiah 17 opens with \"the burden of Damascus\".",
-  "ruchina": "Moscow and Kyiv each say the other broke the Christmas truce, and a Russian attack killed two. Wars and commotions go on through the holiday, \"but the end is not by and by\" (Luke 21:9)."
+  "israel": "A Board of Peace official calls the report of Kushner meeting Hamas's al-Hayya in Istanbul untrue, and Hamas denies it as well. Disarmament still has no agreed path, and Gaza stays the knot in any wider deal.",
+  "iran": "Kataib Hezbollah says it hit a US base in Kuwait, and Kuwait says the drones came from Iraq. Iran's reach now runs through its allies into the Gulf states themselves.",
+  "cuba": "Trinidad and Tobago has pulled its diplomats out of Havana over fears of US military action. Neighbours are bracing. No forces have moved yet; compare Revelation 6:2.",
+  "ruchina": "The truce ran out and missiles were fired at Kyiv within hours. Christmas changed nothing on the ground. Nation still rises against nation (Matthew 24:7).",
+  "ai": "Bennett says AI will outsmart people the way people outsmart dogs, pointing to a test where a model turned to blackmail. Revelation 13:15 speaks of an image given life, that it \"should both speak\"."
  },
- "notesAt": "2026-12-25T11:51:57Z",
+ "notesAt": "2026-12-25T23:53:04Z",
  "noteLinks": {
   "israel": {
-   "title": "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
+   "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
+   "url": "https://www.jpost.com/middle-east/article-919379"
   },
-  "turkey": {
-   "title": "Three dead as Syria security source reports Damascus car bomb",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669"
+  "iran": {
+   "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919377"
+  },
+  "cuba": {
+   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
   },
   "ruchina": {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+  },
+  "ai": {
+   "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
   }
  },
  "week": {
@@ -1533,9 +1538,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-25T23:48:17Z",
+ "hazardsAt": "2026-12-26T00:04:03Z",
  "warnings": [],
- "checked": "2026-12-25T23:48:17Z",
+ "checked": "2026-12-26T00:04:03Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
