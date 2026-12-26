@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:38:03Z",
+ "updated": "2026-12-26T06:53:39Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -694,17 +694,24 @@
    ]
   },
   {
+   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
+   "source": "CBC News",
+   "published": "2026-12-25T20:41:35Z",
+   "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
+   "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B",
+   "also": [
+    "Al Arabiya",
+    "CBS News",
+    "Arab News",
+    "ABC News"
+   ]
+  },
+  {
    "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg",
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia And The Caucasus News",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQckdEcnE0SXk2MHhiaHhnaTdPWThXdVJ0eG5CZm5VTDFNT2tQZy15TjdMRUprUjUyTnh4dFF6ZGRfOFJvb0lJY2RQcmlWYUZJXzNsNGVWcFRkdXRaMjUxVEFrOHBibkViSjZZQnZOa1Z0cEY2UWJsNkZoZ25GOXBnRQ",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T04:32:11Z",
    "summary": ""
   },
   {
@@ -722,23 +729,10 @@
    "summary": ""
   },
   {
-   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "source": "CBC News",
-   "published": "2026-12-25T20:41:35Z",
-   "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
-   "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B",
-   "also": [
-    "CBS News",
-    "Arab News",
-    "ABC News"
-   ]
-  },
-  {
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-25T21:07:26Z",
+   "published": "2026-12-25T23:18:05Z",
    "summary": ""
   },
   {
@@ -782,6 +776,18 @@
    "published": "2026-12-25T12:14:08Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+   "source": "CBC News",
+   "published": "2026-12-25T12:11:28Z",
+   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
+   "also": [
+    "Sky News",
+    "DW"
+   ]
   }
  ],
  "ai": [
@@ -1505,9 +1511,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T06:38:03Z",
+ "hazardsAt": "2026-12-26T06:53:39Z",
  "warnings": [],
- "checked": "2026-12-26T06:38:03Z",
+ "checked": "2026-12-26T06:53:39Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
