@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:37:12Z",
+ "updated": "2026-12-26T23:52:45Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -57,7 +57,7 @@
    "title": "Ofer Winter, whose right-wing party failed after Netanyahu's attacks, joins anti-government rally",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbGM2cEM1X3lBUmRveFdEUGJadjhnakNUclp1MHRtUC1saWhRcGF4QlA0V2NJRDJfd1FNbXRnT0xYbi1NOTdlaXktc0lvdmRGX3A5Rmh2YTIzWHNodHlTWTk5aWpob2RLbjZDQkNYWlR5NlIzRFVBLXVaYUVOTHhXb3RhZ0VkbmtfSGhnSFVac2NoOTYxUGNHODVjclVfdjBJWkpVcDc4YWFOX0VyWU5Qczg2M1N3VUVOM21ZUkVORHpTa3JMYW9oTWNZYnhqSzh0bEsySjN5ZXBJcm9vZ09haw",
    "source": "Times of Israel",
-   "published": "2026-12-26T20:35:03Z",
+   "published": "2026-12-26T20:29:00Z",
    "summary": ""
   },
   {
@@ -111,10 +111,10 @@
  ],
  "world": [
   {
-   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
    "source": "BBC News",
-   "published": "2026-12-26T23:19:31Z",
+   "published": "2026-12-26T23:50:12Z",
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
   },
@@ -216,6 +216,14 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
+   "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+   "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+   "source": "NBC News",
+   "published": "2026-12-26T23:35:44Z",
+   "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251211-Lincoln-Memorial-Promenade-rendering-vsb-2151-033e99.jpg"
+  },
+  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
@@ -262,14 +270,6 @@
    "published": "2026-12-26T00:40:51Z",
    "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/600201f9-4029-4ace-9c77-b5ea80cb59e4/thumbnail/1200x630/fb341b9cbac58f3f1516b0081b8af309/cbsn-fusion-trump-marks-christmas-with-holiday-greetings-and-political-grievances-thumbnail.jpg"
-  },
-  {
-   "title": "New law on Epstein files sparks fight between Democrats and DOJ",
-   "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
-   "source": "NBC News",
-   "published": "2026-12-25T19:59:01Z",
-   "summary": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-robert-garcia-Stanley-Woodward-vl-233p-2d9424.jpg"
   },
   {
    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -405,7 +405,7 @@
    "title": "In Dubai, a Shark Tank-style contest feeds return of Israeli-Palestinian synergy",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjVSSl9zNUdzay1JT2dSUzFlcUNlWVNRVjRLU0owQUFyVHVFRHpzUXhUWk5BbXdzblozUTFXeTR6dXNjZWZ1dEg3T2dtSDVwZ0Zrd0s4R2tVLXRCZTlaeFJ6QUlOVG9uZlpGLWdKOUVNSmdRSkEyWVZoRjFjdUpOYUxVSUk2eXFqT3Fla3dfc1hiTWRZc2NvbXZkbkpOZzN2eDl5bU5yZVBnS1UxNUNN",
    "source": "Times of Israel",
-   "published": "2026-12-26T14:08:58Z",
+   "published": "2026-12-26T13:59:00Z",
    "summary": ""
   },
   {
@@ -423,8 +423,7 @@
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
    "also": [
-    "Al Arabiya",
-    "Times of Israel"
+    "Al Arabiya"
    ]
   },
   {
@@ -477,9 +476,9 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
     "Yahoo News",
+    "Yahoo",
     "Jerusalem Post",
-    "Times of Israel",
-    "Al Arabiya"
+    "Times of Israel"
    ]
   },
   {
@@ -489,16 +488,6 @@
    "published": "2026-12-26T17:10:46Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Bannon on possible Cuba operation: ‘MAGA supporters have seen enough wars’",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2pUcUE3T2FiTlp5Rm5xb2FWRmdIUjR1MTJtbjBHUEE1UFhQRVlFa29oNEl6RjQxdmNFYkU2S2xOSEZrbVF0MG5SN3BiSXh2TGhoM3FQTi1uZVNUdG1Bb0JENmFYN1FaNGgySGRXMjhWTnVCeEpjS3NQZFpiWlFxNG5JVzAwWEg2bFRsOWR2aEpTM2tLcEw2eU9abw",
-   "source": "Yahoo",
-   "published": "2026-12-26T21:14:55Z",
-   "summary": "",
-   "also": [
-    "Politico"
-   ]
   },
   {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -520,6 +509,13 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1BrVEFGUWtkLXdMMnJhenBUMGhyMUtSMHJXNHVTWDlVeHIxLTI2TEl0VVFqS044Q3BZdjFiVklYdUYtV1dvUEY4S19oRGh1djVpbkJPLVJKcW1MdWNGRm9tU3h3YjBYaENwNXBwOHZIb014N3RSXzFORjZNWjJIbExqX2stOUtia0k2aGRfZlhhQUZwazM0b1RtMkdKX3QxN1lhcHhtSTNsUVdjQUFqX3RtZFByUQ",
    "source": "NBC News",
    "published": "2026-12-24T23:24:40Z",
+   "summary": ""
+  },
+  {
+   "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs",
+   "source": "Politico",
+   "published": "2026-12-24T18:39:00Z",
    "summary": ""
   }
  ],
@@ -758,11 +754,15 @@
    ]
   },
   {
-   "title": "One Bot Proposes To Another The Same Day Texas Senator Files Bill To Ban AI Marriage",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWpycWVvSklhVUhCc2pqTXRfZW5WeUhUTkxiMzB5aEwtS1VEOC1ETFRNaU03dmZla1ZsZjZqbDRES1NsX3dVbmFJR2tZYkhPb1k0ZGRyQk1RekJfY2YyRlJoaWlNbk43ZlE5UnFUczFzU3R4eU41dE1mXzRRbW82bWMxN0NOWHpwN3FWR2xkendXZ3c",
-   "source": "Yahoo",
-   "published": "2026-12-26T20:00:18Z",
-   "summary": ""
+   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+   "source": "CBS News",
+   "published": "2026-12-25T14:19:27Z",
+   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
+   "also": [
+    "Yahoo"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
   },
   {
    "title": "Abu Dhabi AI firm to expand into North American sports market",
@@ -817,18 +817,17 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
   {
-   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-   "source": "CBS News",
-   "published": "2026-12-25T14:19:27Z",
-   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
-  },
-  {
    "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczlXZUJIS2loamZNcjR3aVlXNWw5VjJ2VEg5Z2dQV0NlWVFZQVVXY0w0SGdsV0h1Q1puamE2eVR0endmclFfWC1uN2kwaDlmOWs4YXVSTUdiVU85d1BadUYwREtjdlRxbGtjLVpGYV8zS2VwYUpqYmkwZ2RnMmRRZ2ZJNkt2T1E",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T15:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T11:23:20Z",
    "summary": ""
   }
  ],
@@ -1435,13 +1434,13 @@
   {
    "id": "unrest-84320a422a52",
    "category": "Unrest",
-   "headline": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+   "headline": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-26T23:19:31Z",
-   "from": "2026-12-26T23:19:31Z",
+   "at": "2026-12-26T23:50:12Z",
+   "from": "2026-12-26T23:50:12Z",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
    "source": "BBC News (live)"
   },
@@ -1472,9 +1471,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T23:37:12Z",
+ "hazardsAt": "2026-12-26T23:52:45Z",
  "warnings": [],
- "checked": "2026-12-26T23:37:12Z",
+ "checked": "2026-12-26T23:52:45Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
