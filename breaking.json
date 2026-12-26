@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:09:33Z",
+ "updated": "2026-12-26T18:25:08Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-26T11:51:00Z",
    "summary": ""
+  },
+  {
+   "title": "Shin Bet arrests West Bank resident suspected of attempting to harm 'symbol of government'",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919359",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T13:50:49Z",
+   "summary": "The suspect is being held at a Shin Bet detention facility and is being denied a meeting with a lawyer. The detention was extended by about 10 days.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/752355"
   },
   {
    "title": "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
@@ -101,25 +109,19 @@
    "published": "2026-12-26T06:25:46Z",
    "summary": "Protests against Eisenkot's government will resume on Saturday after a week of violent clashes, death threats against MKs, and attacks on Arab Israelis.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3024,w_4032/752421"
-  },
-  {
-   "title": "Iran FM urges all parties in Iraq to exercise ‘restraint’ amid threats from Tehran-backed group",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDV5X013b3FtNV9ob1BHalFhNG5Ia3pOMkx5SXB6dUVBMzI2dVc1WWRlT2s1cFBkQnlJUVRDM1ZodjVCTHZMckR4bjRVRnVZWVJXQ1BpaXlCZVNlV2dpM2I1WTFpTW1HZnBOS21TanNENTVKTlJkQVRqMTNkN1pyTHVVZ2taMjVmdUxKb0hPa1pIWndnRWVNdjNXYjhGdkJvS2t4WlZTYjBwRzFMNFdDNVE1WUFYNU5qOFg4NkpneWlMUzdwemxYcXNhVDNYb0ljSk9IaXZB",
-   "source": "Times of Israel",
-   "published": "2026-12-26T14:43:10Z",
-   "summary": ""
   }
  ],
  "world": [
   {
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "source": "NPR",
-   "published": "2026-12-26T17:13:16Z",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+   "source": "BBC News",
+   "published": "2026-12-26T18:18:43Z",
+   "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
    "also": [
-    "ABC News"
+    "ABC News",
+    "CBS News"
    ]
   },
   {
@@ -138,23 +140,23 @@
    "summary": ""
   },
   {
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR",
+   "published": "2026-12-26T17:13:16Z",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "also": [
+    "ABC News"
+   ]
+  },
+  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
    "published": "2026-12-26T17:10:46Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-   "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
-   "source": "ABC News",
-   "published": "2026-12-26T17:03:51Z",
-   "summary": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event",
-   "image": "https://s.abcnews.com/images/International/wirestory_687c1dbfe11a9c975ba1b5fa7f575d1b_16x9_1600.jpg",
-   "also": [
-    "CBS News"
-   ]
   },
   {
    "title": "Busy beavers protect a London tube station from floodwaters",
@@ -165,12 +167,11 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/f11f4f49-a443-44f4-a895-8f259486cd4b/thumbnail/1200x630/78e4bab5e474ac4cd4c675322fb894c7/cbsn-fusion-busy-beavers-protect-a-london-tube-station-from-floodwaters-thumbnail.jpg"
   },
   {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-   "source": "BBC News",
-   "published": "2026-12-26T16:48:08Z",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+   "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF",
+   "source": "AP News",
+   "published": "2026-12-26T17:32:20Z",
+   "summary": ""
   },
   {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
@@ -215,12 +216,12 @@
  ],
  "trump": [
   {
-   "title": "Ahead of 2028, Vance navigates the VP trap",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "source": "NPR",
-   "published": "2026-12-26T10:00:00Z",
-   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg"
+   "title": "12/26: CBS Saturday Morning",
+   "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+   "source": "CBS News",
+   "published": "2026-12-26T14:00:00Z",
+   "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/59fabd6c-6280-44fc-ad48-c0b475258eb9/thumbnail/1200x630/91ea78040ec5fc9004e15d2fc48d8477/thumb-xmas-ukraine-window-broken.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -237,6 +238,14 @@
    "published": "2026-12-19T12:00:00Z",
    "summary": "He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest.",
    "image": "https://static.politico.com/fb/1a/2976fb0744d1b15f26a4d66058b8/vance-192-9.jpg"
+  },
+  {
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "source": "NPR",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg"
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -269,14 +278,6 @@
    "published": "2026-12-25T18:31:56Z",
    "summary": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-donald-trump-vl-1245p-3b5f4b.jpg"
-  },
-  {
-   "title": "Trump says he will sign export controls bill into law",
-   "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-   "source": "CBS News",
-   "published": "2026-12-25T02:09:17Z",
-   "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/b2f82bcd-04dc-4089-8d9c-a3755ab3fd99/thumbnail/1200x630g2/71d9880456566c5dfc7102e0dd14bcf2/gettyimages-2310644219.jpg"
   },
   {
    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -320,10 +321,17 @@
    "summary": ""
   },
   {
+   "title": "Opinion - End the economic war on Iran too",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHljRnhYUXZkUTRhQ3p3VWJMS0NrMC1UT05oVDFUanlYRE5vRG42dEhMc0M2bFI4TmtlQ28weDJNdFBhazVYRkJmNGtaY3hON0MwSEt5bFpFaV9lMjdxdkh1U1pNLTBIbnVlRThkR18xTzZFQ3V1X2txckZZMG5hR2xyUUVsU0RXaExUSE5Eb0FoNXc",
+   "source": "Yahoo",
+   "published": "2026-12-26T16:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran FM urges all parties in Iraq to exercise ‘restraint’ amid threats from Tehran-backed group",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDV5X013b3FtNV9ob1BHalFhNG5Ia3pOMkx5SXB6dUVBMzI2dVc1WWRlT2s1cFBkQnlJUVRDM1ZodjVCTHZMckR4bjRVRnVZWVJXQ1BpaXlCZVNlV2dpM2I1WTFpTW1HZnBOS21TanNENTVKTlJkQVRqMTNkN1pyTHVVZ2taMjVmdUxKb0hPa1pIWndnRWVNdjNXYjhGdkJvS2t4WlZTYjBwRzFMNFdDNVE1WUFYNU5qOFg4NkpneWlMUzdwemxYcXNhVDNYb0ljSk9IaXZB",
    "source": "Times of Israel",
-   "published": "2026-12-26T14:43:10Z",
+   "published": "2026-12-26T15:05:03Z",
    "summary": ""
   },
   {
@@ -355,13 +363,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFBWR19wVmRxUEkwM0lJYWZXMXBialU4ZFBKTUc3ZTBLMmdqalVlTHlORUZLQUhwQVpMNVJfMDlYeVQ1Z2o0b3VFQl9jTEg4UE9WX1Nwa2xEc2JOdkdEeHhEcjJGZGZmcjdiWFQ2SV90bTctTUc0d1RIMmRfY2stcjZGX2t6WHdsTWhwMVZnbDJTQ2hSRUFWX0s2ZDBiQ2pnd0E",
    "source": "Yahoo",
    "published": "2026-12-26T01:09:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran Threatens US AI Investments in Christmas Message",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSTJ5UXV5TGI0QUViNkF5VUp3RUc0c0kwald2aUJ6S21KUWw3bnVNNTBzdzUxbHBpaVZUNWV2OEk0SGNEX3BPeXhYV3hvYzBFZzVkTm9vUTl6RmVsZVc4V3NEQkJSelZBRGZRemliZTAtS2kzekFzZWVhX1hhb1V5SjR2aW9nWVVVb0RmdmZzRWdCSjU5QnlR",
-   "source": "Yahoo",
-   "published": "2026-12-25T21:13:26Z",
    "summary": ""
   },
   {
@@ -513,8 +514,8 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
-    "CBS News",
     "Yahoo",
+    "CBS News",
     "Jerusalem Post",
     "CNN"
    ]
@@ -1513,9 +1514,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T18:09:33Z",
+ "hazardsAt": "2026-12-26T18:25:08Z",
  "warnings": [],
- "checked": "2026-12-26T18:09:33Z",
+ "checked": "2026-12-26T18:25:08Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
