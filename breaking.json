@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:07:25Z",
+ "updated": "2026-12-26T01:23:11Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -11,6 +11,22 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Kyiv mayor says missiles struck city moments after Christmas ceasefire with Russia ended",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T01:03:38Z",
+   "summary": "The US military said on Friday that both countries had halted major long-range attacks during the ceasefire, though each country accused the other of violations.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3001,w_4500/752385"
+  },
+  {
+   "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
+   "url": "https://www.jpost.com/diaspora/article-919382",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T00:44:35Z",
+   "summary": "A Flock spokesperson told The Washington Post that the company stands against the misuse of its products to engage in surveillance of constitutionally protected activities.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
   },
   {
    "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
@@ -87,13 +103,6 @@
    "source": "Times of Israel",
    "published": "2026-12-25T19:17:00Z",
    "summary": ""
-  },
-  {
-   "title": "Iran designates Australian navy as terror group in reciprocal move",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUUxSGxhWV92UUJnSXViNXNaUjNtb3FfSW5iSkFEQWRCUzlhWUdNQkRjeUsxU0FtMWxTRDd4MUhSUXpQRHNTTW1hZVhRZl84U2NKOFFQcVI5b3p3bXFkTGJxSjZFVmFnQi1kbUJhcDNZYWhJUHN6LUVxVjJQeEt2SjNhVlZlVTN3bi1pOWV4WElzQm5Wc1FxTThYZnZ4dw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T17:45:00Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -109,6 +118,14 @@
    ]
   },
   {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T01:15:47Z",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+  },
+  {
    "title": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
    "url": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
    "source": "CBS News",
@@ -120,16 +137,8 @@
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-26T00:23:15Z",
+   "published": "2026-12-26T01:21:25Z",
    "summary": ""
-  },
-  {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-25T23:21:36Z",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
   },
   {
    "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
@@ -712,10 +721,11 @@
    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
-   "published": "2026-12-25T23:21:36Z",
+   "published": "2026-12-26T01:15:47Z",
    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
    "also": [
+    "Jerusalem Post",
     "NPR"
    ]
   },
@@ -834,6 +844,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
   },
   {
+   "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
+   "url": "https://www.jpost.com/diaspora/article-919382",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T00:44:35Z",
+   "summary": "A Flock spokesperson told The Washington Post that the company stands against the misuse of its products to engage in surveillance of constitutionally protected activities.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
+  },
+  {
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "source": "NBC News",
@@ -841,7 +859,6 @@
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
    "also": [
-    "Jerusalem Post",
     "CNN"
    ]
   },
@@ -910,17 +927,10 @@
    "published": "2026-12-22T01:29:00Z",
    "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
-  },
-  {
-   "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDVjTncyZmtjLUF1Rk9IbnRnenhoMXJIWS1pS1RxZWRoUUxIdnZwRER6MlpfdXRCLXM2ZzUyOFJxdkhZb0pLSnBFd2RNSFZSOVlHNm01eGRsUkE1SnJuRlAwejcyTTJNcGVhUk56ckJjVHdnalRNTVdVZE5pUnhLbnlWNEttd05FLXl1TWFUTXhvSEdL",
-   "source": "CBC News",
-   "published": "2026-12-24T19:02:46Z",
-   "summary": ""
   }
  ],
  "images": {
-  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
   "https://www.jpost.com/international/article-919357": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4096,w_6144/752352",
   "https://www.jpost.com/middle-east/article-919377": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
   "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244": "https://img.turkiyetoday.com/images/2026/12/25/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244_20261225163205.jpg",
@@ -1527,9 +1537,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T01:07:25Z",
+ "hazardsAt": "2026-12-26T01:23:11Z",
  "warnings": [],
- "checked": "2026-12-26T01:07:25Z",
+ "checked": "2026-12-26T01:23:11Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
