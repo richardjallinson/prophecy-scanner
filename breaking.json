@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:55:51Z",
+ "updated": "2026-12-26T13:11:36Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -48,13 +48,6 @@
    ]
   },
   {
-   "title": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ",
-   "source": "Times of Israel",
-   "published": "2026-12-26T11:05:03Z",
-   "summary": ""
-  },
-  {
    "title": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919394",
    "source": "Jerusalem Post",
@@ -64,6 +57,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ",
+   "source": "Times of Israel",
+   "published": "2026-12-26T10:25:38Z",
+   "summary": ""
   },
   {
    "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
@@ -123,6 +123,17 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "also": [
+    "NBC News"
+   ]
+  },
+  {
    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
    "source": "NPR",
@@ -147,45 +158,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
   },
   {
-   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-   "source": "NBC News",
-   "published": "2026-12-26T11:17:02Z",
-   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg",
-   "also": [
-    "BBC News"
-   ]
-  },
-  {
-   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "published": "2026-12-26T11:15:34Z",
-   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
-  },
-  {
-   "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3",
-   "source": "AP News",
-   "published": "2026-12-26T11:48:00Z",
-   "summary": ""
-  },
-  {
    "title": "Far right in power: How Europe's parties compare to AfD",
    "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
    "source": "DW",
    "published": "2026-12-26T10:58:00Z",
    "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
    "image": "https://static.dw.com/image/80248429_6.jpg"
-  },
-  {
-   "title": "World News: Top & Breaking World News Today",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PRFY2SmRjOGtzcEdoNlUzaU5aR2c4MnhydnlTTm9ZR3lOaEFNbzVhZGd3Zmh2S0IySTVERXRBX3pfTjA",
-   "source": "AP News",
-   "published": "2026-12-26T11:36:01Z",
-   "summary": ""
   },
   {
    "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
@@ -205,6 +183,22 @@
    "published": "2026-12-26T09:00:00Z",
    "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
+  },
+  {
+   "title": "Landslides in South America kill dozens",
+   "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+   "source": "Sky News",
+   "published": "2026-12-26T07:45:00Z",
+   "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
+  },
+  {
+   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "source": "NBC News",
+   "published": "2026-12-25T20:06:18Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -477,9 +471,9 @@
    "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
    "also": [
+    "CNN",
     "Times of Israel",
     "Al Arabiya",
-    "CNN",
     "Yahoo"
    ]
   },
@@ -515,13 +509,6 @@
    "published": "2026-12-25T14:55:53Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Cubans face anxious Christmas amid US pressure",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
-   "source": "CNN",
-   "published": "2026-12-25T15:02:00Z",
-   "summary": ""
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -669,13 +656,6 @@
    "also": [
     "Arab News"
    ]
-  },
-  {
-   "title": "Enes Kanter Freedom recalls the personal cost of speaking out against Turkey's Erdoğan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVBpZkRhUXZucHNHSVU1dG9ERFNXS1JienlGNUZrcHBSWXFrRVRoVmZ4V19raExMczFWUjBzZmdYNkZvYXRQSk1pVE5saGEzTkdRSFMxMFhEaGdYUFEzaWltdUF3emUzRlNqZGxOWUhEalZiQ19fN0JQQ1JpeVdGaDdzV2ZFMk9QWjd5eDdvLXNYR2Vl",
-   "source": "Yahoo",
-   "published": "2026-12-25T13:00:03Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -700,12 +680,19 @@
    "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
    "source": "NBC News",
    "published": "2026-12-26T11:17:02Z",
-   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg",
+   "summary": "Russia resumed heavy strikes on Ukraine as the two-day Christmas ceasefire ran out, after missiles were fired at Kyiv late Friday.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
+  },
+  {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
    "also": [
     "Yahoo",
-    "BBC News",
-    "CBC News"
+    "NBC News"
    ]
   },
   {
@@ -764,6 +751,13 @@
    "summary": ""
   },
   {
+   "title": "Putin Gets Brutal Christmas Rebuke From Neighbors",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWc0U0ROTzBWaHVDUEJzaWRZVGtMRzB4aWQ1ek81THhYOXpEOFkwam9tVC1ud3Jka0JabVBlSDZJc0M1M0JGSVJuT1NUeEVXQlRBWTZvZ3FVd3JpYWxnUHE2NjFTNlVPX2JTai11YWxFejlmREVvTGxkX3RWVExKeg",
+   "source": "Yahoo News",
+   "published": "2026-12-25T19:32:18Z",
+   "summary": ""
+  },
+  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
    "source": "DW",
@@ -785,22 +779,6 @@
    "published": "2026-12-25T14:01:20Z",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-   "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-   "source": "NBC News",
-   "published": "2026-12-25T13:59:48Z",
-   "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
-  },
-  {
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "source": "NPR",
-   "published": "2026-12-25T10:56:42Z",
-   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg"
   }
  ],
  "ai": [
@@ -1518,10 +1496,11 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T12:55:51Z",
+ "hazardsAt": "2026-12-26T13:11:36Z",
  "warnings": [],
- "checked": "2026-12-26T12:55:51Z",
+ "checked": "2026-12-26T13:11:36Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
