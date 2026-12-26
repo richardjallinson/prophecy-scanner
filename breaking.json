@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:15:31Z",
+ "updated": "2026-12-26T14:31:05Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -13,12 +13,31 @@
    ]
   },
   {
+   "title": "Former UNIFIL officer reflects on nearly 50 years of peacekeeping in Lebanon - exclusive",
+   "url": "https://www.jpost.com/middle-east/article-919402",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T14:13:25Z",
+   "summary": "Retired Irish Defence Forces senior officer Kevin McDonald discusses how the UN mission evolved, the challenges it faced, and the lessons that can be learned from its experience in southern Lebanon.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752238"
+  },
+  {
    "title": "Iran risks regional escalation as Iraq moves to dismantle its Kataib Hezbollah proxy - analysis",
    "url": "https://www.jpost.com/middle-east/article-919400",
    "source": "Jerusalem Post",
    "published": "2026-12-26T13:40:11Z",
    "summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3269,w_4904/752399"
+  },
+  {
+   "title": "Yemen's Houthis say they targeted two power stations in Riyadh as strikes kill seven in Taiz, Yemen",
+   "url": "https://www.jpost.com/middle-east/article-919401",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T13:30:06Z",
+   "summary": "Medical sources told Reuters that seven people were killed in a strike on a school in Yemen's central city of Taiz on Saturday.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752401",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "In Dubai, a Shark Tank-style contest feeds return of Israeli-Palestinian synergy",
@@ -34,17 +53,6 @@
    "published": "2026-12-25T11:42:53Z",
    "summary": "The Jewish human rights organization, Rabbis for Human Rights, said that settlers drove goats into a Palestinian greenhouse in Baytillu and pepper-sprayed a driver and an eight-year-old boy.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1536,w_2048/752356",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Yemen's Houthis say they targeted two power stations in Riyadh as strikes kill seven in Taiz, Yemen",
-   "url": "https://www.jpost.com/middle-east/article-919401",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T13:30:06Z",
-   "summary": "Medical sources told Reuters that seven people were killed in a strike on a school in Yemen's central city of Taiz on Saturday.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752401",
    "also": [
     "Times of Israel"
    ]
@@ -96,14 +104,6 @@
    "source": "Times of Israel",
    "published": "2026-12-26T10:25:38Z",
    "summary": ""
-  },
-  {
-   "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
-   "url": "https://www.jpost.com/middle-east/article-919393",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T09:33:29Z",
-   "summary": "Arabic news outlets report Friday clashes in Beirut, reopened roads, an airport website hack, and pre-Christmas unrest.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3887,w_5830/752396"
   }
  ],
  "world": [
@@ -127,6 +127,17 @@
    "published": "2026-12-26T10:13:23Z",
    "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 7,000, according to government figures.",
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "also": [
+    "NBC News"
+   ]
   },
   {
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -157,29 +168,11 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
   },
   {
-   "title": "Londoners spend Boxing Day on the River Thames, 1931",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZnFGc2tRT0xUaWl4X3FNUXdLWm5VX3loUzNtRjlGQV9xM05RcXBRTHU2RFo5YkZCOWhSN3BxY2Npdmt1VC0zNHVlbEw4QjlCc0tOY3FTQ2tQZU5ncWl5Ry01cFpGQlJfblNwd2pQN3R5RmJRUmdwSlA1dTlaT2N3bnJkN1R4ZDJCT2VsRkxoUFpRY3pwUnhYWi1xSERqeWRFYUluc01QcXJITlk4bUE",
-   "source": "AP News",
-   "published": "2026-12-26T14:02:00Z",
-   "summary": ""
-  },
-  {
    "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg",
    "source": "AP News",
    "published": "2026-12-26T13:56:00Z",
    "summary": ""
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-26T13:05:14Z",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "also": [
-    "NBC News"
-   ]
   },
   {
    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
@@ -212,6 +205,14 @@
    "published": "2026-12-26T07:45:00Z",
    "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
+  },
+  {
+   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "source": "NBC News",
+   "published": "2026-12-25T20:06:18Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -328,13 +329,6 @@
    "summary": ""
   },
   {
-   "title": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1hRcFZ6cDMtSjh1N2l1Yms2c2E4ck4zSExTZWxIX210YXc2dzRuM05CY280Uko4RjRQSS0tazRnVk5NamJMZURTWGZvWk5yTzU0bFo1eWVFM2VIVk9SYUFDRFpNYUN6ZVQwcUdvaVlnZFhXWDZ6eS1nMEFzbV9oYWhqbVJNSHpiR2VYRFYxVWswVUlqY3NZd3l1SjA1VDJkdEVMZUtCT0wxR09HWElUNEdLNFR1X056Q2FybGtSSmZXRTd1V2lsWUE1b1lRUGtINU1KM3FB",
-   "source": "Times of Israel",
-   "published": "2026-12-26T12:45:03Z",
-   "summary": ""
-  },
-  {
    "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
    "url": "https://www.jpost.com/middle-east/article-919395",
    "source": "Jerusalem Post",
@@ -358,13 +352,6 @@
    "summary": ""
   },
   {
-   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
-   "source": "AP News",
-   "published": "2026-12-25T20:41:00Z",
-   "summary": ""
-  },
-  {
    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUk0bFlLaldlWnZUazdWMlQ0OHRaQWx3TzNKaXRNQm9BVUI3dWtNRkJiUXh2UXlWWjhTV3A2NEZnR205ZjhsalRPWGFodGNGanYtam1YQXJQRm5RbldRSFY3NENMNjRheTBBaGtpM0otay0tS2dfMzJGZW9tQnE1ZEM4dmZZUS1NbGFOVXh3",
    "source": "Yahoo",
@@ -372,32 +359,39 @@
    "summary": ""
   },
   {
-   "title": "Iran designates the Australian Navy as a ‘terrorist organization’",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVlFRkYwOXFRUTR5QkhXcHFWbEpGMTl6TkJFQnVkUi0zRkZHemZoUkRfcGNjS0VpejJxa3hybFIwZE9RZGtidUM5VkRhc2NqX19uZ0R1dlBtQjhXSUdXbmZJbVF1YXpoN3NHMnBxT0V3eTFiZWJERlAteTR1MndIVkxySVhncmtKZkNlVXMwRnlHQWxvMUNYTFdiamZwVUFGcjFIVUd1eHMwWXpf",
-   "source": "Arab News",
-   "published": "2026-12-25T12:01:42Z",
-   "summary": ""
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T15:26:37Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "CBC News"
+   ]
   },
   {
-   "title": "Iran says facilitated Chinese ships’ passage through Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB",
-   "source": "Arab News",
-   "published": "2026-12-25T11:56:29Z",
-   "summary": ""
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
-   "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
-   "source": "AP News",
-   "published": "2026-12-25T02:10:00Z",
-   "summary": ""
+   "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+   "url": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+   "source": "NBC News",
+   "published": "2026-12-21T23:42:06Z",
+   "summary": "Protests crowd the streets of Israel as the country's new Prime Minister Gadi Eisenkot is set to meet with President Trump at Mar-a-Lago for the first time. U.S. Ambassador to Israel Mike Huckabee tells NBC News' Matt Bradley that he…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg"
   },
   {
-   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkF3RlB2aE5nS0tKdldnSk1rYmFLTVliOXBIQUVBQlduby03aGZFNU5ObzlkQUF2YnRmQVR3WS1MbE9pVXhnTnNmM09ObmtacTFXRmFDa3QzYXg3QVA1NThDUWRWUUs5OHJheVN2dVh5YXROWEwyN2x6LXd6VG8",
-   "source": "CNN",
-   "published": "2026-12-25T01:52:00Z",
-   "summary": ""
+   "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+   "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+   "source": "Sky News",
+   "published": "2026-12-21T16:51:00Z",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
   }
  ],
  "saudi": [
@@ -524,9 +518,6 @@
    "source": "CBS News",
    "published": "2026-12-25T23:17:09Z",
    "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
-   "also": [
-    "Yahoo"
-   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg"
   },
   {
@@ -711,6 +702,17 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "also": [
+    "NBC News"
+   ]
+  },
+  {
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
    "source": "BBC News",
@@ -725,17 +727,6 @@
    ]
   },
   {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-26T13:05:14Z",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "also": [
-    "NBC News"
-   ]
-  },
-  {
    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
    "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
    "source": "NPR",
@@ -744,8 +735,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
-    "Times of Israel",
-    "CNN"
+    "Times of Israel"
    ]
   },
   {
@@ -774,7 +764,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-26T06:10:12Z",
+   "published": "2026-12-26T05:19:41Z",
    "summary": ""
   },
   {
@@ -802,13 +792,6 @@
    "published": "2026-12-25T18:28:00Z",
    "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
    "image": "https://static.dw.com/image/79701498_6.jpg"
-  },
-  {
-   "title": "Russian government says new equipment at oil plants will boost fuel supply",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZm9WWExKRmZLMjRpU01VWWMzTjFBN2NaN3VTNWQ2NlhtSGtjNWs3a09EOEx5Y0QzOFBaMEwzSkJoOXFmeDhoRTZpQXJ0NWlJUmRSZHBFdFdjT21aTks0ZVQxWmN6VlNfamhha3l3UE1PaXFfU1d2ZFp4bDlEdmVhdHpTenZIcHhxZTZHclQ4dC1yczFYSDB4ZnUyLUxaR2w2cXJTczI5bGFDTVlUT1FCblEtYw",
-   "source": "Arab News",
-   "published": "2026-12-25T17:18:04Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -1523,10 +1506,14 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T14:15:31Z",
+ "hazardsAt": "2026-12-26T14:31:05Z",
  "warnings": [],
- "checked": "2026-12-26T14:15:31Z",
+ "checked": "2026-12-26T14:31:05Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
