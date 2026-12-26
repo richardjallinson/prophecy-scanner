@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:05:26Z",
+ "updated": "2026-12-26T11:21:15Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -7,6 +7,17 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T23:53:04Z",
    "summary": ""
+  },
+  {
+   "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919396",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T11:08:18Z",
+   "summary": "The military said the pair posed an immediate threat after approaching Israeli forces deployed under the ceasefire agreement, adding that troops acted immediately upon identification.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736215",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
@@ -97,17 +108,6 @@
    "source": "Times of Israel",
    "published": "2026-12-26T07:59:18Z",
    "summary": ""
-  },
-  {
-   "title": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T06:25:46Z",
-   "summary": "Protests against Eisenkot's government will resume on Saturday after a week of violent clashes, death threats against MKs, and attacks on Arab Israelis.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3677,w_5515/751668",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -122,6 +122,39 @@
     "CBS News",
     "BBC News"
    ]
+  },
+  {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "Far right in power: How Europe's parties compare to AfD",
+   "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
+   "source": "DW",
+   "published": "2026-12-26T10:58:00Z",
+   "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
+   "image": "https://static.dw.com/image/80248429_6.jpg"
+  },
+  {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-26T11:11:28Z",
+   "summary": ""
+  },
+  {
+   "title": "Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTBoSHpPWE5MZGdPZG9RLVkyWWtlc1BNZTE3cU04LTVaZzhjLUpFd05SQ2Uwajc3RFQ1Qk1ibUh1M2w2NnB5SHBoXzlmWFN5eHhWY1BUWi1VTi1pT0RYX0tMRFJ6U3dMelB1V2pjbTE1cHdjRFdMb0hxbExsTjJRY09WME9IcmFhQW5rUF8yaU9WNG0zVTNLdTZxbHdVWE0",
+   "source": "AP News",
+   "published": "2026-12-26T11:00:00Z",
+   "summary": ""
   },
   {
    "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
@@ -140,25 +173,7 @@
    "source": "ABC News",
    "published": "2026-12-26T10:12:12Z",
    "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "also": [
-    "NPR"
-   ]
-  },
-  {
-   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
-   "source": "DW",
-   "published": "2026-12-26T10:10:00Z",
-   "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-   "image": "https://static.dw.com/image/79659416_6.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-26T10:49:21Z",
-   "summary": ""
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -167,13 +182,6 @@
    "published": "2026-12-26T09:35:19Z",
    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
-  },
-  {
-   "title": "Europe News | Breaking European News Today",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
-   "source": "AP News",
-   "published": "2026-12-26T10:18:36Z",
-   "summary": ""
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -206,14 +214,6 @@
    "published": "2026-12-25T15:01:40Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
-  },
-  {
-   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-   "source": "Sky News",
-   "published": "2026-12-24T18:25:00Z",
-   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7441342.jpg?20261225142548"
   }
  ],
  "trump": [
@@ -410,13 +410,6 @@
  ],
  "saudi": [
   {
-   "title": "Saudi Arabia Latest and Breaking News",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T09:05:41Z",
-   "summary": ""
-  },
-  {
    "title": "Gulf, Arab states condemn drone attacks on Kuwait",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGhIWGo2VmFCcHdqZnNKU0JVLUNQTENKb2FnRURxMXBZTnF2bU0tdTFoaUEwOGxqNFE1WVFRUEFXTWxxWU1kTVdsUDZnU2ZkSWt5d21jdEwzMVdsTTBCenRLTmVXUzNaQkZsb1dYbWlmTVFrR3JSNko2ZUV3eExyaG44djlqQ0dVYVMyUGRTWWxCcnpxYXZKenR3",
    "source": "Arab News",
@@ -466,6 +459,13 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
    "source": "Yahoo",
    "published": "2026-12-25T18:55:59Z",
+   "summary": ""
+  },
+  {
+   "title": "Saudi Arabia Latest and Breaking News",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
+   "source": "Al Arabiya",
+   "published": "2026-12-25T08:27:31Z",
    "summary": ""
   },
   {
@@ -587,36 +587,12 @@
  ],
  "g7": [
   {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
-  },
-  {
-   "title": "As Vance weighs a 2028 run, it's Rubio generating G20 buzz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yU0hZQVN6V1BrcENjSmxNamd5WG5ZaDBFdUdVM3lfck5WdEczWktoWmhLc0kwaWNMZ01yR281OThXZzhoeFZ5clpiN0Z1Z2lSMmhOQjVqZXpBaDU5TV9uLThJVUo4bDJjOG9sQkplcElrWHlPNlg5RkJR",
-   "source": "Politico",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Analysis: Leaders get increasingly blunt to Trump’s face at G20 | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdNZ0RONTRCbGROR1dNQWJCOTIwTWNZRjBuREl5UGZKMlZJbnlpUVhzTDlPbThOX1JidlltQjAzRE1MaGNsVWRHemF1ZkFHQnpTTWF6ejBOU2U3enNOMnF1bFdHRW9LWks5alNNcGZ6ZUNvb0RGb2dOVElNTUR1RE5wVF9PNnlW",
-   "source": "CNN",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -640,7 +616,7 @@
    "title": "Indonesia denies report of planned S-400 air defense deal with Turkey",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEp0WC1kQ043ZDdfdmRUaWF5dWl5V3hhZ2hfbllEaFVycFE1SENNbmUtUkwzVHljWWxSSVpWRkpmeEg1TmVWaG1Bd0RldmtqQnJkWGxCRUtiV0tOMHN2VHVsUzJnTHo0UlA4elVSakhudG9vN2NFcS0yczFZNlEzRXl6UXhORExUVG02NEFoejZBRmhUb1EzV2xidnk0VFJRZkE",
    "source": "Times of Israel",
-   "published": "2026-12-26T09:19:35Z",
+   "published": "2026-12-26T09:30:03Z",
    "summary": "",
    "also": [
     "Yahoo"
@@ -730,6 +706,27 @@
    ]
   },
   {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "also": [
+    "CBS News",
+    "Times of Israel",
+    "Al Arabiya",
+    "CNN"
+   ]
+  },
+  {
+   "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2w3VUNSQllzeWl2YWpWbVlxUnBXSV83QmVfdE5JODNrX1F3c0dCbnh4SFpoS0I5ZmZFTVZrN0YtVUwxb0pzZ245ZV9LN0NEbUZES1NpQnBNNkFPMWRvNXNoOUc3aGVmUkhSamlRQmRHanNvS0lNeDl4VU5ydnlKSmEyX1lwZWdZeW1PV3ZoUkNFZw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-26T11:03:03Z",
+   "summary": ""
+  },
+  {
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
    "source": "ABC News",
@@ -737,21 +734,7 @@
    "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
-    "NPR",
-    "AP News",
-    "Times of Israel",
-    "Al Arabiya"
-   ]
-  },
-  {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-   "source": "ABC News",
-   "published": "2026-12-25T12:14:08Z",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
-   "also": [
-    "Times of Israel"
+    "AP News"
    ]
   },
   {
@@ -777,7 +760,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-26T03:32:28Z",
+   "published": "2026-12-26T03:15:42Z",
    "summary": ""
   },
   {
@@ -816,14 +799,6 @@
    "published": "2026-12-25T14:01:20Z",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-   "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-   "source": "NBC News",
-   "published": "2026-12-25T13:59:48Z",
-   "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
   }
  ],
  "ai": [
@@ -834,6 +809,13 @@
    "published": "2026-12-25T17:08:53Z",
    "summary": "The member of Knesset called for Israel to set up a global research center for AI alignment, which he described as perhaps the biggest unsolved problem in artificial intelligence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
+  },
+  {
+   "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
+   "source": "Yahoo Finance",
+   "published": "2026-12-26T10:23:09Z",
+   "summary": ""
   },
   {
    "title": "Kyle Kuzma says he has 18 AI agents working for him on Grok Bot and understands why companies are replacing employees with AI",
@@ -882,8 +864,7 @@
    "published": "2026-12-25T14:20:21Z",
    "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
    "also": [
-    "AP News",
-    "Yahoo News"
+    "AP News"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
@@ -918,13 +899,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
    "source": "Yahoo Finance UK",
    "published": "2026-12-25T11:23:20Z",
-   "summary": ""
-  },
-  {
-   "title": "The hottest AI safety job pays up to $688,000, and the field still can't hire fast enough",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUNJcUl5eVdBVFl5UkhXVElvaWpCbVg2UDZSOTJyYXR0ZW5nTjZNbGFlT2VBWmpRUkZNR2pUbUttdVppOVdWZ3Nlc3d3VzItT2VWWjNySHVEVzg2R3JSZktJcFJINXBtdjRQTW1tUXU1aHg4VVdBcW1QZWtqeFNuWQ",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-25T10:00:02Z",
    "summary": ""
   }
  ],
@@ -1534,25 +1508,13 @@
    "from": "2026-12-26T07:40:00Z",
    "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
    "source": "DW (live)"
-  },
-  {
-   "id": "unrest-3ebe316b7a02",
-   "category": "Unrest",
-   "headline": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
-   "summary": "Protests against Eisenkot's government will resume on Saturday after a week of violent clashes, death threats against MKs, and attacks on Arab Israelis.",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-26T06:25:46Z",
-   "from": "2026-12-26T06:25:46Z",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
-   "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T11:05:26Z",
+ "hazardsAt": "2026-12-26T11:21:15Z",
  "warnings": [],
- "checked": "2026-12-26T11:05:26Z",
+ "checked": "2026-12-26T11:21:15Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
