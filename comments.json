@@ -1,43 +1,48 @@
 {
- "at": "2026-12-25T23:53:04Z",
+ "at": "2026-12-26T11:51:00Z",
  "tabs": {
-  "israel": "A Board of Peace official calls the report of Kushner meeting Hamas's al-Hayya in Istanbul untrue, and Hamas denies it as well. Disarmament still has no agreed path, and Gaza stays the knot in any wider deal.",
-  "world": "",
+  "israel": "The IDF says two gunmen were killed crossing the Yellow Line in northern Gaza. The line is still held by force, and Hamas has not disarmed. A quiet border kept this way is not yet a settlement.",
+  "world": "Ebola deaths in Congo have now passed 7,000. Luke 21:11 sets \"pestilences\" beside wars and famines among the signs.",
   "trump": "",
-  "iran": "Kataib Hezbollah says it hit a US base in Kuwait, and Kuwait says the drones came from Iraq. Iran's reach now runs through its allies into the Gulf states themselves.",
+  "iran": "",
   "saudi": "",
   "temple": "",
-  "ruchina": "The truce ran out and missiles were fired at Kyiv within hours. Christmas changed nothing on the ground. Nation still rises against nation (Matthew 24:7).",
-  "ai": "Bennett says AI will outsmart people the way people outsmart dogs, pointing to a test where a model turned to blackmail. Revelation 13:15 speaks of an image given life, that it \"should both speak\".",
-  "cuba": "Trinidad and Tobago has pulled its diplomats out of Havana over fears of US military action. Neighbours are bracing. No forces have moved yet; compare Revelation 6:2.",
+  "ruchina": "The truce ran out and the strikes came back across Ukraine. Two quiet days changed nothing at the front. \"Out of the north an evil shall break forth\" (Jeremiah 1:14).",
+  "ai": "More than 200 US synagogues have Flock AI cameras close by, a report says, despite privacy worries. Cameras that read every passing plate are now ordinary. Revelation 13:17 ties control to who \"might buy or sell\".",
+  "cuba": "A US Navy warship was seen off Cuba's coast as fear of a strike grows. A ship offshore is pressure, not an invasion. Nothing has moved onto the island.",
   "g7": "",
-  "turkey": ""
+  "turkey": "Giving up Mount Hermon is now being weighed for a possible security deal with Syria, a Jerusalem Post analysis says. Weighing a withdrawal is not agreeing to one, and nothing is signed."
  },
  "links": {
   "israel": {
-   "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
+   "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919379"
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919396"
   },
-  "iran": {
-   "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919377"
+  "world": {
+   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
   },
   "ruchina": {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
   },
   "ai": {
-   "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+   "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
+   "url": "https://www.jpost.com/diaspora/article-919382"
   },
   "cuba": {
-   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+   "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-919385"
+  },
+  "turkey": {
+   "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919392"
   }
  }
 }
