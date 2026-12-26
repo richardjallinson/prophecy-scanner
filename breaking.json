@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:27:33Z",
+ "updated": "2026-12-26T19:28:20Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -442,6 +442,13 @@
    "summary": ""
   },
   {
+   "title": "Saudi Arabia Latest and Breaking News",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
+   "source": "Al Arabiya",
+   "published": "2026-12-26T09:05:41Z",
+   "summary": ""
+  },
+  {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
    "url": "https://www.jpost.com/middle-east/article-919377",
    "source": "Jerusalem Post",
@@ -449,7 +456,6 @@
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
    "also": [
-    "Al Arabiya",
     "AP News",
     "Yahoo"
    ]
@@ -502,10 +508,10 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
+    "Yahoo",
     "CBS News",
     "Jerusalem Post",
-    "CNN",
-    "Times of Israel"
+    "CNN"
    ]
   },
   {
@@ -523,13 +529,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdC10eG4tcnhjb09DeWx5b2MtcHA0enQ4dkJlSV93NVdGOF9ZaXo3SWFScXB0X1IzaGhSYWRaeThFWEstUDBsNDYxOTluQjQwS2I5a3h4LTA1dGFsNGhuQUdYSmNRRk03Q2M2Rm1tV1ZqeEppbUhmVnlWMm9VS3pqLXMtdFZWdw",
    "source": "Yahoo News",
    "published": "2026-12-26T15:57:46Z",
-   "summary": ""
-  },
-  {
-   "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNldhbDBWVi1PRTNJNndTRmEyVmpucEItMnRTc0VBWTJ4TE9fUjR2bFlVdTFKc3FFSkdjOUZJOGc5aWFwbElzWTRXemJVOThvYnQ2Z0pSYURUbkJHTFJkb01XS2lxNEZqRU9ySzh5WW9hQlNPbE9PbjF4NzlVU0F0c0RCR1V4N3h4NnVkeFhSbkc",
-   "source": "Yahoo",
-   "published": "2026-12-26T15:25:28Z",
    "summary": ""
   },
   {
@@ -1533,9 +1532,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T19:27:33Z",
+ "hazardsAt": "2026-12-26T19:28:20Z",
  "warnings": [],
- "checked": "2026-12-26T19:27:33Z",
+ "checked": "2026-12-26T19:28:20Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
