@@ -1,16 +1,35 @@
 {
- "updated": "2026-12-26T07:40:21Z",
+ "updated": "2026-12-26T07:55:54Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
    "url": "https://www.jpost.com/middle-east/article-919379",
    "source": "Jerusalem Post",
-   "published": "2026-12-25T21:36:13Z",
-   "summary": "The denial comes amid renewed efforts to advance Trump’s Gaza peace plan following his meeting with Prime Minister Gadi Eisenkot.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4128,w_6192/752376",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-25T23:53:04Z",
+   "summary": ""
+  },
+  {
+   "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919392",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T07:51:31Z",
+   "summary": "A senior defense official says Israel could consider withdrawing from parts of Syria, subject to US guarantees, demilitarization, and security arrangements.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
+  },
+  {
+   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919390",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T07:44:09Z",
+   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
+  },
+  {
+   "title": "Russian missiles strike Kyiv as Christmas truce ends",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMU1jOERUZDJvaThEU3pLY1lMQlpJdHpfR3EzSk5kamV0OC1NLVhib3ZzZ05laFFIOGVDQmtJTkNlWFczUVhXdVo1RnVHVTFLU0M4bE9PNjdaaTNrd2xkMjBCajI2ejczZ3p3SFJDeVdHLWliZVZZRmp6YmZLeGlYNGNHbDFrRUxzeGx3",
+   "source": "Times of Israel",
+   "published": "2026-12-26T07:41:15Z",
+   "summary": ""
   },
   {
    "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
@@ -73,24 +92,6 @@
    "published": "2026-12-26T00:44:35Z",
    "summary": "A Flock spokesperson told The Washington Post that the company stands against the misuse of its products to engage in surveillance of constitutionally protected activities.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
-  },
-  {
-   "title": "Pakistan shuts down Al Jazeera bureau after dispute over coverage of deadly attack",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXBOdkN2TFFCM19pQkl4Vkk0RXpkUm1POVBtM2pyUXpzQTJXWjVydWZkU3R1cENNa1JxYmRpRDRXYUJCbDJkNE1RTDhyMFh3SVRvcEt2ZFBfdUtSbUQ1QUx6UUFSQkdKVlJ3M181aW1UcWhYazU0WHZxaU1ZcW1VRndYWWkxblBnTTNJdGFlaEVfQVA3aHpkT1J6TDFxWGt5UkpjV1dLN1pJLWswM1JvWnk2WQ",
-   "source": "Times of Israel",
-   "published": "2026-12-25T22:38:58Z",
-   "summary": ""
-  },
-  {
-   "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
-   "url": "https://www.jpost.com/israel-news/article-919333",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T23:01:37Z",
-   "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government protests.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -106,6 +107,14 @@
    ]
   },
   {
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW",
+   "published": "2026-12-26T07:40:00Z",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "image": "https://static.dw.com/image/75869372_6.jpg"
+  },
+  {
    "title": "Al Jazeera network banned from operating in Pakistan",
    "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
    "source": "BBC News",
@@ -117,7 +126,7 @@
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-26T07:16:50Z",
+   "published": "2026-12-26T07:46:50Z",
    "summary": ""
   },
   {
@@ -182,14 +191,6 @@
    "published": "2026-12-25T18:30:00Z",
    "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
    "image": "https://static.dw.com/image/80038396_6.jpg"
-  },
-  {
-   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
-   "source": "DW",
-   "published": "2026-12-25T18:28:00Z",
-   "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
-   "image": "https://static.dw.com/image/79701498_6.jpg"
   }
  ],
  "trump": [
@@ -298,6 +299,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
   },
   {
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW",
+   "published": "2026-12-26T07:40:00Z",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "image": "https://static.dw.com/image/75869372_6.jpg"
+  },
+  {
    "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMA",
    "source": "Times of Israel",
@@ -330,14 +339,6 @@
    "also": [
     "Arab News"
    ]
-  },
-  {
-   "title": "Iran: Victims without justice one year after protests",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW",
-   "published": "2026-12-25T13:20:00Z",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
    "title": "Iran says facilitated Chinese ships’ passage through Hormuz",
@@ -533,7 +534,10 @@
    "source": "ABC News",
    "published": "2026-12-24T22:06:12Z",
    "summary": "Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life",
-   "image": "https://s.abcnews.com/images/International/wirestory_4f2d3f28c89754a9a7797e67504491fb_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/International/wirestory_4f2d3f28c89754a9a7797e67504491fb_16x9_1600.jpg",
+   "also": [
+    "NBC News"
+   ]
   },
   {
    "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
@@ -548,14 +552,6 @@
    "source": "Politico",
    "published": "2026-12-23T03:46:00Z",
    "summary": ""
-  },
-  {
-   "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
-   "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
-   "source": "NBC News",
-   "published": "2026-12-22T20:15:40Z",
-   "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg"
   }
  ],
  "g7": [
@@ -610,12 +606,20 @@
  ],
  "turkey": [
   {
-   "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority - report",
-   "url": "https://www.jpost.com/middle-east/article-919387",
+   "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919392",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T03:19:49Z",
-   "summary": "One cause of Turkey's newfound presence in Syrian air defense is the fact that so many of Syria's existing systems were destroyed during the Syrian civil war, forcing Damascus to change its strategy.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4360,w_6541/752389"
+   "published": "2026-12-26T07:51:31Z",
+   "summary": "A senior defense official says Israel could consider withdrawing from parts of Syria, subject to US guarantees, demilitarization, and security arrangements.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
+  },
+  {
+   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919390",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T07:44:09Z",
+   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
   },
   {
    "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
@@ -644,21 +648,6 @@
    "source": "Yahoo",
    "published": "2026-12-25T13:00:03Z",
    "summary": ""
-  },
-  {
-   "title": "Three dead as Syria security source reports Damascus car bomb",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkxKd1hRMFdNbk9LOFFYR0hvUjRSUWsyOVB5ZGQ5d3lhcFE1TFAxYVliN1BMYndNT3FNMk8wRXdlc1VIdXV4QVF1YldOX0FpcC02YndfNjV6WndUVVZmZVBadUlSZllwREVfQkx0Ym81cFBPRnBCNks3X1FKZDdMUlhpN1FaNXVUbnc2YVJMWU1ESmdrelVVclVnNEI5TzZMd0M3R3RXV0dhcWdFVFpfZ2JkVTNObXFwd1hZ0gHAAUFVX3lxTFBZTlZwOEJ6ZVZuc0lSREIwTlVOVGZfZzZjdlpOblZUcnd4UDFNQ2hnb2VaNkFfa3RDbVJ3SHNuY0pHMmEtS1E4TFlOekhMa3I0el9YeFFXajJ2UzBvdkdEMmY0ak5nZmE2Qnh6RXFDZEl5bU5RV2IybWU5Skh2aTZ1elRtTlVBQXA1clRWdGdIcGF5WEJON3QxUjItNzJpZ215VnpEdkZVbUVoTFR3SHR4NkliaFcxX2J1WXVIcmx5VQ",
-   "source": "Al Arabiya",
-   "published": "2026-12-25T10:50:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Syrian national indicted for participation in arms smuggling scheme involving IDF personnel",
-   "url": "https://www.jpost.com/israel-news/article-919342",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T04:02:38Z",
-   "summary": "The indictment comes after dozens of suspects, including IDF personnel and other Syrian nationals, were arrested in connection with the smuggling operation on December 13.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752328"
   },
   {
    "title": "Turkiye to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
@@ -700,10 +689,10 @@
    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
    "also": [
-    "Al Arabiya",
-    "CNN",
     "CBS News",
-    "NPR"
+    "Times of Israel",
+    "Al Arabiya",
+    "CNN"
    ]
   },
   {
@@ -745,7 +734,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-25T23:18:05Z",
+   "published": "2026-12-26T00:18:15Z",
    "summary": ""
   },
   {
@@ -1498,6 +1487,19 @@
    ]
   },
   {
+   "id": "unrest-f7f172546f28",
+   "category": "Unrest",
+   "headline": "Iran: Victims without justice one year after protests",
+   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+   "place": "Iran",
+   "lat": 32.2,
+   "lon": 54.9,
+   "at": "2026-12-26T07:40:00Z",
+   "from": "2026-12-26T07:40:00Z",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "source": "DW (live)"
+  },
+  {
    "id": "unrest-3ebe316b7a02",
    "category": "Unrest",
    "headline": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
@@ -1509,24 +1511,11 @@
    "from": "2026-12-26T06:25:46Z",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-f7f172546f28",
-   "category": "Unrest",
-   "headline": "Iran: Victims without justice one year after protests",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "place": "Iran",
-   "lat": 32.2,
-   "lon": 54.9,
-   "at": "2026-12-25T13:20:00Z",
-   "from": "2026-12-25T13:20:00Z",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T07:40:21Z",
+ "hazardsAt": "2026-12-26T07:55:54Z",
  "warnings": [],
- "checked": "2026-12-26T07:40:21Z",
+ "checked": "2026-12-26T07:55:54Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
