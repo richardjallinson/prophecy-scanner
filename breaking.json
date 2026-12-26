@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:24:47Z",
+ "updated": "2026-12-26T07:40:21Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -13,6 +13,14 @@
    ]
   },
   {
+   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "url": "https://www.jpost.com/middle-east/article-919326",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T20:40:16Z",
+   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
+  },
+  {
    "title": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
    "source": "Jerusalem Post",
@@ -22,14 +30,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
-   "url": "https://www.jpost.com/middle-east/article-919326",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T20:40:16Z",
-   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
   },
   {
    "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
@@ -95,12 +95,15 @@
  ],
  "world": [
   {
-   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "published": "2026-12-26T01:29:00Z",
-   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T07:32:20Z",
+   "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Al Jazeera network banned from operating in Pakistan",
@@ -116,14 +119,6 @@
    "source": "Politico",
    "published": "2026-12-26T07:16:50Z",
    "summary": ""
-  },
-  {
-   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-   "source": "BBC News",
-   "published": "2026-12-26T05:23:39Z",
-   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
   },
   {
    "title": "Ukrainian mother determined to keep holiday spirit despite war",
@@ -187,6 +182,14 @@
    "published": "2026-12-25T18:30:00Z",
    "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
    "image": "https://static.dw.com/image/80038396_6.jpg"
+  },
+  {
+   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
+   "source": "DW",
+   "published": "2026-12-25T18:28:00Z",
+   "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+   "image": "https://static.dw.com/image/79701498_6.jpg"
   }
  ],
  "trump": [
@@ -351,13 +354,6 @@
    "summary": ""
   },
   {
-   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEhjeDhhR2RQX1dFang1YW8zTEt4VE56R3ZPSDNHdzZYSVU2bV9ONU85SkJ3NXo2VTJ5MHJRZjhXOHY2YVBLc1dMQVlnU2hKcUxNOTFWM09oRjk4X25OTzhhc2lVWEdZbWxubjIzdWt3RkVLYjlBLU5uTEwzN2JMR0lkYnY",
-   "source": "CNN",
-   "published": "2026-12-25T01:54:05Z",
-   "summary": ""
-  },
-  {
    "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
    "url": "https://www.jpost.com/israel-news/article-919333",
    "source": "Jerusalem Post",
@@ -378,6 +374,20 @@
    "source": "DW",
    "published": "2026-12-24T12:47:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T15:26:37Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "Politico",
+    "Sky News",
+    "CBC News",
+    "CNN"
+   ]
   }
  ],
  "saudi": [
@@ -482,6 +492,9 @@
    "source": "CBS News",
    "published": "2026-12-25T23:17:09Z",
    "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+   "also": [
+    "Yahoo"
+   ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg"
   },
   {
@@ -494,9 +507,9 @@
   },
   {
    "title": "Cubans face anxious Christmas amid US pressure",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVU5WX3hwN2x6WTVVX0wtQWdiN2ZwNmIycU1sUXJTUE9HNFAxLWtQQTZXc2cyU2dXTlRIT2pmR3FNUGd4cUpESXRaZzdlNXFla2tVVmQySUJxWlk5VUI2UEZSaEZlMmg0a0JqTDZuY2pJc0R0dHVWMVgxSmFzR3oxX096d2VEREJ4al9CX3ln",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
    "source": "CNN",
-   "published": "2026-12-25T14:12:01Z",
+   "published": "2026-12-25T15:02:00Z",
    "summary": ""
   },
   {
@@ -683,14 +696,14 @@
    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
-   "published": "2026-12-26T04:59:12Z",
-   "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+   "published": "2026-12-26T07:32:20Z",
+   "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
    "also": [
     "Al Arabiya",
     "CNN",
     "CBS News",
-    "NBC News"
+    "NPR"
    ]
   },
   {
@@ -1511,9 +1524,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T07:24:47Z",
+ "hazardsAt": "2026-12-26T07:40:21Z",
  "warnings": [],
- "checked": "2026-12-26T07:24:47Z",
+ "checked": "2026-12-26T07:40:21Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
