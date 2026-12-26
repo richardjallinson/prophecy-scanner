@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:38:58Z",
+ "updated": "2026-12-26T01:54:44Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -21,6 +21,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3001,w_4500/752385"
   },
   {
+   "title": "US warship spotted off coast of Cuba amid fears of military action",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3JYRWFMYVBiYUdQbFhtMklhQTJzSlp5eVNUSVVWVGY0VW91azF3SnVNbWpXZ0E5R0Fxb3dYUm91TVFjSUZRMGF2eS05U0l4SVpSZFVzNkZQckVEZTFiYkczYmI4NUQxX1c2dERUUmY5ZWZNVzZwenRfYXpqQjkzWkVEM1FMYVdzOWNSQjl0YUszTDQ3U3pBQjl4ZmxINkpLSFBiZmVIdzdYdEJBWmM0bDd3",
+   "source": "Times of Israel",
+   "published": "2026-12-26T01:40:03Z",
+   "summary": ""
+  },
+  {
    "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
    "url": "https://www.jpost.com/diaspora/article-919382",
    "source": "Jerusalem Post",
@@ -35,13 +42,6 @@
    "published": "2026-12-24T20:40:16Z",
    "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
-  },
-  {
-   "title": "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDFfMnNLMHotMC1vYVFtVHE2enNYRlVSVS1SX0hVX0JKQm05bHI1YnlCcEhsTnczOElKMTNZMFhhY1ptUjZBNlgxclgtVVp0V3JlMW9HZWl6Y09aQkFzSUxYdVhXZVpSQjlKbW9oWHNvT2txMW1nYW1NNTBlaEZiMzlaZnJ0cmJrM3ZwR0hPTXBaOHFUTzF6WU1FQU9aT1hIdE95b2tjLXJBdw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T23:08:58Z",
-   "summary": ""
   },
   {
    "title": "Pakistan shuts down Al Jazeera bureau after dispute over coverage of deadly attack",
@@ -369,14 +369,7 @@
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
-   "published": "2026-12-25T02:57:01Z",
-   "summary": ""
-  },
-  {
-   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEhjeDhhR2RQX1dFang1YW8zTEt4VE56R3ZPSDNHdzZYSVU2bV9ONU85SkJ3NXo2VTJ5MHJRZjhXOHY2YVBLc1dMQVlnU2hKcUxNOTFWM09oRjk4X25OTzhhc2lVWEdZbWxubjIzdWt3RkVLYjlBLU5uTEwzN2JMR0lkYnY",
-   "source": "CNN",
-   "published": "2026-12-25T01:54:05Z",
+   "published": "2026-12-25T02:10:00Z",
    "summary": ""
   },
   {
@@ -400,6 +393,20 @@
    "source": "DW",
    "published": "2026-12-24T12:47:00Z",
    "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T15:26:37Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "Politico",
+    "Sky News",
+    "CBC News",
+    "CNN"
+   ]
   }
  ],
  "saudi": [
@@ -493,10 +500,18 @@
    "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
    "image": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg",
    "also": [
-    "CBS News",
+    "Times of Israel",
     "AP News",
     "Yahoo"
    ]
+  },
+  {
+   "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+   "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+   "source": "CBS News",
+   "published": "2026-12-25T23:17:09Z",
+   "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg"
   },
   {
    "title": "Why talk of US military action against Cuba is growing",
@@ -631,14 +646,11 @@
  ],
  "turkey": [
   {
-   "title": "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDFfMnNLMHotMC1vYVFtVHE2enNYRlVSVS1SX0hVX0JKQm05bHI1YnlCcEhsTnczOElKMTNZMFhhY1ptUjZBNlgxclgtVVp0V3JlMW9HZWl6Y09aQkFzSUxYdVhXZVpSQjlKbW9oWHNvT2txMW1nYW1NNTBlaEZiMzlaZnJ0cmJrM3ZwR0hPTXBaOHFUTzF6WU1FQU9aT1hIdE95b2tjLXJBdw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T23:08:58Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Syria arrests Assad-era deputy defense minister",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
+   "source": "Arab News",
+   "published": "2026-12-25T18:46:35Z",
+   "summary": ""
   },
   {
    "title": "Report: Golan initiates meeting with deputy AGs to define limits of his authority over police",
@@ -902,6 +914,13 @@
    ]
   },
   {
+   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T11:23:20Z",
+   "summary": ""
+  },
+  {
    "title": "The hottest AI safety job pays up to $688,000, and the field still can't hire fast enough",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUNJcUl5eVdBVFl5UkhXVElvaWpCbVg2UDZSOTJyYXR0ZW5nTjZNbGFlT2VBWmpRUkZNR2pUbUttdVppOVdWZ3Nlc3d3VzItT2VWWjNySHVEVzg2R3JSZktJcFJINXBtdjRQTW1tUXU1aHg4VVdBcW1QZWtqeFNuWQ",
    "source": "Yahoo Finance UK",
@@ -921,14 +940,6 @@
    "source": "Times of Israel",
    "published": "2026-12-25T08:23:58Z",
    "summary": ""
-  },
-  {
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
-   "source": "Sky News",
-   "published": "2026-12-22T01:29:00Z",
-   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
   }
  ],
  "images": {
@@ -1539,9 +1550,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T01:38:58Z",
+ "hazardsAt": "2026-12-26T01:54:44Z",
  "warnings": [],
- "checked": "2026-12-26T01:38:58Z",
+ "checked": "2026-12-26T01:54:44Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
