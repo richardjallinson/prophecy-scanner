@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:43:22Z",
+ "updated": "2026-12-26T08:59:07Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -94,28 +94,9 @@
    "published": "2026-12-26T03:19:49Z",
    "summary": "One cause of Turkey's newfound presence in Syrian air defense is the fact that so many of Syria's existing systems were destroyed during the Syrian civil war, forcing Damascus to change its strategy.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4360,w_6541/752389"
-  },
-  {
-   "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
-   "url": "https://www.jpost.com/diaspora/article-919382",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T00:44:35Z",
-   "summary": "A Flock spokesperson told The Washington Post that the company stands against the misuse of its products to engage in surveillance of constitutionally protected activities.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
   }
  ],
  "world": [
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "source": "BBC News",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
   {
    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
@@ -127,6 +108,21 @@
     "CBS News",
     "AP News"
    ]
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "source": "BBC News",
+   "published": "2026-12-26T08:34:20Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+  },
+  {
+   "title": "US warship off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVJZcEVGY0s2dmZOOVlVcVdMeGNxR042YmZGSkNrbGEtRlJYMnU5QzN6cUU4ODZ2ejZZbG9JYXExaHpPZmNSb0N0UDdrSkJZbFg5WHdZdDZNN3dQSmlpU3BVSE1CaklFOERvZmd0QTY1QXI4Wk1wRmk5cldKRzRYc0huZ0NKRnZITVpvRjdxQkVseW5QQzBQRXZQTEJ0M0pLY1h5ckk5STZRYV8tNm8zUVhR",
+   "source": "CNN",
+   "published": "2026-12-26T08:50:00Z",
+   "summary": ""
   },
   {
    "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
@@ -199,17 +195,6 @@
    "published": "2026-12-25T15:01:40Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
-  },
-  {
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "source": "CBC News",
-   "published": "2026-12-25T12:11:28Z",
-   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
-   "also": [
-    "Sky News"
-   ]
   }
  ],
  "trump": [
@@ -495,9 +480,9 @@
    "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
    "also": [
+    "CNN",
     "Times of Israel",
     "Al Arabiya",
-    "CNN",
     "Yahoo"
    ]
   },
@@ -519,13 +504,6 @@
    "published": "2026-12-25T14:55:53Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Cubans face anxious Christmas amid US pressure",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
-   "source": "CNN",
-   "published": "2026-12-25T15:02:00Z",
-   "summary": ""
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -641,6 +619,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
   },
   {
+   "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFc4R0Q0NEZOOGFlLTdFa2hYeVZQX056cndMZ1pyVmtwbTJWMEE3aTJvVVNrZkFSOHh2MVFudGFPWWJDdUk0LWdTMlRJX0k0RzJPSDNHamVxUkQzclNCRzRFMUI5Z3MwSWFxeERxbWZ3QU9qeEFGVlM2b3ljbTY3UEJvSjFYNGFIUlRYeXVTbmZScGs",
+   "source": "Yahoo",
+   "published": "2026-12-26T03:19:00Z",
+   "summary": ""
+  },
+  {
    "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw",
    "source": "AP News",
@@ -648,11 +633,14 @@
    "summary": ""
   },
   {
-   "title": "Syria arrests Assad-era deputy defense minister",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
-   "source": "Arab News",
-   "published": "2026-12-25T18:46:35Z",
-   "summary": ""
+   "title": "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDFfMnNLMHotMC1vYVFtVHE2enNYRlVSVS1SX0hVX0JKQm05bHI1YnlCcEhsTnczOElKMTNZMFhhY1ptUjZBNlgxclgtVVp0V3JlMW9HZWl6Y09aQkFzSUxYdVhXZVpSQjlKbW9oWHNvT2txMW1nYW1NNTBlaEZiMzlaZnJ0cmJrM3ZwR0hPTXBaOHFUTzF6WU1FQU9aT1hIdE95b2tjLXJBdw",
+   "source": "Times of Israel",
+   "published": "2026-12-25T23:08:58Z",
+   "summary": "",
+   "also": [
+    "Arab News"
+   ]
   },
   {
    "title": "Report: Golan initiates meeting with deputy AGs to define limits of his authority over police",
@@ -708,11 +696,19 @@
    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
    "also": [
-    "CBS News",
-    "AP News",
     "Times of Israel",
-    "Al Arabiya"
+    "AP News",
+    "Al Arabiya",
+    "CNN"
    ]
+  },
+  {
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "source": "ABC News",
+   "published": "2026-12-25T12:14:08Z",
+   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
+   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
@@ -724,7 +720,6 @@
    "also": [
     "Al Arabiya",
     "CBS News",
-    "Arab News",
     "ABC News"
    ]
   },
@@ -757,6 +752,13 @@
    "summary": ""
   },
   {
+   "title": "Finland says airspace violated, suspects Russian military aircraft",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0FZZnFjYTROVF9FN2h5anRydEtwQlNQSUhCWjY3c2lMaThScWgyVHhrNVptaE1XYzVmMHlDQ2dWbEw5anlscWdka2R4OVIxdXJXaVowb04wVWFReFRRMVp4V1h6c2N6bThZUWdZSWdGb2JFenFKUzc0S21iQXlKbXRFc2RRT1VZLUI4dzYzSGFCUnpUeEQ5ZHFaTVI3UHpnaHE0UklTZw",
+   "source": "Arab News",
+   "published": "2026-12-25T21:16:17Z",
+   "summary": ""
+  },
+  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
    "source": "DW",
@@ -786,26 +788,6 @@
    "published": "2026-12-25T13:59:48Z",
    "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
-  },
-  {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-   "source": "ABC News",
-   "published": "2026-12-25T12:14:08Z",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
-  },
-  {
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "source": "CBC News",
-   "published": "2026-12-25T12:11:28Z",
-   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
-   "also": [
-    "Sky News",
-    "DW"
-   ]
   }
  ],
  "ai": [
@@ -816,6 +798,13 @@
    "published": "2026-12-25T17:08:53Z",
    "summary": "The member of Knesset called for Israel to set up a global research center for AI alignment, which he described as perhaps the biggest unsolved problem in artificial intelligence.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638"
+  },
+  {
+   "title": "Kyle Kuzma says he has 18 AI agents working for him on Grok Bot and understands why companies are replacing employees with AI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvYWNQTlhiNllRaWJMUmpIcV9US3lhdEVuZVFwdXZ5UVl3OEl0azFFeTM3NXFvcWJ0U1Nja20yaDZRb1kxQlpaU2pjeXhQbXlnei02N29heHMtZUFZbnZGYlNlOTNTeEpWNzlwSVpXLUc2SGo4eE1ieg",
+   "source": "Yahoo",
+   "published": "2026-12-26T08:40:13Z",
+   "summary": ""
   },
   {
    "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
@@ -840,25 +829,15 @@
    "summary": ""
   },
   {
-   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-   "source": "CBS News",
-   "published": "2026-12-25T14:19:27Z",
-   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
-   "also": [
-    "Yahoo",
-    "CNN",
-    "AP News"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
-  },
-  {
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "source": "NBC News",
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
@@ -866,7 +845,18 @@
    "source": "CBS News",
    "published": "2026-12-25T14:20:21Z",
    "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
+   "also": [
+    "AP News"
+   ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
+  },
+  {
+   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+   "source": "CBS News",
+   "published": "2026-12-25T14:19:27Z",
+   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
   },
   {
    "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
@@ -898,13 +888,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUNJcUl5eVdBVFl5UkhXVElvaWpCbVg2UDZSOTJyYXR0ZW5nTjZNbGFlT2VBWmpRUkZNR2pUbUttdVppOVdWZ3Nlc3d3VzItT2VWWjNySHVEVzg2R3JSZktJcFJINXBtdjRQTW1tUXU1aHg4VVdBcW1QZWtqeFNuWQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-25T10:00:02Z",
-   "summary": ""
-  },
-  {
-   "title": "Why 'neuralese' has AI safety experts so worried",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
-   "source": "CBC News",
-   "published": "2026-12-25T09:03:13Z",
    "summary": ""
   }
  ],
@@ -1529,9 +1512,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T08:43:22Z",
+ "hazardsAt": "2026-12-26T08:59:07Z",
  "warnings": [],
- "checked": "2026-12-26T08:43:22Z",
+ "checked": "2026-12-26T08:59:07Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
