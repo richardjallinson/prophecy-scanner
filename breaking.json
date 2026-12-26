@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:42:36Z",
+ "updated": "2026-12-26T08:43:22Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -736,13 +736,6 @@
    "summary": ""
   },
   {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T01:43:32Z",
-   "summary": ""
-  },
-  {
    "title": "Snow leopards vanish from parts of Russia and China as global population estimate tops 6,000",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk1iTjRNeFRGemctaDhfbHdzLVpycm5wZUN0R3NZX01QMlR4NzZOa0FGWnM2NmszUkFUVVd2ZTZfcEw0RHJYZXdlcXlzRWRCZzNVSHdnWklCaXJvdUdXV3lpNDJ5dWpaMkR0ejVrYWhiX2VVU2xmX280VjF1aGhUN213Vk5XRkVxZzhwYUhZZXBRUWtoLXRr",
    "source": "Yahoo",
@@ -754,6 +747,13 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnBEcExoNGhCbnlFY1h1SUpYNHMzVmlTcEN0ZUl5UnZCQXFFU3BXV01uTXQ5dG12bDhWTkdqc0JUVE81RDFsZkZTYWpqTnhid0NMNldjbkZMZi1VNkx0ak1fRHcxUkJOZDVxbm4xelM0dlhMMm9KZjM1ZjZPaHJVQmFIbmY",
    "source": "Yahoo",
    "published": "2026-12-26T01:05:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-26T00:18:15Z",
    "summary": ""
   },
   {
@@ -1529,9 +1529,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T08:42:36Z",
+ "hazardsAt": "2026-12-26T08:43:22Z",
  "warnings": [],
- "checked": "2026-12-26T08:42:36Z",
+ "checked": "2026-12-26T08:43:22Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
