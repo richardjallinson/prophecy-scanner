@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:43:10Z",
+ "updated": "2026-12-26T13:58:54Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -43,12 +43,15 @@
    ]
   },
   {
-   "title": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+   "title": "Iraq orders forces to raise combat readiness to highest level as militia threatens US embassy",
    "url": "https://www.jpost.com/middle-east/article-919397",
    "source": "Jerusalem Post",
    "published": "2026-12-26T12:06:09Z",
    "summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3123,w_4684/752397"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_854,w_1280/752403",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
@@ -138,6 +141,14 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
+   "title": "North Korea's Kim opens ski resort in tourism drive",
+   "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900",
+   "source": "DW",
+   "published": "2026-12-26T13:47:00Z",
+   "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+   "image": "https://static.dw.com/image/80298167_6.jpg"
+  },
+  {
    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
    "source": "CBS News",
@@ -183,6 +194,13 @@
    "summary": ""
   },
   {
+   "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnJGRWgwcG0zZF9uRXJIeFN1b2lXaG9mNmZkYUdDOFdOM2N3bjhFbm83UW8zRjk3UlhkQTNLRUVfWDNvMWFhYWQwa3JoOUEzbTZ1VXNjckE3QWs0c3JvMUNnblRzczZqblE2b3lrcmRCUk9FUll4eHlWUnRLX3FVNGJnVWhqZTBmeEw1OGctOEppZGxTWi05WXVOS1hRa0JSRTdGdQ",
+   "source": "AP News",
+   "published": "2026-12-26T13:01:00Z",
+   "summary": ""
+  },
+  {
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
    "source": "BBC News",
@@ -204,26 +222,7 @@
    "source": "Sky News",
    "published": "2026-12-26T10:42:00Z",
    "summary": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933",
-   "also": [
-    "DW"
-   ]
-  },
-  {
-   "title": "Landslides in South America kill dozens",
-   "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-   "source": "Sky News",
-   "published": "2026-12-26T07:45:00Z",
-   "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
-  },
-  {
-   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
-   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-   "source": "NBC News",
-   "published": "2026-12-25T20:06:18Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933"
   }
  ],
  "trump": [
@@ -408,12 +407,17 @@
    "summary": ""
   },
   {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "source": "BBC News",
+   "published": "2026-12-23T15:26:37Z",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "Politico",
+    "Sky News",
+    "CBC News"
+   ]
   }
  ],
  "saudi": [
@@ -430,6 +434,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
    "source": "Yahoo",
    "published": "2026-12-26T13:06:36Z",
+   "summary": ""
+  },
+  {
+   "title": "How young is too young? Saudi families rethink when children should join social media",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1Utc21FUGNpWFp5UWhtZm94N0hKa1Nud0tsT01VbHBWMEFqc09oNEVXcVp1MXlYamxuYjhJczBVamV5WHp2LWFhdkNQdE1ja0tPbWtpNktNUEg0dk9pREgycTlieTdnWV90Ry1EdjYxUmlPdVN2RTgzdDhlV3hILUhORmNMQlNLUWhLOGtiV3VRZnRreG5wVWlSR0lPVzgyTnhrc2p3NmlObHVUY3Y0SWZmMlpXdElYWEJJRWxiNkprM1EtaWgxVDVn",
+   "source": "Arab News",
+   "published": "2026-12-26T12:15:14Z",
    "summary": ""
   },
   {
@@ -713,6 +724,17 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "also": [
+    "NBC News"
+   ]
+  },
+  {
    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
    "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
    "source": "NPR",
@@ -735,18 +757,6 @@
    "image": "https://i.cbc.ca/ais/ad4dc5d3-b031-4b1e-93ef-6c00b84eb30e,1798288495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
    "also": [
     "ABC News"
-   ]
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-26T13:05:14Z",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "also": [
-    "Yahoo",
-    "NBC News"
    ]
   },
   {
@@ -882,9 +892,6 @@
    "source": "CBS News",
    "published": "2026-12-25T14:20:21Z",
    "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
   {
@@ -1528,9 +1535,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T13:43:10Z",
+ "hazardsAt": "2026-12-26T13:58:54Z",
  "warnings": [],
- "checked": "2026-12-26T13:43:10Z",
+ "checked": "2026-12-26T13:58:54Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
