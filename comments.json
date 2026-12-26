@@ -1,48 +1,53 @@
 {
- "at": "2026-12-26T11:51:00Z",
+ "at": "2026-12-26T23:54:25Z",
  "tabs": {
-  "israel": "The IDF says two gunmen were killed crossing the Yellow Line in northern Gaza. The line is still held by force, and Hamas has not disarmed. A quiet border kept this way is not yet a settlement.",
-  "world": "Ebola deaths in Congo have now passed 7,000. Luke 21:11 sets \"pestilences\" beside wars and famines among the signs.",
-  "trump": "",
+  "israel": "Hundreds broke onto the Ayalon Highway and 13 police were hurt. Netanyahu says the rallies go on until the Eisenkot government falls. Any covenant would need a government that can hold its own streets first.",
+  "world": "Israel says it went after the head of Hezbollah's military wing in a strike south of Beirut. His death is not confirmed. The northern front is open again while Gaza's truce holds.",
+  "trump": "Eisenkot says he still has to learn from Netanyahu what was agreed with Trump on ending US military aid. Terms for Israel's security were set in a room the new government was not in.",
   "iran": "",
-  "saudi": "",
+  "saudi": "Missile debris killed two women in Riyadh after the Houthis said they aimed at power stations. The kingdom is under fire from Iran's allies while Washington presses it toward Israel.",
   "temple": "",
-  "ruchina": "The truce ran out and the strikes came back across Ukraine. Two quiet days changed nothing at the front. \"Out of the north an evil shall break forth\" (Jeremiah 1:14).",
-  "ai": "More than 200 US synagogues have Flock AI cameras close by, a report says, despite privacy worries. Cameras that read every passing plate are now ordinary. Revelation 13:17 ties control to who \"might buy or sell\".",
-  "cuba": "A US Navy warship was seen off Cuba's coast as fear of a strike grows. A ship offshore is pressure, not an invasion. Nothing has moved onto the island.",
+  "ruchina": "Finland says Russia broke its airspace again, only days after it shot down a suspected missile. The pressure from the north keeps pressing on NATO's edge.",
+  "ai": "",
+  "cuba": "Waltz calls Cuba's regime shaky, and the Miami Herald counts more than a dozen US tankers flown to Florida. Southern Command calls it training. Nothing has moved onto the island.",
   "g7": "",
-  "turkey": "Giving up Mount Hermon is now being weighed for a possible security deal with Syria, a Jerusalem Post analysis says. Weighing a withdrawal is not agreeing to one, and nothing is signed."
+  "turkey": "Turkey moved Hamas's leader to a guarded site in Istanbul over fear of an Israeli strike, a Palestinian official told the BBC. Unconfirmed by Ankara. Ezekiel 38:6 names \"the house of Togarmah of the north quarters\"."
  },
  "links": {
   "israel": {
-   "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919396"
+   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+   "source": "BBC News",
+   "url": "https://www.yahoo.com/news/world/articles/pro-netanyahu-protesters-clash-israeli-231937137.html"
   },
   "world": {
-   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+   "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+  },
+  "trump": {
+   "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919422"
+  },
+  "saudi": {
+   "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group's rivals",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/alleged-houthi-attacks-kill-2-in-riyadh-7-in-yemeni-city-held-by-iran-backed-groups-rivals"
   },
   "ruchina": {
-   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
-  },
-  "ai": {
-   "title": "Over 200 US synagogues have Flock AI surveillance cameras nearby despite privacy concerns - report",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/diaspora/article-919382"
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
   },
   "cuba": {
-   "title": "US Navy warship spotted off coast of Cuba as fears of military strike mount",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/international/article-919385"
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "source": "BBC News",
+   "url": "https://www.yahoo.com/news/us/articles/us-ambassador-says-cubas-regime-212151719.html"
   },
   "turkey": {
-   "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919392"
+   "title": "Report: Turkey upped Hamas head's security at end of Netanyahu tenure due to intel on hit attempt",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/report-turkey-upped-hamas-heads-security-at-end-of-netanyahu-tenure-due-to-intel-on-hit-attempt/"
   }
  }
 }
