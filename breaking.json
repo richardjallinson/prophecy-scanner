@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:28:20Z",
+ "updated": "2026-12-26T19:43:53Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -10,6 +10,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736215",
    "also": [
     "Times of Israel"
+   ]
+  },
+  {
+   "title": "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919356",
+   "source": "Jerusalem Post",
+   "published": "2026-12-25T13:08:05Z",
+   "summary": "The IDF said the complex demolition neutralized underground living quarters and guard posts built for extended stays, adding it remains committed to the ceasefire while removing threats.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_726,w_995/752351",
+   "also": [
+    "Times of Israel",
+    "Ynet"
    ]
   },
   {
@@ -34,7 +46,7 @@
    "title": "LIVE: Netanyahu addresses anti-government demonstration in Tel Aviv",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeElZUmRVUG9XNlRBTFBSa2d1Y3VIV1d5UnRGRk9LY3AwVmlwUG5uVFlZekVIZU9kZ1ZTc0I2YVJkNlN4LW5KUWZaOFhHSURxQ3VrLWdQUzJQWGNHSXFCc3hZZFVUcEV1cTdRWUhua3ZPamtNWFF2ZldlZU5yaUJYdnpyUDVRb2pOZXJRajRtbHF6dXk2M0dyMENqc01fU2xnUEtOUVZVSmRlcmNxNm5lV2lR",
    "source": "Times of Israel",
-   "published": "2026-12-26T19:11:47Z",
+   "published": "2026-12-26T19:15:03Z",
    "summary": ""
   },
   {
@@ -87,7 +99,7 @@
    "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919409",
    "source": "Jerusalem Post",
    "published": "2026-12-26T16:16:52Z",
-   "summary": "Shalev was attacked on Friday in the West Bank settlement of Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
+   "summary": "Shalev was attacked on Friday in Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004",
    "also": [
     "Times of Israel"
@@ -99,17 +111,6 @@
    "source": "Times of Israel",
    "published": "2026-12-26T17:00:03Z",
    "summary": ""
-  },
-  {
-   "title": "Iraq orders forces to raise combat readiness to highest level as militia threatens US embassy",
-   "url": "https://www.jpost.com/middle-east/article-919397",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T12:06:09Z",
-   "summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_854,w_1280/752403",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -149,6 +150,13 @@
    "image": "https://static.dw.com/image/79736768_6.jpg"
   },
   {
+   "title": "Daily life around the world, in photos",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWd3ZGNZM3Z2b0UxdGNfTHFkUTJBNDlpcGxwSUdOeFpCZE5QVERQb2cxU1lUTU1OQVBuaWNwRk5NNFU1WG1CWmQyUmZyTmFGb0xnTXpab1ZaR3dORDFFVnBoSFVzSUJaTlp0cDRRbWh1djUxTTExWXhNb1lNNU5fejJUZHE5bVpid0ZrcVV2UTA5ZmNkME41VFc5TTQ",
+   "source": "AP News",
+   "published": "2026-12-26T19:32:00Z",
+   "summary": ""
+  },
+  {
    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
    "source": "BBC News",
@@ -161,13 +169,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
    "published": "2026-12-26T19:05:41Z",
-   "summary": ""
-  },
-  {
-   "title": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3",
-   "source": "AP News",
-   "published": "2026-12-26T18:51:00Z",
    "summary": ""
   },
   {
@@ -321,6 +322,13 @@
    "summary": ""
   },
   {
+   "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFJDUGFRSEt3VzF5MXJvbWNjRGhSbFEzcWtCZEJoTTdxeFRUc1lGcmRXMmt6NXI1NmFQNVlGT1FRdXhqREJaWlF5VmJCalZoOENvaUQ1Z1gwVXRZNk1BWFpqNm1MczUzdTEwaHJja2psSW9kSlZFZjZtdDQxR3hrcnBXTjByc0tCSk5uMXV3",
+   "source": "Yahoo",
+   "published": "2026-12-26T17:33:54Z",
+   "summary": ""
+  },
+  {
    "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN",
    "source": "Times of Israel",
@@ -357,13 +365,6 @@
    "published": "2026-12-26T07:40:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
-  },
-  {
-   "title": "Report: Revolutionary Guard Effectively Runs Iran",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFBWR19wVmRxUEkwM0lJYWZXMXBialU4ZFBKTUc3ZTBLMmdqalVlTHlORUZLQUhwQVpMNVJfMDlYeVQ1Z2o0b3VFQl9jTEg4UE9WX1Nwa2xEc2JOdkdEeHhEcjJGZGZmcjdiWFQ2SV90bTctTUc0d1RIMmRfY2stcjZGX2t6WHdsTWhwMVZnbDJTQ2hSRUFWX0s2ZDBiQ2pnd0E",
-   "source": "Yahoo",
-   "published": "2026-12-26T01:09:00Z",
-   "summary": ""
   },
   {
    "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
@@ -442,13 +443,6 @@
    "summary": ""
   },
   {
-   "title": "Saudi Arabia Latest and Breaking News",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T09:05:41Z",
-   "summary": ""
-  },
-  {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
    "url": "https://www.jpost.com/middle-east/article-919377",
    "source": "Jerusalem Post",
@@ -456,6 +450,7 @@
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
    "also": [
+    "Al Arabiya",
     "AP News",
     "Yahoo"
    ]
@@ -493,14 +488,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-26T17:10:46Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
    "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
    "source": "NBC News",
@@ -515,14 +502,12 @@
    ]
   },
   {
-   "title": "Steve Bannon Tells Ex-Boss Donald Trump ‘MAGA Supporters Have Seen Enough Wars’ Amid Cuba Drama",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHQwSzNKNkk2ZFBPLUxtSS1HUXNrYUpzSU5nMlQ4dFlVMUI0M3R3dWlYb05BSm5NQXZxQTBXMDNLaGl1aHVYR3l4RXRYRFpuZFhVanN3TE9FZmt2dUwzLUdKRU43OU50RnUxQjIxeWR3WEN4azZHTTRkWk0yMG9KNzBBTS01YTZUWXBJTmVuMA",
-   "source": "Yahoo",
-   "published": "2026-12-26T16:04:49Z",
-   "summary": "",
-   "also": [
-    "Politico"
-   ]
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-26T17:10:46Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "Republican Senator Bill Cassidy Sounds Alarm on Trump’s Expected Cuba Strike",
@@ -561,6 +546,13 @@
    "also": [
     "NBC News"
    ]
+  },
+  {
+   "title": "‘MAGA has seen enough war’: Conservatives warn Vance could face political blowback over Cuba",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs",
+   "source": "Politico",
+   "published": "2026-12-24T18:39:00Z",
+   "summary": ""
   },
   {
    "title": "Trump downplays immediate Cuba operation",
@@ -642,7 +634,7 @@
    "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919409",
    "source": "Jerusalem Post",
    "published": "2026-12-26T16:16:52Z",
-   "summary": "Shalev was attacked on Friday in the West Bank settlement of Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
+   "summary": "Shalev was attacked on Friday in Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004"
   },
   {
@@ -811,6 +803,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
   },
   {
+   "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFJDUGFRSEt3VzF5MXJvbWNjRGhSbFEzcWtCZEJoTTdxeFRUc1lGcmRXMmt6NXI1NmFQNVlGT1FRdXhqREJaWlF5VmJCalZoOENvaUQ1Z1gwVXRZNk1BWFpqNm1MczUzdTEwaHJja2psSW9kSlZFZjZtdDQxR3hrcnBXTjByc0tCSk5uMXV3",
+   "source": "Yahoo",
+   "published": "2026-12-26T17:33:54Z",
+   "summary": ""
+  },
+  {
    "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pHa3VtQzJieGRGSkdxUkxYa19wQVd3M2g3NERQT3BTRW9xaFlYenQzT2loLTFwS2pNRUJrZGhtZ0VUM3NSWU5OdFR6SVhmcVJHYU5YQU9ZaUo4cXN3NFJYV3hCRVk2Q3JZUHpwTlhQQkFVUjhhaGRpU01aSzN6YUw1Mk1rNlJhNms5Q3ZtVlpFbS1UdThpNjF6M0pQd1AxbzdZeEFR",
    "source": "Yahoo",
@@ -822,13 +821,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3k1dk9BZ2N5aEwzcmVYZjFYR3ViNGR4bDBzUUJySnV5cjQ4WDZhTGJ4MjVSZFI5Um1BbExkWDVGU3BSVTFWY09qU21WRWd1ZDhGNGZNdHJBRUhwZG5qVUlsZkpSeVFHdDBpVDJIRnNIdkloS05MdHNnLVVSUTZyY3ZuMHlpNVNPczVnS3hGUWgyRko2c0FFVlR0d0Z5MkF1TFE",
    "source": "Arab News",
    "published": "2026-12-26T15:52:36Z",
-   "summary": ""
-  },
-  {
-   "title": "Silicon Valley Is Seriously Debating Whether AI Should Rule Humanity",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFNTSFVFenNnTXJRcXA3bWN0dXUyWTJUREZmSUM2b0wtZzJETFNDanRHYktyRE9RSFZ0bUNkZVdLN0RleG5xRzhudnJ2ZUhGUjFrZEszTURBWU1DcE0xcUZoNXYzTXBFT0VfYktpaXBsSDlneGIzQzQybktMMl9YOUR3UmstLVVFZlk2N0lpVE5MazVnSUxBUGRlMEFlQk9RaFE",
-   "source": "Yahoo",
-   "published": "2026-12-26T15:44:26Z",
    "summary": ""
   },
   {
@@ -1500,8 +1492,8 @@
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-26T19:11:47Z",
-   "from": "2026-12-26T19:11:47Z",
+   "at": "2026-12-26T19:15:03Z",
+   "from": "2026-12-26T19:15:03Z",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeElZUmRVUG9XNlRBTFBSa2d1Y3VIV1d5UnRGRk9LY3AwVmlwUG5uVFlZekVIZU9kZ1ZTc0I2YVJkNlN4LW5KUWZaOFhHSURxQ3VrLWdQUzJQWGNHSXFCc3hZZFVUcEV1cTdRWUhua3ZPamtNWFF2ZldlZU5yaUJYdnpyUDVRb2pOZXJRajRtbHF6dXk2M0dyMENqc01fU2xnUEtOUVZVSmRlcmNxNm5lV2lR",
    "source": "Times of Israel (live)"
   },
@@ -1532,9 +1524,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T19:28:20Z",
+ "hazardsAt": "2026-12-26T19:43:53Z",
  "warnings": [],
- "checked": "2026-12-26T19:28:20Z",
+ "checked": "2026-12-26T19:43:53Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
