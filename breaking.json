@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:14:46Z",
+ "updated": "2026-12-26T03:30:31Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -11,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority - report",
+   "url": "https://www.jpost.com/middle-east/article-919387",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T03:19:49Z",
+   "summary": "One cause of Turkey's newfound presence in Syrian air defense is the fact that so many of Syria's existing systems were destroyed during the Syrian civil war, forcing Damascus to change its strategy.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4360,w_6541/752389"
   },
   {
    "title": "Kyiv mayor says missiles struck city moments after Christmas ceasefire with Russia ended",
@@ -42,13 +50,6 @@
    "published": "2026-12-24T20:40:16Z",
    "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
-  },
-  {
-   "title": "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDFfMnNLMHotMC1vYVFtVHE2enNYRlVSVS1SX0hVX0JKQm05bHI1YnlCcEhsTnczOElKMTNZMFhhY1ptUjZBNlgxclgtVVp0V3JlMW9HZWl6Y09aQkFzSUxYdVhXZVpSQjlKbW9oWHNvT2txMW1nYW1NNTBlaEZiMzlaZnJ0cmJrM3ZwR0hPTXBaOHFUTzF6WU1FQU9aT1hIdE95b2tjLXJBdw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T23:08:58Z",
-   "summary": ""
   },
   {
    "title": "Pakistan shuts down Al Jazeera bureau after dispute over coverage of deadly attack",
@@ -120,17 +121,17 @@
    ]
   },
   {
-   "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB",
-   "source": "AP News",
-   "published": "2026-12-26T02:38:00Z",
-   "summary": ""
-  },
-  {
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-26T02:21:32Z",
+   "published": "2026-12-26T03:21:41Z",
+   "summary": ""
+  },
+  {
+   "title": "DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNy1aWGJpcGJZUVJPMVdBTlBQVkVkSGVRclVDRnhPMnFScFg5QVJjanZiRkxUVGZUd2x3TUVrQ1VhME9oam5zSGN4azVZRGlfSmF5eVR4UWxTanhiM1RDcVIyTWt1QlhRemlacmp5NGtWLUVLcm11ZUpmaXoxb2w2RXNIdw",
+   "source": "AP News",
+   "published": "2026-12-26T03:20:00Z",
    "summary": ""
   },
   {
@@ -633,6 +634,14 @@
  ],
  "turkey": [
   {
+   "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority - report",
+   "url": "https://www.jpost.com/middle-east/article-919387",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T03:19:49Z",
+   "summary": "One cause of Turkey's newfound presence in Syrian air defense is the fact that so many of Syria's existing systems were destroyed during the Syrian civil war, forcing Damascus to change its strategy.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4360,w_6541/752389"
+  },
+  {
    "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw",
    "source": "AP News",
@@ -640,14 +649,11 @@
    "summary": ""
   },
   {
-   "title": "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORDFfMnNLMHotMC1vYVFtVHE2enNYRlVSVS1SX0hVX0JKQm05bHI1YnlCcEhsTnczOElKMTNZMFhhY1ptUjZBNlgxclgtVVp0V3JlMW9HZWl6Y09aQkFzSUxYdVhXZVpSQjlKbW9oWHNvT2txMW1nYW1NNTBlaEZiMzlaZnJ0cmJrM3ZwR0hPTXBaOHFUTzF6WU1FQU9aT1hIdE95b2tjLXJBdw",
-   "source": "Times of Israel",
-   "published": "2026-12-25T23:08:58Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Syria arrests Assad-era deputy defense minister",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
+   "source": "Arab News",
+   "published": "2026-12-25T18:46:35Z",
+   "summary": ""
   },
   {
    "title": "Report: Golan initiates meeting with deputy AGs to define limits of his authority over police",
@@ -691,14 +697,6 @@
    "source": "Al Arabiya",
    "published": "2026-12-24T20:52:58Z",
    "summary": ""
-  },
-  {
-   "title": "Syria's Alawites still face persecution despite 1.8 million refugee returns, EU agency says",
-   "url": "https://www.jpost.com/middle-east/article-919280",
-   "source": "Jerusalem Post",
-   "published": "2026-12-24T13:21:26Z",
-   "summary": "Detainees described torture and severe beatings, with most documented cases involving Alawite men, including former security personnel who went through reconciliation.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2260,w_3500/752214"
   }
  ],
  "temple": [
@@ -761,19 +759,19 @@
    ]
   },
   {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-25T20:07:22Z",
+   "summary": ""
+  },
+  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
    "source": "DW",
    "published": "2026-12-25T18:28:00Z",
    "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
    "image": "https://static.dw.com/image/79701498_6.jpg"
-  },
-  {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-25T18:06:06Z",
-   "summary": ""
   },
   {
    "title": "Russian government says new equipment at oil plants will boost fuel supply",
@@ -794,16 +792,11 @@
    ]
   },
   {
-   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "source": "CBC News",
-   "published": "2026-12-25T12:11:28Z",
-   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
-   "also": [
-    "Sky News",
-    "DW"
-   ]
+   "title": "Russia And The Caucasus",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41SU1OYUdwTmJhdjI3M2FQaWtQSTFrU3dFTV9HZDF3V2VWWDhwaUhXSHAtTXlESmR3M3V3Q3pSTlZUMmIyQWxXZDgyVWFtUk91cEhiQzFDNkFQNFBieFJEVHRMZnI5dE1nbVJiSlNkTkp2U1Zib0E",
+   "source": "Al Arabiya",
+   "published": "2026-12-25T16:41:47Z",
+   "summary": ""
   },
   {
    "title": "China warns of global economic chaos over US chip law",
@@ -822,11 +815,16 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
-   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPczJtWkE5SUltaFIzU0NnZnJDTDNDRjhOS3M3S2JWU1J3UkpWNVd5al90Y2ExdmIyeGxkcmV3R205RVAxTzNPX1RJZi1KRDRoeWI1aWdqbmFYT2JRdGxnMTYzZEFhb2kyUFVxTFJfZXIxMXBnNE9JSFpac1lBLTc2Ukx6ZFY",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-25T11:06:16Z",
-   "summary": ""
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+   "source": "CBC News",
+   "published": "2026-12-25T12:11:28Z",
+   "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+   "image": "https://i.cbc.ca/ais/875cca3d-2621-40e8-a1f7-713a623d14f8,1798199023909/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C5387%2C3030%29%3B",
+   "also": [
+    "Sky News",
+    "DW"
+   ]
   }
  ],
  "ai": [
@@ -1027,6 +1025,9 @@
   "title": "This week so far",
   "text": "Meter: 67% toward 2027, unchanged since Monday\nNo factor changed direction this week.\n\nBiggest stories\n• Trump hosted Eisenkot in Florida and said there is no immediate plan for further military action in Iran. ([BBC News](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o))\n• Trump claimed the Saudis are \"very close\" to normalization with Israel; nothing was signed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions))\n• Israeli officials say Washington backs disarming Hamas by force if it will not give up its weapons (unnamed sources). ([Ynet](https://www.ynetnews.com/article/rju70tyzxg))\n• A US-brokered holiday truce between Russia and Ukraine began on Christmas Eve; by Christmas morning each side accused the other of breaking it. ([ABC News](https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234))\n• Right-wing rioters attacked police and journalists in Jerusalem; 13 were arrested. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists))\n\nProphetic markers\n• King of the north: Russia struck Ukraine hard before the truce, and a Russian attack killed two during it. ([CBC News](https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792))\n• Kings of the east: the US and China extended their trade truce six months; China's envoy signalled interest in Gaza reconstruction (single report). ([NPR](https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce))\n• Image of the beast (AI): insiders from Microsoft, Anthropic and Google warned AI is close to slipping out of human control. ([Fortune](https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-TC-1001357",
@@ -1542,7 +1543,7 @@
  ],
  "hazardsAt": "2026-12-26T03:14:46Z",
  "warnings": [],
- "checked": "2026-12-26T03:14:46Z",
+ "checked": "2026-12-26T03:30:31Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
