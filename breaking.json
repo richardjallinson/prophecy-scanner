@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:49:40Z",
+ "updated": "2026-12-26T11:05:26Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -112,14 +112,15 @@
  ],
  "world": [
   {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "source": "BBC News",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
+   "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
+   "source": "CBC News",
+   "published": "2026-12-26T10:49:05Z",
+   "summary": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.",
+   "image": "https://i.cbc.ca/ais/8e59c15f-09de-41b1-b7c0-ebc3c6aaf608,1798276574601/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C2200%2C1237%29%3B",
    "also": [
-    "CBS News"
+    "CBS News",
+    "BBC News"
    ]
   },
   {
@@ -128,7 +129,10 @@
    "source": "ABC News",
    "published": "2026-12-26T10:13:23Z",
    "summary": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg",
+   "also": [
+    "DW"
+   ]
   },
   {
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
@@ -150,6 +154,13 @@
    "image": "https://static.dw.com/image/79659416_6.jpg"
   },
   {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-26T10:49:21Z",
+   "summary": ""
+  },
+  {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
@@ -162,13 +173,6 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
    "source": "AP News",
    "published": "2026-12-26T10:18:36Z",
-   "summary": ""
-  },
-  {
-   "title": "Fireworks explode during large fire in Philippines",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDVYTUxHNTY3Y3Y5Y1kzV05uYnNyOTdmYXJqRm5IUERhRWstTTZlY0dMNW8tVTRkdmppNmRBbmZ2QlgyRFZhOVloUHJ5cGVFX3B5cUkzX0NhRkRHZ0J1MXdzdHVEVnMybWpRcFNrR1FtZnlmWldpV1pZMnlWU0d3eUZvTjNwdlZRQlBEbnItNGJvSEhaeHFEbnBMeTRITmhQeEdwU3J2azltc0h4NEE",
-   "source": "CNN",
-   "published": "2026-12-26T10:18:00Z",
    "summary": ""
   },
   {
@@ -188,28 +192,28 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
   },
   {
-   "title": "Iran: Victims without justice one year after protests",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW",
-   "published": "2026-12-26T07:40:00Z",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "image": "https://static.dw.com/image/75869372_6.jpg"
-  },
-  {
-   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "source": "CBC News",
-   "published": "2026-12-25T20:41:35Z",
-   "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
-   "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B"
-  },
-  {
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "source": "NBC News",
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
+  },
+  {
+   "title": "King Charles delivers Christmas message from his home for the first time",
+   "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+   "source": "NBC News",
+   "published": "2026-12-25T15:01:40Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
+  },
+  {
+   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+   "source": "Sky News",
+   "published": "2026-12-24T18:25:00Z",
+   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7441342.jpg?20261225142548"
   }
  ],
  "trump": [
@@ -773,7 +777,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-26T02:34:04Z",
+   "published": "2026-12-26T03:32:28Z",
    "summary": ""
   },
   {
@@ -1545,9 +1549,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T10:49:40Z",
+ "hazardsAt": "2026-12-26T11:05:26Z",
  "warnings": [],
- "checked": "2026-12-26T10:49:40Z",
+ "checked": "2026-12-26T11:05:26Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
