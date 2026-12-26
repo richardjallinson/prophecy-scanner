@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:30:41Z",
+ "updated": "2026-12-26T09:46:26Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T23:53:04Z",
    "summary": ""
+  },
+  {
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas pause - report",
+   "url": "https://www.jpost.com/middle-east/article-919393",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T09:33:29Z",
+   "summary": "Arabic news outlets report Friday clashes in Beirut, reopened roads, an airport website hack, and pre-Christmas unrest.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3887,w_5830/752396"
   },
   {
    "title": "Turkey's entry into Syrian air defense could threaten Israel's air superiority - report",
@@ -101,16 +109,12 @@
  ],
  "world": [
   {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR",
-   "published": "2026-12-26T09:09:57Z",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-   "also": [
-    "CBS News",
-    "BBC News"
-   ]
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T09:35:19Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
   },
   {
    "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
@@ -119,6 +123,17 @@
    "published": "2026-12-26T09:14:23Z",
    "summary": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines",
    "image": "https://s.abcnews.com/images/International/wirestory_b2e6060ae007352edc6ad246608eb213_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -189,14 +204,6 @@
    "published": "2026-12-25T20:41:35Z",
    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
    "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B"
-  },
-  {
-   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
-   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-   "source": "NBC News",
-   "published": "2026-12-25T20:06:18Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -482,9 +489,9 @@
    "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
    "also": [
-    "CNN",
     "Times of Israel",
     "Al Arabiya",
+    "CNN",
     "Yahoo"
    ]
   },
@@ -506,6 +513,13 @@
    "published": "2026-12-25T14:55:53Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
+   "title": "Cubans face anxious Christmas amid US pressure",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
+   "source": "CNN",
+   "published": "2026-12-25T15:02:00Z",
+   "summary": ""
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -684,12 +698,15 @@
  ],
  "ruchina": [
   {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
-   "published": "2026-12-25T23:21:36Z",
-   "summary": "Russia fired ballistic missiles at Kyiv shortly after the Christmas ceasefire ran out, the BBC and the Kyiv Independent report.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+   "published": "2026-12-26T09:35:19Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "also": [
+    "NBC News"
+   ]
   },
   {
    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
@@ -700,8 +717,8 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "Times of Israel",
+    "AP News",
     "CBS News",
-    "BBC News",
     "Al Arabiya"
    ]
   },
@@ -769,23 +786,20 @@
    "summary": ""
   },
   {
-   "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-   "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-   "source": "NBC News",
-   "published": "2026-12-25T13:59:48Z",
-   "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "China warns of global economic chaos over US chip law",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
    "source": "BBC News",
    "published": "2026-12-25T14:01:20Z",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+   "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+   "source": "NBC News",
+   "published": "2026-12-25T13:59:48Z",
+   "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
   }
  ],
  "ai": [
@@ -844,7 +858,8 @@
    "published": "2026-12-25T14:20:21Z",
    "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
    "also": [
-    "AP News"
+    "AP News",
+    "Yahoo News"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
@@ -890,7 +905,7 @@
   }
  ],
  "images": {
-  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
   "https://www.jpost.com/international/article-919357": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4096,w_6144/752352",
   "https://www.jpost.com/middle-east/article-919377": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
   "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244": "https://img.turkiyetoday.com/images/2026/12/25/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244_20261225163205.jpg",
@@ -1510,9 +1525,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T09:30:41Z",
+ "hazardsAt": "2026-12-26T09:46:26Z",
  "warnings": [],
- "checked": "2026-12-26T09:30:41Z",
+ "checked": "2026-12-26T09:46:26Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
