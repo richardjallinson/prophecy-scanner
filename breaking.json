@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:17:13Z",
+ "updated": "2026-12-26T21:32:46Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -8,6 +8,17 @@
    "published": "2026-12-26T11:08:18Z",
    "summary": "The military said the pair posed an immediate threat after approaching Israeli forces deployed under the ceasefire agreement, adding that troops acted immediately upon identification.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736215",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T20:07:25Z",
+   "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_383,w_624/752435",
    "also": [
     "Times of Israel"
    ]
@@ -42,17 +53,6 @@
    "published": "2026-12-26T16:16:52Z",
    "summary": "Shalev was attacked on Friday in Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T20:07:25Z",
-   "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_383,w_624/752435",
    "also": [
     "Times of Israel"
    ]
@@ -160,19 +160,19 @@
    "summary": ""
   },
   {
+   "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V",
+   "source": "AP News",
+   "published": "2026-12-26T20:52:00Z",
+   "summary": ""
+  },
+  {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
    "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
    "source": "CBS News",
    "published": "2026-12-26T20:01:47Z",
    "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/8f0a956e-672a-4877-ac0d-8adc901bd277/thumbnail/1200x630/4477f8a1173418989d3c84a043d32cc4/screenshot-2026-12-26-at-2-45-19-pm.png"
-  },
-  {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ",
-   "source": "AP News",
-   "published": "2026-12-26T20:29:00Z",
-   "summary": ""
   },
   {
    "title": "Mada Masr case puts press freedom on trial in Egypt",
@@ -222,7 +222,10 @@
    "source": "NBC News",
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -395,18 +398,11 @@
    "summary": ""
   },
   {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "source": "BBC News",
-   "published": "2026-12-23T15:26:37Z",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "Politico",
-    "Sky News",
-    "CBC News",
-    "CNN"
-   ]
+   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war | CNN Business",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV",
+   "source": "CNN",
+   "published": "2026-12-23T09:00:44Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -486,14 +482,25 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
   },
   {
-   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-   "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
-   "source": "ABC News",
-   "published": "2026-12-25T21:23:10Z",
-   "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
-   "image": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "source": "BBC News",
+   "published": "2026-12-26T21:21:45Z",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
+  },
+  {
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "source": "NBC News",
+   "published": "2026-12-26T16:37:42Z",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
-    "Arab News"
+    "CNN",
+    "Jerusalem Post",
+    "Times of Israel",
+    "Al Arabiya"
    ]
   },
   {
@@ -511,20 +518,6 @@
    "published": "2026-12-26T17:10:46Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-   "source": "NBC News",
-   "published": "2026-12-26T16:37:42Z",
-   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
-   "also": [
-    "Yahoo",
-    "Jerusalem Post",
-    "Times of Israel",
-    "Al Arabiya"
-   ]
   },
   {
    "title": "Republican Senator Bill Cassidy Sounds Alarm on Trump’s Expected Cuba Strike",
@@ -755,10 +748,7 @@
    "source": "BBC News",
    "published": "2026-12-26T13:05:14Z",
    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-   "also": [
-    "Yahoo"
-   ]
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
@@ -793,17 +783,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5653,w_7861/752382"
   },
   {
+   "title": "One Bot Proposes To Another The Same Day Texas Senator Files Bill To Ban AI Marriage",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWpycWVvSklhVUhCc2pqTXRfZW5WeUhUTkxiMzB5aEwtS1VEOC1ETFRNaU03dmZla1ZsZjZqbDRES1NsX3dVbmFJR2tZYkhPb1k0ZGRyQk1RekJfY2YyRlJoaWlNbk43ZlE5UnFUczFzU3R4eU41dE1mXzRRbW82bWMxN0NOWHpwN3FWR2xkendXZ3c",
+   "source": "Yahoo",
+   "published": "2026-12-26T20:00:18Z",
+   "summary": ""
+  },
+  {
    "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenMwT3FxVHM5ZWdBYkFKSzlRQkJQMGxKNjhENGFCV1R2RDVvTDR2MmRCTVJHM24wczBlY2Jhc3VKY3Y5ODRkRlpKaHprRjBuV3d1ZVdvS2laOHlyY1hFQWVnVkpXeE5rd2hvWUs5Q3IxdUhDaGZtVnAwTE5nWEdDbDA2Nkt6WTRBNFRoQm9mQTFVYXVKUHc",
    "source": "Yahoo",
    "published": "2026-12-26T18:49:38Z",
-   "summary": ""
-  },
-  {
-   "title": "Report: North Korean Hackers Used US AI in $400M Crypto Scam",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjgwMEFERl9qdnY4dEdJa1lremo4Q3BwemtSakJVNUhjMjRPbVItc1M1X1JFbHpNd1dGQk1NLUVXb1ljc3dMb21pUnlsTmtVWjlJX1NYamlDay1jWFVyMUxqX0xsNVUwX29SOXI5RDRYRFBjWVBKQzNRNTVRR3MwcThPaTBkcUtHMFFIMjl0cw",
-   "source": "Yahoo",
-   "published": "2026-12-26T17:49:22Z",
    "summary": ""
   },
   {
@@ -825,6 +815,13 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg",
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
+   "summary": ""
+  },
+  {
+   "title": "HelloFresh says hackers used AI to access customer data across its brands",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-25T21:59:54Z",
    "summary": ""
   },
   {
@@ -865,17 +862,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T15:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
-   "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
-   "source": "NBC News",
-   "published": "2026-12-25T12:05:44Z",
-   "summary": "President Donald Trump said he’ll sign the bipartisan bill passed by Congress designed to keep the United States’ most powerful AI chips out of the hands of adversaries. NBC’s Julie Tsirkin reports for TODAY.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg",
-   "also": [
-    "Arab News"
-   ]
   }
  ],
  "images": {
@@ -1505,9 +1491,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T21:17:13Z",
+ "hazardsAt": "2026-12-26T21:32:46Z",
  "warnings": [],
- "checked": "2026-12-26T21:17:13Z",
+ "checked": "2026-12-26T21:32:46Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
