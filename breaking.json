@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:08:36Z",
+ "updated": "2026-12-26T12:24:21Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -11,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+   "url": "https://www.jpost.com/middle-east/article-919397",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T12:06:09Z",
+   "summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3123,w_4684/752397"
   },
   {
    "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
@@ -77,27 +85,20 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
   },
   {
+   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "url": "https://www.jpost.com/middle-east/article-919326",
+   "source": "Jerusalem Post",
+   "published": "2026-12-24T20:40:16Z",
+   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
+  },
+  {
    "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919392",
    "source": "Jerusalem Post",
    "published": "2026-12-26T07:51:31Z",
    "summary": "A senior defense official says Israel could consider withdrawing from parts of Syria, subject to US guarantees, demilitarization, and security arrangements.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
-  },
-  {
-   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919390",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T07:44:09Z",
-   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
-  },
-  {
-   "title": "Islamist Boko Haram attack kills 56 soldiers in Chad",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUZIQzNQdGd6LTN6RHhaaE9wRUxGWTlZQzFfd0k1S3lOcUF4MmVwbE1tak9ESWhCZTNfbkVKbmdReXdZSGFPRi1sQUVQUkxKc2U3ZDFYc0RiN1VRU2x2Tl9yTlF4NjVpbmYxaVVTYUNZbjJrOHlqZmtyX0wzdFJMUDl2OXJickQ0YzVF",
-   "source": "Times of Israel",
-   "published": "2026-12-26T08:20:03Z",
-   "summary": ""
   },
   {
    "title": "Russian missiles strike Kyiv as Christmas truce ends",
@@ -109,16 +110,16 @@
  ],
  "world": [
   {
-   "title": "Boko Haram attack kills dozens of Chadian soldiers",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-   "source": "NPR",
-   "published": "2026-12-26T11:32:03Z",
-   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+   "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+   "source": "ABC News",
+   "published": "2026-12-26T12:22:02Z",
+   "summary": "Boko Haram has killed 56 Chadian soldiers and wounded 145 others in a deadly attack",
+   "image": "https://s.abcnews.com/images/International/wirestory_7d6c29d23b1cfffc204b7e7ec250dc31_16x9_1600.jpg",
    "also": [
+    "NPR",
     "CBS News",
-    "CBC News",
-    "BBC News"
+    "CBC News"
    ]
   },
   {
@@ -126,11 +127,27 @@
    "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
    "source": "ABC News",
    "published": "2026-12-26T10:13:23Z",
-   "summary": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg",
+   "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 7,000, according to government figures.",
+   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "source": "ABC News",
+   "published": "2026-12-26T12:11:00Z",
+   "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
+   "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg",
    "also": [
-    "DW"
+    "NPR"
    ]
+  },
+  {
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+   "source": "BBC News",
+   "published": "2026-12-26T12:10:29Z",
+   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
   },
   {
    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
@@ -144,22 +161,26 @@
    ]
   },
   {
-   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE",
+   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "source": "CBS News",
+   "published": "2026-12-26T11:15:34Z",
+   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
+  },
+  {
+   "title": "Africa News Reports | Latest News in Africa",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
    "source": "AP News",
-   "published": "2026-12-26T11:17:00Z",
+   "published": "2026-12-26T11:49:25Z",
    "summary": ""
   },
   {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR",
-   "published": "2026-12-26T09:09:57Z",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-   "also": [
-    "CBS News"
-   ]
+   "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3",
+   "source": "AP News",
+   "published": "2026-12-26T11:48:00Z",
+   "summary": ""
   },
   {
    "title": "Far right in power: How Europe's parties compare to AfD",
@@ -170,19 +191,15 @@
    "image": "https://static.dw.com/image/80248429_6.jpg"
   },
   {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-26T11:11:28Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
-   "source": "ABC News",
-   "published": "2026-12-26T10:12:12Z",
-   "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+   "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+   "source": "Sky News",
+   "published": "2026-12-26T10:42:00Z",
+   "summary": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933",
+   "also": [
+    "DW"
+   ]
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -199,22 +216,6 @@
    "published": "2026-12-26T07:45:00Z",
    "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
-  },
-  {
-   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
-   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-   "source": "NBC News",
-   "published": "2026-12-25T20:06:18Z",
-   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
-  },
-  {
-   "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-   "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-   "source": "Sky News",
-   "published": "2026-12-24T18:25:00Z",
-   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7441342.jpg?20261225142548"
   }
  ],
  "trump": [
@@ -635,14 +636,20 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
   },
   {
+   "title": "Al-Zaidi: Kurdistan Is Part of Iraq",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFZZUExxVDlHeUM4UkRLcndHcXNEVDZGblRYUDhubDFyQkEwM0F1ZGtEdDF3X1ppSFBtZnZjejR5eWpxczEzUVhjbFE1WnlwXy1MQVpKVWd4Y3FKZmpURW5TMWt6VExhbTNpUjJPMXowbS1ySlNFUExqZFNKdXNaei0yeFltVUJCSXlQeTRQSdIBlAFBVV95cUxQWVFfSlpvS2h3Z21OVFppLUUtRm5XNFNidXhxQzZFWTFzUW9Hc0xoMGJQd1BseDc1Q2NyYmlGbWhaTGI1TF9RckoxSHlHamlmd1FoY1llZnNGUjZxZmQwMnVaVFdxUkdManh1YkFBeHNpeS15eTZqdVZBYjhrdy1Rb2ZYQ21FNW1JSlNiT3V1c1M2Q1Bn",
+   "source": "Al Arabiya",
+   "published": "2026-12-26T12:06:42Z",
+   "summary": ""
+  },
+  {
    "title": "Indonesia denies report of planned S-400 air defense deal with Turkey",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEp0WC1kQ043ZDdfdmRUaWF5dWl5V3hhZ2hfbllEaFVycFE1SENNbmUtUkwzVHljWWxSSVpWRkpmeEg1TmVWaG1Bd0RldmtqQnJkWGxCRUtiV0tOMHN2VHVsUzJnTHo0UlA4elVSakhudG9vN2NFcS0yczFZNlEzRXl6UXhORExUVG02NEFoejZBRmhUb1EzV2xidnk0VFJRZkE",
    "source": "Times of Israel",
    "published": "2026-12-26T09:30:03Z",
    "summary": "",
    "also": [
-    "Arab News",
-    "Yahoo"
+    "Arab News"
    ]
   },
   {
@@ -675,13 +682,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVBpZkRhUXZucHNHSVU1dG9ERFNXS1JienlGNUZrcHBSWXFrRVRoVmZ4V19raExMczFWUjBzZmdYNkZvYXRQSk1pVE5saGEzTkdRSFMxMFhEaGdYUFEzaWltdUF3emUzRlNqZGxOWUhEalZiQ19fN0JQQ1JpeVdGaDdzV2ZFMk9QWjd5eDdvLXNYR2Vl",
    "source": "Yahoo",
    "published": "2026-12-25T13:00:03Z",
-   "summary": ""
-  },
-  {
-   "title": "Netanyahu Says Turkey Has Turned Against Israel",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjdPd2hma3FWMzBpM0N6ajNfSU1ZalhhRnV3anhUREdmUElHZnFTZU94bkdZRWdRTnlvUWNScnpuVEl6M2Jld25aQlQtWlpMekpVU0tBN2JwU0FoNU53dEZlWXVaNTdQcElRLXlCNURLdWMzVk9XdjRLcTZlS1gyTGJXdS1KNXRVSmk2cjBHYVVDaFFsLUlXdmw2TDBHLTdyM1HSAacBQVVfeXFMUER3OGJTUXVLZEdtb0E4VmFmNmZHQko5R3l3bVNKU2hQRF8wRWdQWVBDMmdheFk3SC1lNUlLV3BCaEdvWExpcmhsVWpJVHVfYkYwc1A1eUhuUEtzU0RCdU5fVVlmcW5hQ3dVdFkyN1d4aDZ2SnB1VV9YVXRZNUtwUTM5ejZ2dmtWQjBpLVhWOUJZYldOM3kxdnJFQngxMjBwR1prY0NyT1E",
-   "source": "Al Arabiya",
-   "published": "2026-12-24T20:52:58Z",
    "summary": ""
   }
  ],
@@ -718,9 +718,9 @@
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
    "source": "ABC News",
-   "published": "2026-12-26T10:12:12Z",
-   "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "published": "2026-12-26T12:11:00Z",
+   "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
+   "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg",
    "also": [
     "AP News",
     "NPR",
@@ -735,6 +735,14 @@
    "published": "2026-12-25T12:14:08Z",
    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "source": "CBS News",
+   "published": "2026-12-26T11:15:34Z",
+   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
   },
   {
    "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
@@ -798,14 +806,6 @@
    "published": "2026-12-25T14:01:20Z",
    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-   "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-   "source": "NBC News",
-   "published": "2026-12-25T13:59:48Z",
-   "summary": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif"
   }
  ],
  "ai": [
@@ -1524,9 +1524,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T12:08:36Z",
+ "hazardsAt": "2026-12-26T12:24:21Z",
  "warnings": [],
- "checked": "2026-12-26T12:08:36Z",
+ "checked": "2026-12-26T12:24:21Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
