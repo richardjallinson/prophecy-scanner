@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:24:21Z",
+ "updated": "2026-12-26T12:40:06Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -40,6 +40,13 @@
    ]
   },
   {
+   "title": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ",
+   "source": "Times of Israel",
+   "published": "2026-12-26T11:05:03Z",
+   "summary": ""
+  },
+  {
    "title": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919394",
    "source": "Jerusalem Post",
@@ -49,13 +56,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ",
-   "source": "Times of Israel",
-   "published": "2026-12-26T10:25:38Z",
-   "summary": ""
   },
   {
    "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
@@ -131,15 +131,20 @@
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
+   "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+   "source": "NPR",
+   "published": "2026-12-26T12:38:11Z",
+   "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
    "source": "ABC News",
    "published": "2026-12-26T12:11:00Z",
    "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
-   "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg",
-   "also": [
-    "NPR"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg"
   },
   {
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -208,14 +213,6 @@
    "published": "2026-12-26T09:00:00Z",
    "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
-  },
-  {
-   "title": "Landslides in South America kill dozens",
-   "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-   "source": "Sky News",
-   "published": "2026-12-26T07:45:00Z",
-   "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
   }
  ],
  "trump": [
@@ -722,8 +719,8 @@
    "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
    "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg",
    "also": [
-    "AP News",
     "NPR",
+    "AP News",
     "Yahoo",
     "Times of Israel"
    ]
@@ -778,10 +775,10 @@
    "summary": ""
   },
   {
-   "title": "Snow leopards vanish from parts of Russia and China as global population estimate tops 6,000",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk1iTjRNeFRGemctaDhfbHdzLVpycm5wZUN0R3NZX01QMlR4NzZOa0FGWnM2NmszUkFUVVd2ZTZfcEw0RHJYZXdlcXlzRWRCZzNVSHdnWklCaXJvdUdXV3lpNDJ5dWpaMkR0ejVrYWhiX2VVU2xmX280VjF1aGhUN213Vk5XRkVxZzhwYUhZZXBRUWtoLXRr",
+   "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU9ELVMwQ1RMaHhPOFl2b2xleWlndFVPaWFhQzczcG9jVzhyVHVWcEZFSFpEekJ2QkdlbXZWQnRUa0N0YUZNakRpeHZyQlgydGtKSVhGQWdJczduSjV4b29RMHJacklQODRQdTBNUHJ6VHk2b0NUN0pQS0FTa09xNmZOc2VPUXJWVEVxNU9xNTVJQQ",
    "source": "Yahoo",
-   "published": "2026-12-26T01:08:00Z",
+   "published": "2026-12-26T02:04:00Z",
    "summary": ""
   },
   {
@@ -1524,9 +1521,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T12:24:21Z",
+ "hazardsAt": "2026-12-26T12:40:06Z",
  "warnings": [],
- "checked": "2026-12-26T12:24:21Z",
+ "checked": "2026-12-26T12:40:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
