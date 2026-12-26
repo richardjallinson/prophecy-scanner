@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:48:20Z",
+ "updated": "2026-12-26T22:03:52Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -8,17 +8,6 @@
    "published": "2026-12-26T11:08:18Z",
    "summary": "The military said the pair posed an immediate threat after approaching Israeli forces deployed under the ceasefire agreement, adding that troops acted immediately upon identification.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/736215",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "IDF strikes senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T18:57:34Z",
-   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5387,w_8077/752425",
    "also": [
     "Times of Israel"
    ]
@@ -35,12 +24,26 @@
    ]
   },
   {
-   "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
-   "url": "https://www.jpost.com/middle-east/article-919393",
+   "title": "Hezbollah resumes massive sit-in protests after Christmas, halts over 30 flights from Beirut",
+   "url": "https://www.jpost.com/middle-east/article-919425",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T09:33:29Z",
-   "summary": "Arabic news outlets report Friday clashes in Beirut, reopened roads, an airport website hack, and pre-Christmas unrest.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3887,w_5830/752396"
+   "published": "2026-12-26T21:48:04Z",
+   "summary": "After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations on Saturday by creating a sand berm outside the airport.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3790,w_5685/752442",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "IDF kills senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T18:57:34Z",
+   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752443",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
@@ -228,7 +231,10 @@
    "source": "NBC News",
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -475,6 +481,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
   },
   {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-26T17:10:46Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
    "source": "BBC News",
@@ -490,10 +504,10 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
+    "CNN",
     "Jerusalem Post",
     "Times of Israel",
-    "Al Arabiya",
-    "CNN"
+    "Al Arabiya"
    ]
   },
   {
@@ -503,21 +517,6 @@
    "published": "2026-12-26T20:01:47Z",
    "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/8f0a956e-672a-4877-ac0d-8adc901bd277/thumbnail/1200x630/4477f8a1173418989d3c84a043d32cc4/screenshot-2026-12-26-at-2-45-19-pm.png"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-26T17:10:46Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Republican Senator Bill Cassidy Sounds Alarm on Trump’s Expected Cuba Strike",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdC10eG4tcnhjb09DeWx5b2MtcHA0enQ4dkJlSV93NVdGOF9ZaXo3SWFScXB0X1IzaGhSYWRaeThFWEstUDBsNDYxOTluQjQwS2I5a3h4LTA1dGFsNGhuQUdYSmNRRk03Q2M2Rm1tV1ZqeEppbUhmVnlWMm9VS3pqLXMtdFZWdw",
-   "source": "Yahoo News",
-   "published": "2026-12-26T15:57:46Z",
-   "summary": ""
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -624,13 +623,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
   },
   {
-   "title": "Report: Mother, daughter leave Munich Airport transit area for Syria",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXNLWkFBV004UklGOFJUMXZlaTlhaldqa293SVFiRUZHMWRwU0ZfNWJ1ZG5IaDl3R09xdVFhaGEtUHJnaUFyRmhBNzRDaUotdGlxOFlxWnYzNWpLTE1reVNwdEt4UnhUbDItdURWUmpVdW96bzNxRm8zenc2QWczX3JTVGU0cG9vb19sM0xpSGNIR29kOEkw",
-   "source": "Yahoo",
-   "published": "2026-12-26T15:33:34Z",
-   "summary": ""
-  },
-  {
    "title": "Al-Zaidi: Kurdistan Is Part of Iraq",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFZZUExxVDlHeUM4UkRLcndHcXNEVDZGblRYUDhubDFyQkEwM0F1ZGtEdDF3X1ppSFBtZnZjejR5eWpxczEzUVhjbFE1WnlwXy1MQVpKVWd4Y3FKZmpURW5TMWt6VExhbTNpUjJPMXowbS1ySlNFUExqZFNKdXNaei0yeFltVUJCSXlQeTRQSdIBlAFBVV95cUxQWVFfSlpvS2h3Z21OVFppLUUtRm5XNFNidXhxQzZFWTFzUW9Hc0xoMGJQd1BseDc1Q2NyYmlGbWhaTGI1TF9RckoxSHlHamlmd1FoY1llZnNGUjZxZmQwMnVaVFdxUkdManh1YkFBeHNpeS15eTZqdVZBYjhrdy1Rb2ZYQ21FNW1JSlNiT3V1c1M2Q1Bn",
    "source": "Al Arabiya",
@@ -652,10 +644,10 @@
    "summary": ""
   },
   {
-   "title": "Syria’s polio vaccination drive targets 3.5 million children",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczRPeENDUHJxdEZOVHFueXlkc2Y2V1d5Ui1CXy1wRVhydWN6LUZyNDJTRFRERzFhOHBxcjUtVkljbVo3US1xSjQyM203Rm5xX0lJa2o3TU5NZ1FVRUh0Uy1EeE1fWnh0dkl1Ml9NUDRWNGM0TmtvMTZReVBCM205d0s4di1XQ2dNc3dxX3FIcm5aNDE0Q2oxWV9kOFlKTE9QemczbF9B",
+   "title": "Syria arrests Assad-era deputy defense minister",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
    "source": "Arab News",
-   "published": "2026-12-25T20:07:03Z",
+   "published": "2026-12-25T18:46:35Z",
    "summary": ""
   }
  ],
@@ -738,8 +730,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
    "also": [
     "CBS News",
-    "Yahoo! Finance Canada",
-    "Yahoo Finance"
+    "Yahoo! Finance Canada"
    ]
   },
   {
@@ -1472,6 +1463,19 @@
    ]
   },
   {
+   "id": "unrest-047236b431d2",
+   "category": "Unrest",
+   "headline": "Hezbollah resumes massive sit-in protests after Christmas, halts over 30 flights from Beirut",
+   "summary": "After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations on Saturday by creating a sand berm outside the airport.",
+   "place": "Lebanon",
+   "lat": 34.1,
+   "lon": 36.0,
+   "at": "2026-12-26T21:48:04Z",
+   "from": "2026-12-26T21:48:04Z",
+   "url": "https://www.jpost.com/middle-east/article-919425",
+   "source": "Jerusalem Post (live)"
+  },
+  {
    "id": "unrest-b8af1a4eb84b",
    "category": "Unrest",
    "headline": "LIVE: Netanyahu addresses anti-government demonstration in Tel Aviv",
@@ -1498,9 +1502,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T21:48:20Z",
+ "hazardsAt": "2026-12-26T22:03:52Z",
  "warnings": [],
- "checked": "2026-12-26T21:48:20Z",
+ "checked": "2026-12-26T22:03:52Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
