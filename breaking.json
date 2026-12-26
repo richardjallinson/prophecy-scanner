@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:46:26Z",
+ "updated": "2026-12-26T10:02:16Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -7,6 +7,17 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T23:53:04Z",
    "summary": ""
+  },
+  {
+   "title": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919394",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T09:50:25Z",
+   "summary": "IDF forces track balloons crossing from Egypt until they land near Nahal Oz, prompting Atid LaOtef to warn against containment.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/748282",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Hezbollah supporters clash with security forces in Beirut after Christmas pause - report",
@@ -28,15 +39,12 @@
    ]
   },
   {
-   "title": "Boko Haram attack kills 56 Chadian soldiers, wounds 145 near Niger border",
-   "url": "https://www.jpost.com/international/article-919391",
+   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "url": "https://www.jpost.com/middle-east/article-919326",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T07:41:28Z",
-   "summary": "A five-hour Boko Haram assault in the Lake Chad region near Niger killed 56 Chadian soldiers and wounded 145, including a regional commander, while the army claimed 200 insurgents died.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752393",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-24T20:40:16Z",
+   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
   },
   {
    "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
@@ -53,13 +61,6 @@
    "published": "2026-12-26T07:44:09Z",
    "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
-  },
-  {
-   "title": "IDF says it thwarted attempt to smuggle contraband from Egypt to Gaza with balloons",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanpuc2JJRGhFYUg2aUgzRF9yM29TcmFqVllRc2hVZVVkQVdKUkhfam1XZzliX1FZMDdyYWNlRmRMVG5oelRXNW9LVTZ3QTdsTEI1MV9pUExTQ3ZDa0VsSE1XOHBYZlB3VV8zdi1zVmJFV0dkbzlpUEJMbEYwb3ZEd2ZPeHFlSEhsd2hSUHVzSFBfNXJmT21sRTdidFdEdjJnN19OdERHbGlLSU1wMEVwSm4yLWczUS1IbzNwa0p6UnhWNWpReUM4aQ",
-   "source": "Times of Israel",
-   "published": "2026-12-26T08:05:03Z",
-   "summary": ""
   },
   {
    "title": "Russian missiles strike Kyiv as Christmas truce ends",
@@ -97,17 +98,20 @@
    "published": "2026-12-26T05:54:15Z",
    "summary": "Instead of being a single fixed ideology, populism is a political strategy that can span left-wing, right-wing, or centrist movements – and it can function in both democratic and authoritarian ways.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2565,w_3890/752219"
-  },
-  {
-   "title": "Emirati official pulls investment from Trump-linked cryptocurrency firm - report",
-   "url": "https://www.jpost.com/international/article-919386",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T04:13:43Z",
-   "summary": "The value of the 49% stake relinquished by Nahyan will be transferred to a trust directed by former Iowa senator Tom Harkin, who said he believed the investment should never have been made.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2800,w_4200/752390"
   }
  ],
  "world": [
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "source": "BBC News",
+   "published": "2026-12-26T08:34:20Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "also": [
+    "CNN"
+   ]
+  },
   {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
@@ -115,6 +119,13 @@
    "published": "2026-12-26T09:35:19Z",
    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+  },
+  {
+   "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M",
+   "source": "AP News",
+   "published": "2026-12-26T09:44:00Z",
+   "summary": ""
   },
   {
    "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
@@ -142,28 +153,6 @@
    "published": "2026-12-26T09:00:00Z",
    "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
-  },
-  {
-   "title": "Europe News | Breaking European News Today",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
-   "source": "AP News",
-   "published": "2026-12-26T09:19:48Z",
-   "summary": ""
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "source": "BBC News",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-26T09:13:09Z",
-   "summary": ""
   },
   {
    "title": "Iran: Victims without justice one year after protests",
@@ -204,6 +193,14 @@
    "published": "2026-12-25T20:41:35Z",
    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia…",
    "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B"
+  },
+  {
+   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "source": "NBC News",
+   "published": "2026-12-25T20:06:18Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "trump": [
@@ -330,17 +327,17 @@
    ]
   },
   {
-   "title": "Iran Threatens US AI Investments in Christmas Message",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSTJ5UXV5TGI0QUViNkF5VUp3RUc0c0kwald2aUJ6S21KUWw3bnVNNTBzdzUxbHBpaVZUNWV2OEk0SGNEX3BPeXhYV3hvYzBFZzVkTm9vUTl6RmVsZVc4V3NEQkJSelZBRGZRemliZTAtS2kzekFzZWVhX1hhb1V5SjR2aW9nWVVVb0RmdmZzRWdCSjU5QnlR",
-   "source": "Yahoo",
-   "published": "2026-12-25T21:13:26Z",
-   "summary": ""
-  },
-  {
    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUk0bFlLaldlWnZUazdWMlQ0OHRaQWx3TzNKaXRNQm9BVUI3dWtNRkJiUXh2UXlWWjhTV3A2NEZnR205ZjhsalRPWGFodGNGanYtam1YQXJQRm5RbldRSFY3NENMNjRheTBBaGtpM0otay0tS2dfMzJGZW9tQnE1ZEM4dmZZUS1NbGFOVXh3",
    "source": "Yahoo",
    "published": "2026-12-25T19:15:48Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
+   "source": "Yahoo",
+   "published": "2026-12-25T18:55:59Z",
    "summary": ""
   },
   {
@@ -489,9 +486,9 @@
    "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
    "also": [
+    "CNN",
     "Times of Israel",
     "Al Arabiya",
-    "CNN",
     "Yahoo"
    ]
   },
@@ -513,13 +510,6 @@
    "published": "2026-12-25T14:55:53Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "title": "Cubans face anxious Christmas amid US pressure",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01",
-   "source": "CNN",
-   "published": "2026-12-25T15:02:00Z",
-   "summary": ""
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -623,7 +613,10 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEp0WC1kQ043ZDdfdmRUaWF5dWl5V3hhZ2hfbllEaFVycFE1SENNbmUtUkwzVHljWWxSSVpWRkpmeEg1TmVWaG1Bd0RldmtqQnJkWGxCRUtiV0tOMHN2VHVsUzJnTHo0UlA4elVSakhudG9vN2NFcS0yczFZNlEzRXl6UXhORExUVG02NEFoejZBRmhUb1EzV2xidnk0VFJRZkE",
    "source": "Times of Israel",
    "published": "2026-12-26T09:19:35Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
@@ -1525,9 +1518,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T09:46:26Z",
+ "hazardsAt": "2026-12-26T10:02:16Z",
  "warnings": [],
- "checked": "2026-12-26T09:46:26Z",
+ "checked": "2026-12-26T10:02:16Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
