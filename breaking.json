@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:35:59Z",
+ "updated": "2026-12-26T16:51:34Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -113,16 +113,12 @@
  ],
  "world": [
   {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
    "source": "BBC News",
-   "published": "2026-12-26T15:19:58Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "also": [
-    "ABC News",
-    "NPR"
-   ]
+   "published": "2026-12-26T16:48:08Z",
+   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
   },
   {
    "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
@@ -131,6 +127,22 @@
    "published": "2026-12-26T10:13:23Z",
    "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 7,000, according to government figures.",
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+  },
+  {
+   "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
+   "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
+   "source": "ABC News",
+   "published": "2026-12-26T16:38:53Z",
+   "summary": "Scarlet-clad riders on horseback have pursued packs of hounds at scores of Boxing Day fox hunts across the U.K. Participants say the centuries-old sport is a cherished countryside tradition and an economic lifeline for rural communities",
+   "image": "https://s.abcnews.com/images/International/wirestory_41bfb650ffa091e615229a936e3d3bb9_16x9_1600.jpg"
+  },
+  {
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "source": "NBC News",
+   "published": "2026-12-26T16:37:42Z",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
    "title": "20 women killed in Nigeria stampede during Christmas food distribution",
@@ -181,13 +193,6 @@
    "image": "https://static.dw.com/image/80280325_6.jpg"
   },
   {
-   "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk",
-   "source": "AP News",
-   "published": "2026-12-26T16:26:00Z",
-   "summary": ""
-  },
-  {
    "title": "Iraq puts nationwide security forces on highest alert after militia threat",
    "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
    "source": "CBC News",
@@ -202,14 +207,6 @@
    "published": "2026-12-26T12:38:11Z",
    "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
-   "source": "ABC News",
-   "published": "2026-12-26T12:11:00Z",
-   "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
-   "image": "https://s.abcnews.com/images/International/wirestory_08ca5e9d0296462084e720b09efafcf0_16x9_1600.jpg"
   }
  ],
  "trump": [
@@ -436,16 +433,6 @@
    "summary": ""
   },
   {
-   "title": "Gulf, Arab states condemn drone attacks on Kuwait",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGhIWGo2VmFCcHdqZnNKU0JVLUNQTENKb2FnRURxMXBZTnF2bU0tdTFoaUEwOGxqNFE1WVFRUEFXTWxxWU1kTVdsUDZnU2ZkSWt5d21jdEwzMVdsTTBCenRLTmVXUzNaQkZsb1dYbWlmTVFrR3JSNko2ZUV3eExyaG44djlqQ0dVYVMyUGRTWWxCcnpxYXZKenR3",
-   "source": "Arab News",
-   "published": "2026-12-26T07:44:34Z",
-   "summary": "",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
    "url": "https://www.jpost.com/middle-east/article-919377",
    "source": "Jerusalem Post",
@@ -454,6 +441,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
    "also": [
     "Al Arabiya",
+    "Times of Israel",
     "AP News",
     "Yahoo"
    ]
@@ -487,43 +475,42 @@
    "url": "https://www.jpost.com/international/article-919385",
    "source": "Jerusalem Post",
    "published": "2026-12-26T01:32:38Z",
-   "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential US strikes looming as the US conducted a series of maritime and amphibious drills in the region.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387",
+   "summary": "A US Navy warship was seen off Cuba's coast as fears of American military action grow.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752387"
+  },
+  {
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "source": "NBC News",
+   "published": "2026-12-26T16:37:42Z",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
+    "CBS News",
     "Yahoo",
-    "CNN",
-    "Times of Israel",
-    "Al Arabiya"
+    "Jerusalem Post",
+    "CNN"
    ]
   },
   {
-   "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-   "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-   "source": "CBS News",
-   "published": "2026-12-26T15:50:06Z",
-   "summary": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba. Olivia Rinaldi has more.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/806d53ba-7e74-406a-9e43-b0b6d3a16ca0/thumbnail/1200x630/d43054179ff7e0464d6bac53a28ffb93/cbsn-fusion-trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba-thumbnail.jpg"
+   "title": "Cuba is more 'diplomatically isolated' than ever, Mike Waltz says",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUU0cF9fd3A2VG1CN3ZTRkhQQ3A0a0h5REs2ajdDQ1hQdDc1c0ZtY3JvNVBobE00eG5EY3RNTF9xd1plbmVrVHdUNTEwNUFhMDFaWG84aDBzNk15S2ZlLWVqT3BLb3dkNXhnYk5pMnpsRmlzVjFyZUVkcmowM3hnS1dCZHZrcmlIdGd3Q3gzaHg",
+   "source": "Yahoo",
+   "published": "2026-12-26T15:07:32Z",
+   "summary": ""
   },
   {
-   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919395",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T10:43:15Z",
-   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410",
+   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+   "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
+   "source": "ABC News",
+   "published": "2026-12-25T21:23:10Z",
+   "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
+   "image": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg",
    "also": [
-    "Al Arabiya",
-    "Arab News",
-    "NBC News"
+    "CBS News",
+    "AP News",
+    "Arab News"
    ]
-  },
-  {
-   "title": "Trinidad and Tobago recalls its diplomats from Cuba",
-   "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
-   "source": "CBS News",
-   "published": "2026-12-25T23:17:09Z",
-   "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -626,6 +613,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
   },
   {
+   "title": "Report: Mother, daughter leave Munich Airport transit area for Syria",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXNLWkFBV004UklGOFJUMXZlaTlhaldqa293SVFiRUZHMWRwU0ZfNWJ1ZG5IaDl3R09xdVFhaGEtUHJnaUFyRmhBNzRDaUotdGlxOFlxWnYzNWpLTE1reVNwdEt4UnhUbDItdURWUmpVdW96bzNxRm8zenc2QWczX3JTVGU0cG9vb19sM0xpSGNIR29kOEkw",
+   "source": "Yahoo",
+   "published": "2026-12-26T15:33:34Z",
+   "summary": ""
+  },
+  {
    "title": "Al-Zaidi: Kurdistan Is Part of Iraq",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFZZUExxVDlHeUM4UkRLcndHcXNEVDZGblRYUDhubDFyQkEwM0F1ZGtEdDF3X1ppSFBtZnZjejR5eWpxczEzUVhjbFE1WnlwXy1MQVpKVWd4Y3FKZmpURW5TMWt6VExhbTNpUjJPMXowbS1ySlNFUExqZFNKdXNaei0yeFltVUJCSXlQeTRQSdIBlAFBVV95cUxQWVFfSlpvS2h3Z21OVFppLUUtRm5XNFNidXhxQzZFWTFzUW9Hc0xoMGJQd1BseDc1Q2NyYmlGbWhaTGI1TF9RckoxSHlHamlmd1FoY1llZnNGUjZxZmQwMnVaVFdxUkdManh1YkFBeHNpeS15eTZqdVZBYjhrdy1Rb2ZYQ21FNW1JSlNiT3V1c1M2Q1Bn",
    "source": "Al Arabiya",
@@ -694,6 +688,19 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+   "source": "BBC News",
+   "published": "2026-12-26T16:48:08Z",
+   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+   "also": [
+    "CBC News",
+    "ABC News",
+    "Al Arabiya"
+   ]
+  },
+  {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
@@ -722,8 +729,7 @@
    "also": [
     "CBS News",
     "AP News",
-    "Times of Israel",
-    "CNN"
+    "Times of Israel"
    ]
   },
   {
@@ -744,19 +750,6 @@
    "source": "Yahoo",
    "published": "2026-12-26T15:24:19Z",
    "summary": ""
-  },
-  {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-   "source": "BBC News",
-   "published": "2026-12-26T13:50:26Z",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-   "also": [
-    "CBC News",
-    "ABC News",
-    "Al Arabiya"
-   ]
   },
   {
    "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
@@ -1522,11 +1515,11 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T16:35:59Z",
+ "hazardsAt": "2026-12-26T16:51:34Z",
  "warnings": [],
- "checked": "2026-12-26T16:35:59Z",
+ "checked": "2026-12-26T16:51:34Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
