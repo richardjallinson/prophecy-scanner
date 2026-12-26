@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:58:00Z",
+ "updated": "2026-12-26T03:13:47Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -726,6 +726,7 @@
    "also": [
     "CBS News",
     "Jerusalem Post",
+    "NBC News",
     "NPR"
    ]
   },
@@ -758,19 +759,19 @@
    ]
   },
   {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-25T20:07:22Z",
+   "summary": ""
+  },
+  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
    "source": "DW",
    "published": "2026-12-25T18:28:00Z",
    "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
    "image": "https://static.dw.com/image/79701498_6.jpg"
-  },
-  {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-25T19:07:07Z",
-   "summary": ""
   },
   {
    "title": "Russian government says new equipment at oil plants will boost fuel supply",
@@ -819,12 +820,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
-   "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
-   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-   "source": "NBC News",
-   "published": "2026-12-25T11:20:31Z",
-   "summary": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg"
+   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPczJtWkE5SUltaFIzU0NnZnJDTDNDRjhOS3M3S2JWU1J3UkpWNVd5al90Y2ExdmIyeGxkcmV3R205RVAxTzNPX1RJZi1KRDRoeWI1aWdqbmFYT2JRdGxnMTYzZEFhb2kyUFVxTFJfZXIxMXBnNE9JSFpac1lBLTc2Ukx6ZFY",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-25T11:06:16Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1538,9 +1538,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T02:58:00Z",
+ "hazardsAt": "2026-12-26T03:13:47Z",
  "warnings": [],
- "checked": "2026-12-26T02:58:00Z",
+ "checked": "2026-12-26T03:13:47Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
