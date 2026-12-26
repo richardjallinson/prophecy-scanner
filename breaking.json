@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:19:26Z",
+ "updated": "2026-12-26T22:34:59Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -90,7 +90,7 @@
    "title": "LIVE: Netanyahu addresses anti-government demonstration in Tel Aviv",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeElZUmRVUG9XNlRBTFBSa2d1Y3VIV1d5UnRGRk9LY3AwVmlwUG5uVFlZekVIZU9kZ1ZTc0I2YVJkNlN4LW5KUWZaOFhHSURxQ3VrLWdQUzJQWGNHSXFCc3hZZFVUcEV1cTdRWUhua3ZPamtNWFF2ZldlZU5yaUJYdnpyUDVRb2pOZXJRajRtbHF6dXk2M0dyMENqc01fU2xnUEtOUVZVSmRlcmNxNm5lV2lR",
    "source": "Times of Israel",
-   "published": "2026-12-26T19:11:47Z",
+   "published": "2026-12-26T19:09:00Z",
    "summary": ""
   },
   {
@@ -105,15 +105,12 @@
    ]
   },
   {
-   "title": "Yemen's Houthis say they targeted two power stations in Riyadh as strikes kill seven in Taiz, Yemen",
-   "url": "https://www.jpost.com/middle-east/article-919401",
+   "title": "EU moves to restore ties with Israel as Eisenkot government commits to Gaza peace plan",
+   "url": "https://www.jpost.com/israel-news/article-919412",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T13:30:06Z",
-   "summary": "Two women were killed, and 24 people were injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia's Riyadh region, the Saudi Civil Defence said on Saturday.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752401",
-   "also": [
-    "Times of Israel"
-   ]
+   "published": "2026-12-26T17:46:23Z",
+   "summary": "European Commission President Ursula von der Leyen said the incoming government presented an opportunity to reset relations, while the EU reaffirmed its \"unwavering commitment to Israel's security.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4160,w_5418/752415"
   }
  ],
  "world": [
@@ -123,7 +120,10 @@
    "source": "BBC News",
    "published": "2026-12-26T21:38:10Z",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
@@ -132,6 +132,14 @@
    "published": "2026-12-26T10:13:23Z",
    "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 7,000, according to government figures.",
    "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
+  },
+  {
+   "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+   "source": "NPR",
+   "published": "2026-12-26T22:21:34Z",
+   "summary": "The UN names its first female Secretary-General — but only for two months.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Politics: Latest and breaking political news today",
@@ -186,14 +194,6 @@
    ]
   },
   {
-   "title": "Busy beavers protect a London tube station from floodwaters",
-   "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
-   "source": "CBS News",
-   "published": "2026-12-26T17:03:24Z",
-   "summary": "The Ealing Beaver Project brought beavers to London to help solve a problem at a tube station. Upstream from areas prone to flooding, the busy urban mammals mitigate the deluge by doing what they do best -- building dams.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/f11f4f49-a443-44f4-a895-8f259486cd4b/thumbnail/1200x630/78e4bab5e474ac4cd4c675322fb894c7/cbsn-fusion-busy-beavers-protect-a-london-tube-station-from-floodwaters-thumbnail.jpg"
-  },
-  {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
    "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
    "source": "NBC News",
@@ -225,10 +225,7 @@
    "source": "NBC News",
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -321,13 +318,6 @@
  ],
  "iran": [
   {
-   "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group’s rivals",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp3",
-   "source": "Times of Israel",
-   "published": "2026-12-26T18:45:03Z",
-   "summary": ""
-  },
-  {
    "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFJDUGFRSEt3VzF5MXJvbWNjRGhSbFEzcWtCZEJoTTdxeFRUc1lGcmRXMmt6NXI1NmFQNVlGT1FRdXhqREJaWlF5VmJCalZoOENvaUQ1Z1gwVXRZNk1BWFpqNm1MczUzdTEwaHJja2psSW9kSlZFZjZtdDQxR3hrcnBXTjByc0tCSk5uMXV3",
    "source": "Yahoo",
@@ -346,6 +336,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN",
    "source": "Times of Israel",
    "published": "2026-12-26T15:09:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran FM urges all parties in Iraq to exercise ‘restraint’ amid threats from Tehran-backed group",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDV5X013b3FtNV9ob1BHalFhNG5Ia3pOMkx5SXB6dUVBMzI2dVc1WWRlT2s1cFBkQnlJUVRDM1ZodjVCTHZMckR4bjRVRnVZWVJXQ1BpaXlCZVNlV2dpM2I1WTFpTW1HZnBOS21TanNENTVKTlJkQVRqMTNkN1pyTHVVZ2taMjVmdUxKb0hPa1pIWndnRWVNdjNXYjhGdkJvS2t4WlZTYjBwRzFMNFdDNVE1WUFYNU5qOFg4NkpneWlMUzdwemxYcXNhVDNYb0ljSk9IaXZB",
+   "source": "Times of Israel",
+   "published": "2026-12-26T15:05:03Z",
    "summary": ""
   },
   {
@@ -446,7 +443,8 @@
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
    "also": [
-    "Al Arabiya"
+    "Al Arabiya",
+    "Times of Israel"
    ]
   },
   {
@@ -498,10 +496,10 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
-    "CNN",
     "Jerusalem Post",
     "Times of Israel",
-    "Al Arabiya"
+    "Al Arabiya",
+    "CNN"
    ]
   },
   {
@@ -645,10 +643,10 @@
    "summary": ""
   },
   {
-   "title": "Syria arrests Assad-era deputy defense minister",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
+   "title": "Syria’s polio vaccination drive targets 3.5 million children",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczRPeENDUHJxdEZOVHFueXlkc2Y2V1d5Ui1CXy1wRVhydWN6LUZyNDJTRFRERzFhOHBxcjUtVkljbVo3US1xSjQyM203Rm5xX0lJa2o3TU5NZ1FVRUh0Uy1EeE1fWnh0dkl1Ml9NUDRWNGM0TmtvMTZReVBCM205d0s4di1XQ2dNc3dxX3FIcm5aNDE0Q2oxWV9kOFlKTE9QemczbF9B",
    "source": "Arab News",
-   "published": "2026-12-25T18:46:35Z",
+   "published": "2026-12-25T20:07:03Z",
    "summary": ""
   }
  ],
@@ -1483,8 +1481,8 @@
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-26T19:11:47Z",
-   "from": "2026-12-26T19:11:47Z",
+   "at": "2026-12-26T19:09:00Z",
+   "from": "2026-12-26T19:09:00Z",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeElZUmRVUG9XNlRBTFBSa2d1Y3VIV1d5UnRGRk9LY3AwVmlwUG5uVFlZekVIZU9kZ1ZTc0I2YVJkNlN4LW5KUWZaOFhHSURxQ3VrLWdQUzJQWGNHSXFCc3hZZFVUcEV1cTdRWUhua3ZPamtNWFF2ZldlZU5yaUJYdnpyUDVRb2pOZXJRajRtbHF6dXk2M0dyMENqc01fU2xnUEtOUVZVSmRlcmNxNm5lV2lR",
    "source": "Times of Israel (live)"
   },
@@ -1502,9 +1500,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T22:19:26Z",
+ "hazardsAt": "2026-12-26T22:34:59Z",
  "warnings": [],
- "checked": "2026-12-26T22:19:26Z",
+ "checked": "2026-12-26T22:34:59Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
