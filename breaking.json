@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:02:16Z",
+ "updated": "2026-12-26T10:18:02Z",
  "items": [
   {
    "title": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
@@ -20,7 +20,7 @@
    ]
   },
   {
-   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas pause - report",
+   "title": "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report",
    "url": "https://www.jpost.com/middle-east/article-919393",
    "source": "Jerusalem Post",
    "published": "2026-12-26T09:33:29Z",
@@ -39,12 +39,15 @@
    ]
   },
   {
-   "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
-   "url": "https://www.jpost.com/middle-east/article-919326",
+   "title": "Boko Haram attack kills 56 Chadian soldiers, wounds 145 near Niger border",
+   "url": "https://www.jpost.com/international/article-919391",
    "source": "Jerusalem Post",
-   "published": "2026-12-24T20:40:16Z",
-   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291"
+   "published": "2026-12-26T07:41:28Z",
+   "summary": "A five-hour Boko Haram assault in the Lake Chad region near Niger killed 56 Chadian soldiers and wounded 145, including a regional commander, while the army claimed 200 insurgents died.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752393",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
@@ -98,19 +101,35 @@
    "published": "2026-12-26T05:54:15Z",
    "summary": "Instead of being a single fixed ideology, populism is a political strategy that can span left-wing, right-wing, or centrist movements – and it can function in both democratic and authoritarian ways.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2565,w_3890/752219"
+  },
+  {
+   "title": "Emirati official pulls investment from Trump-linked cryptocurrency firm - report",
+   "url": "https://www.jpost.com/international/article-919386",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T04:13:43Z",
+   "summary": "The value of the 49% stake relinquished by Nahyan will be transferred to a trust directed by former Iowa senator Tom Harkin, who said he believed the investment should never have been made.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2800,w_4200/752390"
   }
  ],
  "world": [
   {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "source": "BBC News",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "source": "ABC News",
+   "published": "2026-12-26T10:12:12Z",
+   "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
-    "CNN"
+    "NPR"
    ]
+  },
+  {
+   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+   "source": "ABC News",
+   "published": "2026-12-26T10:13:23Z",
+   "summary": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people",
+   "image": "https://s.abcnews.com/images/International/wirestory_d5c75fa14b524ec7af9db9d58806757c_16x9_1600.jpg"
   },
   {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -121,30 +140,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
   },
   {
-   "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M",
-   "source": "AP News",
-   "published": "2026-12-26T09:44:00Z",
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-26T10:11:23Z",
    "summary": ""
-  },
-  {
-   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
-   "url": "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756",
-   "source": "ABC News",
-   "published": "2026-12-26T09:14:23Z",
-   "summary": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2e6060ae007352edc6ad246608eb213_16x9_1600.jpg"
-  },
-  {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR",
-   "published": "2026-12-26T09:09:57Z",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-   "also": [
-    "CBS News"
-   ]
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -153,6 +153,21 @@
    "published": "2026-12-26T09:00:00Z",
    "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
+  },
+  {
+   "title": "Europe News | Breaking European News Today",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
+   "source": "AP News",
+   "published": "2026-12-26T09:19:48Z",
+   "summary": ""
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "source": "BBC News",
+   "published": "2026-12-26T08:34:20Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
   },
   {
    "title": "Iran: Victims without justice one year after protests",
@@ -179,14 +194,6 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912"
   },
   {
-   "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-   "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
-   "source": "ABC News",
-   "published": "2026-12-25T21:23:31Z",
-   "summary": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
-   "image": "https://s.abcnews.com/images/International/wirestory_a431eee64d0350a861c3c2539b44e818_16x9_1600.jpg"
-  },
-  {
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
    "source": "CBC News",
@@ -204,6 +211,14 @@
   }
  ],
  "trump": [
+  {
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "source": "NPR",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg"
+  },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
    "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122",
@@ -289,14 +304,6 @@
    "published": "2026-12-24T21:08:30Z",
    "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
    "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
-  },
-  {
-   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
-   "source": "ABC News",
-   "published": "2026-12-24T20:41:07Z",
-   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
-   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -327,17 +334,17 @@
    ]
   },
   {
+   "title": "Iran Threatens US AI Investments in Christmas Message",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSTJ5UXV5TGI0QUViNkF5VUp3RUc0c0kwald2aUJ6S21KUWw3bnVNNTBzdzUxbHBpaVZUNWV2OEk0SGNEX3BPeXhYV3hvYzBFZzVkTm9vUTl6RmVsZVc4V3NEQkJSelZBRGZRemliZTAtS2kzekFzZWVhX1hhb1V5SjR2aW9nWVVVb0RmdmZzRWdCSjU5QnlR",
+   "source": "Yahoo",
+   "published": "2026-12-25T21:13:26Z",
+   "summary": ""
+  },
+  {
    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUk0bFlLaldlWnZUazdWMlQ0OHRaQWx3TzNKaXRNQm9BVUI3dWtNRkJiUXh2UXlWWjhTV3A2NEZnR205ZjhsalRPWGFodGNGanYtam1YQXJQRm5RbldRSFY3NENMNjRheTBBaGtpM0otay0tS2dfMzJGZW9tQnE1ZEM4dmZZUS1NbGFOVXh3",
    "source": "Yahoo",
    "published": "2026-12-25T19:15:48Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
-   "source": "Yahoo",
-   "published": "2026-12-25T18:55:59Z",
    "summary": ""
   },
   {
@@ -702,17 +709,28 @@
    ]
   },
   {
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "source": "NPR",
-   "published": "2026-12-26T09:09:57Z",
-   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "source": "ABC News",
+   "published": "2026-12-26T10:12:12Z",
+   "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
-    "Times of Israel",
+    "NPR",
     "AP News",
-    "CBS News",
+    "Times of Israel",
     "Al Arabiya"
+   ]
+  },
+  {
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "source": "ABC News",
+   "published": "2026-12-25T12:14:08Z",
+   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
+   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
+   "also": [
+    "Times of Israel"
    ]
   },
   {
@@ -724,8 +742,7 @@
    "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B",
    "also": [
     "Al Arabiya",
-    "CBS News",
-    "ABC News"
+    "CBS News"
    ]
   },
   {
@@ -754,13 +771,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnBEcExoNGhCbnlFY1h1SUpYNHMzVmlTcEN0ZUl5UnZCQXFFU3BXV01uTXQ5dG12bDhWTkdqc0JUVE81RDFsZkZTYWpqTnhid0NMNldjbkZMZi1VNkx0ak1fRHcxUkJOZDVxbm4xelM0dlhMMm9KZjM1ZjZPaHJVQmFIbmY",
    "source": "Yahoo",
    "published": "2026-12-26T01:05:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Finland says airspace violated, suspects Russian military aircraft",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0FZZnFjYTROVF9FN2h5anRydEtwQlNQSUhCWjY3c2lMaThScWgyVHhrNVptaE1XYzVmMHlDQ2dWbEw5anlscWdka2R4OVIxdXJXaVowb04wVWFReFRRMVp4V1h6c2N6bThZUWdZSWdGb2JFenFKUzc0S21iQXlKbXRFc2RRT1VZLUI4dzYzSGFCUnpUeEQ5ZHFaTVI3UHpnaHE0UklTZw",
-   "source": "Arab News",
-   "published": "2026-12-25T21:15:56Z",
    "summary": ""
   },
   {
@@ -1518,9 +1528,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-26T10:02:16Z",
+ "hazardsAt": "2026-12-26T10:18:02Z",
  "warnings": [],
- "checked": "2026-12-26T10:02:16Z",
+ "checked": "2026-12-26T10:18:02Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
