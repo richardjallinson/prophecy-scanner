@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:58:54Z",
+ "updated": "2026-12-26T13:59:51Z",
  "items": [
   {
    "title": "IDF kills two terrorists, including PIJ operative, crossing Yellow Line in northern Gaza",
@@ -168,6 +168,13 @@
    ]
   },
   {
+   "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg",
+   "source": "AP News",
+   "published": "2026-12-26T13:56:00Z",
+   "summary": ""
+  },
+  {
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "source": "BBC News",
@@ -191,13 +198,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakNqRU50TWxzSEdQV0JLb01uWU1PcllRMWxJelJzdWdwd19icDd0NEhkMnNGVHk1bzI3QlBITmRGUG14OHc5NlFBaDFKTGJaT1oxUUQ5d1RScWN4WXE0SkJEUWZRMnQ1eXJLU2t4Mnl3bVJjbDFBVWFpaTgxb1YwX2JsQ0Jpb1JTM3A4MVZiZw",
    "source": "AP News",
    "published": "2026-12-26T13:03:05Z",
-   "summary": ""
-  },
-  {
-   "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnJGRWgwcG0zZF9uRXJIeFN1b2lXaG9mNmZkYUdDOFdOM2N3bjhFbm83UW8zRjk3UlhkQTNLRUVfWDNvMWFhYWQwa3JoOUEzbTZ1VXNjckE3QWs0c3JvMUNnblRzczZqblE2b3lrcmRCUk9FUll4eHlWUnRLX3FVNGJnVWhqZTBmeEw1OGctOEppZGxTWi05WXVOS1hRa0JSRTdGdQ",
-   "source": "AP News",
-   "published": "2026-12-26T13:01:00Z",
    "summary": ""
   },
   {
@@ -808,19 +808,19 @@
    "summary": ""
   },
   {
-   "title": "Putin Gets Brutal Christmas Rebuke From Neighbors",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWc0U0ROTzBWaHVDUEJzaWRZVGtMRzB4aWQ1ek81THhYOXpEOFkwam9tVC1ud3Jka0JabVBlSDZJc0M1M0JGSVJuT1NUeEVXQlRBWTZvZ3FVd3JpYWxnUHE2NjFTNlVPX2JTai11YWxFejlmREVvTGxkX3RWVExKeg",
-   "source": "Yahoo News",
-   "published": "2026-12-25T19:32:18Z",
-   "summary": ""
-  },
-  {
    "title": "Falling birth rates: Russia's controversial anti-abortion drive",
    "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
    "source": "DW",
    "published": "2026-12-25T18:28:00Z",
    "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
    "image": "https://static.dw.com/image/79701498_6.jpg"
+  },
+  {
+   "title": "Russian government says new equipment at oil plants will boost fuel supply",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZm9WWExKRmZLMjRpU01VWWMzTjFBN2NaN3VTNWQ2NlhtSGtjNWs3a09EOEx5Y0QzOFBaMEwzSkJoOXFmeDhoRTZpQXJ0NWlJUmRSZHBFdFdjT21aTks0ZVQxWmN6VlNfamhha3l3UE1PaXFfU1d2ZFp4bDlEdmVhdHpTenZIcHhxZTZHclQ4dC1yczFYSDB4ZnUyLUxaR2w2cXJTczI5bGFDTVlUT1FCblEtYw",
+   "source": "Arab News",
+   "published": "2026-12-25T17:18:04Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -1535,9 +1535,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-26T13:58:54Z",
+ "hazardsAt": "2026-12-26T13:59:51Z",
  "warnings": [],
- "checked": "2026-12-26T13:58:54Z",
+ "checked": "2026-12-26T13:59:51Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
