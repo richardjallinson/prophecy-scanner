@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:07:09Z",
+ "updated": "2026-12-27T11:23:00Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -1489,11 +1489,10 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T11:07:09Z",
+ "hazardsAt": "2026-12-27T11:23:00Z",
  "warnings": [],
- "checked": "2026-12-27T11:07:09Z",
+ "checked": "2026-12-27T11:23:00Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
