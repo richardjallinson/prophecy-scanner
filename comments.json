@@ -1,43 +1,48 @@
 {
- "at": "2026-12-27T11:55:25Z",
+ "at": "2026-12-27T23:52:54Z",
  "tabs": {
-  "israel": "Israel struck the Bekaa Valley a day after killing Hezbollah's military chief near Beirut. Lebanon's president calls it a dangerous escalation. The northern front is heating up, not settling toward any agreement.",
-  "world": "About 100 were arrested and 74 hurt as rioting against the Eisenkot government ran into a third week. Netanyahu told the crowd the new government wants an Iran-style dictatorship. A country fighting itself in the streets signs nothing.",
-  "trump": "",
-  "iran": "Iran's nuclear chief says the work goes on \"stronger than before\" with no slowdown. Ezekiel 38:5 sets Persia among the nations that come against the mountains of Israel.",
+  "israel": "Police say dozens of minors were among those arrested at the pro-Netanyahu riots. The new government is spending its first weeks holding the streets, not drafting agreements.",
+  "world": "",
+  "trump": "Trump is pressing Israel's new prime minister to normalize with Syria while warning Iran. Daniel 8:25 speaks of one who \"by peace shall destroy many\".",
+  "iran": "A letter offering direct talks within days reportedly went unanswered in Tehran. The report rests on unnamed sources and one US official disputes it, so it stays unconfirmed.",
   "saudi": "",
   "temple": "",
-  "ruchina": "A Polish minister says the drone that came down in southeastern Poland was likely Russian. The pressure from the north keeps landing on NATO's doorstep.",
-  "ai": "",
-  "cuba": "Lawmakers are warning against military action in Cuba as US ships and planes gather near the island. No strike or landing has been reported. Revelation 6:2 tells of one who \"went forth conquering, and to conquer\".",
+  "ruchina": "",
+  "ai": "Curbs on China's access to advanced AI chips will become law without a presidential signature. The race for computing power is now being fought in statute as well as in the labs.",
+  "cuba": "Dominican authorities stopped more than 250,000 litres of diesel bound for Cuba. The island is being squeezed without a shot fired.",
   "g7": "",
-  "turkey": ""
+  "turkey": "Washington now wants Israel and Damascus at peace. A deal with Syria would widen the circle around Israel. That is the pathway, not the covenant."
  },
  "links": {
   "israel": {
-   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919466"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533"
   },
-  "world": {
-   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+  "trump": {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/american-politics/article-919532"
+  },
+  "turkey": {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/american-politics/article-919532"
   },
   "iran": {
-   "title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+   "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response/"
   },
-  "ruchina": {
-   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
+  "ai": {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
   },
   "cuba": {
-   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338"
   }
  }
 }
