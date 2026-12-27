@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:48:41Z",
+ "updated": "2026-12-27T20:04:24Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -82,14 +82,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
-   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-   "url": "https://www.jpost.com/middle-east/article-919512",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T16:31:16Z",
-   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292"
-  },
-  {
    "title": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
    "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
    "source": "Jerusalem Post",
@@ -99,6 +91,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "url": "https://www.jpost.com/middle-east/article-919512",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T16:31:16Z",
+   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292"
   },
   {
    "title": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report",
@@ -190,10 +190,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Video captures landslide in Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013",
+   "title": "Trump says he plans to ban money transfers to Somalia",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQVFkXzJzR1VkU215Zk9VekZGODhIdENib0RSQ2pFVVZjM3V5QThjZTV4WVVZaURPcmN3RXQwZmo0U3hYVUJyejlXNkJxZlB5aDM2RlZITzRLVG05aFNYTEV4WTZ2elFLcUlZbFk3TEJLNFRucWlDWDZkWko",
    "source": "CNN",
-   "published": "2026-12-27T18:23:00Z",
+   "published": "2026-12-27T18:47:22Z",
    "summary": ""
   },
   {
@@ -221,6 +221,13 @@
    ]
   },
   {
+   "title": "Trump targets Somali remittances in new national security move",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ",
+   "source": "AP News",
+   "published": "2026-12-27T19:45:00Z",
+   "summary": ""
+  },
+  {
    "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
    "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
    "source": "CBC News",
@@ -233,13 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQVFkXzJzR1VkU215Zk9VekZGODhIdENib0RSQ2pFVVZjM3V5QThjZTV4WVVZaURPcmN3RXQwZmo0U3hYVUJyejlXNkJxZlB5aDM2RlZITzRLVG05aFNYTEV4WTZ2elFLcUlZbFk3TEJLNFRucWlDWDZkWko",
    "source": "CNN",
    "published": "2026-12-27T18:47:22Z",
-   "summary": ""
-  },
-  {
-   "title": "Klobuchar says she’ll both ‘stand up’ and ‘work with’ President Trump as Minnesota governor",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU1FBU2ZSbHlQUFRHYnlhUzdPeXl2MUoyZGZTOGRNbmtmYXlBVmF3aWJzZUk1MWZyMV9DWHBfSzNQaEFHUWtBb3NaaC1fY04zTkM4WW5Sb056cVI5enFCWFNDazR6TjM0VktWNmJKSnhySFAwQXY3b0ltandEVTh3NmRSbjBLMzNnRXZsMmh4ZFBIY3llM2ZHV19BS1YxamtTS2h3Mm1Ga1EtVVFxTzdPVlYwY3R0aHZWY00xakc3bHN3YjhQUVJTS2pFUlI",
-   "source": "CNN",
-   "published": "2026-12-27T15:36:38Z",
    "summary": ""
   },
   {
@@ -360,7 +360,7 @@
    "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEk",
    "source": "Times of Israel",
-   "published": "2026-12-27T16:30:00Z",
+   "published": "2026-12-27T16:35:03Z",
    "summary": ""
   },
   {
@@ -433,7 +433,6 @@
    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
    "also": [
-    "Yahoo",
     "CNN",
     "AP News",
     "Al Arabiya"
@@ -465,6 +464,13 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2I3bTdkcmNXZVdCeEk2UTdySEpCalVjeHhMVndBTklLV08zdkFPRGRzZUVYSTN0d20yY3IyQjVrem9HRkw3SjRxLVpoZjR4RjlqeVl3OURMa2w0VXZxT3Y3aDJpVVdxMGVyVEQ1UnhfWnBNY0VkelZ0TG12aW00SkVyQXJKbUpfT0JjdThaUzFzQ0dsU1NBSkdsNFBhblk",
    "source": "AP News",
    "published": "2026-12-26T21:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East's four clubs",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
+   "source": "Yahoo",
+   "published": "2026-12-26T13:06:36Z",
    "summary": ""
   },
   {
@@ -583,14 +589,6 @@
    "source": "CNN",
    "published": "2026-12-26T04:01:41Z",
    "summary": ""
-  },
-  {
-   "title": "Cubans find little to celebrate this holiday season as hardships mount",
-   "url": "https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970",
-   "source": "ABC News",
-   "published": "2026-12-24T22:06:12Z",
-   "summary": "Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life",
-   "image": "https://s.abcnews.com/images/International/wirestory_4f2d3f28c89754a9a7797e67504491fb_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -718,14 +716,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
   },
   {
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "source": "BBC News",
-   "published": "2026-12-26T13:05:14Z",
-   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
    "title": "China attempts to exert control in waters east of Taiwan",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUJiRlYwZGJVeTF5VEduSDhkam1sSHFlRjRaaW5pbnN0dTlXbVlGSlpMbXZCRVpfSjg1S1VnR0JhYUlKeWF4RUR4SWZ3bG1Xb1U1ZHNPU1dPcEIxTTExOU9HMjJxZGRndGlsSnA3azR3VjNEbXRpUmFCZ1ctdy1sc3lLNE5Jc1lCd1hJTU9wQUZiMVFabUx1dHRYSjEwYkNzaXc",
    "source": "CNN",
@@ -742,6 +732,14 @@
     "AP News"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
+  },
+  {
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "source": "BBC News",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "China's refining grip keeps Africa at the bottom of the critical minerals chain - Africa Center",
@@ -1520,9 +1518,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T19:48:41Z",
+ "hazardsAt": "2026-12-27T20:04:24Z",
  "warnings": [],
- "checked": "2026-12-27T19:48:41Z",
+ "checked": "2026-12-27T20:04:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
