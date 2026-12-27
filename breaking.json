@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:51:28Z",
+ "updated": "2026-12-27T21:07:07Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -15,6 +15,13 @@
    "published": "2026-12-27T20:42:45Z",
    "summary": "Israel intends to draw on its expertise in trauma and emergency response to advance children's mental health initiatives within the UN agency.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_396,w_594/752559"
+  },
+  {
+   "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnc",
+   "source": "Times of Israel",
+   "published": "2026-12-27T21:00:31Z",
+   "summary": ""
   },
   {
    "title": "Eisenkot taps former IDF spokesperson Daniel Hagari to head National Public Diplomacy Directorate",
@@ -71,7 +78,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T18:27:09Z",
    "summary": "\"The United States will no longer communicate through mediators. There needs to be direct contact within days if the two sides hope to avoid escalation,\" Vance and Bessent wrote, according to Axios.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
@@ -82,12 +92,12 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744778"
   },
   {
-   "title": "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919434",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T06:03:16Z",
-   "summary": "Israel's strike near Beirut underscores Eisenkot's commitment to military freedom of action amid US efforts to disarm Hezbollah and stabilize Lebanon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
+   "title": "Israel's public diplomacy 'never been worse', officials say",
+   "url": "https://www.ynetnews.com/article/hjqs4tnct",
+   "source": "Ynet",
+   "published": "2024-03-23T21:51:56Z",
+   "summary": "Government officials admit shows of support Israel received on October 7 have completely disappeared, instead giving way to a focus on the Palestinian side due to negligence in advocacy",
+   "image": "https://ynet-pic1.yit.co.il/picserver5/crop_images/2023/12/26/Sye9tPzuwa/Sye9tPzuwa_0_0_3000_1689_0_medium.jpg"
   },
   {
    "title": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
@@ -99,26 +109,19 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-   "url": "https://www.jpost.com/middle-east/article-919512",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T16:31:16Z",
-   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292"
   }
  ],
  "world": [
   {
-   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "source": "NPR",
-   "published": "2026-12-27T14:56:47Z",
-   "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+   "source": "BBC News",
+   "published": "2026-12-27T20:57:47Z",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
    "also": [
-    "DW"
+    "DW",
+    "ABC News"
    ]
   },
   {
@@ -149,40 +152,10 @@
    "summary": ""
   },
   {
-   "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
-   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-   "source": "ABC News",
-   "published": "2026-12-27T19:14:14Z",
-   "summary": "Polls closed in Serbia's early presidential election, a vote seen as important for the student movement that recently toppled Aleksandar Vucic's government after 14 years",
-   "image": "https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg",
-   "also": [
-    "DW"
-   ]
-  },
-  {
-   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-   "source": "NBC News",
-   "published": "2026-12-27T10:23:45Z",
-   "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
-   "also": [
-    "CNN"
-   ]
-  },
-  {
-   "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-   "source": "BBC News",
-   "published": "2026-12-27T20:01:39Z",
-   "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg"
-  },
-  {
    "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
    "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
    "source": "ABC News",
-   "published": "2026-12-27T19:18:34Z",
+   "published": "2026-12-27T19:38:17Z",
    "summary": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
    "image": "https://s.abcnews.com/images/International/wirestory_138c48e208b6eb7d3f000722a7a5308c_16x9_1600.jpg"
   },
@@ -203,6 +176,13 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Trump targets Somali remittances in new national security move",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ",
+   "source": "AP News",
+   "published": "2026-12-27T19:45:00Z",
+   "summary": ""
+  },
+  {
    "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
    "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
    "source": "CBC News",
@@ -217,6 +197,25 @@
    "published": "2026-12-27T15:43:21Z",
    "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
+  },
+  {
+   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "source": "NPR",
+   "published": "2026-12-27T14:56:47Z",
+   "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+   "also": [
+    "DW"
+   ]
+  },
+  {
+   "title": "Israel’s new leader escalates abroad amid turmoil at home",
+   "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+   "source": "NBC News",
+   "published": "2026-12-27T14:46:28Z",
+   "summary": "Israeli Prime Minister Gadi Eisenkot , facing violent right-wing protests at home stoked by Netanyahu, oversaw the killing of a top Hezbollah commander in Lebanon",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261227-tel-aviv-israel-protest-vl-1025a-a7474f.jpg"
   }
  ],
  "trump": [
@@ -328,6 +327,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521"
   },
   {
+   "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnc",
+   "source": "Times of Israel",
+   "published": "2026-12-27T21:00:31Z",
+   "summary": ""
+  },
+  {
    "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
    "url": "https://www.jpost.com/middle-east/article-919523",
    "source": "Jerusalem Post",
@@ -341,7 +347,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T18:27:09Z",
    "summary": "\"The United States will no longer communicate through mediators. There needs to be direct contact within days if the two sides hope to avoid escalation,\" Vance and Bessent wrote, according to Axios.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
@@ -355,20 +364,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzN2ZzNGWERlemZwOFpqTkQyMkNxU1ZFNzJVTlFvQnhHbm04cHpHU3V2V2EwYTRISmp6SlpackI2U0liUmRHOTFoWmlwRkxYNlZ4NS1FRHpyTUxtTjc4cDFnX0g2cDNYNW1va2xzaGxfUldJWEtEQXZ4aGlXUmRVbkFXVC1OSjV5V0xOVExzeTVjLXl2LVdSS0hIY3JCZGVRM3gtUGU4SEsydktwei1DSFVZaENHN2pUeUVZUmpmRFptQkxGYXFsVg",
    "source": "Arab News",
    "published": "2026-12-27T17:30:48Z",
-   "summary": ""
-  },
-  {
-   "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEk",
-   "source": "Times of Israel",
-   "published": "2026-12-27T16:35:03Z",
-   "summary": ""
-  },
-  {
-   "title": "Air Force reservist charged with using inside info on Iran war to net $52,000 on Polymarket",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGEwcnh3Q3pJMzhQQ0U3a0FjbmxOUFVIYUV4ZDNEZkt0VU9ScXRKNWFTY2FCNzlsY3JoMVRabUE4MFoxWWwycFl0ZmtxZ2FsenY1YlM3VFd5eW1WbDVxMUR3TE9MT09wOVZvcTZJaGRqRFZZcXUwUlJJUGFNOWhzZ0RLaHVaT1ZneWQtX2ktRU5XRVlGZEtFb3ExMkRYZDdLRE1wZ19OaUpLRVIwd1ZXM0RMN3JRdEVrc0hxMXJOVnZoMldnX1l0dUlyMkZsOW55",
-   "source": "Times of Israel",
-   "published": "2026-12-27T14:15:03Z",
    "summary": ""
   },
   {
@@ -406,6 +401,14 @@
    "published": "2026-12-26T07:40:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
+  },
+  {
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "saudi": [
@@ -467,13 +470,6 @@
    "summary": ""
   },
   {
-   "title": "Gulf States Sportswatch Daily Listings",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2I3bTdkcmNXZVdCeEk2UTdySEpCalVjeHhMVndBTklLV08zdkFPRGRzZUVYSTN0d20yY3IyQjVrem9HRkw3SjRxLVpoZjR4RjlqeVl3OURMa2w0VXZxT3Y3aDJpVVdxMGVyVEQ1UnhfWnBNY0VkelZ0TG12aW00SkVyQXJKbUpfT0JjdThaUzFzQ0dsU1NBSkdsNFBhblk",
-   "source": "AP News",
-   "published": "2026-12-26T21:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East's four clubs",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
    "source": "Yahoo",
@@ -512,9 +508,19 @@
    "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
+    "Yahoo"
+   ]
+  },
+  {
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
+   "source": "CBC News",
+   "published": "2026-12-27T18:29:32Z",
+   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
+   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+   "also": [
     "CNN",
-    "AP News",
-    "Arab News"
+    "ABC News"
    ]
   },
   {
@@ -539,18 +545,8 @@
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
    "also": [
-    "AP News"
-   ]
-  },
-  {
-   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
-   "source": "CBC News",
-   "published": "2026-12-27T18:29:32Z",
-   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
-   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
-   "also": [
-    "ABC News"
+    "AP News",
+    "Arab News"
    ]
   },
   {
@@ -636,20 +632,20 @@
  ],
  "turkey": [
   {
+   "title": "Forer, Golan launch legislative blitz against organized crime, seek expanded police powers",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T20:52:07Z",
+   "summary": "The legislative package would target criminal organizations' financial infrastructure, increase penalties for weapons offenses, and expand police surveillance powers.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3514,w_5271/751340"
+  },
+  {
    "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
    "url": "https://www.jpost.com/middle-east/article-919523",
    "source": "Jerusalem Post",
    "published": "2026-12-27T18:45:15Z",
    "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
-  },
-  {
-   "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
-   "url": "https://www.jpost.com/middle-east/article-919519",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T17:57:52Z",
-   "summary": "The proposal raises concerns in Beirut over renewed sectarian violence, while Jerusalem fears a Syrian military presence near Israel's northern border could replace one security threat with another.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744778"
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -673,11 +669,14 @@
    "summary": ""
   },
   {
-   "title": "Israeli military says it killed militant in strike in southern Syria",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWk4SzZpYWdZcnNWLXZOeGlhclR0a21FYzA2ekZpcUlQcHJkSlo0aWQ0cTZZRTFfNVJSYzdjOWZCc2l0YTVMdzVwbkpqWjRHc1lyYTBfd0pnX0h0d3FfTktCelVkc09NOGRyQ19GRG80SENUZkpfVU9FbklzbHdfWEFQOG1fZTdxY1RfZVhFQ2NrQUFfU1hhTmwxWXdLTEpBRFoyTEF1RzBTR3o4Z2ZwZzJuYXlQaWs5dzZ3QVg5cGw2aFFv0gHKAUFVX3lxTE9HbnN0c24tdHdYcVR2bE5PSy1pUTJqaG1jMVItaXBBRWdrX1hQSVQ1V2JORWlYTWZpLXlXTlF4VzZ1YUMwLUl5UkNteGhEY3UyZTZKRmdoU1B0TE9hLS1oSjU1clo2cnZjbFpxN2tOem9VZUZqV1ZPY19hcGxRT2hRdkFqM01jU1c2eDdGdXFGQUVzMGxkcmFfejN3WWwwZllQODVUSzJnT1ZpdkJMTGdoVm03czhnNUNMS09CTFZFajhyZENNWVJhY1E",
-   "source": "Al Arabiya",
-   "published": "2026-12-27T07:45:00Z",
-   "summary": ""
+   "title": "IDF says it killed gunman who opened fire on troops in southern Syria",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjczbWRYcjVYLVdVazM1YTd1YXpOTGMzZ0U2WXJ1UUVtRjlSYm9kVi1VaFJ2c09qNFdaWU1ud0pVWmNaZ3dDam42V3pDQVU0VUVaUm8xaFVNUFVDMUpKRGQwbjI0LWduQzFzUkhvQ2VSY1RtUGJyV2pFWnNhOUFCLVl4SkxjWlFuQzFjbmhSUXJsYklCQnZDdXBzZkItLTJRclE",
+   "source": "Times of Israel",
+   "published": "2026-12-27T08:23:58Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -1516,9 +1515,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T20:51:28Z",
+ "hazardsAt": "2026-12-27T21:07:07Z",
  "warnings": [],
- "checked": "2026-12-27T20:51:28Z",
+ "checked": "2026-12-27T21:07:07Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
