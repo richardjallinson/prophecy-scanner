@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:33:50Z",
+ "updated": "2026-12-27T04:49:25Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,17 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T20:07:25Z",
+   "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_383,w_624/752435",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
@@ -68,12 +79,12 @@
    ]
   },
   {
-   "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
+   "title": "IDF kills senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T20:07:25Z",
-   "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_383,w_624/752435",
+   "published": "2026-12-26T18:57:34Z",
+   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752443",
    "also": [
     "Times of Israel"
    ]
@@ -85,17 +96,6 @@
    "published": "2026-12-26T21:48:04Z",
    "summary": "After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations on Saturday by creating a sand berm outside the airport.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3790,w_5685/752442",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "IDF kills senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T18:57:34Z",
-   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752443",
    "also": [
     "Times of Israel"
    ]
@@ -121,6 +121,17 @@
    "published": "2026-12-26T22:32:00Z",
    "summary": "The Israeli army says it targeted Bilal Abu Issa, head of Hezbollah's military wing, in a strike on an apartment in Dohat al-Hoss south of Beirut. An army source said his death was not yet confirmed.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+  },
+  {
+   "title": "Hezbollah chief killed in Israeli strike south of Lebanon capital",
+   "url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+   "source": "Sky News",
+   "published": "2026-12-27T01:13:00Z",
+   "summary": "Hezbollah's chief of staff has been killed in an Israeli airstrike south of Beirut, the militant group has said.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beirut-lebanon-israel_7442251.jpg?20261227022659",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
@@ -165,22 +176,6 @@
    ]
   },
   {
-   "title": "Hezbollah chief killed in Israel strike south of Lebanon capital",
-   "url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
-   "source": "Sky News",
-   "published": "2026-12-27T01:13:00Z",
-   "summary": "Hezbollah's chief of staff has been killed in an Israeli airstrike south of Beirut, the militant group said.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beirut-lebanon-israel_7442251.jpg?20261227022659"
-  },
-  {
-   "title": "12/26: CBS Weekend News",
-   "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
-   "source": "CBS News",
-   "published": "2026-12-26T23:30:00Z",
-   "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
-  },
-  {
    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
    "source": "NPR",
@@ -203,6 +198,14 @@
    "published": "2026-12-26T17:03:51Z",
    "summary": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event",
    "image": "https://s.abcnews.com/images/International/wirestory_687c1dbfe11a9c975ba1b5fa7f575d1b_16x9_1600.jpg"
+  },
+  {
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "source": "NBC News",
+   "published": "2026-12-26T16:37:42Z",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   }
  ],
  "trump": [
@@ -573,7 +576,7 @@
    "title": "IDF says it killed gunman who opened fire on troops in southern Syria",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjczbWRYcjVYLVdVazM1YTd1YXpOTGMzZ0U2WXJ1UUVtRjlSYm9kVi1VaFJ2c09qNFdaWU1ud0pVWmNaZ3dDam42V3pDQVU0VUVaUm8xaFVNUFVDMUpKRGQwbjI0LWduQzFzUkhvQ2VSY1RtUGJyV2pFWnNhOUFCLVl4SkxjWlFuQzFjbmhSUXJsYklCQnZDdXBzZkItLTJRclE",
    "source": "Times of Israel",
-   "published": "2026-12-27T04:26:12Z",
+   "published": "2026-12-27T04:29:11Z",
    "summary": ""
   },
   {
@@ -665,17 +668,17 @@
    ]
   },
   {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-27T00:31:28Z",
+   "summary": ""
+  },
+  {
    "title": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHNiZlJ3cERNVWtxWlFudUNfTHhEX2hXNk5DcUJMVUtHRnBJX2kySHllWml1Xzh5M2NDRmYzcWhnUnpUQjN0Ykw5RVdxaXhNYWhKV2JoTTAzYU9yQ1otODRmdFN6amRKc19ZQXJMeTVCSGJ4NHVMNFFmRzJrV2U0ejNNYVRia3c5NWRESzJGYw",
    "source": "Yahoo",
    "published": "2026-12-27T00:30:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T22:31:02Z",
    "summary": ""
   },
   {
@@ -1479,9 +1482,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T04:33:50Z",
+ "hazardsAt": "2026-12-27T04:49:25Z",
  "warnings": [],
- "checked": "2026-12-27T04:33:50Z",
+ "checked": "2026-12-27T04:49:25Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
