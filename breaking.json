@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:26:56Z",
+ "updated": "2026-12-27T01:42:34Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -18,19 +18,23 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752447"
   },
   {
+   "title": "WATCH: Rioters breach police barricades in Tel Aviv, Jerusalem as protests against gov't grow",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T06:25:46Z",
+   "summary": "Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752431",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Public security minister weighs seizing firearms distributed to civilians under Ben-Gvir",
    "url": "https://www.jpost.com/israel-news/article-919426",
    "source": "Jerusalem Post",
    "published": "2026-12-27T00:04:30Z",
    "summary": "\"I think that if we reach the conclusion that it endangers public safety, then we will carry out collection operations. I come from the military; in the military, this was done many times,\" he said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752445"
-  },
-  {
-   "title": "Number of wounded from anti-government riots climbs to 74 — MDA",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW8yMDRMaVYyN0hMV2J3M2Z3ajdwRHY4UHF0c1gtRjN5UmRnSFFhX3IzSzFWQVlVZno5OVl1a0E5X3V6LWpJYm9fTjlWLUNJOW9id3JEdmRQYWU2N0xjLUZGUUlVeTF3T0xyQlpfcEVjX3ctU1NDRW0tWTM3VGs3Q0hEOWpFaEx5dWpxeDRCeGw5MWhsQjl0TGJVTkJuRFpHVno3TEwwbmJIV2s",
-   "source": "Times of Israel",
-   "published": "2026-12-27T00:31:16Z",
-   "summary": ""
   },
   {
    "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
@@ -216,6 +220,17 @@
  ],
  "trump": [
   {
+   "title": "U.S. lawmakers warn Trump against military action in Cuba",
+   "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+   "source": "CBS News",
+   "published": "2026-12-27T01:31:00Z",
+   "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+   "also": [
+    "Politico"
+   ],
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg"
+  },
+  {
    "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919422",
    "source": "Jerusalem Post",
@@ -230,13 +245,6 @@
    "published": "2026-12-26T23:35:44Z",
    "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251211-Lincoln-Memorial-Promenade-rendering-vsb-2151-033e99.jpg"
-  },
-  {
-   "title": "Lawmakers warn Trump administration against military intervention in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT1RGXzhxaXVXTGFnU1lFV0lNS2VQYmRfREdkYWp1RW1JVnFrUXp5UUMtM3gwa2loVmlrMFhEZW03SzJldXZfdTZ4M19neGpBWDIwdkp1Qjh3WjNYTW1xOFd5dzBlbEFrTWJWNDNwT0tsQjExdHZJSXlQYmJTTGJCaA",
-   "source": "Politico",
-   "published": "2026-12-26T23:14:00Z",
-   "summary": ""
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -279,14 +287,6 @@
    "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
   },
   {
-   "title": "Trump marks Christmas with holiday greetings and political grievances",
-   "url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
-   "source": "CBS News",
-   "published": "2026-12-26T00:40:51Z",
-   "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/600201f9-4029-4ace-9c77-b5ea80cb59e4/thumbnail/1200x630/fb341b9cbac58f3f1516b0081b8af309/cbsn-fusion-trump-marks-christmas-with-holiday-greetings-and-political-grievances-thumbnail.jpg"
-  },
-  {
    "title": "New law on Epstein files sparks fight between Democrats and DOJ",
    "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
    "source": "NBC News",
@@ -309,6 +309,14 @@
    "published": "2026-12-24T21:08:30Z",
    "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
    "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
+  },
+  {
+   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
+   "source": "ABC News",
+   "published": "2026-12-24T20:41:07Z",
+   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
+   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -473,6 +481,20 @@
    "image": "https://s.yimg.com/lo/mysterio/api/1dfece880922dde0f75961c47bcaa711254241886bcf61b70a6fe6a20eeda551/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F08c5dd8d0a2fd7b47d7f3fd2dc7d908a.jpg_up.jpg"
   },
   {
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "source": "NBC News",
+   "published": "2026-12-26T16:37:42Z",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+   "also": [
+    "CBS News",
+    "Politico",
+    "Jerusalem Post",
+    "CNN"
+   ]
+  },
+  {
    "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
    "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
    "source": "ABC News",
@@ -481,20 +503,6 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
     "Yahoo"
-   ]
-  },
-  {
-   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-   "source": "NBC News",
-   "published": "2026-12-26T16:37:42Z",
-   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
-   "also": [
-    "Yahoo",
-    "Jerusalem Post",
-    "CNN",
-    "Times of Israel"
    ]
   },
   {
@@ -629,16 +637,9 @@
   },
   {
    "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw",
-   "source": "AP News",
-   "published": "2026-12-26T01:31:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Syria arrests Assad-era deputy defense minister",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEtoMHllZDh4SkFvQXpibGM3TXFtSEVXaFhSTm9fOHY3eER6NXhaZ1FSNEdqN3lwa25oR1FmN3JkTGFrSkFfUW95SzZxR1NvSzFCVnhSbURrcnJpZ1FGUm9ocTNqQ0VNNFh6R1RBSUdpMjBsYXotOTVHVmg1c01kajFpV19NUUMzeHBmVFFJZXJIOVliVERj",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVWxlQndrU21rS3dfbGVaYXA1RkJlRFNJSkhGRGhic0NuM0VfUVNQYkFTM0p5RDRsVWNkU0dXVWE0dDl6RjNFR0hrZTJ5eUpvUHAzdFRtbFdTa0R1UE04OWFkeXBkNGgyMzNHUlpCVndMYUI5SGZ0SzY3NHl1OTlEd2tWdEtRaWFhcVlMXzNORTM1SWNNLXE1ZkxPTW13aEczTkhGQWlSV1Vhenp1WU1VQUJodlNncE44YjBlY3NfdjdFdWZmVHowZWJveERSNm8",
    "source": "Arab News",
-   "published": "2026-12-25T18:46:35Z",
+   "published": "2026-12-25T22:23:36Z",
    "summary": ""
   }
  ],
@@ -689,17 +690,17 @@
    ]
   },
   {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T21:31:01Z",
-   "summary": ""
-  },
-  {
    "title": "Ukrainian President Volodymyr Zelenskyy accuses Russia of undermining diplomatic",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0dzeHhzeXoyRVVnc3JuU0NVWWZkc2lHaGVhQk1ITjlVclBGTjR6ZjM2TER4d2k4QzRFR0dtRVplaG10VGRfQkV1M2xNVi1SUmwtT21INi1GVEpHYTFrRGk5akRQa04ydWE5Mm1NTWpTTk00VnRIc01ieVJOdWtWOURYaF8yRk9qMl83VzhiMXRzOV85a0pfWjFKRzlTTmI3TDFJcnlHTnpjYjlqekRQMTZwU3J1XzFxcHYwY1pULTVaa1l3T2RLNHpKMDltZ9IB0wFBVV95cUxOeTBRc01hNWVoNE9TcmxhTnZKa1ZHUFJBczgtR0R5blA4M1ozaEJOU09SNjhuNGpCamRuV0hZQXVyTlpUbmpGY0NXZ0RBN0pYdExGTFhpTWp2V25fTkQzMzdRdktkVE5FUUJWZ0xmMXpsUXc5a3hKWmppclZYRWpMUlFaRWdsdnhhYzlwYXk5R3FoeUlEWW04Ry1tZTlWY2J2cW04U2Y1dEQ2anl2RUF4MGhYbGJ1a0pCd0JjSWNHemVCNklwLWxhYnZmcXJuM0lQOU9V",
    "source": "Al Arabiya",
    "published": "2026-12-26T17:33:37Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-26T17:30:49Z",
    "summary": ""
   },
   {
@@ -1502,9 +1503,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T01:26:56Z",
+ "hazardsAt": "2026-12-27T01:42:34Z",
  "warnings": [],
- "checked": "2026-12-27T01:26:56Z",
+ "checked": "2026-12-27T01:42:34Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
