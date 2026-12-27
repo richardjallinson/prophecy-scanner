@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:42:34Z",
+ "updated": "2026-12-27T01:58:11Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -14,7 +14,7 @@
    "url": "https://www.jpost.com/israel-news/article-919427",
    "source": "Jerusalem Post",
    "published": "2026-12-26T23:57:54Z",
-   "summary": "Political leaders traded accusations during Saturday night's right-wing protest in Tel Aviv, where police said 31 officers were injured and 29 rioters were arrested.",
+   "summary": "Political leaders traded accusations during Saturday night's right-wing protest in Tel Aviv, where police said 31 officers were injured and some 100 rioters were arrested.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752447"
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
    "source": "Jerusalem Post",
    "published": "2026-12-26T06:25:46Z",
-   "summary": "Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.",
+   "summary": "Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that 31 police officers were injured and at least 100 rioters were arrested.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752431",
    "also": [
     "Times of Israel"
@@ -136,30 +136,29 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
   },
   {
-   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-   "source": "BBC News",
-   "published": "2026-12-27T00:40:13Z",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+   "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
+   "source": "CBC News",
+   "published": "2026-12-27T01:43:55Z",
+   "summary": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with…",
+   "image": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3B",
+   "also": [
+    "BBC News"
+   ]
   },
   {
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-27T01:02:25Z",
+   "published": "2026-12-27T01:56:39Z",
    "summary": ""
   },
   {
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "source": "NPR",
-   "published": "2026-12-26T17:13:16Z",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
-   "also": [
-    "AP News"
-   ]
+   "title": "Cootes has hat trick to help Canada open world junior play with a 7-3 victory over Switzerland",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXhpeW9UaktUOTA4d3NqSTdvcWN6c1pYeFpTM0xnUmd0ZDBibUVnN0V3YUZ5RGpZX0x3ZzJRa3A2SkRrdy1FOHJUbHZQcGFqTDROUmdUZ2pEQUo5bV9tN3U2eDVOazlTZmhNUUNxZlFEVkZTXzZqRWI0VzhKZFAtdmhxODkwQQ",
+   "source": "AP News",
+   "published": "2026-12-27T01:46:00Z",
+   "summary": ""
   },
   {
    "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
@@ -194,6 +193,14 @@
    "image": "https://static.dw.com/image/79736768_6.jpg"
   },
   {
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR",
+   "published": "2026-12-26T17:13:16Z",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg"
+  },
+  {
    "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
    "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
    "source": "ABC News",
@@ -208,14 +215,6 @@
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
-  },
-  {
-   "title": "Almost 40 people killed in crushes in Nigeria",
-   "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
-   "source": "Sky News",
-   "published": "2026-12-26T16:32:00Z",
-   "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727"
   }
  ],
  "trump": [
@@ -690,17 +689,17 @@
    ]
   },
   {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-26T21:31:01Z",
+   "summary": ""
+  },
+  {
    "title": "Ukrainian President Volodymyr Zelenskyy accuses Russia of undermining diplomatic",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0dzeHhzeXoyRVVnc3JuU0NVWWZkc2lHaGVhQk1ITjlVclBGTjR6ZjM2TER4d2k4QzRFR0dtRVplaG10VGRfQkV1M2xNVi1SUmwtT21INi1GVEpHYTFrRGk5akRQa04ydWE5Mm1NTWpTTk00VnRIc01ieVJOdWtWOURYaF8yRk9qMl83VzhiMXRzOV85a0pfWjFKRzlTTmI3TDFJcnlHTnpjYjlqekRQMTZwU3J1XzFxcHYwY1pULTVaa1l3T2RLNHpKMDltZ9IB0wFBVV95cUxOeTBRc01hNWVoNE9TcmxhTnZKa1ZHUFJBczgtR0R5blA4M1ozaEJOU09SNjhuNGpCamRuV0hZQXVyTlpUbmpGY0NXZ0RBN0pYdExGTFhpTWp2V25fTkQzMzdRdktkVE5FUUJWZ0xmMXpsUXc5a3hKWmppclZYRWpMUlFaRWdsdnhhYzlwYXk5R3FoeUlEWW04Ry1tZTlWY2J2cW04U2Y1dEQ2anl2RUF4MGhYbGJ1a0pCd0JjSWNHemVCNklwLWxhYnZmcXJuM0lQOU9V",
    "source": "Al Arabiya",
    "published": "2026-12-26T17:33:37Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T17:30:49Z",
    "summary": ""
   },
   {
@@ -1464,17 +1463,17 @@
    ]
   },
   {
-   "id": "unrest-84320a422a52",
+   "id": "unrest-d1ff6fa8d2aa",
    "category": "Unrest",
-   "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "headline": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+   "summary": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with…",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-27T00:40:13Z",
-   "from": "2026-12-27T00:40:13Z",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-   "source": "BBC News (live)"
+   "at": "2026-12-27T01:43:55Z",
+   "from": "2026-12-27T01:43:55Z",
+   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
+   "source": "CBC News (live)"
   },
   {
    "id": "unrest-047236b431d2",
@@ -1503,9 +1502,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T01:42:34Z",
+ "hazardsAt": "2026-12-27T01:58:11Z",
  "warnings": [],
- "checked": "2026-12-27T01:42:34Z",
+ "checked": "2026-12-27T01:58:11Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
