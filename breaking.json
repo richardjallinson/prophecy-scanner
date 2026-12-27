@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:55:46Z",
+ "updated": "2026-12-27T01:11:20Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,14 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "'You've lost your minds!': Ben-Gvir condemns arrest of wounded IDF veteran at Tel Aviv protest",
+   "url": "https://www.jpost.com/israel-news/article-919427",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T23:57:54Z",
+   "summary": "Political leaders traded accusations during Saturday night's right-wing protest in Tel Aviv, where police said 31 officers were injured and 29 rioters were arrested.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752447"
   },
   {
    "title": "Public security minister weighs seizing firearms distributed to civilians under Ben-Gvir",
@@ -34,14 +42,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "'You've lost your minds!': Ben-Gvir condemns arrest of wounded IDF veteran at Tel Aviv protest",
-   "url": "https://www.jpost.com/israel-news/article-919427",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T23:57:54Z",
-   "summary": "Political leaders traded accusations during Saturday night's right-wing protest in Tel Aviv, where police said 31 officers were injured and 29 rioters were arrested.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752447"
   },
   {
    "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
@@ -140,11 +140,15 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-27T00:02:21Z",
-   "summary": ""
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR",
+   "published": "2026-12-26T17:13:16Z",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
@@ -155,19 +159,19 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
+   "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw",
+   "source": "AP News",
+   "published": "2026-12-26T23:32:00Z",
+   "summary": ""
+  },
+  {
    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
    "source": "NPR",
    "published": "2026-12-26T22:21:34Z",
    "summary": "The UN names its first female Secretary-General — but only for two months.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx",
-   "source": "AP News",
-   "published": "2026-12-26T22:25:00Z",
-   "summary": ""
   },
   {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -186,14 +190,6 @@
    "image": "https://static.dw.com/image/79736768_6.jpg"
   },
   {
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "source": "NPR",
-   "published": "2026-12-26T17:13:16Z",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg"
-  },
-  {
    "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
    "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
    "source": "ABC News",
@@ -208,6 +204,14 @@
    "published": "2026-12-26T16:37:42Z",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
+  },
+  {
+   "title": "Almost 40 people killed in crushes in Nigeria",
+   "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+   "source": "Sky News",
+   "published": "2026-12-26T16:32:00Z",
+   "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727"
   }
  ],
  "trump": [
@@ -228,13 +232,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251211-Lincoln-Memorial-Promenade-rendering-vsb-2151-033e99.jpg"
   },
   {
-   "title": "Lawmakers warn Trump administration against military intervention in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT1RGXzhxaXVXTGFnU1lFV0lNS2VQYmRfREdkYWp1RW1JVnFrUXp5UUMtM3gwa2loVmlrMFhEZW03SzJldXZfdTZ4M19neGpBWDIwdkp1Qjh3WjNYTW1xOFd5dzBlbEFrTWJWNDNwT0tsQjExdHZJSXlQYmJTTGJCaA",
-   "source": "Politico",
-   "published": "2026-12-26T23:14:00Z",
-   "summary": ""
-  },
-  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
@@ -251,12 +248,12 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/59fabd6c-6280-44fc-ad48-c0b475258eb9/thumbnail/1200x630/91ea78040ec5fc9004e15d2fc48d8477/thumb-xmas-ukraine-window-broken.jpg"
   },
   {
-   "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-   "source": "NPR",
-   "published": "2026-12-26T12:38:21Z",
-   "summary": "",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "Vance’s 2028 audition comes to a head today",
+   "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+   "source": "Politico",
+   "published": "2026-12-19T12:00:00Z",
+   "summary": "He needs the MAGA base on his side if he wants to be Donald Trump’s successor. He’ll speak to roughly 20,000 of them at AmericaFest.",
+   "image": "https://static.politico.com/fb/1a/2976fb0744d1b15f26a4d66058b8/vance-192-9.jpg"
   },
   {
    "title": "Ahead of 2028, Vance navigates the VP trap",
@@ -305,23 +302,37 @@
    "published": "2026-12-24T21:08:30Z",
    "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
    "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
+  },
+  {
+   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
+   "source": "ABC News",
+   "published": "2026-12-24T20:41:07Z",
+   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
+   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   }
  ],
  "iran": [
+  {
+   "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFJDUGFRSEt3VzF5MXJvbWNjRGhSbFEzcWtCZEJoTTdxeFRUc1lGcmRXMmt6NXI1NmFQNVlGT1FRdXhqREJaWlF5VmJCalZoOENvaUQ1Z1gwVXRZNk1BWFpqNm1MczUzdTEwaHJja2psSW9kSlZFZjZtdDQxR3hrcnBXTjByc0tCSk5uMXV3",
+   "source": "Yahoo",
+   "published": "2026-12-26T17:33:54Z",
+   "summary": ""
+  },
+  {
+   "title": "Opinion - End the economic war on Iran too",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHljRnhYUXZkUTRhQ3p3VWJMS0NrMC1UT05oVDFUanlYRE5vRG42dEhMc0M2bFI4TmtlQ28weDJNdFBhazVYRkJmNGtaY3hON0MwSEt5bFpFaV9lMjdxdkh1U1pNLTBIbnVlRThkR18xTzZFQ3V1X2txckZZMG5hR2xyUUVsU0RXaExUSE5Eb0FoNXc",
+   "source": "Yahoo",
+   "published": "2026-12-26T16:00:00Z",
+   "summary": ""
+  },
   {
    "title": "Iran FM urges all parties in Iraq to exercise ‘restraint’ amid threats from Tehran-backed group",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDV5X013b3FtNV9ob1BHalFhNG5Ia3pOMkx5SXB6dUVBMzI2dVc1WWRlT2s1cFBkQnlJUVRDM1ZodjVCTHZMckR4bjRVRnVZWVJXQ1BpaXlCZVNlV2dpM2I1WTFpTW1HZnBOS21TanNENTVKTlJkQVRqMTNkN1pyTHVVZ2taMjVmdUxKb0hPa1pIWndnRWVNdjNXYjhGdkJvS2t4WlZTYjBwRzFMNFdDNVE1WUFYNU5qOFg4NkpneWlMUzdwemxYcXNhVDNYb0ljSk9IaXZB",
    "source": "Times of Israel",
    "published": "2026-12-26T15:05:03Z",
    "summary": ""
-  },
-  {
-   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
    "title": "Iran risks regional escalation as Iraq moves to dismantle its Kataib Hezbollah proxy - analysis",
@@ -332,10 +343,10 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3269,w_4904/752399"
   },
   {
-   "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUFBQUZiWkEwS0xldXRSbmlnb055NVB5MmlwTVo0UGdwNGdvendaT2hzS1Y5ZDFPYml2Q2NHMzRHN0JjWXNFVFhlNFNKSnpMUWhBVmFRWTFTcVpia0wtX2V5NHlMTUJ4Zmc4X3I3a2Y2QVdzWkdwRHhMQ09KLXBDdEJ2N25YZw",
-   "source": "Yahoo",
-   "published": "2026-12-26T14:24:21Z",
+   "title": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1hRcFZ6cDMtSjh1N2l1Yms2c2E4ck4zSExTZWxIX210YXc2dzRuM05CY280Uko4RjRQSS0tazRnVk5NamJMZURTWGZvWk5yTzU0bFo1eWVFM2VIVk9SYUFDRFpNYUN6ZVQwcUdvaVlnZFhXWDZ6eS1nMEFzbV9oYWhqbVJNSHpiR2VYRFYxVWswVUlqY3NZd3l1SjA1VDJkdEVMZUtCT0wxR09HWElUNEdLNFR1X056Q2FybGtSSmZXRTd1V2lsWUE1b1lRUGtINU1KM3FB",
+   "source": "Times of Israel",
+   "published": "2026-12-26T12:45:03Z",
    "summary": ""
   },
   {
@@ -362,6 +373,13 @@
    "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
+   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
+   "source": "AP News",
+   "published": "2026-12-25T20:41:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran designates the Australian Navy as a ‘terrorist organization’",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVlFRkYwOXFRUTR5QkhXcHFWbEpGMTl6TkJFQnVkUi0zRkZHemZoUkRfcGNjS0VpejJxa3hybFIwZE9RZGtidUM5VkRhc2NqX19uZ0R1dlBtQjhXSUdXbmZJbVF1YXpoN3NHMnBxT0V3eTFiZWJERlAteTR1MndIVkxySVhncmtKZkNlVXMwRnlHQWxvMUNYTFdiamZwVUFGcjFIVUd1eHMwWXpf",
    "source": "Arab News",
@@ -381,18 +399,6 @@
    "source": "CNN",
    "published": "2026-12-23T09:00:44Z",
    "summary": ""
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
-   "also": [
-    "Politico",
-    "Sky News"
-   ]
   }
  ],
  "saudi": [
@@ -699,22 +705,12 @@
    "summary": ""
   },
   {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T16:30:37Z",
-   "summary": ""
-  },
-  {
    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
    "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
    "source": "NBC News",
    "published": "2026-12-26T11:17:02Z",
    "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg",
-   "also": [
-    "Yahoo News"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
@@ -733,6 +729,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
+    "AP News",
     "Times of Israel"
    ]
   },
@@ -1501,11 +1498,11 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T00:55:46Z",
+ "hazardsAt": "2026-12-27T01:11:20Z",
  "warnings": [],
- "checked": "2026-12-27T00:55:46Z",
+ "checked": "2026-12-27T01:11:20Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
