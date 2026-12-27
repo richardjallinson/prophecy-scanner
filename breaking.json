@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:56:24Z",
+ "updated": "2026-12-27T17:12:04Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T11:55:25Z",
    "summary": ""
+  },
+  {
+   "title": "Eisenkot taps former IDF spokesperson Daniel Hagari to head National Public Diplomacy Directorate",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919515",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T17:10:29Z",
+   "summary": "As part of his new role, Hagari will hold regular press briefings for Israeli and international media, addressing current affairs, and providing updates on the work of government ministries.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2624,w_3936/704941"
   },
   {
    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
@@ -93,14 +101,6 @@
    "published": "2026-12-27T14:09:08Z",
    "summary": "Under Section 16A of Basic Law: The Knesset, lawmakers holding foreign citizenship that can be relinquished are prohibited from declaring their allegiance until they have done so.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004"
-  },
-  {
-   "title": "Iran to allocate nearly 13% of public budget to military as war with US strains economy",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919498",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T13:45:45Z",
-   "summary": "The draft budget for the Iranian fiscal year starting in March puts the government’s public budget at $38 billion, with an additional $1.84 billion earmarked for the country's armed forces.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/617224"
   }
  ],
  "world": [
@@ -146,7 +146,7 @@
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-27T16:41:36Z",
+   "published": "2026-12-27T17:02:38Z",
    "summary": ""
   },
   {
@@ -662,15 +662,18 @@
  ],
  "temple": [
   {
-   "title": "Western Wall rabbi attacked with pepper spray near holy site on Shabbat - report",
-   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919415",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T17:23:58Z",
-   "summary": "Rabbi Shmuel Rabinowitz, the rabbi of the Western Wall, was attacked with pepper spray on Friday evening in Jerusalem, KAN News reported.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2707,w_4058/649397",
-   "also": [
-    "Times of Israel"
-   ]
+   "title": "Eisenkot speaks with Western Wall rabbi, condemns attack on him and his family",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHRCeF9fS1FTU1k2U09hdWpaRU5MZWdNMmJmWWJXSE9EbThhNTk3T2VVRDhzRS1lY2JBTWtLLVNUVENTWUNlVWNwV3BKUnZFRHRkNXU3eU9MZW5QcUVjamJVOVVjV25JMXVSSE9UNmVLXzVLXzR5QkU3Z0pTNFVpTjhxS2VrdTM2M2VxdHJqRGFtdXZVVlBJSklvaVhfZU9ONmIydlN5LThPclNpejZKd213eFBwVVVsS2RFelRPR0c",
+   "source": "Times of Israel",
+   "published": "2026-12-26T18:48:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Western Wall rabbi pepper-sprayed returning from holy site on Friday night; police investigating",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdWVGWVpGWkUxVHMzLWhLYW9uUlMtTjVYZFhLNmpDc1dNNkdPN3prTVhiVTZacWo2RXdLSXJ0MkJqRTI1ZW1NcHhqQlN3TGxjLWpSbko2blQ1LW5sQmJ5SWZFZWhNVlRUTU9NdEdlRFBPOXhGdUo3X0p2a09wcEE5WHZCamJFZUlaMG1Md1J1THFHZlVHTTE5al9PNzJaNmJKVlgxQmt3eGNpbk1yeXV0YWlIWWxJXy0tdG1rVTVDUkJRUkpQUndYZDdmRWdOaUgyTFliallmM21QR3piOXQw",
+   "source": "Times of Israel",
+   "published": "2026-12-26T17:34:00Z",
+   "summary": ""
   }
  ],
  "ruchina": [
@@ -1484,9 +1487,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T16:56:24Z",
+ "hazardsAt": "2026-12-27T17:12:04Z",
  "warnings": [],
- "checked": "2026-12-27T16:56:24Z",
+ "checked": "2026-12-27T17:12:04Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
