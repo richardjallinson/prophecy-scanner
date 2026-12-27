@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:02:43Z",
+ "updated": "2026-12-27T04:18:16Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -131,10 +131,25 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
   },
   {
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "source": "BBC News",
+   "published": "2026-12-27T04:12:33Z",
+   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+  },
+  {
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-27T03:58:14Z",
+   "published": "2026-12-27T04:11:45Z",
+   "summary": ""
+  },
+  {
+   "title": "Israel protest turns violent as new prime minister warns against incitement",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB",
+   "source": "CNN",
+   "published": "2026-12-27T03:24:00Z",
    "summary": ""
   },
   {
@@ -160,21 +175,6 @@
    "published": "2026-12-27T01:13:00Z",
    "summary": "Hezbollah's chief of staff has been \"struck\" at a \"hideout\" in an airstrike south of Beirut, Israel's military has said.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beirut-lebanon-israel_7442251.jpg?20261227022659"
-  },
-  {
-   "title": "Cootes has hat trick to help Canada open world junior play with a 7-3 victory over Switzerland",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXhpeW9UaktUOTA4d3NqSTdvcWN6c1pYeFpTM0xnUmd0ZDBibUVnN0V3YUZ5RGpZX0x3ZzJRa3A2SkRrdy1FOHJUbHZQcGFqTDROUmdUZ2pEQUo5bV9tN3U2eDVOazlTZmhNUUNxZlFEVkZTXzZqRWI0VzhKZFAtdmhxODkwQQ",
-   "source": "AP News",
-   "published": "2026-12-27T01:46:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "source": "BBC News",
-   "published": "2026-12-27T00:38:41Z",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "12/26: CBS Weekend News",
@@ -488,7 +488,8 @@
    "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
    "also": [
-    "Yahoo"
+    "Yahoo",
+    "Arab News"
    ]
   },
   {
@@ -745,6 +746,14 @@
  ],
  "ai": [
   {
+   "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
+   "url": "https://www.jpost.com/international/article-919428",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T03:45:48Z",
+   "summary": "Data also revealed that hackers went well beyond crypto theft, amassing corporate documents, passwords, passports, private communications, financial records, crypto keys, and more.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/748341"
+  },
+  {
    "title": "Police in Australia expect 'a lot of errors' as AI scans beach crowds for weapons",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEZteTNrTENJUEdNR0Q0WXNjQ1lUcmRPR1R3VE02X0l4LWlmRy1Od1NDdmpKTkJWTEtNSm1JZ0pwN1E4ZUZHdjZtWE5GY2txUFVCRUExeE92SXZtcjdjN0sxLVVYcGlCWTdtN1F2ZUhzS3I5d2ZndU5hOU5IczlTY212OTAwVWxSQjFUVDVhNHpBWTFmY0E",
    "source": "Yahoo",
@@ -784,13 +793,6 @@
    "summary": ""
   },
   {
-   "title": "HelloFresh says hackers used AI to access customer data across its brands",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-25T21:59:54Z",
-   "summary": ""
-  },
-  {
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "source": "NBC News",
@@ -826,13 +828,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczlXZUJIS2loamZNcjR3aVlXNWw5VjJ2VEg5Z2dQV0NlWVFZQVVXY0w0SGdsV0h1Q1puamE2eVR0endmclFfWC1uN2kwaDlmOWs4YXVSTUdiVU85d1BadUYwREtjdlRxbGtjLVpGYV8zS2VwYUpqYmkwZ2RnMmRRZ2ZJNkt2T1E",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T15:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-25T11:23:20Z",
    "summary": ""
   }
  ],
@@ -1445,17 +1440,17 @@
    ]
   },
   {
-   "id": "unrest-d1ff6fa8d2aa",
+   "id": "unrest-af6b34a1664b",
    "category": "Unrest",
-   "headline": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-   "summary": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with…",
+   "headline": "Israel protest turns violent as new prime minister warns against incitement",
+   "summary": "",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-27T01:43:55Z",
-   "from": "2026-12-27T01:43:55Z",
-   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
-   "source": "CBC News (live)"
+   "at": "2026-12-27T03:24:00Z",
+   "from": "2026-12-27T03:24:00Z",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB",
+   "source": "CNN (live)"
   },
   {
    "id": "unrest-047236b431d2",
@@ -1484,9 +1479,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T04:02:43Z",
+ "hazardsAt": "2026-12-27T04:18:16Z",
  "warnings": [],
- "checked": "2026-12-27T04:02:43Z",
+ "checked": "2026-12-27T04:18:16Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
