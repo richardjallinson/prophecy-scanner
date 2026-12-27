@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:04:02Z",
+ "updated": "2026-12-27T10:19:48Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -56,14 +56,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3714,w_5500/752402"
   },
   {
-   "title": "War with Iran, nuclear disaster and a darker Christmas: Polish psychic's predictions for 2027",
-   "url": "https://www.jpost.com/omg/article-919452",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T08:36:08Z",
-   "summary": "Self-proclaimed clairvoyant Krzysztof Jackowski predicts a brief calm in the Middle East, a global economic crisis and a sharp drop in the world’s population by next Christmas.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/535843"
-  },
-  {
    "title": "Hezbollah faces two fronts as Israel strikes its military, Lebanon challenges its role - analysis",
    "url": "https://www.jpost.com/middle-east/article-919453",
    "source": "Jerusalem Post",
@@ -73,6 +65,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919390",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T07:44:09Z",
+   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
   },
   {
    "title": "Hezbollah resumes massive sit-in protests after Christmas, halts over 30 flights from Beirut",
@@ -102,11 +102,15 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4738,w_7103/671714"
   },
   {
-   "title": "Father of hostage killed in 2023 Gaza strike: 'If pilot carries any pain, I release him from that burden'",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTF4RUlTUWhDT1pPR3lmVE1yVEpXSkF4Slp6OVk1U2k4Z3pCdm5WR1ZXOHhlRHlmX0Jqc215UTRaYktPS0hEMVBMVXZrNXd6N3V5bXE3R3hJaXlDV01Wc1JKNTk5ZVVlVjdvVzRVWXp5dkxxdXdxSkVSRFpCbzFDWURQSjVkQ2V0RUlXMTJmb05DM1BFX3V6T21jMmw5b29HTUU3TXNJcFZPU0tXR3dDZ0VDWkplQS0tMkl6cDVUT2U2bjQ0UndmcllGQ1U",
-   "source": "Times of Israel",
-   "published": "2026-12-27T07:38:58Z",
-   "summary": ""
+   "title": "Turkey tightened security around Hamas chief over fears of Israeli assassination attempt - report",
+   "url": "https://www.jpost.com/middle-east/article-919437",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T07:04:20Z",
+   "summary": "Turkish authorities reportedly restricted al-Hayya's communications after intercepting messages indicating a suspected Israeli assassination plan.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/697705",
+   "also": [
+    "Times of Israel"
+   ]
   }
  ],
  "world": [
@@ -129,6 +133,30 @@
    "published": "2026-12-27T04:50:12Z",
    "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+  },
+  {
+   "title": "Helicopter crash on a Nepal mountain kills all 4 aboard",
+   "url": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193",
+   "source": "ABC News",
+   "published": "2026-12-27T10:06:03Z",
+   "summary": "A helicopter has crashed on a mountain in Nepal, killing all four people on board",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
+   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
+   "source": "ABC News",
+   "published": "2026-12-27T10:04:44Z",
+   "summary": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military",
+   "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
+  },
+  {
+   "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "source": "NPR",
+   "published": "2026-12-27T10:00:00Z",
+   "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
   },
   {
    "title": "Politics: Latest and breaking political news today",
@@ -172,36 +200,12 @@
    "summary": ""
   },
   {
-   "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
-   "url": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
-   "source": "ABC News",
-   "published": "2026-12-27T06:26:33Z",
-   "summary": "Authorities say a fire broke out in a town on Japan’s northern main island of Hokkaido, leaving two people dead and three missing",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "source": "NPR",
-   "published": "2026-12-27T04:25:20Z",
-   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg"
-  },
-  {
    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
    "source": "CBS News",
    "published": "2026-12-27T02:05:49Z",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
-  },
-  {
-   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-   "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
-   "source": "ABC News",
-   "published": "2026-12-27T01:54:14Z",
-   "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
@@ -325,26 +329,27 @@
    ]
   },
   {
-   "title": "War with Iran, nuclear disaster and a darker Christmas: Polish psychic's predictions for 2027",
-   "url": "https://www.jpost.com/omg/article-919452",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T08:36:08Z",
-   "summary": "Self-proclaimed clairvoyant Krzysztof Jackowski predicts a brief calm in the Middle East, a global economic crisis and a sharp drop in the world’s population by next Christmas.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/535843"
-  },
-  {
-   "title": "The U.S. naval blockade is strangling Iran’s economy, and even Tehran’s budget official is assuming zero oil revenue will come in next year",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONnBiMUF2bGQ3NkE5VWNJbjM5LUNOaThZdm5QRW5wSE5iX0lPOG5uakU3SzNqVTUzU3ZCQXNwcUtucHBZT1BsSV9heDVvOFpuMHBCT3FWUm1QakdnWFZNbHB3WjlTSjNEejJIT0lUV3ZZQUhHZXBZWm1lLTZmMHRwNVhmUjhudzloSW9HVHBqTzdNY1ZGR0lR",
-   "source": "Yahoo",
-   "published": "2026-12-27T00:04:00Z",
-   "summary": ""
-  },
-  {
    "title": "Iran live updates: Iran-backed group in Iraq appears to threaten US embassy",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
    "source": "Yahoo",
    "published": "2026-12-26T21:48:16Z",
    "summary": ""
+  },
+  {
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
+  },
+  {
+   "title": "Iran risks regional escalation as Iraq moves to dismantle its Kataib Hezbollah proxy - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919400",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T13:40:11Z",
+   "summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3269,w_4904/752399"
   },
   {
    "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
@@ -360,13 +365,6 @@
    "published": "2026-12-26T07:40:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
-  },
-  {
-   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
-   "source": "AP News",
-   "published": "2026-12-25T20:41:00Z",
-   "summary": ""
   },
   {
    "title": "Iran designates the Australian Navy as a ‘terrorist organization’",
@@ -680,6 +678,14 @@
    ]
   },
   {
+   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
+   "source": "ABC News",
+   "published": "2026-12-27T10:04:44Z",
+   "summary": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military",
+   "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
+  },
+  {
    "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFBFcXR3U09OcHNhRkxkU3FVc052cWxFTHFWY25aUy1JVGNkbm1sTlZBNXlCOS1YRjM1V3d6aExGdXVESTlRbXBNNW10MXJ5QmpGQzFJQ2U1aHVBXzJmMnRpdkR2Y3RONEtXdTFXMHdEWjlSczdoaGgwUDFCWXE2V0pnVkpyMy0welZuMENuRQ",
    "source": "Yahoo",
@@ -760,13 +766,6 @@
    "published": "2026-12-26T13:05:14Z",
    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2w3VUNSQllzeWl2YWpWbVlxUnBXSV83QmVfdE5JODNrX1F3c0dCbnh4SFpoS0I5ZmZFTVZrN0YtVUwxb0pzZ245ZV9LN0NEbUZES1NpQnBNNkFPMWRvNXNoOUc3aGVmUkhSamlRQmRHanNvS0lNeDl4VU5ydnlKSmEyX1lwZWdZeW1PV3ZoUkNFZw",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-26T11:03:03Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -1506,11 +1505,10 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T10:04:02Z",
+ "hazardsAt": "2026-12-27T10:19:48Z",
  "warnings": [],
- "checked": "2026-12-27T10:04:02Z",
+ "checked": "2026-12-27T10:19:48Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
