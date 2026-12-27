@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:29:19Z",
+ "updated": "2026-12-27T02:44:52Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -24,6 +24,13 @@
    "published": "2026-12-27T00:04:30Z",
    "summary": "\"I think that if we reach the conclusion that it endangers public safety, then we will carry out collection operations. I come from the military; in the military, this was done many times,\" he said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752445"
+  },
+  {
+   "title": "Number of wounded from anti-government riots climbs to 74 — MDA",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW8yMDRMaVYyN0hMV2J3M2Z3ajdwRHY4UHF0c1gtRjN5UmRnSFFhX3IzSzFWQVlVZno5OVl1a0E5X3V6LWpJYm9fTjlWLUNJOW9id3JEdmRQYWU2N0xjLUZGUUlVeTF3T0xyQlpfcEVjX3ctU1NDRW0tWTM3VGs3Q0hEOWpFaEx5dWpxeDRCeGw5MWhsQjl0TGJVTkJuRFpHVno3TEwwbmJIV2s",
+   "source": "Times of Israel",
+   "published": "2026-12-27T00:30:09Z",
+   "summary": ""
   },
   {
    "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
@@ -649,6 +656,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
+    "AP News",
     "Times of Israel"
    ]
   },
@@ -694,20 +702,20 @@
    "summary": ""
   },
   {
-   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-   "source": "NBC News",
-   "published": "2026-12-26T11:17:02Z",
-   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
-  },
-  {
    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
    "source": "DW",
    "published": "2026-12-26T16:03:00Z",
    "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
    "image": "https://static.dw.com/image/78236479_6.jpg"
+  },
+  {
+   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+   "source": "NBC News",
+   "published": "2026-12-26T11:17:02Z",
+   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -1474,9 +1482,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T02:29:19Z",
+ "hazardsAt": "2026-12-27T02:44:52Z",
  "warnings": [],
- "checked": "2026-12-27T02:29:19Z",
+ "checked": "2026-12-27T02:44:52Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
