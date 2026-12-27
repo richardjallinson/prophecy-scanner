@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:31:39Z",
+ "updated": "2026-12-27T03:47:10Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,14 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "UNRWA will not apologize for staff who may have taken part in October 7 attack, Gaza director says",
+   "url": "https://www.jpost.com/middle-east/article-919430",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T03:44:17Z",
+   "summary": "Sean Jones, UNRWA's director in Gaza, told N12 on Thursday that the agency would not apologize for employees who may have taken part in October 7, while seeking renewed ties with Israel.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752449"
   },
   {
    "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
@@ -102,13 +110,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Eisenkot warns of ‘immediate threat’ to Israeli society from opponents’ campaign of ‘lies’",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVZ6X1ZyTktUTlAtTnlMOTZ6NjE2dGwyZWVIamZxN0FSUldURUEyR3RhTGhwSTcwSzhMRzg4Ylhway16bkJ4NlltRThNR1ZQd0YxYjgzT1VnTGdfcEJWU1RrQmlwRV9QdjF6bE56VVpMcXo2cFM3Nzh4STUwOUlpOEFGU01KZjI4Y29MR2NqMnF0WGc4SG15eWctd1JpYTZTNmFJc2E5a2VQU0NOX05xTWtYd1A4TE5EZTBWTFBWcG0xd3o1VzNDTmJ6SQ",
-   "source": "Times of Israel",
-   "published": "2026-12-26T19:15:03Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -450,6 +451,13 @@
    "source": "NBC News",
    "published": "2026-12-23T17:58:35Z",
    "summary": ""
+  },
+  {
+   "title": "U.K tells Saudi Arabia its diplomats must respect the law as 2 reportedly flee the country after rape claims",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZERKOTg4X2NNUXlRQkJDRUxWQzlYdEtydlZlMHlsZ3FqQjhTb2lyWkdnWmtoWGZyZlhxcGs4S1VfN0JCeDdsQXAxSU9aZHNpUXhnc1FUWjlyWl9HNFhHZDFGX1hKaXhQcUVZX1dVSDl6czd6ZlYxQUlFSW9KTnVJcEFPa1I1UU1yWlEzb3RGZ0xkbUl4ZGgw",
+   "source": "CBS News",
+   "published": "2026-12-21T12:46:05Z",
+   "summary": ""
   }
  ],
  "cuba": [
@@ -518,12 +526,29 @@
  ],
  "g7": [
   {
+   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
+   "source": "CBS News",
+   "published": "2026-12-22T15:15:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
+  },
+  {
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
+   "source": "CNN",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -1460,13 +1485,10 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T03:31:39Z",
+ "hazardsAt": "2026-12-27T03:47:10Z",
  "warnings": [],
- "checked": "2026-12-27T03:31:39Z",
+ "checked": "2026-12-27T03:47:10Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
