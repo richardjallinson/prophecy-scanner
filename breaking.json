@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:29:09Z",
+ "updated": "2026-12-27T23:44:52Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -9,12 +9,27 @@
    "summary": ""
   },
   {
+   "title": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919537",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T23:36:39Z",
+   "summary": "Since taking office on December 10, the Eisenkot government has overseen military operations targeting senior Hamas and Hezbollah officials and terrorist infrastructure across multiple fronts.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/711116"
+  },
+  {
    "title": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass",
    "url": "https://www.jpost.com/american-politics/article-919536",
    "source": "Jerusalem Post",
    "published": "2026-12-27T23:06:29Z",
    "summary": "In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3329,w_4993/749939"
+  },
+  {
+   "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkQ3Q0ZIY3M3ZlVyNjloTFpCOHdlWFFsOTZmR0lsLUwtbk5hT18tSmFScWdqV1V5TFlUQmZxcDJWMlZfMWpzLTQ0b3JtQmM4RU40dEhYSllENUtvc3ktc0IzbktwMzJ0bEFFeFBoTUo5Um5IRmNick1iSkJBR1lXb1VLS2pMLTF2TEUweXFfdWxxR2xYeU5yQVE5b041UzhQZ0xEbGR1VWhTb1JvTkQzemExcXVXYzQ",
+   "source": "Times of Israel",
+   "published": "2026-12-27T23:37:30Z",
+   "summary": ""
   },
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -86,22 +101,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919523",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T18:45:15Z",
-   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
-  },
-  {
-   "title": "Lebanon's Israel boycott law faces growing resistance as citizens openly advocate for peace",
-   "url": "https://www.jpost.com/middle-east/article-919522",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T18:33:41Z",
-   "summary": "The historic visit of a Lebanese delegation to Israel prompted mixed reactions, but was soon followed by other Lebanese civilians in Beirut openly speaking with Israeli media.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3661,w_5486/727282"
   }
  ],
  "world": [
@@ -125,6 +124,13 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
   },
   {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-27T23:34:39Z",
+   "summary": ""
+  },
+  {
    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
    "source": "BBC News",
@@ -133,17 +139,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Trump says he won’t sign chips export control bill but it will become law without him",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ",
+   "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw",
    "source": "AP News",
-   "published": "2026-12-27T23:19:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-27T23:05:33Z",
+   "published": "2026-12-27T23:02:00Z",
    "summary": ""
   },
   {
@@ -221,9 +220,9 @@
    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
-    "AP News",
     "CBS News",
-    "NBC News"
+    "NBC News",
+    "Politico"
    ]
   },
   {
@@ -327,6 +326,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521"
   },
   {
+   "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkQ3Q0ZIY3M3ZlVyNjloTFpCOHdlWFFsOTZmR0lsLUwtbk5hT18tSmFScWdqV1V5TFlUQmZxcDJWMlZfMWpzLTQ0b3JtQmM4RU40dEhYSllENUtvc3ktc0IzbktwMzJ0bEFFeFBoTUo5Um5IRmNick1iSkJBR1lXb1VLS2pMLTF2TEUweXFfdWxxR2xYeU5yQVE5b041UzhQZ0xEbGR1VWhTb1JvTkQzemExcXVXYzQ",
+   "source": "Times of Israel",
+   "published": "2026-12-27T23:37:30Z",
+   "summary": ""
+  },
+  {
    "title": "US President Donald Trump warns Iran over renewed nuclear activity in an",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0lGMVBCdW8wclhzS2kycDlpSzV2VWpfRXF5RnZlMW5YYXZPM0h5R1VWMDdFeHVreHN1ZjlNczZJN1g5YkgycmRJZ0pQTWd3eUhrajJ5NmU2ZVVZc0hRdmZEZ0dyQ2ZNX1V0REhrbnFqMG95Wms3Q0VhV2t2dURnM2dVbzRWTHhhaHdtRmVtVHk2NmNqMTAwdWRwRXN2T1o3aUg5bXEtNTA5R3AxY1lhTVpidEZhNkdEWVo1MmE3ckFEREXSAcgBQVVfeXFMTUpnbldDTGFqQnFxQkhhNVlaTF84M2w0Q1dyVFZZM3dTWmF5VGY4alNBdGdNeUtjQm5RUE5hRzk2YTBybFlnSTFDMUNWbEs3VWpEZFJuQzRyYjF4NkJsYXhiaHF2Z0lhMzk3MWVQTnBJR21zeDBrekQwSTV1YlFfeElfVVNSei01RlhKUFhZRGtBY0hPZkQ4UjRxVGxrUjRUSnhsM1dvelYwYmI4OGJ4aWVEY2d0N3FJVjlMM3QwMnEyTUFVQWdhYms",
    "source": "Al Arabiya",
@@ -362,13 +368,6 @@
    "published": "2026-12-27T18:45:15Z",
    "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
-  },
-  {
-   "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn",
-   "source": "Times of Israel",
-   "published": "2026-12-27T18:30:03Z",
-   "summary": ""
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -723,8 +722,8 @@
    "summary": "In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3329,w_4993/749939",
    "also": [
-    "Yahoo! Finance Canada",
     "Yahoo",
+    "Yahoo! Finance Canada",
     "Yahoo Finance"
    ]
   },
@@ -794,6 +793,14 @@
    "source": "Al Arabiya",
    "published": "2026-12-26T17:07:29Z",
    "summary": ""
+  },
+  {
+   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
+   "source": "DW",
+   "published": "2026-12-26T16:03:00Z",
+   "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+   "image": "https://static.dw.com/image/78236479_6.jpg"
   }
  ],
  "ai": [
@@ -1515,9 +1522,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T23:29:09Z",
+ "hazardsAt": "2026-12-27T23:44:52Z",
  "warnings": [],
- "checked": "2026-12-27T23:29:09Z",
+ "checked": "2026-12-27T23:44:52Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
