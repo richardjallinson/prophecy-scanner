@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:26:26Z",
+ "updated": "2026-12-27T07:42:13Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -113,18 +113,31 @@
    "source": "BBC News",
    "published": "2026-12-27T06:48:17Z",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
-   "also": [
-    "Sky News"
-   ]
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+   "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
    "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
    "source": "CBS News",
-   "published": "2026-12-27T04:50:12Z",
-   "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+   "published": "2026-12-26T22:32:00Z",
+   "summary": "The Israeli army says it targeted Bilal Abu Issa, head of Hezbollah's military wing, in a strike on an apartment in Dohat al-Hoss south of Beirut. An army source said his death was not yet confirmed.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+  },
+  {
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "source": "NPR",
+   "published": "2026-12-27T07:31:29Z",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg"
+  },
+  {
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "source": "BBC News",
+   "published": "2026-12-27T07:26:19Z",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
   },
   {
    "title": "More than 20 US aircraft seen flying to Florida: Is Trump getting ready to attack Cuba?",
@@ -133,14 +146,6 @@
    "published": "2026-12-27T07:24:00Z",
    "summary": "",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-trump-flights_7442219.jpg?20261226224801"
-  },
-  {
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-   "source": "ABC News",
-   "published": "2026-12-27T06:27:00Z",
-   "summary": "Voting is underway in Serbia's presidential election, with a student movement expected to win",
-   "image": "https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg"
   },
   {
    "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
@@ -158,12 +163,19 @@
    "summary": ""
   },
   {
-   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-   "source": "BBC News",
-   "published": "2026-12-27T05:20:03Z",
-   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+   "title": "How the Gulf’s big bet on Trump turned into a costly gamble",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv",
+   "source": "CNN",
+   "published": "2026-12-27T05:01:22Z",
+   "summary": ""
+  },
+  {
+   "title": "Hezbollah military chief assassinated in Lebanon",
+   "url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+   "source": "Sky News",
+   "published": "2026-12-27T01:13:00Z",
+   "summary": "Hezbollah's chief of staff has been killed in an Israeli airstrike south of Beirut, the militant group has said.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beirut-lebanon-israel_7442251.jpg?20261227022659"
   },
   {
    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -174,13 +186,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg"
   },
   {
-   "title": "How the Gulf’s big bet on Trump turned into a costly gamble",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv",
-   "source": "CNN",
-   "published": "2026-12-27T05:01:22Z",
-   "summary": ""
-  },
-  {
    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
    "source": "CBS News",
@@ -189,20 +194,12 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
   },
   {
-   "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
-   "source": "CBC News",
-   "published": "2026-12-27T01:43:55Z",
-   "summary": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with…",
-   "image": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3B"
-  },
-  {
-   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "url": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
-   "source": "NBC News",
-   "published": "2026-12-26T23:44:34Z",
-   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefire ended late Friday, prompting urgent warnings across the country and dashing faint hopes that the first of three Christmas truces would be extended. NBC News’ Raf…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798328668944_WNN_RSA_RussiaUkraine_261226_S3_1920x1080-9wavz5.jpg"
+   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+   "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
+   "source": "ABC News",
+   "published": "2026-12-27T01:54:14Z",
+   "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   }
  ],
  "trump": [
@@ -416,13 +413,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjVSSl9zNUdzay1JT2dSUzFlcUNlWVNRVjRLU0owQUFyVHVFRHpzUXhUWk5BbXdzblozUTFXeTR6dXNjZWZ1dEg3T2dtSDVwZ0Zrd0s4R2tVLXRCZTlaeFJ6QUlOVG9uZlpGLWdKOUVNSmdRSkEyWVZoRjFjdUpOYUxVSUk2eXFqT3Fla3dfc1hiTWRZc2NvbXZkbkpOZzN2eDl5bU5yZVBnS1UxNUNN",
    "source": "Times of Israel",
    "published": "2026-12-26T13:59:00Z",
-   "summary": ""
-  },
-  {
-   "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East's four clubs",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
-   "source": "Yahoo",
-   "published": "2026-12-26T13:06:36Z",
    "summary": ""
   },
   {
@@ -773,14 +763,6 @@
    "summary": ""
   },
   {
-   "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
-   "url": "https://www.jpost.com/international/article-919428",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T03:45:48Z",
-   "summary": "Data also revealed that hackers went well beyond crypto theft, amassing corporate documents, passwords, passports, private communications, financial records, crypto keys, and more.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/748341"
-  },
-  {
    "title": "Police in Australia expect 'a lot of errors' as AI scans beach crowds for weapons",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEZteTNrTENJUEdNR0Q0WXNjQ1lUcmRPR1R3VE02X0l4LWlmRy1Od1NDdmpKTkJWTEtNSm1JZ0pwN1E4ZUZHdjZtWE5GY2txUFVCRUExeE92SXZtcjdjN0sxLVVYcGlCWTdtN1F2ZUhzS3I5d2ZndU5hOU5IczlTY212OTAwVWxSQjFUVDVhNHpBWTFmY0E",
    "source": "Yahoo",
@@ -806,6 +788,13 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg",
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
+   "summary": ""
+  },
+  {
+   "title": "HelloFresh says hackers used AI to access customer data across its brands",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-25T21:59:54Z",
    "summary": ""
   },
   {
@@ -845,6 +834,14 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-25T15:00:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+   "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+   "source": "NBC News",
+   "published": "2026-12-25T12:05:44Z",
+   "summary": "President Donald Trump said he’ll sign the bipartisan bill passed by Congress designed to keep the United States’ most powerful AI chips out of the hands of adversaries. NBC’s Julie Tsirkin reports for TODAY.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg"
   }
  ],
  "images": {
@@ -1495,9 +1492,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T07:26:26Z",
+ "hazardsAt": "2026-12-27T07:42:13Z",
  "warnings": [],
- "checked": "2026-12-27T07:26:26Z",
+ "checked": "2026-12-27T07:42:13Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
