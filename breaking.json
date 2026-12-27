@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:23:00Z",
+ "updated": "2026-12-27T11:38:46Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,25 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "Settlers rebuilt outpost near Burka within hours of demolition, Palestinian residents say",
+   "url": "https://www.jpost.com/israel-news/article-919486",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T11:37:36Z",
+   "summary": "The state gave the court a different picture. In an update dated Thursday, it said that forces had cleared two outposts near Burka on December 8, 10, and 13, and that each evacuation was completed.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3329,w_4993/752522"
+  },
+  {
+   "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
+   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919405",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T15:26:31Z",
+   "summary": "The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.",
+   "image": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -30,7 +49,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T09:42:53Z",
    "summary": "Iran will continue its nuclear work \"stronger than before,\" Mohammad Eslami, the head of the country's Atomic Energy Organisation, told state media on Sunday.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1361,w_2048/748012",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521",
    "also": [
     "Times of Israel"
    ]
@@ -87,17 +106,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Hezbollah resumes massive sit-in protests after Christmas, halts over 30 flights from Beirut",
-   "url": "https://www.jpost.com/middle-east/article-919425",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T21:48:04Z",
-   "summary": "After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations on Saturday by creating a sand berm outside the airport.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3790,w_5685/752442",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -116,6 +124,14 @@
    "published": "2026-12-26T22:32:00Z",
    "summary": "The Israeli army says it targeted Bilal Abu Issa, head of Hezbollah's military wing, in a strike on an apartment in Dohat al-Hoss south of Beirut. An army source said his death was not yet confirmed.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+  },
+  {
+   "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+   "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+   "source": "ABC News",
+   "published": "2026-12-27T11:22:56Z",
+   "summary": "Authorities say several people have been killed in a stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
@@ -140,14 +156,6 @@
    "published": "2026-12-27T10:06:03Z",
    "summary": "A helicopter has crashed on a mountain in Nepal, killing all four people on board",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
-   "source": "ABC News",
-   "published": "2026-12-27T10:04:44Z",
-   "summary": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military",
-   "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
   },
   {
    "title": "Politics: Latest and breaking political news today",
@@ -310,7 +318,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T09:42:53Z",
    "summary": "Iran will continue its nuclear work \"stronger than before,\" Mohammad Eslami, the head of the country's Atomic Energy Organisation, told state media on Sunday.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1361,w_2048/748012",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521",
    "also": [
     "Times of Israel"
    ]
@@ -584,6 +592,20 @@
    "summary": "A Palestinian official told the BBC Turkey moved Hamas chief Khalil al-Hayya to a fortified site in Istanbul and cut his electronic communications over fears of an Israeli assassination attempt. Turkey has not confirmed it."
   },
   {
+   "title": "'Maybe he had too much turkey' - Dean Holden explains why unwell Sergej Jakirovic vanished from touchline during Hull City's fiery Boxing Day draw with Liverpool",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80MFh2cWpXVV9WanJxMEJ3dzh4Qjh6Rzd1b1EweHdSWElMZmNyNEtjVWZHcFZ3SVhkOHUwRHdZY29FZ2VDSDg3WlZsSHdFNjY0bWxpZVBHb3hXc0kyQUJ2anJuSF9IT1lxSmt3eEhLSHl2dWxBdFlUUjBGRnpEUQ",
+   "source": "Yahoo",
+   "published": "2026-12-27T11:28:12Z",
+   "summary": ""
+  },
+  {
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS2xzaENYS0NKNHJhTGxVdEl3bkFUTjFWbzZPYUh6MW1wNjNrZ3FNTUFUN2Npd05LMFc1Q3dzZkZlanJlUTQ1ekRGMHFBTl9vWUs4MkJFRVhlSkNjQmxlRGctS19jVFAxTW8tMzJGWkNKNlhSaFF5aklkY2g5THBjdE5DSzRjV0VuUmd6Sno4aVVNWE5FRThsUVA3QlNianRxNEVYWUlrc1NZZ3ZQX2pLVktvS2VpS1FGTTlEUHhiRdIBxAFBVV95cUxOUWFSWXMxUTdHQTdwZ1labEw5X083Z1ZGY1prbVlIU0VFNjBaYmVYWU9IS0ZhNW4tMHZTc0ZCbGZ0X2ljSHZabFlYYnFGLV9OdGFGVWc0ZHRsVHZkVS01aFB5WFB6Nmp3VjZhdlJvYW1vSWh2UlBxYmpfbi1iall0M1hlVjJGc3padE0xMUlKZ2xrSWpiRUxJbGNidzN6cGszTFcwY2p2MWtnUWw4WVg4UmVsblhDVDgzZ1pONkdESUlqNUtr",
+   "source": "Al Arabiya",
+   "published": "2026-12-27T10:52:00Z",
+   "summary": ""
+  },
+  {
    "title": "IDF says it killed gunman who opened fire on troops in southern Syria",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjczbWRYcjVYLVdVazM1YTd1YXpOTGMzZ0U2WXJ1UUVtRjlSYm9kVi1VaFJ2c09qNFdaWU1ud0pVWmNaZ3dDam42V3pDQVU0VUVaUm8xaFVNUFVDMUpKRGQwbjI0LWduQzFzUkhvQ2VSY1RtUGJyV2pFWnNhOUFCLVl4SkxjWlFuQzFjbmhSUXJsYklCQnZDdXBzZkItLTJRclE",
    "source": "Times of Israel",
@@ -612,13 +634,6 @@
    "published": "2026-12-26T16:16:52Z",
    "summary": "Shalev was attacked on Friday in Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004"
-  },
-  {
-   "title": "Al-Zaidi: Kurdistan Is Part of Iraq",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFZZUExxVDlHeUM4UkRLcndHcXNEVDZGblRYUDhubDFyQkEwM0F1ZGtEdDF3X1ppSFBtZnZjejR5eWpxczEzUVhjbFE1WnlwXy1MQVpKVWd4Y3FKZmpURW5TMWt6VExhbTNpUjJPMXowbS1ySlNFUExqZFNKdXNaei0yeFltVUJCSXlQeTRQSdIBlAFBVV95cUxQWVFfSlpvS2h3Z21OVFppLUUtRm5XNFNidXhxQzZFWTFzUW9Hc0xoMGJQd1BseDc1Q2NyYmlGbWhaTGI1TF9RckoxSHlHamlmd1FoY1llZnNGUjZxZmQwMnVaVFdxUkdManh1YkFBeHNpeS15eTZqdVZBYjhrdy1Rb2ZYQ21FNW1JSlNiT3V1c1M2Q1Bn",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T12:06:42Z",
-   "summary": ""
   },
   {
    "title": "Indonesia denies planning to buy S-400 air defense from Turkiye",
@@ -754,17 +769,17 @@
  ],
  "ai": [
   {
-   "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFBFcXR3U09OcHNhRkxkU3FVc052cWxFTHFWY25aUy1JVGNkbm1sTlZBNXlCOS1YRjM1V3d6aExGdXVESTlRbXBNNW10MXJ5QmpGQzFJQ2U1aHVBXzJmMnRpdkR2Y3RONEtXdTFXMHdEWjlSczdoaGgwUDFCWXE2V0pnVkpyMy0welZuMENuRQ",
+   "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFJxR202N3dXU1NEWk9oV0tXaVptNWpLZEJhTlFoN1lCa05fS1JEalpWN2lfekNEaTk0M3BPS1VZeC1PbXpJY0xrV0lnamthNkZ2d2NPNEVrVG9jeV9yN3V5dzVZTlZTZU9OSXN4bVpmS3RlZTJTY3draFFzdXAzdnBCTWVMTWY2MXZSNUtoSVZGZHR4R1lOaVUzSzd2S0tEWlE",
    "source": "Yahoo",
-   "published": "2026-12-27T04:50:00Z",
+   "published": "2026-12-27T11:00:00Z",
    "summary": ""
   },
   {
-   "title": "Police in Australia expect 'a lot of errors' as AI scans beach crowds for weapons",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEZteTNrTENJUEdNR0Q0WXNjQ1lUcmRPR1R3VE02X0l4LWlmRy1Od1NDdmpKTkJWTEtNSm1JZ0pwN1E4ZUZHdjZtWE5GY2txUFVCRUExeE92SXZtcjdjN0sxLVVYcGlCWTdtN1F2ZUhzS3I5d2ZndU5hOU5IczlTY212OTAwVWxSQjFUVDVhNHpBWTFmY0E",
+   "title": "Chabria: How do we protect ourselves from AI? Claude says we should pause it",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDVKY05ycDgyWnF3dVZLNUh6Zlg1TlFjWnUyMHk1VGw1V1VROVkxYmRpbWhkZXJfQVNYZDhOLUtQdkdOa2dROFdGYjFZbENvYmFWYVEwTFhrU3poWm5yTFM0ZTRpUl9mSDA2dVNuOVI1ZTVtR3NzRlp3RmVqdXcxSzdFZlloNjVpbjdVVFRRSURJY0JlLVhUbW9fUQ",
    "source": "Yahoo",
-   "published": "2026-12-27T00:09:00Z",
+   "published": "2026-12-27T11:00:00Z",
    "summary": ""
   },
   {
@@ -834,10 +849,10 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg"
   },
   {
-   "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1KNUtDX2J6VTFBa05JSGJmQ210enFGWEhZNXNKU1JGR0pYbE5TMDRaV0pGZ3Roc2U5emNzZFk2ZmpkUFNwbEdScDNQNUo0ZTV1bkJHRlRRaGJsLVVNNDkyV1Q4TWRHVnMzQ2p2WllCTU51ZC1sWWQxVVBDRnNyUDlibHkydXlRT1E",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-25T11:23:20Z",
+   "title": "Why 'neuralese' has AI safety experts so worried",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
+   "source": "CBC News",
+   "published": "2026-12-25T09:03:13Z",
    "summary": ""
   }
  ],
@@ -1489,9 +1504,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T11:23:00Z",
+ "hazardsAt": "2026-12-27T11:38:46Z",
  "warnings": [],
- "checked": "2026-12-27T11:23:00Z",
+ "checked": "2026-12-27T11:38:46Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
