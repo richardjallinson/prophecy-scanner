@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:30:16Z",
+ "updated": "2026-12-27T13:46:04Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -11,6 +11,14 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Palestinian authors push back against union's accusations of normalization over Hebrew translation",
+   "url": "https://www.jpost.com/middle-east/article-919495",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T13:31:55Z",
+   "summary": "Palestinian authors challenged their union's characterization of Hebrew translations as cultural normalization with Israel, with one writer announcing his permanent resignation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_531,w_709/650234"
   },
   {
    "title": "Amir Yaron steps down as Bank of Israel governor, warns against political pressure on central bank",
@@ -83,17 +91,20 @@
    "source": "Times of Israel",
    "published": "2026-12-27T10:20:03Z",
    "summary": ""
-  },
-  {
-   "title": "Merav Ben Ari calls for Ra'am to join coalition, says Mansour Abbas deserves ministerial role",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919464",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T09:18:17Z",
-   "summary": "Ben Ari said Mansour Abbas had met all four conditions for joining the government and expressed concern over the violence at Saturday's Tel Aviv protest.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/752495"
   }
  ],
  "world": [
+  {
+   "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+   "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205",
+   "source": "CBC News",
+   "published": "2026-12-27T13:15:32Z",
+   "summary": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what…",
+   "image": "https://i.cbc.ca/ais/64960125-6f53-4660-bee1-f41b367df113,1798339198123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C271%2C5216%2C2934%29%3B",
+   "also": [
+    "BBC News"
+   ]
+  },
   {
    "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
    "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
@@ -103,30 +114,27 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
   },
   {
-   "title": "China attempts to exert control in waters east of Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1MX2Y0YzRzQ0M5anp4LXdqMmIwM2l4UV95eWp3clptOVVqdmNvMzUtRWYyOThYUUxpZW9mRDhRNEM4akNHaXpEajNERk5FNHlVby14aFV6ZS1rMTJMck1TSXEzcW9xaHRlblZ6dmM0OGZ3WjQ5QmN1YWw2RlE1aGhXUnZsOXBxdkFRNDdGVGU3YUlGMVpUNkZvTHhRZ28zSHllU1QybWNLTkZo",
-   "source": "CNN",
-   "published": "2026-12-27T13:21:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "source": "NPR",
-   "published": "2026-12-27T07:31:29Z",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
-   "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
    "source": "BBC News",
-   "published": "2026-12-27T12:53:59Z",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+   "published": "2026-12-27T13:34:38Z",
+   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+   "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264",
+   "source": "CBC News",
+   "published": "2026-12-27T13:32:25Z",
+   "summary": "Several people were killed in a stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet.",
+   "image": "https://i.cbc.ca/ais/a3435977-c8e6-4f39-a252-08d4ab469cca,1798376811680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C2500%2C1406%29%3B"
+  },
+  {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-27T13:44:00Z",
+   "summary": ""
   },
   {
    "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
@@ -137,20 +145,11 @@
    "image": "https://s.abcnews.com/images/International/wirestory_665b5a3b9b8c999fbb7c8959f043aba4_16x9_1600.jpg"
   },
   {
-   "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-   "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-   "source": "ABC News",
-   "published": "2026-12-27T12:42:33Z",
-   "summary": "Several people were killed in a stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-   "source": "BBC News",
-   "published": "2026-12-27T12:01:12Z",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
+   "title": "China attempts to exert control in waters east of Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnF0bUt5Mm13WUFpemUzZjhxbmIzTDZxaUh2WmIyenVkbEpuWUdMZXZUaUJoLWFYVGhIemhndmRhb0gxMzBKMGVBWXNsdll5R3k1Q1BQbS0xTGE0Y2tHaHpHQTRVX3R2N1RUTkttM1MtM1hCWW5YU3hjVkk4SHRVTjNuY0czRGJIS2pGck9jLW8tM3NzWkRaVXBzMTRULTNDdnRrdWtFOVZhSzd3dm8xTzhn",
+   "source": "CNN",
+   "published": "2026-12-27T13:23:50Z",
+   "summary": ""
   },
   {
    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
@@ -169,6 +168,14 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
+   "title": "Helicopter crash on a Nepal mountain kills all 4 aboard",
+   "url": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193",
+   "source": "ABC News",
+   "published": "2026-12-27T10:06:03Z",
+   "summary": "A helicopter has crashed on a mountain in Nepal, killing all four people on board",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
    "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
    "source": "NPR",
@@ -177,20 +184,15 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
   },
   {
-   "title": "Serbia votes for president in shadow of factory blasts",
-   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
-   "source": "DW",
-   "published": "2026-12-27T09:46:00Z",
-   "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
-   "image": "https://static.dw.com/image/80299940_6.jpg"
-  },
-  {
-   "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-   "url": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
-   "source": "CBC News",
-   "published": "2026-12-27T09:00:00Z",
-   "summary": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
-   "image": "https://i.cbc.ca/ais/aaefcfde-0df1-4726-afa2-2e96e7bd734c,1798147598277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "source": "NPR",
+   "published": "2026-12-27T07:31:29Z",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+   "also": [
+    "DW"
+   ]
   }
  ],
  "trump": [
@@ -377,6 +379,14 @@
  ],
  "saudi": [
   {
+   "title": "Palestinian authors push back against union's accusations of normalization over Hebrew translation",
+   "url": "https://www.jpost.com/middle-east/article-919495",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T13:31:55Z",
+   "summary": "Palestinian authors challenged their union's characterization of Hebrew translations as cultural normalization with Israel, with one writer announcing his permanent resignation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_531,w_709/650234"
+  },
+  {
    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
    "source": "BBC News",
@@ -413,14 +423,6 @@
    "summary": ""
   },
   {
-   "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
-   "url": "https://www.jpost.com/middle-east/article-919377",
-   "source": "Jerusalem Post",
-   "published": "2026-12-25T20:38:34Z",
-   "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
-  },
-  {
    "title": "Saudi pop music is thriving — but for the right reasons?",
    "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
    "source": "DW",
@@ -453,9 +455,9 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
     "CBS News",
-    "Yahoo",
     "Politico",
-    "CNN"
+    "CNN",
+    "Jerusalem Post"
    ]
   },
   {
@@ -480,6 +482,14 @@
    "source": "The Pittsburgh Jewish Chronicle",
    "published": "2026-12-27T12:57:36Z",
    "summary": ""
+  },
+  {
+   "title": "Diesel barrels to Cuba seized as US builds up forces",
+   "url": "https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764",
+   "source": "Sky News",
+   "published": "2026-12-26T23:41:00Z",
+   "summary": "Tens of thousands of gallons of diesel en route to Cuba have been seized at sea as the US continues to build up forces near the island.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228"
   },
   {
    "title": "Cuba approves homegrown Alzheimer’s drug",
@@ -515,14 +525,6 @@
    "summary": ""
   },
   {
-   "title": "Diesel barrels to Cuba seized as US builds up forces",
-   "url": "https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764",
-   "source": "Sky News",
-   "published": "2026-12-26T23:41:00Z",
-   "summary": "Tens of thousands of gallons of diesel en route to Cuba have been seized at sea as the US continues to build up forces near the island.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228"
-  },
-  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
@@ -536,26 +538,9 @@
    "source": "CNN",
    "published": "2026-12-26T04:01:41Z",
    "summary": ""
-  },
-  {
-   "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWNzd0tsX3VYWVdWVlZhbzdENS1YcDRRLWk0clpQZFc2VWFCVTZxcHFZVEZ0T2w2SmtsWGFZaWphMEM2UlA3UUtoVkdwbHR0VjNnM2x0dWRKSEFpMDh2OFFWeEZNamZ4TG5iNHdhTmhFMnpqLWxyaDNzcWNVeVhhM1pkQVNtWjhZS0lkRDFwTW8xXzdZbjJ6d0JUVXo",
-   "source": "AP News",
-   "published": "2026-12-25T11:00:00Z",
-   "summary": ""
   }
  ],
  "g7": [
-  {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
-  },
   {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
@@ -563,13 +548,6 @@
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
-  },
-  {
-   "title": "Leaders get increasingly blunt to Trump’s face at G20",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
-   "source": "CNN",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
   },
   {
    "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
@@ -672,9 +650,9 @@
   },
   {
    "title": "China attempts to exert control in waters east of Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1MX2Y0YzRzQ0M5anp4LXdqMmIwM2l4UV95eWp3clptOVVqdmNvMzUtRWYyOThYUUxpZW9mRDhRNEM4akNHaXpEajNERk5FNHlVby14aFV6ZS1rMTJMck1TSXEzcW9xaHRlblZ6dmM0OGZ3WjQ5QmN1YWw2RlE1aGhXUnZsOXBxdkFRNDdGVGU3YUlGMVpUNkZvTHhRZ28zSHllU1QybWNLTkZo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnF0bUt5Mm13WUFpemUzZjhxbmIzTDZxaUh2WmIyenVkbEpuWUdMZXZUaUJoLWFYVGhIemhndmRhb0gxMzBKMGVBWXNsdll5R3k1Q1BQbS0xTGE0Y2tHaHpHQTRVX3R2N1RUTkttM1MtM1hCWW5YU3hjVkk4SHRVTjNuY0czRGJIS2pGck9jLW8tM3NzWkRaVXBzMTRULTNDdnRrdWtFOVZhSzd3dm8xTzhn",
    "source": "CNN",
-   "published": "2026-12-27T13:21:00Z",
+   "published": "2026-12-27T13:23:50Z",
    "summary": ""
   },
   {
@@ -695,7 +673,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T06:51:24Z",
+   "published": "2026-12-27T08:59:07Z",
    "summary": ""
   },
   {
@@ -1476,10 +1454,12 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T13:30:16Z",
+ "hazardsAt": "2026-12-27T13:46:04Z",
  "warnings": [],
- "checked": "2026-12-27T13:30:16Z",
+ "checked": "2026-12-27T13:46:04Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
