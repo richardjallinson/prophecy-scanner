@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:23:39Z",
+ "updated": "2026-12-27T16:39:25Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -9,12 +9,12 @@
    "summary": ""
   },
   {
-   "title": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "url": "https://www.jpost.com/middle-east/article-919512",
    "source": "Jerusalem Post",
-   "published": "2026-12-27T16:17:26Z",
-   "summary": "American military commanders were reportedly kept in the dark until shortly before the war, leaving officers with insufficient time and personnel to prepare for the expanded bombing campaign.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/696381"
+   "published": "2026-12-27T16:31:16Z",
+   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292"
   },
   {
    "title": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
@@ -22,7 +22,18 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T15:53:10Z",
    "summary": "The officer allegedly exploited classified information about planned Israeli military operations in Iran to profit from bets placed during Operation Rising Lion.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706164"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706164",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T16:17:26Z",
+   "summary": "American military commanders were reportedly kept in the dark until shortly before the war, leaving officers with insufficient time and personnel to prepare for the expanded bombing campaign.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/696381"
   },
   {
    "title": "Government approves extension of IDF reserve mobilization amid push for haredi draft exemption",
@@ -90,17 +101,6 @@
    "published": "2026-12-27T13:45:45Z",
    "summary": "The draft budget for the Iranian fiscal year starting in March puts the government’s public budget at $38 billion, with an additional $1.84 billion earmarked for the country's armed forces.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/617224"
-  },
-  {
-   "title": "Hezbollah lifts Beirut airport blockade for slain military chief Bilal Abu Issa's funeral",
-   "url": "https://www.jpost.com/middle-east/article-919497",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T13:44:16Z",
-   "summary": "Hezbollah supporters began blocking roads in protest of the Lebanese cabinet’s decision to refer the Dahr al-Baidar explosives case to the Judicial Council.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -124,12 +124,37 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
   },
   {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "source": "BBC News",
-   "published": "2026-12-27T16:00:48Z",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+   "published": "2026-12-27T16:28:24Z",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+   "also": [
+    "CBC News"
+   ]
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+   "source": "BBC News",
+   "published": "2026-12-27T16:09:39Z",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+  },
+  {
+   "title": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3",
+   "source": "AP News",
+   "published": "2026-12-27T16:29:10Z",
+   "summary": ""
+  },
+  {
+   "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSldpWGFUVF95bXgtWkppN3JkVV94Zm8yS2NJdlFPZWFwWmFQNFFPVmZrQThodlZjOWlWMHNFTjVwSlVaaWloaTlLcjNWUWhCejNzUWJfQk9sY2IzOUx2VVdEMVlHZC0taS0zMFJ6TnY3Zk1nMFNMMTZFc2JHWm1oTC0zQ1FRcXNsa3pUcQ",
+   "source": "AP News",
+   "published": "2026-12-27T16:29:10Z",
+   "summary": ""
   },
   {
    "title": "Russian attacks kill 10 in Ukraine",
@@ -156,37 +181,12 @@
    "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
   },
   {
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-   "source": "BBC News",
-   "published": "2026-12-27T15:37:15Z",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
    "title": "Look Back at 2026: Photos of the year",
    "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/",
    "source": "CBS News",
    "published": "2026-12-27T15:26:00Z",
    "summary": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4c519674-c5fd-44f5-adf3-519855319f30/thumbnail/1200x630/e1385c1b92ff7a641f39a2c243125a85/gallery-artemnis-ii-earthset-1920.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-27T15:42:20Z",
-   "summary": ""
-  },
-  {
-   "title": "The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1FkRkdUbXdWc1JvZmw4MzdPYUwyTHktTlh1ajVyYnUwb05CVzl6bVJMeFRWTmlpTjhJSjllbUZpLVp0QTJzbE1wWlFjeFR5LWYtSWwxTTRUYUhzTWkzM21pQzVKZG05S3M5bzFNQy1xSVk0SDEtWlBIRnZrZnVXYnFFTGlLZC1PQ2N6X1d0MTJ4U0dsVXR4eVFRUHJFZEFaTVVr",
-   "source": "AP News",
-   "published": "2026-12-27T15:35:00Z",
-   "summary": ""
   },
   {
    "title": "Israel’s new leader escalates abroad amid turmoil at home",
@@ -197,12 +197,12 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261227-tel-aviv-israel-protest-vl-1025a-a7474f.jpg"
   },
   {
-   "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-   "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205",
+   "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+   "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264",
    "source": "CBC News",
-   "published": "2026-12-27T13:15:32Z",
-   "summary": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what…",
-   "image": "https://i.cbc.ca/ais/378b013a-ad92-439d-bf1b-07f5f6d46267,1798380217836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C6000%2C3375%29%3B"
+   "published": "2026-12-27T13:32:25Z",
+   "summary": "Several people were killed in a stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet.",
+   "image": "https://i.cbc.ca/ais/a3435977-c8e6-4f39-a252-08d4ab469cca,1798376811680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C2500%2C1406%29%3B"
   }
  ],
  "trump": [
@@ -223,6 +223,14 @@
    "source": "CNN",
    "published": "2026-12-27T15:36:38Z",
    "summary": ""
+  },
+  {
+   "title": "12/27: Sunday Morning",
+   "url": "https://www.cbsnews.com/video/122726-sunday-morning/",
+   "source": "CBS News",
+   "published": "2026-12-27T14:00:00Z",
+   "summary": "Hosted by Jane Pauley, Featured: \"Hail and Farewell\" remembers those we lost in 2026; the year's biggest news stories; how the Trump administration is changing rules governing our public lands; Josh Seftel's mom Pat; and Faith Salie…",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/2bb38848-d202-49bb-8df5-9fe4e930841f/thumbnail/1200x630/e12d715d6af9e918fca6aa89bf1f3dc2/sm-jane-pauley-122726.jpg"
   },
   {
    "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
@@ -254,14 +262,6 @@
    "published": "2026-12-27T10:23:45Z",
    "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
-  },
-  {
-   "title": "12/26: CBS Weekend News",
-   "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
-   "source": "CBS News",
-   "published": "2026-12-26T23:30:00Z",
-   "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -314,6 +314,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521"
   },
   {
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "url": "https://www.jpost.com/middle-east/article-919512",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T16:31:16Z",
+   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292",
+   "also": [
+    "NBC News"
+   ]
+  },
+  {
    "title": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
    "source": "Jerusalem Post",
@@ -322,12 +333,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/696381"
   },
   {
-   "title": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
-   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T15:53:10Z",
-   "summary": "The officer allegedly exploited classified information about planned Israeli military operations in Iran to profit from bets placed during Operation Rising Lion.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706164"
+   "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEk",
+   "source": "Times of Israel",
+   "published": "2026-12-27T16:30:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEEzZ3gwTkxxakJXZHdHeHdYMFpVSjl5al9jS2xBUlVfTy1MNDdrcm85UFVfRTRieEQ5UUtLZm5tZ1lPcTRrYlJHOFNyOWFWcC12VDAzUmpNal94U3BYWmpjTDJTUlB0RnhrcG8yQnNHNFlxS3hRNWpSampmOE8zdGFxRG9WU2ZfLW5VNFFTS1dHOUR4S0J1VzFIeklPNlBkSmEzWlkycEdWLXlIQmF2dDRzTnE0NkE0U2hQS01TdjJlZw",
+   "source": "Times of Israel",
+   "published": "2026-12-27T13:13:58Z",
+   "summary": ""
   },
   {
    "title": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike",
@@ -359,29 +376,11 @@
    "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
-   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
-   "source": "AP News",
-   "published": "2026-12-25T20:41:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
    "published": "2026-12-25T02:10:00Z",
    "summary": ""
-  },
-  {
-   "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-   "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
-   "source": "CBC News",
-   "published": "2026-12-23T01:08:56Z",
-   "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
-   "also": [
-    "Politico"
-   ]
   }
  ],
  "saudi": [
@@ -468,6 +467,7 @@
    "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "also": [
+    "CBS News",
     "CNN"
    ]
   },
@@ -516,13 +516,6 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228"
   },
   {
-   "title": "Cuba approves homegrown Alzheimer’s drug",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUdGU1B1Zkc5dTlkcUloQmlkc2lzZXJKS2lSbFNldlZRTFVrTU1ONTRkMktJSTRQMENnWUNtY2l2aG4yT3hfOGdxQkdaOGphTHV6aVMxY2lOWHZVUk56RFNwR2M4XzlnT0gzMjdpUHR2XzZzTTI2QU43Wl9HdUFMLTNqblo3bm5md1luekNKUURMcFdnVWNhN1FjYw",
-   "source": "Yahoo",
-   "published": "2026-12-27T10:14:17Z",
-   "summary": ""
-  },
-  {
    "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
    "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
    "source": "ABC News",
@@ -541,22 +534,30 @@
    "summary": ""
   },
   {
-   "title": "Steve Bannon Draws Line on Trump’s Cuba Plans",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13S2ZTTmNkZllPREd0UUNBNG9uSEMxWldkbUdSbHBka2ZXV2RJcG0wVFdNNmp6UjlJNnFxcTRBRTRfTDNscnZMZUlXSVhsTjcyOHZMbXlTRjg4UE1iMWFpdmhBVkdMYUVlNnk0ZUlXUlU3WUJnckJTclp3",
-   "source": "Yahoo News",
-   "published": "2026-12-26T18:18:54Z",
-   "summary": ""
-  },
-  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
    "published": "2026-12-26T17:10:46Z",
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+  },
+  {
+   "title": "US warship spotted off the coast of Cuba",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn",
+   "source": "CNN",
+   "published": "2026-12-26T04:01:41Z",
+   "summary": ""
   }
  ],
  "g7": [
+  {
+   "title": "Voices from the Arab press: Two sore losers, a Trumpian G20, and America's ban on Chinese cars",
+   "url": "https://www.jpost.com/middle-east/article-919228",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T15:12:52Z",
+   "summary": "A weekly selection of opinions and analyses of the Arab media around the world.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2704,w_3937/752155"
+  },
   {
    "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
@@ -702,7 +703,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T11:28:44Z",
+   "published": "2026-12-27T13:01:06Z",
    "summary": ""
   },
   {
@@ -803,8 +804,8 @@
   },
   {
    "title": "The 'AI dollar' is crushing the euro. Could parity be next in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2NOanJSY3NaX2NaWVdUVTNrSEwxSG1qNks5OGtmSGNBWXcxbkszZEtrRHNXY1NFRkROUXI3YlNDQS1DbG1XWEpNQjJhX2NJNVFFTHNQRmRlV2R4X0ZvYmZCZWdvY1Z5R05kaVNRRVIzUks5S0swUVJGTF9YRzFDTVB0eWc",
-   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGdpU0FianNxMnBDQkhCVFBPX25mWktUUF9hVXIzaEdJajJoQnhpY0FWaHZtTkpaQ3pfWlFhR0YtLTY0aEpJM0JVSGxoQ3BLckdMQV9MTVN3U1dkQ3BzOGpZWHUzYUItNjU2dDZtRVZablVaVFZUU0x5MFpXVjJmZHFwSGk",
+   "source": "Yahoo Finance Singapore",
    "published": "2026-12-26T05:18:00Z",
    "summary": ""
   },
@@ -1442,6 +1443,19 @@
    ]
   },
   {
+   "id": "unrest-445661de508c",
+   "category": "Unrest",
+   "headline": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship",
+   "summary": "",
+   "place": "Iran",
+   "lat": 32.2,
+   "lon": 54.9,
+   "at": "2026-12-27T13:13:58Z",
+   "from": "2026-12-27T13:13:58Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEEzZ3gwTkxxakJXZHdHeHdYMFpVSjl5al9jS2xBUlVfTy1MNDdrcm85UFVfRTRieEQ5UUtLZm5tZ1lPcTRrYlJHOFNyOWFWcC12VDAzUmpNal94U3BYWmpjTDJTUlB0RnhrcG8yQnNHNFlxS3hRNWpSampmOE8zdGFxRG9WU2ZfLW5VNFFTS1dHOUR4S0J1VzFIeklPNlBkSmEzWlkycEdWLXlIQmF2dDRzTnE0NkE0U2hQS01TdjJlZw",
+   "source": "Times of Israel (live)"
+  },
+  {
    "id": "unrest-a2ed12f87f6e",
    "category": "Unrest",
    "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
@@ -1453,24 +1467,11 @@
    "from": "2026-12-27T10:20:13Z",
    "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
    "source": "CBS News (live)"
-  },
-  {
-   "id": "unrest-f7f172546f28",
-   "category": "Unrest",
-   "headline": "Iran: Victims without justice one year after protests",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "place": "Iran",
-   "lat": 32.2,
-   "lon": 54.9,
-   "at": "2026-12-26T07:40:00Z",
-   "from": "2026-12-26T07:40:00Z",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T16:23:39Z",
+ "hazardsAt": "2026-12-27T16:39:25Z",
  "warnings": [],
- "checked": "2026-12-27T16:23:39Z",
+ "checked": "2026-12-27T16:39:25Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
