@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:23:53Z",
+ "updated": "2026-12-27T00:39:28Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -16,6 +16,13 @@
    "published": "2026-12-27T00:04:30Z",
    "summary": "\"I think that if we reach the conclusion that it endangers public safety, then we will carry out collection operations. I come from the military; in the military, this was done many times,\" he said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752445"
+  },
+  {
+   "title": "Number of wounded from anti-government riots climbs to 74 — MDA",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW8yMDRMaVYyN0hMV2J3M2Z3ajdwRHY4UHF0c1gtRjN5UmRnSFFhX3IzSzFWQVlVZno5OVl1a0E5X3V6LWpJYm9fTjlWLUNJOW9id3JEdmRQYWU2N0xjLUZGUUlVeTF3T0xyQlpfcEVjX3ctU1NDRW0tWTM3VGs3Q0hEOWpFaEx5dWpxeDRCeGw5MWhsQjl0TGJVTkJuRFpHVno3TEwwbmJIV2s",
+   "source": "Times of Israel",
+   "published": "2026-12-27T00:31:16Z",
+   "summary": ""
   },
   {
    "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
@@ -35,13 +42,6 @@
    "published": "2026-12-26T23:57:54Z",
    "summary": "Political leaders traded accusations during Saturday night's right-wing protest in Tel Aviv, where police said 31 officers were injured and 29 rioters were arrested.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752447"
-  },
-  {
-   "title": "Report: Turkey upped Hamas head's security at end of Netanyahu tenure due to intel on hit attempt",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUERJSldIeWRZaTlfSV8xcGtDUjNZMHZrX3NOUkJ3cWUxeFhVbVFOaHdrSy1oZzRic2laS0R3SndfTE5fcmlNazdsWnFYdTVaSnV3V0kzZHZaNzdlRjFqMThzNUJkY0ZoSnM4eWFNTmVhaU14Tkk5UDNDY1lKYWR6NV9Ud2FPdG5zUkptQ05uYXVyOUNYeDFVOXRpdXRYbE1KSXRQVWlGUTZVbWhUZm4tNzBHajRZTFBDdjJGQk03b3FUTlBwSWRLTUNqOXdZUnp5OWhaRmh1Q2c",
-   "source": "Times of Israel",
-   "published": "2026-12-26T23:30:03Z",
-   "summary": ""
   },
   {
    "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
@@ -66,12 +66,15 @@
    ]
   },
   {
-   "title": "Israel should seek Syria security agreement to ease IDF burden, fmr. Home Front Command chief says",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919390",
+   "title": "IDF kills senior Hamas terrorist freed in Shalit deal who directed West Bank attacks",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919418",
    "source": "Jerusalem Post",
-   "published": "2026-12-26T07:44:09Z",
-   "summary": "Former IDF general Yitzhak Gershon called for security agreements with Syria, warning against repeating Israel's past mistakes in Lebanon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3105,w_4658/751138"
+   "published": "2026-12-26T18:57:34Z",
+   "summary": "The target was reportedly Luay Shakib al-Awiwi, who was responsible for coordinating with Hamas's West Bank headquarters and was released in the Gilad Shalit prisoner exchange deal.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_900,w_1600/752443",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
@@ -110,19 +113,22 @@
  ],
  "world": [
   {
-   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "source": "BBC News",
-   "published": "2026-12-26T23:50:12Z",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+   "published": "2026-12-27T00:38:41Z",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
-   "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+   "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
    "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
    "source": "CBS News",
-   "published": "2026-12-26T22:32:03Z",
-   "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+   "published": "2026-12-26T22:32:00Z",
+   "summary": "The Israeli army says it targeted Bilal Abu Issa, head of Hezbollah's military wing, in a strike on an apartment in Dohat al-Hoss south of Beirut. An army source said his death was not yet confirmed.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
   },
   {
@@ -155,6 +161,13 @@
    "published": "2026-12-26T22:21:34Z",
    "summary": "The UN names its first female Secretary-General — but only for two months.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx",
+   "source": "AP News",
+   "published": "2026-12-26T22:25:00Z",
+   "summary": ""
   },
   {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -379,8 +392,7 @@
    "image": "https://i.cbc.ca/ais/0e5f2558-7262-40ed-9eeb-d08aac6150b2,1797983709503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
    "also": [
     "Politico",
-    "Sky News",
-    "CNN"
+    "Sky News"
    ]
   }
  ],
@@ -463,7 +475,10 @@
    "source": "ABC News",
    "published": "2026-12-26T23:05:54Z",
    "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
@@ -475,17 +490,9 @@
    "also": [
     "Yahoo",
     "Jerusalem Post",
-    "Times of Israel",
-    "Al Arabiya"
+    "CNN",
+    "Times of Israel"
    ]
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-26T17:10:46Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -494,6 +501,14 @@
    "published": "2026-12-26T20:01:47Z",
    "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/8f0a956e-672a-4877-ac0d-8adc901bd277/thumbnail/1200x630/4477f8a1173418989d3c84a043d32cc4/screenshot-2026-12-26-at-2-45-19-pm.png"
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-26T17:10:46Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "How I capture the human stories behind Cuba’s ongoing blackouts",
@@ -651,6 +666,13 @@
    ]
   },
   {
+   "title": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHNiZlJ3cERNVWtxWlFudUNfTHhEX2hXNk5DcUJMVUtHRnBJX2kySHllWml1Xzh5M2NDRmYzcWhnUnpUQjN0Ykw5RVdxaXhNYWhKV2JoTTAzYU9yQ1otODRmdFN6amRKc19ZQXJMeTVCSGJ4NHVMNFFmRzJrV2U0ejNNYVRia3c5NWRESzJGYw",
+   "source": "Yahoo",
+   "published": "2026-12-27T00:30:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
    "source": "NPR",
@@ -671,19 +693,18 @@
    "summary": ""
   },
   {
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
+   "source": "AP News",
+   "published": "2026-12-26T17:30:49Z",
+   "summary": ""
+  },
+  {
    "title": "Ukrainian President Volodymyr Zelenskyy warns that Russia could launch",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRndZSUNEWjcyeWZJenpteGUwTmFvemk3cWdmUndwZDRWckRVSGpGY1FKUFdCWG9xSUp3eE1JM3gtR3dZdFZyamd6NTJTQ3ZQUzhhank3Tm12eE9oQ1ROTmFpRHNib25OTWhHbVAxRkIxVzVYbDdQdGttVEdHc0FfR3VveklqdUI0VXJ6Mk5icGZqWW91a2JhZjFITi1vSU1PY0tZZkY2WUw3b2lKdnZRNWNFeHdIWlZ6aUNoMS1BSU_SAcYBQVVfeXFMTkROeGRXbFNEN2pDN2lGcTFSTWhkVzdBbTUtZmdiSURRVEYwbEJkQ1JHaDhwajNLeEt4TnVHVW1SX3owZmVCd1JHcHA4UzJKSlJxTXZZRF96ZVQ2cGhpTVF6NW8zLXFRc3NUbjkxR2R5Z1hqZnBTckZiLTROYTJLX1pfbmw1ZDV4OUgxMEVKeXFEcTE3cGh6RDcwVk1ib0hEaU1YS3oxdFFKdnVfZGZLbEdvTm94SmhpNkVXX1RWaTFybVQ4cUFn",
    "source": "Al Arabiya",
    "published": "2026-12-26T17:07:29Z",
    "summary": ""
-  },
-  {
-   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-   "source": "NBC News",
-   "published": "2026-12-26T11:17:02Z",
-   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
@@ -702,15 +723,18 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
-    "Times of Israel"
+    "AP News",
+    "Times of Israel",
+    "Yahoo News"
    ]
   },
   {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-26T15:30:28Z",
-   "summary": ""
+   "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+   "source": "NBC News",
+   "published": "2026-12-26T11:17:02Z",
+   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg"
   },
   {
    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -1478,9 +1502,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T00:23:53Z",
+ "hazardsAt": "2026-12-27T00:39:28Z",
  "warnings": [],
- "checked": "2026-12-27T00:23:53Z",
+ "checked": "2026-12-27T00:39:28Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
