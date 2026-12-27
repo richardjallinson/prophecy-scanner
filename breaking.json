@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:38:28Z",
+ "updated": "2026-12-27T21:54:09Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -356,10 +356,17 @@
    "summary": ""
   },
   {
-   "title": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
+   "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn",
    "source": "Times of Israel",
    "published": "2026-12-27T18:30:03Z",
+   "summary": ""
+  },
+  {
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHBubG1KTEV3MjBnMTAzZmdOZ1hDUGdXWVRNSnphZUVVRk5PbTZTM0ZScktYZGpUdklGX2tQQkMwdkEzdEMxOTFwSFBDWUV5bm9pRW5JVDFoWDlyVXdQX3hYc0FSdUNrTHJTT21xd21rLVA0MlFOeExMV2M0SEY0cEEtN3k1alhBcGZDRHJ4bw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-27T17:54:48Z",
    "summary": ""
   },
   {
@@ -397,14 +404,6 @@
    "published": "2026-12-26T07:40:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
-  },
-  {
-   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-   "source": "NBC News",
-   "published": "2026-12-22T00:23:46Z",
-   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "saudi": [
@@ -768,13 +767,6 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
   },
   {
-   "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmRId3lsSWFXcjY5S0RsUEpaNk5CYzJqYnNsRU4wQ2lkQ292OVd4TnFuRktwd3BsMjVIek1uQVBEd1BDX1lDMm5mckVXRFB5U19UOUhVZmRtM0Fkb0xfT05wcGFPbmwtN3VNYXVTUVJHbWZJQTBJbUUtay1lQXllVmNqSFpESkx5c29kR3Z4YlpCM1BT",
-   "source": "Yahoo",
-   "published": "2026-12-27T14:08:00Z",
-   "summary": ""
-  },
-  {
    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
    "url": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
    "source": "NBC News",
@@ -807,6 +799,14 @@
    "source": "Al Arabiya",
    "published": "2026-12-26T17:07:29Z",
    "summary": ""
+  },
+  {
+   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
+   "source": "DW",
+   "published": "2026-12-26T16:03:00Z",
+   "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+   "image": "https://static.dw.com/image/78236479_6.jpg"
   }
  ],
  "ai": [
@@ -1522,9 +1522,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T21:38:28Z",
+ "hazardsAt": "2026-12-27T21:54:09Z",
  "warnings": [],
- "checked": "2026-12-27T21:38:28Z",
+ "checked": "2026-12-27T21:54:09Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
