@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:09:51Z",
+ "updated": "2026-12-27T22:25:31Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -117,6 +117,7 @@
    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
    "also": [
+    "AP News",
     "DW",
     "ABC News"
    ]
@@ -167,17 +168,6 @@
    "summary": ""
   },
   {
-   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
-   "source": "CBC News",
-   "published": "2026-12-27T18:29:32Z",
-   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
-   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
-   "also": [
-    "CNN"
-   ]
-  },
-  {
    "title": "At least 21 die in stampede before rapper's concert, say authorities",
    "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
    "source": "Sky News",
@@ -195,6 +185,14 @@
    "published": "2026-12-27T19:38:17Z",
    "summary": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
    "image": "https://s.abcnews.com/images/International/wirestory_138c48e208b6eb7d3f000722a7a5308c_16x9_1600.jpg"
+  },
+  {
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
+   "source": "CBC News",
+   "published": "2026-12-27T18:29:32Z",
+   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
+   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
   },
   {
    "title": "Russian attacks kill 10 in Ukraine",
@@ -223,17 +221,26 @@
  ],
  "trump": [
   {
-   "title": "In a reversal, Trump says he will not sign new export control bill but will allow it to become law",
-   "url": "https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142",
-   "source": "NBC News",
-   "published": "2026-12-27T22:03:34Z",
-   "summary": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "source": "BBC News",
+   "published": "2026-12-27T22:12:03Z",
+   "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
+    "CBS News",
+    "NBC News",
     "Politico",
-    "AP News",
-    "BBC News"
+    "AP News"
    ]
+  },
+  {
+   "title": "What are the Trump administration's goals with Cuba?",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "source": "NPR",
+   "published": "2026-12-27T22:01:22Z",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Trump says he plans to ban US cash transfers to Somalia",
@@ -269,22 +276,6 @@
    "published": "2026-12-27T14:09:49Z",
    "summary": "Some lawmakers on both sides of the aisle are urging President Donald Trump to not launch military action against Cuba after a U.S. warship was spotted off the island’s coast. The bipartisan pushback comes as the president weighs…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg"
-  },
-  {
-   "title": "12/27: Sunday Morning",
-   "url": "https://www.cbsnews.com/video/122726-sunday-morning/",
-   "source": "CBS News",
-   "published": "2026-12-27T14:00:00Z",
-   "summary": "Hosted by Jane Pauley. Featured: \"Hail and Farewell\" remembers those we lost in 2026; the year's biggest news stories; how the Trump administration is changing rules governing our public lands; Josh Seftel's mom Pat; and Faith Salie…",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/2bb38848-d202-49bb-8df5-9fe4e930841f/thumbnail/1200x630/e12d715d6af9e918fca6aa89bf1f3dc2/sm-jane-pauley-122726.jpg"
-  },
-  {
-   "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
-   "source": "NPR",
-   "published": "2026-12-27T13:09:53Z",
-   "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
@@ -374,6 +365,13 @@
    "summary": ""
   },
   {
+   "title": "Report: Air Force Unprepared for Iran Bombing Campaign",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVNwTW1wd1g3VlhjbjNabmQ3QzIzNWlBUHB2THpxZHBIbGd3TW1haWN2TUJtRlNqbXFoTEZRN0dEb0pMVUREQ2FKNWo4Sk1RcjQwVmZWUGx0V2FnVXpaN0NlWjVvSVpDWnhiWXpVVUgzdDc0QUtFOFdZenVjWnNWeWh4N1dRWjJRaFdtWXphWC0taWFTNnM4",
+   "source": "Yahoo",
+   "published": "2026-12-27T18:12:44Z",
+   "summary": ""
+  },
+  {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzN2ZzNGWERlemZwOFpqTkQyMkNxU1ZFNzJVTlFvQnhHbm04cHpHU3V2V2EwYTRISmp6SlpackI2U0liUmRHOTFoWmlwRkxYNlZ4NS1FRHpyTUxtTjc4cDFnX0g2cDNYNW1va2xzaGxfUldJWEtEQXZ4aGlXUmRVbkFXVC1OSjV5V0xOVExzeTVjLXl2LVdSS0hIY3JCZGVRM3gtUGU4SEsydktwei1DSFVZaENHN2pUeUVZUmpmRFptQkxGYXFsVg",
    "source": "Arab News",
@@ -385,13 +383,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzIzN2xTXy1EbzRKWHczbDcwSFBSbEpvN1l3VDV1bUtsZE9qX09POEhicFRWRlFDOXRwSHFrOVhuY055aWZBY29TYnRJVHkzYXBWYTRrRl96MExwNHVXVEFxNE9tc2JKdm5BM2wzckM4OUIydkYwRjR6TnlQdUdQWlNaWmFuUWN2a2RwYXg1WU03M2hxZm9uaS1BYUE3RE01b1NsTkpObXVvOEtwcmpKYU5kTEtnVEdO0gG-AUFVX3lxTFAzcks5dWVpSlMyNnJYUERVbUp4UkZrOTVKbVhjeW9qc2tJWjlrMkowQkRMU2xRUmtGeWpjZHFjZFpTdVRxX09WMmE5U3hLMzVRNmRVMmYwb3Y3bUViWkNOeW4tdWkweWhkQ1QwQ2VKaHgzT1pueXlvNFk2OEpfRzFvT05vYU9UaXA0YzhLX0IxLUtLeGQ2OE1LWUVHWTNNYm9EWVRrSFFzLUpZT3V3ZUF4UjdVMG5FUWFtclFDVkE",
    "source": "Al Arabiya",
    "published": "2026-12-27T12:36:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
-   "source": "Yahoo",
-   "published": "2026-12-27T09:34:41Z",
    "summary": ""
   },
   {
@@ -516,6 +507,14 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
   },
   {
+   "title": "What are the Trump administration's goals with Cuba?",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "source": "NPR",
+   "published": "2026-12-27T22:01:22Z",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
    "source": "NPR",
@@ -538,6 +537,7 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg",
    "also": [
     "Yahoo",
+    "CBS News",
     "Jerusalem Post"
    ]
   },
@@ -563,14 +563,6 @@
    "also": [
     "AP News"
    ]
-  },
-  {
-   "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-   "source": "NPR",
-   "published": "2026-12-27T13:01:26Z",
-   "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "As Cuba faces growing hardship, local tour leader rallies relief effort",
@@ -601,14 +593,6 @@
    "published": "2026-12-26T23:41:00Z",
    "summary": "Tens of thousands of gallons of diesel en route to Cuba have been seized at sea as the US continues to build up forces near the island.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228"
-  },
-  {
-   "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-   "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
-   "source": "CBS News",
-   "published": "2026-12-26T20:01:47Z",
-   "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/8f0a956e-672a-4877-ac0d-8adc901bd277/thumbnail/1200x630/4477f8a1173418989d3c84a043d32cc4/screenshot-2026-12-26-at-2-45-19-pm.png"
   }
  ],
  "g7": [
@@ -812,22 +796,18 @@
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "source": "BBC News",
-   "published": "2026-12-27T21:55:02Z",
+   "published": "2026-12-27T22:12:03Z",
    "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
-   "title": "Iran threatens US AI data centers in the Middle East despite 'decimated' military",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Db21wMllmWEdkX2h4Zl9udE9abGxQcDhwX2JfdF9xNnRuXzlhMGFlTFB0dkFZbjRqQWZfSm83ell1dGoxbGs1RjZLck55S09vWEE5bUUxOXV2ME1PUUtuUVNwR3JJQXJQeHY1YTdEVXRMODRRTk9ZUTRUemVLQU0",
+   "title": "'Godfather of AI' Warns of Risks to Humanity",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzYwOW95dVJyeWd3SXQ3Z1g4Z1NPd1IzTUUxWEIwZ0NQWXp0RFhTeGFEN1VqelNyUGhuVWNtblhrdEFBMkpIQ1otZmNZT2c5U3VLUlFDX09jdUl1dWdDeE5WWWVKRlRpdTcxdnljc19lYzZMNFlmdlpEbW1rNzlrTS1LZXg3RC1iWEI5TWtwQ08zOUliMG9Xeg",
    "source": "Yahoo",
-   "published": "2026-12-27T19:00:03Z",
-   "summary": ""
-  },
-  {
-   "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTlNpNUptaXFiX2Z6MXEwWTBzWWQ1RGFlUjBsX2w3UE8xMTgtN0dlcDVzRFRkT0JVT0dZcTYzb0ZISmhLVzBSdUZOZ09yRnBOZkRJY3JNRFYwUDc3bUQwdkZQUlRBMGVpRkVOX3NTUmIzci1FejRRWXdMUk4tdUJXLTJLaVMzRjN5cWczelZsYWJpazkydnc",
-   "source": "Yahoo",
-   "published": "2026-12-27T16:54:40Z",
+   "published": "2026-12-27T21:18:55Z",
    "summary": ""
   },
   {
@@ -897,6 +877,13 @@
    "published": "2026-12-25T14:20:21Z",
    "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
+  },
+  {
+   "title": "Why 'neuralese' has AI safety experts so worried",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
+   "source": "CBC News",
+   "published": "2026-12-25T09:03:13Z",
+   "summary": ""
   }
  ],
  "images": {
@@ -1521,11 +1508,10 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T22:09:51Z",
+ "hazardsAt": "2026-12-27T22:25:31Z",
  "warnings": [],
- "checked": "2026-12-27T22:09:51Z",
+ "checked": "2026-12-27T22:25:31Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
