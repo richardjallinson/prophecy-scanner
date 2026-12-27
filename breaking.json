@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:00:28Z",
+ "updated": "2026-12-27T03:16:04Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -32,13 +32,6 @@
    "published": "2026-12-27T00:04:30Z",
    "summary": "\"I think that if we reach the conclusion that it endangers public safety, then we will carry out collection operations. I come from the military; in the military, this was done many times,\" he said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752445"
-  },
-  {
-   "title": "Number of wounded from anti-government riots climbs to 74 — MDA",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW8yMDRMaVYyN0hMV2J3M2Z3ajdwRHY4UHF0c1gtRjN5UmRnSFFhX3IzSzFWQVlVZno5OVl1a0E5X3V6LWpJYm9fTjlWLUNJOW9id3JEdmRQYWU2N0xjLUZGUUlVeTF3T0xyQlpfcEVjX3ctU1NDRW0tWTM3VGs3Q0hEOWpFaEx5dWpxeDRCeGw5MWhsQjl0TGJVTkJuRFpHVno3TEwwbmJIV2s",
-   "source": "Times of Israel",
-   "published": "2026-12-27T00:30:09Z",
-   "summary": ""
   },
   {
    "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
@@ -216,7 +209,7 @@
    "title": "U.S. lawmakers warn Trump against military action in Cuba",
    "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
    "source": "CBS News",
-   "published": "2026-12-27T01:59:00Z",
+   "published": "2026-12-27T03:04:37Z",
    "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
    "also": [
     "Politico"
@@ -414,8 +407,8 @@
    "also": [
     "Arab News",
     "Yahoo",
-    "AP News",
-    "CNN"
+    "CNN",
+    "AP News"
    ]
   },
   {
@@ -481,7 +474,10 @@
    "source": "ABC News",
    "published": "2026-12-27T01:54:14Z",
    "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -1474,9 +1470,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T03:00:28Z",
+ "hazardsAt": "2026-12-27T03:16:04Z",
  "warnings": [],
- "checked": "2026-12-27T03:00:28Z",
+ "checked": "2026-12-27T03:16:04Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
