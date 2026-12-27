@@ -1,53 +1,43 @@
 {
- "at": "2026-12-26T23:54:25Z",
+ "at": "2026-12-27T11:55:25Z",
  "tabs": {
-  "israel": "Hundreds broke onto the Ayalon Highway and 13 police were hurt. Netanyahu says the rallies go on until the Eisenkot government falls. Any covenant would need a government that can hold its own streets first.",
-  "world": "Israel says it went after the head of Hezbollah's military wing in a strike south of Beirut. His death is not confirmed. The northern front is open again while Gaza's truce holds.",
-  "trump": "Eisenkot says he still has to learn from Netanyahu what was agreed with Trump on ending US military aid. Terms for Israel's security were set in a room the new government was not in.",
-  "iran": "",
-  "saudi": "Missile debris killed two women in Riyadh after the Houthis said they aimed at power stations. The kingdom is under fire from Iran's allies while Washington presses it toward Israel.",
+  "israel": "Israel struck the Bekaa Valley a day after killing Hezbollah's military chief near Beirut. Lebanon's president calls it a dangerous escalation. The northern front is heating up, not settling toward any agreement.",
+  "world": "About 100 were arrested and 74 hurt as rioting against the Eisenkot government ran into a third week. Netanyahu told the crowd the new government wants an Iran-style dictatorship. A country fighting itself in the streets signs nothing.",
+  "trump": "",
+  "iran": "Iran's nuclear chief says the work goes on \"stronger than before\" with no slowdown. Ezekiel 38:5 sets Persia among the nations that come against the mountains of Israel.",
+  "saudi": "",
   "temple": "",
-  "ruchina": "Finland says Russia broke its airspace again, only days after it shot down a suspected missile. The pressure from the north keeps pressing on NATO's edge.",
+  "ruchina": "A Polish minister says the drone that came down in southeastern Poland was likely Russian. The pressure from the north keeps landing on NATO's doorstep.",
   "ai": "",
-  "cuba": "Waltz calls Cuba's regime shaky, and the Miami Herald counts more than a dozen US tankers flown to Florida. Southern Command calls it training. Nothing has moved onto the island.",
+  "cuba": "Lawmakers are warning against military action in Cuba as US ships and planes gather near the island. No strike or landing has been reported. Revelation 6:2 tells of one who \"went forth conquering, and to conquer\".",
   "g7": "",
-  "turkey": "Turkey moved Hamas's leader to a guarded site in Istanbul over fear of an Israeli strike, a Palestinian official told the BBC. Unconfirmed by Ankara. Ezekiel 38:6 names \"the house of Togarmah of the north quarters\"."
+  "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
-   "source": "BBC News",
-   "url": "https://www.yahoo.com/news/world/articles/pro-netanyahu-protesters-clash-israeli-231937137.html"
+   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919466"
   },
   "world": {
-   "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
    "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
   },
-  "trump": {
-   "title": "Eisenkot briefs Netanyahu after Trump meeting as PM seeks answers on US military aid",
+  "iran": {
+   "title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919422"
-  },
-  "saudi": {
-   "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group's rivals",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/alleged-houthi-attacks-kill-2-in-riyadh-7-in-yemeni-city-held-by-iran-backed-groups-rivals"
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
   },
   "ruchina": {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
   },
   "cuba": {
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "source": "BBC News",
-   "url": "https://www.yahoo.com/news/us/articles/us-ambassador-says-cubas-regime-212151719.html"
-  },
-  "turkey": {
-   "title": "Report: Turkey upped Hamas head's security at end of Netanyahu tenure due to intel on hit attempt",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/report-turkey-upped-hamas-heads-security-at-end-of-netanyahu-tenure-due-to-intel-on-hit-attempt/"
+   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
   }
  }
 }
