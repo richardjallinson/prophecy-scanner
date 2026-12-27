@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:45:13Z",
+ "updated": "2026-12-27T09:00:58Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,14 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "Protests in Israel and Lebanon, crisis in Iraq reflect region at a political crossroads - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919458",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T08:44:43Z",
+   "summary": "Israel, Lebanon, and Iraq are experiencing different political crises, but all three are linked to the transformation of the region since October 7, 2023.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3714,w_5500/752402"
   },
   {
    "title": "Hezbollah faces two fronts as Israel strikes its military, Lebanon challenges its role - analysis",
@@ -95,14 +103,6 @@
    "source": "Times of Israel",
    "published": "2026-12-27T06:07:49Z",
    "summary": ""
-  },
-  {
-   "title": "UNRWA will not apologize for staff who may have taken part in October 7 attack, Gaza director says",
-   "url": "https://www.jpost.com/middle-east/article-919430",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T03:44:17Z",
-   "summary": "Sean Jones, UNRWA's director in Gaza, told N12 on Thursday that the agency would not apologize for employees who may have taken part in October 7, while seeking renewed ties with Israel.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/752449"
   }
  ],
  "world": [
@@ -114,6 +114,7 @@
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
    "also": [
+    "DW",
     "CBC News"
    ]
   },
@@ -124,6 +125,20 @@
    "published": "2026-12-27T04:50:12Z",
    "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+  },
+  {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-27T08:51:03Z",
+   "summary": ""
+  },
+  {
+   "title": "Africa News Reports | Latest News in Africa",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
+   "source": "AP News",
+   "published": "2026-12-27T08:45:03Z",
+   "summary": ""
   },
   {
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -140,20 +155,6 @@
    "published": "2026-12-27T07:31:29Z",
    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-27T08:00:52Z",
-   "summary": ""
-  },
-  {
-   "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE",
-   "source": "AP News",
-   "published": "2026-12-27T07:15:00Z",
-   "summary": ""
   },
   {
    "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
@@ -411,13 +412,6 @@
    ]
   },
   {
-   "title": "Footage shows Saudi-led coalition forces intercepting four ships accused",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEZ4RmgxdzJFNmlwS085cVNMcVM3UHg4b05PUHVmRWlQcDVraGd2TWRwcDlHQXpqT1MzYmdKUVVQYldaWE95RmRabnVtOGlsU0hxRktwMXVGb255cTc3THNUbktFeGVubDRpMy0xSTlLSGdybzVQOS1xdk81MGZQejVoZ1NfOHBFdzFhZjdYbjNDTEpMaEdIa1pQc29NVzJzMVM4YzlpbEpGT1MzUzA1aTVyNnNWS0dkZjBhVUoyVUtxZ9IBxwFBVV95cUxQdWI3MDFPaHlGa3UtTkpoX3Z3MWlYNGQ1TzU2QlJxVkpWRTA3em5vSVpTc1hUQ0NwVTJuTGhUcVBmTjAyaExtZEVmNWduWTdFd21NN0RnY01RN2Z1cUtfQjJ5MGNTc2JGcFpOZWtCVXFDb3Y1OXAtYnRrZWR5R3BaWTZQdWUzU2VrVEZPV0szbUdNc3RrdjFSbk5PSl9JSWxjeHJ0SUFrU0dwT2JiMnh0YzQwcXlBZXFRalVaMmYzdElMa2lZN0hv",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T17:19:24Z",
-   "summary": ""
-  },
-  {
    "title": "In Dubai, a Shark Tank-style contest feeds return of Israeli-Palestinian synergy",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjVSSl9zNUdzay1JT2dSUzFlcUNlWVNRVjRLU0owQUFyVHVFRHpzUXhUWk5BbXdzblozUTFXeTR6dXNjZWZ1dEg3T2dtSDVwZ0Zrd0s4R2tVLXRCZTlaeFJ6QUlOVG9uZlpGLWdKOUVNSmdRSkEyWVZoRjFjdUpOYUxVSUk2eXFqT3Fla3dfc1hiTWRZc2NvbXZkbkpOZzN2eDl5bU5yZVBnS1UxNUNN",
    "source": "Times of Israel",
@@ -430,7 +424,10 @@
    "source": "Jerusalem Post",
    "published": "2026-12-25T20:38:34Z",
    "summary": "Iraqi Prime Minister Ali al-Zaidi ordered the group earlier this month to leave its Jurf al-Sakhar stronghold, disarm, and disband.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Saudi pop music is thriving — but for the right reasons?",
@@ -475,7 +472,7 @@
     "CBS News",
     "Politico",
     "NBC News",
-    "CNN"
+    "Al Arabiya"
    ]
   },
   {
@@ -674,7 +671,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T03:37:35Z",
+   "published": "2026-12-27T04:37:40Z",
    "summary": ""
   },
   {
@@ -686,8 +683,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "also": [
     "CBS News",
-    "AP News",
-    "Times of Israel"
+    "AP News"
    ]
   },
   {
@@ -1452,17 +1448,17 @@
    ]
   },
   {
-   "id": "unrest-84320a422a52",
+   "id": "unrest-2f41a75f4c64",
    "category": "Unrest",
-   "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "headline": "Protests in Israel and Lebanon, crisis in Iraq reflect region at a political crossroads - analysis",
+   "summary": "Israel, Lebanon, and Iraq are experiencing different political crises, but all three are linked to the transformation of the region since October 7, 2023.",
    "place": "Israel",
    "lat": 30.9,
    "lon": 34.8,
-   "at": "2026-12-27T07:45:52Z",
-   "from": "2026-12-27T07:45:52Z",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-   "source": "BBC News (live)"
+   "at": "2026-12-27T08:44:43Z",
+   "from": "2026-12-27T08:44:43Z",
+   "url": "https://www.jpost.com/middle-east/article-919458",
+   "source": "Jerusalem Post (live)"
   },
   {
    "id": "unrest-426525128ba8",
@@ -1504,9 +1500,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T08:45:13Z",
+ "hazardsAt": "2026-12-27T09:00:58Z",
  "warnings": [],
- "checked": "2026-12-27T08:45:13Z",
+ "checked": "2026-12-27T09:00:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
