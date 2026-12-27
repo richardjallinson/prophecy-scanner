@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:14:46Z",
+ "updated": "2026-12-27T18:30:26Z",
  "items": [
   {
    "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
@@ -7,6 +7,14 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T11:55:25Z",
    "summary": ""
+  },
+  {
+   "title": "US tells Iran it will no longer negotiate through mediators, seeks direct talks - report",
+   "url": "https://www.jpost.com/middle-east/article-919520",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T18:27:09Z",
+   "summary": "\"The United States will no longer communicate through mediators. There needs to be direct contact within days if the two sides hope to avoid escalation,\" Vance and Bessent wrote, according to Axios.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049"
   },
   {
    "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
@@ -93,17 +101,6 @@
    "published": "2026-12-27T14:32:09Z",
    "summary": "The American-born MK, who broke with Naftali Bennett to back Gadi Eisenkot’s government, said he will judge the haredi draft reform by its results.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/745534"
-  },
-  {
-   "title": "Hezbollah lifts Beirut airport blockade for slain military chief Bilal Abu Issa's funeral",
-   "url": "https://www.jpost.com/middle-east/article-919497",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T13:44:16Z",
-   "summary": "Hezbollah supporters began blocking roads in protest of the Lebanese cabinet’s decision to refer the Dahr al-Baidar explosives case to the Judicial Council.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2300,w_3450/752553",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -115,7 +112,6 @@
    "summary": "A stampede in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola, has left at least 21 people dead",
    "image": "https://s.abcnews.com/images/International/wirestory_2f01f474e6097b44f3e03a3930d94324_16x9_1600.jpg",
    "also": [
-    "AP News",
     "Sky News",
     "CBC News"
    ]
@@ -129,12 +125,20 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
   },
   {
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "source": "BBC News",
+   "published": "2026-12-27T18:18:37Z",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "A third stampede in Nigeria in 2 days kills 12 people",
+   "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
    "source": "ABC News",
-   "published": "2026-12-27T18:02:27Z",
-   "summary": "There have been 7,066 deaths since the outbreak was declared in May.",
-   "image": "https://s.abcnews.com/images/International/wirestory_340a0d0c71874f7caeff21def06ea418_16x9_1600.jpg"
+   "published": "2026-12-27T18:09:21Z",
+   "summary": "A third stampede in Nigeria during the Christmas holidays has killed at least 12 people, authorities said Sunday",
+   "image": "https://s.abcnews.com/images/International/wirestory_4addbc9a9f70b4cd777f747e1ec1df51_16x9_1600.jpg"
   },
   {
    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -148,19 +152,18 @@
    ]
   },
   {
+   "title": "Video captures landslide in Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013",
+   "source": "CNN",
+   "published": "2026-12-27T18:23:00Z",
+   "summary": ""
+  },
+  {
    "title": "Farewell to the Trailblazers: Women Shaping U.S. Politics",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGppVjNyczItMmx4SUFVNU8xRkxuYVNpc08yaGdacHUtRkM4aDNsMkhnVHJWMTEtSHNIZ1hqR25HYlNfTDgxeWNrMFVrc19saUZyZmVhaEpJOFNzN05yQmdnME5xSWhUb2FlWGZZZ1FOY3hoR0VTbU5fNy1lVXZSR28tRnBqY200UEhMSTZvbGRGVnJkRkZFVTE3UEFZSURXa3djaC13SWFXNzVucC1VNWdHcGhiRzA",
    "source": "CNN",
    "published": "2026-12-27T18:00:35Z",
    "summary": ""
-  },
-  {
-   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
-   "source": "BBC News",
-   "published": "2026-12-27T16:40:24Z",
-   "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Russian attacks kill 10 in Ukraine",
@@ -204,14 +207,6 @@
    "published": "2026-12-27T10:23:45Z",
    "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
-  },
-  {
-   "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-   "source": "NPR",
-   "published": "2026-12-27T10:00:00Z",
-   "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
   }
  ],
  "trump": [
@@ -323,23 +318,20 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521"
   },
   {
+   "title": "US tells Iran it will no longer negotiate through mediators, seeks direct talks - report",
+   "url": "https://www.jpost.com/middle-east/article-919520",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T18:27:09Z",
+   "summary": "\"The United States will no longer communicate through mediators. There needs to be direct contact within days if the two sides hope to avoid escalation,\" Vance and Bessent wrote, according to Axios.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/723049"
+  },
+  {
    "title": "Senior Shin Bet officials monitored right wing protest amid Jewish terror, Iran influence concerns",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919517",
    "source": "Jerusalem Post",
    "published": "2026-12-27T17:56:35Z",
    "summary": "Their presence at the demonstration came just days after the Shin Bet warned that Iran is covertly working to incite violence and deepen polarization in Israel surrounding the ongoing protests.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3677,w_5515/751668"
-  },
-  {
-   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-   "url": "https://www.jpost.com/middle-east/article-919512",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T16:31:16Z",
-   "summary": "Iraq's nationwide security alert included intensified intelligence efforts and measures to protect vital facilities, with additional security deployments across Baghdad.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752292",
-   "also": [
-    "NBC News"
-   ]
   },
   {
    "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
@@ -385,6 +377,13 @@
    "image": "https://static.dw.com/image/75869372_6.jpg"
   },
   {
+   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
+   "source": "AP News",
+   "published": "2026-12-25T20:41:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
@@ -415,7 +414,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-27T13:31:55Z",
    "summary": "Palestinian authors challenged their union's characterization of Hebrew translations as cultural normalization with Israel, with one writer announcing his permanent resignation.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_531,w_709/650234"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752555"
   },
   {
    "title": "Saudi Arabia’s $6m Six Kings Slam has never been more indefensible",
@@ -578,6 +577,14 @@
    "published": "2026-12-26T23:41:00Z",
    "summary": "Tens of thousands of gallons of diesel en route to Cuba have been seized at sea as the US continues to build up forces near the island.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228"
+  },
+  {
+   "title": "Cubans find little to celebrate this holiday season as hardships mount",
+   "url": "https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970",
+   "source": "ABC News",
+   "published": "2026-12-24T22:06:12Z",
+   "summary": "Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life",
+   "image": "https://s.abcnews.com/images/International/wirestory_4f2d3f28c89754a9a7797e67504491fb_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -1493,9 +1500,9 @@
    "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T18:14:46Z",
+ "hazardsAt": "2026-12-27T18:30:26Z",
  "warnings": [],
- "checked": "2026-12-27T18:14:46Z",
+ "checked": "2026-12-27T18:30:26Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
