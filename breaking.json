@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:55:00Z",
+ "updated": "2026-12-27T07:10:42Z",
  "items": [
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
@@ -8,6 +8,17 @@
    "published": "2026-12-26T23:19:00Z",
    "summary": "Police used stun grenades and water cannon as hundreds of right-wing protesters broke onto Tel Aviv's Ayalon Highway; police said 13 officers were hurt. Netanyahu said the rallies will go on until the Eisenkot government falls.",
    "image": "https://s.yimg.com/lo/mysterio/api/52764f44188916847506bdfd12d765bd1b3b13a082e341b61bb6c56e51ac5619/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fbdd8ed11c7fcb97036d65b3b621441de.jpg_up.jpg"
+  },
+  {
+   "title": "Turkey tightened security around Hamas chief over fears of Israeli assassination attempt - report",
+   "url": "https://www.jpost.com/middle-east/article-919437",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T07:04:20Z",
+   "summary": "Turkish authorities reportedly restricted al-Hayya's communications after intercepting messages indicating a suspected Israeli assassination plan.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/697705",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
@@ -92,17 +103,6 @@
    "source": "Times of Israel",
    "published": "2026-12-27T00:30:09Z",
    "summary": ""
-  },
-  {
-   "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
-   "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919405",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T15:26:31Z",
-   "summary": "The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.",
-   "image": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -142,19 +142,19 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-27T06:54:41Z",
+   "summary": ""
+  },
+  {
    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
    "source": "BBC News",
    "published": "2026-12-27T05:20:03Z",
    "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-27T05:56:28Z",
-   "summary": ""
   },
   {
    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -421,6 +421,13 @@
    "summary": ""
   },
   {
+   "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East's four clubs",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
+   "source": "Yahoo",
+   "published": "2026-12-26T13:06:36Z",
+   "summary": ""
+  },
+  {
    "title": "Iran-backed Kataib Hezbollah says it attacked US base in Kuwait over 'aggression against Iraq'",
    "url": "https://www.jpost.com/middle-east/article-919377",
    "source": "Jerusalem Post",
@@ -585,22 +592,23 @@
    "summary": "A Palestinian official told the BBC Turkey moved Hamas chief Khalil al-Hayya to a fortified site in Istanbul and cut his electronic communications over fears of an Israeli assassination attempt. Turkey has not confirmed it."
   },
   {
+   "title": "Turkey tightened security around Hamas chief over fears of Israeli assassination attempt - report",
+   "url": "https://www.jpost.com/middle-east/article-919437",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T07:04:20Z",
+   "summary": "Turkish authorities reportedly restricted al-Hayya's communications after intercepting messages indicating a suspected Israeli assassination plan.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/697705",
+   "also": [
+    "Times of Israel",
+    "BBC News"
+   ]
+  },
+  {
    "title": "IDF says it killed gunman who opened fire on troops in southern Syria",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjczbWRYcjVYLVdVazM1YTd1YXpOTGMzZ0U2WXJ1UUVtRjlSYm9kVi1VaFJ2c09qNFdaWU1ud0pVWmNaZ3dDam42V3pDQVU0VUVaUm8xaFVNUFVDMUpKRGQwbjI0LWduQzFzUkhvQ2VSY1RtUGJyV2pFWnNhOUFCLVl4SkxjWlFuQzFjbmhSUXJsYklCQnZDdXBzZkItLTJRclE",
    "source": "Times of Israel",
    "published": "2026-12-27T04:29:46Z",
    "summary": ""
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-   "source": "BBC News",
-   "published": "2026-12-26T19:03:59Z",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-   "also": [
-    "Times of Israel"
-   ]
   },
   {
    "title": "Threats against Yair Golan, Yonatan Shalev lead to two arrests amid political unrest in Israel",
@@ -618,14 +626,6 @@
    "summary": ""
   },
   {
-   "title": "Between territorial withdrawal and national security, Israel weighs its options in Syria - analysis",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919392",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T07:51:31Z",
-   "summary": "A senior defense official says Israel could consider withdrawing from parts of Syria, subject to US guarantees, demilitarization, and security arrangements.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/707294"
-  },
-  {
    "title": "Indonesia denies planning to buy S-400 air defense from Turkiye",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2V6S0JMMkdYWnBFcW1iSUNFOW0xUWI0VnRQbldNTTBYNGxwc04teUh0MUtReDRvZUd1RW5POFNnQWpZcW5uY2kxaTFBU1ZpYlY1dGpVNzUwMGtqdmJYSnBNSFBpR2pVZERIeG9fT19pN3A1Q0duQnZNTDBOR1BuLWRrUzBKY042MnhJbnFMUDA0YW13LUcwZ1dKclFZekl2OXpoVQ",
    "source": "Arab News",
@@ -637,6 +637,13 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVWxlQndrU21rS3dfbGVaYXA1RkJlRFNJSkhGRGhic0NuM0VfUVNQYkFTM0p5RDRsVWNkU0dXVWE0dDl6RjNFR0hrZTJ5eUpvUHAzdFRtbFdTa0R1UE04OWFkeXBkNGgyMzNHUlpCVndMYUI5SGZ0SzY3NHl1OTlEd2tWdEtRaWFhcVlMXzNORTM1SWNNLXE1ZkxPTW13aEczTkhGQWlSV1Vhenp1WU1VQUJodlNncE44YjBlY3NfdjdFdWZmVHowZWJveERSNm8",
    "source": "Arab News",
    "published": "2026-12-25T22:23:36Z",
+   "summary": ""
+  },
+  {
+   "title": "Three dead as Syria security source reports Damascus car bomb",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkxKd1hRMFdNbk9LOFFYR0hvUjRSUWsyOVB5ZGQ5d3lhcFE1TFAxYVliN1BMYndNT3FNMk8wRXdlc1VIdXV4QVF1YldOX0FpcC02YndfNjV6WndUVVZmZVBadUlSZllwREVfQkx0Ym81cFBPRnBCNks3X1FKZDdMUlhpN1FaNXVUbnc2YVJMWU1ESmdrelVVclVnNEI5TzZMd0M3R3RXV0dhcWdFVFpfZ2JkVTNObXFwd1hZ0gHAAUFVX3lxTFBZTlZwOEJ6ZVZuc0lSREIwTlVOVGZfZzZjdlpOblZUcnd4UDFNQ2hnb2VaNkFfa3RDbVJ3SHNuY0pHMmEtS1E4TFlOekhMa3I0el9YeFFXajJ2UzBvdkdEMmY0ak5nZmE2Qnh6RXFDZEl5bU5RV2IybWU5Skh2aTZ1elRtTlVBQXA1clRWdGdIcGF5WEJON3QxUjItNzJpZ215VnpEdkZVbUVoTFR3SHR4NkliaFcxX2J1WXVIcmx5VQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-25T10:50:00Z",
    "summary": ""
   }
  ],
@@ -690,7 +697,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T00:31:28Z",
+   "published": "2026-12-27T01:31:53Z",
    "summary": ""
   },
   {
@@ -1489,9 +1496,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-27T06:55:00Z",
+ "hazardsAt": "2026-12-27T07:10:42Z",
  "warnings": [],
- "checked": "2026-12-27T06:55:00Z",
+ "checked": "2026-12-27T07:10:42Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
