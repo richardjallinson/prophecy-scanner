@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:47:52Z",
+ "updated": "2026-12-28T01:03:35Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -114,6 +114,18 @@
    ]
   },
   {
+   "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
+   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+   "source": "ABC News",
+   "published": "2026-12-27T19:14:14Z",
+   "summary": "Polls closed in Serbia's early presidential election, a vote seen as important for the student movement that recently toppled Aleksandar Vucic's government after 14 years",
+   "image": "https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg",
+   "also": [
+    "DW",
+    "AP News"
+   ]
+  },
+  {
    "title": "A secret look at Italy's iconic Trevi Fountain",
    "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
    "source": "CBS News",
@@ -126,13 +138,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
    "published": "2026-12-28T00:34:44Z",
-   "summary": ""
-  },
-  {
-   "title": "Cubans look to 2027 with concern as US tensions escalate",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WM25CVDliOUwwM25tYjNhWHF3V3FyTjJNY3dyWUlZZE4xbnlCcldKSkxpSzBxX3JnV21sTGs5czJoYzJzOXp2eGxsZ1lqWDBFRmtWVkwyQ2pvSUVRUmVoWk1LMA",
-   "source": "CNN",
-   "published": "2026-12-28T00:29:51Z",
    "summary": ""
   },
   {
@@ -187,23 +192,20 @@
    ]
   },
   {
-   "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
-   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-   "source": "ABC News",
-   "published": "2026-12-27T19:14:14Z",
-   "summary": "Polls closed in Serbia's early presidential election, a vote seen as important for the student movement that recently toppled Aleksandar Vucic's government after 14 years",
-   "image": "https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg",
-   "also": [
-    "DW"
-   ]
-  },
-  {
    "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
    "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
    "source": "ABC News",
    "published": "2026-12-27T19:38:17Z",
    "summary": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
    "image": "https://s.abcnews.com/images/International/wirestory_138c48e208b6eb7d3f000722a7a5308c_16x9_1600.jpg"
+  },
+  {
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
+   "source": "CBC News",
+   "published": "2026-12-27T18:29:32Z",
+   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
+   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
   }
  ],
  "trump": [
@@ -1526,9 +1528,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-28T00:47:52Z",
+ "hazardsAt": "2026-12-28T01:03:35Z",
  "warnings": [],
- "checked": "2026-12-28T00:47:52Z",
+ "checked": "2026-12-28T01:03:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
