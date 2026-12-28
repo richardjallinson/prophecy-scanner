@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:46:55Z",
+ "updated": "2026-12-28T06:02:34Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -8,6 +8,14 @@
    "published": "2026-12-27T22:47:44Z",
    "summary": "Participants noted that the latest demonstration had been calmer but emphasized the need to expedite the punishment of offenders without resorting to complex legislative procedures.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561"
+  },
+  {
+   "title": "Israel to delay Spanish ambassador's return until Sánchez leaves office, Feijóo takes power",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T05:58:48Z",
+   "summary": "Jerusalem wants Spain's incoming government to take credit for the ambassador's return, denying outgoing PM Pedro Sánchez a final political victory.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/740491"
   },
   {
    "title": "Soldier, police officer injured in Modi'in Illit riot after arrests in Arab bus driver assault case",
@@ -84,14 +92,6 @@
    "published": "2026-12-27T20:52:20Z",
    "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
-  },
-  {
-   "title": "Israel secures UNICEF board seat amid diplomatic tensions over Gaza, expands influence at UN",
-   "url": "https://www.jpost.com/israel-news/article-919530",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T20:42:45Z",
-   "summary": "Israel intends to draw on its expertise in trauma and emergency response to advance children's mental health initiatives within the UN agency.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_396,w_594/752559"
   },
   {
    "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
@@ -624,7 +624,7 @@
   },
   {
    "title": "Syria’s leaders have won the fight. Now they’re racing the clock",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmhjN3dpZVQxRmpLMHh3RXlNd1Z6NE9La1NFekVqT2x4SmVKaFN3Y2haRGoyVE9Gem1kOW05a1dMX2dPLUdmaTJzZjZLTk5rbVoxY3hvalU4VnR1Qzh2ZkdkUkVrTkYwUXJBMllIWlhRNEdTbXZvS2hoM240VFdrSVJwQmpGRDNxT3NNT3V3",
    "source": "CNN",
    "published": "2026-12-28T05:01:24Z",
    "summary": ""
@@ -809,7 +809,6 @@
    "also": [
     "Yahoo",
     "Sky News",
-    "Yahoo! Finance Canada",
     "CBS News"
    ]
   },
@@ -821,6 +820,7 @@
    "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261110-megaspeed-singapore-sjr-1448-a3bcef.jpg",
    "also": [
+    "Yahoo! Finance Canada",
     "BBC News"
    ]
   },
@@ -1526,9 +1526,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-28T05:46:55Z",
+ "hazardsAt": "2026-12-28T06:02:34Z",
  "warnings": [],
- "checked": "2026-12-28T05:46:55Z",
+ "checked": "2026-12-28T06:02:34Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
