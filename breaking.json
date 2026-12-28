@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:20:32Z",
+ "updated": "2026-12-28T12:36:21Z",
  "items": [
   {
    "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
@@ -44,22 +44,6 @@
    "summary": ""
   },
   {
-   "title": "Azerbaijan's geopolitical gambit: How Baku is turning rivalries into opportunities - analysis",
-   "url": "https://www.jpost.com/international/article-919572",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T11:06:30Z",
-   "summary": "On December 1, Azerbaijani President Ilham Aliyev met US President Donald Trump at the White House, where the two leaders signed a Charter on Comprehensive Strategic Partnership.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5107,w_7326/710495"
-  },
-  {
-   "title": "Ukraine supplies al-Qaeda-linked rebels in Mali with drones, training, intelligence - report",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T10:58:36Z",
-   "summary": "Ukraine has been aiding anti-government militias in northern Mali since at least 2024, when Mali cut ties with the country following a devastating ambush enabled by Ukrainian intelligence.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752595"
-  },
-  {
    "title": "Exit of top central banker sends Tel Aviv shares sliding; government said mulling VAT hike",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclVyRl9qM2wzUUdEVXAybDFTRUU5VVkwQmlGVmpHWkVyZWhfdHZfMWFLaU1qRnhKZHEwQ2RuYzA0M0V4X3ZIUW1SdVlxdmxDWlJSR1o0bjdCSDBVa0syQzJ4XzlHVWlLXzRzUkI2b05wVW1xM01WTFYteHJWQTNYbzEtclFJNUtnRFFxNXJhcGR3RDdBRzBVcHJOa3FMV3YydndieThEZzlDRkt2MXJEOEQteXFsMjJKYjJDZg",
    "source": "Times of Israel",
@@ -97,6 +81,25 @@
    "source": "Times of Israel",
    "published": "2026-12-28T10:35:04Z",
    "summary": ""
+  },
+  {
+   "title": "Liberman, Zamir appoint new IDF Central Command, HR chiefs, leaving Avi Bluth's future unclear",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919559",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T09:24:46Z",
+   "summary": "An IDF statement did not mentioמ Bluth's future role, and multiple IDF sources said that this could be an open question for months.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/732535",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Rafael in talks to join Anduril's Loyal Wingman program - report",
+   "url": "https://www.jpost.com/defense-and-tech/article-919556",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T08:37:25Z",
+   "summary": "A potential multibillion-dollar deal with Anduril could bring Rafael decades of revenue as the Israeli defense giant seeks to join the US Air Force's AI-powered combat drone program.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/687909"
   }
  ],
  "world": [
@@ -120,12 +123,28 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
+   "title": "Japan’s education minister resigns over fundraising scandal",
+   "url": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
+   "source": "ABC News",
+   "published": "2026-12-28T12:36:13Z",
+   "summary": "Japan’s education minister resigned after months of scrutiny over a political fundraising scandal, becoming the second minister to leave Prime Minister Sanae Takaichi’s Cabinet and dealing a blow to her government",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T12:28:29Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+  },
+  {
    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
    "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
    "source": "BBC News",
    "published": "2026-12-28T12:07:00Z",
    "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f8c/live/9d60c3c0-02b4-11f2-857b-116d6e26972c.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "U.S. launches strikes against Cuba, Trump announces",
@@ -142,22 +161,6 @@
    "published": "2026-12-28T12:02:28Z",
    "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv",
    "image": "https://s.abcnews.com/images/International/wirestory_3b830643ac825f3c5fafdb6bae79fd01_16x9_1600.jpg"
-  },
-  {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T12:02:22Z",
-   "summary": "President Donald Trump says the U.S. launched airstrikes on Cuba",
-   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-28T11:41:32Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
   },
   {
    "title": "Over 1 ton of cocaine found floating in the Pacific Ocean",
@@ -184,20 +187,19 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798453041290_nbc_spec_past_tensions_jdb_261228_S3_1920x1080-km0mb1.jpg"
   },
   {
+   "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0",
+   "source": "AP News",
+   "published": "2026-12-28T11:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Are Kurdish gains unraveling across the Middle East?",
    "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867",
    "source": "DW",
    "published": "2026-12-28T10:14:00Z",
    "summary": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
    "image": "https://static.dw.com/image/76665723_6.jpg"
-  },
-  {
-   "title": "Mada Masr case puts press freedom on trial in Egypt",
-   "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
-   "source": "DW",
-   "published": "2026-12-28T10:07:00Z",
-   "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
-   "image": "https://static.dw.com/image/79736768_6.jpg"
   }
  ],
  "trump": [
@@ -467,23 +469,23 @@
    "source": "ABC News",
    "published": "2026-12-28T12:02:22Z",
    "summary": "President Donald Trump says the U.S. launched airstrikes on Cuba",
-   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
   },
   {
-   "title": "US Strikes Havana, Targeting Alleged Cuban Drone Program",
-   "url": "https://www.today.com/video/us-strikes-havana-targeting-alleged-cuban-drone-program-275945029942",
-   "source": "NBC News",
-   "published": "2026-12-28T12:15:06Z",
-   "summary": "U.S. military F-35 stealth fighter jets fired multiple precision munitions at the port in Havana, Cuba, targeting warehouses that the United States alleges were housing Cuban air and sea-based drones. NBC’s Courtney Kube reports for TODAY.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798460100907_tdy_news_7a_kube_us_strike_cuba_drones_261228_S3_1920x1080-yi1x7a.jpg",
-   "also": [
-    "Times of Israel",
-    "Yahoo",
-    "Jerusalem Post"
-   ]
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T12:28:29Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Iran’s drone proliferation in Latin America comes into focus after US strikes Cuba - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919568",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T10:31:57Z",
+   "summary": "Reports that Cuba acquired Iranian and Russian drones have raised questions about Havana’s military capabilities and the potential threat to the US.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1098,w_1491/752620"
   },
   {
    "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
@@ -499,20 +501,23 @@
    ]
   },
   {
+   "title": "US Strikes Havana, Targeting Alleged Cuban Drone Program",
+   "url": "https://www.today.com/video/us-strikes-havana-targeting-alleged-cuban-drone-program-275945029942",
+   "source": "NBC News",
+   "published": "2026-12-28T12:15:06Z",
+   "summary": "U.S. military F-35 stealth fighter jets fired multiple precision munitions at the port in Havana, Cuba, targeting warehouses that the United States alleges were housing Cuban air and sea-based drones. NBC’s Courtney Kube reports for TODAY.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798460100907_tdy_news_7a_kube_us_strike_cuba_drones_261228_S3_1920x1080-yi1x7a.jpg",
+   "also": [
+    "Jerusalem Post"
+   ]
+  },
+  {
    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
    "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
    "source": "BBC News",
    "published": "2026-12-28T12:07:00Z",
    "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f8c/live/9d60c3c0-02b4-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-28T11:41:32Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "The Oil Market Could Be Collateral Damage In The Cuba Attack",
@@ -520,14 +525,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-28T12:00:15Z",
    "summary": ""
-  },
-  {
-   "title": "Iran’s drone proliferation in Latin America comes into focus after US strikes Cuba - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919568",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T10:31:57Z",
-   "summary": "Reports that Cuba acquired Iranian and Russian drones have raised questions about Havana’s military capabilities and the potential threat to the US.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1098,w_1491/752620"
   },
   {
    "title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
@@ -593,9 +590,9 @@
    "summary": ""
   },
   {
-   "title": "G20 road closures in South Florida: What remains closed Tuesday and when restrictions end",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0xsdnhYQXRjOVdmOWFST2I3WVdNa2J0Ry0zTmo5YWhlUlhPR0QySFJ0YUhmRy15RGFPS3Z2T1RFYjR1dTlzUzExX09GcGVpNm9tZUNDOW5ja25wSWEzN3VBZU1ZelpwSXV0SlF1Sm1ua1lPa1pEcVlBQzhJTVA0ZHloV2pKRWpGdFBENURkZXRKQy1aaXhDb3R2QUNObzVOTzFr",
-   "source": "CBS News",
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
+   "source": "CNN",
    "published": "2026-12-15T08:00:00Z",
    "summary": ""
   },
@@ -657,13 +654,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
    "source": "CNN",
    "published": "2026-12-28T05:01:24Z",
-   "summary": ""
-  },
-  {
-   "title": "Indonesia snubs Turkey's claim on second-hand S-400 interest",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHVBdEJzajQyV2YyVkNpLS1vWUhja0VBOWstbTVNSHZ1UVh2NTNMenppYV9Ga2xKQU5nTVdkX3N2QXk2Y3QxMHdiSHoxUmFzRWpoT0NmWTZBNTZIS0pXcEMyWWd2aTQzNVVzaWJRdkJBVE5LeVJXeDRTa0pyMEwzOGJGNW1OaWpueExyYjZtQ1lOdGttNUUzZQ",
-   "source": "Yahoo",
-   "published": "2026-12-28T01:06:00Z",
    "summary": ""
   },
   {
@@ -836,9 +826,9 @@
   },
   {
    "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0dZaFhwVDJWb0ZRZGNCMDVzRDVUM2lyQVRTZkplSlNYYXBOcGtLcFpqd0ZkbGh0cGRuc0FHUU9EcExtdS1rTHQtMjdYNE0xb0xwSkFSUTdxT0xvX1U2dU1wd0hpd2ZnRUt2TGh6cFBmeVUtSFNjbHRHVlRaOGZSVzZCX2owaFBOYmp3",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-28T11:01:15Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0",
+   "source": "AP News",
+   "published": "2026-12-28T11:00:00Z",
    "summary": ""
   },
   {
@@ -900,13 +890,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-27T13:59:40Z",
-   "summary": ""
-  },
-  {
-   "title": "Abu Dhabi AI firm to expand into North American sports market",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3k1dk9BZ2N5aEwzcmVYZjFYR3ViNGR4bDBzUUJySnV5cjQ4WDZhTGJ4MjVSZFI5Um1BbExkWDVGU3BSVTFWY09qU21WRWd1ZDhGNGZNdHJBRUhwZG5qVUlsZkpSeVFHdDBpVDJIRnNIdkloS05MdHNnLVVSUTZyY3ZuMHlpNVNPczVnS3hGUWgyRko2c0FFVlR0d0Z5MkF1TFE",
-   "source": "Arab News",
-   "published": "2026-12-26T15:52:36Z",
    "summary": ""
   }
  ],
@@ -1529,9 +1512,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T12:20:32Z",
+ "hazardsAt": "2026-12-28T12:36:21Z",
  "warnings": [],
- "checked": "2026-12-28T12:20:32Z",
+ "checked": "2026-12-28T12:36:21Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
