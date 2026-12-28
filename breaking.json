@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:07:54Z",
+ "updated": "2026-12-28T13:23:43Z",
  "items": [
   {
    "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
@@ -8,6 +8,14 @@
    "published": "2026-12-28T07:32:15Z",
    "summary": "IDF reservists warn that the burden of service is becoming unsustainable as the government advances exemptions for yeshiva students.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/705693"
+  },
+  {
+   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T22:47:44Z",
+   "summary": "Participants noted that the latest demonstration had been calmer but emphasized the need to expedite the punishment of offenders without resorting to complex legislative procedures.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561"
   },
   {
    "title": "Court acquits ex-Bezeq boss Elovitch on two of three counts in corporate fraud case",
@@ -38,13 +46,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Dozens arrested over alleged Hamas ties in Hebron raid, Israel says",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjl3TXpWMWNlSDdEOFJtTjgteTZ1U3BMSlRZXzFkS0x4X2Y4ZWd3bEhKQ3Y1S1ZZaG55NUFiTGxWRlBSdW9vMVdXQTJ6Qk0xUkNDNjJYQWt5c3pMVndDYzh6SUdrVkxHWkd2c25IM01wZE4wY21YTUtRTDJBY2Z3RzgzQUswN1c4RFpOUW5mZU5vTVlyX2oyVzZBZUR4Z2pUbDdHUm80a0M3VkJMXzc3c3p3",
-   "source": "Times of Israel",
-   "published": "2026-12-28T12:00:04Z",
-   "summary": ""
   },
   {
    "title": "Exit of top central banker sends Tel Aviv shares sliding; government said mulling VAT hike",
@@ -97,12 +98,11 @@
    ]
   },
   {
-   "title": "Rafael in talks to join Anduril's Loyal Wingman program - report",
-   "url": "https://www.jpost.com/defense-and-tech/article-919556",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T08:37:25Z",
-   "summary": "A potential multibillion-dollar deal with Anduril could bring Rafael decades of revenue as the Israeli defense giant seeks to join the US Air Force's AI-powered combat drone program.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/687909"
+   "title": "Trump says no more attacks on Cuba planned",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemNHWmpjU0Rvdm9xd3lneDZQRWkxZFRkZ0lEVEtaUVRvbUNpSDRHclA4NEQ2eVQ4ZjhqWkNpQTd1eEhSRjNzRlJ2UkxOdy1LaEtOUURQUVVrWkNCWVg4a05qYWIwSDUzeXVOR0Vtb20xd3Y2RjBfTlh1UGJLWW1UVUIzbVVmMHl3ZDh6YmZWX0xLQQ",
+   "source": "Times of Israel",
+   "published": "2026-12-28T09:20:04Z",
+   "summary": ""
   }
  ],
  "world": [
@@ -126,14 +126,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
-   "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-   "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
-   "source": "ABC News",
-   "published": "2026-12-28T12:59:54Z",
-   "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province",
-   "image": "https://s.abcnews.com/images/International/wirestory_c58be05fefc4eb5910b33f12eee81324_16x9_1600.jpg"
-  },
-  {
    "title": "U.S. launches strikes against Cuba, Trump announces",
    "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
    "source": "CBS News",
@@ -142,7 +134,23 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/29440975-290b-4066-aec7-ef559973e656/thumbnail/1200x630/0fed0cc31dd71b277b352798256a0c55/gettyimages-2310972202.jpg"
   },
   {
-   "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T13:10:17Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+   "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+   "source": "ABC News",
+   "published": "2026-12-28T12:59:54Z",
+   "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province",
+   "image": "https://s.abcnews.com/images/International/wirestory_c58be05fefc4eb5910b33f12eee81324_16x9_1600.jpg"
+  },
+  {
+   "title": "Trump met with pushback after calling Taiwan part of China",
    "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
    "source": "NBC News",
    "published": "2026-12-28T12:36:22Z",
@@ -158,14 +166,6 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-28T12:28:29Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
    "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
    "source": "BBC News",
@@ -174,19 +174,19 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
+   "title": "‘We have been waiting for change’: Cubans in Miami react to US strike",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQk5NemFqWHd3V2hTQ0hFTzJNMTFuZDV6RmRmekhBTml1Y2lDVlZMMjE5RENMTWQtTDlTSml6NkMzTUZ0VmdVa0F0cXZzSVBiSW5XYW16X3N1VlhpQ0RzN09WbFBaNlhJclA5cDBNeEotUW5BVG96YjNGd1doSmxvdWRfOVhya0c1bzNOdU1SR0JVYzNJMzZnRWw4aVRVVTJlM1RZaE9ZcnRqdzVpZjRPc3hCa2E",
+   "source": "CNN",
+   "published": "2026-12-28T12:07:00Z",
+   "summary": ""
+  },
+  {
    "title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
    "url": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
    "source": "NBC News",
    "published": "2026-12-28T11:07:04Z",
    "summary": "Following President Trump’s announcement that the U.S. military conducted strikes against Cuba, NBC News’ Jesse Kirsch spoke with Cuban Americans in Miami’s Little Havana about what they are feeling and how this impacts their hope for…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798456017637_nbc_spec_jki_couple_hopeful_261228_S3_1920x1080-fuje5m.jpg"
-  },
-  {
-   "title": "Tariffs and global trade",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xaE5zb1c3N0hDYmpHMWNMazZZc2dRREQyQmw3MGROYzNDbUtFbFNVSXNGb0xWSHppYWM0cDZQbUNpZGhB",
-   "source": "AP News",
-   "published": "2026-12-28T11:30:42Z",
-   "summary": ""
   },
   {
    "title": "Are Kurdish gains unraveling across the Middle East?",
@@ -228,20 +228,17 @@
    "title": "U.S. launches military strikes on Cuba after months of threats",
    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
    "source": "CBS News",
-   "published": "2026-12-28T13:00:22Z",
+   "published": "2026-12-28T13:14:42Z",
    "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/b6e64af7-8a77-4ac9-8b3f-403d273e2dc9/thumbnail/1200x630/c302ce8fa391f8608f4831939296ac20/gettyimages-2310973311.jpg"
   },
   {
-   "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+   "title": "Trump met with pushback after calling Taiwan part of China",
    "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
    "source": "NBC News",
    "published": "2026-12-28T12:36:22Z",
    "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg",
-   "also": [
-    "Sky News"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
   },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -251,6 +248,7 @@
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
+    "Sky News",
     "CBC News"
    ]
   },
@@ -316,6 +314,13 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/3899588a-2625-4827-b3ff-9109c2f15260/thumbnail/1200x630/73e169d56fa8a483f485b91855e36984/gettyimages-2308192879.jpg"
   },
   {
+   "title": "Iran says Iraq capable of resolving tensions with armed factions",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTV2ZlJESjJOUGtROEdLalV5M0F5SFpvcTdQVkVwUURzbUtoM2VDNklwcHRZQWF4NFljdlUzQl9SSkU1Qm9yUFhjaHhQSW1sOE9TVElmQi1SQVMxT196WHdxZ0JOY0E0UlZ3R0VEUVFZQjlFODRLNThSUFIwc2cyY2V5ZXRxajE0N3B5UkFXRnpITEFuVXFKRVhiclNFR19jTDdZUGRGWXdXbVZnc0cyS01KU2d5LU9Taksza3BuZ9IBxAFBVV95cUxPQXJlUlR3Y3dOQ3Ytb0FMdkEwaElVNVJWZ2pWd1dMLTBmZnRqRERaQ3BpM0YwbWsyd3ZWcTRrLWdRR1NjbkNjZzAwcS1pUjRsaDVoTVZ0LVd4RzZVRlB0MGFVdlJSZngydUswRWtLYnEyTl8xSl96X0NNSFhUTnpzbTE2MGxpUWtQWGRFRFVvMHBjdXR0U1RKc1NnSzJMNkxKdGFVM2x3dl9sdHBTUFhGNHJGMU54WDhyYnUteWNqVGRTWllW",
+   "source": "Al Arabiya",
+   "published": "2026-12-28T12:53:00Z",
+   "summary": ""
+  },
+  {
    "title": "Iran’s drone proliferation in Latin America comes into focus after US strikes Cuba - analysis",
    "url": "https://www.jpost.com/middle-east/article-919568",
    "source": "Jerusalem Post",
@@ -345,14 +350,11 @@
    "summary": ""
   },
   {
-   "title": "Iran says received ‘message’ from US on direct talks",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWNfRWk4TnNsOGhFVXhvdE1MVFlYaVpYUERzZ2dTZEFtSG94NzI1cVhORUd4MFJycVN0UDlhOVJzUk0xOFhSX3pMbzMwTTZTaVEzRWNqVTFDZmZUdlNINEZ4eU43VTlSN3cxTGloME90dHRTWjZWc0NITGxQN1BKZEhUY1RubG9pb2p4SmpDeFU1d2tWd0RMb0FFSzdsdUE0QzZ4SGViWHVsak5a0gGyAUFVX3lxTE1EcnMydU9pMnFXdnZnMUR0U0NVRFZEMWFtRDRxNVRGM3JTUzR0WVdybjQySVVSN1Q4XzZxemRUMndzXy1IN1p6dVI4SkFKc0xsUHdwbm91LTJWTlV0T0MzOFliQzZzc3B6Y0x2N0NQSEZOOVdnSnBzUWJGUEhQOXZWb09jZGc5VVRScDhWRDV1d1M2dmYxR2dQUDVlOFdKaDVfYmlqc2c4Z29mMGN6MHVuMXc",
-   "source": "Al Arabiya",
-   "published": "2026-12-28T08:56:00Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Iran says received ‘message’ from US regarding direct negotiations",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlYtc3lSVklQUmdXOGdkakhFQndwOTNuaVZXdXZfQ09CeU9tcDBnYy1CMEpEaHRib282bWhIRGFwUzY2RjVEQmluNVJyajhSeEg4OURFUmxVQXlVNWM4amRDaDlxZXBJQWtfX3RFaFExakFhaDJJQTZOWWxzZlV1SDZQVTBQMFJLUW5PbFhpMHpPeDJVQnljNEV0WTJWc3BRc2c4ZEJ4Ri1tVTByVHc",
+   "source": "Arab News",
+   "published": "2026-12-28T08:11:48Z",
+   "summary": ""
   },
   {
    "title": "Iran’s unfinished revolution: One year since Tehran’s bazaar uprising - analysis",
@@ -381,13 +383,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDlGei1PSTQtZC1SY1djOURHWWREYnY2UWE3TzFCVFhtRzJOSERUbHNLVjcxcFZ2ZkdXb09yZWRibXFpV3NrNDAtR1Q3UFFKcVRuX19VUi16QWl5YWh6V015S1hTdnI1c0NiVXRxTlEwVVJrTnZqenpsWHEwbE8xb2lndWk4Z2pHZ2ZvZ0VOamFNa3MwWFBJODZB",
    "source": "Yahoo",
    "published": "2026-12-27T20:53:17Z",
-   "summary": ""
-  },
-  {
-   "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
-   "source": "AP News",
-   "published": "2026-12-25T20:41:00Z",
    "summary": ""
   }
  ],
@@ -494,16 +489,9 @@
    "title": "Why has the US struck Cuba and what do we know so far?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
    "source": "BBC News",
-   "published": "2026-12-28T12:28:29Z",
+   "published": "2026-12-28T13:10:17Z",
    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Ukraine worries Trump’s Cuba attack will 'embolden' Putin",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0lrZDBpWEVXVEdhLVY5OW5ETkZ3anJMelJYeVdPM3lpMEY4WHpCeS1OLWpLS21JYlBoWW5xQlZnMWhNb1B5U0FubmMwVFYyakxncmR4U3NYNFEzbU5DRDZTajZBRWNWdVNsSUk5V0RWNU0zNTd6Q1cyWnpHMkZibUtHV3YzYVlMSnZqbjlWa2J1V3ZoYzA1MHRfdw",
-   "source": "Politico",
-   "published": "2026-12-28T13:00:00Z",
-   "summary": ""
   },
   {
    "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
@@ -530,6 +518,16 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-28T12:00:15Z",
    "summary": ""
+  },
+  {
+   "title": "Cuba slams ‘unjustified’ US attack, says it poses no threat",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVUtadi1zREJEVTdJLWc1Q1NTSjZ4LTlEdmlVUU9JNXVSN24zQnpsWEF0ZTNlNWppLWJQbjl0Vk50ZENPUWUzNWgtZS01RnlBYUVnOUVuN3ZlV05OSElQdE9QQ0hGMG1RY2I2ZmdwTzlOV2h3X3FEZE9KcWIyNTQwTmJiQ2pEOU51Rlk1d0VOU0hsUTVpQkNhc2d4LS1MTm4ySzRHRg",
+   "source": "Times of Israel",
+   "published": "2026-12-28T10:45:04Z",
+   "summary": "",
+   "also": [
+    "Politico"
+   ]
   },
   {
    "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
@@ -572,6 +570,13 @@
    "summary": ""
   },
   {
+   "title": "Republicans rebuke Trump’s Russia overtures at G20",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
+   "source": "Politico",
+   "published": "2026-12-17T08:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmtYQnhiVzM3RHY0cmpZSzlycmJ3elR1aG85S2xFX2U3V3FCN21jOVFFek5SNkNCRU4wV3VQZmRrTmxydjVRbV9vSUZoMHZnOWJNajE3bmdxQlM3V194TC1ES1oyMGhiblBmemtmc3FHdDdsVU5kREs1dGt0YXFtdnBVR0xLZFlFYzRZdV9MbjdVMnhVZDd2TDZybEZFX2xCeWc",
    "source": "AP News",
@@ -590,6 +595,13 @@
    "title": "Putin tells G20 his war against Ukraine is not an invasion",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUs0V2xUSHhfbU12R3NpaFp1Q3lOS2tCUVlnWmFOcEVkWE03QkVkR1F0aUU0MklMTjFqZ2dfSTYzUzRfM0VfSlFZQVpMSXdhLWxrZ3phVnpjanBqOHlaNEhsMy1rLXJ5b1V1S3M5ZDlHd25SV0Vka29JVEI4YUIzU21DMmNDWGdjaGlfNDRIRnVNNkpI",
    "source": "CBC News",
+   "published": "2026-12-14T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E",
+   "source": "NBC News",
    "published": "2026-12-14T08:00:00Z",
    "summary": ""
   }
@@ -679,31 +691,21 @@
    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
    "source": "Sky News",
-   "published": "2026-12-28T11:52:37Z",
-   "summary": ""
-  },
-  {
-   "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319",
-   "source": "CBC News",
-   "published": "2026-12-27T17:21:07Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
-   "image": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B",
+   "published": "2026-12-28T00:24:00Z",
+   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038",
    "also": [
-    "AP News",
-    "CBS News"
+    "Yahoo",
+    "Yahoo Finance"
    ]
   },
   {
-   "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+   "title": "Trump met with pushback after calling Taiwan part of China",
    "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
    "source": "NBC News",
    "published": "2026-12-28T12:36:22Z",
    "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg",
-   "also": [
-    "Sky News"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
   },
   {
    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
@@ -727,16 +729,6 @@
    "source": "Yahoo",
    "published": "2026-12-28T11:03:44Z",
    "summary": ""
-  },
-  {
-   "title": "Trump refuses to sign US bill restricting AI chip trade with China",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFQ0NWNmVDYyczRfb3V5WjF1d25JYTE0UFJQT2ZkSmFGcVNjaHFWcmNGVGp2cGxXLUI0cHNMQTk4UXJGNlhNWWptd19xRFFRSktRYzZ6UElabENRWXQtY3RMTmhQaENYQkh6WmI5NWMxWklZbWVqQ1E5V0NQaUxTcm52aUlUcVZCUmhiLUhrcw",
-   "source": "Yahoo",
-   "published": "2026-12-28T10:51:22Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance"
-   ]
   },
   {
    "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
@@ -775,6 +767,20 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-28T09:13:10Z",
    "summary": ""
+  },
+  {
+   "title": "Taiwan rejects Trump’s reported remarks on Chinese invasion",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXRYcDZiZHR1ZWwtdlZwQy1XbTV4TWk2Rk1kSlVsRVBSNlphbkNMTHpUYWF5cjZCTk1VUTR1WWFJdjlDOW55cllUQ2tLZHNYTGNLc0dWdnJhMGV1MUxjNDlGUXF2V0tQR0dqdGxMNDRYcGhIekpJeC1vZEJNRmhtS0xQT0dzc3FBR0J1dUJwd2Juc2ZWZFdOaUhYTUNqdw",
+   "source": "Arab News",
+   "published": "2026-12-28T04:57:52Z",
+   "summary": ""
+  },
+  {
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw",
+   "source": "Yahoo Finance",
+   "published": "2026-12-28T02:28:00Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -793,10 +799,10 @@
    ]
   },
   {
-   "title": "‘Pretty much the summary of Trump’s presidency’: President Trump sparks outrage with bizarre ‘AI slop’ social media post",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTGxudE8zUk1HeWFxQ3ZkYjJoQy02NWRKRklGUE8wLWVWaDRabGZ4M3lwM2dDRXVzbkdlVG5KX2Voa29HSDM0QmY4UUE3UGRaSmpZUTdEM01zRy03QWR0WWRPRDByS0lHeGY1R2N6QmhKam1yVnFUSEtxMHhEcDBJMDFBNThqOWRlM1R0QVcwM2lVQmhPenl3TkZjaWQ",
-   "source": "Yahoo",
-   "published": "2026-12-28T12:00:36Z",
+   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXVyaVAyWEs2Wm5lblpRTVg3MzVmdk9zTjNtVklYLXRxZUVqYnBORi1NNTNOc1N5dnBzaGlQQzlqUWg4U1ZWRldpc3JvSXg5V2hDR2xiUS1vcUg4anpNYWtBRHdXYXY1cDhFRTQyTE5tSEZSbWwxaDNra3JLZWRCU1ZxR3JXTURaVnk2dw",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-28T12:58:12Z",
    "summary": ""
   },
   {
@@ -811,6 +817,13 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0",
    "source": "AP News",
    "published": "2026-12-28T11:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVBuVWx3Qm1sTkY2ZXE0eUlnY2NiS29CNkl2d1VhZkRZclZaLWIyUzQzbDRpZlZiMjAyMHpJQnFCcGx1ajdPOHQ3MTBrQWxYYlJpYkVwdWpxSU0xU3ZlclY4NDVkdTZmWWllS1l1czRVcW9Ca3pUa1VCY0lSSEFUS1NDN3ZtVjhJ",
+   "source": "Yahoo",
+   "published": "2026-12-28T10:09:03Z",
    "summary": ""
   },
   {
@@ -837,13 +850,6 @@
    "also": [
     "Sky News"
    ]
-  },
-  {
-   "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUU9MQk1aQ3d2aUdRam1nb0FtS1NIMFFHSUdGN3dPcV9tcVB3dHp1MGl4OTJKUWxMUVNrLWFCZXZYRjJma19jOGdyNmVBRkFZaFFuLUhTandRX1V2cExqeDlLOS1tVVZ3NXg1aFpXWElUWXhPQU9lR1ZfNnhKZXhmcVlZekt3dw",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-28T05:50:00Z",
-   "summary": ""
   },
   {
    "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
@@ -1486,9 +1492,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T13:07:54Z",
+ "hazardsAt": "2026-12-28T13:23:43Z",
  "warnings": [],
- "checked": "2026-12-28T13:07:54Z",
+ "checked": "2026-12-28T13:23:43Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
