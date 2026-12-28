@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:07:51Z",
+ "updated": "2026-12-28T08:23:31Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -21,6 +21,13 @@
    ]
   },
   {
+   "title": "Ben Gvir ejected from Knesset hearing on police response to protests",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3k5LVVrYklkUDRSajN2Y0ZLN1dlMGIxaDRNY3UxU1VhdkhVV2hUX0tLNVctbUlvT3hXZ0FhWkEwOGtBMFJ2TG8xUkM2NzdsTmdnVlIyYlZpUWVuc0NSaGpITUl1Vjcxang4aHI0NHVpQTlEbmRaaXFERFd4bnhSR3NwOFRFZXJRZUU2UFNpQUU4SzJkRU5hVGhxX2w3aWE2RnVvTFJXcnIzVXoxaGNyQVA0ZWQ",
+   "source": "Times of Israel",
+   "published": "2026-12-28T08:20:25Z",
+   "summary": ""
+  },
+  {
    "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550",
    "source": "Jerusalem Post",
@@ -29,7 +36,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/705693"
   },
   {
-   "title": "US strikes Cuban military, naval targets after Trump gives order",
+   "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
    "url": "https://www.jpost.com/international/article-919554",
    "source": "Jerusalem Post",
    "published": "2026-12-28T07:16:43Z",
@@ -91,17 +98,6 @@
    "published": "2026-12-28T05:58:48Z",
    "summary": "Jerusalem wants Spain's incoming government to take credit for the ambassador's return, denying outgoing PM Pedro Sánchez a final political victory.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/740491"
-  },
-  {
-   "title": "Hezbollah lifts Beirut airport blockade for slain military chief Bilal Abu Issa's funeral",
-   "url": "https://www.jpost.com/middle-east/article-919497",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T13:44:16Z",
-   "summary": "Hezbollah supporters began blocking roads in protest of the Lebanese cabinet’s decision to refer the Dahr al-Baidar explosives case to the Judicial Council.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2300,w_3450/752553",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -110,12 +106,52 @@
    "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
    "source": "NBC News",
    "published": "2026-12-28T07:24:25Z",
-   "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
-    "CBS News",
-    "CNN"
+    "CBS News"
    ]
+  },
+  {
+   "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+   "url": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
+   "source": "ABC News",
+   "published": "2026-12-28T08:16:58Z",
+   "summary": "Former Prime Minister Sheikh Hasina says she was turned back while trying to enter Bangladesh from India, where she has lived in exile for over two years",
+   "image": "https://s.abcnews.com/images/International/wirestory_0792fda17e9416a24e32b97669751553_16x9_1600.jpg",
+   "also": [
+    "Sky News"
+   ]
+  },
+  {
+   "title": "Trump says US has launched strikes on Cuba's drone and missile program",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "source": "ABC News",
+   "published": "2026-12-28T08:16:56Z",
+   "summary": "President Donald Trump says the U.S. has launched strikes to “eliminate” Cuba’s drone and missile program",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-28T08:15:33Z",
+   "summary": ""
+  },
+  {
+   "title": "Latin American News | Latest Latin American News",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
+   "source": "AP News",
+   "published": "2026-12-28T08:11:38Z",
+   "summary": ""
+  },
+  {
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+   "source": "BBC News",
+   "published": "2026-12-28T07:15:27Z",
+   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
   },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -129,13 +165,6 @@
    ]
   },
   {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-28T07:35:27Z",
-   "summary": ""
-  },
-  {
    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
    "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
    "source": "NPR",
@@ -144,27 +173,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg",
    "also": [
     "CBS News",
-    "NBC News",
-    "BBC News"
-   ]
-  },
-  {
-   "title": "Ousted Bangladeshi leader will be executed if she returns home, prosecutor says",
-   "url": "https://news.sky.com/story/ousted-bangladeshi-leader-sheikh-hasina-will-be-executed-if-she-returns-home-prosecutor-says-13627998",
-   "source": "Sky News",
-   "published": "2026-12-28T06:25:00Z",
-   "summary": "Bangladesh's former prime minister Sheikh Hasina will be executed if she follows through with her attempt to return to her home country, a prosecutor has warned.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206"
-  },
-  {
-   "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-   "source": "ABC News",
-   "published": "2026-12-28T04:03:55Z",
-   "summary": "The student movement in Serbia has declared victory for its candidate Radomir Saicic in the country's presidential election",
-   "image": "https://s.abcnews.com/images/US/wirestory_f1614757a0eecef97e35f4d5d737ae8d_16x9_1600.jpg",
-   "also": [
-    "DW"
+    "NBC News"
    ]
   },
   {
@@ -174,14 +183,6 @@
    "published": "2026-12-28T03:07:00Z",
    "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
-  },
-  {
-   "title": "Japan executes 2 death row inmates including 2016 care home killer",
-   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
-   "source": "ABC News",
-   "published": "2026-12-28T02:37:15Z",
-   "summary": "Japanese officials say the country has executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo",
-   "image": "https://s.abcnews.com/images/International/wirestory_65c75528a514399b8cda1f1f2468a556_16x9_1600.jpg"
   },
   {
    "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
@@ -200,12 +201,12 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+   "title": "Serbia's student movement declares victory in presidential election",
+   "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
    "source": "DW",
-   "published": "2026-12-27T10:53:00Z",
-   "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-   "image": "https://static.dw.com/image/77072079_6.jpg"
+   "published": "2026-12-27T20:31:00Z",
+   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+   "image": "https://static.dw.com/image/80302217_6.jpg"
   }
  ],
  "trump": [
@@ -238,10 +239,10 @@
    "summary": ""
   },
   {
-   "title": "Trump announces 'precision' strike on Cuba",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGtFaWJ2M0lkb2tqV3ZLcTRIcU56ZHJlMWVuMm9QVWNpV042S3JXenZ6WDkyLWdhaXhoZ1RtZWlVeHhSMWpQcHpvc0xNWm1zOHc3S2l6clVLRTFYOTB1eGc3Y3hIRWdhY0JzQkdTY2ZGRnBiVDgwV3QzMENrMlRvMi1raDJjVzA",
-   "source": "Politico",
-   "published": "2026-12-28T07:35:00Z",
+   "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU",
+   "source": "AP News",
+   "published": "2026-12-28T07:55:00Z",
    "summary": ""
   },
   {
@@ -510,11 +511,24 @@
    ]
   },
   {
+   "title": "Trump says US has launched strikes on Cuba's drone and missile program",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "source": "ABC News",
+   "published": "2026-12-28T08:16:56Z",
+   "summary": "President Donald Trump says the U.S. has launched strikes to “eliminate” Cuba’s drone and missile program",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "AP News",
+    "Yahoo News",
+    "Yahoo"
+   ]
+  },
+  {
    "title": "U.S. launches military strike on Cuba",
    "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
    "source": "NBC News",
    "published": "2026-12-28T07:24:25Z",
-   "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
     "CBS News",
@@ -523,7 +537,7 @@
    ]
   },
   {
-   "title": "US strikes Cuban military, naval targets after Trump gives order",
+   "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
    "url": "https://www.jpost.com/international/article-919554",
    "source": "Jerusalem Post",
    "published": "2026-12-28T07:16:43Z",
@@ -551,11 +565,12 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
   },
   {
-   "title": "Cubans look to 2027 with concern as US tensions escalate",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WM25CVDliOUwwM25tYjNhWHF3V3FyTjJNY3dyWUlZZE4xbnlCcldKSkxpSzBxX3JnV21sTGs5czJoYzJzOXp2eGxsZ1lqWDBFRmtWVkwyQ2pvSUVRUmVoWk1LMA",
-   "source": "CNN",
-   "published": "2026-12-28T00:29:51Z",
-   "summary": ""
+   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919395",
+   "source": "Jerusalem Post",
+   "published": "2026-12-26T10:43:15Z",
+   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410"
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -565,7 +580,8 @@
    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
    "also": [
-    "AP News"
+    "AP News",
+    "Arab News"
    ]
   },
   {
@@ -586,12 +602,29 @@
  ],
  "g7": [
   {
+   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
+   "source": "CBS News",
+   "published": "2026-12-22T15:15:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
    "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
    "source": "NBC News",
    "published": "2026-12-16T14:19:19Z",
    "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
+  },
+  {
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
+   "source": "CNN",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
   },
   {
    "title": "Trump takes the G20 stage",
@@ -679,18 +712,6 @@
  ],
  "ruchina": [
   {
-   "title": "Ukraine strikes Russia with domestically produced ballistic missiles for first time",
-   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919551",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T06:52:27Z",
-   "summary": "Until these domestic systems entered combat, Ukraine primarily relied on foreign supplies of ballistic and cruise missiles, primarily from the United States and Europe.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3271,w_4906/752578",
-   "also": [
-    "BBC News",
-    "CNN"
-   ]
-  },
-  {
    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
    "source": "Sky News",
@@ -702,6 +723,18 @@
     "Yahoo! Finance Canada",
     "Yahoo Finance Australia",
     "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "Ukraine strikes Russia with domestically produced ballistic missiles for first time",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919551",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T06:52:27Z",
+   "summary": "Until these domestic systems entered combat, Ukraine primarily relied on foreign supplies of ballistic and cruise missiles, primarily from the United States and Europe.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3271,w_4906/752578",
+   "also": [
+    "BBC News",
+    "CNN"
    ]
   },
   {
@@ -744,15 +777,12 @@
    "summary": ""
   },
   {
-   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "published": "2026-12-27T02:05:49Z",
-   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "also": [
-    "AP News"
-   ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "source": "ABC News",
+   "published": "2026-12-25T12:14:08Z",
+   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
+   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
   },
   {
    "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
@@ -772,6 +802,7 @@
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
+    "Yahoo",
     "Sky News",
     "Yahoo! Finance Canada"
    ]
@@ -795,13 +826,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVBuVWx3Qm1sTkY2ZXE0eUlnY2NiS29CNkl2d1VhZkRZclZaLWIyUzQzbDRpZlZiMjAyMHpJQnFCcGx1ajdPOHQ3MTBrQWxYYlJpYkVwdWpxSU0xU3ZlclY4NDVkdTZmWWllS1l1czRVcW9Ca3pUa1VCY0lSSEFUS1NDN3ZtVjhJ",
    "source": "Yahoo",
    "published": "2026-12-28T07:16:00Z",
-   "summary": ""
-  },
-  {
-   "title": "FBI warns of hackers using AI to attack businesses, government systems",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlRPdHdDNVNHdFBVTTlzOGtoOXBza2tzQzluVnZkRElrekxfMFlCUlhsbWYyV3Q0NHhYNUxWMzVmMTVsbnJkb0JrVjN4Uml5VER4UGdwbDhTSG5SVzN1TlF2M3gyVWdZX0E3WFd1OFV4eE9GTkstREx2cTNRTjU2WjdLTzMwMGM",
-   "source": "Yahoo",
-   "published": "2026-12-28T05:58:00Z",
    "summary": ""
   },
   {
@@ -853,6 +877,13 @@
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
+  },
+  {
+   "title": "AI toys for kids that can discuss adult content raise concerns among Colorado consumer advocates",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmZpZkd5NzRDckxfNUFLQ0RVSm1rUW15RkVtT0lvZkM2RXlHRDVBQjlVei1NLUs2MFBXc2piSnhnb0M1RmVlbkdiQ0RvRnFBMkZMdHY0NWstR0ZPS1FnNkRyLTFTR1pITjNld0FKQjl0R01yQVpudjhJSUd0alNqUkhLS3ctYVJQTU5GaW1yazhwb0pOdXpZUQ",
+   "source": "CBS News",
+   "published": "2026-12-25T19:36:20Z",
+   "summary": ""
   }
  ],
  "images": {
@@ -1469,12 +1500,10 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T08:07:51Z",
+ "hazardsAt": "2026-12-28T08:23:31Z",
  "warnings": [],
- "checked": "2026-12-28T08:07:51Z",
+ "checked": "2026-12-28T08:23:31Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=G7+OR+%22Group+of+Seven%22+OR+%22G7+summit%22+OR+%22G7+presidency%22+OR+G20+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:14d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
