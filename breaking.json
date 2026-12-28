@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:24:44Z",
+ "updated": "2026-12-28T03:40:28Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -111,6 +111,14 @@
    ]
   },
   {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "source": "BBC News",
+   "published": "2026-12-28T03:37:58Z",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+  },
+  {
    "title": "Serbia's student-led movement declares victory in presidential election",
    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
    "source": "BBC News",
@@ -122,12 +130,11 @@
    ]
   },
   {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "source": "BBC News",
-   "published": "2026-12-28T02:47:31Z",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg"
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-28T03:35:24Z",
+   "summary": ""
   },
   {
    "title": "Japan executes 2 death row inmates including 2016 care home killer",
@@ -144,13 +151,6 @@
    "published": "2026-12-28T02:16:33Z",
    "summary": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the station 17 years ago.",
    "image": "https://i.cbc.ca/ais/343cfba6-001f-4162-81ab-a3de478f1f00,1798422809984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C3744%2C2106%29%3B"
-  },
-  {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2026-12-28T02:34:54Z",
-   "summary": ""
   },
   {
    "title": "Trump refuses to sign 'ridiculous' AI chip export bill - but it will become law anyway",
@@ -339,10 +339,10 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
   },
   {
-   "title": "Iran says it will continue nuclear activities ‘stronger than before’",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0FqdW0zNU9sNjVGcWgwZ3lRWW93Y05NVUZiUkJ3SFFBc0NHS1pzTWpnQkZJa2VUQWw4RWdJWnNvUnpNdTI3YTdGWmhCZ2VlV2c2SEU1WkRzbTVETHdPZ1dvLWh6TDJHMjRjWDRaZGFEaG5nZEVMMmpjSUhuZ0hVX1JOTWRSUTlpVTgweUpNX0JXaTRLYnZjbUprVlNySnBrelVMbjFodw",
-   "source": "CTV News",
-   "published": "2026-12-27T15:04:37Z",
+   "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzN2ZzNGWERlemZwOFpqTkQyMkNxU1ZFNzJVTlFvQnhHbm04cHpHU3V2V2EwYTRISmp6SlpackI2U0liUmRHOTFoWmlwRkxYNlZ4NS1FRHpyTUxtTjc4cDFnX0g2cDNYNW1va2xzaGxfUldJWEtEQXZ4aGlXUmRVbkFXVC1OSjV5V0xOVExzeTVjLXl2LVdSS0hIY3JCZGVRM3gtUGU4SEsydktwei1DSFVZaENHN2pUeUVZUmpmRFptQkxGYXFsVg",
+   "source": "Arab News",
+   "published": "2026-12-27T17:30:48Z",
    "summary": ""
   },
   {
@@ -357,6 +357,13 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
    "source": "Yahoo",
    "published": "2026-12-27T09:34:41Z",
+   "summary": ""
+  },
+  {
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGt3YzdtSDk3WkZMTW1yZkt2dndNd1NfNkJHWS1wN2ZQR1Z0SVluSS1hdlZ2MzF6a3Rud05TeGZKYWNOOFM0bG5rWWg2c2gwVGllRHpqdGFBUGlnaXB3ODVVd0J5TEFJV0xKZVd5XzNSZm92NUhLSjR6M2xpdE1TeXlvMmRZS3lYM2ZDOElDVFdHcVg1NC1jMGtINTBZQ0xkQkxrWTA5bUktQ29DdXIwWQ",
+   "source": "Arab News",
+   "published": "2026-12-27T09:24:40Z",
    "summary": ""
   },
   {
@@ -380,13 +387,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO",
    "source": "AP News",
    "published": "2026-12-25T02:57:01Z",
-   "summary": ""
-  },
-  {
-   "title": "Hegseth summoned to testify before Congress on Iran war | CNN Politics",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmNseklJTkxYOFF5b1BLNndRdTFBRktlUHBYZENYdXcwRDVBUjQyOE1ZaUtzUUI1alNNVS1VQW5SUzZuRmtobG1mcm1ZbHpPNjY1UUNDUXRUUTUtNFpuYk9TRDdCZkpHTW5hZTVIalpidGFxTXNSZTFvUUxvNVlCS1JLUDV5NXVoQk51YVVUUQ",
-   "source": "CNN",
-   "published": "2026-12-22T16:35:46Z",
    "summary": ""
   }
  ],
@@ -499,23 +499,8 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
    "also": [
     "CBS News",
-    "Yahoo",
     "Politico"
    ]
-  },
-  {
-   "title": "Cubans look to 2027 with concern as US tensions escalate",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WM25CVDliOUwwM25tYjNhWHF3V3FyTjJNY3dyWUlZZE4xbnlCcldKSkxpSzBxX3JnV21sTGs5czJoYzJzOXp2eGxsZ1lqWDBFRmtWVkwyQ2pvSUVRUmVoWk1LMA",
-   "source": "CNN",
-   "published": "2026-12-28T00:29:51Z",
-   "summary": ""
-  },
-  {
-   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPek53cHk1a3k5enFsSzNWeVowWEYtVzBTdkpvbW5JeDJIN1NZeEExQThUalVXUkZwVExhanNZRnhTelhnb1kzWk1mNWRnSTRLdF9hR3VHZGVnelFqY0FGYUNQaXRLQ29DTmdtRnE1Q1Z5M296MGY0ZTYxaURNQ0VDQm9zWW1seHlaajRQTWF0dTdBVGd5NU5Oc0pycw",
-   "source": "Yahoo",
-   "published": "2026-12-28T00:17:00Z",
-   "summary": ""
   },
   {
    "title": "Lawmakers Urge Trump to Not Launch Military Action in Cuba",
@@ -526,7 +511,26 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg",
    "also": [
     "CBS News",
+    "Yahoo",
     "Jerusalem Post"
+   ]
+  },
+  {
+   "title": "Cubans look to 2027 with concern as US tensions escalate",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WM25CVDliOUwwM25tYjNhWHF3V3FyTjJNY3dyWUlZZE4xbnlCcldKSkxpSzBxX3JnV21sTGs5czJoYzJzOXp2eGxsZ1lqWDBFRmtWVkwyQ2pvSUVRUmVoWk1LMA",
+   "source": "CNN",
+   "published": "2026-12-28T00:29:51Z",
+   "summary": ""
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-26T17:10:46Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "also": [
+    "AP News"
    ]
   },
   {
@@ -545,22 +549,19 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-26T17:10:46Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "As Cuba faces growing hardship, local tour leader rallies relief effort",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlNqV1VYUFQ3ejB2TXlPbTBjMnVONlRXd29jMndSSlFab3oxMTBkLThYcWtvZl8tazNGazQ3eENBTFpKS3E5OTJfbk9ZbVhVVVh5UVlpcGNsY2hvbHV5SFNJaGZ4Qk9XVTZZdERiT1JVVDE1VDcxZTVjTDFYU2hWX0NPTEExc3hVYU0wOVAtMUxtclpiN0pZM3hybnlMb25jZjZhMWE4c0VIXzI3N1VFaEU2QQ",
    "source": "The Pittsburgh Jewish Chronicle",
    "published": "2026-12-27T12:57:36Z",
    "summary": ""
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "source": "BBC News",
+   "published": "2026-12-27T08:33:11Z",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
   }
  ],
  "g7": [
@@ -724,7 +725,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T18:15:47Z",
+   "published": "2026-12-27T19:15:51Z",
    "summary": ""
   },
   {
@@ -796,9 +797,9 @@
    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
    "source": "BBC News",
-   "published": "2026-12-28T02:47:31Z",
+   "published": "2026-12-28T03:37:58Z",
    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
   },
   {
    "title": "Trump refuses to sign 'ridiculous' AI chip export bill - but it will become law anyway",
@@ -1510,11 +1511,10 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-28T03:24:44Z",
+ "hazardsAt": "2026-12-28T03:40:28Z",
  "warnings": [],
- "checked": "2026-12-28T03:24:44Z",
+ "checked": "2026-12-28T03:40:28Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
