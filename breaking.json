@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:17:30Z",
+ "updated": "2026-12-28T11:33:16Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -8,6 +8,17 @@
    "published": "2026-12-27T22:47:44Z",
    "summary": "Police say dozens of minors were among those arrested in the riots against the Eisenkot government.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561"
+  },
+  {
+   "title": "Lebanese citizens doubt Hezbollah's claim Beirut blasts caused by shoe factory chemical reaction",
+   "url": "https://www.jpost.com/middle-east/article-919573",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T11:20:30Z",
+   "summary": "Pakistani journalist and regional analyst Ahmed Quraishi also questioned whether the incident was the result of Hezbollah storing weapons in a residential neighborhood.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/751982",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Iran’s drone proliferation in Latin America comes into focus after US strikes Cuba - analysis",
@@ -89,14 +100,6 @@
    "published": "2026-12-28T07:32:15Z",
    "summary": "IDF reservists warned that the burden of military service is becoming unsustainable as the government advances exemptions for yeshiva students.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/705693"
-  },
-  {
-   "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
-   "url": "https://www.jpost.com/international/article-919554",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T07:16:43Z",
-   "summary": "\"The United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,\" the president said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
   }
  ],
  "world": [
@@ -108,9 +111,16 @@
    "summary": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living…",
    "image": "https://i.cbc.ca/ais/6fc580f8-2127-4f99-814b-5af8a0e3e8e2,1798455395681/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C4896%2C2754%29%3B",
    "also": [
-    "BBC News",
     "NPR"
    ]
+  },
+  {
+   "title": "Over 1 ton of cocaine found floating in the Pacific Ocean",
+   "url": "https://www.cbsnews.com/news/cocaine-found-floating-pacific-ocean-mexico-navy-says/",
+   "source": "CBS News",
+   "published": "2026-12-28T11:27:10Z",
+   "summary": "The drugs were packed in around 40 bundles that were tied together and floating in water about 340 nautical miles from a port in Chiapas, officials said.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/28/b8509541-9902-412d-badf-026110f52a0e/thumbnail/1200x630g4/6323192aed8bc467b0dee3f3a9dd8ef9/cocaine-haddmnhwkaa9fyf.jpg"
   },
   {
    "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
@@ -145,19 +155,27 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+   "source": "BBC News",
+   "published": "2026-12-28T10:58:53Z",
+   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+  },
+  {
+   "title": "Weather, Hurricanes and Storms | Latest News & Updates",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GMXV4dG1uemVFQU4tR1liSktIVXRORUNuQkRUbnl1TTZGdmJqaUpMYlVHMmxad1otUDhrU0RmRURzWWxY",
+   "source": "AP News",
+   "published": "2026-12-28T11:28:09Z",
+   "summary": ""
+  },
+  {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
    "source": "BBC News",
    "published": "2026-12-28T10:28:26Z",
    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Weather, Hurricanes and Storms | Latest News & Updates",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GMXV4dG1uemVFQU4tR1liSktIVXRORUNuQkRUbnl1TTZGdmJqaUpMYlVHMmxad1otUDhrU0RmRURzWWxY",
-   "source": "AP News",
-   "published": "2026-12-28T11:09:04Z",
-   "summary": ""
   },
   {
    "title": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
@@ -176,27 +194,11 @@
    "image": "https://static.dw.com/image/76665723_6.jpg"
   },
   {
-   "title": "Mada Masr case puts press freedom on trial in Egypt",
-   "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
-   "source": "DW",
-   "published": "2026-12-28T10:07:00Z",
-   "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
-   "image": "https://static.dw.com/image/79736768_6.jpg"
-  },
-  {
    "title": "Africa News Reports | Latest News in Africa",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
    "source": "AP News",
    "published": "2026-12-28T10:33:21Z",
    "summary": ""
-  },
-  {
-   "title": "U.S. launches strikes against Cuba, Trump announces",
-   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-   "source": "CBS News",
-   "published": "2026-12-28T07:17:00Z",
-   "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/29440975-290b-4066-aec7-ef559973e656/thumbnail/1200x630/0fed0cc31dd71b277b352798256a0c55/gettyimages-2310972202.jpg"
   }
  ],
  "trump": [
@@ -221,6 +223,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
+   "title": "U.S. launches military strike on Cuba",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "source": "NBC News",
+   "published": "2026-12-28T07:24:25Z",
+   "summary": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg"
+  },
+  {
    "title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
    "url": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
    "source": "NBC News",
@@ -235,14 +245,6 @@
    "published": "2026-12-28T10:29:35Z",
    "summary": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living…",
    "image": "https://i.cbc.ca/ais/6fc580f8-2127-4f99-814b-5af8a0e3e8e2,1798455395681/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C23%2C4896%2C2754%29%3B"
-  },
-  {
-   "title": "U.S. launches military strike on Cuba",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
-   "source": "NBC News",
-   "published": "2026-12-28T07:24:25Z",
-   "summary": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg"
   },
   {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
@@ -391,6 +393,13 @@
  ],
  "saudi": [
   {
+   "title": "Saudi-led coalition rejects Houthi claims of Sanaa palace strike",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODNoRnBMR01wQzQ2NktzVGpsajMzazQ2cXdsMzBteXdCbW81VHZ0eHN4V085dTFOZmRyTjMxeWRUNkxNN1EySHpQNmxRaDBKYWhpREZXU3dzN2gwNlc1MTdMSUtXN2tvLWMwMU01RWphVk1BcWZCY1daX0FLRFRBRDM1MktYSjF2c3Z3UWt6d0tTcUp5RlVVeU5GYmE1TEREU1RCN3ZFVU1qOTVYNVVzbU14WlI4ZGFhb2ROSDBR",
+   "source": "Al Arabiya",
+   "published": "2026-12-28T11:06:00Z",
+   "summary": ""
+  },
+  {
    "title": "Coalition destroys drones targeting Saudi west, capital",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3RBVW1CQjI1QzhPQ0M5cUNjVXh0UVBhSHZiQURvR2pxemd2YmdvM1dTWkJtTU9VMEg5QVgyX2lRbXFHSF9HNWl0TlEwVXFZeVEtNXNBRlV0MFlzcVBCeEN5bExfckthLVptQWJPVXdlTjVYTERzZWVkdzBGVVZvX2FIWXVOMEZ0eWhKSU5YcUc3aWpKa3VDMlZlTGVXMkl3elE",
    "source": "Arab News",
@@ -440,20 +449,6 @@
    ]
   },
   {
-   "title": "Saudi Arabia intercepts two Houthi drones, coalition acts against four ships",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFdDdmhSMkE5ZXZtTk02NUFpZGh1RVpJaldnMTlZNjdhRFpXeWpSUUstTzM2STl3bXJKa09ldVRGOVJ3bFQxLWFVN0g0RGV2dXJKR0d2TVUwdG9YRVVZLW54dW9taUUtaWh1U1IxdjZSNG91SnZrQUh3ZC1PUkFQR1lES1pfa3dNZ1VfcnlrNU1GWTdLU2Rid2kwbHpRODNwekg4dmZPVEdCQXhzMjdFWFNFZmlaUEtUdkJfbnpFTzROcnlZOHJuWV81c0dsUdIB0wFBVV95cUxPQnpLdE9kckN6VnItZE92RTNjVy01dVdwRnRlRUZfeVQzb0liNFpsX2JCQUJmZXJENnVSM1N2Ty04X1A3UkNqRDZycmxFaWVWNDNHek1fNGdNQ3ZFOVV6RmhBRkhkb1FPelJNWGJZMi1jRTdOa01vZXRfeEhBVVNxT1F1VURRUmdOT3UzNFdLa3BFRUZ1a2JqWjV5dXN5UFhZY1dseFEyNC1pRTB3dU1DcGk5ek9qUlB1ZkNpZmJJazFUc3FIaFRtNTZIT1RfbTBjal9r",
-   "source": "Al Arabiya",
-   "published": "2026-12-27T10:06:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Footage shows Saudi-led coalition forces intercepting four ships accused",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEZ4RmgxdzJFNmlwS085cVNMcVM3UHg4b05PUHVmRWlQcDVraGd2TWRwcDlHQXpqT1MzYmdKUVVQYldaWE95RmRabnVtOGlsU0hxRktwMXVGb255cTc3THNUbktFeGVubDRpMy0xSTlLSGdybzVQOS1xdk81MGZQejVoZ1NfOHBFdzFhZjdYbjNDTEpMaEdIa1pQc29NVzJzMVM4YzlpbEpGT1MzUzA1aTVyNnNWS0dkZjBhVUoyVUtxZ9IBxwFBVV95cUxQdWI3MDFPaHlGa3UtTkpoX3Z3MWlYNGQ1TzU2QlJxVkpWRTA3em5vSVpTc1hUQ0NwVTJuTGhUcVBmTjAyaExtZEVmNWduWTdFd21NN0RnY01RN2Z1cUtfQjJ5MGNTc2JGcFpOZWtCVXFDb3Y1OXAtYnRrZWR5R3BaWTZQdWUzU2VrVEZPV0szbUdNc3RrdjFSbk5PSl9JSWxjeHJ0SUFrU0dwT2JiMnh0YzQwcXlBZXFRalVaMmYzdElMa2lZN0hv",
-   "source": "Al Arabiya",
-   "published": "2026-12-26T17:19:24Z",
-   "summary": ""
-  },
-  {
    "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East's four clubs",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZSUTdweUNKUDJIc2tCRjRtT3FQMlhZdmtsT1FoWldRM2tWb1MxeWNMZllhQUtlNGZyTWVteFNudno0eVNScjMtWVF6Ql9uMjlDV2NtTW54MkV2VW1Tc192Sk9INHhXV0RIcS1tOXpZMGZUeW1rVm9lMlpGbFgyYWRRb1diQjVianVoRg",
    "source": "Yahoo",
@@ -485,20 +480,23 @@
    "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
   },
   {
+   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "source": "ABC News",
+   "published": "2026-12-28T11:06:19Z",
+   "summary": "President Donald Trump says the U.S. launched airstrikes on Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
    "url": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
    "source": "NBC News",
    "published": "2026-12-28T11:07:04Z",
    "summary": "Following President Trump’s announcement that the U.S. military conducted strikes against Cuba, NBC News’ Jesse Kirsch spoke with Cuban Americans in Miami’s Little Havana about what they are feeling and how this impacts their hope for…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798456017637_nbc_spec_jki_couple_hopeful_261228_S3_1920x1080-fuje5m.jpg"
-  },
-  {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T11:06:19Z",
-   "summary": "President Donald Trump says the U.S. launched airstrikes on Cuba",
-   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
   },
   {
    "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
@@ -520,10 +518,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-28T10:31:57Z",
    "summary": "Reports that Cuba acquired Iranian and Russian drones have raised questions about Havana’s military capabilities and the potential threat to the US.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1098,w_1491/752620",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1098,w_1491/752620"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -609,6 +604,13 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmtYQnhiVzM3RHY0cmpZSzlycmJ3elR1aG85S2xFX2U3V3FCN21jOVFFek5SNkNCRU4wV3VQZmRrTmxydjVRbV9vSUZoMHZnOWJNajE3bmdxQlM3V194TC1ES1oyMGhiblBmemtmc3FHdDdsVU5kREs1dGt0YXFtdnBVR0xLZFlFYzRZdV9MbjdVMnhVZDd2TDZybEZFX2xCeWc",
    "source": "AP News",
    "published": "2026-12-16T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Leaders get increasingly blunt to Trump’s face at G20",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
+   "source": "CNN",
+   "published": "2026-12-15T08:00:00Z",
    "summary": ""
   },
   {
@@ -761,13 +763,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
-   "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI",
-   "source": "CNN",
-   "published": "2026-12-28T10:00:22Z",
-   "summary": ""
-  },
-  {
    "title": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanpyaTNDUTZzZHF4RTFvY05TVVdLeE9hclkzTDBDbXVuSHlpdkx2cHc4UUlXWnJ3bm9RVG5YQVpwOTFqWHY4RE1ZdGVjVXRSelBmdXdCd0E5elpkT3pJOEREXzZ4cE81VFBvZUh4a2s3WUVQX2xxYk54WXlmTUtENnpXc2UxX3MtSmhNWE1PNGFiQQ",
    "source": "Yahoo Finance Australia",
@@ -813,6 +808,17 @@
    "source": "Arab News",
    "published": "2026-12-28T01:46:40Z",
    "summary": ""
+  },
+  {
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+   "source": "BBC News",
+   "published": "2026-12-27T23:05:52Z",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "LEQEMBI® (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer’s Disease",
@@ -1535,9 +1541,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T11:17:30Z",
+ "hazardsAt": "2026-12-28T11:33:16Z",
  "warnings": [],
- "checked": "2026-12-28T11:17:30Z",
+ "checked": "2026-12-28T11:33:16Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
