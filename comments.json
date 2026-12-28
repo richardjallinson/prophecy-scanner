@@ -1,48 +1,53 @@
 {
- "at": "2026-12-27T23:52:54Z",
+ "at": "2026-12-28T11:52:37Z",
  "tabs": {
-  "israel": "Police say dozens of minors were among those arrested at the pro-Netanyahu riots. The new government is spending its first weeks holding the streets, not drafting agreements.",
-  "world": "",
-  "trump": "Trump is pressing Israel's new prime minister to normalize with Syria while warning Iran. Daniel 8:25 speaks of one who \"by peace shall destroy many\".",
-  "iran": "A letter offering direct talks within days reportedly went unanswered in Tehran. The report rests on unnamed sources and one US official disputes it, so it stays unconfirmed.",
+  "israel": "Reservists say they are collapsing under longer call-ups while yeshiva students win exemptions. A government still holding its own ranks together is in no position to sign for many.",
+  "world": "Slovakia's prime minister sat with Putin in the Kremlin, a rare visit by an EU leader. Europe does not speak with one voice toward Moscow, and the king of the north takes note (Daniel 11:40).",
+  "trump": "Trump announced the strikes on Cuba himself and named the target as its drone and missile program. Daniel 11:38 speaks of one who shall \"honour the God of forces\".",
+  "iran": "Washington wrote early this month offering talks to head off escalation. The Times of Israel now reports Tehran confirms the offer and refuses to meet directly. No settlement is on the table.",
   "saudi": "",
   "temple": "",
-  "ruchina": "",
-  "ai": "Curbs on China's access to advanced AI chips will become law without a presidential signature. The race for computing power is now being fought in statute as well as in the labs.",
-  "cuba": "Dominican authorities stopped more than 250,000 litres of diesel bound for Cuba. The island is being squeezed without a shot fired.",
+  "ruchina": "Trump called Taiwan part of China while letting chip curbs become law without his name on them. Taipei has rejected his reported remarks. The kings of the east gain ground without firing a shot.",
+  "ai": "Singapore has charged Megaspeed over servers full of Nvidia chips allegedly moved where they were not allowed to go. The race for computing power now runs through the courts.",
+  "cuba": "Airstrikes hit Havana, and Trump says no more are planned. A strike is not a seizure. Revelation 6:2 speaks of one who \"went forth conquering, and to conquer\", and nothing has been taken yet.",
   "g7": "",
-  "turkey": "Washington now wants Israel and Damascus at peace. A deal with Syria would widen the circle around Israel. That is the pathway, not the covenant."
+  "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
+   "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550"
+  },
+  "world": {
+   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887"
   },
   "trump": {
-   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/american-politics/article-919532"
-  },
-  "turkey": {
-   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/american-politics/article-919532"
+   "title": "U.S. launches military strike on Cuba",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
   },
   "iran": {
-   "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response/"
+   "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days"
+  },
+  "ruchina": {
+   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+   "source": "Sky News",
+   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
   },
   "ai": {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
   },
   "cuba": {
-   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338"
+   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
   }
  }
 }
