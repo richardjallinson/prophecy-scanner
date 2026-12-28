@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:36:33Z",
+ "updated": "2026-12-28T07:52:13Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -32,6 +32,13 @@
    "published": "2026-12-28T07:06:40Z",
    "summary": "The economic conditions that drove Iranians onto the streets last December have deteriorated considerably over the past year. Can the Islamic Republic survive another uprising?",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2000,w_3000/752580"
+  },
+  {
+   "title": "Iran condemns US attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUS03VWlkajZjVWg0UXBCMGQtbkk5aXVTbDlZQXVPUFFBczNUS1RDM1ZKMHFsaFNCU21JaGFDT2xlYUxEdDl0aVJiSjdSTHB4TlhsNFoybW9sbnZ4T3pPY2UxVmw2XzNrcTdDTXlnUHR2RllaZElkTVo3ZVBNOHZpU3VxUQ",
+   "source": "Times of Israel",
+   "published": "2026-12-28T07:50:04Z",
+   "summary": ""
   },
   {
    "title": "Ukraine strikes Russia with domestically produced ballistic missiles for first time",
@@ -96,41 +103,20 @@
     "Times of Israel",
     "Ynet"
    ]
-  },
-  {
-   "title": "Eisenkot seen as more unifying leader than Netanyahu, Annual Social Tension Index reveals - poll",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T02:04:29Z",
-   "summary": "The survey also revealed that the majority of responsibility for Israel's social crisis is placed at the feet of politicians, with 95% of respondents attributing responsibility to them.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5309,w_7960/752566"
   }
  ],
  "world": [
   {
-   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-   "source": "NPR",
-   "published": "2026-12-28T06:31:56Z",
-   "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg",
+   "title": "U.S. launches military strike on Cuba",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "source": "NBC News",
+   "published": "2026-12-28T07:24:25Z",
+   "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
     "CBS News",
-    "NBC News",
-    "BBC News"
-   ]
-  },
-  {
-   "title": "U.S. launches strikes against Cuba, Trump announces",
-   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-   "source": "CBS News",
-   "published": "2026-12-28T07:35:40Z",
-   "summary": "The strikes were launched following weeks of anticipated action from the Trump administration.",
-   "also": [
-    "NBC News",
     "CNN"
-   ],
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/d2cf8f05-9c0a-48a0-9f71-0f3c0c88a2ee/thumbnail/1200x630/38d0d43784b5b6c72c97e5f701fbe32a/gettyimages-2258492785.jpg"
+   ]
   },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -150,6 +136,19 @@
    "source": "Politico",
    "published": "2026-12-28T07:35:27Z",
    "summary": ""
+  },
+  {
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "source": "NPR",
+   "published": "2026-12-28T06:31:56Z",
+   "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg",
+   "also": [
+    "CBS News",
+    "NBC News",
+    "BBC News"
+   ]
   },
   {
    "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
@@ -213,7 +212,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
     "Sky News",
-    "AP News",
     "CBC News",
     "NBC News"
    ]
@@ -227,10 +225,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
-   "title": "US launches strike on Cuba, Trump says",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw",
-   "source": "CNN",
-   "published": "2026-12-28T07:15:38Z",
+   "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU",
+   "source": "AP News",
+   "published": "2026-12-28T07:43:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump announces 'precision' strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGtFaWJ2M0lkb2tqV3ZLcTRIcU56ZHJlMWVuMm9QVWNpV042S3JXenZ6WDkyLWdhaXhoZ1RtZWlVeHhSMWpQcHpvc0xNWm1zOHc3S2l6clVLRTFYOTB1eGc3Y3hIRWdhY0JzQkdTY2ZGRnBiVDgwV3QzMENrMlRvMi1raDJjVzA",
+   "source": "Politico",
+   "published": "2026-12-28T07:35:00Z",
    "summary": ""
   },
   {
@@ -321,10 +326,24 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2000,w_3000/752580"
   },
   {
+   "title": "Iran condemns US attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUS03VWlkajZjVWg0UXBCMGQtbkk5aXVTbDlZQXVPUFFBczNUS1RDM1ZKMHFsaFNCU21JaGFDT2xlYUxEdDl0aVJiSjdSTHB4TlhsNFoybW9sbnZ4T3pPY2UxVmw2XzNrcTdDTXlnUHR2RllaZElkTVo3ZVBNOHZpU3VxUQ",
+   "source": "Times of Israel",
+   "published": "2026-12-28T07:50:04Z",
+   "summary": ""
+  },
+  {
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkhlMVBncDZDU2huUUlGOS0zYnlCS1RfZmg5TDYyY0ZuXzlpd0hfRVFyT3g5MkItSW1hVkJ3VFU4UmNZR0RVaXg1bmZ3QXo4RDBPclUwb2ttR3E3ZjBiN0x3S3BOc1JPRUo0WHR5WTRXZ0ZubVRfX1oyRzI5UnY1Qm5ZZlNiQQ",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-28T05:31:00Z",
+   "summary": ""
+  },
+  {
+   "title": "‘Absolutely Not on the Table’: Iran Draws Red Line on Enriched Uranium Transfer as Trump Threatens More Strikes — Crypto Bettors Track Odds of a Deal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSld1UE41MDBFOWxtODNfSzlsSkpGQjBFZGxqUjJLRkhiRUpRajhWMUgwcnlWb21DTjNWakk4WVdCU2JDR05jaTYxVjZ0UF93SFFOcTFncTIyVEE3T01McWtiTHZTUjNvYzE5OVJDSTkyWU9XZUQ2UVppN3dRUkwxQk9NZkxXLXVDM0pOZm1nTm9PRlVQNnc",
+   "source": "Yahoo",
+   "published": "2026-12-28T04:48:00Z",
    "summary": ""
   },
   {
@@ -342,29 +361,19 @@
    "summary": ""
   },
   {
-   "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn",
-   "source": "Times of Israel",
-   "published": "2026-12-27T20:57:20Z",
-   "summary": ""
-  },
-  {
-   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919523",
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "url": "https://www.jpost.com/american-politics/article-919532",
    "source": "Jerusalem Post",
-   "published": "2026-12-27T18:45:15Z",
-   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
+   "published": "2026-12-27T20:52:20Z",
+   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
-   "title": "Report: Air Force Unprepared for Iran Bombing Campaign",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVNwTW1wd1g3VlhjbjNabmQ3QzIzNWlBUHB2THpxZHBIbGd3TW1haWN2TUJtRlNqbXFoTEZRN0dEb0pMVUREQ2FKNWo4Sk1RcjQwVmZWUGx0V2FnVXpaN0NlWjVvSVpDWnhiWXpVVUgzdDc0QUtFOFdZenVjWnNWeWh4N1dRWjJRaFdtWXphWC0taWFTNnM4",
-   "source": "Yahoo",
-   "published": "2026-12-27T18:12:44Z",
-   "summary": "",
-   "also": [
-    "Yahoo News"
-   ]
+   "title": "US asked Iran for direct talks, says senior Iranian official",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpnY3oyZjJyMllwSkg4cDdMTE5zbFBxSVFTcjN1dk5maEZweGhlOGtGZndjckxBUXk0WHp1ZzEwVFdicWJJZ210LWtmV2UwcUtwYUEwdnR2MzJ3VTNyVzF6R3habVdEYUtaVHBsRWdjenZPRzhacF9CREdCVmtoRDJFQ21FS3J6VXNwS2NKSC1IZFRUOWpHbWc5ZWxjUXBLdDBfeGdaOA",
+   "source": "Arab News",
+   "published": "2026-12-27T20:02:27Z",
+   "summary": ""
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -374,26 +383,18 @@
    "summary": ""
   },
   {
+   "title": "Secret Study Finds Air Force Was Unprepared For Iran War: NYT",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qd0lGOWFXYlIzYVdlS3BjUWNadlQ4NHZZbWFTMjBrNDkxTl92SURKS1I5TXd2X3lKd2kxbkhVVVl6UExIaGg0NmtwNTZDeVc1S3hzbmZwczVyM1NTYU9OMl9FYWlfU3dzb0lmeWNsdld2MVlFZjk4cQ",
+   "source": "Yahoo News",
+   "published": "2026-12-27T16:53:20Z",
+   "summary": ""
+  },
+  {
    "title": "Iran prioritizes military spending as war squeezes finances",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzIzN2xTXy1EbzRKWHczbDcwSFBSbEpvN1l3VDV1bUtsZE9qX09POEhicFRWRlFDOXRwSHFrOVhuY055aWZBY29TYnRJVHkzYXBWYTRrRl96MExwNHVXVEFxNE9tc2JKdm5BM2wzckM4OUIydkYwRjR6TnlQdUdQWlNaWmFuUWN2a2RwYXg1WU03M2hxZm9uaS1BYUE3RE01b1NsTkpObXVvOEtwcmpKYU5kTEtnVEdO0gG-AUFVX3lxTFAzcks5dWVpSlMyNnJYUERVbUp4UkZrOTVKbVhjeW9qc2tJWjlrMkowQkRMU2xRUmtGeWpjZHFjZFpTdVRxX09WMmE5U3hLMzVRNmRVMmYwb3Y3bUViWkNOeW4tdWkweWhkQ1QwQ2VKaHgzT1pueXlvNFk2OEpfRzFvT05vYU9UaXA0YzhLX0IxLUtLeGQ2OE1LWUVHWTNNYm9EWVRrSFFzLUpZT3V3ZUF4UjdVMG5FUWFtclFDVkE",
    "source": "Al Arabiya",
    "published": "2026-12-27T12:36:00Z",
    "summary": ""
-  },
-  {
-   "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3RCRlU2dE1DdzdiM0x6YVR6MGNERS1YdUhheURoOFdPbm1WUVpYeDNoWnNyVDRyc1JNT2ZmZ2RORTY1S2NuX3VYVXhuYVdRY2ZadlpiTERfSmlJOXFVZ0ZmQ3dHN2tkeTBhZ1E1cWRHcUNvbnh6OGVjMlAwbmk0azlFSTFHQ3FPZmhF",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-26T10:58:12Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran: Victims without justice one year after protests",
-   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-   "source": "DW",
-   "published": "2026-12-26T07:40:00Z",
-   "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-   "image": "https://static.dw.com/image/75869372_6.jpg"
   }
  ],
  "saudi": [
@@ -403,6 +404,14 @@
    "source": "Arab News",
    "published": "2026-12-27T22:53:55Z",
    "summary": ""
+  },
+  {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "url": "https://www.jpost.com/american-politics/article-919532",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T20:52:20Z",
+   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
    "title": "Saudi Arabia accused of deadly strike on Yemen market as 11 killed, 21 wounded",
@@ -418,14 +427,6 @@
    "source": "Arab News",
    "published": "2026-12-27T15:04:34Z",
    "summary": ""
-  },
-  {
-   "title": "Palestinian authors push back against union's accusations of normalization over Hebrew translation",
-   "url": "https://www.jpost.com/middle-east/article-919495",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T13:31:55Z",
-   "summary": "Palestinian authors challenged their union's characterization of Hebrew translations as cultural normalization with Israel, with one writer announcing his permanent resignation.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752555"
   },
   {
    "title": "Saudi Arabia’s $6m Six Kings Slam has never been more indefensible",
@@ -497,29 +498,16 @@
    ]
   },
   {
-   "title": "U.S. launches strikes against Cuba, Trump announces",
-   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-   "source": "CBS News",
-   "published": "2026-12-28T07:35:40Z",
-   "summary": "The strikes were launched following weeks of anticipated action from the Trump administration.",
-   "also": [
-    "NBC News",
-    "Times of Israel",
-    "Al Arabiya",
-    "CNN"
-   ],
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/d2cf8f05-9c0a-48a0-9f71-0f3c0c88a2ee/thumbnail/1200x630/38d0d43784b5b6c72c97e5f701fbe32a/gettyimages-2258492785.jpg"
-  },
-  {
-   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919395",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T10:43:15Z",
-   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410",
+   "title": "U.S. launches military strike on Cuba",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "source": "NBC News",
+   "published": "2026-12-28T07:24:25Z",
+   "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
     "CBS News",
-    "Politico"
+    "Politico",
+    "CNN"
    ]
   },
   {
@@ -529,6 +517,18 @@
    "published": "2026-12-28T07:16:43Z",
    "summary": "\"The United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,\" the president said.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
+  },
+  {
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "source": "NPR",
+   "published": "2026-12-27T21:12:10Z",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy…",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+   "also": [
+    "Yahoo",
+    "Politico"
+   ]
   },
   {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
@@ -546,17 +546,6 @@
    "summary": ""
   },
   {
-   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-   "source": "NPR",
-   "published": "2026-12-27T21:12:10Z",
-   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
-   "also": [
-    "NBC News"
-   ]
-  },
-  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
    "source": "BBC News",
@@ -568,19 +557,19 @@
    ]
   },
   {
+   "title": "US President Donald Trump tells Fox News the US has a chance to “free Cuba,”",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlRPU1RGaGdfQmFMUXFBZ0ExYkIzejV3R1phTEUyZGdmTXl2ZnJya1NrSUNhYlFBU09BN0tuQ2ktRXNTRVRrZlVwQ1h0aEZXS3RBV0wyS1N3SnJoWTFieElLLXBBZk5RalF3dlVqdXliMDd6N3RZMXJjUWZRNGFjQlB1dUJ5ejZNR3ZKcG9JaVhwVzRkNmY4M0s0YV9zNU1PV0QwQmFIZWtFUkc5SzRhdldKLUdLekxwRXdUYTNRLWxiOVMxelHSAcsBQVVfeXFMTlF6SWlBVFVSR2hVVUJlZXdJRzhMS0hhODk0eGgzVGNlMk1VQkJNQ0V3aF9iZDhEbzBmZFJWdkxYTXA4aHVkenVtN1ZpVHlxeENCeHREcHVMN2lrTnVJUVY1TTV4aTZKUWxMaVJ3ejlmR3FHT0lEclFqN2ZsVEstTjgxRkR4RVpGMjZ1YVJoSjlRQ2paeTZvaG9iNmw3XzJ0cXlYempPbGtBTENEaWN1T0EzOF9NRG5VOTFZVVYtbzNVSzctenJycHZRWkE",
+   "source": "Al Arabiya",
+   "published": "2026-12-27T22:50:14Z",
+   "summary": ""
+  },
+  {
    "title": "What are the Trump administration's goals with Cuba?",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
    "source": "NPR",
    "published": "2026-12-27T22:01:22Z",
    "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "As Cuba faces growing hardship, local tour leader rallies relief effort",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlNqV1VYUFQ3ejB2TXlPbTBjMnVONlRXd29jMndSSlFab3oxMTBkLThYcWtvZl8tazNGazQ3eENBTFpKS3E5OTJfbk9ZbVhVVVh5UVlpcGNsY2hvbHV5SFNJaGZ4Qk9XVTZZdERiT1JVVDE1VDcxZTVjTDFYU2hWX0NPTEExc3hVYU0wOVAtMUxtclpiN0pZM3hybnlMb25jZjZhMWE4c0VIXzI3N1VFaEU2QQ",
-   "source": "The Pittsburgh Jewish Chronicle",
-   "published": "2026-12-27T12:57:36Z",
-   "summary": ""
   }
  ],
  "g7": [
@@ -624,7 +613,7 @@
    "url": "https://www.jpost.com/american-politics/article-919532",
    "source": "Jerusalem Post",
    "published": "2026-12-27T20:52:20Z",
-   "summary": "Trump pressed Israel's new prime minister to normalize relations with Syria and warned Iran again as tensions rise.",
+   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
@@ -648,14 +637,6 @@
    "published": "2026-12-27T20:52:07Z",
    "summary": "The legislative package would target criminal organizations' financial infrastructure, increase penalties for weapons offenses, and expand police surveillance powers.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3514,w_5271/751340"
-  },
-  {
-   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919523",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T18:45:15Z",
-   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -803,7 +784,8 @@
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
-    "Sky News"
+    "Sky News",
+    "Yahoo! Finance Canada"
    ]
   },
   {
@@ -836,8 +818,8 @@
   },
   {
    "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS2VtQUYyN1QyVnp5Zml5cnhkcXdXNHF0eUV1QUZyencwWlV0bDNKWHNJQkdNQV84SkZaSEtTZ2Z1VFltS1J3UzZDV18ya3dweUR3eTFtQ19pMVBWNldaYlk0Um9saEtHYlI3MG9SdzQwVk11anVYNlVMNURnWmtPbEtsVF8xUQ",
-   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUU9MQk1aQ3d2aUdRam1nb0FtS1NIMFFHSUdGN3dPcV9tcVB3dHp1MGl4OTJKUWxMUVNrLWFCZXZYRjJma19jOGdyNmVBRkFZaFFuLUhTandRX1V2cExqeDlLOS1tVVZ3NXg1aFpXWElUWXhPQU9lR1ZfNnhKZXhmcVlZekt3dw",
+   "source": "Yahoo Finance Australia",
    "published": "2026-12-28T05:50:00Z",
    "summary": ""
   },
@@ -845,7 +827,7 @@
    "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E",
    "source": "AP News",
-   "published": "2026-12-28T04:04:00Z",
+   "published": "2026-12-28T05:26:00Z",
    "summary": ""
   },
   {
@@ -853,13 +835,6 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw",
    "source": "Yahoo Finance",
    "published": "2026-12-28T02:28:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSHJxSmxFSmN0VUNXV0lLMzFscGtLZFJ6TnNtLWQwTDloc1VqWVBUWVI5RXFaOHFPV1JGbWhVTTc5U3JnZmFNbWwyUVp2SzZsNE1QY0dEUmtNZUxrR0pzYXBLSVY2a2t3R0FmeDBpa1oxQjVfMXZYZDRoMHkwSi1ULVhPSEFPTWRQWHc",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-27T23:04:09Z",
    "summary": ""
   },
   {
@@ -882,6 +857,14 @@
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
    "summary": ""
+  },
+  {
+   "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "source": "NBC News",
+   "published": "2026-12-25T20:06:18Z",
+   "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   }
  ],
  "images": {
@@ -1498,9 +1481,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T07:36:33Z",
+ "hazardsAt": "2026-12-28T07:52:13Z",
  "warnings": [],
- "checked": "2026-12-28T07:36:33Z",
+ "checked": "2026-12-28T07:52:13Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
