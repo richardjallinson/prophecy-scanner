@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:40:28Z",
+ "updated": "2026-12-28T03:56:10Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -392,19 +392,6 @@
  ],
  "saudi": [
   {
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-   "source": "BBC News",
-   "published": "2026-12-27T12:01:12Z",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-   "also": [
-    "AP News",
-    "CNN",
-    "Al Arabiya"
-   ]
-  },
-  {
    "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
    "url": "https://www.jpost.com/american-politics/article-919532",
    "source": "Jerusalem Post",
@@ -433,6 +420,19 @@
    "source": "Yahoo",
    "published": "2026-12-27T13:52:21Z",
    "summary": ""
+  },
+  {
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+   "source": "BBC News",
+   "published": "2026-12-27T12:01:12Z",
+   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+   "also": [
+    "CNN",
+    "AP News",
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Saudi Arabia intercepts two Houthi drones, coalition acts against four ships",
@@ -499,6 +499,7 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
    "also": [
     "CBS News",
+    "Yahoo",
     "Politico"
    ]
   },
@@ -511,7 +512,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg",
    "also": [
     "CBS News",
-    "Yahoo",
     "Jerusalem Post"
    ]
   },
@@ -697,6 +697,13 @@
    ]
   },
   {
+   "title": "Singapore Shares Edge Lower as US-China Chip Export Curbs Weigh on Sentiment",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTBVYXJRVDdPQWRlZ3hIMnFhOU10d09YaUlnTFB2dlVsVWY3bGRtVmNKdElDRXp3QzRvb1k3cllSczdhSWhNdnRmVlZHMTk4T25ZNUxpLWpMNmhBUU84ZDh4b1pPY2owLUtURllkTEcxeDFjbU9iYkNjUU5Oc05IZjBzZnR3QQ",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-28T02:46:00Z",
+   "summary": ""
+  },
+  {
    "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw",
    "source": "Yahoo Finance",
@@ -725,7 +732,7 @@
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T19:15:51Z",
+   "published": "2026-12-27T18:15:47Z",
    "summary": ""
   },
   {
@@ -794,14 +801,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
   },
   {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "source": "BBC News",
-   "published": "2026-12-28T03:37:58Z",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
-  },
-  {
    "title": "Trump refuses to sign 'ridiculous' AI chip export bill - but it will become law anyway",
    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
    "source": "Sky News",
@@ -814,6 +813,14 @@
     "Yahoo! Finance Canada",
     "BBC News"
    ]
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "source": "BBC News",
+   "published": "2026-12-28T03:37:58Z",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
   },
   {
    "title": "Study finds a quarter of before-and-after plastic surgery social media photos edited with AI",
@@ -842,6 +849,13 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-27T13:59:40Z",
+   "summary": ""
+  },
+  {
+   "title": "Slovenia on AI’s Travel Radar: New Study Reveals Strong Destination Visibility",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV25Idl9fOGs3NllranFnbmY2UmdNQ1pmc3BCTjVsMU84eTg5WmNLV0FuQ2JYMGlOcnlkdXdObmtOWmN3MVJLWnE2REYzRndyN1FCRjhzajAyb1ZRVTg4T1YyZU5WNjVFQlNSTzRtNEowdmRmYXNwU0JNNkZUNFJSZTV0czdWQQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-27T11:11:00Z",
    "summary": ""
   },
   {
@@ -875,13 +889,6 @@
    "also": [
     "CNN"
    ]
-  },
-  {
-   "title": "AI toys for kids that can discuss adult content raise concerns among Colorado consumer advocates",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmZpZkd5NzRDckxfNUFLQ0RVSm1rUW15RkVtT0lvZkM2RXlHRDVBQjlVei1NLUs2MFBXc2piSnhnb0M1RmVlbkdiQ0RvRnFBMkZMdHY0NWstR0ZPS1FnNkRyLTFTR1pITjNld0FKQjl0R01yQVpudjhJSUd0alNqUkhLS3ctYVJQTU5GaW1yazhwb0pOdXpZUQ",
-   "source": "CBS News",
-   "published": "2026-12-25T19:36:20Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1511,9 +1518,9 @@
    "source": "DW (live)"
   }
  ],
- "hazardsAt": "2026-12-28T03:40:28Z",
+ "hazardsAt": "2026-12-28T03:56:10Z",
  "warnings": [],
- "checked": "2026-12-28T03:40:28Z",
+ "checked": "2026-12-28T03:56:10Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
