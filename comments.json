@@ -1,53 +1,53 @@
 {
- "at": "2026-12-28T11:52:37Z",
+ "at": "2026-12-28T23:52:45Z",
  "tabs": {
-  "israel": "Reservists say they are collapsing under longer call-ups while yeshiva students win exemptions. A government still holding its own ranks together is in no position to sign for many.",
-  "world": "Slovakia's prime minister sat with Putin in the Kremlin, a rare visit by an EU leader. Europe does not speak with one voice toward Moscow, and the king of the north takes note (Daniel 11:40).",
-  "trump": "Trump announced the strikes on Cuba himself and named the target as its drone and missile program. Daniel 11:38 speaks of one who shall \"honour the God of forces\".",
-  "iran": "Washington wrote early this month offering talks to head off escalation. The Times of Israel now reports Tehran confirms the offer and refuses to meet directly. No settlement is on the table.",
-  "saudi": "",
+  "israel": "",
+  "world": "A Russian cruise missile crossed into Finland, and Putin now calls it a technical fault. An apology costs Moscow little while NATO's newest border stays on edge.",
+  "trump": "",
+  "iran": "Two tankers were hit by projectiles near Oman on their way through Hormuz. Tehran has turned down direct talks, and the shipping lane is still where the pressure lands.",
+  "saudi": "A Houthi-run outlet says a Saudi attack on Mocha killed at least 10; the claim is unconfirmed. The kingdom is fighting on its southern flank while Washington presses it toward Israel.",
   "temple": "",
-  "ruchina": "Trump called Taiwan part of China while letting chip curbs become law without his name on them. Taipei has rejected his reported remarks. The kings of the east gain ground without firing a shot.",
-  "ai": "Singapore has charged Megaspeed over servers full of Nvidia chips allegedly moved where they were not allowed to go. The race for computing power now runs through the courts.",
-  "cuba": "Airstrikes hit Havana, and Trump says no more are planned. A strike is not a seizure. Revelation 6:2 speaks of one who \"went forth conquering, and to conquer\", and nothing has been taken yet.",
+  "ruchina": "The Pentagon has taken Chinese memory-chip maker CXMT off its list of military companies, a day after chip export limits became law unsigned. Beijing keeps gaining ground in the chip fight without giving any.",
+  "ai": "Israel's army now has a whole branch built around robots and AI, and it is planning combat units that act on their own. Revelation 13:15 speaks of an image given life that could cause men to be killed.",
+  "cuba": "The BBC calls it a limited strike with no clear next step, and Russia has asked the Security Council to meet. Nothing on the island has changed hands.",
   "g7": "",
-  "turkey": ""
+  "turkey": "Damascus is said to be asking Israel for direct talks on a security deal, while its foreign minister calls the Abraham Accords nowhere near. A border arrangement is one thing. Normalization is another, and Syria says it is far from that."
  },
  "links": {
-  "israel": {
-   "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550"
-  },
-  "world": {
-   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887"
-  },
-  "trump": {
-   "title": "U.S. launches military strike on Cuba",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+  "turkey": {
+   "title": "Syria said to message Israel, seeking direct talks on security deal",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/syria-said-to-message-israel-seeking-direct-talks-on-security-deal"
   },
   "iran": {
-   "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days"
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919633"
   },
-  "ruchina": {
-   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-   "source": "Sky News",
-   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+  "saudi": {
+   "title": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919634"
   },
-  "ai": {
-   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+  "world": {
+   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
   },
   "cuba": {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo"
+  },
+  "ai": {
+   "title": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/"
+  },
+  "ruchina": {
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-919630"
   }
  }
 }
