@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:23:31Z",
+ "updated": "2026-12-28T08:39:13Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -102,14 +102,26 @@
  ],
  "world": [
   {
-   "title": "U.S. launches military strike on Cuba",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
-   "source": "NBC News",
-   "published": "2026-12-28T07:24:25Z",
-   "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "source": "NPR",
+   "published": "2026-12-28T08:20:42Z",
+   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
    "also": [
-    "CBS News"
+    "CBS News",
+    "ABC News"
+   ]
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "source": "BBC News",
+   "published": "2026-12-28T08:29:23Z",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "also": [
+    "CBC News"
    ]
   },
   {
@@ -124,18 +136,10 @@
    ]
   },
   {
-   "title": "Trump says US has launched strikes on Cuba's drone and missile program",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T08:16:56Z",
-   "summary": "President Donald Trump says the U.S. has launched strikes to “eliminate” Cuba’s drone and missile program",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
-  },
-  {
    "title": "Politics: Latest and breaking political news today",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
    "source": "Politico",
-   "published": "2026-12-28T08:15:33Z",
+   "published": "2026-12-28T08:33:36Z",
    "summary": ""
   },
   {
@@ -146,23 +150,20 @@
    "summary": ""
   },
   {
+   "title": "U.S. launches military strike on Cuba",
+   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "source": "NBC News",
+   "published": "2026-12-28T07:24:25Z",
+   "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg"
+  },
+  {
    "title": "Japan executes man who stabbed 19 people in a care home",
    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
    "source": "BBC News",
    "published": "2026-12-28T07:15:27Z",
    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "source": "BBC News",
-   "published": "2026-12-28T07:07:03Z",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "also": [
-    "CBC News"
-   ]
   },
   {
    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -193,20 +194,20 @@
    "image": "https://i.cbc.ca/ais/343cfba6-001f-4162-81ab-a3de478f1f00,1798422809984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C3744%2C2106%29%3B"
   },
   {
-   "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-   "source": "NPR",
-   "published": "2026-12-27T22:01:16Z",
-   "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
    "title": "Serbia's student movement declares victory in presidential election",
    "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
    "source": "DW",
    "published": "2026-12-27T20:31:00Z",
    "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
    "image": "https://static.dw.com/image/80302217_6.jpg"
+  },
+  {
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+   "source": "DW",
+   "published": "2026-12-27T10:53:00Z",
+   "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+   "image": "https://static.dw.com/image/77072079_6.jpg"
   }
  ],
  "trump": [
@@ -214,7 +215,7 @@
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "source": "BBC News",
-   "published": "2026-12-28T07:07:03Z",
+   "published": "2026-12-28T08:29:23Z",
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
@@ -232,17 +233,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
+   "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y",
+   "source": "AP News",
+   "published": "2026-12-28T08:29:00Z",
+   "summary": ""
+  },
+  {
    "title": "Live updates: Trump says US has launched strikes on Cuba’s drone and missile program",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLU9nU1BqcWRzbXgxR2h0c0hCUFA0blRGeHdlWGdPNTJ6Qk0wX1JDWExCcXZxNkMwSE1SSW92UmJyUW1BYk1Hc3FTQWYzOEM1d1M4U0Q3eWJLOU56cFZuY3MzZzlsTzVwVHdEYzNCNnd2Y3Z3WHJaRWlNVUtYSzlRc2ttVQ",
    "source": "AP News",
    "published": "2026-12-28T08:03:17Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU",
-   "source": "AP News",
-   "published": "2026-12-28T07:55:00Z",
    "summary": ""
   },
   {
@@ -368,19 +369,19 @@
    "summary": ""
   },
   {
-   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
-   "url": "https://www.jpost.com/american-politics/article-919532",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T20:52:20Z",
-   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
-  },
-  {
    "title": "US asked Iran for direct talks, says senior Iranian official",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpnY3oyZjJyMllwSkg4cDdMTE5zbFBxSVFTcjN1dk5maEZweGhlOGtGZndjckxBUXk0WHp1ZzEwVFdicWJJZ210LWtmV2UwcUtwYUEwdnR2MzJ3VTNyVzF6R3habVdEYUtaVHBsRWdjenZPRzhacF9CREdCVmtoRDJFQ21FS3J6VXNwS2NKSC1IZFRUOWpHbWc5ZWxjUXBLdDBfeGdaOA",
    "source": "Arab News",
    "published": "2026-12-27T20:02:27Z",
    "summary": ""
+  },
+  {
+   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919523",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T18:45:15Z",
+   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -413,14 +414,6 @@
    "summary": ""
   },
   {
-   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
-   "url": "https://www.jpost.com/american-politics/article-919532",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T20:52:20Z",
-   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
-  },
-  {
    "title": "Saudi Arabia accused of deadly strike on Yemen market as 11 killed, 21 wounded",
    "url": "https://www.jpost.com/middle-east/article-919508",
    "source": "Jerusalem Post",
@@ -434,6 +427,14 @@
    "source": "Arab News",
    "published": "2026-12-27T15:04:34Z",
    "summary": ""
+  },
+  {
+   "title": "Palestinian authors push back against union's accusations of normalization over Hebrew translation",
+   "url": "https://www.jpost.com/middle-east/article-919495",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T13:31:55Z",
+   "summary": "Palestinian authors challenged their union's characterization of Hebrew translations as cultural normalization with Israel, with one writer announcing his permanent resignation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752555"
   },
   {
    "title": "Saudi Arabia’s $6m Six Kings Slam has never been more indefensible",
@@ -511,16 +512,17 @@
    ]
   },
   {
-   "title": "Trump says US has launched strikes on Cuba's drone and missile program",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T08:16:56Z",
-   "summary": "President Donald Trump says the U.S. has launched strikes to “eliminate” Cuba’s drone and missile program",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "source": "NPR",
+   "published": "2026-12-28T08:20:42Z",
+   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
    "also": [
+    "CBS News",
+    "ABC News",
     "AP News",
-    "Yahoo News",
-    "Yahoo"
+    "Politico"
    ]
   },
   {
@@ -532,9 +534,16 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
     "CBS News",
-    "Politico",
     "CNN"
    ]
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "source": "BBC News",
+   "published": "2026-12-26T17:10:46Z",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
   },
   {
    "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
@@ -545,16 +554,11 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
   },
   {
-   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-   "source": "NPR",
-   "published": "2026-12-27T21:12:10Z",
-   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
-   "also": [
-    "Yahoo",
-    "Politico"
-   ]
+   "title": "Iran condemns US attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUS03VWlkajZjVWg0UXBCMGQtbkk5aXVTbDlZQXVPUFFBczNUS1RDM1ZKMHFsaFNCU21JaGFDT2xlYUxEdDl0aVJiSjdSTHB4TlhsNFoybW9sbnZ4T3pPY2UxVmw2XzNrcTdDTXlnUHR2RllaZElkTVo3ZVBNOHZpU3VxUQ",
+   "source": "Times of Israel",
+   "published": "2026-12-28T07:50:04Z",
+   "summary": ""
   },
   {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
@@ -565,30 +569,20 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
   },
   {
-   "title": "From Havana to Tehran: How military action in Cuba could test US resolve - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919395",
-   "source": "Jerusalem Post",
-   "published": "2026-12-26T10:43:15Z",
-   "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/739410"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "source": "BBC News",
-   "published": "2026-12-26T17:10:46Z",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "title": "Trump says US has 'chance to free Cuba,' warns of missiles and drones",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZy1uUzZ2UWJyN0FqTHNoc0MxMER4bGdXeU96X0M1SVZZanVpNkQ1YVJsQlo2TUEzTjQ1VU9CMHBzQXQ2ZHJpa0pid3ZkU2lsTERfV04wSWRsVGxhRDg3Y2pULTREMVVqb212Yko2eEhkQ04zVWw1Ml8wT3U2M2Y3dUpZd3Atdw",
+   "source": "Yahoo",
+   "published": "2026-12-28T00:33:00Z",
+   "summary": "",
    "also": [
-    "AP News",
-    "Arab News"
+    "Al Arabiya"
    ]
   },
   {
-   "title": "US President Donald Trump tells Fox News the US has a chance to “free Cuba,”",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlRPU1RGaGdfQmFMUXFBZ0ExYkIzejV3R1phTEUyZGdmTXl2ZnJya1NrSUNhYlFBU09BN0tuQ2ktRXNTRVRrZlVwQ1h0aEZXS3RBV0wyS1N3SnJoWTFieElLLXBBZk5RalF3dlVqdXliMDd6N3RZMXJjUWZRNGFjQlB1dUJ5ejZNR3ZKcG9JaVhwVzRkNmY4M0s0YV9zNU1PV0QwQmFIZWtFUkc5SzRhdldKLUdLekxwRXdUYTNRLWxiOVMxelHSAcsBQVVfeXFMTlF6SWlBVFVSR2hVVUJlZXdJRzhMS0hhODk0eGgzVGNlMk1VQkJNQ0V3aF9iZDhEbzBmZFJWdkxYTXA4aHVkenVtN1ZpVHlxeENCeHREcHVMN2lrTnVJUVY1TTV4aTZKUWxMaVJ3ejlmR3FHT0lEclFqN2ZsVEstTjgxRkR4RVpGMjZ1YVJoSjlRQ2paeTZvaG9iNmw3XzJ0cXlYempPbGtBTENEaWN1T0EzOF9NRG5VOTFZVVYtbzNVSzctenJycHZRWkE",
-   "source": "Al Arabiya",
-   "published": "2026-12-27T22:50:14Z",
+   "title": "U.S. flexes muscle near Cuba, and a nor’easter threatens holiday travel: Weekend Rundown",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGNDY0w4MjFLQndIeFhNQmxZMnVRV1RrcmNUNnhPX1dhUWhpRkZ4MnlFV2VJejhiWU83UEdQTW5iNzZCa1IzV094YXdBMmk4dzFCeWhkc3JZS1RTY052cVQ0Q1hzb2VoZXVEeTVXX3hUN1FVQXFzQ1ByZVBlVmFJRw",
+   "source": "NBC News",
+   "published": "2026-12-27T23:00:42Z",
    "summary": ""
   },
   {
@@ -598,6 +592,13 @@
    "published": "2026-12-27T22:01:22Z",
    "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "As Cuba faces growing hardship, local tour leader rallies relief effort",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlNqV1VYUFQ3ejB2TXlPbTBjMnVONlRXd29jMndSSlFab3oxMTBkLThYcWtvZl8tazNGazQ3eENBTFpKS3E5OTJfbk9ZbVhVVVh5UVlpcGNsY2hvbHV5SFNJaGZ4Qk9XVTZZdERiT1JVVDE1VDcxZTVjTDFYU2hWX0NPTEExc3hVYU0wOVAtMUxtclpiN0pZM3hybnlMb25jZjZhMWE4c0VIXzI3N1VFaEU2QQ",
+   "source": "The Pittsburgh Jewish Chronicle",
+   "published": "2026-12-27T12:57:36Z",
+   "summary": ""
   }
  ],
  "g7": [
@@ -641,7 +642,7 @@
    "url": "https://www.jpost.com/american-politics/article-919532",
    "source": "Jerusalem Post",
    "published": "2026-12-27T20:52:20Z",
-   "summary": "Trump accused Tehran of overplaying its hand amid continued indirect negotiations with Washington, while revealing that he had urged Eisenkot to normalize ties with Syria.",
+   "summary": "Trump pressed Israel's new prime minister to normalize relations with Syria and warned Iran again as tensions rise.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
@@ -658,6 +659,14 @@
    "published": "2026-12-27T20:52:07Z",
    "summary": "The legislative package would target criminal organizations' financial infrastructure, increase penalties for weapons offenses, and expand police surveillance powers.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3514,w_5271/751340"
+  },
+  {
+   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919523",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T18:45:15Z",
+   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
   },
   {
    "title": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
@@ -684,21 +693,14 @@
    ]
   },
   {
-   "title": "IDF says it killed gunman who opened fire on troops in southern Syria",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjczbWRYcjVYLVdVazM1YTd1YXpOTGMzZ0U2WXJ1UUVtRjlSYm9kVi1VaFJ2c09qNFdaWU1ud0pVWmNaZ3dDam42V3pDQVU0VUVaUm8xaFVNUFVDMUpKRGQwbjI0LWduQzFzUkhvQ2VSY1RtUGJyV2pFWnNhOUFCLVl4SkxjWlFuQzFjbmhSUXJsYklCQnZDdXBzZkItLTJRclE",
-   "source": "Times of Israel",
-   "published": "2026-12-27T08:23:58Z",
+   "title": "Israeli military says it killed militant in strike in southern Syria",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWk4SzZpYWdZcnNWLXZOeGlhclR0a21FYzA2ekZpcUlQcHJkSlo0aWQ0cTZZRTFfNVJSYzdjOWZCc2l0YTVMdzVwbkpqWjRHc1lyYTBfd0pnX0h0d3FfTktCelVkc09NOGRyQ19GRG80SENUZkpfVU9FbklzbHdfWEFQOG1fZTdxY1RfZVhFQ2NrQUFfU1hhTmwxWXdLTEpBRFoyTEF1RzBTR3o4Z2ZwZzJuYXlQaWs5dzZ3QVg5cGw2aFFv0gHKAUFVX3lxTE9HbnN0c24tdHdYcVR2bE5PSy1pUTJqaG1jMVItaXBBRWdrX1hQSVQ1V2JORWlYTWZpLXlXTlF4VzZ1YUMwLUl5UkNteGhEY3UyZTZKRmdoU1B0TE9hLS1oSjU1clo2cnZjbFpxN2tOem9VZUZqV1ZPY19hcGxRT2hRdkFqM01jU1c2eDdGdXFGQUVzMGxkcmFfejN3WWwwZllQODVUSzJnT1ZpdkJMTGdoVm03czhnNUNMS09CTFZFajhyZENNWVJhY1E",
+   "source": "Al Arabiya",
+   "published": "2026-12-27T07:45:00Z",
    "summary": "",
    "also": [
-    "Al Arabiya"
+    "Arab News"
    ]
-  },
-  {
-   "title": "Israeli military says kills militant in strike in southern Syria",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWhSYlFiSTVOanEwSERraUlCMkFtM3hZS0VycmpYMEJaV1R0b3RCczdYTVNvQ0pXMi04ejJLRkNnbDk2RWYtbURfa1dzRFNTeXFWcTB3UVZQQUdlNE94dGRqbjBRMldGSVRlQUExT28xVGRZWkllNFhMbmRGc1hONE11ZS1NMzRneUZlN0dfN01reS1aREFHdnVtVC1nc2JjYmNFYjY4cHNpZ1pvdmc",
-   "source": "Arab News",
-   "published": "2026-12-27T04:01:54Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -745,17 +747,17 @@
    "summary": ""
   },
   {
+   "title": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1ZPYWVNQnZ4cm9XTFY2b2l4bzRHRkJYZ19YWHpHTXJrcFM2ZzloMDVkR29VTXpGZUNRcHRBb1RZR1BHU0NKMDhFMjVpbm5RRGdRSXRVQXZDeU16by1MN3EzN1FGeS16QW4tRGptYjh0SFNnLUJ3bHNSdGpockswRlhPS1l6ZlZiOXktNU83RGFTY2ZoWndsVUhPWjc",
+   "source": "Arab News",
+   "published": "2026-12-28T01:46:40Z",
+   "summary": ""
+  },
+  {
    "title": "LEQEMBI® (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer’s Disease",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN29Pa1NkRThkT0luSVczOXM0U0F1bFZSV3BwdEJiUWE2d0x1MkpRdEM3MUlKUkt4MHFGd01Rb1E4Vm9BNWpESnFkZmJCWk1mOTdZeWtvTTdSVW0yQjJ1YXNqR2NVZWFwS0t4TkR2TnQtWVNUZUZvT0tHNzdiOHdNX2pMaXRsZVZKM2VDRm02VjZjUHFGNG5pbjRqcWJtTzJKX3c",
    "source": "Yahoo Finance UK",
    "published": "2026-12-27T23:30:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
-   "source": "AP News",
-   "published": "2026-12-27T22:16:49Z",
    "summary": ""
   },
   {
@@ -766,6 +768,7 @@
    "summary": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
    "image": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B",
    "also": [
+    "AP News",
     "CBS News"
    ]
   },
@@ -777,12 +780,15 @@
    "summary": ""
   },
   {
-   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-   "source": "ABC News",
-   "published": "2026-12-25T12:14:08Z",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg"
+   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "source": "CBS News",
+   "published": "2026-12-27T02:05:49Z",
+   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
   },
   {
    "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
@@ -798,7 +804,7 @@
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "source": "BBC News",
-   "published": "2026-12-28T07:07:03Z",
+   "published": "2026-12-28T08:29:23Z",
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
@@ -1500,9 +1506,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T08:23:31Z",
+ "hazardsAt": "2026-12-28T08:39:13Z",
  "warnings": [],
- "checked": "2026-12-28T08:23:31Z",
+ "checked": "2026-12-28T08:39:13Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
