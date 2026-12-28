@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:14:02Z",
+ "updated": "2026-12-28T20:29:41Z",
  "items": [
   {
    "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
@@ -8,6 +8,14 @@
    "published": "2026-12-28T07:32:15Z",
    "summary": "IDF reservists warn that the burden of service is becoming unsustainable as the government advances exemptions for yeshiva students.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/705693"
+  },
+  {
+   "title": "A-G moves to indict MK Tally Gotliv again for allegedly exposing Shin Bet employee",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T20:23:24Z",
+   "summary": "With her prior Knesset immunity expired, Gotliv faces a renewed charge carrying up to three years in prison, as she and Itamar Ben-Gvir blasted the A-G for \"persecuting the Right.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/738774"
   },
   {
    "title": "Former hostage Yarden Bibas rescues family one day after meeting child named for his son",
@@ -31,7 +39,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-28T19:21:33Z",
    "summary": "The FAA's restrictions were published in a notice to airmen that cited risks associated with ongoing military activity and were extended to 9 a.m. ET on Tuesday, according to Flightradar24.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752741"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752739"
   },
   {
    "title": "Report: Mansour Abbas sets one-month deadline for Eisenkot to include Ra’am in coalition",
@@ -80,13 +88,6 @@
    "summary": ""
   },
   {
-   "title": "Ministers said to slam Shin Bet for not taking violent riots seriously",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1U1R0ZSTmptdGtrazZ2ZWo5dGlLcWZ4OWx0U2xFS0JlRUQ4QXRiVkpDT3k2NTVIa240ZE1xLW5kbzBKTFdaUV90MXJ1MWtwM3JWRmJ2OXllN3puZmpwVW5TeDJWWm4zaUpTQUVyRll3bU14d090NnJiVEJ0bE8tSXRHQVFlTE44RWJmeFZ0Z0tMMkVxX0p3MnRKenJwSHdFc0EtUWp5c2hCY0pwTkdaOU96WlNjSE0",
-   "source": "Times of Israel",
-   "published": "2026-12-28T17:51:34Z",
-   "summary": ""
-  },
-  {
    "title": "What role did Iran play in Cuba's military buildup ahead of US strikes? - explainer",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919607",
    "source": "Jerusalem Post",
@@ -97,12 +98,15 @@
  ],
  "world": [
   {
-   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-   "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
-   "source": "ABC News",
-   "published": "2026-12-28T18:33:36Z",
-   "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv",
-   "image": "https://s.abcnews.com/images/International/wirestory_3b830643ac825f3c5fafdb6bae79fd01_16x9_1600.jpg"
+   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+   "source": "CBC News",
+   "published": "2026-12-28T19:13:58Z",
+   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
+   "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
+   "also": [
+    "Sky News"
+   ]
   },
   {
    "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
@@ -113,20 +117,20 @@
    "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T20:28:25Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
    "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
    "url": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552",
    "source": "CBC News",
    "published": "2026-12-28T16:43:33Z",
    "summary": "As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.",
    "image": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B"
-  },
-  {
-   "title": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
-   "url": "https://www.nbcnews.com/video/crowds-in-little-havana-shout-for-end-of-castro-after-u-s-strike-in-cuba-275967045703",
-   "source": "NBC News",
-   "published": "2026-12-28T18:08:21Z",
-   "summary": "NBC News' George Solis reports from Miami's Little Havana as crowds gather to celebrate the U.S. strike in Cuba and shout out for the \"end of Castro.\"",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/patria_vida-b86yuz.jpg"
   },
   {
    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
@@ -140,23 +144,15 @@
    "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
    "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
    "source": "CBS News",
-   "published": "2026-12-28T19:22:11Z",
+   "published": "2026-12-28T19:22:00Z",
    "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/28/4c393767-d0d0-4bad-a715-013cb73eff37/thumbnail/1200x630/5bb385b73daa9284bda5c36032c3401c/ap26362465235142.jpg"
   },
   {
-   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
-   "source": "CBC News",
-   "published": "2026-12-28T19:13:58Z",
-   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-   "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B"
-  },
-  {
-   "title": "Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzNkQXY1UjhZZE1KYURKOVVpMjA1VVV6UGlvRDRuYVBGaEJBcGpPdnZLODFJUzRFczFJTWpCV1BtZ2FTQkFLd1ZiSUdsOUVUdmxjbjNBeUNGOEhmTnlkTHplcVFMbWxLSWZfaWRxMXdWY1VYaHJ3WHhtaDlmLXlKYWdsOThEc3dqczlZdDJlU3o",
+   "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ",
    "source": "AP News",
-   "published": "2026-12-28T19:27:00Z",
+   "published": "2026-12-28T19:51:00Z",
    "summary": ""
   },
   {
@@ -168,20 +164,28 @@
    "image": "https://s.abcnews.com/images/International/wirestory_99d4d34c95b6f22140acd264265b77ca_16x9_1600.jpg"
   },
   {
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+   "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
+   "source": "ABC News",
+   "published": "2026-12-28T18:33:36Z",
+   "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv",
+   "image": "https://s.abcnews.com/images/International/wirestory_3b830643ac825f3c5fafdb6bae79fd01_16x9_1600.jpg"
+  },
+  {
+   "title": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
+   "url": "https://www.nbcnews.com/video/crowds-in-little-havana-shout-for-end-of-castro-after-u-s-strike-in-cuba-275967045703",
+   "source": "NBC News",
+   "published": "2026-12-28T18:08:21Z",
+   "summary": "NBC News' George Solis reports from Miami's Little Havana as crowds gather to celebrate the U.S. strike in Cuba and shout out for the \"end of Castro.\"",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/patria_vida-b86yuz.jpg"
+  },
+  {
    "title": "Why South Korea's students have lost faith in another leader",
    "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
    "source": "DW",
    "published": "2026-12-28T17:38:00Z",
    "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
    "image": "https://static.dw.com/image/80304529_6.jpg"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-28T16:36:02Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
   },
   {
    "title": "Why Cuba's economy is collapsing",
@@ -215,6 +219,13 @@
    "published": "2026-12-28T20:12:48Z",
    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
+  },
+  {
+   "title": "Trump tests MAGA’s patience with another military intervention",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODI1eEl5YlloNk9hU0s4QUFOd1ZncUdXbWJPdWx6S2cxVGNTX1lXdlgyQ1psbDhlcGJpNHMzb09XanVkV2lvbVI1bkVCbFVGUm1laWZsZUJVVHFEd19Rc3JyYUR1OFh0TzFmRERjUmZUeHJEMk5HYl9jMVFPMkVpTDJEUGlhYlpKTV9CUVRBei1mUndPcGJ5ODV6Yw",
+   "source": "Politico",
+   "published": "2026-12-28T19:18:00Z",
+   "summary": ""
   },
   {
    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
@@ -361,10 +372,10 @@
    "summary": ""
   },
   {
-   "title": "Iran Ignores WhatsApp Number At Bottom of Official US Letter Urging Negotiations: Report",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRW1LRDlqVk9sV0tSc0hIbXF2WmlPZ0ZoejJrbURDdnZKVWNrNjJSRXZqX0Y0aTRQS29kUDF6b1pSUjZ2VGFsS0JFbkdYUGhJeUZ5NEpmOG9DbEdFYUJxUGlMRlhIWFhaem5GajRDWDI2NEEyZlcxb0lLeHhYQXRDVms2QUhrb1pyQ1ZrY0ZPNWtjbzQ5RjQ2OHVzYw",
+   "title": "Vance and Bessent's Desperate Plea to Iran Revealed",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDlGei1PSTQtZC1SY1djOURHWWREYnY2UWE3TzFCVFhtRzJOSERUbHNLVjcxcFZ2ZkdXb09yZWRibXFpV3NrNDAtR1Q3UFFKcVRuX19VUi16QWl5YWh6V015S1hTdnI1c0NiVXRxTlEwVVJrTnZqenpsWHEwbE8xb2lndWk4Z2pHZ2ZvZ0VOamFNa3MwWFBJODZB",
    "source": "Yahoo",
-   "published": "2026-12-28T00:55:00Z",
+   "published": "2026-12-27T20:53:17Z",
    "summary": ""
   }
  ],
@@ -456,6 +467,14 @@
    "summary": ""
   },
   {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T20:28:25Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
    "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
    "source": "BBC News",
@@ -478,22 +497,27 @@
    ]
   },
   {
+   "title": "Vance was not heavily involved in planning or execution of Cuba operation, sources say",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CQjNmNlYxOXgzc255ZWFUbncySjEtSGs4SmFJZmdoUmp0WGl1cUVzSEY2RjMzQS1QLWQwSVFCTE4xVXlZMk1UVWMyYWxGWl8zMi0tUkxFb1YtSGpieldKeHF0XzJIUDM2T1pVQ2x3cEU",
+   "source": "CBS News",
+   "published": "2026-12-28T20:15:30Z",
+   "summary": ""
+  },
+  {
+   "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
+   "url": "https://www.jpost.com/international/article-919624",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T19:21:33Z",
+   "summary": "The FAA's restrictions were published in a notice to airmen that cited risks associated with ongoing military activity and were extended to 9 a.m. ET on Tuesday, according to Flightradar24.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752739"
+  },
+  {
    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
    "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
    "source": "NPR",
    "published": "2026-12-28T19:34:09Z",
    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg"
-  },
-  {
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ",
-   "source": "CBS News",
-   "published": "2026-12-28T19:31:14Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance"
-   ]
   },
   {
    "title": "Fear, hope, uncertainty grip Cuban Jewry following US strikes on Havana - interview",
@@ -506,14 +530,6 @@
     "AP News",
     "Politico"
    ]
-  },
-  {
-   "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-   "url": "https://www.jpost.com/international/article-919624",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T19:21:33Z",
-   "summary": "The FAA's restrictions were published in a notice to airmen that cited risks associated with ongoing military activity and were extended to 9 a.m. ET on Tuesday, according to Flightradar24.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752741"
   },
   {
    "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
@@ -539,26 +555,13 @@
    "summary": ""
   },
   {
-   "title": "Cuba Severs Diplomatic Ties With The US And Declares It Does Not Pose ‘A Threat’ After American Attack",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGdINTI1T3hBUVhyUzdBNnFVQW5jTEVaaGhEU2JKX0dXVEpYeTROVUd0U0wwN1NRbXNvZXNncFYzcjRmNDc0ZTVIWHpOVUZDMGV0cG5XTlJKQzRuS09kSEpfa0FTM1M1M3NhRGt5MktTX2w2MDVxb041djQxZmdZX1lqU3FZdVpjTEhjQUtudFB6RjJm",
-   "source": "Yahoo",
-   "published": "2026-12-28T16:52:55Z",
+   "title": "Cuba breaks off diplomatic ties with US following American airstrikes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVp2TjM4YUI1QXBlQXhwSkpvZUNoTElJSkg4TVdkeFZXakM1MHAtNkY5eHJITzNrTzJrbHRLSlI5NEVkM0JrWkVFRzhMdktWUzg0RjFWZ25EcFFxaFZuQWZIQzZmVS13eVJnZkwyYUlSU3RKa3U5c0tTVVh2NTRkT0F1dlB5UXZxSWo4dnlvT00yN0xkb09uT2xydVNMREt6MXc",
+   "source": "Times of Israel",
+   "published": "2026-12-28T16:39:11Z",
    "summary": "",
    "also": [
-    "Times of Israel",
     "Yahoo Finance Australia",
-    "Arab News",
-    "Al Arabiya"
-   ]
-  },
-  {
-   "title": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
-   "url": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609",
-   "source": "CBC News",
-   "published": "2026-12-28T14:57:55Z",
-   "summary": "",
-   "image": "https://i.cbc.ca/ais/0a835891-6d17-4239-8653-86feac86a783,1798473935169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C5532%2C3111%29%3B",
-   "also": [
     "Al Arabiya"
    ]
   }
@@ -715,6 +718,7 @@
    "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
    "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
    "also": [
+    "Sky News",
     "ABC News",
     "AP News"
    ]
@@ -731,6 +735,16 @@
    ]
   },
   {
+   "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVHVTBkV3NOR3h6WElFV2M3Zkw3V18yUDV6UlN3MmI3M0lDczZ6QVZQYnBqc0RySEhoVHctY2lnNmJSckN5eF9MR3ZqNGZvN2tnaHZUOFFsWEV5c2Z4X2VuamxzNExmUG1DVGFYTEhvb1huNl93Unk1TVhnd1BibWJyMVgzaGkwU1U3SmdRMG12NTQ5UzdyMDNhTzlacm1acXY2WGFHelgwVHBaTExzU3FFQm1Sd3pXb3ZlejlmRERUVWRvSExnamVtVXozVzJGSDVxczljVQ",
+   "source": "Yahoo Finance",
+   "published": "2026-12-28T17:08:11Z",
+   "summary": "",
+   "also": [
+    "Yahoo Finance Australia"
+   ]
+  },
+  {
    "title": "Russia's 2026 Donbas offensive fails to break Ukraine's fortress belt",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3JpVEJ0OFhfalJOckhqLTJqTTIxRi1UZm9ZVFJIWngyRTM0ZWl4RUNsU2NTNjhqX1d0YWVPMFFiSnRXZUZ0ZFJwWTNlci1tVk41ZjlZcmQ1Qi1qckdHWVVLcl9WT2FBZFctZ3dYUjNPOXZwSGQxNlBPWjluakJOcDhsal9yeE5OSWtrT3NpbmlITm10ZDE0",
    "source": "Yahoo",
@@ -742,13 +756,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRld5TzF1b2N2aGNXQjNkVkEzQTZibnpRS1hXd3RFN25hbGlWUTc4dm5ITklJUkxCQUpIdFgwUm10ejBhQWRRN1p6QXFZa1JvR0JPckVFYm5hLWRRaXlqc016eHN4Z3VyZ3MyMUJEVldzYm12SHJrdjh6WnRkU296MGJ2bnlBOGVBZk5uZnFR",
    "source": "Yahoo Finance UK",
    "published": "2026-12-28T14:42:14Z",
-   "summary": ""
-  },
-  {
-   "title": "How Made-in-China.com Helps Global Buyers Manage Risks in Cross-Border Trade",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDhzX3pydl9faXl0VUl4U1RwTkxVT25yS1pvRHA3MXNBbUxtZHpmN0ZDZ1IzRlBHX05xWkRYSy1wWkVvUUJ3Mk5jRW44ZUtpUlNjemF4S2Z1eV9NR2Q1NzMyLXJyUW9ZRzh2T241N3MtcVdtXzlqbFlSNi1iazN2OE93",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-28T13:54:00Z",
    "summary": ""
   },
   {
@@ -769,6 +776,14 @@
    "published": "2026-12-28T12:36:22Z",
    "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
+  },
+  {
+   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+   "source": "NPR",
+   "published": "2026-12-28T09:49:18Z",
+   "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png"
   },
   {
    "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
@@ -859,7 +874,8 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
     "Yahoo! Finance Canada",
-    "Sky News"
+    "Sky News",
+    "CBS News"
    ]
   },
   {
@@ -1483,9 +1499,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-28T20:14:02Z",
+ "hazardsAt": "2026-12-28T20:29:41Z",
  "warnings": [],
- "checked": "2026-12-28T20:14:02Z",
+ "checked": "2026-12-28T20:29:41Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
