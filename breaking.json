@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-28T23:37:49Z",
+ "updated": "2026-12-28T23:53:41Z",
  "items": [
-  {
-   "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T07:32:15Z",
-   "summary": "IDF reservists warn that the burden of service is becoming unsustainable as the government advances exemptions for yeshiva students.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/705693"
-  },
   {
    "title": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha",
    "url": "https://www.jpost.com/middle-east/article-919634",
@@ -89,6 +81,13 @@
    "source": "Times of Israel",
    "published": "2026-12-28T20:50:12Z",
    "summary": ""
+  },
+  {
+   "title": "Syria says it understands Israel's 'security needs' after Oct. 7, wants to discuss security accord -- report",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGtxQ1VPV3h5VkZQSXJxZGw1dUhHXzNuSmxVeEhlYnVBTE0wVHZ5M3UwQzdLaDBhUUdHSHE4XzZLT2tVOTgtU28tQjFjWFFlNUFBTzBxeWJXb0g1QmpWUEJCMF9iSVdscTZubjd4QXRzZThORi13N3NkZWU0REpfel8tVWJXbEZDQ2Q4ZFZxN0g3dEN1UGFmbk1nMTFPMVBUeFRKV3BfNFBaQ2pHTzdQV0pGMkhJWDVwbHFvNTVva05xMWdtVklvY1hCaWhfQU4wRGRDYlBTVGZiVnY2X2l3",
+   "source": "Times of Israel",
+   "published": "2026-12-28T20:50:12Z",
+   "summary": ""
   }
  ],
  "world": [
@@ -100,16 +99,9 @@
    "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
    "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
    "also": [
+    "AP News",
     "Sky News"
    ]
-  },
-  {
-   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-   "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
-   "source": "ABC News",
-   "published": "2026-12-28T11:06:24Z",
-   "summary": "Putin received Robert Fico in the Kremlin as the war in Ukraine nears its five-year mark. Overnight, Ukraine says Russia launched 197 drones, 165 of them downed or jammed.",
-   "image": "https://s.abcnews.com/images/International/wirestory_b26ba8553d961ca586f46c9617468094_16x9_1600.jpg"
   },
   {
    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
@@ -118,14 +110,6 @@
    "published": "2026-12-28T23:12:47Z",
    "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the…",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg"
-  },
-  {
-   "title": "Fact check: Old video does not show U.S. strikes on Cuba",
-   "url": "https://www.cbc.ca/player/play/9.7475864",
-   "source": "CBC News",
-   "published": "2026-12-28T20:53:52Z",
-   "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
-   "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
   },
   {
    "title": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
@@ -149,6 +133,14 @@
    "source": "AP News",
    "published": "2026-12-28T22:41:00Z",
    "summary": ""
+  },
+  {
+   "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+   "url": "https://www.cbc.ca/player/play/9.7475864",
+   "source": "CBC News",
+   "published": "2026-12-28T20:53:52Z",
+   "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
+   "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
   },
   {
    "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
@@ -189,24 +181,17 @@
    "published": "2026-12-28T17:38:00Z",
    "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
    "image": "https://static.dw.com/image/80304529_6.jpg"
+  },
+  {
+   "title": "Why Cuba's economy is collapsing",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
+   "source": "DW",
+   "published": "2026-12-28T16:33:00Z",
+   "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+   "image": "https://static.dw.com/image/77214773_6.jpg"
   }
  ],
  "trump": [
-  {
-   "title": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
-   "url": "https://www.nbcnews.com/meet-the-press/video/trump-s-strikes-on-cuba-are-literally-unconstitutional-says-house-democrat-275983941582",
-   "source": "NBC News",
-   "published": "2026-12-28T21:40:59Z",
-   "summary": "Rep. Madeleine Dean (D-Pa.), member of the House Foreign Affairs Committee, joins Meet the Press NOW to react to the U.S. strikes on Cuba and how Democrats will hold the Trump administration accountable.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798494053142_now_mtp_full_dean_261228_S3_1920x1080-vteqgs.jpg"
-  },
-  {
-   "title": "U.S. launches military strike on Cuba",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
-   "source": "NBC News",
-   "published": "2026-12-28T11:52:37Z",
-   "summary": ""
-  },
   {
    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
    "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
@@ -214,6 +199,21 @@
    "published": "2026-12-28T20:12:48Z",
    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Trump says US may 'go all the way' on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGUydDNlWlZOcHZ3Z2h4MFZkclpqc3pRWFZwdVI0TnEtdS1VU205RXBXT3FiSXlhWTVYM21vbzdHYnQ3QnFNdmFVOHljRHZDbGxjUTEzMzVBVEk2bm5LN0dPOGNsUllCYlcxZHJXb3NXdkpHVkFMLVI3VnhLd2Q5NjVQRnpQOEFKVmNkaHM0a3IwYkFlSUV3",
+   "source": "CNN",
+   "published": "2026-12-28T22:46:00Z",
+   "summary": ""
+  },
+  {
+   "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+   "url": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552",
+   "source": "CBC News",
+   "published": "2026-12-28T16:43:33Z",
+   "summary": "As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.",
+   "image": "https://i.cbc.ca/ais/bb6bf26e-de53-49c8-becc-a871a8b87b42,1798465504181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C542%2C5532%2C3111%29%3B"
   },
   {
    "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
@@ -238,7 +238,8 @@
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
-    "Sky News"
+    "Sky News",
+    "NBC News"
    ]
   },
   {
@@ -284,14 +285,6 @@
  ],
  "iran": [
   {
-   "title": "Vance sent Iran fresh proposal for talks \"within days,\" reports say",
-   "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
-   "source": "CBS News",
-   "published": "2026-12-28T14:14:08Z",
-   "summary": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/3899588a-2625-4827-b3ff-9109c2f15260/thumbnail/1200x630/73e169d56fa8a483f485b91855e36984/gettyimages-2308192879.jpg"
-  },
-  {
    "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
    "source": "Jerusalem Post",
@@ -320,6 +313,14 @@
    "source": "Times of Israel",
    "published": "2026-12-28T15:50:04Z",
    "summary": ""
+  },
+  {
+   "title": "Vance sent Iran fresh proposal for talks \"within days,\" reports say",
+   "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+   "source": "CBS News",
+   "published": "2026-12-28T14:14:08Z",
+   "summary": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/3899588a-2625-4827-b3ff-9109c2f15260/thumbnail/1200x630/73e169d56fa8a483f485b91855e36984/gettyimages-2308192879.jpg"
   },
   {
    "title": "Iran says Iraq capable of resolving tensions with armed factions",
@@ -385,6 +386,13 @@
    ]
   },
   {
+   "title": "Expo 2030 Riyadh awards SR2.4bn construction contracts for two landmark projects",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUxVZFlURlFjcnVGV2lVWC03YnFvRGNzUF9oQkxYV0dCZGdVTkRCcGNlU2ZLWlJyc2JZbTMyTzlLQ2UwbGlJT0hqT0V3SEx1R2pPWWVFenF6LWJ6bjNQZU42Q3VkcFk5MHcyLXhaRjdnMTNGV2ViVENpd2lFY2J1MG1Bb1VMNzhoWjZHSnpNQjB5TWVRNmItbVptSHNVeXU5eWlpRHZDRkFfSEgzdGJ3bHNXak5ybXFCdTV5c3pLM3A0d1E",
+   "source": "Arab News",
+   "published": "2026-12-28T18:21:04Z",
+   "summary": ""
+  },
+  {
    "title": "Saudi foreign minister and Arab League chief reject any foreign interference in Sudan",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQREdnd0h1NXpuRk16ekFjTEdXdDNKc20xZGJhODhETC01TDZMNHNWMnZudEVxbEc3M1E1LTZLeTFwVjVZWkxkandCSkVuMl9IWnpKSlA3Z1VhanR2dUNRSTZMOXkxaTZ2WWY1eVltZGo1cUpjWFJ2WWozSG96dnYzWU5nZWpBYk5Sck1McHFVc0VfRkJlSnBfQTFoWXc3eERhSEU2bWxUdzVwOWxBWXZSbEZCRUtDNjFkOFVJbGNmVmkzd3NMMTFWQUJpOA",
    "source": "Arab News",
@@ -396,13 +404,6 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnZrUGJTaFpqYmVGSUI5bVIxUFBUSllsYnBMbUhfN0RMMS1iTG1fcVExN1dvRkstTVJwZmx3aUhvQXUzcUNrVF9uUlYzQ1VWLTRmZ1pwNXJRSkdpWVZXNUlPREN6TG5ONk9KYVc3UkJoT2pFM1JBcFFHVWo3eHVITnluWmVzNVB5UU96di1mcjBuMk53ZzFObEFpVVBjVkdkV29YMw",
    "source": "Times of Israel",
    "published": "2026-12-28T15:24:07Z",
-   "summary": ""
-  },
-  {
-   "title": "An incredibly proud and special moment: Zain ul Abidin leads Saudi players taking DP World ILT20 lessons home",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNEUzelpySV9lY0kyQXU3S1p5bFB4eXVMX1Zic3d4S0lhZ3hqdXlEQzdHc3lCNHh0aG9xdjZyNEpqTnZoMlcwRndNcW1CVmZLYUdEeEhWN09qZzZva3EzY3UzVjl5a2gzaVMxc2NUQWo5ZkVjOHZtSmIwTGcwMkpKTFVrc3dRdng3bWlmMkFSOTAxVTNtemtiYkVVQTB5eG1KemVpWEdEa0tnV3JUQ3dsNnFvbHgyaFMwWEV4RHo2bXdtOGVXenVBZG5QOGZ1QWpqZ3NNYnVFQ01hS01uT0VzSg",
-   "source": "Arab News",
-   "published": "2026-12-28T13:27:06Z",
    "summary": ""
   },
   {
@@ -441,11 +442,12 @@
  ],
  "cuba": [
   {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T11:52:37Z",
-   "summary": ""
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+   "source": "BBC News",
+   "published": "2026-12-28T20:12:48Z",
+   "summary": "The BBC says Washington's next step after the Havana strikes is unclear. Russia's UN mission says the Security Council will hold an emergency meeting on Cuba on Tuesday, the Times of Israel reports.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
   },
   {
    "title": "Suspicious bets from 61 Polymarket accounts were placed right before the Cuba strikes",
@@ -467,15 +469,12 @@
    ]
   },
   {
-   "title": "U.S. strikes on Cuba provide ‘perfect opportunity’ for Cubans to ‘rise up,’ says House Republican",
-   "url": "https://www.nbcnews.com/meet-the-press/video/u-s-strikes-on-cuba-provide-perfect-opportunity-for-cubans-to-rise-up-says-house-republican-275984965589",
-   "source": "NBC News",
-   "published": "2026-12-28T21:47:03Z",
-   "summary": "Rep. Nicole Malliotakis (R-N.Y.) joins Meet the Press NOW to explain her support for the U.S. strikes on Cuba and the possibility of regime change.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798494416555_now_mtp_full_malliotakis_261228_S3_1920x1080-755wdq.jpg",
-   "also": [
-    "Yahoo Finance UK"
-   ]
+   "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+   "url": "https://www.cbc.ca/player/play/9.7475864",
+   "source": "CBC News",
+   "published": "2026-12-28T20:53:52Z",
+   "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
+   "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
   },
   {
    "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
@@ -486,10 +485,24 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/d1c171ba-a57f-49b9-bc0f-568eff59c274/thumbnail/1200x630g2/7e5769ea5156ac8f104c08118d538eba/gettyimages-2311013006.jpg"
   },
   {
+   "title": "Trump says US may 'go all the way' on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGUydDNlWlZOcHZ3Z2h4MFZkclpqc3pRWFZwdVI0TnEtdS1VU205RXBXT3FiSXlhWTVYM21vbzdHYnQ3QnFNdmFVOHljRHZDbGxjUTEzMzVBVEk2bm5LN0dPOGNsUllCYlcxZHJXb3NXdkpHVkFMLVI3VnhLd2Q5NjVQRnpQOEFKVmNkaHM0a3IwYkFlSUV3",
+   "source": "CNN",
+   "published": "2026-12-28T22:46:00Z",
+   "summary": ""
+  },
+  {
    "title": "U.S. attacks Cuba, saying it had weapons posing a 'direct threat'",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWllZUpxVW5PVHgzRFRRM0pYVy1yMS1rd1FaLUM1TmtualMzQzNWdngxUllxU0x4ZVNyZ3dQa2treGhLSThyeVUyYkFEME1NMTU4Sl82eUdzVDFySi1YNFo1SWkzaWZHeldpSUFBZmoxM3NVOTFqX2hBOG9LMm5lYW54VmNHRG5GdG5kQ3hB",
    "source": "Yahoo",
    "published": "2026-12-28T21:32:42Z",
+   "summary": ""
+  },
+  {
+   "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRU1najFWTkRBQWcycEp5MHUwcnMtaG1RSkEtZHB6eVhPVUZUY3ZBUk0ySzZaRFhDVjFlczBDNF96VG5ESUFsWnFvY2RxNHNNZ2lTOHJQcXAySUROekdPXzJaZ1p5X2c3ZE5mSGdVSHlYZ3NrVGV6dG1WX0NnaGVneTZzR09oSkQwMUJINURKd1ZMUDRYT3c",
+   "source": "AP News",
+   "published": "2026-12-28T21:30:00Z",
    "summary": ""
   },
   {
@@ -499,6 +512,13 @@
    "published": "2026-12-28T20:28:25Z",
    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "title": "Who runs Cuba? Inside the island’s power structure",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3BqbG5lVU1fcTV2SnZLRndHM09xUzJGUEEyallFTm1rS0pmRmUzYmJuZHpHSUt0TkJ1UUpQVWtNRnRJSTdiQWlxNUhHdWF1ZVlzT09Hdl8xZjVPRDNEME02cS0yQnNUeTB6N0Y5dTlKWlRXV0FOYk50ejZmUDdfag",
+   "source": "CNN",
+   "published": "2026-12-28T21:08:19Z",
+   "summary": ""
   },
   {
    "title": "UN Security Council to hold emergency meeting on Cuba tomorrow — Russian mission",
@@ -514,21 +534,6 @@
    "published": "2026-12-28T19:40:27Z",
    "summary": "Cuban President Diaz-Canel said on Monday that the US government is seeking to \"exterminate\" his country and that Cuba's leadership will not stop in defense of their country.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752746"
-  },
-  {
-   "title": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XMHQ5Nnlqb0Q1Y0ExdDRmNl9OWjIyNlJUd2VNRUczT195NzcxUDBVa29qYVFUQ1ZaTHpNYzRQV3FQXzA0cnBlY09Cc2p3a2syZk9aZFNDZUl0UTBkTFpBRjR6WlhZMlY2SlNUMkJoR1gydw",
-   "source": "CNN",
-   "published": "2026-12-28T19:25:29Z",
-   "summary": ""
-  },
-  {
-   "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-   "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
-   "source": "ABC News",
-   "published": "2026-12-28T18:17:48Z",
-   "summary": "U.S.-Cuba relations have been complex since the 1950s",
-   "image": "https://s.abcnews.com/images/US/wirestory_64b9306ecffdf64c8fa0896742ef4f7b_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -569,13 +574,6 @@
    "summary": ""
   },
   {
-   "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG",
-   "source": "AP News",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump takes the G20 stage",
    "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
    "source": "Politico",
@@ -605,6 +603,13 @@
    "summary": ""
   },
   {
+   "title": "Carney says AI is a potential threat to humanity. He’s pushing G20 leaders to rein it in",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wazBmcmdvY1hmZk1GRFpPLXpwbThtdmdtTDFmMWQ4SVc0TnVmOHJuRG82MkowNlhQU095NjVfWmZEbW1xVmZTZXVuUUVabzYxU1A0Q0xpZXFha0t6X1l5eUdYa25rTWc",
+   "source": "CBC News",
+   "published": "2026-12-14T08:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3VZQ0hnaDJLYVdBbWlkWjlGNE16cnJTRU9iV3lOcTBJSGVrSGVJcUhDajV5eWJzcVZpQ09PejhXcDJoYWJiWklOSmkxZkRDVF92R2FvYUNlcjlmMVNfU1dxc1N2VWxRMnliZDN3Q3dOWkdqdFNWcW1RQ1hROEJwdGVmSnpKQWtINXRZXzV4ZjhHZ0s5b3BtcU5n",
    "source": "AP News",
@@ -615,10 +620,10 @@
  "turkey": [
   {
    "title": "Syria said to message Israel, seeking direct talks on security deal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEVMSWRHUXJqd0dTbWdSZ1JKcnUtUWdMNV8xSU1YVzI0SXoxR21CSHVxVVd4NnpnWGxOSkpxVjBXNk8tR2FKaHVTUm5VWHZsdjBLbUczRlB2dV9JM1U2QkJaaDhoRnlVT0FZM0ZpRlRTUXpaMXNpS3hCN3lldWdkcXVhY2dZdnIzYzZzSUtPYTBFOThmOHBQVVYxTnZLUQ",
+   "url": "https://www.timesofisrael.com/syria-said-to-message-israel-seeking-direct-talks-on-security-deal",
    "source": "Times of Israel",
    "published": "2026-12-28T21:43:00Z",
-   "summary": ""
+   "summary": "Damascus is reported to have told Israel it understands its security needs and wants direct talks on a security accord, as the US pushes for an Israel–Syria meeting in January. The report rests on unnamed sources."
   },
   {
    "title": "Syria says it understands Israel's 'security needs' after Oct. 7, wants to discuss security accord -- report",
@@ -698,15 +703,12 @@
  ],
  "ruchina": [
   {
-   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-   "source": "Sky News",
-   "published": "2026-12-28T00:24:00Z",
-   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038",
-   "also": [
-    "CBS News"
-   ]
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "url": "https://www.jpost.com/international/article-919630",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T21:51:32Z",
+   "summary": "A Pentagon notice shows Chinese memory-chip maker CXMT has been taken off the list of companies tied to China's military.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/752760"
   },
   {
    "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
@@ -748,6 +750,17 @@
    "summary": "",
    "also": [
     "Yahoo Finance Australia"
+   ]
+  },
+  {
+   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+   "source": "Sky News",
+   "published": "2026-12-28T00:24:00Z",
+   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038",
+   "also": [
+    "CBS News"
    ]
   },
   {
@@ -801,12 +814,11 @@
  ],
  "ai": [
   {
-   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-   "source": "NPR",
-   "published": "2026-12-28T06:31:56Z",
-   "summary": "Megaspeed International, at the centre of a US investigation involving Nvidia, was charged in Singapore with fraudulent purchases and transfers of servers containing Nvidia chips.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x4720+0+0/resize/7080x4720!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg"
+   "title": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
+   "url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
+   "source": "Times of Israel",
+   "published": "2026-12-28T18:36:00Z",
+   "summary": "Israel's army opened a new branch for robotics and artificial intelligence, its fourth, and says it is working toward combat units that operate autonomously."
   },
   {
    "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
@@ -838,13 +850,6 @@
    "summary": ""
   },
   {
-   "title": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr",
-   "source": "Times of Israel",
-   "published": "2026-12-28T18:36:00Z",
-   "summary": ""
-  },
-  {
    "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
    "source": "Yahoo Finance",
@@ -873,16 +878,11 @@
    "summary": ""
   },
   {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "source": "BBC News",
-   "published": "2026-12-28T08:29:23Z",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "also": [
-    "Yahoo! Finance Canada",
-    "Sky News"
-   ]
+   "title": "US goods trade deficit hits a record on AI-led imports surge",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLW9oWFd1N3g5QlNjYkJFOFZHRTdFUW5JWmhTX2ZjU1J1c1ZnY3lmalBnNmxBc0hlLW80M1gyWTk2NFp6dkRjWXBiTS1GeWZDRUNQVnpoOF8tMGFBYUNFZVVLSk9tbmNES0VTV1M3bC10SUo5UFZ4Nk5FOTcta3ZNdHp3",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-28T15:10:34Z",
+   "summary": ""
   },
   {
    "title": "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?",
@@ -890,9 +890,22 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-28T14:23:00Z",
    "summary": ""
+  },
+  {
+   "title": "2027 Will Be The Year Of Human-Led AI: 5 Lessons From 2026",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NWmVfcTRhX05ZY2ZHNVlwbXhzVHYtbnVJbWxQSHhxVzJ4STh6MXIxTUs3ZG5zbDI5bUpfalc3OWpQX1hEYVJGbThIOEhTTmhlZ3RwQ052dnlCLU5xMW0xTUszZ2pyMmZGbVQ2NDJfT0Q1N2E3ZXBN",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-28T14:00:00Z",
+   "summary": ""
   }
  ],
  "images": {
+  "https://www.jpost.com/middle-east/iran-news/article-919633": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2814,w_5000/752763",
+  "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
+  "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
+  "https://www.jpost.com/middle-east/article-919634": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766",
+  "https://www.jpost.com/israel-news/article-919631": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752762",
+  "https://www.jpost.com/international/article-919630": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/752760",
   "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509": "https://i.cbc.ca/ais/f6795c16-17b8-460a-82c1-feb172eb4d9b,1798465028933/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
   "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/3899588a-2625-4827-b3ff-9109c2f15260/thumbnail/1200x630/73e169d56fa8a483f485b91855e36984/gettyimages-2308192879.jpg",
   "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
@@ -934,62 +947,53 @@
   "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
   "https://www.jpost.com/international/article-919357": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4096,w_6144/752352",
   "https://www.jpost.com/middle-east/article-919377": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3944,w_7008/752374",
-  "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244": "https://img.turkiyetoday.com/images/2026/12/25/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244_20261225163205.jpg",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5504,w_8256/740638",
-  "https://abcnews.com/international/wirestory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507": "https://s.abcnews.com/images/International/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9_1600.jpg",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3061,w_4592/751910",
-  "https://www.jpost.com/israel-news/defense-news/article-919373": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2496,w_3744/749981",
-  "https://www.jpost.com/middle-east/article-919365": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752359",
-  "https://abcnews.com/international/wirestory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
-  "https://www.jpost.com/israel-news/defense-news/article-919347": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/752334",
-  "https://www.bbc.co.uk/news/articles/c6eww2r589vzo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_533,w_800/752347"
+  "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244": "https://img.turkiyetoday.com/images/2026/12/25/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244_20261225163205.jpg"
  },
  "notes": {
-  "israel": "Reservists say they are collapsing under longer call-ups while yeshiva students win exemptions. A government still holding its own ranks together is in no position to sign for many.",
-  "world": "Slovakia's prime minister sat with Putin in the Kremlin, a rare visit by an EU leader. Europe does not speak with one voice toward Moscow, and the king of the north takes note (Daniel 11:40).",
-  "trump": "Trump announced the strikes on Cuba himself and named the target as its drone and missile program. Daniel 11:38 speaks of one who shall \"honour the God of forces\".",
-  "iran": "Washington wrote early this month offering talks to head off escalation. The Times of Israel now reports Tehran confirms the offer and refuses to meet directly. No settlement is on the table.",
-  "cuba": "Airstrikes hit Havana, and Trump says no more are planned. A strike is not a seizure. Revelation 6:2 speaks of one who \"went forth conquering, and to conquer\", and nothing has been taken yet.",
-  "ruchina": "Trump called Taiwan part of China while letting chip curbs become law without his name on them. Taipei has rejected his reported remarks. The kings of the east gain ground without firing a shot.",
-  "ai": "Singapore has charged Megaspeed over servers full of Nvidia chips allegedly moved where they were not allowed to go. The race for computing power now runs through the courts."
+  "world": "A Russian cruise missile crossed into Finland, and Putin now calls it a technical fault. An apology costs Moscow little while NATO's newest border stays on edge.",
+  "iran": "Two tankers were hit by projectiles near Oman on their way through Hormuz. Tehran has turned down direct talks, and the shipping lane is still where the pressure lands.",
+  "saudi": "A Houthi-run outlet says a Saudi attack on Mocha killed at least 10; the claim is unconfirmed. The kingdom is fighting on its southern flank while Washington presses it toward Israel.",
+  "turkey": "Damascus is said to be asking Israel for direct talks on a security deal, while its foreign minister calls the Abraham Accords nowhere near. A border arrangement is one thing. Normalization is another, and Syria says it is far from that.",
+  "cuba": "The BBC calls it a limited strike with no clear next step, and Russia has asked the Security Council to meet. Nothing on the island has changed hands.",
+  "ruchina": "The Pentagon has taken Chinese memory-chip maker CXMT off its list of military companies, a day after chip export limits became law unsigned. Beijing keeps gaining ground in the chip fight without giving any.",
+  "ai": "Israel's army now has a whole branch built around robots and AI, and it is planning combat units that act on their own. Revelation 13:15 speaks of an image given life that could cause men to be killed."
  },
- "notesAt": "2026-12-28T11:52:37Z",
+ "notesAt": "2026-12-28T23:52:45Z",
  "noteLinks": {
-  "israel": {
-   "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550"
-  },
   "world": {
-   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887"
-  },
-  "trump": {
-   "title": "U.S. launches military strike on Cuba",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
   },
   "iran": {
-   "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days"
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919633"
+  },
+  "saudi": {
+   "title": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919634"
+  },
+  "turkey": {
+   "title": "Syria said to message Israel, seeking direct talks on security deal",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/syria-said-to-message-israel-seeking-direct-talks-on-security-deal"
   },
   "cuba": {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo"
   },
   "ruchina": {
-   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-   "source": "Sky News",
-   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-919630"
   },
   "ai": {
-   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+   "title": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/"
   }
  },
  "week": {
@@ -1498,11 +1502,10 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-28T23:37:49Z",
+ "hazardsAt": "2026-12-28T23:53:41Z",
  "warnings": [],
- "checked": "2026-12-28T23:37:49Z",
+ "checked": "2026-12-28T23:53:41Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
