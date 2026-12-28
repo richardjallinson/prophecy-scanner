@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:13:10Z",
+ "updated": "2026-12-28T20:14:02Z",
  "items": [
   {
    "title": "'We are all collapsing': Reservists slam government over call-up extension, haredi draft exemptions",
@@ -532,21 +532,24 @@
    "image": "https://static.dw.com/image/77214773_6.jpg"
   },
   {
-   "title": "American, Southwest cancel flights to Cuba in wake of U.S. airstrikes",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2VsSzBlS0Zhd0IzYmVkNXZhcDlCQ2FpcW5JZWFhaEFWR1dqdjFwcEVWOV9UZjlpOTVuend1R296RG5md1d5M2V2TFBnS2VUTHZhQmdFVkVlalNUOXdIUlVCNkl4MC1ib09UcVFCSXBJeXN5WjhJT3lhYmx3cmt0Yktfak1PMENZZVkxLXBuS0hoX3d5MnFj",
-   "source": "Yahoo",
-   "published": "2026-12-28T17:11:08Z",
-   "summary": "",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Trump says the administration was ‘shocked’ by Cuba’s weapons stockpile",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlN1V19LVnU3SGpkR05ZZWdoTGtOZWlXcXVwQXRpM05lWVVaQm8tNkhhajM0X2dMdEpBR01tRXlOZFh1MDlsdHY5empRbDVCT0NKd0VxYVp1V1BNMjl2aDVYdVFaeEFMSndJVmxPZ3l6RkRtQVl6b3lZN0k2X1c4SWVQbWY0Z21GVk1Z",
    "source": "CNN",
    "published": "2026-12-28T16:56:00Z",
    "summary": ""
+  },
+  {
+   "title": "Cuba Severs Diplomatic Ties With The US And Declares It Does Not Pose ‘A Threat’ After American Attack",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGdINTI1T3hBUVhyUzdBNnFVQW5jTEVaaGhEU2JKX0dXVEpYeTROVUd0U0wwN1NRbXNvZXNncFYzcjRmNDc0ZTVIWHpOVUZDMGV0cG5XTlJKQzRuS09kSEpfa0FTM1M1M3NhRGt5MktTX2w2MDVxb041djQxZmdZX1lqU3FZdVpjTEhjQUtudFB6RjJm",
+   "source": "Yahoo",
+   "published": "2026-12-28T16:52:55Z",
+   "summary": "",
+   "also": [
+    "Times of Israel",
+    "Yahoo Finance Australia",
+    "Arab News",
+    "Al Arabiya"
+   ]
   },
   {
    "title": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
@@ -1480,9 +1483,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-28T20:13:10Z",
+ "hazardsAt": "2026-12-28T20:14:02Z",
  "warnings": [],
- "checked": "2026-12-28T20:13:10Z",
+ "checked": "2026-12-28T20:14:02Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
