@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:27:13Z",
+ "updated": "2026-12-28T09:42:58Z",
  "items": [
   {
    "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
@@ -15,7 +15,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-28T09:24:46Z",
    "summary": "An IDF statement did not mentioמ Bluth's future role, and multiple IDF sources said that this could be an open question for months.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_852,w_1280/751864"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/732535"
   },
   {
    "title": "Rafael in talks to join Anduril's Loyal Wingman program - report",
@@ -106,8 +106,7 @@
    "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
-    "CBS News",
-    "AP News"
+    "CBS News"
    ]
   },
   {
@@ -127,18 +126,10 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/3899588a-2625-4827-b3ff-9109c2f15260/thumbnail/1200x630/73e169d56fa8a483f485b91855e36984/gettyimages-2308192879.jpg"
   },
   {
-   "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-   "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
-   "source": "ABC News",
-   "published": "2026-12-28T09:00:32Z",
-   "summary": "U.S.-Cuba relations have been complex since the 1950s",
-   "image": "https://s.abcnews.com/images/US/wirestory_64b9306ecffdf64c8fa0896742ef4f7b_16x9_1600.jpg"
-  },
-  {
    "title": "Trump says US has launched strikes on Cuba in a major escalation",
    "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
    "source": "ABC News",
-   "published": "2026-12-28T08:58:25Z",
+   "published": "2026-12-28T09:15:01Z",
    "summary": "President Donald Trump says that the U.S. launched precision strikes on Cuba",
    "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg",
    "also": [
@@ -146,10 +137,25 @@
    ]
   },
   {
-   "title": "Latin American News | Latest Latin American News",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ndGJHcWFWd3JYNVhLbDFQbjRLNDZnWlVPRUVlS0FQcVhBTzI4emRPS2dwZ2pzWWphdzZ1YXl0T0l2X1UwT1drcXliZnM",
+   "title": "Japan executes 2 death row inmates including 2016 care home killer",
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "source": "ABC News",
+   "published": "2026-12-28T09:14:15Z",
+   "summary": "Japan has executed two death row inmates, including Satoshi Uematsu, who killed 19 disabled people in 2016",
+   "image": "https://s.abcnews.com/images/International/wirestory_65c75528a514399b8cda1f1f2468a556_16x9_1600.jpg"
+  },
+  {
+   "title": "Africa News Reports | Latest News in Africa",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQmVmQkNENXZhMGRlTFh2Mkh6cUhHc2REN3prU2RDdkNlSHZ5bDRoZDVrUG9ieVpGMXM5VmZVMWFhWXM",
    "source": "AP News",
-   "published": "2026-12-28T09:11:45Z",
+   "published": "2026-12-28T09:33:49Z",
+   "summary": ""
+  },
+  {
+   "title": "Politics: Latest and breaking political news today",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
+   "source": "Politico",
+   "published": "2026-12-28T09:31:47Z",
    "summary": ""
   },
   {
@@ -197,14 +203,6 @@
    "published": "2026-12-28T02:16:33Z",
    "summary": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the station 17 years ago.",
    "image": "https://i.cbc.ca/ais/343cfba6-001f-4162-81ab-a3de478f1f00,1798422809984/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C3744%2C2106%29%3B"
-  },
-  {
-   "title": "Serbia's student movement declares victory in presidential election",
-   "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
-   "source": "DW",
-   "published": "2026-12-27T20:31:00Z",
-   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-   "image": "https://static.dw.com/image/80302217_6.jpg"
   }
  ],
  "trump": [
@@ -230,6 +228,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
+   "title": "Trump announces 'precision' strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGtFaWJ2M0lkb2tqV3ZLcTRIcU56ZHJlMWVuMm9QVWNpV042S3JXenZ6WDkyLWdhaXhoZ1RtZWlVeHhSMWpQcHpvc0xNWm1zOHc3S2l6clVLRTFYOTB1eGc3Y3hIRWdhY0JzQkdTY2ZGRnBiVDgwV3QzMENrMlRvMi1raDJjVzA",
+   "source": "Politico",
+   "published": "2026-12-28T09:06:39Z",
+   "summary": ""
+  },
+  {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
    "source": "NPR",
@@ -239,13 +244,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y",
-   "source": "AP News",
-   "published": "2026-12-28T08:29:00Z",
-   "summary": ""
   },
   {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
@@ -500,8 +498,16 @@
    "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
    "source": "CBC News",
    "published": "2026-12-27T18:29:32Z",
-   "summary": "Dominican authorities seized more than 250,000 litres of diesel from a ship bound for Cuba as US pressure on the island continues.",
+   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
    "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+  },
+  {
+   "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
+   "url": "https://www.jpost.com/international/article-919554",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T07:16:43Z",
+   "summary": "\"The United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,\" the president said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
   },
   {
    "title": "Why has the US struck Cuba and what do we know so far?",
@@ -512,41 +518,23 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Trump says US has launched strikes on Cuba in a major escalation",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "source": "ABC News",
+   "published": "2026-12-28T09:15:01Z",
+   "summary": "President Donald Trump says that the U.S. launched precision strikes on Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg",
+   "also": [
+    "NPR",
+    "AP News"
+   ]
+  },
+  {
    "title": "Trump says no more attacks on Cuba planned",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemNHWmpjU0Rvdm9xd3lneDZQRWkxZFRkZ0lEVEtaUVRvbUNpSDRHclA4NEQ2eVQ4ZjhqWkNpQTd1eEhSRjNzRlJ2UkxOdy1LaEtOUURQUVVrWkNCWVg4a05qYWIwSDUzeXVOR0Vtb20xd3Y2RjBfTlh1UGJLWW1UVUIzbVVmMHl3ZDh6YmZWX0xLQQ",
    "source": "Times of Israel",
    "published": "2026-12-28T09:20:04Z",
    "summary": ""
-  },
-  {
-   "title": "Trump says U.S. launched 'precision strike' against Cuba",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-   "source": "NPR",
-   "published": "2026-12-28T08:20:42Z",
-   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
-   "also": [
-    "CBS News",
-    "Yahoo",
-    "AP News",
-    "Yahoo! Finance Canada"
-   ]
-  },
-  {
-   "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-   "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
-   "source": "ABC News",
-   "published": "2026-12-28T09:00:32Z",
-   "summary": "U.S.-Cuba relations have been complex since the 1950s",
-   "image": "https://s.abcnews.com/images/US/wirestory_64b9306ecffdf64c8fa0896742ef4f7b_16x9_1600.jpg"
-  },
-  {
-   "title": "Trump says US has launched strikes on Cuba in a major escalation",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-28T08:58:25Z",
-   "summary": "President Donald Trump says that the U.S. launched precision strikes on Cuba",
-   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
   },
   {
    "title": "U.S. launches military strike on Cuba",
@@ -556,16 +544,19 @@
    "summary": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
    "also": [
-    "CNN"
+    "CBS News",
+    "Politico",
+    "Yahoo",
+    "Yahoo Finance Australia"
    ]
   },
   {
-   "title": "US strikes Cuban military, naval targets in Havana after Trump gives order",
-   "url": "https://www.jpost.com/international/article-919554",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T07:16:43Z",
-   "summary": "\"The United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,\" the president said.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3855,w_5783/752317"
+   "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
+   "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
+   "source": "ABC News",
+   "published": "2026-12-28T09:06:28Z",
+   "summary": "U.S.-Cuba relations have been complex since the 1950s",
+   "image": "https://s.abcnews.com/images/US/wirestory_64b9306ecffdf64c8fa0896742ef4f7b_16x9_1600.jpg"
   },
   {
    "title": "Iran condemns US attack on Cuba",
@@ -595,6 +586,14 @@
    "source": "Al Arabiya",
    "published": "2026-12-27T22:50:14Z",
    "summary": ""
+  },
+  {
+   "title": "What are the Trump administration's goals with Cuba?",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "source": "NPR",
+   "published": "2026-12-27T22:01:22Z",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   }
  ],
  "g7": [
@@ -617,13 +616,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg"
   },
   {
-   "title": "Leaders get increasingly blunt to Trump’s face at G20",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw",
-   "source": "CNN",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump takes the G20 stage",
    "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
    "source": "Politico",
@@ -640,6 +632,13 @@
    "published": "2026-12-27T20:52:20Z",
    "summary": "Trump pressed Israel's new prime minister to normalize relations with Syria and warned Iran again as tensions rise.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
+  },
+  {
+   "title": "Syria records 6.2 million visitor arrivals in first nine months of 2026, up 118 pct",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWXFBT2doOHlnVTgyS0toZV9xLVp0NWFnWW96OVVGTGZVRGxOd25Yb0ZmanFHdlJHRTd5RnVEZVJLLUM1ajNfLXpvMUlNY0p4cTVfR2ZkbXRYYXNFYnotOHFXSFRJZ3Z4dnEtOGZnYW1BZ2ZEcUNIUHhhUWthbjdMTk9jbkNVSGtVUFNaNkJzZjY2UHR1R2R1OEQ2WVgxQXZka05MU0JENHV1RUdZSFFCNkN1aEtVcHdrT0hmaVhKb0VzSmN2UWItQld4UU90Mll3NjhIREFR0gHbAUFVX3lxTE1kZHE1enlMOTM0TTRzRnNPRGV6U05xenFNVlBZbXpJdzlMb3NvTGZCQ0FnZkxucm5xbWkxOTVZOFQxY095Q0NMRHVLdk9sZ01SLUtDVnh1bTJmbl9WZ2diZlR6SUY0Z3NwNTJjX3VNZ0VGbmFrODFQaWZ3MHh4Qnk2azJxbHIwRzgyQU5PNGlnWXlsMFJKdDBiM19PbFdpLXlPY2puSFFJWXQzc2gyOGtYZ1FHMUx5ZHFOdnctcE15ay1NY21nUl9vckNDbGdpNVduQ09jLXBPb3FyQQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-28T09:07:00Z",
+   "summary": ""
   },
   {
    "title": "Indonesia snubs Turkey's claim on second-hand S-400 interest",
@@ -689,14 +688,11 @@
    ]
   },
   {
-   "title": "Israeli military says it killed militant in strike in southern Syria",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWk4SzZpYWdZcnNWLXZOeGlhclR0a21FYzA2ekZpcUlQcHJkSlo0aWQ0cTZZRTFfNVJSYzdjOWZCc2l0YTVMdzVwbkpqWjRHc1lyYTBfd0pnX0h0d3FfTktCelVkc09NOGRyQ19GRG80SENUZkpfVU9FbklzbHdfWEFQOG1fZTdxY1RfZVhFQ2NrQUFfU1hhTmwxWXdLTEpBRFoyTEF1RzBTR3o4Z2ZwZzJuYXlQaWs5dzZ3QVg5cGw2aFFv0gHKAUFVX3lxTE9HbnN0c24tdHdYcVR2bE5PSy1pUTJqaG1jMVItaXBBRWdrX1hQSVQ1V2JORWlYTWZpLXlXTlF4VzZ1YUMwLUl5UkNteGhEY3UyZTZKRmdoU1B0TE9hLS1oSjU1clo2cnZjbFpxN2tOem9VZUZqV1ZPY19hcGxRT2hRdkFqM01jU1c2eDdGdXFGQUVzMGxkcmFfejN3WWwwZllQODVUSzJnT1ZpdkJMTGdoVm03czhnNUNMS09CTFZFajhyZENNWVJhY1E",
-   "source": "Al Arabiya",
-   "published": "2026-12-27T07:45:00Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Israeli military says kills militant in strike in southern Syria",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWhSYlFiSTVOanEwSERraUlCMkFtM3hZS0VycmpYMEJaV1R0b3RCczdYTVNvQ0pXMi04ejJLRkNnbDk2RWYtbURfa1dzRFNTeXFWcTB3UVZQQUdlNE94dGRqbjBRMldGSVRlQUExT28xVGRZWkllNFhMbmRGc1hONE11ZS1NMzRneUZlN0dfN01reS1aREFHdnVtVC1nc2JjYmNFYjY4cHNpZ1pvdmc",
+   "source": "Arab News",
+   "published": "2026-12-27T04:01:54Z",
+   "summary": ""
   }
  ],
  "temple": [
@@ -709,6 +705,23 @@
   }
  ],
  "ruchina": [
+  {
+   "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVk5YcXQwOVRFSV9mQ1doR1JQTEI3UENMUkNJZUpuZV9VV3pYVXBtLV95ZEc4UHR4RXlQTjNrQklUUThVR2ZnWjVNUUdyYmRQbnJkT19maUJnLWhVbkNKMmhPOXNHbThNempndXJDVFJGZkRLNW5RQ01pSDc3U2FtYVJtNjRZWmVmYlE",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-28T09:23:18Z",
+   "summary": "",
+   "also": [
+    "Arab News"
+   ]
+  },
+  {
+   "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2lPSldKVVBvZHRKZ3U1YTI4TzVCcFpzcTZBZVp1X1RXYzVrNXBNUmhrVmdyV2FvUGVRU19CRTg5cTNHcHRXU1JxRXA0aWlVdEl4RE9zbjBJSGJWNW1PTklqSXpEQzdiMllYRHpYX1RsVzZjeDU0V0MyenVmTGxkTXpPZUlXRW1YU3c",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-28T09:13:10Z",
+   "summary": ""
+  },
   {
    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
@@ -750,24 +763,17 @@
    "summary": ""
   },
   {
-   "title": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1ZPYWVNQnZ4cm9XTFY2b2l4bzRHRkJYZ19YWHpHTXJrcFM2ZzloMDVkR29VTXpGZUNRcHRBb1RZR1BHU0NKMDhFMjVpbm5RRGdRSXRVQXZDeU16by1MN3EzN1FGeS16QW4tRGptYjh0SFNnLUJ3bHNSdGpockswRlhPS1l6ZlZiOXktNU83RGFTY2ZoWndsVUhPWjc",
-   "source": "Arab News",
-   "published": "2026-12-28T01:46:40Z",
+   "title": "LEQEMBI® (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer’s Disease",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN29Pa1NkRThkT0luSVczOXM0U0F1bFZSV3BwdEJiUWE2d0x1MkpRdEM3MUlKUkt4MHFGd01Rb1E4Vm9BNWpESnFkZmJCWk1mOTdZeWtvTTdSVW0yQjJ1YXNqR2NVZWFwS0t4TkR2TnQtWVNUZUZvT0tHNzdiOHdNX2pMaXRsZVZKM2VDRm02VjZjUHFGNG5pbjRqcWJtTzJKX3c",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-27T23:30:00Z",
    "summary": ""
   },
   {
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-28T00:17:54Z",
-   "summary": ""
-  },
-  {
-   "title": "LEQEMBI® (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer’s Disease",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN29Pa1NkRThkT0luSVczOXM0U0F1bFZSV3BwdEJiUWE2d0x1MkpRdEM3MUlKUkt4MHFGd01Rb1E4Vm9BNWpESnFkZmJCWk1mOTdZeWtvTTdSVW0yQjJ1YXNqR2NVZWFwS0t4TkR2TnQtWVNUZUZvT0tHNzdiOHdNX2pMaXRsZVZKM2VDRm02VjZjUHFGNG5pbjRqcWJtTzJKX3c",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-27T23:30:00Z",
+   "published": "2026-12-27T23:17:10Z",
    "summary": ""
   },
   {
@@ -878,7 +884,7 @@
    "summary": ""
   },
   {
-   "title": "The secret AI language that has safety experts raising the alarm | CBC News",
+   "title": "Why 'neuralese' has AI safety experts so worried",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
    "source": "CBC News",
    "published": "2026-12-25T09:03:13Z",
@@ -1499,9 +1505,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2026-12-28T09:27:13Z",
+ "hazardsAt": "2026-12-28T09:42:58Z",
  "warnings": [],
- "checked": "2026-12-28T09:27:13Z",
+ "checked": "2026-12-28T09:42:58Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
