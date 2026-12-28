@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-27T23:44:52Z",
+ "updated": "2026-12-28T00:00:38Z",
  "items": [
   {
-   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919466",
+   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
    "source": "Jerusalem Post",
-   "published": "2026-12-27T11:55:25Z",
-   "summary": ""
+   "published": "2026-12-27T22:47:44Z",
+   "summary": "Participants noted that the latest demonstration had been calmer but emphasized the need to expedite the punishment of offenders without resorting to complex legislative procedures.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561"
   },
   {
    "title": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
@@ -30,14 +31,6 @@
    "source": "Times of Israel",
    "published": "2026-12-27T23:37:30Z",
    "summary": ""
-  },
-  {
-   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T22:47:44Z",
-   "summary": "Participants noted that the latest demonstration had been calmer but emphasized the need to expedite the punishment of offenders without resorting to complex legislative procedures.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561"
   },
   {
    "title": "Still Life in Israel: Former hostage Avigail Idan’s great-aunt on a mission that hasn’t ended",
@@ -101,27 +94,27 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919523",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T18:45:15Z",
+   "summary": "The reported targeting of a Kurdish Iranian opposition group comes amid Baghdad's efforts to rein in Iranian-backed militias and growing pressure from Tehran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212"
   }
  ],
  "world": [
   {
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-   "source": "BBC News",
-   "published": "2026-12-27T21:55:31Z",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+   "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+   "source": "Sky News",
+   "published": "2026-12-27T21:11:00Z",
+   "summary": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-hezbollah_7442713.jpg?20261227214749",
    "also": [
-    "CBC News"
+    "DW"
    ]
-  },
-  {
-   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-   "source": "CBS News",
-   "published": "2026-12-27T10:20:13Z",
-   "summary": "Right-wing rioters blocked Tel Aviv's Ayalon Highway for more than seven hours in a third week of protests against the Eisenkot government; police say 31 officers were among the injured. Netanyahu told the rally by video that Eisenkot plans",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
   },
   {
    "title": "Politics: Latest and breaking political news today",
@@ -139,6 +132,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
+   "title": "Trump says chips export control bill can become law, but he won't sign it",
+   "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
+   "source": "CBC News",
+   "published": "2026-12-27T22:36:33Z",
+   "summary": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would…",
+   "image": "https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B"
+  },
+  {
    "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw",
    "source": "AP News",
@@ -152,6 +153,14 @@
    "published": "2026-12-27T22:01:16Z",
    "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+  },
+  {
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "source": "BBC News",
+   "published": "2026-12-27T21:55:31Z",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
   },
   {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -201,14 +210,6 @@
    "published": "2026-12-27T18:29:32Z",
    "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
    "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-  },
-  {
-   "title": "Russian attacks kill 10 in Ukraine",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
-   "source": "CBS News",
-   "published": "2026-12-27T15:43:21Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
   }
  ],
  "trump": [
@@ -221,9 +222,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "also": [
     "CBS News",
+    "CBC News",
     "NBC News",
     "Politico"
    ]
+  },
+  {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "url": "https://www.jpost.com/american-politics/article-919532",
+   "source": "Jerusalem Post",
+   "published": "2026-12-27T20:52:20Z",
+   "summary": "Trump pressed Israel's new prime minister to normalize relations with Syria and warned Iran again as tensions rise.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250"
   },
   {
    "title": "Trump targets Somali remittances in new national security move",
@@ -246,7 +256,7 @@
    "source": "BBC News",
    "published": "2026-12-27T21:44:15Z",
    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4af9/live/8e4235a0-0236-11f2-ba97-611a076c63cf.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -274,14 +284,6 @@
    "published": "2026-12-27T14:09:49Z",
    "summary": "Some lawmakers on both sides of the aisle are urging President Donald Trump to not launch military action against Cuba after a U.S. warship was spotted off the island’s coast. The bipartisan pushback comes as the president weighs…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg"
-  },
-  {
-   "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
-   "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122",
-   "source": "CBC News",
-   "published": "2026-12-26T09:00:00Z",
-   "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from…",
-   "image": "https://i.cbc.ca/ais/565054e7-baf5-4936-a00c-397529086412,1798063557660/full/max/0/default.jpg?im=Crop%2Crect%3D%28429%2C0%2C3025%2C1701%29%3B"
   },
   {
    "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
@@ -318,19 +320,11 @@
  ],
  "iran": [
   {
-   "title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
-   "source": "Jerusalem Post",
-   "published": "2026-12-27T09:42:53Z",
-   "summary": "Mohammad Eslami, head of Iran's Atomic Energy Organization, told state media there has been no cut in the pace or scale of Tehran's nuclear work, which he said will continue 'stronger than before'.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521"
-  },
-  {
    "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkQ3Q0ZIY3M3ZlVyNjloTFpCOHdlWFFsOTZmR0lsLUwtbk5hT18tSmFScWdqV1V5TFlUQmZxcDJWMlZfMWpzLTQ0b3JtQmM4RU40dEhYSllENUtvc3ktc0IzbktwMzJ0bEFFeFBoTUo5Um5IRmNick1iSkJBR1lXb1VLS2pMLTF2TEUweXFfdWxxR2xYeU5yQVE5b041UzhQZ0xEbGR1VWhTb1JvTkQzemExcXVXYzQ",
+   "url": "https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response/",
    "source": "Times of Israel",
-   "published": "2026-12-27T23:37:30Z",
-   "summary": ""
+   "published": "2026-12-27T23:51:00Z",
+   "summary": "A report says Washington offered Tehran direct talks within days to avert escalation and got no reply. It rests on unnamed sources, and a US official disputes that a letter was sent."
   },
   {
    "title": "US President Donald Trump warns Iran over renewed nuclear activity in an",
@@ -359,7 +353,10 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnc",
    "source": "Times of Israel",
    "published": "2026-12-27T20:49:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo News"
+   ]
   },
   {
    "title": "Drone strikes Iraqi Kurdistan as tensions mount between Baghdad, Iranian-backed militias - analysis",
@@ -404,6 +401,14 @@
    "published": "2026-12-26T07:40:00Z",
    "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "image": "https://static.dw.com/image/75869372_6.jpg"
+  },
+  {
+   "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "source": "NBC News",
+   "published": "2026-12-22T00:23:46Z",
+   "summary": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   }
  ],
  "saudi": [
@@ -496,12 +501,16 @@
  ],
  "cuba": [
   {
-   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-   "source": "NBC News",
-   "published": "2026-12-27T10:23:45Z",
-   "summary": "Members of Congress are warning against military action in Cuba as a US Navy expeditionary sea base was filmed off Cuba's eastern tip and US tanker planes gather in Florida. Southern Command calls the activity training; no strike has been r",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
+   "source": "CBC News",
+   "published": "2026-12-27T18:29:32Z",
+   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
+   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+   "also": [
+    "CNN",
+    "ABC News"
+   ]
   },
   {
    "title": "Why are tensions high between the US and Cuba right now?",
@@ -517,14 +526,6 @@
    ]
   },
   {
-   "title": "What are the Trump administration's goals with Cuba?",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
-   "source": "NPR",
-   "published": "2026-12-27T22:01:22Z",
-   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
    "source": "NPR",
@@ -532,11 +533,18 @@
    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy…",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
    "also": [
-    "Yahoo",
-    "CBS News",
     "NBC News",
+    "CBS News",
     "Politico"
    ]
+  },
+  {
+   "title": "What are the Trump administration's goals with Cuba?",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "source": "NPR",
+   "published": "2026-12-27T22:01:22Z",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Lawmakers Urge Trump to Not Launch Military Action in Cuba",
@@ -547,20 +555,7 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_trumpkljhjlk-fm1wg8.jpg",
    "also": [
     "Yahoo",
-    "CBS News",
     "Jerusalem Post"
-   ]
-  },
-  {
-   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338",
-   "source": "CBC News",
-   "published": "2026-12-27T18:29:32Z",
-   "summary": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government…",
-   "image": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
-   "also": [
-    "CNN",
-    "ABC News"
    ]
   },
   {
@@ -707,14 +702,6 @@
  ],
  "ruchina": [
   {
-   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
-   "source": "ABC News",
-   "published": "2026-12-27T15:38:25Z",
-   "summary": "Russian attacks across Ukraine have killed 10 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
-  },
-  {
    "title": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass",
    "url": "https://www.jpost.com/american-politics/article-919536",
    "source": "Jerusalem Post",
@@ -728,10 +715,17 @@
    ]
   },
   {
+   "title": "LEQEMBI® (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer’s Disease",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN29Pa1NkRThkT0luSVczOXM0U0F1bFZSV3BwdEJiUWE2d0x1MkpRdEM3MUlKUkt4MHFGd01Rb1E4Vm9BNWpESnFkZmJCWk1mOTdZeWtvTTdSVW0yQjJ1YXNqR2NVZWFwS0t4TkR2TnQtWVNUZUZvT0tHNzdiOHdNX2pMaXRsZVZKM2VDRm02VjZjUHFGNG5pbjRqcWJtTzJKX3c",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-27T23:30:00Z",
+   "summary": ""
+  },
+  {
    "title": "Russia-Ukraine | Breaking News & Live Updates",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw",
    "source": "AP News",
-   "published": "2026-12-27T18:15:10Z",
+   "published": "2026-12-27T20:15:39Z",
    "summary": ""
   },
   {
@@ -759,6 +753,14 @@
    "published": "2026-12-27T15:43:21Z",
    "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
+  },
+  {
+   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
+   "source": "ABC News",
+   "published": "2026-12-27T15:38:25Z",
+   "summary": "Russian attacks across Ukraine have killed 10 people",
+   "image": "https://s.abcnews.com/images/International/wirestory_9fd306598d2b106ded121d8a7ce0b11c_16x9_1600.jpg"
   },
   {
    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
@@ -793,17 +795,17 @@
    "source": "Al Arabiya",
    "published": "2026-12-26T17:07:29Z",
    "summary": ""
-  },
-  {
-   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
-   "source": "DW",
-   "published": "2026-12-26T16:03:00Z",
-   "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-   "image": "https://static.dw.com/image/78236479_6.jpg"
   }
  ],
  "ai": [
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "source": "BBC News",
+   "published": "2026-12-27T22:57:46Z",
+   "summary": "Trump says he will not sign the bill curbing China's access to advanced AI chips but will let it become law without his signature.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+  },
   {
    "title": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass",
    "url": "https://www.jpost.com/american-politics/article-919536",
@@ -818,24 +820,21 @@
    ]
   },
   {
-   "title": "'Godfather of AI' Warns of Risks to Humanity",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzYwOW95dVJyeWd3SXQ3Z1g4Z1NPd1IzTUUxWEIwZ0NQWXp0RFhTeGFEN1VqelNyUGhuVWNtblhrdEFBMkpIQ1otZmNZT2c5U3VLUlFDX09jdUl1dWdDeE5WWWVKRlRpdTcxdnljc19lYzZMNFlmdlpEbW1rNzlrTS1LZXg3RC1iWEI5TWtwQ08zOUliMG9Xeg",
-   "source": "Yahoo",
-   "published": "2026-12-27T21:18:55Z",
-   "summary": ""
+   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+   "source": "CBS News",
+   "published": "2026-12-25T14:19:27Z",
+   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
+   "also": [
+    "Yahoo"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg"
   },
   {
    "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-27T13:59:40Z",
-   "summary": ""
-  },
-  {
-   "title": "Slovenia on AI’s Travel Radar: New Study Reveals Strong Destination Visibility",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV25Idl9fOGs3NllranFnbmY2UmdNQ1pmc3BCTjVsMU84eTg5WmNLV0FuQ2JYMGlOcnlkdXdObmtOWmN3MVJLWnE2REYzRndyN1FCRjhzajAyb1ZRVTg4T1YyZU5WNjVFQlNSTzRtNEowdmRmYXNwU0JNNkZUNFJSZTV0czdWQQ",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-27T11:11:00Z",
    "summary": ""
   },
   {
@@ -865,17 +864,7 @@
    "source": "NBC News",
    "published": "2026-12-25T20:06:18Z",
    "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
-   "also": [
-    "CNN"
-   ]
-  },
-  {
-   "title": "AI toys for kids that can discuss adult content raise concerns among Colorado consumer advocates",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmZpZkd5NzRDckxfNUFLQ0RVSm1rUW15RkVtT0lvZkM2RXlHRDVBQjlVei1NLUs2MFBXc2piSnhnb0M1RmVlbkdiQ0RvRnFBMkZMdHY0NWstR0ZPS1FnNkRyLTFTR1pITjNld0FKQjl0R01yQVpudjhJSUd0alNqUkhLS3ctYVJQTU5GaW1yazhwb0pOdXpZUQ",
-   "source": "CBS News",
-   "published": "2026-12-25T19:36:20Z",
-   "summary": ""
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg"
   },
   {
    "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
@@ -886,21 +875,39 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg"
   },
   {
-   "title": "Why 'neuralese' has AI safety experts so worried",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
-   "source": "CBC News",
-   "published": "2026-12-25T09:03:13Z",
-   "summary": ""
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "source": "BBC News",
+   "published": "2026-12-23T12:36:17Z",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE",
-   "source": "AP News",
-   "published": "2026-12-25T01:30:00Z",
-   "summary": ""
+   "title": "Voters outline their hopes and fears about AI in new focus groups",
+   "url": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
+   "source": "NBC News",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-jensen-huang-rs-5cd7a6.jpg"
+  },
+  {
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News",
+   "published": "2026-12-22T01:29:00Z",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
   }
  ],
  "images": {
+  "https://www.jpost.com/american-politics/article-919532": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1311,w_1969/752250",
+  "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1364,w_2048/752561",
+  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+  "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+  "https://www.jpost.com/middle-east/article-919508": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752545",
+  "https://www.jpost.com/middle-east/article-919523": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710212",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3514,w_5271/751340",
   "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556": "https://static.dw.com/image/77072079_6.jpg",
   "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg",
   "https://www.jpost.com/middle-east/iran-news/article-919469": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4988,w_7482/752521",
@@ -941,53 +948,50 @@
   "https://www.jpost.com/israel-news/article-919350": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4866,w_7299/752339",
   "https://www.jpost.com/israel-news/article-919340": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/729565",
   "https://www.jpost.com/israel-news/defense-news/article-919287": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752232",
-  "https://www.jpost.com/israel-news/article-919301": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752243",
-  "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg",
-  "https://www.jpost.com/international/article-919334": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3671,w_5507/752311",
-  "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
-  "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-  "https://www.jpost.com/israel-news/article-919333": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747631",
-  "https://www.jpost.com/israel-news/article-919332": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5409,w_8113/752310",
-  "https://www.jpost.com/middle-east/article-919326": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3594,w_5500/752291",
-  "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/d42dcdd9-55e4-4450-8479-09aafefed924/thumbnail/1200x630/7f3b0a9daab2623e0a3d0c759f1f94fc/gettyimages-2310707921.jpg",
-  "https://www.jpost.com/middle-east/iran-news/article-919248": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751563"
+  "https://www.jpost.com/israel-news/article-919301": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752243"
  },
  "noImage": [
   "https://www.arabnews.com/middle-east/three-dead-as-syria-security-source-reports-damascus-car-bomb-3017669"
  ],
  "notes": {
-  "israel": "Israel struck the Bekaa Valley a day after killing Hezbollah's military chief near Beirut. Lebanon's president calls it a dangerous escalation. The northern front is heating up, not settling toward any agreement.",
-  "world": "About 100 were arrested and 74 hurt as rioting against the Eisenkot government ran into a third week. Netanyahu told the crowd the new government wants an Iran-style dictatorship. A country fighting itself in the streets signs nothing.",
-  "iran": "Iran's nuclear chief says the work goes on \"stronger than before\" with no slowdown. Ezekiel 38:5 sets Persia among the nations that come against the mountains of Israel.",
-  "cuba": "Lawmakers are warning against military action in Cuba as US ships and planes gather near the island. No strike or landing has been reported. Revelation 6:2 tells of one who \"went forth conquering, and to conquer\".",
-  "ruchina": "A Polish minister says the drone that came down in southeastern Poland was likely Russian. The pressure from the north keeps landing on NATO's doorstep."
+  "israel": "Police say dozens of minors were among those arrested at the pro-Netanyahu riots. The new government is spending its first weeks holding the streets, not drafting agreements.",
+  "trump": "Trump is pressing Israel's new prime minister to normalize with Syria while warning Iran. Daniel 8:25 speaks of one who \"by peace shall destroy many\".",
+  "iran": "A letter offering direct talks within days reportedly went unanswered in Tehran. The report rests on unnamed sources and one US official disputes it, so it stays unconfirmed.",
+  "turkey": "Washington now wants Israel and Damascus at peace. A deal with Syria would widen the circle around Israel. That is the pathway, not the covenant.",
+  "cuba": "Dominican authorities stopped more than 250,000 litres of diesel bound for Cuba. The island is being squeezed without a shot fired.",
+  "ai": "Curbs on China's access to advanced AI chips will become law without a presidential signature. The race for computing power is now being fought in statute as well as in the labs."
  },
- "notesAt": "2026-12-27T11:55:25Z",
+ "notesAt": "2026-12-27T23:52:54Z",
  "noteLinks": {
   "israel": {
-   "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+   "title": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919466"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533"
   },
-  "world": {
-   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+  "trump": {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/american-politics/article-919532"
   },
   "iran": {
-   "title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
+   "title": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response/"
+  },
+  "turkey": {
+   "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+   "url": "https://www.jpost.com/american-politics/article-919532"
   },
   "cuba": {
-   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "source": "NBC News",
-   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+   "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338"
   },
-  "ruchina": {
-   "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
+  "ai": {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
   }
  },
  "week": {
@@ -1507,25 +1511,13 @@
    "from": "2026-12-27T17:56:35Z",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919517",
    "source": "Jerusalem Post (live)"
-  },
-  {
-   "id": "unrest-a2ed12f87f6e",
-   "category": "Unrest",
-   "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-   "summary": "Right-wing rioters blocked Tel Aviv's Ayalon Highway for more than seven hours in a third week of protests against the Eisenkot government; police say 31 officers were among the injured. Netanyahu told the rally by video that Eisenkot plans",
-   "place": "Israel",
-   "lat": 30.9,
-   "lon": 34.8,
-   "at": "2026-12-27T10:20:13Z",
-   "from": "2026-12-27T10:20:13Z",
-   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-   "source": "CBS News (live)"
   }
  ],
- "hazardsAt": "2026-12-27T23:44:52Z",
+ "hazardsAt": "2026-12-28T00:00:38Z",
  "warnings": [],
- "checked": "2026-12-27T23:44:52Z",
+ "checked": "2026-12-28T00:00:38Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
