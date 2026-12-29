@@ -1,48 +1,58 @@
 {
- "at": "2026-12-29T11:52:39Z",
+ "at": "2026-12-29T23:52:59Z",
  "tabs": {
-  "israel": "Coalition partners promised to pass two budgets within 145 days of taking office. Until they do, the government that would have to sign any covenant is still standing on a vote it has not yet won.",
-  "world": "The UN's aid chief warns of alarming reports from Sudan as fighting nears the Ethiopian border and thousands flee. \"For nation shall rise against nation, and kingdom against kingdom\" (Matthew 24:7).",
-  "trump": "The AP reads the Cuba strikes as one more push to assert dominance over the whole hemisphere. Compare Revelation 13:4.",
-  "iran": "",
-  "saudi": "Eisenkot is getting ready for a first trip to Abu Dhabi, and no date has been given. A visit to an old Accords partner walks the road Riyadh has not yet taken.",
+  "israel": "Two weeks of riots have left NIS 1.8 million in damage on the Ayalon Highway. A government still fighting on its own streets is a long way from signing anything with the nations.",
+  "world": "The UN chief and America's own allies spoke against the Cuba strikes at the Security Council. Words in that chamber bind nobody in Washington.",
+  "trump": "Ottawa is now asking what its military ties to US Southern Command mean after the Cuba strikes. A quarrel is not a horn plucked up by the roots (Daniel 7:8).",
+  "iran": "A US official tells Channel 12 that a return to war with Iran is being seriously weighed. It is one report and unconfirmed. Persia stands with Gog in Ezekiel 38:5, not on its own.",
+  "saudi": "The Houthis tell everyone to leave Saudi Arabia's Red Sea ports after a strike they say killed 37 in Mocha. The kingdom Washington wants in the Abraham Accords is fighting on its own coast.",
   "temple": "",
-  "ruchina": "Taipei is pushing back after the president again called the island part of China. Each time Washington says it, Beijing gains ground without firing a shot.",
-  "ai": "",
-  "cuba": "The Security Council will meet in emergency session over the strikes on Havana. So far it has been missiles from the air, with no ground taken and no leaders removed.",
+  "ruchina": "Moscow and Beijing led the attack on Washington at the Security Council over Cuba. For now the north and the east are joined in words only (Daniel 11:44).",
+  "ai": "The heads of the big AI companies are due before Congress in February. Lawmakers want answers on what these systems can already do. Revelation 13:15 speaks of an image given life to speak.",
+  "cuba": "Israeli intelligence reportedly told the president that Cuba holds Iranian drones able to reach the United States. It rests on one report and is unconfirmed.",
   "g7": "",
   "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "Eisenkot's two-year budget gamble and Netanyahu's shrinking path back to power - analysis",
+   "title": "Anti-government riots cause NIS 1.8 million in damage to Ayalon Highway in two weeks",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678"
-  },
-  "saudi": {
-   "title": "Israel, UAE seek to deepen ties as Eisenkot prepares for first Abu Dhabi visit",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-919668"
-  },
-  "cuba": {
-   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-  },
-  "trump": {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "source": "ABC News",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228"
+   "url": "https://www.jpost.com/israel-news/article-919752"
   },
   "world": {
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+   "title": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  "trump": {
+   "title": "Canada's ties with U.S. Southern Command called into question after Cuba strikes",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/canada-defence-military-ties-us-cuba-strikes-9.7476622"
+  },
+  "iran": {
+   "title": "Trump 'seriously considering renewing Iran war' — report",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-seriously-considering-renewing-iran-war-report/"
+  },
+  "saudi": {
+   "title": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-919755"
   },
   "ruchina": {
-   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+  },
+  "ai": {
+   "title": "AI CEOs to testify before Congress in February",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+  },
+  "cuba": {
+   "title": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/article-919751"
   }
  }
 }
