@@ -1,53 +1,48 @@
 {
- "at": "2026-12-28T23:52:45Z",
+ "at": "2026-12-29T11:52:39Z",
  "tabs": {
-  "israel": "",
-  "world": "A Russian cruise missile crossed into Finland, and Putin now calls it a technical fault. An apology costs Moscow little while NATO's newest border stays on edge.",
-  "trump": "",
-  "iran": "Two tankers were hit by projectiles near Oman on their way through Hormuz. Tehran has turned down direct talks, and the shipping lane is still where the pressure lands.",
-  "saudi": "A Houthi-run outlet says a Saudi attack on Mocha killed at least 10; the claim is unconfirmed. The kingdom is fighting on its southern flank while Washington presses it toward Israel.",
+  "israel": "Coalition partners promised to pass two budgets within 145 days of taking office. Until they do, the government that would have to sign any covenant is still standing on a vote it has not yet won.",
+  "world": "The UN's aid chief warns of alarming reports from Sudan as fighting nears the Ethiopian border and thousands flee. \"For nation shall rise against nation, and kingdom against kingdom\" (Matthew 24:7).",
+  "trump": "The AP reads the Cuba strikes as one more push to assert dominance over the whole hemisphere. Compare Revelation 13:4.",
+  "iran": "",
+  "saudi": "Eisenkot is getting ready for a first trip to Abu Dhabi, and no date has been given. A visit to an old Accords partner walks the road Riyadh has not yet taken.",
   "temple": "",
-  "ruchina": "The Pentagon has taken Chinese memory-chip maker CXMT off its list of military companies, a day after chip export limits became law unsigned. Beijing keeps gaining ground in the chip fight without giving any.",
-  "ai": "Israel's army now has a whole branch built around robots and AI, and it is planning combat units that act on their own. Revelation 13:15 speaks of an image given life that could cause men to be killed.",
-  "cuba": "The BBC calls it a limited strike with no clear next step, and Russia has asked the Security Council to meet. Nothing on the island has changed hands.",
+  "ruchina": "Taipei is pushing back after the president again called the island part of China. Each time Washington says it, Beijing gains ground without firing a shot.",
+  "ai": "",
+  "cuba": "The Security Council will meet in emergency session over the strikes on Havana. So far it has been missiles from the air, with no ground taken and no leaders removed.",
   "g7": "",
-  "turkey": "Damascus is said to be asking Israel for direct talks on a security deal, while its foreign minister calls the Abraham Accords nowhere near. A border arrangement is one thing. Normalization is another, and Syria says it is far from that."
+  "turkey": ""
  },
  "links": {
-  "turkey": {
-   "title": "Syria said to message Israel, seeking direct talks on security deal",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/syria-said-to-message-israel-seeking-direct-talks-on-security-deal"
-  },
-  "iran": {
-   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+  "israel": {
+   "title": "Eisenkot's two-year budget gamble and Netanyahu's shrinking path back to power - analysis",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919633"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678"
   },
   "saudi": {
-   "title": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha",
+   "title": "Israel, UAE seek to deepen ties as Eisenkot prepares for first Abu Dhabi visit",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919634"
-  },
-  "world": {
-   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+   "url": "https://www.jpost.com/israel-news/article-919668"
   },
   "cuba": {
-   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo"
+   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
   },
-  "ai": {
-   "title": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/"
+  "trump": {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228"
+  },
+  "world": {
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
   },
   "ruchina": {
-   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/international/article-919630"
+   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
   }
  }
 }
