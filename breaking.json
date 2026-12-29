@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T10:09:02Z",
+ "updated": "2026-12-29T10:24:51Z",
  "items": [
+  {
+   "title": "Israel, UAE seek to deepen ties as Eisenkot prepares for first Abu Dhabi visit",
+   "url": "https://www.jpost.com/israel-news/article-919668",
+   "source": "Jerusalem Post",
+   "published": "2026-12-29T10:09:24Z",
+   "summary": "A series of high-level diplomatic engagements took place within the first days of Israel's new government, including the UAE ambassador meeting with the PM and the Knesset speaker.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3684,w_5527/500385"
+  },
   {
    "title": "Mansour Abbas said to set one-month deadline for Eisenkot to add Ra’am to coalition",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3FsdTJEOW9jS21oaXVGSzFGVmxmMEZRdnZ3OFpVWWtMR01sVDhhZWRRcGUxWk9YM1lKQXp5LXU3eTJQZGQ2RTItSmQ1U09Qa2Z4MXFLazVVVlhkbVc1TWFHZnltM0lDM1ZFVHRPUGZDNE8zZVdXdzlGLThnYTNhdDBUNnVNeEJjVWRMN1dsNFNhQ0VGNjV4RjZ1d2NEZXlYel9XZlFiN0dSN3VyWGFBanp4SkQzU1ow",
@@ -93,17 +101,6 @@
    "published": "2026-12-29T07:11:14Z",
    "summary": "Fisher, who was placed 24th on Prime Minister Gadi Eisenkot's Yashar party electoral list, is expected to enter the Knesset, following the resignation of the deputy PM under the Norwegian Law.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752782"
-  },
-  {
-   "title": "Alan Gross, Cuba prison survivor, calls US airstrikes a ‘terrible loss’",
-   "url": "https://www.jpost.com/international/article-919638",
-   "source": "Jerusalem Post",
-   "published": "2026-12-29T01:16:21Z",
-   "summary": "Gross, who was accused of spying by the Cuban government in 2009, said Trump “certainly has not helped the people of Cuba” with military strikes.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/752771",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -159,6 +156,17 @@
    "image": "https://s.abcnews.com/images/US/wirestory_473b93072343e4cb53fab243d1a4800e_16x9_1600.jpg"
   },
   {
+   "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
+   "url": "https://www.cbc.ca/player/play/9.7476113",
+   "source": "CBC News",
+   "published": "2026-12-29T02:16:40Z",
+   "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off…",
+   "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
    "source": "BBC News",
@@ -172,14 +180,6 @@
    "source": "CNN",
    "published": "2026-12-29T09:00:22Z",
    "summary": ""
-  },
-  {
-   "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
-   "url": "https://www.cbc.ca/player/play/9.7476113",
-   "source": "CBC News",
-   "published": "2026-12-29T02:16:40Z",
-   "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off…",
-   "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B"
   },
   {
    "title": "Putin admits Russian missile crossed into Finland",
@@ -231,20 +231,27 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F44%2F4ed70f9f4134a055942d498dafb4%2Fgettyimages-2310910368.jpg"
   },
   {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-29T07:22:19Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
-  },
-  {
    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
    "source": "Sky News",
    "published": "2026-12-28T00:24:00Z",
    "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
+  },
+  {
+   "title": "Trump’s proposed remittance ban threatens a lifeline for Somali families already facing hunger",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2h3eFBuSDVQZFd0RmtJSzZHbDIzOVZXT2tOd3dUT2FNLTB5NnhVMjg4c1ZqVXpVZ3ZWLVg5UFhRODRGbFFULV9vYkRBV0lFN3RielEwWWd5blhtdDlxQ3dJXzVZLUpqanlKZ2QwZ0ZPSkRFaktHMnRjc1FrMjFZdF9YVzVtenduQUZtb3ZGWF9OdkFtTVhZ",
+   "source": "AP News",
+   "published": "2026-12-29T08:27:00Z",
+   "summary": ""
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-29T07:22:19Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   },
   {
    "title": "Trump met with pushback after calling Taiwan part of China",
@@ -358,16 +365,20 @@
  ],
  "saudi": [
   {
-   "title": "Houthi-run Saba claims at least 15 killed in Saudi strike on Yemen's Mocha",
+   "title": "Houthi-run Saba says at least 10 killed in reported Saudi attack on Yemen's Mocha",
    "url": "https://www.jpost.com/middle-east/article-919634",
    "source": "Jerusalem Post",
    "published": "2026-12-28T22:59:48Z",
-   "summary": "The Saudi government media office did not immediately respond to a request for comment.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766",
-   "also": [
-    "Times of Israel",
-    "Al Arabiya"
-   ]
+   "summary": "The Houthi-run Saba news agency says a Saudi attack on the Red Sea port of Mocha killed at least 10 people. Riyadh's account was not reported.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766"
+  },
+  {
+   "title": "Israel, UAE seek to deepen ties as Eisenkot prepares for first Abu Dhabi visit",
+   "url": "https://www.jpost.com/israel-news/article-919668",
+   "source": "Jerusalem Post",
+   "published": "2026-12-29T10:09:24Z",
+   "summary": "A series of high-level diplomatic engagements took place within the first days of Israel's new government, including the UAE ambassador meeting with the PM and the Knesset speaker.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3684,w_5527/500385"
   },
   {
    "title": "Bennett submits bill to declare Qatar 'enemy state' of Israel, accuses Doha of funding terrorism",
@@ -383,6 +394,16 @@
    "source": "Al Arabiya",
    "published": "2026-12-29T08:13:00Z",
    "summary": ""
+  },
+  {
+   "title": "Saudi strike on market in southwest Yemen kills 12, Iran-backed Houthis claim",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzRUS2JKX0M5MVNEbV9vWG5IaFlQaHFqRkxSWlZxY19teXdTdHYtTFpuV25sMFRnZlZwak41MW5NMlRNdE94Zy02SkVWdTI3SzdSdTA5a0d1YWZuU1p2S0laZzhnbzlENzhXS1BIRVVHZEJremNyb1pMWERPUDlaNnFJUm8wRjM0em1QSl9FQ3h1ZlltRk90T1lhZGMzOGt5NHR1czNFUWZOalk",
+   "source": "Times of Israel",
+   "published": "2026-12-29T06:30:12Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "2 tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
@@ -437,14 +458,6 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg"
   },
   {
-   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-   "source": "ABC News",
-   "published": "2026-12-29T02:50:14Z",
-   "summary": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades",
-   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
-  },
-  {
    "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
    "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144",
    "source": "CBC News",
@@ -456,6 +469,32 @@
     "Al Arabiya",
     "Yahoo! Finance Canada"
    ]
+  },
+  {
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzZoOHgzQVRPX1dPTV9RN0xMbWY5NGpJUTJvUmNSSmJoNjF2YUlTTDdDZWxfMnZIeU1WeG5NUG1yTDh5d1RVVWJQdFVweWw4eGpUdzBxVzNZZkVLLTJET2JqWTF2MVNCaHQwVERwWjlSLVU5Y1RfUTdUZGlKYVZnQnFxazU",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-29T10:11:59Z",
+   "summary": "",
+   "also": [
+    "Yahoo Finance Australia",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "source": "ABC News",
+   "published": "2026-12-29T02:50:14Z",
+   "summary": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades",
+   "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
+  },
+  {
+   "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXc3M04taXBndXo2V2tURU5JUUhoRnY1LU1LVURXTnpfV2pPbm9rWWw4SGo5RWxOQ3VlTlR5N2FaTGhGQW4yN2dXOEZNc3VvaDAwN082a2k4cU9Makp1SlNQc05qd3MweDA5eUhZZkgxVndXcDVWdlBHTElNRDd5dVVNOXJaYlU",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-29T09:28:19Z",
+   "summary": ""
   },
   {
    "title": "🗞️ Today's front pages: Mbappé, Yamal and Cubarsí honoured before Cristiano",
@@ -473,10 +512,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8a42/live/986497b0-0346-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Asian markets bounce after selloff as Cuba fears subside for now",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFLYWdUQk5JdUY4dHpQNFhkMlhPQ0dkcUhsTnpKaW1MbXlHUm1JcVQxVFc3TlpHVTNVX0VSLURMdk9nTFRjQkZDUVpDdXhpZWtkUkU3NmotZnpxMG5aekxDSFNPclZOUVI1N1o3LVFWdzM3WEl3T2h6bGd5aEhscU1DeXk1c2pqSEE",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-29T08:23:08Z",
+   "title": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c",
+   "source": "CNN",
+   "published": "2026-12-29T07:12:31Z",
    "summary": ""
   },
   {
@@ -500,33 +539,15 @@
    "source": "Arab News",
    "published": "2026-12-29T05:23:50Z",
    "summary": ""
-  },
-  {
-   "title": "Alan Gross, Cuba prison survivor, calls US airstrikes a ‘terrible loss’",
-   "url": "https://www.jpost.com/international/article-919638",
-   "source": "Jerusalem Post",
-   "published": "2026-12-29T01:16:21Z",
-   "summary": "Gross, who was accused of spying by the Cuban government in 2009, said Trump “certainly has not helped the people of Cuba” with military strikes.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/752771"
-  },
-  {
-   "title": "‘A very large wager’: Rubio places a political bet on Cuba",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejNuUThsbi1CMEg5TE40aG43VVNKamE4RFItSVJEQ2VlMVBOLTBYNl9xTzBlbUpnVXBMNEJITjAyb1p4VEdJY19mNVEtN1VzUTFWUHZPX1lxWVRaakhoV1FWS2lzRk16dW5OLXREb3hpT3lzc1ZHbmdzSmp2MGV0eDBmTk1IckZmOGZLVVlLWDM1VVpMcGc",
-   "source": "Politico",
-   "published": "2026-12-29T00:02:00Z",
-   "summary": ""
   }
  ],
  "g7": [
   {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
+   "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB",
+   "source": "AP News",
+   "published": "2026-12-22T09:47:00Z",
+   "summary": ""
   },
   {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
@@ -755,6 +776,13 @@
    ]
   },
   {
+   "title": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWttcFB6bms2MGxzWTVDN2R2WE5yMmhMOFQ1V05VUWxZLW1zdHdGZW1aS3p1S0xaMEQ3U203RmZkMDNZRXk2aTdjUlFNeHpiUENET1ZxYmFXTGJTU0pOckdxWjFzME5OcTBYWWN4X1pmRHI5VzhwM0R2a3FCUi14MA",
+   "source": "Yahoo Finance",
+   "published": "2026-12-29T05:16:00Z",
+   "summary": ""
+  },
+  {
    "title": "AI's potential for good and bad seems endless. Who will control its development?",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjNaZHlqTE5zX0t0dG9UU2FoeDZrZTFVclFIaDctNnNhQjkwMkRZRGdhMkZMUkoyTVlGR0dhYmsyQldZRW1TWUFRN2FDVWd0b0dpRXhIUUVEV3BOZDI2Y28tNFhyb0tWd1FRUGtOYUwtVlRmakVReTBqUzljWmlGVW1YSHZ4d081NjJZZ0pSSExhQQ",
    "source": "Yahoo",
@@ -813,18 +841,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-28T15:27:21Z",
    "summary": ""
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "source": "BBC News",
-   "published": "2026-12-28T08:29:23Z",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "also": [
-    "Yahoo Finance",
-    "Sky News"
-   ]
   },
   {
    "title": "US goods trade deficit hits a record on AI-led imports surge",
@@ -1450,9 +1466,9 @@
    "source": "CBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-29T10:09:02Z",
+ "hazardsAt": "2026-12-29T10:24:51Z",
  "warnings": [],
- "checked": "2026-12-29T10:09:02Z",
+ "checked": "2026-12-29T10:24:51Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
