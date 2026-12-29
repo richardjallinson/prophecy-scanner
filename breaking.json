@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:27:54Z",
+ "updated": "2026-12-29T01:43:35Z",
  "items": [
   {
    "title": "Alan Gross, Cuba prison survivor, calls US airstrikes a ‘terrible loss’",
@@ -16,6 +16,13 @@
    "published": "2026-12-29T00:47:46Z",
    "summary": "The closure of Cuban airspace has forced international airlines to reroute flights, raising concerns over wider disruptions to the tourist-dependent region.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3665,w_5498/752769"
+  },
+  {
+   "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE9qOWR2TUJfc1JUS05RcXlLcndHTGJoS01hNFVUTjBEVVhxQ2NLY1U5SE95aGZaMnRVYlpPNFJISS01YTlLU1RlVEpuOGE3eHJKdk5uc3I3V1BzVnpwc0NTbjM0VVZURUtRWjViYi1xY3lGMmtRZERDbDZ6a2xCR2FWQ1R1MUxGZmlzUEFCT1JqaG1zeFNNdF9OZV9oNU04T3BwYTlybTNZSG4zQ3FfaTZqVk9ndjV0Q2JVZ1RLd1JSQzFMSFI0",
+   "source": "Times of Israel",
+   "published": "2026-12-29T01:30:00Z",
+   "summary": ""
   },
   {
    "title": "Social media personality Dennis Charkov arrested over online threats against MK Ahmad Tibi",
@@ -37,14 +44,7 @@
    "title": "Mansour Abbas said to set one-month deadline for Eisenkot to include Ra’am in coalition",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3FsdTJEOW9jS21oaXVGSzFGVmxmMEZRdnZ3OFpVWWtMR01sVDhhZWRRcGUxWk9YM1lKQXp5LXU3eTJQZGQ2RTItSmQ1U09Qa2Z4MXFLazVVVlhkbVc1TWFHZnltM0lDM1ZFVHRPUGZDNE8zZVdXdzlGLThnYTNhdDBUNnVNeEJjVWRMN1dsNFNhQ0VGNjV4RjZ1d2NEZXlYel9XZlFiN0dSN3VyWGFBanp4SkQzU1ow",
    "source": "Times of Israel",
-   "published": "2026-12-29T00:40:12Z",
-   "summary": ""
-  },
-  {
-   "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE9qOWR2TUJfc1JUS05RcXlLcndHTGJoS01hNFVUTjBEVVhxQ2NLY1U5SE95aGZaMnRVYlpPNFJISS01YTlLU1RlVEpuOGE3eHJKdk5uc3I3V1BzVnpwc0NTbjM0VVZURUtRWjViYi1xY3lGMmtRZERDbDZ6a2xCR2FWQ1R1MUxGZmlzUEFCT1JqaG1zeFNNdF9OZV9oNU04T3BwYTlybTNZSG4zQ3FfaTZqVk9ndjV0Q2JVZ1RLd1JSQzFMSFI0",
-   "source": "Times of Israel",
-   "published": "2026-12-29T00:00:12Z",
+   "published": "2026-12-29T00:45:12Z",
    "summary": ""
   },
   {
@@ -196,20 +196,23 @@
  ],
  "trump": [
   {
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+   "source": "BBC News",
+   "published": "2026-12-29T01:41:10Z",
+   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "also": [
+    "Politico"
+   ]
+  },
+  {
    "title": "Trump faces bipartisan backlash over Cuba strikes",
    "url": "https://www.nbcnews.com/nightly-news/video/trump-faces-bipartisan-backlash-over-cuba-strikes-275992133989",
    "source": "NBC News",
    "published": "2026-12-28T23:49:31Z",
    "summary": "President Trump is facing growing scrutiny from lawmakers over the evidence behind the strikes, as questions mount about how imminent the threat from Cuba really was. NBC News’ Gabe Gutierrez reports.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798501765950_nn_ggu_politcal_fallout_cuba_strikes_261228_S3_1920x1080-mndbzr.jpg"
-  },
-  {
-   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
-   "source": "BBC News",
-   "published": "2026-12-28T20:12:48Z",
-   "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
   },
   {
    "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
@@ -227,23 +230,20 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
   },
   {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "source": "BBC News",
-   "published": "2026-12-28T08:29:23Z",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "also": [
-    "Sky News"
-   ]
-  },
-  {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
    "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
    "source": "Sky News",
    "published": "2026-12-28T03:07:00Z",
    "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
+  },
+  {
+   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+   "source": "Sky News",
+   "published": "2026-12-28T00:24:00Z",
+   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
   },
   {
    "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
@@ -278,7 +278,7 @@
    "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE9qOWR2TUJfc1JUS05RcXlLcndHTGJoS01hNFVUTjBEVVhxQ2NLY1U5SE95aGZaMnRVYlpPNFJISS01YTlLU1RlVEpuOGE3eHJKdk5uc3I3V1BzVnpwc0NTbjM0VVZURUtRWjViYi1xY3lGMmtRZERDbDZ6a2xCR2FWQ1R1MUxGZmlzUEFCT1JqaG1zeFNNdF9OZV9oNU04T3BwYTlybTNZSG4zQ3FfaTZqVk9ndjV0Q2JVZ1RLd1JSQzFMSFI0",
    "source": "Times of Israel",
-   "published": "2026-12-29T00:00:12Z",
+   "published": "2026-12-29T01:30:00Z",
    "summary": ""
   },
   {
@@ -426,6 +426,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+   "source": "BBC News",
+   "published": "2026-12-29T01:41:10Z",
+   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "also": [
+    "Politico"
+   ]
+  },
+  {
    "title": "Alan Gross, Cuba prison survivor, calls US airstrikes a ‘terrible loss’",
    "url": "https://www.jpost.com/international/article-919638",
    "source": "Jerusalem Post",
@@ -445,28 +456,12 @@
    ]
   },
   {
-   "title": "Fact check: Old video does not show U.S. strikes on Cuba",
-   "url": "https://www.cbc.ca/player/play/9.7475864",
-   "source": "CBC News",
-   "published": "2026-12-28T20:53:52Z",
-   "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
-   "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-  },
-  {
    "title": "‘A very large wager’: Rubio places a political bet on Cuba",
    "url": "https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963",
    "source": "Politico",
    "published": "2026-12-29T00:02:40Z",
    "summary": "His allies say it will strengthen his standing should he run for president in 2028. But the fallout Rubio will have to navigate has already started to take focus.",
    "image": "https://static.politico.com/1c/3d/696013dc464bb912a2c1e0bad254/https-delivery-gettyimages.com/downloads/2312013745"
-  },
-  {
-   "title": "Inside America’s decades-long conflict with Cuba",
-   "url": "https://www.nbcnews.com/nightly-news/video/inside-america-s-decades-long-conflict-with-cuba-275991621832",
-   "source": "NBC News",
-   "published": "2026-12-28T23:53:27Z",
-   "summary": "From Fidel Castro’s 1959 revolution to the Cuban Missile Crisis to a brief diplomatic thaw under President Obama, NBC News’ Andrea Mitchell looks back at the defining moments in the turbulent relationship between the U.S. and Cuba.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798502002578_nn_ami_decades_cuba_tensions_261228_S3_1920x1080-yf868v.jpg"
   },
   {
    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
@@ -491,11 +486,19 @@
    "summary": ""
   },
   {
-   "title": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmp1ZGxrczI4b0F1SERCd2NmSGhpU0tTTzBleTMzLXItY0p2Vkt0UW8wRzRRak54UzdaQ3FJOE9ZMzNZMmRyblY5b19CX3k5bG5mMlFBX1JrRktmQzZzRjdQVWw5b29iYkUxSV9iWjBkOEViaGhEWnpRZFByalUzb0NQdXUzbGxIQWdVU3djTzh2TUtEX1FTMlpPUQ",
-   "source": "AP News",
-   "published": "2026-12-28T22:15:00Z",
+   "title": "U.S. attacks Cuba, saying it had weapons posing a 'direct threat'",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWllZUpxVW5PVHgzRFRRM0pYVy1yMS1rd1FaLUM1TmtualMzQzNWdngxUllxU0x4ZVNyZ3dQa2treGhLSThyeVUyYkFEME1NMTU4Sl82eUdzVDFySi1YNFo1SWkzaWZHeldpSUFBZmoxM3NVOTFqX2hBOG9LMm5lYW54VmNHRG5GdG5kQ3hB",
+   "source": "Yahoo",
+   "published": "2026-12-28T21:32:42Z",
    "summary": ""
+  },
+  {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-28T20:28:25Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
   },
   {
    "title": "UN Security Council to hold emergency meeting on Cuba tomorrow — Russian mission",
@@ -540,10 +543,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CWkJ3VnFkOWFyWUxUQ2VEb01jQ0RDMy14RmZzNHJVaVpJTFRGbUs5QUE2OVRGU1FFenlVamV3MEJCdjdWSThSY2wzTWlmYWcwUXhRSURZSGdGZw",
    "source": "CBC News",
    "published": "2026-12-15T08:00:00Z",
-   "summary": "",
-   "also": [
-    "CBS News"
-   ]
+   "summary": ""
   },
   {
    "title": "Trump takes the G20 stage",
@@ -571,13 +571,6 @@
    "title": "Jensen Huang pulls out of Trump’s G20 gathering",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRnSG5TYThRYjgzc2pyZW9DTkpkOTl1Yy1yTER3OWlrdnRxQ3RMNDhkYXB0YjZTMllzN0hoV0RUcFJmV1hNX1hXbXJDVUhBaTNKZ3pDZURCeGVtMkdMNzZ4VGxiLVRVdXpZYkxsNGNNQUpsMDd6TWJrMjZjY2k2dFF2cGxNaHZDLXpqc29jZmItTWtjWFMwZktTSGJNdU9KUG9QM0dtT1dLSnhZbGRmaTB2X05CM0U",
    "source": "Politico",
-   "published": "2026-12-14T08:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Carney says AI is a potential threat to humanity. He’s pushing G20 leaders to rein it in",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wazBmcmdvY1hmZk1GRFpPLXpwbThtdmdtTDFmMWQ4SVc0TnVmOHJuRG82MkowNlhQU095NjVfWmZEbW1xVmZTZXVuUUVabzYxU1A0Q0xpZXFha0t6X1l5eUdYa25rTWc",
-   "source": "CBC News",
    "published": "2026-12-14T08:00:00Z",
    "summary": ""
   },
@@ -803,6 +796,13 @@
    ]
   },
   {
+   "title": "Bernie Sanders is not the person who should dictate how AI works: Kennedy",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHNleXhxX1J6dms5LVZRdzVGMW5PbGxFVTlGaEdMdU1BMnJxT0dHaHNNYVdINUZ4anRsaTVxX2M2VVJocTJZWDFsU29QSHA0bFJaaW92d2hzdVF5X3lzQmVKYk5RUEdmWGtZOFhybXA2RjduRGVlQTQtb3AxMG1ZbGtNS1BhZlRuZHc",
+   "source": "Yahoo",
+   "published": "2026-12-28T23:13:55Z",
+   "summary": ""
+  },
+  {
    "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1c5ZUFvRWluUF94WmZ3d2FOczZQbXdRRU8xRXVLN0dKWlFUREh6elRra2RXQk1oUlZQUWtLZS1aVlB1enVzZDQ2TGlqM2xCSk1MR2dpeFNJRS1rVjAtNTFvcjdHSHRYNk9obmJXZ2t5SF85bXI5ektIMFNMSk40enM5RmpiNWlWWENfVA",
    "source": "Yahoo Finance Australia",
@@ -822,13 +822,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXBMa0NubHNJM1FpTDBLaHk4RHpzMmQwVzR5SDl1Z1kzNDN4Z1ZxQUx3QWZJRkJ0VGdxbFMydTAzRmlXV2MwdUJieG1TMzU4dVRIRng0U3lnMzNSMTJKdkRuamszazE4NEh0QTRhNVZoMEtQdmFYbTRpcWFKUkUyV2xpaldOZnY4LTBHVk9jTQ",
    "source": "Yahoo",
    "published": "2026-12-28T21:17:31Z",
-   "summary": ""
-  },
-  {
-   "title": "Superintendent urges measured approach to AI in schools",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmFiRUc2RG9rXzlkU0lKZHFGWXM5bXBYZHNUNG5feGdnR2xqME01cmdUVkNQZnljNGM5bVVndWhZOWZHODMxSnloQkNPcU4wcV92aDRaRzE0RWFqRHd4c2lBYjludzN4S0tBMlBBMkw3VTRDT2Q0Y2JENnJlQXQ2TXN2SE5zSUpkcHQ2S2lDWWg5TDBEWE5ESEw1dw",
-   "source": "Yahoo",
-   "published": "2026-12-28T20:28:24Z",
    "summary": ""
   },
   {
@@ -1482,9 +1475,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-29T01:27:54Z",
+ "hazardsAt": "2026-12-29T01:43:35Z",
  "warnings": [],
- "checked": "2026-12-29T01:27:54Z",
+ "checked": "2026-12-29T01:43:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
