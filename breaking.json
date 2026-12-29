@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:02:48Z",
+ "updated": "2026-12-29T08:18:33Z",
  "items": [
   {
    "title": "Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report",
@@ -178,19 +178,20 @@
    "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B"
   },
   {
-   "title": "Pickleball surges in Asia with online cool, personal connections and financial incentives",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlMLXhCcHI0RElyTWFDOFRqOS13Q0dGUkFXdm1TZ2x5OFRPQUJKbUJpVm9uanp5S2NlTjk5ZzZrNTBVdVZkamdUaTIyNU9tckZVZUlkU0dhSDk0a2xSQ0dMYjhVZmxXUUktYkFWZzJwcVVtbHZ5cTVfalIxcnZuRERoX2VSYkIwYjBieHpvTEhKNVpWLUU0NEVYRU5hck1sdllwRXp1VmRpRlhjLWFsMDJ5WE9wVUJ0N2VRdGdn",
-   "source": "AP News",
-   "published": "2026-12-29T03:53:00Z",
-   "summary": ""
-  },
-  {
    "title": "Why South Korea's students have lost faith in another leader",
    "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
    "source": "DW",
    "published": "2026-12-28T17:38:00Z",
    "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
    "image": "https://static.dw.com/image/80304529_6.jpg"
+  },
+  {
+   "title": "Rubio: ‘There is an opportunity for a better future for Cuba’",
+   "url": "https://www.nbcnews.com/video/rubio-says-after-u-s-strikes-cuban-people-have-a-chance-at-a-better-future-275954245545",
+   "source": "NBC News",
+   "published": "2026-12-28T15:22:29Z",
+   "summary": "Secretary of State Marco Rubio discussed the U.S. strikes on Cuba during a press conference, stating that Cuba and its people now have an opportunity for a better future after more than 60 years of Communist rule.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798471344074_nbc_spec_rubio_cuba_strikes_251228_S3_1920x1080-8hrec2.jpg"
   }
  ],
  "trump": [
@@ -250,12 +251,12 @@
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
   },
   {
-   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
-   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
    "source": "ABC News",
-   "published": "2026-12-24T21:08:30Z",
-   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
-   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
+   "published": "2026-12-24T20:41:07Z",
+   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
+   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -405,9 +406,17 @@
    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
    "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
    "source": "BBC News",
-   "published": "2026-12-29T02:51:30Z",
-   "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+   "published": "2026-12-28T20:12:48Z",
+   "summary": "The BBC says Washington's next step after the Havana strikes is unclear. Russia's UN mission says the Security Council will hold an emergency meeting on Cuba on Tuesday, the Times of Israel reports.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Watch: People elated and dancing in Miami's Little Havana",
+   "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o",
+   "source": "BBC News",
+   "published": "2026-12-29T08:06:39Z",
+   "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8a42/live/986497b0-0346-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
@@ -416,6 +425,14 @@
    "published": "2026-12-29T02:50:14Z",
    "summary": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades",
    "image": "https://s.abcnews.com/images/US/wirestory_31f06da8fbbb543007301cf1b18bf8d1_16x9_1600.jpg"
+  },
+  {
+   "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
+   "url": "https://www.cbc.ca/player/play/9.7476113",
+   "source": "CBC News",
+   "published": "2026-12-29T02:16:40Z",
+   "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off…",
+   "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B"
   },
   {
    "title": "Cuban president tells crowds 'nobody here surrenders' after Trump threatens further action",
@@ -431,6 +448,13 @@
    "published": "2026-12-29T05:18:53Z",
    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "title": "Cuba defiant as Trump threatens more US attacks",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnhLWVFhUXVxX1hidm9UVUhtZElqUlRVQ04yVTd1eTNjZmVpRFJfck9kVThSVUZSSi1xVHI1RlFmZkdvZjNpQjVZSFFlWXJvQWltUjVPM2M2RDA3VmZoQkY0aG8zZ3AwMnlIaGJRNmNqaUdLNkJUcm5SY1N2U2JTbFdtT2xpRm9KTFVxdGl4SQ",
+   "source": "Arab News",
+   "published": "2026-12-29T05:23:50Z",
+   "summary": ""
   },
   {
    "title": "US attack on Cuba divides Washington's allies",
@@ -466,21 +490,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejNuUThsbi1CMEg5TE40aG43VVNKamE4RFItSVJEQ2VlMVBOLTBYNl9xTzBlbUpnVXBMNEJITjAyb1p4VEdJY19mNVEtN1VzUTFWUHZPX1lxWVRaakhoV1FWS2lzRk16dW5OLXREb3hpT3lzc1ZHbmdzSmp2MGV0eDBmTk1IckZmOGZLVVlLWDM1VVpMcGc",
    "source": "Politico",
    "published": "2026-12-29T00:02:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "source": "NPR",
-   "published": "2026-12-28T23:12:47Z",
-   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg"
-  },
-  {
-   "title": "In Cuba, the White House could have a simpler economic picture than in Iran",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWVrMGNKaXN3RnBTY1IxMmZJdXlSMXJfVG5ISi1qVHFGSi0xRU9VbWhmeXhSeHNPV3JDMjN2bVNzSXp6eF9mVGVPQlZzcmFVUG9xenJpZzZJZGw3T1Y0dGZlZFZPcnVnUHpCWi1rcHBPQzFNTVZBNnVqZk56dkxyVHF4M2xIUnVOUURYRTdYUkRab2pPaUZWdDN5NGFSZ3ZIV2lhR2R6SlBOSm5Ca05yWnIyQVJnbmRKLUVrQTF0LVljY0RrMlEzVjVWWQ",
-   "source": "Yahoo Finance",
-   "published": "2026-12-28T23:21:05Z",
    "summary": ""
   }
  ],
@@ -642,6 +651,13 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/fa6d8e25-09d8-43ba-9ed6-990f6ff12843/thumbnail/1200x630/dc3e393887c556402459871aa5c89479/gettyimages-1206758515.jpg"
   },
   {
+   "title": "Eisai and Biogen roll out Leqembi in China",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGlXUy1jV2g3NGxDUUdZNldDZnlhTTlSVDVYLS03a29lY2dpdmlWU3hHaFNwemxPTjFJUmthYmxRSWt6c3JHUG5VLUZISDl2a1RfNGg4QTN6NlR3Qk5YeGJEVnpmSWswNWFPRVVSVVUtdzBkeWlOLTdfZ0hMR0pOQTdiZw",
+   "source": "Yahoo Finance",
+   "published": "2026-12-29T07:45:01Z",
+   "summary": ""
+  },
+  {
    "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
    "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
    "source": "NPR",
@@ -696,14 +712,6 @@
    "also": [
     "Yahoo Finance Australia"
    ]
-  },
-  {
-   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-   "source": "Sky News",
-   "published": "2026-12-28T00:24:00Z",
-   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
   },
   {
    "title": "Memory stocks slide as Pentagon removes China’s CXMT from Section 1260H list",
@@ -821,7 +829,7 @@
   },
   {
    "title": "US goods trade deficit hits a record on AI-led imports surge",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFlkWEhiS053ZUpjT0Q0dU9WSzB1bV9lQnlOWDZZY2hQXzNCYnBqQjBsUGstQmNFbVlBN0dHMFAyRE0tTTZTMGl5bXVqYThidThwbmFlbU1WNkJFeThuTjVlNjYyMG9EX0hFdXRfdmFMOE4xVExyV2JIcTJSaHRFS0RB",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLW9oWFd1N3g5QlNjYkJFOFZHRTdFUW5JWmhTX2ZjU1J1c1ZnY3lmalBnNmxBc0hlLW80M1gyWTk2NFp6dkRjWXBiTS1GeWZDRUNQVnpoOF8tMGFBYUNFZVVLSk9tbmNES0VTV1M3bC10SUo5UFZ4Nk5FOTcta3ZNdHp3",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-28T15:10:34Z",
    "summary": ""
@@ -1450,9 +1458,9 @@
    "source": "CBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-29T08:02:48Z",
+ "hazardsAt": "2026-12-29T08:18:33Z",
  "warnings": [],
- "checked": "2026-12-29T08:02:48Z",
+ "checked": "2026-12-29T08:18:33Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
