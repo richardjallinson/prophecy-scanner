@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T06:27:23Z",
+ "updated": "2026-12-29T06:43:04Z",
  "items": [
+  {
+   "title": "Public transportation security unit begins operations in 6 cities amid attacks on Arab bus drivers",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNakpndTByRzNLZm1XdktmQ0JJTGxUTHZzTmZaZ0RBanZCT0NOc0JFNnlkVUtDVjVCREdUeGtRUjhnUFNVcWtxWUlqcHlVeThTLXF3NWZHYi1xRXNCbDh1MFFzazRCUUNTWWp2cFk3WGNhSTkyLWpjdG55M1g3djVqdUNBMnQyV3AxQVVlRnJCWDVhbjI1ZUdnbmhCUGZQSUxyamttaDVPR2FTRnByNVNJMW16QVliM3BFSEVQVU9nY3NnTEhDWDZJSjUyeTFEdzlmVTNiSGkzWW10Rk1K",
+   "source": "Times of Israel",
+   "published": "2026-12-29T06:30:12Z",
+   "summary": ""
+  },
+  {
+   "title": "Houthi-run Saba claims at least 15 killed in Saudi strike on Yemen's Mocha",
+   "url": "https://www.jpost.com/middle-east/article-919634",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T22:59:48Z",
+   "summary": "The Saudi government media office did not immediately respond to a request for comment.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766",
+   "also": [
+    "Times of Israel"
+   ]
+  },
   {
    "title": "Knesset approves appointment of deputy speakers, increase in foreign-defense cm'tee membership",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919645",
@@ -64,37 +82,24 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748656"
   },
   {
-   "title": "US used mix of aircraft, ships, overhead intelligence assets to strike Cuba - report",
-   "url": "https://www.jpost.com/international/article-919636",
-   "source": "Jerusalem Post",
-   "published": "2026-12-29T00:00:31Z",
-   "summary": "The Trump administration described the attack on the Cuban naval shipyard military facility as “speedy, precise, and professional.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4070,w_5900/752768"
-  },
-  {
    "title": "Mansour Abbas said to set one-month deadline for Eisenkot to include Ra’am in coalition",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3FsdTJEOW9jS21oaXVGSzFGVmxmMEZRdnZ3OFpVWWtMR01sVDhhZWRRcGUxWk9YM1lKQXp5LXU3eTJQZGQ2RTItSmQ1U09Qa2Z4MXFLazVVVlhkbVc1TWFHZnltM0lDM1ZFVHRPUGZDNE8zZVdXdzlGLThnYTNhdDBUNnVNeEJjVWRMN1dsNFNhQ0VGNjV4RjZ1d2NEZXlYel9XZlFiN0dSN3VyWGFBanp4SkQzU1ow",
    "source": "Times of Israel",
    "published": "2026-12-29T00:45:12Z",
    "summary": ""
-  },
-  {
-   "title": "Houthi-run Saba claims at least 15 killed in Saudi strike on Yemen's Mocha",
-   "url": "https://www.jpost.com/middle-east/article-919634",
-   "source": "Jerusalem Post",
-   "published": "2026-12-28T22:59:48Z",
-   "summary": "The Saudi government media office did not immediately respond to a request for comment.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766"
   }
  ],
  "world": [
   {
-   "title": "Plane crashes in Nigeria, killing 4",
-   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
-   "source": "ABC News",
-   "published": "2026-12-29T04:56:03Z",
-   "summary": "Officials in Nigeria say that a plane has crashed while on approach to an airport in the southeastern city of Owerri, killing four people and leaving one injured",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+   "source": "NPR",
+   "published": "2026-12-29T06:29:50Z",
+   "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
+   "also": [
+    "Sky News"
+   ]
   },
   {
    "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
@@ -119,6 +124,14 @@
    "published": "2026-12-29T05:11:42Z",
    "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Plane crashes in Nigeria, killing 4",
+   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+   "source": "ABC News",
+   "published": "2026-12-29T04:56:03Z",
+   "summary": "Officials in Nigeria say that a plane has crashed while on approach to an airport in the southeastern city of Owerri, killing four people and leaving one injured",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
@@ -160,28 +173,20 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "source": "NPR",
-   "published": "2026-12-28T23:12:47Z",
-   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the…",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg"
-  },
-  {
-   "title": "Putin admits Russian missile crossed into Finland",
-   "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-   "source": "Sky News",
-   "published": "2026-12-28T18:39:00Z",
-   "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735"
-  },
-  {
    "title": "Why South Korea's students have lost faith in another leader",
    "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
    "source": "DW",
    "published": "2026-12-28T17:38:00Z",
    "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
    "image": "https://static.dw.com/image/80304529_6.jpg"
+  },
+  {
+   "title": "Why Cuba's economy is collapsing",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
+   "source": "DW",
+   "published": "2026-12-28T16:33:00Z",
+   "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+   "image": "https://static.dw.com/image/77214773_6.jpg"
   }
  ],
  "trump": [
@@ -233,12 +238,12 @@
    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
   },
   {
-   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
+   "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
    "source": "ABC News",
-   "published": "2026-12-24T20:41:07Z",
-   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
-   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
+   "published": "2026-12-24T21:08:30Z",
+   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
+   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -252,6 +257,13 @@
    "also": [
     "Arab News"
    ]
+  },
+  {
+   "title": "Saudi strike on market in southwest Yemen kills 12, Iran-backed Houthis claim",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzRUS2JKX0M5MVNEbV9vWG5IaFlQaHFqRkxSWlZxY19teXdTdHYtTFpuV25sMFRnZlZwak41MW5NMlRNdE94Zy02SkVWdTI3SzdSdTA5a0d1YWZuU1p2S0laZzhnbzlENzhXS1BIRVVHZEJremNyb1pMWERPUDlaNnFJUm8wRjM0em1QSl9FQ3h1ZlltRk90T1lhZGMzOGt5NHR1czNFUWZOalk",
+   "source": "Times of Israel",
+   "published": "2026-12-29T06:25:03Z",
+   "summary": ""
   },
   {
    "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
@@ -283,10 +295,10 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_739,w_1600/737617"
   },
   {
-   "title": "Trump says US has not seen activity at Iran’s Pickaxe Mountain nuclear site",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dBMmFqV3JDZFN2dGdIWW95cXhRWl9IdlFBRU1jLXJTTVRueS1jQ3J3S3JGa0VOLWtsMVBPRUpvOGFFVVdoMEVuV05aVkNteW95UElPbURtcDlfblVxMmdLTzRfRmJNY1dmWnFwWTZFeDhRV0JKQzNHNGNIU3BoeDNfeWZpNTJRdE1ucUNodTRkdVJGTWZWQWd6S0hrUTRLTVpzazJXcUpVem1iQkdoSXJBemtkbzVzcko4RA",
-   "source": "Times of Israel",
-   "published": "2026-12-28T15:50:04Z",
+   "title": "British couple jailed in Iran appeal for international help",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYllSb2VVajdxX1pIeGIzR3lwNzkzbk5hazBUMlExN1l3QnFTakZ2UmF6TWJDOHV6RXdyTF9pVnZ0UFQxVm44TkxtdW9UdVhrSm5TcV9UM2Zmd2FjOTU3NFdoajJURlJpcGhCV2FBb3ZFMndvWHdUYXVWa2Rlb1NkUEN0dTBtSGI0bVVXMmlNcG1RZm4tN1h5bkJXVF9ieWM",
+   "source": "Arab News",
+   "published": "2026-12-28T20:06:39Z",
    "summary": ""
   },
   {
@@ -302,13 +314,6 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTV2ZlJESjJOUGtROEdLalV5M0F5SFpvcTdQVkVwUURzbUtoM2VDNklwcHRZQWF4NFljdlUzQl9SSkU1Qm9yUFhjaHhQSW1sOE9TVElmQi1SQVMxT196WHdxZ0JOY0E0UlZ3R0VEUVFZQjlFODRLNThSUFIwc2cyY2V5ZXRxajE0N3B5UkFXRnpITEFuVXFKRVhiclNFR19jTDdZUGRGWXdXbVZnc0cyS01KU2d5LU9Taksza3BuZ9IBxAFBVV95cUxPQXJlUlR3Y3dOQ3Ytb0FMdkEwaElVNVJWZ2pWd1dMLTBmZnRqRERaQ3BpM0YwbWsyd3ZWcTRrLWdRR1NjbkNjZzAwcS1pUjRsaDVoTVZ0LVd4RzZVRlB0MGFVdlJSZngydUswRWtLYnEyTl8xSl96X0NNSFhUTnpzbTE2MGxpUWtQWGRFRFVvMHBjdXR0U1RKc1NnSzJMNkxKdGFVM2x3dl9sdHBTUFhGNHJGMU54WDhyYnUteWNqVGRTWllW",
    "source": "Al Arabiya",
    "published": "2026-12-28T12:53:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhkcHBrSlFUeGFPcmRMSElGX3RfcndlVjdEV3M2dkhGeTFhaXdqbXdaQ2J0bjhhTEswMjlTRERjZWl4ZXVkMERhcGhqUGtITU1ud3AwWmp5R3RYdnR4aGl0aUo1UzJDZDYwTmR0bDEzWmFYay1nNVNfcmQ2UmxacldPem5OZ2N2N1RXWUh2MExXdGJBZklVZy1jaDVsN0UtODJuTG9qOTIzaDRydnVRYkF2bFgyZ2s",
-   "source": "Arab News",
-   "published": "2026-12-28T10:31:28Z",
    "summary": ""
   },
   {
@@ -335,6 +340,7 @@
    "summary": "The Saudi government media office did not immediately respond to a request for comment.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/752766",
    "also": [
+    "Times of Israel",
     "Al Arabiya"
    ]
   },
@@ -355,13 +361,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUxVZFlURlFjcnVGV2lVWC03YnFvRGNzUF9oQkxYV0dCZGdVTkRCcGNlU2ZLWlJyc2JZbTMyTzlLQ2UwbGlJT0hqT0V3SEx1R2pPWWVFenF6LWJ6bjNQZU42Q3VkcFk5MHcyLXhaRjdnMTNGV2ViVENpd2lFY2J1MG1Bb1VMNzhoWjZHSnpNQjB5TWVRNmItbVptSHNVeXU5eWlpRHZDRkFfSEgzdGJ3bHNXak5ybXFCdTV5c3pLM3A0d1E",
    "source": "Arab News",
    "published": "2026-12-28T18:21:04Z",
-   "summary": ""
-  },
-  {
-   "title": "Syrian FM says Damascus ‘nowhere near’ discussing joining Abraham Accords",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnZrUGJTaFpqYmVGSUI5bVIxUFBUSllsYnBMbUhfN0RMMS1iTG1fcVExN1dvRkstTVJwZmx3aUhvQXUzcUNrVF9uUlYzQ1VWLTRmZ1pwNXJRSkdpWVZXNUlPREN6TG5ONk9KYVc3UkJoT2pFM1JBcFFHVWo3eHVITnluWmVzNVB5UU96di1mcjBuMk53ZzFObEFpVVBjVkdkV29YMw",
-   "source": "Times of Israel",
-   "published": "2026-12-28T15:03:00Z",
    "summary": ""
   },
   {
@@ -399,13 +398,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Cuban president says country will never surrender as Trump threatens to 'go all the way'",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTERzQU9CeXhHM0c1T05UeW16LWNlOWNMcmo5LUhYUXBpS2VIUTZkcEJYbWVUOEF5QUxJUFdyOHVEYnAzTW42dmgtcDJ0WTl3bEwydjFrdzNGRFBhb2NTYXp5WXY5eGQxOGdWd01rbmZsMUFmb1NuNGpYU0pveHIxamItT1JvNzJHakFULUIyRXFfZw",
-   "source": "Yahoo",
-   "published": "2026-12-29T05:49:00Z",
-   "summary": ""
-  },
-  {
    "title": "Why has the US struck Cuba and what do we know so far?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
    "source": "BBC News",
@@ -420,6 +412,13 @@
    "published": "2026-12-29T05:16:04Z",
    "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
    "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+  },
+  {
+   "title": "Cuban president says country will never surrender as Trump threatens to 'go all the way'",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTERzQU9CeXhHM0c1T05UeW16LWNlOWNMcmo5LUhYUXBpS2VIUTZkcEJYbWVUOEF5QUxJUFdyOHVEYnAzTW42dmgtcDJ0WTl3bEwydjFrdzNGRFBhb2NTYXp5WXY5eGQxOGdWd01rbmZsMUFmb1NuNGpYU0pveHIxamItT1JvNzJHakFULUIyRXFfZw",
+   "source": "Yahoo",
+   "published": "2026-12-29T05:49:00Z",
+   "summary": ""
   },
   {
    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
@@ -452,6 +451,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_2160/752771"
   },
   {
+   "title": "Thousands protest in Havana condemning US strikes",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNFI3TkVSWnlkRy1hbTlaYjZTcXZSTllwQTIxZ0o3bzBSSVd6WGhQNVgxZk8wMGNVbFNMSXBoRUk1OG9VZVlIZHg2UEowbjJ3Z0llWEdiQ2k4d0NIa2kwekJ6a0VHYWNuRzNfaw",
+   "source": "CNN",
+   "published": "2026-12-29T00:44:35Z",
+   "summary": ""
+  },
+  {
    "title": "‘A very large wager’: Rubio places a political bet on Cuba",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejNuUThsbi1CMEg5TE40aG43VVNKamE4RFItSVJEQ2VlMVBOLTBYNl9xTzBlbUpnVXBMNEJITjAyb1p4VEdJY19mNVEtN1VzUTFWUHZPX1lxWVRaakhoV1FWS2lzRk16dW5OLXREb3hpT3lzc1ZHbmdzSmp2MGV0eDBmTk1IckZmOGZLVVlLWDM1VVpMcGc",
    "source": "Politico",
@@ -463,13 +469,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc",
    "source": "AP News",
    "published": "2026-12-28T23:52:00Z",
-   "summary": ""
-  },
-  {
-   "title": "In Cuba, the White House could have a simpler economic picture than in Iran",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWVrMGNKaXN3RnBTY1IxMmZJdXlSMXJfVG5ISi1qVHFGSi0xRU9VbWhmeXhSeHNPV3JDMjN2bVNzSXp6eF9mVGVPQlZzcmFVUG9xenJpZzZJZGw3T1Y0dGZlZFZPcnVnUHpCWi1rcHBPQzFNTVZBNnVqZk56dkxyVHF4M2xIUnVOUURYRTdYUkRab2pPaUZWdDN5NGFSZ3ZIV2lhR2R6SlBOSm5Ca05yWnIyQVJnbmRKLUVrQTF0LVljY0RrMlEzVjVWWQ",
-   "source": "Yahoo Finance",
-   "published": "2026-12-28T23:21:05Z",
    "summary": ""
   }
  ],
@@ -515,6 +514,13 @@
    "title": "Putin tells G20 his war against Ukraine is not an invasion",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUs0V2xUSHhfbU12R3NpaFp1Q3lOS2tCUVlnWmFOcEVkWE03QkVkR1F0aUU0MklMTjFqZ2dfSTYzUzRfM0VfSlFZQVpMSXdhLWxrZ3phVnpjanBqOHlaNEhsMy1rLXJ5b1V1S3M5ZDlHd25SV0Vka29JVEI4YUIzU21DMmNDWGdjaGlfNDRIRnVNNkpI",
    "source": "CBC News",
+   "published": "2026-12-14T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E",
+   "source": "NBC News",
    "published": "2026-12-14T08:00:00Z",
    "summary": ""
   },
@@ -627,24 +633,25 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/752760"
   },
   {
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+   "source": "NPR",
+   "published": "2026-12-29T06:29:50Z",
+   "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5177x3683+0+0/resize/5177x3683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F31%2F6996cf3a484893545bcf3f294d30%2Fap26362657595062.jpg",
+   "also": [
+    "AP News",
+    "BBC News",
+    "CBC News",
+    "Sky News"
+   ]
+  },
+  {
    "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWRtd2VETjR0UzBSTjAzOEdMVHI5WVU5a0x6LVduU0I1eFVxSjh3Z01fOW82dWU1QWRaLTR5NGszTDJmZ2pSVzUxRDVaNjhMaHJuNmJaeDZnaVZTOTZ6Y2dzaE54c0RnS044VEIxWlJHWXNDekJldVludk5kRFdXa2hqbkxieVV4WVE",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-29T03:10:00Z",
    "summary": ""
-  },
-  {
-   "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-   "source": "BBC News",
-   "published": "2026-12-28T20:03:17Z",
-   "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "AP News",
-    "Sky News",
-    "Yahoo"
-   ]
   },
   {
    "title": "UN Security Council to hold emergency meeting on Cuba tomorrow — Russian mission",
@@ -659,17 +666,6 @@
    "source": "Yahoo",
    "published": "2026-12-28T20:29:52Z",
    "summary": ""
-  },
-  {
-   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
-   "source": "CBC News",
-   "published": "2026-12-28T19:13:58Z",
-   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-   "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
-   "also": [
-    "ABC News"
-   ]
   },
   {
    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
@@ -728,6 +724,13 @@
    "published": "2026-12-28T12:36:22Z",
    "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
+  },
+  {
+   "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI",
+   "source": "CNN",
+   "published": "2026-12-28T10:00:22Z",
+   "summary": ""
   }
  ],
  "ai": [
@@ -785,13 +788,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_739,w_1600/737617"
   },
   {
-   "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcEZ6N2ZnMEk4eFY3akVaZmVnTjl0a3dsNTd4NmVYbWJpNjN6NDBDejAySTc1XzUteS1GNVdJS1ZEbUFtaThQcEJuckR2Z3Z1UzVrclBETm5wOEYxanVuLXVET2F3YmthcHkzZnQ1NWV0ajNTakdNNzdXVWV5VEdaSlhTUzlZRVplV1VObkVUOU5XMm5VYTE1UEdxZVIxdldlVjAyVjhVMDZrekVyLXc3MnFfUmQtQWkxMU16SEF1enRHMjFJcUx6Zk5UZDZGZm1L",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-28T16:38:03Z",
-   "summary": ""
-  },
-  {
    "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR",
    "source": "Yahoo Finance",
@@ -829,6 +825,13 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU9pdG1IMmFaWllfeGFpUjhvbHlqYWpLWWFEWnR0TERJdHo0eVVyMW84SmxhRHNNaENzUXJxR0RjZkg3dkhhNVdVV3g4SW9ERk5iU3l5cldhTmQyN0pZa2VYeVE5WE9wWTFZVFc4YkEyVmVWcFdTTENjZU5QUDhmM1hpNDQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-28T14:23:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Saudi Arabia issues ‘AI First’ policy to boost productivity, improve services",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDY1RlhDd01TN3lxY0JQOXNtcmplZWtrU0Jjb3VIMlVfdWo0MjFZREcxS01HbWpIcEQ3VHlFYWhhLWtnemFuVW16SkpQd3lmMDc1SzlsRWp3djdVTVV6ZXRJRkg5S1ZPc0lyYTllY0ZOOU5XYjFqWUZuXzNnVWVGVXM0ZFhsa3Q0M3lvZ3NuTFJPSVJPOHZGeGoxUU9oUXZabFJ0TEJoOUluYnJjSnB6dE5qYklTRUIteEc3dQ",
+   "source": "Arab News",
+   "published": "2026-12-28T12:57:29Z",
    "summary": ""
   }
  ],
@@ -1446,11 +1449,24 @@
    "from": "2026-12-29T02:16:40Z",
    "url": "https://www.cbc.ca/player/play/9.7476113",
    "source": "CBC News (live)"
+  },
+  {
+   "id": "unrest-c268866b89f3",
+   "category": "Unrest",
+   "headline": "Thousands protest in Havana condemning US strikes",
+   "summary": "",
+   "place": "Cuba",
+   "lat": 21.3,
+   "lon": -78.0,
+   "at": "2026-12-29T00:44:35Z",
+   "from": "2026-12-29T00:44:35Z",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNFI3TkVSWnlkRy1hbTlaYjZTcXZSTllwQTIxZ0o3bzBSSVd6WGhQNVgxZk8wMGNVbFNMSXBoRUk1OG9VZVlIZHg2UEowbjJ3Z0llWEdiQ2k4d0NIa2kwekJ6a0VHYWNuRzNfaw",
+   "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-29T06:27:23Z",
+ "hazardsAt": "2026-12-29T06:43:04Z",
  "warnings": [],
- "checked": "2026-12-29T06:27:23Z",
+ "checked": "2026-12-29T06:43:04Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
