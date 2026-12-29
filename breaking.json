@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:47:00Z",
+ "updated": "2026-12-29T08:02:48Z",
  "items": [
   {
    "title": "Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report",
@@ -114,6 +114,14 @@
    "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B"
   },
   {
+   "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+   "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+   "source": "ABC News",
+   "published": "2026-12-29T07:47:51Z",
+   "summary": "Mongolia has welcomed an 11-year old-boy as the country’s spiritual leader",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
    "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
    "url": "https://abcnews.com/International/wireStory/romanias-dancing-bears-pound-streets-ancient-ritual-returns-139228599",
    "source": "ABC News",
@@ -136,14 +144,6 @@
    "published": "2026-12-28T20:53:52Z",
    "summary": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
    "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-  },
-  {
-   "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
-   "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
-   "source": "ABC News",
-   "published": "2026-12-29T06:58:18Z",
-   "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday",
-   "image": "https://s.abcnews.com/images/International/wirestory_6ea4ff36fab4b5eb8ced24c257332156_16x9_1600.jpg"
   },
   {
    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
@@ -490,7 +490,10 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
    "source": "CBS News",
    "published": "2026-12-22T15:15:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
@@ -798,6 +801,13 @@
    "summary": ""
   },
   {
+   "title": "S&P 500 falls on AI chip curbs as US strikes Cuba",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10SmU3U0xDS2pjQ0pnQVRSTENJeW56aVppUjZhbHcxaWs5cW5Hc2Utc2hkQ3JpY1RlY1RMdnNiSzlfdVh1cl9Jc1FVSUwyM25YWDNlSzMzLWFrVWpSWXJSekRvNlg2RWl0aU5vRjRYd09LRldtVTVv",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-28T15:27:21Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "source": "BBC News",
@@ -811,7 +821,7 @@
   },
   {
    "title": "US goods trade deficit hits a record on AI-led imports surge",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLW9oWFd1N3g5QlNjYkJFOFZHRTdFUW5JWmhTX2ZjU1J1c1ZnY3lmalBnNmxBc0hlLW80M1gyWTk2NFp6dkRjWXBiTS1GeWZDRUNQVnpoOF8tMGFBYUNFZVVLSk9tbmNES0VTV1M3bC10SUo5UFZ4Nk5FOTcta3ZNdHp3",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFlkWEhiS053ZUpjT0Q0dU9WSzB1bV9lQnlOWDZZY2hQXzNCYnBqQjBsUGstQmNFbVlBN0dHMFAyRE0tTTZTMGl5bXVqYThidThwbmFlbU1WNkJFeThuTjVlNjYyMG9EX0hFdXRfdmFMOE4xVExyV2JIcTJSaHRFS0RB",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-28T15:10:34Z",
    "summary": ""
@@ -821,13 +831,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU9pdG1IMmFaWllfeGFpUjhvbHlqYWpLWWFEWnR0TERJdHo0eVVyMW84SmxhRHNNaENzUXJxR0RjZkg3dkhhNVdVV3g4SW9ERk5iU3l5cldhTmQyN0pZa2VYeVE5WE9wWTFZVFc4YkEyVmVWcFdTTENjZU5QUDhmM1hpNDQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-28T14:23:00Z",
-   "summary": ""
-  },
-  {
-   "title": "2027 Will Be The Year Of Human-Led AI: 5 Lessons From 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NWmVfcTRhX05ZY2ZHNVlwbXhzVHYtbnVJbWxQSHhxVzJ4STh6MXIxTUs3ZG5zbDI5bUpfalc3OWpQX1hEYVJGbThIOEhTTmhlZ3RwQ052dnlCLU5xMW0xTUszZ2pyMmZGbVQ2NDJfT0Q1N2E3ZXBN",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-28T14:00:00Z",
    "summary": ""
   }
  ],
@@ -1447,9 +1450,9 @@
    "source": "CBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-29T07:47:00Z",
+ "hazardsAt": "2026-12-29T08:02:48Z",
  "warnings": [],
- "checked": "2026-12-29T07:47:00Z",
+ "checked": "2026-12-29T08:02:48Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
