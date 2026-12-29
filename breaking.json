@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:56:31Z",
+ "updated": "2026-12-29T01:12:12Z",
  "items": [
   {
    "title": "American Air suspends Cuba flights through New Years after US strikes",
@@ -377,7 +377,7 @@
    "title": "Syrian FM says Damascus ‘nowhere near’ discussing joining Abraham Accords",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnZrUGJTaFpqYmVGSUI5bVIxUFBUSllsYnBMbUhfN0RMMS1iTG1fcVExN1dvRkstTVJwZmx3aUhvQXUzcUNrVF9uUlYzQ1VWLTRmZ1pwNXJRSkdpWVZXNUlPREN6TG5ONk9KYVc3UkJoT2pFM1JBcFFHVWo3eHVITnluWmVzNVB5UU96di1mcjBuMk53ZzFObEFpVVBjVkdkV29YMw",
    "source": "Times of Israel",
-   "published": "2026-12-28T15:24:07Z",
+   "published": "2026-12-28T15:03:00Z",
    "summary": ""
   },
   {
@@ -402,8 +402,8 @@
    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
    "also": [
-    "CNN",
-    "AP News"
+    "AP News",
+    "CNN"
    ]
   },
   {
@@ -1475,9 +1475,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-29T00:56:31Z",
+ "hazardsAt": "2026-12-29T01:12:12Z",
  "warnings": [],
- "checked": "2026-12-29T00:56:31Z",
+ "checked": "2026-12-29T01:12:12Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
