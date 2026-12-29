@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:08:51Z",
+ "updated": "2026-12-29T05:24:33Z",
  "items": [
   {
    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
@@ -105,6 +105,22 @@
    "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B"
   },
   {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-29T05:18:53Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+   "source": "BBC News",
+   "published": "2026-12-29T05:11:42Z",
+   "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
    "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
    "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
    "source": "ABC News",
@@ -136,28 +152,12 @@
    "image": "https://i.cbc.ca/ais/b7c90cd8-eb14-41d4-8b54-7c7bf0c0836c,1798491205186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
   },
   {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-29T02:58:07Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-  },
-  {
    "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
    "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
    "source": "NPR",
    "published": "2026-12-29T00:44:56Z",
    "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "How Canada is turning its cultural hits into a soft power play",
-   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
-   "source": "BBC News",
-   "published": "2026-12-29T00:08:40Z",
-   "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg"
   },
   {
    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
@@ -186,12 +186,12 @@
  ],
  "trump": [
   {
-   "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
-   "url": "https://www.cbc.ca/player/play/9.7476113",
-   "source": "CBC News",
-   "published": "2026-12-29T02:16:40Z",
-   "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off…",
-   "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B"
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-29T05:16:04Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   },
   {
    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
@@ -239,14 +239,6 @@
    "published": "2026-12-24T21:08:30Z",
    "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
    "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg"
-  },
-  {
-   "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
-   "source": "ABC News",
-   "published": "2026-12-24T20:41:07Z",
-   "summary": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
-   "image": "https://s.abcnews.com/images/US/wirestory_c482e9accbfaf6ea2a5d8adc23f3ce18_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -406,31 +398,28 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-29T05:18:53Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-29T05:16:04Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+  },
+  {
    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
    "url": "https://www.jpost.com/international/article-919643",
    "source": "Jerusalem Post",
    "published": "2026-12-29T04:30:35Z",
    "summary": "US civil rights leaders rejected Trump's unsubstantiated allegations, comparing them to Cold War-era attempts to associate civil rights activism with communism.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752778"
-  },
-  {
-   "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
-   "url": "https://www.cbc.ca/player/play/9.7476113",
-   "source": "CBC News",
-   "published": "2026-12-29T02:16:40Z",
-   "summary": "Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off…",
-   "image": "https://i.cbc.ca/ais/80c51cdd-3e30-4757-9180-47175db2a3b2,1798510477350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C305%2C5845%2C3287%29%3B",
-   "also": [
-    "Yahoo News"
-   ]
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-29T02:58:07Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
   },
   {
    "title": "Asian markets bounce after selloff as Cuba fears subside for now",
@@ -652,16 +641,15 @@
    "summary": ""
   },
   {
-   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
-   "source": "CBC News",
-   "published": "2026-12-28T19:13:58Z",
-   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-   "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+   "source": "BBC News",
+   "published": "2026-12-28T20:03:17Z",
+   "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
    "also": [
     "AP News",
     "Sky News",
-    "ABC News",
     "Yahoo"
    ]
   },
@@ -678,6 +666,17 @@
    "source": "Yahoo",
    "published": "2026-12-28T20:29:52Z",
    "summary": ""
+  },
+  {
+   "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+   "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+   "source": "CBC News",
+   "published": "2026-12-28T19:13:58Z",
+   "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
+   "image": "https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
@@ -706,7 +705,10 @@
    "source": "Sky News",
    "published": "2026-12-28T00:24:00Z",
    "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
+   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Memory stocks slide as Pentagon removes China’s CXMT from Section 1260H list",
@@ -732,14 +734,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Trump met with pushback after calling Taiwan part of China",
-   "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
-   "source": "NBC News",
-   "published": "2026-12-28T12:36:22Z",
-   "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg"
   }
  ],
  "ai": [
@@ -1460,12 +1454,10 @@
    "source": "CBC News (live)"
   }
  ],
- "hazardsAt": "2026-12-29T05:08:51Z",
+ "hazardsAt": "2026-12-29T05:24:33Z",
  "warnings": [],
- "checked": "2026-12-29T05:08:51Z",
+ "checked": "2026-12-29T05:24:33Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
