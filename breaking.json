@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:48:48Z",
+ "updated": "2026-12-30T21:04:32Z",
  "items": [
   {
    "title": "'Neither a peace agreement nor a security agreement': Eisenkot confirms dialogue with US on Syria",
@@ -128,6 +128,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/133a40d0-35bb-4041-9b30-d844ac851c19/thumbnail/1200x630/169a4ae1cbaf5806825441d095a11c87/gettyimages-2309262289.jpg"
   },
   {
+   "title": "Uganda to begin pumping crude oil exports in January, president says",
+   "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
+   "source": "ABC News",
+   "published": "2026-12-30T20:57:16Z",
+   "summary": "Uganda expects to start pumping crude oil for export in January, the president announced late Wednesday, a major milestone for the East African country that first discovered commercially viable deposits two decades ago",
+   "image": "https://s.abcnews.com/images/International/wirestory_9c2a76a8a11e639dfd5cd800bcb4c0b0_16x9_1600.jpg"
+  },
+  {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
@@ -153,14 +161,6 @@
    "published": "2026-12-30T19:57:22Z",
    "summary": "Eight Somali pirates have hijacked a fishing vessel off northeastern Somalia and taken it toward the Indian Ocean amid a resurgence of piracy in the region",
    "image": "https://s.abcnews.com/images/International/wirestory_0e15906c213238ee4b4eb33da845889f_16x9_1600.jpg"
-  },
-  {
-   "title": "Cholera outbreak kills at least 9, infects over 700 in northern Mozambique",
-   "url": "https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654",
-   "source": "ABC News",
-   "published": "2026-12-30T19:22:27Z",
-   "summary": "A cholera outbreak has killed nine people and infected over 700 others in Mozambique’s northern province of Nampula, according to health authorities",
-   "image": "https://s.abcnews.com/images/International/wirestory_5f57231cd875ead21177aafaf40d87bb_16x9_1600.jpg"
   },
   {
    "title": "Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown",
@@ -234,17 +234,6 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
-   "title": "What reasons are US leaders giving for Cuba strikes?",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "source": "BBC News",
-   "published": "2026-12-30T11:43:44Z",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a4/live/57e4ef60-0476-11f2-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
    "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
    "source": "CBS News",
@@ -257,6 +246,13 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3",
    "source": "CNN",
    "published": "2026-12-30T16:58:40Z",
+   "summary": ""
+  },
+  {
+   "title": "Trump signs ban on prediction market death bets",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJ3NERaenpBT200MWlnbmdfZmlnYUlDZ0JtWUhKU2UxMi1wM3VpTlQtMkVvSzQwaHBTLUpiMzNZNzJaVkdMaUNTd2ZfcHpYeGJ0TVJJQ0RkX1dFa1dlTm93TUNXMWdHMTZNWnY1M3JHS3lsMzY2a3h2bnBjWjhhX0d4cHhtVlRlUU9jenlGVTZfQi05THB5M1NXU2dYQQ",
+   "source": "Politico",
+   "published": "2026-12-30T16:53:00Z",
    "summary": ""
   },
   {
@@ -292,20 +288,23 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "source": "BBC News",
+   "published": "2026-12-30T11:43:44Z",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a4/live/57e4ef60-0476-11f2-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "CBC News"
+   ]
+  },
+  {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
    "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
    "source": "Sky News",
    "published": "2026-12-28T03:07:00Z",
    "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
-  },
-  {
-   "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-   "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-   "source": "Sky News",
-   "published": "2026-12-28T00:24:00Z",
-   "summary": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
-   "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
   }
  ],
  "iran": [
@@ -492,20 +491,20 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
-   "title": "African states condemn US strikes on Cuba",
-   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
-   "source": "DW",
-   "published": "2026-12-30T13:29:00Z",
-   "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-   "image": "https://static.dw.com/image/80320482_6.jpg"
-  },
-  {
    "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
    "url": "https://www.cbc.ca/player/play/9.7476902",
    "source": "CBC News",
    "published": "2026-12-30T02:12:33Z",
    "summary": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere.",
    "image": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B"
+  },
+  {
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+   "source": "BBC News",
+   "published": "2026-12-30T19:59:03Z",
+   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -524,19 +523,18 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png"
   },
   {
+   "title": "South African Protesters Rally in Support of Cuba",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2gxQi1BLWJ3dEc1NjdMdmlwYXpIeERaVm4xamtiMEdQSmR1cnJwdVhXV0JJaWxjNWZydnVyZWlZZHV1VWpfYi1OSFNtSVRlOXNOLUxITXY1NTBVMl9XTHdRUDEyeTI1akxsaTVpaU9iUlluVi1oZVp0Vm5LU3VkanUzcWxQSEI0RXVmYndQM2I1a3RTbWNuOGYzSUtsMFBMd0dlYtIBqgFBVV95cUxPVG13OThrTzNZM1Nldm5mOG84QnI1ZDVQdTMwTzgycU1nSy16cWUtS3FsNnNSSEpoZ2toWVRmcFI3dk9Kd1hQNG1heVBrOU5SRHBQdHFxbkc3Y3RKaTJDMlUxa2t5cng1RW1yQl95NnE0Z0YxRng5dXRZcDl3anhfMmotXzBRdnlpUFZ0Q0wwNkVBcTVQdVVvNlNrbERnQ3RiQ2k3aHBMWmNQQQ",
+   "source": "Al Arabiya",
+   "published": "2026-12-30T17:39:09Z",
+   "summary": ""
+  },
+  {
    "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkhmZ0FIUTUyMTA0SmhSVEdxd2R2MmgxTXZtR3ZpZmgxUVl2RTZsYnN6LWE4S3duYlFBMkRLU2k4cEtPTGNUcWpZdWoxZFZRUFpuSFQxMDFEX3lJNGlXMlJJajhscElRN2R5QnFLelRtTGlBR2dhSTRBaExlMzBNcXBEdm5mLWVxYXhuTzZfNUVjSzA",
    "source": "CNN",
    "published": "2026-12-30T16:58:40Z",
    "summary": ""
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
-   "source": "BBC News",
-   "published": "2026-12-30T16:12:12Z",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "title": "'Fake news': Netanyahu denies speaking to Trump about Cuba threat",
@@ -563,6 +561,18 @@
    "published": "2026-12-28T16:47:38Z",
    "summary": "A US State Department report published in July cited intelligence suggesting that Cuba had acquired attack drones from Iran and that Cuban military officials had consulted Iranian advisers.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3744,w_5616/752708"
+  },
+  {
+   "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:29Z",
+   "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island",
+   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg",
+   "also": [
+    "CBC News",
+    "CNN"
+   ]
   }
  ],
  "g7": [
@@ -1505,11 +1515,24 @@
      -11.2
     ]
    ]
+  },
+  {
+   "id": "unrest-d8da28684fc0",
+   "category": "Unrest",
+   "headline": "South African Protesters Rally in Support of Cuba",
+   "summary": "",
+   "place": "South Africa",
+   "lat": -29.7,
+   "lon": 23.7,
+   "at": "2026-12-30T17:39:09Z",
+   "from": "2026-12-30T17:39:09Z",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2gxQi1BLWJ3dEc1NjdMdmlwYXpIeERaVm4xamtiMEdQSmR1cnJwdVhXV0JJaWxjNWZydnVyZWlZZHV1VWpfYi1OSFNtSVRlOXNOLUxITXY1NTBVMl9XTHdRUDEyeTI1akxsaTVpaU9iUlluVi1oZVp0Vm5LU3VkanUzcWxQSEI0RXVmYndQM2I1a3RTbWNuOGYzSUtsMFBMd0dlYtIBqgFBVV95cUxPVG13OThrTzNZM1Nldm5mOG84QnI1ZDVQdTMwTzgycU1nSy16cWUtS3FsNnNSSEpoZ2toWVRmcFI3dk9Kd1hQNG1heVBrOU5SRHBQdHFxbkc3Y3RKaTJDMlUxa2t",
+   "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-30T20:48:48Z",
+ "hazardsAt": "2026-12-30T21:04:32Z",
  "warnings": [],
- "checked": "2026-12-30T20:48:48Z",
+ "checked": "2026-12-30T21:04:32Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
