@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:33:15Z",
+ "updated": "2026-12-30T04:48:53Z",
  "items": [
   {
    "title": "Anti-government riots cause NIS 1.8 million in damage to Ayalon Highway in two weeks",
@@ -8,6 +8,17 @@
    "published": "2026-12-29T22:31:07Z",
    "summary": "The figure includes damage caused by bonfires, the destruction of road signs, fences, and infrastructure, as well as the cost of removing graffiti.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/751570"
+  },
+  {
+   "title": "Lebanese citizens doubt Hezbollah's claim Beirut blasts caused by shoe factory chemical reaction",
+   "url": "https://www.jpost.com/middle-east/article-919573",
+   "source": "Jerusalem Post",
+   "published": "2026-12-28T11:20:30Z",
+   "summary": "Pakistani journalist and regional analyst Ahmed Quraishi also questioned whether the incident was the result of Hezbollah storing weapons in a residential neighborhood.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/751982",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Deputy public security minister's new spokesman called for Palestine 'from the river to the sea' — reports",
@@ -91,17 +102,6 @@
    "published": "2026-12-29T21:54:16Z",
    "summary": "Netanyahu had previously agreed to vacate the residence by January 10 but now insists on remaining until security upgrades at his private home are completed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3297,w_4946/752749"
-  },
-  {
-   "title": "Syria is far from joining the Abraham Accords but eyes a security deal with Israel - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919684",
-   "source": "Jerusalem Post",
-   "published": "2026-12-29T12:43:13Z",
-   "summary": "The new Israeli government is open to talks with Syria, whereas the previous one was hostile to Syria’s new government. The Trump administration would like to see some kind of agreement.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/752846",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -202,15 +202,15 @@
  ],
  "trump": [
   {
-   "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "published": "2026-12-30T01:01:42Z",
-   "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+   "published": "2026-12-30T02:58:23Z",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "also": [
-    "AP News"
+    "Politico"
    ],
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg"
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
    "title": "Canada's ties with U.S. Southern Command called into question after Cuba strikes",
@@ -219,14 +219,6 @@
    "published": "2026-12-29T20:17:10Z",
    "summary": "A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command in the wake of President Donald Trump's airstrikes on Cuba.",
    "image": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B"
-  },
-  {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "published": "2026-12-30T02:58:23Z",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
    "title": "Trump says administration wants a ‘free Cuba’",
@@ -251,6 +243,17 @@
    "published": "2026-12-30T02:11:45Z",
    "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798596699752_f_mo_la_trump_cuba_weapons_iran_261229_S3_1920x1080-183ggc.jpg"
+  },
+  {
+   "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+   "source": "CBS News",
+   "published": "2026-12-30T01:01:42Z",
+   "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg"
   },
   {
    "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
@@ -377,21 +380,19 @@
    "summary": ""
   },
   {
-   "title": "Iran war 'adds more than £13bn to UK petrol and diesel bills'",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQlE3N05jMm4zX1MweEpsTW1VNWZxRWYyT0JIX2lrOWRRZlRscGxmRVlySU45VERnTXFBd0F2aVJvaDc3ZllEd3FjeGowUEZvSlNjY3pWV0RkWTBCVjl1OUY1THFXcm92NHQyVk8tN3g1VzFpNDNvYy1hUUF1b3pPTnlOaEJrTUxpYTdfOTF4OUVGRDNRUU45MWZB",
-   "source": "Sky News",
-   "published": "2026-12-29T15:21:52Z",
-   "summary": "",
-   "also": [
-    "Yahoo Finance UK"
-   ]
-  },
-  {
    "title": "Iraq PM orders dismantling of Iran-backed brigade",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVd2dXpXV296NGMtSUsxcVlEZ0tIRVRKV3lDSlVVRVFRblFKend5V3VRQXlVcFJnNmVmLXJGc0pQTmVQaEdJaXRxT3pab1l6dlpOVjNFUk9DUl9MVW9lYzJxcXRwREI3elBlanhLQ2tucElWbjJFUTBDR2dFbElOZWZyc1BUZ3BFaFpHT2Q4NHBBZTlrckpoeGMwX0pFRHg3V0I5ZkxmeFJ5QdIBrwFBVV95cUxNQ09fZEVFS09zemdDTVJoZG05b3otTEJVMlVIQnl1LXc1QkJHbktlbHNXeTNyekVTVFA2Y0k1X0FQbmJEU0FYTFExYlVuaWhBblVRelk5X2RKTEFWM0RfVmQyWFQ2cEQ1M0F1bU9NcWg4YV9wWGd3b0tqdGRMYVR5ZGE3R2dpcC1ra3hEdE41VmRXcGNWT0hpdFJLYUpyN3VYUGYxQnBJTDFjYXE5Nnd3",
    "source": "Al Arabiya",
    "published": "2026-12-29T13:11:00Z",
    "summary": ""
+  },
+  {
+   "title": "British couple jailed in Iran plead for release in letter",
+   "url": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/",
+   "source": "CBS News",
+   "published": "2026-12-29T11:34:32Z",
+   "summary": "Lindsay and Craig Foreman, who have been in jail in Iran for two years, have urged for help in being released from the notorious Evin prison.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/15/69421930-74a9-44c1-9d9b-4a08442434cf/thumbnail/1200x630/e23a2e0c97fdeef871cfc5ce462d3c67/foreman-1.jpg"
   }
  ],
  "saudi": [
@@ -488,6 +489,18 @@
    "summary": ""
   },
   {
+   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "published": "2026-12-30T02:58:23Z",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "also": [
+    "Politico",
+    "Times of Israel"
+   ],
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
+  },
+  {
    "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc",
    "source": "AP News",
@@ -501,17 +514,6 @@
    "published": "2026-12-30T01:21:28Z",
    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "published": "2026-12-30T02:58:23Z",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "also": [
-    "Times of Israel"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
@@ -577,11 +579,14 @@
  ],
  "g7": [
   {
-   "title": "Billionaire heiress tied to pardon controversy appeared at Trump's G20 dinner",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0JEUEJxdm9zYjdtZTluMDR0bldvUERfak8zU1pMTEdqWVNseHZkUW9welVOYmFpbUY3NF9ZbDZCU1pfcHFELUpoUkYzWm9aVlBZeDNYQ0xmZGRqUDdaZ196UUtpTXRJSGNRLUFzNEI2TVZMODMxZEFNUFpNcEl1bWE0Z2hjLWVISVNHamVn",
+   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
    "source": "CBS News",
-   "published": "2026-12-18T08:00:00Z",
-   "summary": ""
+   "published": "2026-12-22T15:15:00Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
@@ -594,13 +599,6 @@
    "title": "G20 road closures in South Florida: What remains closed Tuesday and when restrictions end",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0xsdnhYQXRjOVdmOWFST2I3WVdNa2J0Ry0zTmo5YWhlUlhPR0QySFJ0YUhmRy15RGFPS3Z2T1RFYjR1dTlzUzExX09GcGVpNm9tZUNDOW5ja25wSWEzN3VBZU1ZelpwSXV0SlF1Sm1ua1lPa1pEcVlBQzhJTVA0ZHloV2pKRWpGdFBENURkZXRKQy1aaXhDb3R2QUNObzVOTzFr",
    "source": "CBS News",
-   "published": "2026-12-15T08:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump accuses Canada of ‘ripping us off’ as G20 summit wraps up in Florida | Hanomansing Live",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CWkJ3VnFkOWFyWUxUQ2VEb01jQ0RDMy14RmZzNHJVaVpJTFRGbUs5QUE2OVRGU1FFenlVamV3MEJCdjdWSThSY2wzTWlmYWcwUXhRSURZSGdGZw",
-   "source": "CBC News",
    "published": "2026-12-15T08:00:00Z",
    "summary": ""
   },
@@ -851,9 +849,9 @@
   },
   {
    "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdFVHLW5XclAydHZkd1lNS0hLVHdCa3p4U254VmVSeWpjNWlnVWswQXJKdlBzRE5qbHIzc3lvRWg0b2tuejcyRUFDQVJFOXEwR290aGRPNFoxQ0lORnc4YnZTbTJLalVqTlAyTEViVFgxSWFuRVp4eTJwWG9WdGpIdTNIM2g",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-30T04:13:57Z",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLTc1UXRtZ2pRb0RBdVVtMjBjd3lLM1VBbEhNMUlHU2ZNRmxxY0ZQTUNrQk9xODhzWHJkaHZOb0FYTmozcmR0RERrempvNk9lNElEWHVGZTN2SlJwYmZrN0l3MEE3cmE1Z0F0RWFISGNvbXJ3UU80WktSVjFDZ1B2N0YzdU8",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-30T04:08:00Z",
    "summary": "",
    "also": [
     "Yahoo Finance Singapore"
@@ -871,7 +869,10 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXpJOFpjYkJNbGN3c29uMG9zSFVsMmtWVmxULThhVVZXSk9Eb1J0SWhoUVdhWTNxSUFDa1BrT1VRUXZ1elVfbFgwTTFFY0t2TG1BSktKSkhNaTFGY0hONW9NVjRLcVVERGpqM2ZTOU5nR3ZxSXdocXkwS01OS01ycFlkOXZFd1g3YnY2ZU9hOVNvMzhS",
    "source": "Yahoo",
    "published": "2026-12-29T23:36:19Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo! Finance Canada"
+   ]
   },
   {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
@@ -895,17 +896,24 @@
    "summary": ""
   },
   {
-   "title": "House Dems summon AI CEOs for hearing",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGlSRDQ5X2Nxd2JiY2NrZkxpQzRWOVhiNEx3UThPR3hqR3VUV1FyVjZxSEZoZ1hhSEhJU0hJc1RaNmhRT3dOVU1jMzg4WjlSa0lTdFJ3UXI5dW9aWFJtNlFvWklFTjBXN1RNT2ZIQl9JMlIxVlZIclp1OTcxZ293cWRWaUpYb3FU",
-   "source": "Politico",
-   "published": "2026-12-29T17:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFlQTFZ6emlJWlhmR1ZwRTBrdmh3UWQtYmZFMG1qSE1HOEs3Ql96Rk4wYW9sV3lONzlPZzBPbG9qdkR5eFBVS2hOV3dsYm5xSk5lRFE5NXVWTzR3VFd0YmJheEd3MWtzazJhQ1lfTUE5UnVnT2RrUk10cGtSbnFPeDdIRVlNQQ",
    "source": "Yahoo Finance UK",
    "published": "2026-12-29T16:11:22Z",
+   "summary": ""
+  },
+  {
+   "title": "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN?",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNlNzZkE5NVEtNmphRjRoVEhjNmpMbkdpNDVab3JQRWZYcTIwVnBQZHN5eHpuOEl2ZGI5TXI2d2t1SXBDNkg2TTNjbEpWdXJRWjdOMXFwOWR3YjZ4eUkxalBrS0lqUkE1ZFFhSWkzbmZXYW55RmdEVUNEZ012dw",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-29T14:18:00Z",
+   "summary": ""
+  },
+  {
+   "title": "How the editorial staff at The Times of Israel uses AI",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXNEQlJCYTl6c3RkSTRuVmU0S2hoQ19wZXRZcm5zQ0tnVjJnZV85SUpCWnhyYTRnUHFCWnV2NEY2bDFFOFNpTTJDaEo0WWhIeDFlVE03RUF0QjZhd2RNSzF5VE5Td2IzUVJ0cWJFMjRjRjRHVkctamRRaUQyUEJ3NTdEcXNnTlVCVmlDbVdB",
+   "source": "Times of Israel",
+   "published": "2026-12-29T13:15:16Z",
    "summary": ""
   }
  ],
@@ -1518,10 +1526,13 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-30T04:33:15Z",
+ "hazardsAt": "2026-12-30T04:48:53Z",
  "warnings": [],
- "checked": "2026-12-30T04:33:15Z",
+ "checked": "2026-12-30T04:48:53Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Cuba+Trump+OR+Havana+OR+Guantanamo+OR+%22Cuban+government%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
