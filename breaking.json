@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:32:40Z",
+ "updated": "2026-12-30T15:48:24Z",
  "items": [
   {
    "title": "'Neither a peace agreement nor a security agreement': Eisenkot confirms dialogue with US on Syria",
@@ -8,6 +8,18 @@
    "published": "2026-12-30T10:41:35Z",
    "summary": "Eisenkot confirmed a dialogue with Washington on Syria but said it is neither a peace nor a security agreement; his office called a report that he agreed to withdraw from Syrian territory 'a lie'.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/752965"
+  },
+  {
+   "title": "IDF strikes bus smuggling weapons intended for Hezbollah near Tripoli port in northern Lebanon",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919837",
+   "source": "Jerusalem Post",
+   "published": "2026-12-30T14:49:14Z",
+   "summary": "According to the IDF, the weapons were intended for Hezbollah operatives located in the area of Tripoli.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753012",
+   "also": [
+    "Times of Israel",
+    "Ynet"
+   ]
   },
   {
    "title": "'Fake news': Netanyahu denies speaking to Trump about Cuba threat",
@@ -21,16 +33,12 @@
    ]
   },
   {
-   "title": "IDF strikes bus smuggling weapons intended for Hezbollah near Tripoli port in northern Lebanon",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919837",
+   "title": "Hezbollah military chief attended engagement party before fatal Israeli strike, report says",
+   "url": "https://www.jpost.com/middle-east/article-919818",
    "source": "Jerusalem Post",
-   "published": "2026-12-30T14:49:14Z",
-   "summary": "According to the IDF, the weapons were intended for Hezbollah operatives located in the area of Tripoli.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753012",
-   "also": [
-    "Times of Israel",
-    "Ynet"
-   ]
+   "published": "2026-12-30T12:07:21Z",
+   "summary": "Israel was likely tracking Bilal Abu Issa before he reached the apartment south of Beirut where he was killed on Saturday night, MTV Lebanon reported.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3827,w_5740/752554"
   },
   {
    "title": "Israel returns bodies of six terrorists killed by IDF after approaching buffer zone to Syria",
@@ -79,14 +87,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2667,w_4000/752940"
   },
   {
-   "title": "Hezbollah military chief attended engagement party before fatal Israeli strike, report says",
-   "url": "https://www.jpost.com/middle-east/article-919818",
-   "source": "Jerusalem Post",
-   "published": "2026-12-30T12:07:21Z",
-   "summary": "Israel was likely tracking Bilal Abu Issa before he reached the apartment south of Beirut where he was killed on Saturday night, MTV Lebanon reported.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3827,w_5740/752554"
-  },
-  {
    "title": "Iran accuses Israel of assassinating scientist killed in truck explosion near Tehran",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919816",
    "source": "Jerusalem Post",
@@ -124,20 +124,28 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/133a40d0-35bb-4041-9b30-d844ac851c19/thumbnail/1200x630/169a4ae1cbaf5806825441d095a11c87/gettyimages-2309262289.jpg"
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-   "source": "BBC News",
-   "published": "2026-12-30T15:10:12Z",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg"
-  },
-  {
    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
    "source": "BBC News",
-   "published": "2026-12-30T15:01:36Z",
+   "published": "2026-12-30T15:35:16Z",
    "summary": "The latest attacks have drawn condemnation from countries around the world.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg"
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "source": "BBC News",
+   "published": "2026-12-30T15:32:19Z",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
+  },
+  {
+   "title": "Can AI replace India's traditional astrologers?",
+   "url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191",
+   "source": "DW",
+   "published": "2026-12-30T15:14:00Z",
+   "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+   "image": "https://static.dw.com/image/80320428_6.jpg"
   },
   {
    "title": "K-pop star Rain faces calls to cancel planned New Year performance in Myanmar",
@@ -164,10 +172,10 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
-   "title": "Meta AI chief apologizes for using a slur at a private event",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUhJQTlZN2tFVWZWUUZwT2NTU01mSWVnX0RWcXZpWDc1R01xTl83djc4N2tUMVZtdjVQR0hPdnNHNmZQOTZIT1hkTEhBWWJ0aEduSzlmdG5rcDlIYTdVdnZFQVU5RS15SlVEUXlybF9vVl9ZR2owRDUyVXRaUkNNWjJpd19YUlFCRlZibi00YUgyZkkyenc",
-   "source": "AP News",
-   "published": "2026-12-30T15:06:00Z",
+   "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWdTYWFuNzZ3VEVoRi1iNzBNcnhHNkN4UElHSTNwZDVFM1ZqNHFkVWd5a2ZTTm5IdnZLS3RjRElhRGRmTThJeEwyakhOWFF3dFQ1ckFfNVJlMjlta2tqMGE3MlVWT0lHQmZHRnB3MThTOHQyZGRJeWxxMTkwQ08wcHpxaW85NS1CU2t0aUJ6a1A0Zw",
+   "source": "CNN",
+   "published": "2026-12-30T15:03:22Z",
    "summary": ""
   },
   {
@@ -186,20 +194,12 @@
    "image": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B"
   },
   {
-   "title": "US strikes on Cuba draw African criticism",
-   "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339",
-   "source": "DW",
-   "published": "2026-12-30T13:29:00Z",
-   "summary": "African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-   "image": "https://static.dw.com/image/80320482_6.jpg"
-  },
-  {
-   "title": "Pakistan's music finds listeners beyond political borders",
-   "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
-   "source": "DW",
-   "published": "2026-12-30T12:51:00Z",
-   "summary": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.",
-   "image": "https://static.dw.com/image/80320091_6.jpg"
+   "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+   "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+   "source": "Sky News",
+   "published": "2026-12-30T13:33:00Z",
+   "summary": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141"
   }
  ],
  "trump": [
@@ -355,7 +355,7 @@
    "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXRyXzB3TURmalVzZHpfRHFZVEU2bDNUaVJZa3BhbjZyUWZwbl91WGt0ckx5RUhadDg1SXFoOV9MOVc0aWJGV3Z3QzNOTXp5ZDJwaEtpSGxpbVJLU3BjVV93Snh2VFR2NTAxckNQLUZCRldIOGwxSUdVRU83cVZsWURPMA",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-30T01:41:05Z",
+   "published": "2026-12-30T01:32:00Z",
    "summary": ""
   },
   {
@@ -396,8 +396,7 @@
    "summary": "The co-pilot had planned to crash a flight from Dubai to Tel Aviv into a terminal at Israel's Ben Gurion Airport on September 30 in a suicide attack, the UAE attorney general said in October.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1968,w_2960/749881",
    "also": [
-    "Arab News",
-    "Times of Israel"
+    "Arab News"
    ]
   },
   {
@@ -507,6 +506,7 @@
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "also": [
     "Yahoo! Finance Canada",
+    "Yahoo",
     "Politico"
    ],
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
@@ -567,23 +567,21 @@
    "summary": ""
   },
   {
-   "title": "Who's who among Cuba's most powerful figures",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWRrcVRWWnAzWUhubVBhS2J5WHk1endQOVVSYk1rSEJRYWhNWUlwWEVfMjY0TFRwMi05MFRyV2dLZDhYeTlYZlZraEJtc3R5dEtvZk9DLVAxMTVUUTNxelpJRUR5VGlKRHhJWGRaREFaREhCVVh6UW4yNzZfYldOUlVvbjlnYklzc2xsTVpJZTFVcWc",
-   "source": "Yahoo",
-   "published": "2026-12-30T11:59:51Z",
-   "summary": ""
+   "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+   "url": "https://abcnews.com/International/wireStory/havana-neighborhood-doors-pocked-shrapnel-sleepless-night-after-139244923",
+   "source": "ABC News",
+   "published": "2026-12-30T06:56:35Z",
+   "summary": "Fear grips a former fishing village under the shadow of the Christ of Havana statue",
+   "image": "https://s.abcnews.com/images/US/wirestory_84ef564b61e35b9140d56e1e952a3358_16x9_1600.jpg"
   }
  ],
  "g7": [
   {
-   "title": "Did President Trump profit from the G20 Summit in Doral? Top House Democrat demands answers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0JnclpveXBEVG9EMGFDWFkxOG9tWGtkazkwVVBSY1BJYkVIcHd4RHpLdDJmcTlHbFJyLVBXTWdJRWZURTZqYkpEY2JsS3o1MDZJZGhfY1ctd1FOVWdObmJmcjNiUFduWGhVNEQxNFVkVzJPSHdPU1J3TVdnNmVWdHJVU2JFb1ZzTjE2emVpN0lVMjdLVThSUA",
-   "source": "CBS News",
-   "published": "2026-12-22T15:15:00Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
+   "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB",
+   "source": "AP News",
+   "published": "2026-12-22T08:00:00Z",
+   "summary": ""
   },
   {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
@@ -711,6 +709,13 @@
    "summary": ""
   },
   {
+   "title": "Drone Washes Ashore on Turkey’s Black Sea Coast",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXJwQUVJSE5VZlpxRGx3cHU5S093dHN3RnZxdjRLdnd0Wmt2bFJfTWJYU1l5RmdGZVE0S2JfajlTYjRxSlpubHNuZmt4RFlXam9FenNVemRxMFlickxUV3NycGFYSW1RV1RlSHZtblpsdjl1T3V3RlhuZXdxMDZRbGQ1Nks2UVBtbHhrZmZValpvc0RIRU1PZjIzeUNZdkt2OUHSAacBQVVfeXFMTzhmOF8xQTdqUnRvV1BiU1hEdDQyUnZoRzU0YTlOeE03emZsdU13OHJIUlNoQ1hpazJrNkJ0bzFid3pMTTJXSE1keElKRC1ObGdRZWg2UzNrM3htUGt4My1Pck5lUl9tUFpJX1F0cUwzSTFIZXdHNDNKcFhiR3F4WmgzVDRoSTRyWjJselNYU1c4ZjBza2tSTHMwQm50Z1Z6NEFzTmQ4TEk",
+   "source": "Al Arabiya",
+   "published": "2026-12-29T16:29:23Z",
+   "summary": ""
+  },
+  {
    "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
    "source": "CNN",
@@ -750,7 +755,7 @@
     "CBS News",
     "AP News",
     "CBC News",
-    "CNN"
+    "Yahoo"
    ]
   },
   {
@@ -761,12 +766,16 @@
    "summary": ""
   },
   {
-   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
-   "source": "NBC News",
-   "published": "2026-12-30T10:19:31Z",
-   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-ukraine-miners-rs-8f1761.jpg"
+   "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+   "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+   "source": "Sky News",
+   "published": "2026-12-30T13:33:00Z",
+   "summary": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141",
+   "also": [
+    "Al Arabiya",
+    "NBC News"
+   ]
   },
   {
    "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
@@ -798,6 +807,13 @@
    "summary": ""
   },
   {
+   "title": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHhhYm1ib1hIZmQwRFp2cVp0RWVHRjNJdlZCVWFaSGN3V1VTMlVfMml0MG5URW1nRzVvY0xEUDV1bU54S1hLOTFiZ2tfeXkzZzhwaExTSExrSjlta2VIOUxaVUNwN2FlTy05VUdGSkVOcmU4MFB6RGVOV2R3YXgzOUZfVzdOZHZ0VDEwMm1n",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-30T12:00:00Z",
+   "summary": ""
+  },
+  {
    "title": "Turkey says Russian S-400s have left country, clearing key hurdle for obtaining F-35 jets",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGFYVVYxMGtNV2VhbTZDa1BDMHRmTWdfVnJ1M1ZaTDNvdllGcUhCTHNETHc5ZG5TTWxLWUsxVGE0YUNKZmRXQ0I2c2JpWnJJMTBJMDFPSVdWUThTcnkwRjJMNjJPR05qUkt4YzJUclRobjRCRTZ4dDBVY0E0NWlxa1RHcVRUZ000Z25ST0ZlRFVZRm5ZTFR1Zk83YUZqek5pUzBhU0lFRFFBYU1YVjA2el9RLUdvUllrRmww",
    "source": "Times of Israel",
@@ -809,13 +825,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFIzMDNoWVBjbElEdEEwNmFrYlJ2OXBneDVXSGF0YnEtUmh6ZC1jS2t1aEFoQmJGVVVUcHZIU241aWNoVHU0V3BSUTJFNHJEMHVlRXlvTUNfNTVWUnBVRTBzVHlwXzA4QVc3NEstRmNpSXk1MklhRXhDSWs2NDNHc3RnU3ROY0x2YWVaaURZNHNYS3pOSU01X0FrVkI3UHY3aGln",
    "source": "Arab News",
    "published": "2026-12-30T11:42:25Z",
-   "summary": ""
-  },
-  {
-   "title": "Advancing Toward Green Growth: China Merchants Securities Highlights Green Practices in Latest Sustainability Report",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUhEODVxVkd6ZnlyY1BuTG5weWRXdDM4RlJVNGlzUWdkaWNENnFCLWYwRVFMN283LUNIci1nSFM4eUdITjV5WXNSZkRWMnhUbUQ2TGpTUHRwWGNIenJPaEk4VVVud0xDaV83SFBsUXV2RVJGV2ZFM0pYdzN5VHhfYV9kMlE3QzVhWDhPYQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-30T11:08:00Z",
    "summary": ""
   }
  ],
@@ -833,15 +842,24 @@
    ]
   },
   {
-   "title": "Meta AI chief apologizes for using a slur at a private event",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUhJQTlZN2tFVWZWUUZwT2NTU01mSWVnX0RWcXZpWDc1R01xTl83djc4N2tUMVZtdjVQR0hPdnNHNmZQOTZIT1hkTEhBWWJ0aEduSzlmdG5rcDlIYTdVdnZFQVU5RS15SlVEUXlybF9vVl9ZR2owRDUyVXRaUkNNWjJpd19YUlFCRlZibi00YUgyZkkyenc",
-   "source": "AP News",
-   "published": "2026-12-30T15:06:00Z",
-   "summary": "",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "source": "BBC News",
+   "published": "2026-12-30T15:32:19Z",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
    "also": [
-    "CNN",
-    "Yahoo"
+    "Yahoo! Finance Canada",
+    "CNN"
    ]
+  },
+  {
+   "title": "Can AI replace India's traditional astrologers?",
+   "url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191",
+   "source": "DW",
+   "published": "2026-12-30T15:14:00Z",
+   "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+   "image": "https://static.dw.com/image/80320428_6.jpg"
   },
   {
    "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
@@ -849,7 +867,10 @@
    "source": "CBC News",
    "published": "2026-12-30T13:54:03Z",
    "summary": "Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading U.S. AI companies who will testify before Congress on Feb. 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry.",
-   "image": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B"
+   "image": "https://i.cbc.ca/ais/897e63b7-a217-4946-899f-8924fa89abb5,1798634897317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1887%2C1061%29%3B",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
@@ -858,8 +879,7 @@
    "published": "2026-12-30T13:57:00Z",
    "summary": "",
    "also": [
-    "Yahoo Finance",
-    "Yahoo! Finance Canada"
+    "Yahoo Finance"
    ]
   },
   {
@@ -916,14 +936,6 @@
     "Yahoo"
    ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/97b11bdb-636b-4d1a-b4ca-ea6aed5aab06/thumbnail/1200x630/27efdef6cd17969a8e25eee5eb1467b8/gettyimages-2297781337.jpg"
-  },
-  {
-   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-   "source": "BBC News",
-   "published": "2026-12-30T07:09:20Z",
-   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
   }
  ],
  "images": {
@@ -1537,9 +1549,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-30T15:32:40Z",
+ "hazardsAt": "2026-12-30T15:48:24Z",
  "warnings": [],
- "checked": "2026-12-30T15:32:40Z",
+ "checked": "2026-12-30T15:48:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
