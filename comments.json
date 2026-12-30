@@ -1,58 +1,48 @@
 {
- "at": "2026-12-30T11:51:52Z",
+ "at": "2026-12-30T23:51:53Z",
  "tabs": {
-  "israel": "Eisenkot says the talks with Washington over Syria are neither a peace agreement nor a security agreement, and his office calls the withdrawal report a lie. A border dialogue with Damascus is a side road, not a covenant confirmed with many.",
-  "world": "Netanyahu is still in the prime minister's residence and gives security as the reason. A handover not yet finished at home leaves little room for signing anything abroad.",
-  "trump": "The Cuba strikes are described as a bid to assert dominance over the whole Western Hemisphere. Compare Daniel 11:38: \"shall he honour the God of forces\".",
-  "iran": "",
-  "saudi": "The UAE will put the flydubai co-pilot on trial for plotting to crash a flight in Israel. An Accords partner prosecuting an attack on Israel shows the pathway holding. It is still not the covenant.",
+  "israel": "Netanyahu now accuses Eisenkot and Liberman of lying by forming a government with a non-Jewish majority. The attacks come from outside the cabinet room. Inside it, the government still holds the votes it won.",
+  "world": "",
+  "trump": "",
+  "iran": "Trump has called in his security team to weigh new strikes on Iran before the new Congress sits. Under the framework, a hard fight with Iran is pressure toward a settlement, not a reason to push the covenant back.",
+  "saudi": "The Houthis say they struck four Saudi targets and promise more, calling it a siege for a siege. These are their claims. Sheba and Dedan stand to the side in Ezekiel 38:13, asking questions rather than joining the fight.",
   "temple": "",
-  "ruchina": "The Pentagon says China has pushed its military forward as concern over Taiwan grows. Revelation 16:12 speaks of a way made ready, \"that the way of the kings of the east might be prepared.\"",
-  "ai": "Google says cutting-edge AI code was stolen in a hack over Christmas. The race for stronger machines now draws thieves as well as builders. Daniel 12:4: \"many shall run to and fro, and knowledge shall be increased.\"",
-  "cuba": "Pope Leo says serious talks between Washington and Havana are more urgent than ever, and Trump says talks are going well. Talks that come after the bombs are talks held under the gun.",
+  "ruchina": "A second 48-hour truce between Russia and Ukraine has begun after heavy bombardment beforehand. A holiday pause is not a settlement, and Russia's army is still in the field.",
+  "ai": "A bill barring sales of the most advanced AI chips to China is set to become law. The race for stronger machines is now fenced along national lines, with Washington deciding who may build them.",
+  "cuba": "Trump now says the strikes hit Cuba's main site for building and storing drones. Strikes are not a seizure of the island. Revelation 6:2 speaks of a rider who \"went forth conquering, and to conquer.\"",
   "g7": "",
-  "turkey": "Turkey says the Russian S-400s have left the country, clearing the way for American F-35s. Togarmah stands with Gog in Ezekiel 38:6, yet for now Ankara is moving toward Washington."
+  "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "'Neither a peace agreement nor a security agreement': Eisenkot confirms dialogue with US on Syria",
+   "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-919797"
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919847"
   },
-  "world": {
-   "title": "Netanyahu refusing to leave prime minister's residence, citing security",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/"
-  },
-  "trump": {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "source": "ABC News",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228"
+  "iran": {
+   "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919873"
   },
   "saudi": {
-   "title": "Flydubai co-pilot to be tried for murder in UAE over suicide crash plan in Israel",
+   "title": "'Siege for a siege': Houthis claim four attacks on Saudi infrastructure, vow to continue strikes",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/article-919791"
+   "url": "https://www.jpost.com/middle-east/article-919848"
   },
   "ruchina": {
-   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
   },
   "ai": {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+   "title": "Bill barring advanced AI chip sales to China set to become law",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
   },
   "cuba": {
-   "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-   "source": "CBC News",
-   "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961"
-  },
-  "turkey": {
-   "title": "Turkey completes removal of Russian S-400 air defense systems in accordance with US F-35 deal",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/international/article-919777"
+   "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/"
   }
  }
 }
