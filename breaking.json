@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:47:42Z",
+ "updated": "2026-12-30T20:48:48Z",
  "items": [
   {
    "title": "'Neither a peace agreement nor a security agreement': Eisenkot confirms dialogue with US on Syria",
@@ -414,13 +414,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/753028"
   },
   {
-   "title": "Vessel ablaze after being struck off the United Arab Emirates' coast, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFJlNDllNUlaS3A5Nl9KSVVlU0MxQV9MaTB2ZmNfWUJRQVAtZjhVbmFCT2hLNXlHLTRJYmpNVUZaRUliTC13ZU9KblB1T1EwNGxMTHpmV1dEQk5kQmo4cEtPaHhoX2F0UXU0V0hpRlQydGVNd2hLcXlNT29lazRTZksyZG15TjVtM00zOQ",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-30T16:14:06Z",
-   "summary": ""
-  },
-  {
    "title": "Emirati business women hit new record in 2026 ― despite gender bias",
    "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
    "source": "DW",
@@ -591,6 +584,13 @@
    "title": "G20 road closures in South Florida: What remains closed Tuesday and when restrictions end",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0xsdnhYQXRjOVdmOWFST2I3WVdNa2J0Ry0zTmo5YWhlUlhPR0QySFJ0YUhmRy15RGFPS3Z2T1RFYjR1dTlzUzExX09GcGVpNm9tZUNDOW5ja25wSWEzN3VBZU1ZelpwSXV0SlF1Sm1ua1lPa1pEcVlBQzhJTVA0ZHloV2pKRWpGdFBENURkZXRKQy1aaXhDb3R2QUNObzVOTzFr",
    "source": "CBS News",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "What’s not on the G20 agenda",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTBieVZaRUhicHBhRWt0S0I1VS1rTUJpUWNQb0xkQnhOUWtJUDczQ3NsQ1BmVklmS29NWHVkUlJqdHBZQS1mRzlMUHYwRE9UTlc0aDU2NFJYMTlOYk45NklHdlREX2NtZHVzWHBUZzhtVGVIekRFZnlaX1M1RFlTeUVUZlJTc042U0hvS0xMODRhWHY4Q1NqenVsY0g",
+   "source": "Politico",
    "published": "2026-12-15T08:00:00Z",
    "summary": ""
   },
@@ -1507,9 +1507,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-30T20:47:42Z",
+ "hazardsAt": "2026-12-30T20:48:48Z",
  "warnings": [],
- "checked": "2026-12-30T20:47:42Z",
+ "checked": "2026-12-30T20:48:48Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
