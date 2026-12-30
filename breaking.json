@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:38:16Z",
+ "updated": "2026-12-30T06:53:50Z",
  "items": [
   {
    "title": "Anti-government riots cause NIS 1.8 million in damage to Ayalon Highway in two weeks",
@@ -39,17 +39,6 @@
    ]
   },
   {
-   "title": "US Democrats call on Israel to release Palestinian-American detained without charges",
-   "url": "https://www.jpost.com/diaspora/article-919759",
-   "source": "Jerusalem Post",
-   "published": "2026-12-30T00:11:36Z",
-   "summary": "Hatem Mohtaseb, a Palestinian American from Southern California, was on his way home to the United States after visiting family in Jerusalem, according to an online appeal attributed to his wife.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752920",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
    "title": "Trump says Rubio having ‘extremely good talks’ with Cuba",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXF6dmJ5UXkzSnM4VFdLZHRfOXVBMkt4bnBTcG5BWmZtSWF1ay01d2RMTy01ZnlXa0djV1ZEZ1V3elQxWm9YMmNJUHhpem9kemJDSmFtb3djbGRzVkRWa05KbFhXZHoxd0k1UDJ1QXNGMnhHZHhnQlhqRHpiV2FfeUphb2VBVHh6WElYQ0hOSVRVUFIxZWNaUnRzSVUtRkZ4ZFE",
    "source": "Times of Israel",
@@ -80,6 +69,17 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752922"
   },
   {
+   "title": "US Democrats call on Israel to release Palestinian-American detained without charges",
+   "url": "https://www.jpost.com/diaspora/article-919759",
+   "source": "Jerusalem Post",
+   "published": "2026-12-30T00:11:36Z",
+   "summary": "Hatem Mohtaseb, a Palestinian American from Southern California, was on his way home to the United States after visiting family in Jerusalem, according to an online appeal attributed to his wife.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752920",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Brig.-Gen. Noa Zomer named Military Court of Appeals president, to be promoted to major-general",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919758",
    "source": "Jerusalem Post",
@@ -89,6 +89,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "IDF says it recently killed 3 Hamas operatives, including hostage-holder, Oct. 7 invader",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZmZYQVA0UFJZbWZGcnFnTkh0OHhJdDA2ZWY5cGZ5V2Frdm5sNWItX3NmVFExMmhSbnBHVlJwWEpSWFZXRVlSOWUtc3NnQW83aVZnMnFfUE1DM0ZYZ0w4SmtDUWgtSzQ",
+   "source": "Times of Israel",
+   "published": "2026-12-30T00:00:56Z",
+   "summary": ""
   },
   {
    "title": "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea",
@@ -101,14 +108,14 @@
  ],
  "world": [
   {
-   "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-   "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-   "source": "ABC News",
-   "published": "2026-12-30T01:10:37Z",
-   "summary": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state…",
-   "image": "https://s.abcnews.com/images/International/wirestory_a9685f15332f37317ac92d8c564b2bd1_16x9_1600.jpg",
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
+   "source": "BBC News",
+   "published": "2026-12-30T06:10:02Z",
+   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
    "also": [
-    "AP News"
+    "CBS News"
    ]
   },
   {
@@ -120,6 +127,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
+   "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
+   "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
+   "source": "ABC News",
+   "published": "2026-12-30T06:43:12Z",
+   "summary": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state…",
+   "image": "https://s.abcnews.com/images/International/wirestory_a9685f15332f37317ac92d8c564b2bd1_16x9_1600.jpg"
+  },
+  {
    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
    "source": "BBC News",
@@ -128,12 +143,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "'The space mission that's kept me awake at night'",
-   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
-   "source": "BBC News",
-   "published": "2026-12-30T06:05:25Z",
-   "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg"
+   "title": "LeBron James turns 42. He still flashes brilliance for a 76ers team searching decades for a title",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTndGekhEcTBHM1lZRDFVT0hCNGIzZm1Ga2UzaDhBZ19jb1VaRkpWbHIxVWM0d2RHYTZMV2FlSVlLdzloclkwaTlhRFB3Z1JhM0V6MGx6Vjh2czVndEJnNG9HS0RUSzc2d3lSdEV4UWlyYlNCRklUeHBhc0dMQlFTbkRUUllDdEpyZlV2LWppRlVpaUJDU3c",
+   "source": "AP News",
+   "published": "2026-12-30T05:22:00Z",
+   "summary": ""
   },
   {
    "title": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
@@ -175,14 +189,6 @@
    "image": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B"
   },
   {
-   "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
-   "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
-   "source": "CBS News",
-   "published": "2026-12-30T00:20:30Z",
-   "summary": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/c1c9f8d0-e51b-4d60-a8b7-730a6e9aac52/thumbnail/1200x630/07282dda9b1f28a75797d169956c4a9f/benavides-evening-news-cuba-day-2-rem301-sub-03-frame-12847.jpg"
-  },
-  {
    "title": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
    "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754",
    "source": "CBC News",
@@ -215,9 +221,16 @@
    "title": "Canada's ties with U.S. Southern Command called into question after Cuba strikes",
    "url": "https://www.cbc.ca/news/politics/canada-defence-military-ties-us-cuba-strikes-9.7476622",
    "source": "CBC News",
-   "published": "2026-12-29T20:17:10Z",
-   "summary": "A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command in the wake of President Donald Trump's airstrikes on Cuba.",
-   "image": "https://i.cbc.ca/ais/6dc284df-c633-4fe7-8e57-942cc2169da9,1798574893330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7256%2C4081%29%3B"
+   "published": "2026-12-29T23:52:59Z",
+   "summary": ""
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-30T06:42:29Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   },
   {
    "title": "Trump says administration wants a ‘free Cuba’",
@@ -396,13 +409,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_576,w_1024/752916"
   },
   {
-   "title": "House music legend Roger Sanchez tunes up for Saudi Arabia debut",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlUwaExUSU5mRTRGSEFTNWpsM1QxT3kxUEhjOE0yX0ktWTE2Z0dFR3lBX3Vuc3haQWpYX2MyaEoxX3hlLVFEdzVMOVZEcHkxd1ZDNm93R1cycGh5VjJEV0JrUVhJWDlRRGJialM1NDF6T3RmQ0ZaeHQyblFBaHhXcXdVbHNKOXo5YW1yYnd4RVJNUURSZmIyYkczQVhDc1I2SDgxZTdZeEhOVmM",
-   "source": "Arab News",
-   "published": "2026-12-30T06:36:27Z",
-   "summary": ""
-  },
-  {
    "title": "Kuwaiti telecoms firm Zain to launch Syria services on Jan 1",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNl9WcUNDekp4VVJ3di1yRHZGY3B6MWI3eHJ5SDQtUFNSTVVVOHRNaWJKTlJJUHpha2RHYzNyRy1QSjFIQmxuYjJOWXllQy15TDI5WjlacWxDZ3JpREpXaFFRdWtlemlvbEZSaDZRQm5FUjdXOFN1c21iYW5uakxBR1R5ZU5fbVZ1RThzcF9BZndUZmx4Z0NINjB4Sjh6aDI0",
    "source": "Arab News",
@@ -414,6 +420,13 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVUJLbnVuZVF6SENqWXkzbzA3U01DVlJCM2ljMzFKNTdIT1NfZmtBbTZhUlItYUJ1VnFpYmZNRVlMbXUtSmhDUW1XVFVmRVdnZDNuUHNxZGlNRXpvZlFuMFFmYkNRT2hsQko1UHVsbjJydEhobXMtM2IzV1hac1VpOS1NM1ZFRkl3QkhraThueUQ1d1J5enlJRFBpdVNGcnFZUDNQbExiMWY5dTBOeFZ2UktLUmZYdGdfUnZSUXR6TmNaZ1hocFFtQ2V0V3pPMTdjQWpVUFBQU3U3UmtVd1AwVNIB5gFBVV95cUxPSVpxcEFCQ3VZZ2hjamprNFlrb2hlUVg4ZXRpUTc1T1dydlpITmxvMzVzbGY5bWlRaEFBM3R1dWJINHVDOWZsYVJabHlhelVqQ1EzWXV5LURRdG5Sb21WMWdWMFN3TXZyZm1YSnVqeFZsdTlnZThDSC1DUTJxS1A4eFBzNW5qa2FTY0c0aGtPN0ZCM3NLUGZjSy1RRER5UC1TUDB3aHZDeGo0WWcxUXM3aFlCbnhNQzhya3FYUjZQME5YNFNvaUVoZV9mYUUxWDJ0bkIzSk5rdHFCdWxVc09aUmdqMENwQQ",
    "source": "Al Arabiya",
    "published": "2026-12-29T15:55:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Saudi FM speaks with Syrian, Turkish counterparts",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajB6eF9RN0hKRC10cTBWeXpRVGZDbXdua0F3OFNkOS1nRk5kR2dSRGZQUGM5UVI5MmVWYl9fMFQ0RzdqSy1OT2w4ekpFM0xQY3dhdFk5VEw4aktOUG9Mc3lqRnQzTUNCcC1qNTVwbm1IcFB0RXQ4RHpQekpGNm9wTWRNMWtEZTBLMXpnZVZHdmQ3dzZKSVRqRWpB",
+   "source": "Arab News",
+   "published": "2026-12-29T13:50:24Z",
    "summary": ""
   },
   {
@@ -466,6 +479,22 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/699721"
   },
   {
+   "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
+   "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
+   "source": "ABC News",
+   "published": "2026-12-30T06:43:12Z",
+   "summary": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state…",
+   "image": "https://s.abcnews.com/images/International/wirestory_a9685f15332f37317ac92d8c564b2bd1_16x9_1600.jpg"
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-30T06:42:29Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+  },
+  {
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
    "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775",
    "source": "DW",
@@ -482,6 +511,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
+   "source": "BBC News",
+   "published": "2026-12-30T06:10:02Z",
+   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
    "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
    "url": "https://www.cbc.ca/player/play/9.7476902",
    "source": "CBC News",
@@ -490,20 +530,11 @@
    "image": "https://i.cbc.ca/ais/da386aa9-b518-4108-a5ac-2de1f11310a8,1798596721724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4120%2C2317%29%3B"
   },
   {
-   "title": "U.S. strikes on Cuba recall the failed 1961 Bay of Pigs invasion",
-   "url": "https://www.cbc.ca/news/world/bay-of-pigs-cuba-9.7476236",
-   "source": "CBC News",
-   "published": "2026-12-29T21:40:00Z",
-   "summary": "The U.S. airstrikes on Cuba have drawn comparisons to one of the biggest foreign policy failures in American history, the CIA-backed Bay of Pigs invasion of 1961. CBC News looks at the history of that invasion, its origin, plan and why…",
-   "image": "https://i.cbc.ca/ais/96468480-bcff-4551-bb7b-2df3752ce625,1798558508614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3596%2C2022%29%3B"
-  },
-  {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-29T07:22:19Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+   "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM",
+   "source": "AP News",
+   "published": "2026-12-30T04:03:00Z",
+   "summary": ""
   },
   {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
@@ -544,22 +575,6 @@
    "also": [
     "Yahoo Finance Australia"
    ]
-  },
-  {
-   "title": "Cuba backlash puts distance between US and European allies",
-   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-   "source": "BBC News",
-   "published": "2026-12-30T01:33:11Z",
-   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-   "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-   "source": "ABC News",
-   "published": "2026-12-30T01:10:37Z",
-   "summary": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state…",
-   "image": "https://s.abcnews.com/images/International/wirestory_a9685f15332f37317ac92d8c564b2bd1_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -664,17 +679,17 @@
    "summary": ""
   },
   {
+   "title": "Saudi FM speaks with Syrian, Turkish counterparts",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajB6eF9RN0hKRC10cTBWeXpRVGZDbXdua0F3OFNkOS1nRk5kR2dSRGZQUGM5UVI5MmVWYl9fMFQ0RzdqSy1OT2w4ekpFM0xQY3dhdFk5VEw4aktOUG9Mc3lqRnQzTUNCcC1qNTVwbm1IcFB0RXQ4RHpQekpGNm9wTWRNMWtEZTBLMXpnZVZHdmQ3dzZKSVRqRWpB",
+   "source": "Arab News",
+   "published": "2026-12-29T13:50:24Z",
+   "summary": ""
+  },
+  {
    "title": "Golan: 'When residents lock themselves in safe rooms to escape a violent mob, that's terrorism'",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVBwM1lsWUdCbEQ0eXBnWE5GSDVEUlFudm1nanNwQ2xPRU0tX0lkSDR0Wk9MaDhJeElYVVhCRHVsd3U3aHNKNHF6Mkt3TXNET1hNcFhoNE5UN3Y0Y2phdEVCTi1RRDh1YUl1Zk12N2RMMzdCUkJBTGRXd1lTT21JUTJ6ZmliSGNHWlRjdGNLV0gzN3JYcUVmWllVMVVGNTVIdm40cU14ejVnUEUyMGtWLUhodi0yaldQU0hFWlZUUl8xaGVGX2x5RVRUYzlPV3doZEE",
    "source": "Times of Israel",
    "published": "2026-12-29T13:19:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Is Damascus International feasible as a backup airport for Beirut?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmRiY3hmU3VlaUQ0QVYtOVVRNGxoSTh1M3VtYUFtU0tWc1c3d1BiZFl6TmV2MTFNLXVuNzVsZ2YwbzhGejRscmU1NkZTOXhKMHdQcnhwR09nUWdyWlI5U013LXNHY3VfYVkyS3NGT3Y3MXVHOEZEWjM3STlFa2E0QmM2bEtlT2xJcF92NmZIcmRJM1Y4T2tLNFlwYThyM2M3UFNYWk8xWGZkZ3VCdHUw",
-   "source": "Arab News",
-   "published": "2026-12-28T22:36:58Z",
    "summary": ""
   },
   {
@@ -1506,10 +1521,12 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-30T06:38:16Z",
+ "hazardsAt": "2026-12-30T06:53:50Z",
  "warnings": [],
- "checked": "2026-12-30T06:38:16Z",
+ "checked": "2026-12-30T06:53:50Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
