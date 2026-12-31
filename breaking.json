@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:55:50Z",
+ "updated": "2026-12-31T09:11:35Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -8,6 +8,13 @@
    "published": "2026-12-30T16:02:31Z",
    "summary": "Opposition leader Netanyahu accused Prime Minister Eisenkot and Liberman of lying to voters by forming a government that relies on a non-Jewish majority.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3696,w_5541/753026"
+  },
+  {
+   "title": "Iron Dome completes test incorporating ‘lessons from war, new capabilities’",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2dMZE9UbHdyNEU5NEFCTWViaUItTzNabW8zYUJHRmF0SnU3aURkNVQyZE16NUFwV3VQcEw1bTBNTlcxbzFEemxnTTNVVmxrYkNMRk9QaGtrZHhscmdPS0pjNE5sbm1jby16aThCZ2duQU9sSWstVFhfZE42LUZMQUVmTWVpN1k0SWlTdjg0WWlwbnNLU2xhUV83b3lfVzdaeEZ6LVdPT1RZRmJVdlY2TXJoNjBpRDlsT2c",
+   "source": "Times of Israel",
+   "published": "2026-12-31T09:06:17Z",
+   "summary": ""
   },
   {
    "title": "Eisenkot to convene cabinet on Iran amid growing US willingness to resume military strikes",
@@ -92,14 +99,6 @@
    "source": "Times of Israel",
    "published": "2026-12-31T04:31:36Z",
    "summary": ""
-  },
-  {
-   "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
-   "url": "https://www.jpost.com/international/article-919885",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T00:57:43Z",
-   "summary": "Trump and his aides have justified Monday’s air strikes against Cuban military facilities by arguing that the country’s drone program posed a danger to the United States and especially Florida.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075"
   }
  ],
  "world": [
@@ -109,7 +108,34 @@
    "source": "ABC News",
    "published": "2026-12-31T08:50:19Z",
    "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "published": "2026-12-31T09:06:05Z",
+   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+  },
+  {
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
+   "source": "CBC News",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife…",
+   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
+  },
+  {
+   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
+   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454",
+   "source": "CBC News",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
+   "image": "https://i.cbc.ca/ais/ad082e64-ebcd-4d42-87a5-ddec22d8862c,1798662431594/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C267%2C5128%2C2884%29%3B"
   },
   {
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -118,14 +144,6 @@
    "published": "2026-12-31T08:50:16Z",
    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
    "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg"
-  },
-  {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "published": "2026-12-31T08:48:16Z",
-   "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
@@ -159,13 +177,6 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
   },
   {
-   "title": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmVHMWFyZS1HMmNhU0FfVnlyOGdxbEp5SDRraGVsMmNRNUhnVnNURnVVMDExMzhOeTdzV2kySVNvWENGRWt4dW1WSEctWnEtckE4WVJWUEI1S0tnTFdpV1pya2QwbGRZbVBlMkJQY0hxSE54UmtVcFgzQ1R2Zm80OHFOQXNlbkYtQWxqNHRfZUxlQlptaWswSnJRcW8xdw",
-   "source": "AP News",
-   "published": "2026-12-31T05:06:00Z",
-   "summary": ""
-  },
-  {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
@@ -188,24 +199,16 @@
    "published": "2026-12-31T02:45:53Z",
    "summary": "Elisabe Tjnebeker and Trey O'Neal were in Cuba visiting for the holidays when the U.S. sent strikes to the country, delaying their flight back home. NBC News' Gadi Schwartz speaks to the couple about what it's been like in Cuba after…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg"
-  },
-  {
-   "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
-   "url": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559",
-   "source": "NBC News",
-   "published": "2026-12-30T23:57:36Z",
-   "summary": "Some Americans in Cuba are still unsure when they’ll be able to get home as a State Department official says several commercial flights have resumed to and from that country. And we’re learning more tonight about why President Trump…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798675051490_nn_mal_cuba_americans_20261230_S3_1920x1080-c29pol.jpg"
   }
  ],
  "trump": [
   {
-   "title": "Trump sends formal war powers notification on Cuba to Congress",
-   "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
-   "source": "NBC News",
-   "published": "2026-12-31T02:16:09Z",
-   "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-president-trump-vsb-2133-1fe0d3.jpg"
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
+   "source": "CBC News",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife…",
+   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -247,6 +250,14 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
+   "title": "Trump sends formal war powers notification on Cuba to Congress",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+   "source": "NBC News",
+   "published": "2026-12-31T02:16:09Z",
+   "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-president-trump-vsb-2133-1fe0d3.jpg"
+  },
+  {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
    "source": "BBC News",
@@ -281,14 +292,6 @@
    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba."
   },
   {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-30T06:42:29Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
-  },
-  {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
    "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
    "source": "Sky News",
@@ -303,6 +306,13 @@
    "url": "https://www.jpost.com/israel-news/defense-news/article-919873",
    "source": "Jerusalem Post",
    "published": "2026-12-30T23:51:53Z",
+   "summary": ""
+  },
+  {
+   "title": "Amid speculation about new US strikes, Iranian FM says country more ready for war than ever",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2FCanVZYU05a0tGd1JvM0p0X0tMWnhNVHhFQ0JfMzFoTTVJVmtJOEliSHBuaWlEMVpvUThuY3pHR1ZwdDhmbWl3eG4zeWlmVUczYTFBODhKUlo4dncyQlh1enpBMVkwSEdDUHFUSTZGdUVtQjAtbXhCQzh2YWpEVGtQMHFaaTl5YXhreXZIdm50clh0YlluaFBkYTBGbFA5VEhjUm5QX0x5WjBjakR6RGdZN0FMOVZhQXR5ZjF4Sks1dHE0cEIzQnNqWHI0UWJSaXc",
+   "source": "Times of Israel",
+   "published": "2026-12-31T09:06:17Z",
    "summary": ""
   },
   {
@@ -468,6 +478,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
   },
   {
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
+   "source": "CBC News",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife…",
+   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
+  },
+  {
    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "source": "BBC News",
@@ -516,10 +534,7 @@
    "source": "ABC News",
    "published": "2026-12-30T13:30:29Z",
    "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island",
-   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg",
-   "also": [
-    "CBC News"
-   ]
+   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg"
   },
   {
    "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
@@ -549,14 +564,6 @@
    "source": "Yahoo",
    "published": "2026-12-31T01:52:00Z",
    "summary": ""
-  },
-  {
-   "title": "African states condemn US strikes on Cuba",
-   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
-   "source": "DW",
-   "published": "2026-12-30T13:29:00Z",
-   "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-   "image": "https://static.dw.com/image/80320482_6.jpg"
   },
   {
    "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
@@ -618,7 +625,10 @@
    "source": "ABC News",
    "published": "2026-12-31T08:50:19Z",
    "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
@@ -682,19 +692,19 @@
    "summary": ""
   },
   {
-   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4",
-   "source": "AP News",
-   "published": "2026-12-30T05:00:00Z",
-   "summary": ""
-  },
-  {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "source": "NPR",
    "published": "2026-12-29T20:01:21Z",
    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg"
+  },
+  {
+   "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
+   "source": "CNN",
+   "published": "2026-12-28T05:01:24Z",
+   "summary": ""
   }
  ],
  "temple": [
@@ -731,6 +741,13 @@
     "CBC News",
     "NBC News"
    ]
+  },
+  {
+   "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T06:13:21Z",
+   "summary": ""
   },
   {
    "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
@@ -795,13 +812,6 @@
    "source": "Arab News",
    "published": "2026-12-30T20:58:50Z",
    "summary": ""
-  },
-  {
-   "title": "Kyiv Hit by Russian Missiles Ahead of New Year Truce",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdENNSERRb3pucTFqaVhuYUViWTd6NDU2Yl9SdWZ4N19EQVY2OXdfajZ3c1p1ODRjdUpnWWhwUi02NXlUOXFab3JpZlJZbk10Q2w4UW0wRXJPMTMwRTlfWVJHLVFDY0VkNVpfRUw0MHVmRTg0cUdYUFZsS1NYQmlfX0tmNzlHaUpzbUJoUWpJVzNiNHR5T1B6NG01LU45SDdWb0U0cWt0aDnSAa4BQVVfeXFMT245Q09XWGVmZlhndEJXOEh6bS00YUpuR05qZjVZVmRsajNyZTQzSjJmU3pZUzBjZzctVkN3N1BWbGlQdklERkNaRVBBbHU5RWxJUUpSTzdOQ1p4U19jcWVrV3FiVDJZTUM4Q1V1NXNfazFmVEpDdGd1SGtESmh2NWVPMHFOTlhQSlJaMWNsMjZtNHNicExaSUtOZ2RMRlpDd1Z6MkNNeFF4QnhFZlJn",
-   "source": "Al Arabiya",
-   "published": "2026-12-30T18:29:18Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -819,6 +829,16 @@
    "source": "Yahoo Finance UK",
    "published": "2026-12-31T06:41:00Z",
    "summary": ""
+  },
+  {
+   "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T06:13:21Z",
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
@@ -890,13 +910,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-30T23:17:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia Inspector Accused of Taking Bribes in $2.5 Billion China Chip Smuggling Scheme",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQW9RVko3QWhvT3FTTTRPS0EyUnJoY0Yyelo4N1VNMjBVY2l4bTFIWkk4aWFUMDhvS3NZVy13SjZyVnFJMV9zcUpSLUJidHZEaWJ4Y2h5YXl2Y190SUVwYTZLYWM2SWF0enNBdEJFTEpXcGpRZkRXbkhrbzZJbHdrVjRkVGhVWDNMNFhjLVhJZ1gxWnRxMWlF",
-   "source": "Yahoo",
-   "published": "2026-12-30T23:01:26Z",
    "summary": ""
   }
  ],
@@ -1502,9 +1515,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-31T08:55:50Z",
+ "hazardsAt": "2026-12-31T09:11:35Z",
  "warnings": [],
- "checked": "2026-12-31T08:55:50Z",
+ "checked": "2026-12-31T09:11:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
