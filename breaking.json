@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:35:57Z",
+ "updated": "2026-12-31T02:51:49Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -104,6 +104,14 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg"
   },
   {
+   "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
+   "url": "https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721",
+   "source": "NBC News",
+   "published": "2026-12-31T02:45:53Z",
+   "summary": "Elisabe Tjnebeker and Trey O'Neal were in Cuba visiting for the holidays when the U.S. sent strikes to the country, delaying their flight back home. NBC News' Gadi Schwartz speaks to the couple about what it's been like in Cuba after…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg"
+  },
+  {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
    "source": "BBC News",
@@ -174,14 +182,6 @@
    "image": "https://i.cbc.ca/ais/070630e7-0349-4567-aaa2-77271022e1c8,1798669417169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C170%2C3500%2C1968%29%3B"
   },
   {
-   "title": "Venezuelans and Americans recount torture under Maduro’s regime as others await freedom",
-   "url": "https://www.nbcnews.com/video/venezuelans-and-americans-share-accounts-of-torture-under-maduro-s-regime-276112453901",
-   "source": "NBC News",
-   "published": "2026-12-30T23:10:46Z",
-   "summary": "As Venezuela’s ex-leader Nicolás Maduro and his wife face federal charges in the U.S., including narco-terrorism and conspiracy to commit torture, NBC News’ Gadi Schawrtz spoke to one former Venezuelan prisoner and two Americans who say…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798672238936_now_hallie_venezuela_prisoners_261230_S3_1920x1080-fn6sv6.jpg"
-  },
-  {
    "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
    "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332",
    "source": "CBC News",
@@ -192,12 +192,15 @@
  ],
  "trump": [
   {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "title": "Judge lets Trump admin. move forward with vote on golf course",
+   "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/",
    "source": "CBS News",
-   "published": "2026-12-31T00:55:08Z",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
+   "published": "2026-12-31T02:36:40Z",
+   "summary": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a plan to raze a golf course.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/30/38651af2-b1d5-4fd2-8af5-5b8c16c539ee/thumbnail/1200x630/6f8642d355ccd4297a3c0529a8e353e7/gettyimages-2301844335.jpg"
   },
   {
    "title": "Trump sends formal war powers notification on Cuba to Congress",
@@ -207,20 +210,12 @@
    "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News."
   },
   {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-   "source": "BBC News",
-   "published": "2026-12-30T18:49:24Z",
-   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-  },
-  {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-30T06:42:29Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "published": "2026-12-31T00:55:08Z",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
    "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
@@ -231,11 +226,12 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798675051490_nn_mal_cuba_americans_20261230_S3_1920x1080-c29pol.jpg"
   },
   {
-   "title": "Oklahoma becomes first state to sue Trump’s DOJ over Epstein files",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjY1dElXUGNJemlDektrQlJJdTZFS05zRFpwaDlpZTV6MTFjdktFTmpoLV9iaUNmV0JsQlJ6Z2pISGhTRzR0amFqaWVQZTBKOGxCNVZid1FxM3pOWFFZRlRDS2NacG5MRkEzdktYbFVvQURGV29vdWxTNmJzTkNhQWhPY2Y4YU1xaHc",
-   "source": "CNN",
-   "published": "2026-12-30T23:34:54Z",
-   "summary": ""
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+   "source": "BBC News",
+   "published": "2026-12-30T18:49:24Z",
+   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
@@ -262,6 +258,14 @@
    "source": "NPR",
    "published": "2026-12-30T12:02:54Z",
    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba."
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-30T06:42:29Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   },
   {
    "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
@@ -462,6 +466,17 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
   },
   {
+   "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
+   "url": "https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721",
+   "source": "NBC News",
+   "published": "2026-12-31T02:45:53Z",
+   "summary": "Elisabe Tjnebeker and Trey O'Neal were in Cuba visiting for the holidays when the U.S. sent strikes to the country, delaying their flight back home. NBC News' Gadi Schwartz speaks to the couple about what it's been like in Cuba after…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg",
+   "also": [
+    "CNN"
+   ]
+  },
+  {
    "title": "CIA assessment found Cuban drones could not reach continental US despite Trump claims - report",
    "url": "https://www.jpost.com/international/article-919886",
    "source": "Jerusalem Post",
@@ -496,15 +511,15 @@
    ]
   },
   {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "published": "2026-12-31T00:55:08Z",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:29Z",
+   "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island",
+   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg",
    "also": [
-    "Yahoo News"
-   ],
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
+    "CBC News"
+   ]
   },
   {
    "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
@@ -516,14 +531,6 @@
     "Politico"
    ],
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg"
-  },
-  {
-   "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
-   "url": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559",
-   "source": "NBC News",
-   "published": "2026-12-30T23:57:36Z",
-   "summary": "Some Americans in Cuba are still unsure when they’ll be able to get home as a State Department official says several commercial flights have resumed to and from that country. And we’re learning more tonight about why President Trump…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798675051490_nn_mal_cuba_americans_20261230_S3_1920x1080-c29pol.jpg"
   },
   {
    "title": "Protesters Rally Outside US Embassy in Lisbon in Support of Cuba",
@@ -657,14 +664,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/752965"
   },
   {
-   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "source": "ABC News",
-   "published": "2026-12-30T06:52:00Z",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
-  },
-  {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "source": "NPR",
@@ -701,6 +700,13 @@
     "Al Arabiya",
     "Times of Israel"
    ]
+  },
+  {
+   "title": "China factory activity remains in contraction for 3rd straight month in Dec",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2hVNks3THhoeEpZc05Ic1pTZ29TcEE0RXpzc0V1MklzNHgxanZsLUlneEU0Qm5VX1ByQ0xmdXc3VUZleVhVZ0QyWDJVdnBWa0dxTFZ6NTliRnozdDFvQVVUSFhNRDNRS2UwYi10amtTTEF2aXlVVGZ2STJkZFhrdGVaeF9uek9sUjg4cUdKMWJnUWNDZVE",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T02:18:00Z",
+   "summary": ""
   },
   {
    "title": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
@@ -771,14 +777,6 @@
    "summary": ""
   },
   {
-   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-   "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-   "source": "ABC News",
-   "published": "2026-12-30T13:30:30Z",
-   "summary": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
-   "image": "https://s.abcnews.com/images/US/wirestory_28b02624fff6da232ee2d16468519cfe_16x9_1600.jpg"
-  },
-  {
    "title": "Russians’ New Year wish: ‘The war is over’",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVlZWUx1dFFQVzE0Y1YtQ2daWnBsQlUzdENCdU9QVV9SOVBUY3JRMHNrdm1DMHY4SWdGRWZQU2MtMV9EZTk1ckQxY3FseDhLSnJEc0JCQkFmTlJEVmk5blJWMnI1X0drV2g0YjNEVXl3VDZaZWdjZ0E4REdELXFieXNsMFIyam5MU1RBdjcyY3lMenpnSWdWelJjN05GSGJkal9QeUVEOA",
    "source": "CNN",
@@ -794,6 +792,16 @@
    "published": "2026-12-30T21:40:00Z",
    "summary": "CBS News reports a bill barring sales of the most advanced US AI chips to China is set to become law.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
+  },
+  {
+   "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX0tKUldCS0VYMkdWSEYwWDdsTktXaUhtTGc4SmRVVWQ5NWpSN3VTRlp3d2hUSlBZTXRfdnRZWHlYdHlyZTRTekRjMW01RWVzVnItQmh6Q1BCMWtMX1lUXzZhMkxRZElYZ3JmakF3LTBMMTdvWnZzRWxUUnB2SFJ6c1A4eFpIdw",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T02:18:00Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya"
+   ]
   },
   {
    "title": "NSA urges some companies to upgrade encryption due to AI attacks",
@@ -834,6 +842,13 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-trump-vance-rubio-ch-1545-578d61.jpg"
   },
   {
+   "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
+   "source": "Yahoo Finance",
+   "published": "2026-12-30T21:27:51Z",
+   "summary": ""
+  },
+  {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
    "source": "BBC News",
@@ -868,20 +883,6 @@
     "AP News",
     "CNN"
    ]
-  },
-  {
-   "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU",
-   "source": "Yahoo Finance",
-   "published": "2026-12-30T16:40:29Z",
-   "summary": ""
-  },
-  {
-   "title": "Should you buy Nvidia & Broadcom despite tech fears? This strategist is",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVlJDbHdScEFteFY3T3Q2Uk1fSjFPM1Q4OE1DcXFnN0pQUEJMeXcyMnhoRlo3SU1sSmQyU2ZlcjhCT2xfNTY0VGxWdUxPeGtjSW9RSW5PT2FscG9xOUZqYk9rV3Z3RkNoUlRjX2VrTG5zLVM1dnBhNzBOUFgyTjFELXA2RUthdTgwZEJobk41Zw",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-30T16:25:00Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1500,9 +1501,9 @@
    "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-31T02:35:57Z",
+ "hazardsAt": "2026-12-31T02:51:49Z",
  "warnings": [],
- "checked": "2026-12-31T02:35:57Z",
+ "checked": "2026-12-31T02:51:49Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
