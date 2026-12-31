@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:40:03Z",
+ "updated": "2026-12-31T08:55:50Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -107,9 +107,25 @@
    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
    "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
    "source": "ABC News",
-   "published": "2026-12-31T07:46:25Z",
+   "published": "2026-12-31T08:50:19Z",
    "summary": "A bus crash in Turkey has killed 23 people and injured 26",
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+   "source": "ABC News",
+   "published": "2026-12-31T08:50:16Z",
+   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
+   "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg"
+  },
+  {
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "published": "2026-12-31T08:48:16Z",
+   "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
@@ -118,22 +134,6 @@
    "published": "2026-12-31T08:35:33Z",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-   "source": "ABC News",
-   "published": "2026-12-31T08:34:16Z",
-   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
-   "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg"
-  },
-  {
-   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-   "source": "BBC News",
-   "published": "2026-12-31T08:27:19Z",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
   },
   {
    "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade",
@@ -613,6 +613,14 @@
  ],
  "turkey": [
   {
+   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+   "source": "ABC News",
+   "published": "2026-12-31T08:50:19Z",
+   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
+  },
+  {
    "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919892",
    "source": "Jerusalem Post",
@@ -622,14 +630,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
-   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-   "source": "ABC News",
-   "published": "2026-12-31T07:46:25Z",
-   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
    "title": "Syrian women survivors of Assad-era prisons fight stigma: ‘We’ve been cast aside’",
@@ -683,11 +683,10 @@
   },
   {
    "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "source": "ABC News",
-   "published": "2026-12-30T06:52:00Z",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4",
+   "source": "AP News",
+   "published": "2026-12-30T05:00:00Z",
+   "summary": ""
   },
   {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
@@ -724,7 +723,7 @@
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
    "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
    "source": "ABC News",
-   "published": "2026-12-31T08:34:16Z",
+   "published": "2026-12-31T08:50:16Z",
    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
    "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg",
    "also": [
@@ -777,6 +776,13 @@
    "summary": ""
   },
   {
+   "title": "Humiliating Reason for Trump’s Favor to Putin Revealed",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWlhoWW54MXRXYnRxMU5QRktmSnR2Y2c0QkMyRUlUQ1RVYndONXRtQXlLNkN0aXdhU21zUVVaTzI4Sk5oOVllT3VEaFZZY0V6S2toZXRWRUxudE5mcVdsZUVLQ29iQU4zUnpzRHVaMkpxVDBpSnF6djBnWnZuaXNWb0VYaw",
+   "source": "Yahoo News",
+   "published": "2026-12-30T22:21:40Z",
+   "summary": ""
+  },
+  {
    "title": "Ferris Wheel Catches Fire Ahead of Opening in China",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ29nN3hadkRraEMtWnBUaW04bHlLckY3YkZNWmVjSG10cGxCTjZ1N1JRaVlleGxMMWtENFhqMC1SeFdpR3BBd2lqVkhESnNjcGVUR3hwVHcwNTFkaTZwUFk5MHFrc3dVYW9IMjNCMzc3TTVNRlliRGxISFB1WEgwQjJMWktacXNfNFV3X1hwejY4eDl3blFPRTJVMlZ0NjlsdlExMVhvTdIBrAFBVV95cUxNUWc1cExXWVp2b2ZNcXVpOWdDcU1XTTM5b0JvQTFpWUU1S3lnamJ2aWJ2bGVNV2tURDF3VVpla3RnR3h2eVpiWC1yWHdkODhmbXBzWkowX3NvOURYbl9wU1VqT3ZxSnVOYU5aLXlBdHI1a19yMno5cnVsNW9yX19jc1dMUXVlNXpGVGw1d3hWNVE1a0V1WmNJWWxDVl92eGpHV2pnWXRyNVJPLUxw",
    "source": "Al Arabiya",
@@ -796,13 +802,6 @@
    "source": "Al Arabiya",
    "published": "2026-12-30T18:29:18Z",
    "summary": ""
-  },
-  {
-   "title": "Why does Trump keep calling Taiwan part of China?",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ",
-   "source": "CNN",
-   "published": "2026-12-30T17:04:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -813,6 +812,13 @@
    "published": "2026-12-30T21:40:00Z",
    "summary": "CBS News reports a bill barring sales of the most advanced US AI chips to China is set to become law.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
+  },
+  {
+   "title": "AlfieHoldingsLimited Launches Alfie CrossSignal: AI Model Comparison Framework for Financial Market Analysis",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWg5LWYtN1hMVmZubE5qX0c5REoxelB4S2d0ajhYLTI2dXZCdGxBNEpVeWFadXFjbkdDSUlsVHdrOXFpZHBmd0owZkYwNzAtWUc0eVBobE1LajBFMERoZXRkTmtkWEVpYmtMZFJMZnRpNjg4Q3pXaG5TZ25XM3g3Q3U0LTB4QmZDcnhxR1NrZkRDYlpNaGk3TzNiM18zVEEy",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-31T06:41:00Z",
+   "summary": ""
   },
   {
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
@@ -892,14 +898,6 @@
    "source": "Yahoo",
    "published": "2026-12-30T23:01:26Z",
    "summary": ""
-  },
-  {
-   "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
-   "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
-   "source": "NBC News",
-   "published": "2026-12-30T22:00:40Z",
-   "summary": "8 big storylines that will shape the new year in Washington and beyond.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-trump-vance-rubio-ch-1545-578d61.jpg"
   }
  ],
  "images": {
@@ -1504,11 +1502,10 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-31T08:40:03Z",
+ "hazardsAt": "2026-12-31T08:55:50Z",
  "warnings": [],
- "checked": "2026-12-31T08:40:03Z",
+ "checked": "2026-12-31T08:55:50Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
