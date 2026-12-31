@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:53:51Z",
+ "updated": "2026-12-31T13:09:33Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -8,6 +8,14 @@
    "published": "2026-12-31T11:52:00Z",
    "summary": "Prime Minister Eisenkot convened the security cabinet as Washington weighs strikes. The Times of Israel cites a report that Israel is putting together a military campaign to support a US blockade on Iran; that report is unconfirmed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753029"
+  },
+  {
+   "title": "Liberman: Israel won't be surprised by Iran, but no change to home front yet",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919960",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T12:54:16Z",
+   "summary": "Defense Minister Avigdor Liberman said Israel will not be surprised by an Iranian attack but stressed there are no changes to home front regulations, urging the public to ignore rumors.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3903,w_5854/753183"
   },
   {
    "title": "No. 3: Gadi Eisenkot: Israel’s next prime minister?",
@@ -93,14 +101,6 @@
    "published": "2026-12-31T09:48:38Z",
    "summary": "Oil prices jumped over 4% on the report, as Araqchi declared from Minab that Iran's armed forces are \"locked and loaded to confront any new aggression.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2133,w_3200/753143"
-  },
-  {
-   "title": "Ramat Gan, Herzliya open public bomb shelters for weekend despite unchanged IDF directives",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919929",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T09:43:25Z",
-   "summary": "Ramat Gan and Herzliya will keep public bomb shelters open throughout the weekend as a precaution, despite unchanged Home Front Command directives.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753146"
   }
  ],
  "world": [
@@ -114,6 +114,28 @@
    "also": [
     "BBC News",
     "AP News"
+   ]
+  },
+  {
+   "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+   "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+   "source": "ABC News",
+   "published": "2026-12-31T12:58:27Z",
+   "summary": "An avalanche has buried a remote village in Indian-controlled Kashmir, killing at least 65 people",
+   "image": "https://s.abcnews.com/images/International/wirestory_ee2e7bd2c5f334c38507dff66905db9a_16x9_1600.jpg",
+   "also": [
+    "NPR"
+   ]
+  },
+  {
+   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+   "source": "ABC News",
+   "published": "2026-12-31T12:58:21Z",
+   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
+   "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
+   "also": [
+    "CBC News"
    ]
   },
   {
@@ -139,28 +161,6 @@
    "published": "2026-12-31T11:57:44Z",
    "summary": "At least 37 flights are scheduled to take off in 2027 and land in 2026, an annual quirk as the world rings in the New Year, according to AirNav Radar.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2017/12/27/ab7820d9-ae86-4929-b278-2d7cadb4d100/thumbnail/1200x630/0c04e0e7dd1f762453a7d0e85de2ca0f/ana.jpg"
-  },
-  {
-   "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-   "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
-   "source": "ABC News",
-   "published": "2026-12-31T11:30:26Z",
-   "summary": "An avalanche has buried a remote village in Indian-controlled Kashmir, killing at least 65 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_ee2e7bd2c5f334c38507dff66905db9a_16x9_1600.jpg",
-   "also": [
-    "NPR"
-   ]
-  },
-  {
-   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
-   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-   "source": "ABC News",
-   "published": "2026-12-31T11:30:20Z",
-   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
-   "also": [
-    "CBC News"
-   ]
   },
   {
    "title": "The worst-behaved travelers of 2026",
@@ -212,15 +212,12 @@
  ],
  "trump": [
   {
-   "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
-   "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+   "title": "Trump Reportedly Weighing New Strikes Against Iran",
+   "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
    "source": "NBC News",
-   "published": "2026-12-31T10:00:00Z",
-   "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg",
-   "also": [
-    "CNN"
-   ]
+   "published": "2026-12-31T12:43:36Z",
+   "summary": "The New York Times reports that top Trump administration met Wednesday at Mar-a-Lago to discuss a range of national security issues and that President Donald Trump is seriously weighing a return to major military strikes in Iran, citing…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798721013044_tdy_news_7a_gutierrez_trump_iran_strikes_261231_S3_1920x1080-7nn3pv.jpg"
   },
   {
    "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
@@ -259,6 +256,13 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUhMSjdDYVF6aWRTbHVfYU9lWG91VkczTWlTdFFrY19fRTRkTE1ORUcwSHNHVmNXbDZXRjJ2QXBBNkJTTEREbExRUmJIdTRnYmhFU3lHWHUwYUtRXzdhTkxkQU05MGpOYVI1dUNRdU9TM2FFZ1pGUHE0WlBJcEJJcV9JWmc",
    "source": "CNN",
    "published": "2026-12-31T09:00:21Z",
+   "summary": ""
+  },
+  {
+   "title": "Last-ditch New Year’s Eve meeting expected to OK Trump projects before Democrats take control of Congress",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkRTcWlkQVNIQ20xazVTN2x2enZ3TmFrMm9IeTJiYms2OEdYdWFoQWNWVlhuUUFhMVdnc2lQTW1GNVR2aDNTenMzSU5iUk0xU20xQThPMHR3N1JicFNZT1pSOXI5elFEamZZNUdmSVFJSHZLTEtLM29UQVpzeTdORm1RODF5TWFpN0I3YWF3QjlmV2toWUVZZw",
+   "source": "CNN",
+   "published": "2026-12-31T09:00:20Z",
    "summary": ""
   },
   {
@@ -311,6 +315,22 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2133,w_3200/753143"
   },
   {
+   "title": "Liberman: Israel won't be surprised by Iran, but no change to home front yet",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919960",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T12:54:16Z",
+   "summary": "Defense Minister Avigdor Liberman said Israel will not be surprised by an Iranian attack but stressed there are no changes to home front regulations, urging the public to ignore rumors.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3903,w_5854/753183"
+  },
+  {
+   "title": "Trump Reportedly Weighing New Strikes Against Iran",
+   "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
+   "source": "NBC News",
+   "published": "2026-12-31T12:43:36Z",
+   "summary": "The New York Times reports that top Trump administration met Wednesday at Mar-a-Lago to discuss a range of national security issues and that President Donald Trump is seriously weighing a return to major military strikes in Iran, citing…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798721013044_tdy_news_7a_gutierrez_trump_iran_strikes_261231_S3_1920x1080-7nn3pv.jpg"
+  },
+  {
    "title": "Iraq takes on Iran’s powerful proxies, but will militias really give up their weapons? - analysis",
    "url": "https://www.jpost.com/middle-east/article-919958",
    "source": "Jerusalem Post",
@@ -318,8 +338,7 @@
    "summary": "Four Iranian-backed militias have pledged to bring their weapons under state control, but doubts remain over whether Baghdad can end their autonomy.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3714,w_5500/752402",
    "also": [
-    "AP News",
-    "NBC News"
+    "AP News"
    ]
   },
   {
@@ -331,12 +350,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919951",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T12:04:23Z",
-   "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+   "title": "Hormuz attacks boosted the Gulf Coast's importance. Cuba attacks expose its vulnerability.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUXE1eGMtQ1d1ekpLSnBvYzdGVnpZRXdPVTNwOHd6ell0REowaUpEYkszd19VWlgtT2hkMVJyRVF0WkROekc0ejlselQ4VG5uMVNZOWxYX2xka2ZMUzNaYXlfYTZGVi1ERGxBbzJpQkZMSlUzblkwR2x1MHFnQzY0YUxuVlpNdw",
+   "source": "Politico",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": ""
   },
   {
    "title": "Iran says new U.S. attack would threaten the whole region",
@@ -384,20 +402,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFlzQmtPNm1pamswTlZKeGhFbHZqNC1RY0p4R2hYVzBuamcwZ19QWHY5SnpDVkxIOTVIemJlV1R5Y3RaeXlQRGtHTk5OUzE1dlpteC1ZeFNfMHBkMFpHeWNWZV95TFhnNlBhcGtzZUtSaVBoMzNZMkY4SVJ3dFBWcnMwNkF1Zw",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-31T08:39:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran says 13 ships hit mines near Hormuz over past two nights",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmp6dG1oZ0Z6YkFpc1pJVmlBVmk0ektrbk45NnNOUUhjUjBCYVRWcGtMWVNWakVuNklpdTlocVJQcXF6eHpIc3pmTHlva2RmTG1sZHM2RUhpaGZnMTVOMU1jcjJRT2xWdURzT1EtelhEdzJTc2NqbVY5VVRSaFBWaG96M3lrV2dZLXo1cjVHcTY5SFhHTFV4MkdyWDZ1aHl3bjh3VUYyNG9CQQ",
-   "source": "Arab News",
-   "published": "2026-12-31T08:13:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Iranian state media carry video threatening assassination of Trump",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHdYYXpqNC05RTBMMURiVktlbTk2TzRMdlhPMTZ1TGxfQmU4TnNXdWt1Z2RiVDhDeVNCV1hadllsNURmYVdoODZjQldTekJxajlYdzI4SjktNWNCOG50VXRna2ZlS0hvbVdVbFRFRGxlMUU3NHlIVkpMb0JFNWtQa1VVTm1DTnlZUElGX3NWM0Etb1NMNEVUX2JrVWpoU0tlZl9XdWk4X19UWm05WHQ5WGtB",
-   "source": "Times of Israel",
-   "published": "2026-12-31T04:53:41Z",
    "summary": ""
   }
  ],
@@ -464,13 +468,6 @@
    "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?"
   },
   {
-   "title": "Saudi Arabia to mark 300th anniversary of founding of state throughout 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQllxMHhKUTdsWUluVFdkWWFaMVdJRnk5cTA3TEJaLVl4cUVvaXpLcS1odnp2UTVGQWdWbDdmaGlHampBT3hYckZPR3lMeTYwZ2NlRGphY0NrNlk0NVZiRGxJVElVRjF4NlNqa056OUpBRUl0eWJwcXZaUVZVMXNzRTRtNnk5T0ZmTGRMbW1VSm5sdC1TVHR4RnMzZEx2Yy1Sd0huS0VMdGFfc3VnY1M2LThsbkdQWWdOZWt3U1pR",
-   "source": "Arab News",
-   "published": "2026-12-30T14:36:14Z",
-   "summary": ""
-  },
-  {
    "title": "Lapid orders return of Israel's ambassador to UAE Yossi Shelley over 'serious trust issue'",
    "url": "https://www.jpost.com/israel-news/article-919828",
    "source": "Jerusalem Post",
@@ -487,9 +484,24 @@
    "source": "Arab News",
    "published": "2026-12-30T13:25:58Z",
    "summary": ""
+  },
+  {
+   "title": "Saudi Arabia Latest and Breaking News",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR2UtOVRCdFJ6Z0FFRkNFXzBWZk93WDlCcUxJaC1xMGRKbnJ2VjlYbWFWN21ONUtDZE9SS1VCS2lkeXJkY3hwZDZaVmxaUUowWENHY1dGclc0Sm8",
+   "source": "Al Arabiya",
+   "published": "2026-12-30T10:39:08Z",
+   "summary": ""
   }
  ],
  "cuba": [
+  {
+   "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919951",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T12:04:23Z",
+   "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+  },
   {
    "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
    "url": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882",
@@ -502,12 +514,11 @@
    ]
   },
   {
-   "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919951",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T12:04:23Z",
-   "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+   "title": "Hormuz attacks boosted the Gulf Coast's importance. Cuba attacks expose its vulnerability.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUXE1eGMtQ1d1ekpLSnBvYzdGVnpZRXdPVTNwOHd6ell0REowaUpEYkszd19VWlgtT2hkMVJyRVF0WkROekc0ejlselQ4VG5uMVNZOWxYX2xka2ZMUzNaYXlfYTZGVi1ERGxBbzJpQkZMSlUzblkwR2x1MHFnQzY0YUxuVlpNdw",
+   "source": "Politico",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": ""
   },
   {
    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -568,14 +579,6 @@
    "source": "Yahoo",
    "published": "2026-12-31T01:17:00Z",
    "summary": ""
-  },
-  {
-   "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
-   "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332",
-   "source": "CBC News",
-   "published": "2026-12-30T21:30:25Z",
-   "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
-   "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
   }
  ],
  "g7": [
@@ -617,23 +620,23 @@
  ],
  "turkey": [
   {
-   "title": "27 years after Shepherdstown, Eisenkot returns to the Syrian question, this time as prime minister",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGdGNXRXTllhUmhTWWY4R1lveHczMFl6YTVXZXFNYUt3YXZhSGg4MVp4OHU3YkpKQl9Oa2ZtRlRBamhuQmhwcWJrWjVJcnNyYXIyaFVkRkRyTjVyYnVJVkMwYndwSDN6Z29GUmQ5R0xEUzVGNGRlbzBDSFpXc1Z6Vm1WZldVYm1McWh6c2tZcm9fM0pnczFubGxiY1o1b3hBZFU4X2cydzJJa1JyOEFpeXN1Sjcza21PbGU4QmZfYzJENldOMnc",
-   "source": "Times of Israel",
-   "published": "2026-12-31T12:39:38Z",
-   "summary": ""
-  },
-  {
    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
    "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
    "source": "ABC News",
-   "published": "2026-12-31T11:30:20Z",
+   "published": "2026-12-31T12:58:21Z",
    "summary": "A bus crash in Turkey has killed 23 people and injured 26",
    "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
    "also": [
     "CBC News",
     "AP News"
    ]
+  },
+  {
+   "title": "27 years after Shepherdstown, Eisenkot returns to the Syrian question, this time as prime minister",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGdGNXRXTllhUmhTWWY4R1lveHczMFl6YTVXZXFNYUt3YXZhSGg4MVp4OHU3YkpKQl9Oa2ZtRlRBamhuQmhwcWJrWjVJcnNyYXIyaFVkRkRyTjVyYnVJVkMwYndwSDN6Z29GUmQ5R0xEUzVGNGRlbzBDSFpXc1Z6Vm1WZldVYm1McWh6c2tZcm9fM0pnczFubGxiY1o1b3hBZFU4X2cydzJJa1JyOEFpeXN1Sjcza21PbGU4QmZfYzJENldOMnc",
+   "source": "Times of Israel",
+   "published": "2026-12-31T12:39:38Z",
+   "summary": ""
   },
   {
    "title": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
@@ -696,6 +699,20 @@
    "published": "2026-12-30T10:26:42Z",
    "summary": "With Assad gone and Hezbollah weakened, Israel faces a rare window to secure border deals with Syria and Lebanon.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974"
+  },
+  {
+   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4",
+   "source": "AP News",
+   "published": "2026-12-30T05:00:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
+   "source": "CNN",
+   "published": "2026-12-28T05:01:24Z",
+   "summary": ""
   }
  ],
  "temple": [
@@ -743,6 +760,13 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazBrZ0JRU0hYRTNMc2pFV3FuVEptelc2SkZTQUk1c2trdVVibkxXNzJwUUFHTi1URG9PcG9JZURBSDhrZW5BZ2RhRV9WNXNRVVlmbTQ1QjUxbnNfbmlydzdCNHVscVJDa054NzVFa2tjeE45TDh2cGw2UmY2clhjc1BFTktvTzlS",
    "source": "Yahoo Finance Australia",
    "published": "2026-12-31T09:30:12Z",
+   "summary": ""
+  },
+  {
+   "title": "'Dune: Part Three' premieres in China after advance screenings canceled over Dalai Lama inspiration",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc",
+   "source": "AP News",
+   "published": "2026-12-31T09:16:00Z",
    "summary": ""
   },
   {
@@ -798,13 +822,6 @@
    "source": "Yahoo Finance Australia",
    "published": "2026-12-31T02:18:00Z",
    "summary": ""
-  },
-  {
-   "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkFVYmIwWWVuLVhkNW9qWnhJNGhuT1RaWUFGd3QxUVBBSUx2TUJjSGVKVXpxclNjUjBOUWQ2RDlHWDdtUUZuWkFOdmtxeXlNR3JlMGM0cEJ1UHh2QWtDcy1kV3U0cTlmcGFrRW91d2ptY25QUElEam5kcjk5eE5pMHZaRl9VcEs5Q2tqeTNhQ1c",
-   "source": "Yahoo",
-   "published": "2026-12-31T00:11:00Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -824,17 +841,17 @@
    "summary": ""
   },
   {
+   "title": "World gears up to usher in 2027 after a year of war, climate disasters and AI fears",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFpjRE9qQ2Q1d3NFYUNkc3NZbUxGNUU0NjJSWHFtY0txa0tDdUhCRTJKNDF2VTdZT0hteHNiQ1loRGgxak05Unpmcm9lRG5aUjJoS3BoSkNVSloxMjRIQWhGSlZKN0tGbU5JM053eGVmdXBtN0tMNkhPaXpFZ0llMjM3Ti1McXp2UUltcE9aRENlaTJwWF9QOURlTmg2bUFsU1J0b012X29INjlFZzk2LVV6NA",
+   "source": "Times of Israel",
+   "published": "2026-12-31T09:24:38Z",
+   "summary": ""
+  },
+  {
    "title": "AI-generated image rekindles rumours of Marcos's poor health",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjlURnpoNXJGNHhDVVZMbmpmQnEyZFFRTWI5SFhrTFJXMHg2UVZqNE1VQTdoNjJ4X051TFhOaW40dTJkS09YY2hna0VfeTZ2a055ZDh6ajIyZGZQRzhGdTBvRDBGWGtDMnFyZExsQmcteHVkajVGWHRLT292ZDhweWtqY3Jxb2MxcWNqMndIbWFiRmdYeXR5dw",
    "source": "Yahoo",
    "published": "2026-12-31T09:19:40Z",
-   "summary": ""
-  },
-  {
-   "title": "World gears up to usher in 2027 after a year of war, climate disasters and AI fears",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFpjRE9qQ2Q1d3NFYUNkc3NZbUxGNUU0NjJSWHFtY0txa0tDdUhCRTJKNDF2VTdZT0hteHNiQ1loRGgxak05Unpmcm9lRG5aUjJoS3BoSkNVSloxMjRIQWhGSlZKN0tGbU5JM053eGVmdXBtN0tMNkhPaXpFZ0llMjM3Ti1McXp2UUltcE9aRENlaTJwWF9QOURlTmg2bUFsU1J0b012X29INjlFZzk2LVV6NA",
-   "source": "Times of Israel",
-   "published": "2026-12-31T09:18:22Z",
    "summary": ""
   },
   {
@@ -1504,11 +1521,10 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T12:53:51Z",
+ "hazardsAt": "2026-12-31T13:09:33Z",
  "warnings": [],
- "checked": "2026-12-31T12:53:51Z",
+ "checked": "2026-12-31T13:09:33Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
