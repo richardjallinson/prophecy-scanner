@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:44:38Z",
+ "updated": "2026-12-31T01:00:22Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -16,6 +16,13 @@
    "published": "2026-12-31T00:07:12Z",
    "summary": "The Foreign Minister's Office said Siso is “not to handle or assist with visits by members of Knesset or their family members without prior approval.”",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3352,w_5028/739829"
+  },
+  {
+   "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaURVdGJCRldlcVMtTHVhWmhQakphWGpHN19iSmxlOFVtOVVXWUZqRWlITWpkcUVjamI0V2ZKTERuRnFxQkxBVGRUWlZ3TTJTWTJQUVlOZnpXUFJFa2xKd2ppLXVWSGk2T19nLWlTMFR4MWR5UmhwSXl5R2xuamdLUXBYV3BNSlZvZW5WRGRyai1PR0JmVFRrWWdxVTY0ZVloLWpqcERjNUd2WURsWm11VWpkakljaVVS",
+   "source": "Times of Israel",
+   "published": "2026-12-31T00:46:21Z",
+   "summary": ""
   },
   {
    "title": "IRGC-linked Tasnim shares AI-generated video of Trump assassination as revenge for Soleimani",
@@ -84,32 +91,35 @@
    "published": "2026-12-30T20:00:58Z",
    "summary": "Mohtaseb is suspected of conducting \"security-related activity,\" the Shin Bet told CBS, but did not elaborate further on the matter.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752920"
-  },
-  {
-   "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919873",
-   "source": "Jerusalem Post",
-   "published": "2026-12-30T19:10:53Z",
-   "summary": "The meeting comes a day after US Vice President JD Vance met with National Security Council Head Nitzan Alon, and four days before Democrats take control of both chambers of Congress.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
   }
  ],
  "world": [
   {
-   "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
-   "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+   "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
    "source": "CBS News",
-   "published": "2026-12-31T00:36:15Z",
-   "summary": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/51eeae9a-89fb-4bea-93e1-ac80286c8142/thumbnail/1200x630/3464ad2e2674de13b205ebdd697cc1e2/cbsn-fusion-ukrainian-russian-prisoners-of-war-freed-us-brokered-swap-thumbnail.jpg"
+   "published": "2026-12-31T00:56:20Z",
+   "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg"
   },
   {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "published": "2026-12-31T00:27:36Z",
+   "published": "2026-12-31T00:55:08Z",
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
+  },
+  {
+   "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+   "source": "BBC News",
+   "published": "2026-12-31T00:51:48Z",
+   "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
@@ -151,13 +161,6 @@
    "image": "https://i.cbc.ca/ais/070630e7-0349-4567-aaa2-77271022e1c8,1798669417169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C170%2C3500%2C1968%29%3B"
   },
   {
-   "title": "Nevada was running out of land while tracts of desert sat vacant in its own backyard",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3loM19OMl9xRkgtVmlTeXBwd0Y2bzB3b29oQXhVUS1WN29mTG41dXhXQW5HYzNoWkY2dkZ2dGM3aVRGRGg1c3JEXzlpdEVJVmRCQlEyR0t3d1ZwRWNrYlFKV0I0RUFZQU4xZVpEQ2hOU0lQNm50TnFuVEpMSkxreUwzTk5BcWNhZ0VOWDV4QQ",
-   "source": "AP News",
-   "published": "2026-12-31T00:06:00Z",
-   "summary": ""
-  },
-  {
    "title": "The 'quiet' Indian films that made a mark in 2026",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
    "source": "BBC News",
@@ -192,20 +195,20 @@
  ],
  "trump": [
   {
-   "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
-   "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
-   "source": "CBS News",
-   "published": "2026-12-31T00:23:53Z",
-   "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/2524bb49-2c36-4490-8048-8f8025c5d2e1/thumbnail/1200x630/cf932eec41721fd113b0ecebe1945ff5/cbsn-fusion-trump-meets-advisers-war-irans-future-days-after-attacking-cuba-thumbnail.jpg"
-  },
-  {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "published": "2026-12-31T00:27:36Z",
+   "published": "2026-12-31T00:55:08Z",
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-30T06:42:29Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   },
   {
    "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
@@ -223,12 +226,12 @@
    "summary": ""
   },
   {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-30T06:42:29Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+   "source": "BBC News",
+   "published": "2026-12-30T18:49:24Z",
+   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "title": "Sen. Mark Warner skeptical U.S. is engaged ‘active negotiations’ with Cuba to resolve crisis",
@@ -240,14 +243,6 @@
    "also": [
     "NPR"
    ]
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-   "source": "BBC News",
-   "published": "2026-12-30T18:49:24Z",
-   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
   },
   {
    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
@@ -384,6 +379,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/753028"
   },
   {
+   "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaURVdGJCRldlcVMtTHVhWmhQakphWGpHN19iSmxlOFVtOVVXWUZqRWlITWpkcUVjamI0V2ZKTERuRnFxQkxBVGRUWlZ3TTJTWTJQUVlOZnpXUFJFa2xKd2ppLXVWSGk2T19nLWlTMFR4MWR5UmhwSXl5R2xuamdLUXBYV3BNSlZvZW5WRGRyai1PR0JmVFRrWWdxVTY0ZVloLWpqcERjNUd2WURsWm11VWpkakljaVVS",
+   "source": "Times of Israel",
+   "published": "2026-12-31T00:46:21Z",
+   "summary": "",
+   "also": [
+    "Al Arabiya",
+    "CNN",
+    "AP News"
+   ]
+  },
+  {
    "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw",
    "source": "AP News",
@@ -424,10 +431,7 @@
    "source": "Jerusalem Post",
    "published": "2026-12-30T13:26:54Z",
    "summary": "Sources confirmed to The Jerusalem Post that Shelley was instructed to return to Israel, but did not specify whether this would be temporary or permanent.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1600,w_1066/726836",
-   "also": [
-    "Times of Israel"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1600,w_1066/726836"
   },
   {
    "title": "Saudi entities win digital government awards",
@@ -442,23 +446,6 @@
    "source": "Al Arabiya",
    "published": "2026-12-30T10:55:59Z",
    "summary": ""
-  },
-  {
-   "title": "Saudi-led coalition intercepts Houthi cruise missiles and drones, vows response",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSTBQVWRrcERHdjlEaGViZXBfOTdQS3NxWjlsNHNyS0Z6d19LaURjaTNneGdwU2VaMzdtY3kzQ1FkWTFFRlRVQkNEbGRzMjRXWHpkbGVRWHhJVW9SeTlFUzBHbmtsRkpNSXZkeTY0Z3pQblJCZmJ0Y1p1clJoUWcyazJKZzB0R3RZQWs1Qk9ad0tFMDVQMnNhd0hfUXJwVTg0dEprckYwZTFjNFZrblFFUjJlaWxhY0t0MGhESUJNeXVaTHdXSGVNOS1nU3NVQkVJ0gHWAUFVX3lxTFBaYzBWUUY5SllrT2dvNVJBWWkxVHJBWFRLeFlnZ3FfUFdhdHJYclRrRk5LY3k4MFpHOGZKYkIzczhPaHBLVkhIWHRIZ3hBb19oWXFVM0p5Nm5wOUNrT1p1aFRFXzgzTkROblo0bDNnQlFDVkNEZXZWZnUyT3Vnc2ZCMng0N1dpNmhZYW0xRTF1UlMzaDNlcVkzMmdWVWpoejkzeFRRbGlUbUM0aVE1c3lFdEtDb2dLcGJQaXFXd1JtUUZISGpmSmJsMFN4bGtfMnUyclZTOFE",
-   "source": "Al Arabiya",
-   "published": "2026-12-30T10:20:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA",
-   "source": "CNN",
-   "published": "2026-12-26T16:45:53Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
   }
  ],
  "cuba": [
@@ -474,17 +461,17 @@
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "published": "2026-12-31T00:27:36Z",
+   "published": "2026-12-31T00:55:08Z",
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
   },
   {
-   "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
-   "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
-   "source": "CBS News",
-   "published": "2026-12-31T00:23:53Z",
-   "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/2524bb49-2c36-4490-8048-8f8025c5d2e1/thumbnail/1200x630/cf932eec41721fd113b0ecebe1945ff5/cbsn-fusion-trump-meets-advisers-war-irans-future-days-after-attacking-cuba-thumbnail.jpg"
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+   "source": "BBC News",
+   "published": "2026-12-30T19:59:03Z",
+   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
@@ -529,26 +516,11 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798667216464_now_mtp_full_warner_261230_S3_1920x1080-9eadu8.jpg"
   },
   {
-   "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd19DMlhwV1FnZ1ZCNjhDWE1pdV8xN1NXYWtCY3I3cWNhMG1kWUYxMEVBdDVGMEx5bWlaT1pUV1hWNGRSMFhZa2g1WEw1U1RUWjRUbVA3RmVHMFRyeVp2NjlTUExCS1VleXUtTjc5aTNPbm9oZ0U5dnh1dXF5NDhRODU0WEhLdl9JRVZqb1JFQWlFQQ",
-   "source": "Yahoo",
-   "published": "2026-12-30T22:31:55Z",
-   "summary": ""
-  },
-  {
    "title": "Questions remain about Cuba's weapons capability",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3Itb1ljSGkzTXh0Umk5QkIwSmdTZFpxNEg3TjAxcU9fR25PMjdhS0wtM2szZnYxQXl2ZU5GWjQ5RVl3QnZPUloxWXdGOENaZTg3eG1MVXNmQkZWS3NfV0VXcWJqRW44X3NZSHVQU1B0UEcyd2pFZkxGbHpveERhQlNqY1QyVDhKTWRaRUQ1QzZNMGZ1",
    "source": "Yahoo",
    "published": "2026-12-30T22:31:00Z",
    "summary": ""
-  },
-  {
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
-   "source": "BBC News",
-   "published": "2026-12-30T19:59:03Z",
-   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
@@ -557,6 +529,26 @@
    "published": "2026-12-30T21:30:25Z",
    "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
    "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
+  },
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+   "source": "BBC News",
+   "published": "2026-12-30T18:49:24Z",
+   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+  },
+  {
+   "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:29Z",
+   "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island",
+   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg",
+   "also": [
+    "Al Arabiya",
+    "CBC News"
+   ]
   }
  ],
  "g7": [
@@ -698,6 +690,14 @@
    ]
   },
   {
+   "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+   "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
+   "source": "CBC News",
+   "published": "2026-12-30T20:00:58Z",
+   "summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are…",
+   "image": "https://i.cbc.ca/ais/9d2c025f-03a3-4263-92ca-0afc1f2186a5,1798650468155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7683%2C4321%29%3B"
+  },
+  {
    "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
    "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
    "source": "ABC News",
@@ -720,27 +720,11 @@
    "summary": ""
   },
   {
-   "title": "Bill barring advanced AI chip sales to China set to become law",
-   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-   "source": "CBS News",
-   "published": "2026-12-30T21:40:00Z",
-   "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
-  },
-  {
-   "title": "Ferris Wheel Catches Fire Ahead of Opening in China",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ29nN3hadkRraEMtWnBUaW04bHlLckY3YkZNWmVjSG10cGxCTjZ1N1JRaVlleGxMMWtENFhqMC1SeFdpR3BBd2lqVkhESnNjcGVUR3hwVHcwNTFkaTZwUFk5MHFrc3dVYW9IMjNCMzc3TTVNRlliRGxISFB1WEgwQjJMWktacXNfNFV3X1hwejY4eDl3blFPRTJVMlZ0NjlsdlExMVhvTdIBrAFBVV95cUxNUWc1cExXWVp2b2ZNcXVpOWdDcU1XTTM5b0JvQTFpWUU1S3lnamJ2aWJ2bGVNV2tURDF3VVpla3RnR3h2eVpiWC1yWHdkODhmbXBzWkowX3NvOURYbl9wU1VqT3ZxSnVOYU5aLXlBdHI1a19yMno5cnVsNW9yX19jc1dMUXVlNXpGVGw1d3hWNVE1a0V1WmNJWWxDVl92eGpHV2pnWXRyNVJPLUxw",
+   "title": "Kyiv Hit by Russian Missiles Ahead of New Year Truce",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdENNSERRb3pucTFqaVhuYUViWTd6NDU2Yl9SdWZ4N19EQVY2OXdfajZ3c1p1ODRjdUpnWWhwUi02NXlUOXFab3JpZlJZbk10Q2w4UW0wRXJPMTMwRTlfWVJHLVFDY0VkNVpfRUw0MHVmRTg0cUdYUFZsS1NYQmlfX0tmNzlHaUpzbUJoUWpJVzNiNHR5T1B6NG01LU45SDdWb0U0cWt0aDnSAa4BQVVfeXFMT245Q09XWGVmZlhndEJXOEh6bS00YUpuR05qZjVZVmRsajNyZTQzSjJmU3pZUzBjZzctVkN3N1BWbGlQdklERkNaRVBBbHU5RWxJUUpSTzdOQ1p4U19jcWVrV3FiVDJZTUM4Q1V1NXNfazFmVEpDdGd1SGtESmh2NWVPMHFOTlhQSlJaMWNsMjZtNHNicExaSUtOZ2RMRlpDd1Z6MkNNeFF4QnhFZlJn",
    "source": "Al Arabiya",
-   "published": "2026-12-30T22:19:34Z",
+   "published": "2026-12-30T18:29:18Z",
    "summary": ""
-  },
-  {
-   "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-   "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
-   "source": "CBC News",
-   "published": "2026-12-30T20:00:58Z",
-   "summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are…",
-   "image": "https://i.cbc.ca/ais/9d2c025f-03a3-4263-92ca-0afc1f2186a5,1798650468155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7683%2C4321%29%3B"
   },
   {
    "title": "Why does Trump keep calling Taiwan part of China?",
@@ -767,6 +751,14 @@
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-30T14:58:00Z",
    "summary": ""
+  },
+  {
+   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+   "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:30Z",
+   "summary": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
+   "image": "https://s.abcnews.com/images/US/wirestory_28b02624fff6da232ee2d16468519cfe_16x9_1600.jpg"
   },
   {
    "title": "China SXT Pharmaceuticals, Inc. Announces Share Consolidation",
@@ -994,6 +986,9 @@
   "title": "This week so far",
   "text": "Meter: 66% toward 2027, unchanged since Monday\nNo factor changed direction; Monday's time drift took it down one point from 67.\n\nBiggest stories\n• The US struck naval and military targets in Havana; the UN Security Council then met in emergency session, with China and Russia leading the criticism. ([BBC News](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo))\n• Netanyahu is refusing to leave the prime minister's residence, citing security. ([CBS News](https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/))\n• Eisenkot confirmed a dialogue with Washington on Syria, calling it neither a peace nor a security agreement. ([Jerusalem Post](https://www.jpost.com/israel-news/article-919797))\n• A US official told Channel 12 that renewing the Iran war is being seriously weighed; one report, unconfirmed. ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/trump-seriously-considering-renewing-iran-war-report/))\n• The Houthis called for the evacuation of all Saudi Red Sea ports. ([Jerusalem Post](https://www.jpost.com/middle-east/article-919755))\n\nProphetic markers\n• King of the north (Russia): Russia and Ukraine traded deadly strikes ahead of a 48-hour truce. ([CBC News](https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964))\n• Kings of the east (China): Taiwan pushed back after Trump again called the island part of China. ([ABC News](https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994))\n• Image of the beast (AI): Israel's army opened a robotics and AI branch eyeing autonomous combat units. ([Times of Israel](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1023877",
@@ -1509,7 +1504,7 @@
  ],
  "hazardsAt": "2026-12-31T00:44:38Z",
  "warnings": [],
- "checked": "2026-12-31T00:44:38Z",
+ "checked": "2026-12-31T01:00:22Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
