@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:46:25Z",
+ "updated": "2026-12-31T11:02:11Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -103,42 +103,32 @@
  ],
  "world": [
   {
-   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
-   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-   "source": "ABC News",
-   "published": "2026-12-31T09:30:14Z",
-   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
    "source": "BBC News",
-   "published": "2026-12-31T10:33:42Z",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+   "published": "2026-12-31T10:56:55Z",
+   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
    "also": [
+    "CBC News",
     "ABC News"
    ]
   },
   {
-   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-   "source": "BBC News",
-   "published": "2026-12-31T10:26:02Z",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+   "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
+   "source": "ABC News",
+   "published": "2026-12-31T10:59:13Z",
+   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
+   "image": "https://s.abcnews.com/images/International/wirestory_283c113ecd4ecff953b44a6fd2d1e8fc_16x9_1600.jpg"
   },
   {
-   "title": "How a looming hard-right wave could threaten Europe’s post-war order in 2027",
-   "url": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
-   "source": "NBC News",
-   "published": "2026-12-31T10:00:41Z",
-   "summary": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg"
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "source": "BBC News",
+   "published": "2026-12-31T10:52:37Z",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
   },
   {
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -146,7 +136,26 @@
    "source": "NPR",
    "published": "2026-12-31T09:56:52Z",
    "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "How a looming hard-right wave could threaten Europe’s post-war order",
+   "url": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
+   "source": "NBC News",
+   "published": "2026-12-31T10:00:41Z",
+   "summary": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg"
+  },
+  {
+   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+   "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861",
+   "source": "CBC News",
+   "published": "2026-12-31T09:53:14Z",
+   "summary": "Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and unleashed blizzards in the Sierra…",
+   "image": "https://i.cbc.ca/ais/b6c9d296-8d08-4a2d-9023-62bbcfeffe37,1798700686580/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
   },
   {
    "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
@@ -157,35 +166,12 @@
    "image": "https://static.dw.com/image/80322566_6.jpg"
   },
   {
-   "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITmNZUE9ueFMtMGpncjNJXzN1SWNZM3NpOEo5V3lPQmFYdVl1LVFQVldCenVDNEZpTDJDeGRoVF9QQmRDdGk2TllaZHk0aV8yN2ZSTEFtNHZUN2lxX2Iwa3lOYm9KWWd6MUVWNjE5SUNxUQ",
-   "source": "CNN",
-   "published": "2026-12-31T10:06:59Z",
-   "summary": ""
-  },
-  {
    "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
    "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
    "source": "NBC News",
    "published": "2026-12-31T09:10:06Z",
    "summary": "At ​least 23 people were killed and another 25 injured when a tourist bus rolled off a cliff in icy conditions in eastern Turkey, officials in the country said.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-turkey-2-rs-20ae2d.jpg"
-  },
-  {
-   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
-   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
-   "source": "CBC News",
-   "published": "2026-12-31T09:00:00Z",
-   "summary": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife…",
-   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
-  },
-  {
-   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
-   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454",
-   "source": "CBC News",
-   "published": "2026-12-31T09:00:00Z",
-   "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
-   "image": "https://i.cbc.ca/ais/ad082e64-ebcd-4d42-87a5-ddec22d8862c,1798662431594/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C267%2C5128%2C2884%29%3B"
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -202,6 +188,22 @@
    "published": "2026-12-31T04:41:00Z",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
+  },
+  {
+   "title": "Microsoft boss reveals his 15 AI predictions for next year",
+   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+   "source": "Sky News",
+   "published": "2026-12-31T03:14:00Z",
+   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
+   "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+  },
+  {
+   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "source": "NPR",
+   "published": "2026-12-30T17:31:40Z",
+   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg"
   }
  ],
  "trump": [
@@ -211,7 +213,18 @@
    "source": "NBC News",
    "published": "2026-12-31T10:00:00Z",
    "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg",
+   "also": [
+    "CNN"
+   ]
+  },
+  {
+   "title": "Trump's golf course, Lincoln Memorial makeover face NYE hearing",
+   "url": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/",
+   "source": "CBS News",
+   "published": "2026-12-31T11:00:17Z",
+   "summary": "Four of President Trump's D.C. construction projects, including the Lincoln Memorial promenade and the East Potomac golf course, could be greenlit in a New Year's Eve special meeting.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/d1a780d4-66c0-427a-9a6d-5c09e83a3798/thumbnail/1200x630/e82b846f4d8e99a13d0ac5ccc52e9195/screenshot-2026-12-07-at-6-07-51-pm.png"
   },
   {
    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
@@ -253,21 +266,6 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Somalia-US-Trump-Remittances-vsb-2246-33205f.jpg"
   },
   {
-   "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE",
-   "source": "AP News",
-   "published": "2026-12-31T05:01:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "published": "2026-12-31T04:03:39Z",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
-  },
-  {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
    "source": "BBC News",
@@ -300,6 +298,14 @@
    "source": "NPR",
    "published": "2026-12-30T12:02:54Z",
    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba."
+  },
+  {
+   "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+   "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+   "source": "Sky News",
+   "published": "2026-12-28T03:07:00Z",
+   "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
   }
  ],
  "iran": [
@@ -317,6 +323,20 @@
    "published": "2026-12-31T09:48:38Z",
    "summary": "Oil prices jumped over 4% on the report, as Araqchi declared from Minab that Iran's armed forces are \"locked and loaded to confront any new aggression.\"",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2133,w_3200/753143"
+  },
+  {
+   "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMG1EcmN3aDZFZUd4c01HWkhPdUpXQlg5bW42S3hUbVBpakR2MmF1SUcwY0ZjdjQ0cnVVc1BaZ3d0X0xhQTdBQ2FDX1NVMHBxdUpHMk5vM0lGOVdudGdqc2p0UHAtOE5ULXoxcWJIUmZDMXZXUzFYM0ZXcHBiU3dBZzh3",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T10:20:13Z",
+   "summary": ""
+  },
+  {
+   "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGt4V1ZLQVFjTi1iNU1waVd1WVlzMHM3V3FiN01LeVVaV2JxY01EYkVxMlgxX0c5Wng0NHdxcVRCbGdGV2F5TFZiZVFyT2ZwZXRfRzRTUUR2WW5ITDJXcUpxOUlqX0o3WllaQldvV05SdE9mbUctUi1iX3pKS2JfX2dFUEt4NEl6WEx0ZTJ3",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T09:32:13Z",
+   "summary": ""
   },
   {
    "title": "Amid speculation about new US strikes, Iranian FM says country more ready for war than ever",
@@ -341,6 +361,13 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUtwTTI2SDJwX1F0azRvSGo3b1RVeWhDMVl5MndYNnVrWmpwZGlZTnEzYWNPWVotLXhxaVpnN0dKYlo3OXprZ1RaYWRtRzJoUTY1Rm9MaGRxVjlYaU9oS2FURjZBQ245N3g2V1pGQ2hybGh2T0JfNzk2V01tSk5nRVc3dnBaSU54QlZjX095R21sbTRLeFFWZG9FaHQySG1JWTdqRmFCenE5cGZNWm16dzZxUE5lMi1GS2xPTGNpODh3Q0tLZnA4cTVYcVZYdE9l0gHWAUFVX3lxTE9odnFnWUs0VG0tRzhvMlFCVVJCQkRKZHJfTENaVkxIT05sV0pjbkdCSWR3REpMWThQMXFhOHVKVWhpb1ZLVjJ5enMyWVBkRWNPRVFGeWc0QlRuaXNkWkF3NkRROUNvSk9RbUtqVE5QemFrVUZtUjNmVE9tWTVxUnhBUnNLOEN2dXFtcTFOX1ZieWcxYjlVUkc1d3BwZndPdDBLd085YUd1OVN4SEhzODVkb0lDOGpHSHJIY21CUDFHRXJOTW0tSEttZWZ2T2oxbExHX1k1Z2c",
    "source": "Al Arabiya",
    "published": "2026-12-31T08:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFlzQmtPNm1pamswTlZKeGhFbHZqNC1RY0p4R2hYVzBuamcwZ19QWHY5SnpDVkxIOTVIemJlV1R5Y3RaeXlQRGtHTk5OUzE1dlpteC1ZeFNfMHBkMFpHeWNWZV95TFhnNlBhcGtzZUtSaVBoMzNZMkY4SVJ3dFBWcnMwNkF1Zw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-31T08:39:21Z",
    "summary": ""
   },
   {
@@ -371,27 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOG5aR3d2dUZkbHVqbHM0eEdpeHNBVWFFQng5SkNUd3FlTHJXMFRTVVFFWTM5ckJpOTd5QWU0S3FZZEVGQkNIRkZkSjNCWjdXSEJXNF93RnZPRmdDRjY1QVRCdmxmY3VSRHZJV1JHdTlVaDUzY21hOTdOOVV2ZUNoTl9CWV9YbWFGcTY5bmhDSVNxMUZsMFFR",
    "source": "Arab News",
    "published": "2026-12-30T22:59:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Iraqi government and powerful Iran-backed militia ease tensions over weapons control",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZzMTBjNzItX1VSTjNocWw2WVptNDBNeTc0RjAyX01mV3h1cmg1cHZfby1Dc00zR3RwV1dGUjNnTHBlNlV5YnJMeXhXa0JOR2Y2M00yTDFoYTZkNjFDQmVDblNFSkNYcFZ3cjZaZ3pjNzhsYzdxcGloazczOFdJa0pYQmE5S05XN2MtZm0ydlVDNmpBNnRNNHJCenpUM0k3a2RfdkZwYkYxYzU3cUE",
-   "source": "AP News",
-   "published": "2026-12-30T14:13:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iraq reports progress in talks to rein in powerful Iran-backed militia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGVqRnAzY2lhcFFITjRxeFEyU1lIdTFZNXdsWVAxT2JCS3gxdC1kWnhhcll5aXRHNU8zdDRlN0tLRUVfV3VXR0wxQWNSdzl5QXpsZ2l2ZkVzeDc3TU1yYnRVbkhBQjF5Z0h0V19YTWtOeDBvc19TbDBnR2sxZUdXNzlFQ3loUTBzci1maW1yaWlpcW1nWWNDMEo3Rkl6b1MzdnFON29IZHVQNVU",
-   "source": "NBC News",
-   "published": "2026-12-30T12:22:22Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump says weapons in Cuba could have come from Iran",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMERPSzUxaWxGVTZaWVVxSE1JUHlLd1BuNkJoTlI3MkpETEswNWFzUlJWRUVkVE9PYXNzMjFkNWNUbGJKd1oxQWxpZ0JINDVha0h2NW5mMzFJNHFTZV9JTjM3QTFtckN3eUR3MnpnQXhzYVRTdnJFSktYRWduM0ZpaEtQSXZzR01ra3M2X0xCdFc3SnBacjlBQXc1QQ",
-   "source": "NBC News",
-   "published": "2026-12-30T02:16:06Z",
    "summary": ""
   }
  ],
@@ -555,7 +561,10 @@
    "source": "NBC News",
    "published": "2026-12-31T02:16:09Z",
    "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-president-trump-vsb-2133-1fe0d3.jpg"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-president-trump-vsb-2133-1fe0d3.jpg",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
@@ -729,6 +738,7 @@
    "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
    "also": [
+    "CBS News",
     "AP News",
     "CBC News",
     "NBC News"
@@ -784,14 +794,6 @@
    "summary": ""
   },
   {
-   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
-   "source": "ABC News",
-   "published": "2026-12-30T13:30:27Z",
-   "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
-   "image": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_16x9_1600.jpg"
-  },
-  {
    "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkFVYmIwWWVuLVhkNW9qWnhJNGhuT1RaWUFGd3QxUVBBSUx2TUJjSGVKVXpxclNjUjBOUWQ2RDlHWDdtUUZuWkFOdmtxeXlNR3JlMGM0cEJ1UHh2QWtDcy1kV3U0cTlmcGFrRW91d2ptY25QUElEam5kcjk5eE5pMHZaRl9VcEs5Q2tqeTNhQ1c",
    "source": "Yahoo",
@@ -803,6 +805,13 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWlhoWW54MXRXYnRxMU5QRktmSnR2Y2c0QkMyRUlUQ1RVYndONXRtQXlLNkN0aXdhU21zUVVaTzI4Sk5oOVllT3VEaFZZY0V6S2toZXRWRUxudE5mcVdsZUVLQ29iQU4zUnpzRHVaMkpxVDBpSnF6djBnWnZuaXNWb0VYaw",
    "source": "Yahoo News",
    "published": "2026-12-30T22:21:40Z",
+   "summary": ""
+  },
+  {
+   "title": "Ferris Wheel Catches Fire Ahead of Opening in China",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ29nN3hadkRraEMtWnBUaW04bHlLckY3YkZNWmVjSG10cGxCTjZ1N1JRaVlleGxMMWtENFhqMC1SeFdpR3BBd2lqVkhESnNjcGVUR3hwVHcwNTFkaTZwUFk5MHFrc3dVYW9IMjNCMzc3TTVNRlliRGxISFB1WEgwQjJMWktacXNfNFV3X1hwejY4eDl3blFPRTJVMlZ0NjlsdlExMVhvTdIBrAFBVV95cUxNUWc1cExXWVp2b2ZNcXVpOWdDcU1XTTM5b0JvQTFpWUU1S3lnamJ2aWJ2bGVNV2tURDF3VVpla3RnR3h2eVpiWC1yWHdkODhmbXBzWkowX3NvOURYbl9wU1VqT3ZxSnVOYU5aLXlBdHI1a19yMno5cnVsNW9yX19jc1dMUXVlNXpGVGw1d3hWNVE1a0V1WmNJWWxDVl92eGpHV2pnWXRyNVJPLUxw",
+   "source": "Al Arabiya",
+   "published": "2026-12-30T22:19:34Z",
    "summary": ""
   }
  ],
@@ -833,7 +842,7 @@
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T08:14:07Z",
+   "published": "2026-12-31T07:14:26Z",
    "summary": ""
   },
   {
@@ -1516,11 +1525,14 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T10:46:25Z",
+ "hazardsAt": "2026-12-31T11:02:11Z",
  "warnings": [],
- "checked": "2026-12-31T10:46:25Z",
+ "checked": "2026-12-31T11:02:11Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Trump+OR+Israel+OR+Iran+OR+Cuba+OR+Saudi+OR+Russia+OR+China+OR+Syria+OR+Turkey+site:yahoo.com/news+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
