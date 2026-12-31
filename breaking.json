@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:27:20Z",
+ "updated": "2026-12-31T09:43:12Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -35,6 +35,13 @@
    "also": [
     "Times of Israel"
    ]
+  },
+  {
+   "title": "Liberman: Over 500 ultra-Orthodox men drafted into IDF in past two days",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUNwTlJvbERNaGJwc29SdzRUVmpPbmxlUGc1Um92dzM3SWVmelRacHppZTRpb05Mb0ExWi11S1B1RUw5dmFveTh5clN3cWZHWGpscDVDTmRhaVd3ang4bzR1ZkFQbHpZSmxqVTFmSkhkaHZpV1pDdHgyTlpKdU9sUDk1enRSaUdpbVQzUTgyRHRWZHBSOU8weDZNZnBiY2dIdTlaNUlVQzB2YlFzRmJFWkJ6aWVvSXc",
+   "source": "Times of Israel",
+   "published": "2026-12-31T09:31:21Z",
+   "summary": ""
   },
   {
    "title": "After Ukraine, US exoskeleton start-up Edgerun invited to Israel - exclusive",
@@ -93,13 +100,6 @@
    "also": [
     "Times of Israel"
    ]
-  },
-  {
-   "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaURVdGJCRldlcVMtTHVhWmhQakphWGpHN19iSmxlOFVtOVVXWUZqRWlITWpkcUVjamI0V2ZKTERuRnFxQkxBVGRUWlZ3TTJTWTJQUVlOZnpXUFJFa2xKd2ppLXVWSGk2T19nLWlTMFR4MWR5UmhwSXl5R2xuamdLUXBYV3BNSlZvZW5WRGRyai1PR0JmVFRrWWdxVTY0ZVloLWpqcERjNUd2WURsWm11VWpkakljaVVS",
-   "source": "Times of Israel",
-   "published": "2026-12-31T06:01:21Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -115,20 +115,23 @@
    ]
   },
   {
+   "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+   "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+   "source": "ABC News",
+   "published": "2026-12-31T09:37:41Z",
+   "summary": "At least 60 people have been trapped beneath an avalanche in a remote village in Indian-controlled Kashmir",
+   "image": "https://s.abcnews.com/images/International/wirestory_ee2e7bd2c5f334c38507dff66905db9a_16x9_1600.jpg",
+   "also": [
+    "BBC News"
+   ]
+  },
+  {
    "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
    "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
    "source": "NBC News",
    "published": "2026-12-31T09:10:06Z",
    "summary": "At ​least 23 people were killed and another 25 injured when a tourist bus rolled off a cliff in icy conditions in eastern Turkey, officials in the country said.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-turkey-2-rs-20ae2d.jpg"
-  },
-  {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "published": "2026-12-31T09:06:05Z",
-   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
@@ -147,15 +150,7 @@
    "image": "https://i.cbc.ca/ais/ad082e64-ebcd-4d42-87a5-ddec22d8862c,1798662431594/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C267%2C5128%2C2884%29%3B"
   },
   {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-   "source": "ABC News",
-   "published": "2026-12-31T08:50:16Z",
-   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
-   "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg"
-  },
-  {
-   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "source": "BBC News",
    "published": "2026-12-31T08:35:33Z",
@@ -163,10 +158,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
-   "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3",
+   "title": "Tokyo and some other Asian markets are closed for a holiday, while those that are open trade mixed",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw",
    "source": "AP News",
-   "published": "2026-12-31T06:20:00Z",
+   "published": "2026-12-31T06:23:00Z",
    "summary": ""
   },
   {
@@ -200,6 +195,14 @@
    "published": "2026-12-31T03:14:00Z",
    "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
    "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+  },
+  {
+   "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
+   "url": "https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721",
+   "source": "NBC News",
+   "published": "2026-12-31T02:45:53Z",
+   "summary": "Elisabe Tjnebeker and Trey O'Neal were in Cuba visiting for the holidays when the U.S. sent strikes to the country, delaying their flight back home. NBC News' Gadi Schwartz speaks to the couple about what it's been like in Cuba after…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg"
   }
  ],
  "trump": [
@@ -328,6 +331,20 @@
    ]
   },
   {
+   "title": "Iran investigating Shamkhani over suspected foreign intelligence links: Report",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUtwTTI2SDJwX1F0azRvSGo3b1RVeWhDMVl5MndYNnVrWmpwZGlZTnEzYWNPWVotLXhxaVpnN0dKYlo3OXprZ1RaYWRtRzJoUTY1Rm9MaGRxVjlYaU9oS2FURjZBQ245N3g2V1pGQ2hybGh2T0JfNzk2V01tSk5nRVc3dnBaSU54QlZjX095R21sbTRLeFFWZG9FaHQySG1JWTdqRmFCenE5cGZNWm16dzZxUE5lMi1GS2xPTGNpODh3Q0tLZnA4cTVYcVZYdE9l0gHWAUFVX3lxTE9odnFnWUs0VG0tRzhvMlFCVVJCQkRKZHJfTENaVkxIT05sV0pjbkdCSWR3REpMWThQMXFhOHVKVWhpb1ZLVjJ5enMyWVBkRWNPRVFGeWc0QlRuaXNkWkF3NkRROUNvSk9RbUtqVE5QemFrVUZtUjNmVE9tWTVxUnhBUnNLOEN2dXFtcTFOX1ZieWcxYjlVUkc1d3BwZndPdDBLd085YUd1OVN4SEhzODVkb0lDOGpHSHJIY21CUDFHRXJOTW0tSEttZWZ2T2oxbExHX1k1Z2c",
+   "source": "Al Arabiya",
+   "published": "2026-12-31T08:58:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFlzQmtPNm1pamswTlZKeGhFbHZqNC1RY0p4R2hYVzBuamcwZ19QWHY5SnpDVkxIOTVIemJlV1R5Y3RaeXlQRGtHTk5OUzE1dlpteC1ZeFNfMHBkMFpHeWNWZV95TFhnNlBhcGtzZUtSaVBoMzNZMkY4SVJ3dFBWcnMwNkF1Zw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-31T08:39:21Z",
+   "summary": ""
+  },
+  {
    "title": "Khamenei's longtime adviser at center of secret Iranian probe into possible espionage - report",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919906",
    "source": "Jerusalem Post",
@@ -340,13 +357,6 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0FNVHVJSmluVEZsbDhteEVjT2p3SmVhOWJLcjJJRlpIUE9EekNLZjFNQ1hOY3ZqODdFbnh3TWF1enlpYTNGbk9WVEx3OGtSSnBvSkRpT09qcXU2SjdlY3VPWG1MTTV3SGVXZ0FoUUFqRzZWSFowaGFySFBobTJQY0hxTFl3alQtM3V4aTZyU3pVOWRtdHVHbUhNRDNwZGwtd094WDU4T3JabExXUGlkYXJMOW9yckxOU3fSAb8BQVVfeXFMT05kZkRKNHpRczNMMlJYcTJfSFFCQVFobVhBNXRyWEU3NE1nMXhLYTdBNWpwbXZHSlhzS1EyYjlQYmpkUVJ0Z0tsM3BzcER4R0MwX1B0WDhDSjlTS1BxRm5MWk1DMmZhby1uOTczZDBkNTJaeUlZb2tWQWNTRXJtVUFTZldHV0lIYnNqS2hsSTF4eDBLQms3djZWSjdndEtmWUtqeUhBSHJ0OGc0WE0tQzYtTC05bWtqTUFfeVQyaGM",
    "source": "Al Arabiya",
    "published": "2026-12-31T08:03:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump seriously considering renewed strikes on Iran: Report",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmhqNXBvRWFLMm5mbWhpMG9CYUN6a0NsN1RDS0h5V29jbnRBRjgyWERway1RU1ZsTFVCaHdJVTJBNkN0QmQ0T1pqUUZnc1NfbG1ielhxUWVBMlduY1lMZVJyLWs2UTFuX19zeVlHTlFaVDFwZmszdVhEai1aYWVhZ0Q3WmtVTVFLeWdtN3FGZVBuZEtveUNrb2hXYTZTQjhnRUY5TUU3dDhOc090aDZKY2RMUlNMZTTSAbwBQVVfeXFMT0t6WHlweEhMenZJZTk5clNWVWFVbVcwQi10MkRFWVFfODluTlhpaFpuTTdWTnk2WVFjMEw5b1ltUExYb2ZOeGNJTm1TV0djWGpuM0dvSF9VZDhWTmFCb28wVE0wR0EzSUh2aFlFYXhxdDYxdXliWnBZRGxOc2U5MzJKN2J0MXBZX2NkMjYzVHdfLVJWc1liTWx1Z1dtN2liWEE1N0V3MmdaM0pLMHc5NXhRZXJKblpIaE1OY1M",
-   "source": "Al Arabiya",
-   "published": "2026-12-31T07:15:00Z",
    "summary": ""
   },
   {
@@ -369,13 +379,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWlQRllDQkFnZE9EbjZ3bXhmY1piOGpmdF9ta3NmUDlRNmFvY0tZQmhKYzUwWXluc0NFaVpXYXVfdjlGR1E3amdZSWhJSlA0SW9jaUR6UGRmYS16TV9TT1dNazBWRm5xRnVOS3FSWWtUV1h3T3JjeXlnWVMtd20zbFdGLW1MOWlpQTZNRVhBaWlEZnkxZm1MTkprczVKNzR5UEhHZ25KNk1Kek9pRGFQYzh3",
    "source": "Times of Israel",
    "published": "2026-12-31T04:31:36Z",
-   "summary": ""
-  },
-  {
-   "title": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFhMa2JCY0Z2YndiOVp5Y0xMQ1NVNF9SeFVIeHJmYXFrTWNBME1ITzczZ2RQNTFzczB1Q0EwYjNVd0NLUHVfSDI0NnNPSTRoNm1WUHNwa0lEc1hrWDBOaWYzZkFQTC1qS09wOEhPTTlrT1NOZTZGdlJsYlA5TjY2WmRqeVZnaXM",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T03:07:10Z",
    "summary": ""
   },
   {
@@ -404,6 +407,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/753028"
   },
   {
+   "title": "Saudi Aramco cuts January propane, butane prices after five months of increases",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEROeXVsWFF6bzBlTm1ZOXg0dEhkYUF4dmlEX3NlUE1USlQ1dGJCeUw0SE9qM3Nnc1hlRm5jeUNVVkVaNnFBR0hGWG94aXdrX2tVYlFQMXVuaVR6M1FSQ3FjZnNQUnZKUnN4WEhjMTN2Y0xJbzhVb2JrdUd0QnY4OS1EODJBd3IyQUE",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-31T08:24:12Z",
+   "summary": ""
+  },
+  {
    "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaURVdGJCRldlcVMtTHVhWmhQakphWGpHN19iSmxlOFVtOVVXWUZqRWlITWpkcUVjamI0V2ZKTERuRnFxQkxBVGRUWlZ3TTJTWTJQUVlOZnpXUFJFa2xKd2ppLXVWSGk2T19nLWlTMFR4MWR5UmhwSXl5R2xuamdLUXBYV3BNSlZvZW5WRGRyai1PR0JmVFRrWWdxVTY0ZVloLWpqcERjNUd2WURsWm11VWpkakljaVVS",
    "source": "Times of Israel",
@@ -427,13 +437,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjBtdFBxdldJeXpuWXBjcXBiRVJYTlJ1NXhGVXd0WWxwakYwZGl6N083eHlGNU5EV2d1QU9saXdrU1BSaTdLRjROT3FCUFA0S25YYU92VnNOcjNWeklrN2VyRW5TN2J5bURLR1h6andNQWVncF9QdlhCM0FMVWJhQk1NU0E4VG8",
    "source": "Yahoo",
    "published": "2026-12-30T21:52:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Nottingham Forest push to beat Man Utd to Dougie Freedman as former Crystal Palace transfer chief leaves Saudi club Al Diriyah",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnJIVHB4RXRvV2NVOWlwRWtUOVBLbUQ0RS1FWjk3R1ZVZzJkUGluN1NuYkdDQ2c3LUQ3Qmt5V0ZaZlhSbzQzSFd2NnIwdGQzVi1ENmFQMUV3SzktOTA4OGw4NDRnUzhhbm5oV0JZYW9QZllyaU9jeDNRb19kNjNraGxHTGJQUQ",
-   "source": "Yahoo",
-   "published": "2026-12-30T19:24:08Z",
    "summary": ""
   },
   {
@@ -487,7 +490,7 @@
    "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
   },
   {
-   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "source": "BBC News",
    "published": "2026-12-31T08:35:33Z",
@@ -594,13 +597,6 @@
    "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E",
    "source": "NBC News",
-   "published": "2026-12-14T08:00:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Putin tells G20 his war against Ukraine is not an invasion",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUs0V2xUSHhfbU12R3NpaFp1Q3lOS2tCUVlnWmFOcEVkWE03QkVkR1F0aUU0MklMTjFqZ2dfSTYzUzRfM0VfSlFZQVpMSXdhLWxrZ3phVnpjanBqOHlaNEhsMy1rLXJ5b1V1S3M5ZDlHd25SV0Vka29JVEI4YUIzU21DMmNDWGdjaGlfNDRIRnVNNkpI",
-   "source": "CBC News",
    "published": "2026-12-14T08:00:00Z",
    "summary": ""
   },
@@ -719,8 +715,8 @@
    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
    "also": [
-    "Sky News",
-    "Times of Israel"
+    "Times of Israel",
+    "Sky News"
    ]
   },
   {
@@ -735,6 +731,20 @@
     "CBC News",
     "NBC News"
    ]
+  },
+  {
+   "title": "China passes financial law to boost investor protections, curb illegal activity",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVgtUnNTOWpIX01BSURXLWV2blVZQi1IZXBVSFNhM2pfb0Z5NkxhVi1RZmZlM09WR3JrWk8tSUFzU3hfTlZFd3U1amFlZzdOR1dXN3Y2cVQzM194dmVPWFRPUmEyM1hiNlFobmFYRGxRU0N2bXpYOUJuNkVmZmVKd2FSVkdHb211",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T09:23:37Z",
+   "summary": ""
+  },
+  {
+   "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T06:13:21Z",
+   "summary": ""
   },
   {
    "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
@@ -792,20 +802,6 @@
    "source": "Yahoo News",
    "published": "2026-12-30T22:21:40Z",
    "summary": ""
-  },
-  {
-   "title": "Ferris Wheel Catches Fire Ahead of Opening in China",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ29nN3hadkRraEMtWnBUaW04bHlLckY3YkZNWmVjSG10cGxCTjZ1N1JRaVlleGxMMWtENFhqMC1SeFdpR3BBd2lqVkhESnNjcGVUR3hwVHcwNTFkaTZwUFk5MHFrc3dVYW9IMjNCMzc3TTVNRlliRGxISFB1WEgwQjJMWktacXNfNFV3X1hwejY4eDl3blFPRTJVMlZ0NjlsdlExMVhvTdIBrAFBVV95cUxNUWc1cExXWVp2b2ZNcXVpOWdDcU1XTTM5b0JvQTFpWUU1S3lnamJ2aWJ2bGVNV2tURDF3VVpla3RnR3h2eVpiWC1yWHdkODhmbXBzWkowX3NvOURYbl9wU1VqT3ZxSnVOYU5aLXlBdHI1a19yMno5cnVsNW9yX19jc1dMUXVlNXpGVGw1d3hWNVE1a0V1WmNJWWxDVl92eGpHV2pnWXRyNVJPLUxw",
-   "source": "Al Arabiya",
-   "published": "2026-12-30T22:19:34Z",
-   "summary": ""
-  },
-  {
-   "title": "Ukrainian drone attack kills 18 in Russia’s border Kursk region, governor says",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY19fbDc0WUNnQlhYNkFsNHVkSWUtUUdyZ3dNX0NqUHlIOEhQY21RYXl1UGxUNFFqQTAxbzIzWXhyNFB4ZU5qT3B6WlNUeGhJZDZpZlNqUWJ1dkxhdElmNkR3TkhMYWJoYTN4STNKV1QyWVptQzBZaUN1bExmOUUtNzFPTjVZX212QWNTWTlxM1ZQVHV6UVlRdVNVYi11WWI2ZTlWcURZV1JoX242NlBPcHUzT1JaQQ",
-   "source": "Arab News",
-   "published": "2026-12-30T20:58:50Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -818,6 +814,13 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
   },
   {
+   "title": "AI-generated image rekindles rumours of Marcos's poor health",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjlURnpoNXJGNHhDVVZMbmpmQnEyZFFRTWI5SFhrTFJXMHg2UVZqNE1VQTdoNjJ4X051TFhOaW40dTJkS09YY2hna0VfeTZ2a055ZDh6ajIyZGZQRzhGdTBvRDBGWGtDMnFyZExsQmcteHVkajVGWHRLT292ZDhweWtqY3Jxb2MxcWNqMndIbWFiRmdYeXR5dw",
+   "source": "Yahoo",
+   "published": "2026-12-31T09:19:40Z",
+   "summary": ""
+  },
+  {
    "title": "World gears up to usher in 2027 after a year of war, climate disasters and AI fears",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFpjRE9qQ2Q1d3NFYUNkc3NZbUxGNUU0NjJSWHFtY0txa0tDdUhCRTJKNDF2VTdZT0hteHNiQ1loRGgxak05Unpmcm9lRG5aUjJoS3BoSkNVSloxMjRIQWhGSlZKN0tGbU5JM053eGVmdXBtN0tMNkhPaXpFZ0llMjM3Ti1McXp2UUltcE9aRENlaTJwWF9QOURlTmg2bUFsU1J0b012X29INjlFZzk2LVV6NA",
    "source": "Times of Israel",
@@ -825,17 +828,24 @@
    "summary": ""
   },
   {
-   "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T08:14:07Z",
-   "summary": ""
-  },
-  {
    "title": "AlfieHoldingsLimited Launches Alfie CrossSignal: AI Model Comparison Framework for Financial Market Analysis",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnVlQWszbGFYY1pEdEg3ekZKc2RqbDhPYlJIenE5NEVXSHlwRkd6ckNjYVR2TlRpakh2aWJwQ3FWUGlRQ0hiQ3JZNEYzcXcxM1NJUDltdnkxTzBpT0ZTaUw3LTZfZXV2OEJDWHhXQW1YME10MlU4UEUxUjlyU0RSTTJlazJfU3dadDA3bGd0WE8zSldMUWRvUmxLQXQ",
    "source": "Yahoo Finance",
    "published": "2026-12-31T06:41:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T06:13:21Z",
+   "summary": ""
+  },
+  {
+   "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-31T05:10:21Z",
    "summary": ""
   },
   {
@@ -886,21 +896,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn",
    "source": "CNN",
    "published": "2026-12-31T00:40:00Z",
-   "summary": ""
-  },
-  {
-   "title": "IRGC-linked Tasnim shares AI-generated video of Trump assassination as revenge for Soleimani",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919882",
-   "source": "Jerusalem Post",
-   "published": "2026-12-30T23:14:11Z",
-   "summary": "The video, seen by The Jerusalem Post, showed an AI-generated Trump spotting a figure all in black in various places, on a golf course, outside his bedroom window at night, and in the Oval Office.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753071"
-  },
-  {
-   "title": "Anthropic scrambles to win back trust after Claude app test",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-30T23:17:00Z",
    "summary": ""
   }
  ],
@@ -1506,11 +1501,10 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-31T09:27:20Z",
+ "hazardsAt": "2026-12-31T09:43:12Z",
  "warnings": [],
- "checked": "2026-12-31T09:27:20Z",
+ "checked": "2026-12-31T09:43:12Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
