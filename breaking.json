@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:53:20Z",
+ "updated": "2026-12-31T17:54:24Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -112,8 +112,18 @@
    "also": [
     "AP News",
     "CBS News",
-    "BBC News",
     "CBC News"
+   ]
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "published": "2026-12-31T17:53:40Z",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+   "also": [
+    "ABC News"
    ]
   },
   {
@@ -170,14 +180,6 @@
    "published": "2026-12-31T14:15:15Z",
    "summary": "Pakistan's military says security forces have killed 22 terrorists in a series of raids in the country’s northwest",
    "image": "https://s.abcnews.com/images/International/wirestory_7db8ef6b3c3f0719b93ab6a0ef6d59f8_16x9_1600.jpg"
-  },
-  {
-   "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-   "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
-   "source": "ABC News",
-   "published": "2026-12-31T13:22:16Z",
-   "summary": "An avalanche has buried a remote village in Indian-controlled Kashmir, killing at least 65 people",
-   "image": "https://s.abcnews.com/images/International/wirestory_ee2e7bd2c5f334c38507dff66905db9a_16x9_1600.jpg"
   },
   {
    "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
@@ -677,10 +679,11 @@
   },
   {
    "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4",
-   "source": "AP News",
-   "published": "2026-12-30T05:00:00Z",
-   "summary": ""
+   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
+   "source": "ABC News",
+   "published": "2026-12-30T06:52:00Z",
+   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
+   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
   },
   {
    "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
@@ -1508,9 +1511,9 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T17:53:20Z",
+ "hazardsAt": "2026-12-31T17:54:24Z",
  "warnings": [],
- "checked": "2026-12-31T17:53:20Z",
+ "checked": "2026-12-31T17:54:24Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
