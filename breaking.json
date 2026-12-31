@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:07:35Z",
+ "updated": "2026-12-31T03:23:22Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -71,13 +71,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2585,w_3877/750911"
   },
   {
-   "title": "Netanyahu won’t leave the PM’s residence, so the PM is moving in next door",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjVRTmxRaHlqQ0lyVzF4SlZfb2tWazAtN2ZiTjNCR2w4MGNockYweFpISWttTlZKTW1TdEwweVZrdHdwZllhM2V1RkhzUEFBQk5lemxRWHlpZjFwcUZCY3lzMDRCTUpnT1pYS2FnZ3hpYVZMeFkzbndNQ2g2eENhVnR5bUV3aHY1S04yVDVvYzF2akc0Yi1NX1FoREtmbUxtUVhMTENFMVRHcEVCbFU4",
-   "source": "Times of Israel",
-   "published": "2026-12-30T20:58:00Z",
-   "summary": ""
-  },
-  {
    "title": "Israel detains Palestinian-American Hatem Mohtaseb on suspicion of being member of PFLP - report",
    "url": "https://www.jpost.com/israel-news/article-919875",
    "source": "Jerusalem Post",
@@ -92,6 +85,14 @@
    "published": "2026-12-30T19:10:53Z",
    "summary": "The meeting comes a day after US Vice President JD Vance met with National Security Council Head Nitzan Alon, and four days before Democrats take control of both chambers of Congress.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+  },
+  {
+   "title": "Ra'am's Abbas warns of action over exclusion from gov't, as Likud alleges hidden deals",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919870",
+   "source": "Jerusalem Post",
+   "published": "2026-12-30T18:46:06Z",
+   "summary": "Abbas had said in closed-door conversations that if there is no change in Eisenkot's approach toward Ra'am and its partnership in the coalition within a month, the party will not remain passive.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746717"
   }
  ],
  "world": [
@@ -102,6 +103,14 @@
    "published": "2026-12-31T00:56:20Z",
    "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg"
+  },
+  {
+   "title": "Critical infrastructure will be attacked in 2027, AI exec warns",
+   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+   "source": "Sky News",
+   "published": "2026-12-31T03:14:00Z",
+   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
+   "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
   },
   {
    "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
@@ -117,7 +126,10 @@
    "source": "BBC News",
    "published": "2026-12-31T02:19:56Z",
    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -128,26 +140,19 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
   },
   {
+   "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3",
+   "source": "AP News",
+   "published": "2026-12-31T02:20:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
    "published": "2026-12-31T00:55:08Z",
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg"
-  },
-  {
-   "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB",
-   "source": "CNN",
-   "published": "2026-12-31T01:34:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Pro Picks: Bears will beat the Lions to win the NFC North title",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3pDV3Mxa0stdUVaR3k2ZFlSczYwVWRHdVV6ZklhRFA0RzZqRFVxLV83djdHdDRHeVU3T3o4VUdlbDJDVlVvYjA0Y3J1dWhhMnFYNkdJM01yX1R5anlrVlpENEJBb19wSm5PUjlISndUblB4TDQ2QnBIOW91RmJqbmZmR3BnWHV4TGc",
-   "source": "AP News",
-   "published": "2026-12-31T01:28:00Z",
-   "summary": ""
   },
   {
    "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
@@ -302,6 +307,13 @@
    "summary": ""
   },
   {
+   "title": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGcxTGdPcHhCNDY4NU12bk1yOERyblFTUkx5LVg4dTRROFN0cTV4ajJMNjk4dXVXdDQxaU9YdkotaXdwdklaSEpkZnJsWkYyUEZNSEFjemNJN0dnejRPbTMzRHZfeXRYVE13bl9Cd18yOC0zWThldUszV0VLa0tWLW9uTkx6dGs",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T03:04:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
    "url": "https://www.jpost.com/international/article-919885",
    "source": "Jerusalem Post",
@@ -372,13 +384,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFBBSW5MSGd4LThNTFRmbGRESDlsckZCeUp4ODZieUF3eS1Qcm5odUNmNkxUUV8zYU1lTTJzMERmMW51RXBJcm1vZ096NnNyb1Nhbmx4dzBJTHNWTmdRejkxSk1wbjVGdFV6N3N5bE53TGJXX2htSkNCLW1IQ1hQS2FmVzN3bTRnenBocWg1alN4U3Z0NDlOSHVyVW1SbTh1bGZTR0FDVmZfR1Yt0gGyAUFVX3lxTFBLODN1Q2xfdU96aExfQ3R2Z0ZpdXpaYXIwZDRVMVd2VWU4WGJPbFl1S2pOMTVCRWNaU0U1NXlBTTV5a0NJM1E0VHZEaVYxMm5kTDRzRjlEM3lZcHFQcURWSFluSy0zdDAwUnNuc2hkeTZsUmQteWRTZEJDeGhoYnZLc2JvX0V2NHhiaUlTMTdobmxPQnhVbFE4N19iS3JRSG5BNzYwdE8xYnpvMWZwdHJwbEE",
    "source": "Al Arabiya",
    "published": "2026-12-30T13:29:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Iraq reports progress in talks to rein in powerful Iran-backed militia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGVqRnAzY2lhcFFITjRxeFEyU1lIdTFZNXdsWVAxT2JCS3gxdC1kWnhhcll5aXRHNU8zdDRlN0tLRUVfV3VXR0wxQWNSdzl5QXpsZ2l2ZkVzeDc3TU1yYnRVbkhBQjF5Z0h0V19YTWtOeDBvc19TbDBnR2sxZUdXNzlFQ3loUTBzci1maW1yaWlpcW1nWWNDMEo3Rkl6b1MzdnFON29IZHVQNVU",
-   "source": "NBC News",
-   "published": "2026-12-30T12:22:22Z",
    "summary": ""
   }
  ],
@@ -509,9 +514,15 @@
    "summary": "Trump and his aides have justified Monday’s air strikes against Cuban military facilities by arguing that the country’s drone program posed a danger to the United States and especially Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062",
    "also": [
-    "Yahoo",
-    "Yahoo News"
+    "Yahoo"
    ]
+  },
+  {
+   "title": "Matt Whitlock: We don’t want Cuba to disrupt commerce in the region",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBITkUwckFvbFQtNUlad3NqZVpONHhjams2RzdVZURLeXdsZXhKRzNCTklYcHJTeFQyTkNVRmM4WmZHemJzOW5LUEowaTc5REtGVkpkZ3NiVUlpYXhJSC1ManBUNjRMQm8xTFpPMG9YQzFUX2RxdGRSVHhuUWdKdw",
+   "source": "Yahoo",
+   "published": "2026-12-31T01:08:00Z",
+   "summary": ""
   },
   {
    "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
@@ -557,14 +568,6 @@
    "published": "2026-12-30T18:49:24Z",
    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-  },
-  {
-   "title": "African states condemn US strikes on Cuba",
-   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
-   "source": "DW",
-   "published": "2026-12-30T13:29:00Z",
-   "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-   "image": "https://static.dw.com/image/80320482_6.jpg"
   }
  ],
  "g7": [
@@ -665,14 +668,6 @@
    "published": "2026-12-30T10:41:35Z",
    "summary": "Prime Minister Gadi Eisenkot's office called an Al-Arabiya report that he would agree to a partial withdrawal from Syria 'a lie,' after he confirmed last week that Israel agreed to US dialogue.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/752965"
-  },
-  {
-   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "source": "ABC News",
-   "published": "2026-12-30T06:52:00Z",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
   },
   {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
@@ -805,11 +800,12 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
   },
   {
-   "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX0tKUldCS0VYMkdWSEYwWDdsTktXaUhtTGc4SmRVVWQ5NWpSN3VTRlp3d2hUSlBZTXRfdnRZWHlYdHlyZTRTekRjMW01RWVzVnItQmh6Q1BCMWtMX1lUXzZhMkxRZElYZ3JmakF3LTBMMTdvWnZzRWxUUnB2SFJ6c1A4eFpIdw",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-31T02:18:00Z",
-   "summary": "",
+   "title": "Critical infrastructure will be attacked in 2027, AI exec warns",
+   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+   "source": "Sky News",
+   "published": "2026-12-31T03:14:00Z",
+   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
+   "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309",
    "also": [
     "Al Arabiya"
    ]
@@ -824,8 +820,8 @@
   },
   {
    "title": "AI advances could weaken internet encryption, US agencies warn",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0VvcUg4Mno3M3NTbGNpOXJtRi1pTkgxNFhXc1QyNkNfOVhKOE9EdXBESmd0bjNjX1B1ODVjZ1FkVmlhLS1COUtGeFp6aGNoYlVZc1QzUVpJc045OWhvOW1ieU9zVGxVWmx0X2F2SVdzWWtnbGlyejFpNmlyTmtrMGNpcFF0QjZKX25FZ0g0aUg",
-   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn",
+   "source": "CNN",
    "published": "2026-12-31T00:40:00Z",
    "summary": ""
   },
@@ -853,6 +849,13 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-trump-vance-rubio-ch-1545-578d61.jpg"
   },
   {
+   "title": "TN looks to AI use to help lower state spending",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVVZHbzBOeG5hWFJvb2V5OVJpM0tlcWVHNUI0aWo5VVk5X1d5Y1VNdF95cUFoUGlMdGtyRl8zOThhc1M5Vmw4NkFGSW1idkxMekdOREkyOWwtZUR2QzY1blUyZWdydGxWZG8xX05UM01tU1lXSXJwUnJBdw",
+   "source": "Yahoo",
+   "published": "2026-12-30T21:33:48Z",
+   "summary": ""
+  },
+  {
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVkVnNXlCX0x5VnlSd3lkUzJQVEkwbWJpWjFLb2I0RXh0c3owa0pqUWxOME5QVGZjVmYtWnFFalJaVGI0Z0dGdHpsRk4",
    "source": "Yahoo Finance",
@@ -870,29 +873,6 @@
     "AP News",
     "Times of Israel",
     "Sky News"
-   ]
-  },
-  {
-   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc",
-   "source": "Yahoo Finance",
-   "published": "2026-12-30T18:50:59Z",
-   "summary": "",
-   "also": [
-    "Yahoo! Finance Canada"
-   ]
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "source": "BBC News",
-   "published": "2026-12-30T15:32:19Z",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "also": [
-    "NBC News",
-    "AP News",
-    "CNN"
    ]
   }
  ],
@@ -1511,9 +1491,9 @@
    "source": "Al Arabiya (live)"
   }
  ],
- "hazardsAt": "2026-12-31T03:07:35Z",
+ "hazardsAt": "2026-12-31T03:23:22Z",
  "warnings": [],
- "checked": "2026-12-31T03:07:35Z",
+ "checked": "2026-12-31T03:23:22Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
