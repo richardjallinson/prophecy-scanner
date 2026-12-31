@@ -1,38 +1,48 @@
 {
- "at": "2026-12-31T11:52:03Z",
+ "at": "2026-12-31T23:53:11Z",
  "tabs": {
-  "israel": "Eisenkot has called in the security cabinet while Washington weighs new strikes on Iran. One report says Israel is planning a campaign to back an American blockade; it is unconfirmed. A government only weeks old is already readying for war.",
-  "world": "",
+  "israel": "Netanyahu, now out of office, says he told Trump his read of Sharaa was completely mistaken and refused a US call to leave Syria. Washington wants a deal with Damascus. The new government has not yet said how far it will bend.",
+  "world": "Washington has raised its tariff on Canadian cars to 35%. Canada is among the horns watched in Daniel 7:8, but tariffs are pressure, not subjugation.",
   "trump": "",
-  "iran": "Iran's foreign minister says his forces are locked and loaded if America strikes again. Daniel 8:4 saw Persia as a ram \"pushing westward, and northward, and southward\" until a stronger power came against it.",
+  "iran": "Explosions were reported near the airport at Bandar Abbas, and Iranian officials deny any attack. The report is unconfirmed. It comes as Washington weighs fresh strikes on Iran.",
   "saudi": "",
-  "temple": "",
-  "ruchina": "Russia and Ukraine swapped hundreds more prisoners, and the new year truce appears to be holding. A pause set by the calendar is not a settlement of the war.",
-  "ai": "Musk disputes a New York Times report that Grok was trained on a rival company's AI, and SpaceX shares came under pressure. Revelation 13:15 speaks of power \"to give life unto the image of the beast\".",
-  "cuba": "",
+  "temple": "A red heifer brought from Texas is now pregnant in Israel. A calf is not a temple, and nothing here touches the Mount. Revelation 11:1 still needs a temple to measure.",
+  "ruchina": "",
+  "ai": "Six frontier AI labs faced a year-end deadline to bring in outside safety auditors. The White House accord behind it is voluntary, with no law to enforce it.",
+  "cuba": "Trump says he was told Cuban drones could hit his Florida estate. Netanyahu denies knowing of any such threat. Strikes and warnings are not yet one who \"went forth conquering\" (Revelation 6:2).",
   "g7": "",
   "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919912"
+   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria"
   },
   "iran": {
-   "title": "'Locked and loaded to confront aggression': Araghchi warns US against striking Iran",
+   "title": "Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack - report",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919928"
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
   },
-  "ruchina": {
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+  "world": {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+  },
+  "temple": {
+   "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/judaism/article-919974"
   },
   "ai": {
-   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html"
+   "title": "AI labs agree to hire external safety auditors by 31 December",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+  },
+  "cuba": {
+   "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+   "source": "Sky News",
+   "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984"
   }
  }
 }
