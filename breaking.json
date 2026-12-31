@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:36:48Z",
+ "updated": "2026-12-31T07:52:39Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -8,6 +8,14 @@
    "published": "2026-12-30T16:02:31Z",
    "summary": "Opposition leader Netanyahu accused Prime Minister Eisenkot and Liberman of lying to voters by forming a government that relies on a non-Jewish majority.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3696,w_5541/753026"
+  },
+  {
+   "title": "Khamenei's longtime adviser at center of secret Iranian probe into possible espionage - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919906",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T07:36:13Z",
+   "summary": "Ten months after Khamenei's assassination, Iran is secretly investigating whether longtime adviser Ali Shamkhani was working for foreign intelligence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3829,w_5500/749614"
   },
   {
    "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report",
@@ -82,16 +90,8 @@
    "title": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWlQRllDQkFnZE9EbjZ3bXhmY1piOGpmdF9ta3NmUDlRNmFvY0tZQmhKYzUwWXluc0NFaVpXYXVfdjlGR1E3amdZSWhJSlA0SW9jaUR6UGRmYS16TV9TT1dNazBWRm5xRnVOS3FSWWtUV1h3T3JjeXlnWVMtd20zbFdGLW1MOWlpQTZNRVhBaWlEZnkxZm1MTkprczVKNzR5UEhHZ25KNk1Kek9pRGFQYzh3",
    "source": "Times of Israel",
-   "published": "2026-12-31T03:50:48Z",
+   "published": "2026-12-31T04:31:36Z",
    "summary": ""
-  },
-  {
-   "title": "CIA assessment found Cuban drones could not reach continental US despite Trump claims - report",
-   "url": "https://www.jpost.com/international/article-919886",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T01:59:10Z",
-   "summary": "CIA intelligence reportedly indicated that Cuba's drones were intended to defend against a potential US invasion rather than carry out attacks on American soil.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752590"
   },
   {
    "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
@@ -306,6 +306,14 @@
    "summary": ""
   },
   {
+   "title": "Khamenei's longtime adviser at center of secret Iranian probe into possible espionage - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919906",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T07:36:13Z",
+   "summary": "Ten months after Khamenei's assassination, Iran is secretly investigating whether longtime adviser Ali Shamkhani was working for foreign intelligence.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3829,w_5500/749614"
+  },
+  {
    "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919895",
    "source": "Jerusalem Post",
@@ -336,18 +344,10 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
   },
   {
-   "title": "Trump 'seriously considering' resuming military action against Iran, source tells 'Post'",
-   "url": "https://www.jpost.com/international/article-919889",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T04:02:13Z",
-   "summary": "The high-level meeting at Mar-a-Lago followed talks between JD Vance and Nitzan Alon. Washington is weighing its next move as Democrats prepare to assume control of Congress.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752585"
-  },
-  {
    "title": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWlQRllDQkFnZE9EbjZ3bXhmY1piOGpmdF9ta3NmUDlRNmFvY0tZQmhKYzUwWXluc0NFaVpXYXVfdjlGR1E3amdZSWhJSlA0SW9jaUR6UGRmYS16TV9TT1dNazBWRm5xRnVOS3FSWWtUV1h3T3JjeXlnWVMtd20zbFdGLW1MOWlpQTZNRVhBaWlEZnkxZm1MTkprczVKNzR5UEhHZ25KNk1Kek9pRGFQYzh3",
    "source": "Times of Israel",
-   "published": "2026-12-31T03:50:48Z",
+   "published": "2026-12-31T04:31:36Z",
    "summary": ""
   },
   {
@@ -380,11 +380,14 @@
    "summary": ""
   },
   {
-   "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzF5TVVRWjdJc3prMWdodU1UZDZsMWMyYmI2X0JOejVpUVc1cWZRQmx6WUFkTGVaaUl3SjhUY1hpR0NnZ1dLcExsTFJ6UmJBZzRCU3A3S3pKcHcwb0ltSzZYekFZUGtXb05FckxqWEx6M0k0N3c5aC1BemN3Ylh3cVU2T0g5TlU",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-30T22:17:00Z",
-   "summary": ""
+   "title": "Trump holds Cabinet-level meeting to weigh restarting Iran strikes",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96RTFlTjViSHRzY2JVWm5raWZ2aWp6cFJBVE9ybUw3a3FzQWM3QW0tWkw0OGhHXzNxemZJa0p1WUtHYzNXTmRWSXpKMEN3UkRLSTd5cFFBTHFZYUpyZEN3M0J4Rml0aTNkUllXbGQ3dHJyTG5jT1QySDd1WHZnQkU",
+   "source": "Yahoo News",
+   "published": "2026-12-30T22:09:19Z",
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   }
  ],
  "saudi": [
@@ -472,6 +475,17 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
   },
   {
+   "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
+   "url": "https://www.jpost.com/international/article-919885",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T00:57:43Z",
+   "summary": "Trump and his aides have justified Monday’s air strikes against Cuban military facilities by arguing that the country’s drone program posed a danger to the United States and especially Florida.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075",
+   "also": [
+    "Al Arabiya"
+   ]
+  },
+  {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
    "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
    "source": "CBS News",
@@ -527,14 +541,6 @@
    "also": [
     "Yahoo"
    ]
-  },
-  {
-   "title": "CIA assessment found Cuban drones could not reach continental US despite Trump claims - report",
-   "url": "https://www.jpost.com/international/article-919886",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T01:59:10Z",
-   "summary": "CIA intelligence reportedly indicated that Cuba's drones were intended to defend against a potential US invasion rather than carry out attacks on American soil.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752590"
   },
   {
    "title": "Matt Whitlock: We don’t want Cuba to disrupt commerce in the region",
@@ -696,13 +702,6 @@
    "published": "2026-12-29T20:01:21Z",
    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg"
-  },
-  {
-   "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
-   "source": "CNN",
-   "published": "2026-12-28T05:01:24Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -814,6 +813,13 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
   },
   {
+   "title": "AlfieHoldingsLimited Launches Alfie CrossSignal: AI Model Comparison Framework for Financial Market Analysis",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWg5LWYtN1hMVmZubE5qX0c5REoxelB4S2d0ajhYLTI2dXZCdGxBNEpVeWFadXFjbkdDSUlsVHdrOXFpZHBmd0owZkYwNzAtWUc0eVBobE1LajBFMERoZXRkTmtkWEVpYmtMZFJMZnRpNjg4Q3pXaG5TZ25XM3g3Q3U0LTB4QmZDcnhxR1NrZkRDYlpNaGk3TzNiM18zVEEy",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-31T06:41:00Z",
+   "summary": ""
+  },
+  {
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
    "source": "Yahoo! Finance Canada",
@@ -884,14 +890,6 @@
    "source": "Yahoo",
    "published": "2026-12-30T23:01:26Z",
    "summary": ""
-  },
-  {
-   "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
-   "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
-   "source": "NBC News",
-   "published": "2026-12-30T22:00:40Z",
-   "summary": "8 big storylines that will shape the new year in Washington and beyond.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-trump-vance-rubio-ch-1545-578d61.jpg"
   },
   {
    "title": "A look at how artificial intelligence evolved in 2026: The Year 2026",
@@ -1503,9 +1501,9 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-31T07:36:48Z",
+ "hazardsAt": "2026-12-31T07:52:39Z",
  "warnings": [],
- "checked": "2026-12-31T07:36:48Z",
+ "checked": "2026-12-31T07:52:39Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
