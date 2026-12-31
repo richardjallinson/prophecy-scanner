@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:24:17Z",
+ "updated": "2026-12-31T08:40:03Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -32,14 +32,6 @@
    "published": "2026-12-31T06:48:12Z",
    "summary": "A New York Times investigation documented at least 775 civilian deaths in Iran, with the IDF acknowledging that some casualty estimates were too low.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/719779"
-  },
-  {
-   "title": "Year in review 2026: War, investment, and global demand",
-   "url": "https://www.jpost.com/defense-and-tech/article-919898",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T06:47:56Z",
-   "summary": "The wars of 2026 did more than reshape the security landscape. They accelerated a global defense tech boom and created new markets for military innovation",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/712776"
   },
   {
    "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
@@ -100,6 +92,14 @@
    "source": "Times of Israel",
    "published": "2026-12-31T04:31:36Z",
    "summary": ""
+  },
+  {
+   "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
+   "url": "https://www.jpost.com/international/article-919885",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T00:57:43Z",
+   "summary": "Trump and his aides have justified Monday’s air strikes against Cuban military facilities by arguing that the country’s drone program posed a danger to the United States and especially Florida.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075"
   }
  ],
  "world": [
@@ -112,28 +112,35 @@
    "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg"
   },
   {
+   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+   "source": "BBC News",
+   "published": "2026-12-31T08:35:33Z",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
+  },
+  {
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
    "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
    "source": "ABC News",
-   "published": "2026-12-31T08:05:44Z",
+   "published": "2026-12-31T08:34:16Z",
    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
    "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg"
   },
   {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
    "source": "BBC News",
-   "published": "2026-12-31T07:20:23Z",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+   "published": "2026-12-31T08:27:19Z",
+   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
   },
   {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "source": "BBC News",
-   "published": "2026-12-31T06:49:42Z",
-   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+   "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3",
+   "source": "AP News",
+   "published": "2026-12-31T06:20:00Z",
+   "summary": ""
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -150,13 +157,6 @@
    "published": "2026-12-31T04:41:00Z",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
-  },
-  {
-   "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnZBcGxhRFA0QTA3SG9LUFcxUGlfWU9wajFweE1KOWIwdnpLRmt2SHk5REU3Y0VOZ1NPdnlKbG1sRWVvXzNHbWQwRlRMTWdzdkZzeGRyUE5LNU1FZFRIWC0tY0xUeHFmWnJUc3JuZ3VnTlBtUGZBTU00Ykl1eXd0N3pfYzFBMi1ROXZrRHNVb1ZzZnFLRDd1UDF3",
-   "source": "AP News",
-   "published": "2026-12-31T05:08:57Z",
-   "summary": ""
   },
   {
    "title": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones",
@@ -325,6 +325,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3829,w_5500/749614"
   },
   {
+   "title": "Iran more prepared for war than ever before: Foreign minister",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0FNVHVJSmluVEZsbDhteEVjT2p3SmVhOWJLcjJJRlpIUE9EekNLZjFNQ1hOY3ZqODdFbnh3TWF1enlpYTNGbk9WVEx3OGtSSnBvSkRpT09qcXU2SjdlY3VPWG1MTTV3SGVXZ0FoUUFqRzZWSFowaGFySFBobTJQY0hxTFl3alQtM3V4aTZyU3pVOWRtdHVHbUhNRDNwZGwtd094WDU4T3JabExXUGlkYXJMOW9yckxOU3fSAb8BQVVfeXFMT05kZkRKNHpRczNMMlJYcTJfSFFCQVFobVhBNXRyWEU3NE1nMXhLYTdBNWpwbXZHSlhzS1EyYjlQYmpkUVJ0Z0tsM3BzcER4R0MwX1B0WDhDSjlTS1BxRm5MWk1DMmZhby1uOTczZDBkNTJaeUlZb2tWQWNTRXJtVUFTZldHV0lIYnNqS2hsSTF4eDBLQms3djZWSjdndEtmWUtqeUhBSHJ0OGc0WE0tQzYtTC05bWtqTUFfeVQyaGM",
+   "source": "Al Arabiya",
+   "published": "2026-12-31T08:03:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump seriously considering renewed strikes on Iran: Report",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmhqNXBvRWFLMm5mbWhpMG9CYUN6a0NsN1RDS0h5V29jbnRBRjgyWERway1RU1ZsTFVCaHdJVTJBNkN0QmQ0T1pqUUZnc1NfbG1ielhxUWVBMlduY1lMZVJyLWs2UTFuX19zeVlHTlFaVDFwZmszdVhEai1aYWVhZ0Q3WmtVTVFLeWdtN3FGZVBuZEtveUNrb2hXYTZTQjhnRUY5TUU3dDhOc090aDZKY2RMUlNMZTTSAbwBQVVfeXFMT0t6WHlweEhMenZJZTk5clNWVWFVbVcwQi10MkRFWVFfODluTlhpaFpuTTdWTnk2WVFjMEw5b1ltUExYb2ZOeGNJTm1TV0djWGpuM0dvSF9VZDhWTmFCb28wVE0wR0EzSUh2aFlFYXhxdDYxdXliWnBZRGxOc2U5MzJKN2J0MXBZX2NkMjYzVHdfLVJWc1liTWx1Z1dtN2liWEE1N0V3MmdaM0pLMHc5NXhRZXJKblpIaE1OY1M",
    "source": "Al Arabiya",
@@ -373,13 +380,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOG5aR3d2dUZkbHVqbHM0eEdpeHNBVWFFQng5SkNUd3FlTHJXMFRTVVFFWTM5ckJpOTd5QWU0S3FZZEVGQkNIRkZkSjNCWjdXSEJXNF93RnZPRmdDRjY1QVRCdmxmY3VSRHZJV1JHdTlVaDUzY21hOTdOOVV2ZUNoTl9CWV9YbWFGcTY5bmhDSVNxMUZsMFFR",
    "source": "Arab News",
    "published": "2026-12-30T22:59:21Z",
-   "summary": ""
-  },
-  {
-   "title": "Iran live updates: Trump expected to hold high-level nat'l security meeting on Iran",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0",
-   "source": "Yahoo",
-   "published": "2026-12-30T21:44:09Z",
    "summary": ""
   }
  ],
@@ -466,6 +466,14 @@
    "published": "2026-12-30T22:14:34Z",
    "summary": "Trump says the US strikes on Cuba hit its main drone development and storage site, CBS News reports.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
+  },
+  {
+   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+   "source": "BBC News",
+   "published": "2026-12-31T08:35:33Z",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
    "title": "Trump was briefed on Israeli intelligence suggesting Cuba received Iranian drones, sources say",
@@ -557,14 +565,6 @@
    "published": "2026-12-30T21:30:25Z",
    "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
    "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-   "source": "BBC News",
-   "published": "2026-12-30T18:49:24Z",
-   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
   }
  ],
  "g7": [
@@ -668,14 +668,11 @@
    "summary": ""
   },
   {
-   "title": "Turkey removes Russian air defense systems from country",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzBVOGViam0xdmg1TVVlQ3JwY1B0TnZEZEVzbW5zN3luN2lMU1JURkwyc0lVWVBtbFdJemFzR213VzZnNHUtNF9kMDN2TlNWR0Q2R0tqNFBaNnRkaTNyWnFYY2s1ejVUaHJPWEg4R3gtRU1MNVZlaWg3TnFWanBKU1RwdFBuNmtHNWVFeXNlVDlabkZ6VlpGVm41V0MyZHRpa1Q0MlpXdnBQQ0VtM2J2b0cwZ9IBuAFBVV95cUxQZEZ4S2NhVE5CQVhRakpNcUs3cWhUbHIzVkMtRk0zcEZJaExuTGlPZFMyU29KVy0yMkRXVlYwbTdncVhHX3BrcDhaT0VReU5EOWUxQ2VsSFJiQ1dsRjhFMjNvWUtDZTQ5M2ZqUzhCT2dYUHNmY19faGdMYjIxVlZvUFNtdU1NdmRteGdOQkk3MmpfMVVmNU9BYUFZeHB0QnZCMlI4TmRNZ1RORzNscU1Ucnk3X2JyR2Qy",
-   "source": "Al Arabiya",
-   "published": "2026-12-30T12:11:00Z",
-   "summary": "",
-   "also": [
-    "Arab News"
-   ]
+   "title": "Turkiye removes Russian air defense systems from country",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFIzMDNoWVBjbElEdEEwNmFrYlJ2OXBneDVXSGF0YnEtUmh6ZC1jS2t1aEFoQmJGVVVUcHZIU241aWNoVHU0V3BSUTJFNHJEMHVlRXlvTUNfNTVWUnBVRTBzVHlwXzA4QVc3NEstRmNpSXk1MklhRXhDSWs2NDNHc3RnU3ROY0x2YWVaaURZNHNYS3pOSU01X0FrVkI3UHY3aGln",
+   "source": "Arab News",
+   "published": "2026-12-30T11:42:25Z",
+   "summary": ""
   },
   {
    "title": "Factbox-How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
@@ -727,7 +724,7 @@
    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
    "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
    "source": "ABC News",
-   "published": "2026-12-31T08:05:44Z",
+   "published": "2026-12-31T08:34:16Z",
    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
    "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg",
    "also": [
@@ -751,6 +748,13 @@
    "summary": ""
   },
   {
+   "title": "Pentagon says China aims to win Taiwan war even with US involvement",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0x5UzVkQVlTZERuNTBMaWx4bUkyemVqdHZrTVFXVVJ6OXBrMTA5MjJSVk1CcEctZ3ktX1RKakpVRUlLcFJRX1NWSGdQUVBBQ0JTd0V2MDBGQV8wQ0lzR0NCQ05ZMDJFNnIzd0Z5b3Q0bFJHeVBTMVdJNl9kRkx4SEVTVVB3blBQZU90UjN2SjlHdw",
+   "source": "Yahoo",
+   "published": "2026-12-31T02:21:00Z",
+   "summary": ""
+  },
+  {
    "title": "China factory activity remains in contraction for 3rd straight month in Dec",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2hVNks3THhoeEpZc05Ic1pTZ29TcEE0RXpzc0V1MklzNHgxanZsLUlneEU0Qm5VX1ByQ0xmdXc3VUZleVhVZ0QyWDJVdnBWa0dxTFZ6NTliRnozdDFvQVVUSFhNRDNRS2UwYi10amtTTEF2aXlVVGZ2STJkZFhrdGVaeF9uek9sUjg4cUdKMWJnUWNDZVE",
    "source": "Yahoo Finance Australia",
@@ -770,13 +774,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkFVYmIwWWVuLVhkNW9qWnhJNGhuT1RaWUFGd3QxUVBBSUx2TUJjSGVKVXpxclNjUjBOUWQ2RDlHWDdtUUZuWkFOdmtxeXlNR3JlMGM0cEJ1UHh2QWtDcy1kV3U0cTlmcGFrRW91d2ptY25QUElEam5kcjk5eE5pMHZaRl9VcEs5Q2tqeTNhQ1c",
    "source": "Yahoo",
    "published": "2026-12-31T00:11:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Nvidia Inspector Accused of Taking Bribes in $2.5 Billion China Chip Smuggling Scheme",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQW9RVko3QWhvT3FTTTRPS0EyUnJoY0Yyelo4N1VNMjBVY2l4bTFIWkk4aWFUMDhvS3NZVy13SjZyVnFJMV9zcUpSLUJidHZEaWJ4Y2h5YXl2Y190SUVwYTZLYWM2SWF0enNBdEJFTEpXcGpRZkRXbkhrbzZJbHdrVjRkVGhVWDNMNFhjLVhJZ1gxWnRxMWlF",
-   "source": "Yahoo",
-   "published": "2026-12-30T23:01:26Z",
    "summary": ""
   },
   {
@@ -821,7 +818,7 @@
    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T04:09:11Z",
+   "published": "2026-12-31T05:10:21Z",
    "summary": ""
   },
   {
@@ -1507,10 +1504,11 @@
    ]
   }
  ],
- "hazardsAt": "2026-12-31T08:24:17Z",
+ "hazardsAt": "2026-12-31T08:40:03Z",
  "warnings": [],
- "checked": "2026-12-31T08:24:17Z",
+ "checked": "2026-12-31T08:40:03Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
