@@ -429,6 +429,52 @@ for k, (rx, extra) in TOPICS.items():
                      max_days=30 if k in ("temple", "g7") else 7)
 LISTS = ("items", "world", "trump") + tuple(TOPICS)
 
+def _tkey(t):
+    """A headline without case or punctuation, to tell that two links carry the same story."""
+    return re.sub(r"\W+", " ", str(t or "").lower()).strip()
+
+# ---- the Temple Mount list is the longer record (set by Richard, Dec 31, 2026) ----
+# Temple stories are rare and the feeds drop them within a day or two, so stories already on the list stay for 30 days.
+def keep_temple(new, old, days=30):
+    cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)).isoformat(timespec="seconds").replace("+00:00", "Z")
+    have = {str(i.get("url") or "").rstrip("/").lower() for i in new} | {_tkey(i.get("title")) for i in new}
+    kept = list(new)
+    for i in old or []:
+        t = str(i.get("title") or "")
+        u = str(i.get("url") or "").rstrip("/").lower()
+        if not t or not u or str(i.get("published") or "") < cut or u in have or _tkey(t) in have:
+            continue
+        if not TOPICS["temple"][0].search(t) or NOT_TEMPLE.search(t):   # e.g. another story that a scan's comment led with
+            continue
+        have |= {u, _tkey(t)}
+        kept.append(i)
+    kept.sort(key=lambda x: str(x.get("published") or ""), reverse=True)
+    return limit_stories(kept)
+
+def temple_in_israel(items, temple, hours=24):
+    """Temple Mount news is Israel news too: each Temple story of the last day holds a place on the Israel list."""
+    cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=hours)).isoformat(timespec="seconds").replace("+00:00", "Z")
+    names = lambda i: {str(i.get("url") or "").rstrip("/").lower(), _tkey(i.get("title"))}
+    fresh = [i for i in temple if str(i.get("published") or "") >= cut][:4]
+    want = set().union(*[names(i) for i in fresh]) if fresh else set()
+    out_ = list(items)
+    for i in fresh:
+        if any(names(i) & names(j) for j in out_):
+            continue
+        if len(out_) >= KEEP:   # the oldest ordinary story makes room; the lead story is never the one to go
+            spare = [n for n in range(1, len(out_)) if not (names(out_[n]) & want)]
+            if not spare:
+                continue
+            out_.pop(min(spare, key=lambda n: str(out_[n].get("published") or "")))
+        at = next((n for n in range(1, len(out_)) if str(out_[n].get("published") or "") < str(i.get("published") or "")), len(out_))
+        out_.insert(at, dict(i))
+    return out_
+
+try:
+    out["temple"] = keep_temple(out["temple"], json.load(open("breaking.json")).get("temple"))
+except Exception as e:
+    print("temple record: %s" % e, file=sys.stderr)
+
 # ---- top story: the weightiest recent story with a picture leads each list (set by Richard, Dec 19, 2026) ----
 # The app and website show the first pictured story as the "Top story", so a feature piece that happens
 # to be newest is not allowed to lead. The rest of the list stays newest-first.
@@ -542,10 +588,6 @@ try:  # keep the old "updated" time when nothing changed, so the file only chang
         out["updated"] = old.get("updated", now)
 except Exception:
     pass
-def _tkey(t):
-    """A headline without case or punctuation, to tell that two links carry the same story."""
-    return re.sub(r"\W+", " ", str(t or "").lower()).strip()
-
 try:  # comments the scans write for each tab (comments.json); dropped when older than 30 hours
     c = json.load(open("comments.json"))
     at = datetime.datetime.fromisoformat(str(c.get("at", "")).replace("Z", "+00:00"))
@@ -586,6 +628,7 @@ try:  # comments the scans write for each tab (comments.json); dropped when olde
                     out[lk] = ([top] + rest)[:KEEP]
 except Exception:
     pass
+out["items"] = temple_in_israel(out.get("items") or [], out.get("temple") or [])   # after the comments, so nothing pushes it off again
 try:  # "this week so far" (week.json, rewritten by each morning scan); dropped when older than 8 days
     w = json.load(open("week.json"))
     at = datetime.datetime.fromisoformat(str(w.get("at", "")).replace("Z", "+00:00"))
