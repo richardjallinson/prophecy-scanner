@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:18:00Z",
+ "updated": "2026-12-31T11:33:46Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -104,6 +104,49 @@
  ],
  "world": [
   {
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "source": "BBC News",
+   "published": "2026-12-31T11:25:36Z",
+   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "also": [
+    "CBS News",
+    "NPR"
+   ]
+  },
+  {
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "source": "NPR",
+   "published": "2026-12-31T11:13:35Z",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+   "also": [
+    "CBS News",
+    "CBC News"
+   ]
+  },
+  {
+   "title": "Death toll from Serbia's factory blasts climbs to 21",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-factory-blasts-climbs-21-139277507",
+   "source": "ABC News",
+   "published": "2026-12-31T11:20:38Z",
+   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Serbia’s capital earlier this month has climbed to 21 after a victim died in the hospital",
+   "image": "https://s.abcnews.com/images/International/wirestory_d8fef24f0034c640d9f553c49fd47903_16x9_1600.jpg"
+  },
+  {
+   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "published": "2026-12-31T11:19:18Z",
+   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "also": [
+    "ABC News"
+   ]
+  },
+  {
    "title": "Bus crash in eastern Turkey kills 23, state media reports",
    "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855",
    "source": "CBC News",
@@ -112,52 +155,6 @@
    "image": "https://i.cbc.ca/ais/fe6bdf29-82c0-462a-810f-c6a531a2ad04,1798705175265/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C348%2C3712%2C2088%29%3B",
    "also": [
     "AP News"
-   ]
-  },
-  {
-   "title": "Death toll from Serbia's factory blasts climbs to 21",
-   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-factory-blasts-climbs-21-139277507",
-   "source": "ABC News",
-   "published": "2026-12-31T11:02:03Z",
-   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Serbia’s capital earlier this month has climbed to 21 after a victim died in the hospital",
-   "image": "https://s.abcnews.com/images/International/wirestory_d8fef24f0034c640d9f553c49fd47903_16x9_1600.jpg"
-  },
-  {
-   "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-   "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-   "source": "ABC News",
-   "published": "2026-12-31T10:59:13Z",
-   "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "image": "https://s.abcnews.com/images/International/wirestory_283c113ecd4ecff953b44a6fd2d1e8fc_16x9_1600.jpg"
-  },
-  {
-   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "published": "2026-12-31T10:56:55Z",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-   "also": [
-    "CBC News"
-   ]
-  },
-  {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-   "source": "BBC News",
-   "published": "2026-12-31T10:52:37Z",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "source": "NPR",
-   "published": "2026-12-31T09:56:52Z",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
-   "also": [
-    "CBS News"
    ]
   },
   {
@@ -192,20 +189,27 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-turkey-2-rs-20ae2d.jpg"
   },
   {
-   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
-   "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
-   "source": "CBS News",
-   "published": "2026-12-31T04:44:31Z",
-   "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png"
-  },
-  {
    "title": "Iran media broadcasts video that depicts Trump's assassination",
    "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
    "source": "Sky News",
    "published": "2026-12-31T04:41:00Z",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
+  },
+  {
+   "title": "Microsoft boss reveals his 15 AI predictions for next year",
+   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+   "source": "Sky News",
+   "published": "2026-12-31T03:14:00Z",
+   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
+   "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+  },
+  {
+   "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+   "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
+   "source": "DW",
+   "published": "2026-12-30T16:04:00Z",
+   "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?"
   }
  ],
  "trump": [
@@ -215,10 +219,7 @@
    "source": "NBC News",
    "published": "2026-12-31T10:00:00Z",
    "summary": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg",
-   "also": [
-    "CNN"
-   ]
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-Eisenhower-Executive-Office-vsb-2150-3cfb21.jpg"
   },
   {
    "title": "Trump's golf course, Lincoln Memorial makeover face NYE hearing",
@@ -268,6 +269,13 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Somalia-US-Trump-Remittances-vsb-2246-33205f.jpg"
   },
   {
+   "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE",
+   "source": "AP News",
+   "published": "2026-12-31T05:01:00Z",
+   "summary": ""
+  },
+  {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
    "source": "BBC News",
@@ -300,14 +308,6 @@
    "source": "NPR",
    "published": "2026-12-30T12:02:54Z",
    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba."
-  },
-  {
-   "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
-   "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
-   "source": "Sky News",
-   "published": "2026-12-28T03:07:00Z",
-   "summary": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba.",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-mexico_7442806.jpg?20261228034544"
   }
  ],
  "iran": [
@@ -527,10 +527,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMWFBMld6b3dNdTNJek02Wk1oeWVITVJBQU0tSWVGcllnSldOX1pSMGpscm9ycFZXQXF2MlBWQ1pFalRBSnFWYjgzSEdjLTRGbDkyOUgtUkVQUFI2Vlc3VFlQVHJtRjY2dVdsajJQYWpQakxwaHJBa3dHZ2tsVnFfQS1MQWVYcXBCZFoyQjZWOXY0ck5kUC10NGsxWGNueVJvUl9wTG9JbUlzR3VZLXB1M2RvNjQ4QWZCbFhHSnAwdHRfNnJhckhsZDM5ZTY2ZXRySElsXzZyc2VfMmNrNnZvT25Wd9IB6AFBVV95cUxQc3A4U0ZxVFRqbTAzbmtTeUxiRDBIMEo5Z1ZocHU2X2xBMm1vN0RfaXljY3VoWUJwOXNIZUZoMVIzeDA5blI0c19nNnRrVXZKRXRfUEljb21MQVA2RFZxZ055clltaTZxMk50WmFYWWQ0VVJZV094Vm9xenBmN3VrdWZmczJYY3RxZUJodWxYVkltRDBJR0lkVTA0UFF4dW1xMmlRZWp3Tmh0TGJVWVRlYWNJcE9EV3IyZmdVWk5rdDlndkRKRWlsbzJqY09JaC1BLW5SSVpKOWtEUjk2TDZlNHBKeE14NzA5",
    "source": "Al Arabiya",
    "published": "2026-12-31T07:26:00Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "summary": ""
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -576,12 +573,11 @@
    ]
   },
   {
-   "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
-   "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332",
-   "source": "CBC News",
-   "published": "2026-12-30T21:30:25Z",
-   "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
-   "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
+   "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkZCMFBlRldmUW91bmFMVnNDMUlacm9RMXF2NE1uckdhbnYxaDU4eWViOGQ4YlJwMGhVMWxrNjN4cUwwVUVTQjQ2NkVPMFpZSWlQRHp3bVJJeGtkeU1RU2thNkJJbUlDT1c3WEI4WXFDVXRpRUt4Tm55eHVtSndfa09QSWdrNVpCeGZQVg",
+   "source": "Yahoo",
+   "published": "2026-12-31T01:52:00Z",
+   "summary": ""
   }
  ],
  "g7": [
@@ -630,16 +626,34 @@
  ],
  "turkey": [
   {
-   "title": "Bus crash in eastern Turkey kills 23, state media reports",
-   "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855",
-   "source": "CBC News",
-   "published": "2026-12-31T11:05:56Z",
-   "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
-   "image": "https://i.cbc.ca/ais/fe6bdf29-82c0-462a-810f-c6a531a2ad04,1798705175265/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C348%2C3712%2C2088%29%3B",
+   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+   "source": "ABC News",
+   "published": "2026-12-31T11:14:14Z",
+   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
+   "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
    "also": [
-    "ABC News",
+    "CBC News",
     "AP News"
    ]
+  },
+  {
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+   "source": "BBC News",
+   "published": "2026-12-31T11:08:35Z",
+   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "Al Arabiya"
+   ]
+  },
+  {
+   "title": "Turkey wants US to end sanctions ‘as soon as possible’",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazI4b01NZFhLLU5Zby1xWGprZklkSzRVQ1VCNmtfQnVPei0yMFYtVDdUU3EyS0ItbmJTZnFpclZuaWxielJESmQtcmFCUjJRb1ZScnNEdmJDVU5ubUYyemNBWXJjblZ2ajZNTTYwNjh6Y25sQnFYd3hXbG5jRTBMSEFyREZZZ1JnYU5qMGxYQlBLX3hhelI3VmlmVlhzaUVXbExfc1Q0bkxkV0pzWFVJTdIBtgFBVV95cUxPU1hMbnBlUHRqRHhGYlRkVjhqNVNaNWNXckpDeGlOalZDSWFLcXBBUEo1T0kzb2RiTHc0b3hwT1NoNUVQNzNad2lXalB5QmdjMVd3dkxwbkN5MUJfWnlrNVgwbzRidEZoQ3VneF9udTZydWZZSklkTlVSczVkNVY3dnJFVGVQQW5MRG1sSV95TkpDQU1rYV9EX1JacERMMUYzOXVUOWUzcGY1NGxLRGcxdllWUGJYdw",
+   "source": "Al Arabiya",
+   "published": "2026-12-31T10:12:00Z",
+   "summary": ""
   },
   {
    "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
@@ -670,13 +684,6 @@
    ]
   },
   {
-   "title": "Giant Handala Balloon in Turkey Ahead of Palestine March",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFRKZkhmN2xfZmlkWkc5Z0dBSEtoUmFBUkZ4Q1BWUDMyR1NJTWFzTWVyeG8tZGc4bnZfQXA4V0w0SE92dS1FRHRzdFZkSl9Jb195M2RIUU1jd0NkMVZpb2VQcHZ0Uy1qZ0V5ektDaFhEckgxbHdlU2l5Z25Fa0V2Uk1PLTVCZmpVeEFEOTZhVzltX3dVX3pKTGtBZG5tUWFCRUI0dWRjNWpxbllsZXfSAbMBQVVfeXFMUEhpdjRRZndMd3hwaDczT1VMbVBIVDNXS09Hdnc5bGVaYmtvVjJqLUJxN3BuT0toTTQ4QVc2VzBnVDN6ZTlyUmc5RnV3QmdxMXo0c0tBT21ZSG9BdlhZTjBrQkVzNllLX3FDR3NMdHB2VDdHbXVGYTBCNHNQc19KdnlkaDZVY2FGMm0wSzhIQkotZVJSdkVrOUVlYzV1M2k1UU4wOFpRLXZ1emYxZUZ1NDZfSzg",
-   "source": "Al Arabiya",
-   "published": "2026-12-30T17:43:38Z",
-   "summary": ""
-  },
-  {
    "title": "Massive reconstruction project draws anger in Damascus",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa18xTVI5WERKdTYtMWlDX21rc3A2cGtNMEgyTnkyelVEMFBtZnlNanM1UFFweWl6ak9VQS1GT1NBeGl0LUxScnRueTNqZDNBeXY3Vzd2SzVaRklaOVRWcEl2NjAxOVBFWEpaZ0RhLVJQbGdtdEN3bkdLczVBXzZhYkVOUGViejZRaTl6QUJZcVZYdDRyV1lZTGN4d3V0XzU3",
    "source": "Arab News",
@@ -699,12 +706,12 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974"
   },
   {
-   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-   "source": "NPR",
-   "published": "2026-12-29T20:01:21Z",
-   "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg"
+   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
+   "source": "ABC News",
+   "published": "2026-12-30T06:52:00Z",
+   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
+   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
   },
   {
    "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
@@ -725,29 +732,17 @@
  ],
  "ruchina": [
   {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
    "source": "BBC News",
-   "published": "2026-12-31T06:49:42Z",
+   "published": "2026-12-31T11:25:36Z",
    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
    "also": [
-    "Times of Israel",
-    "Sky News"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "source": "NPR",
-   "published": "2026-12-31T09:56:52Z",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
-   "also": [
     "CBS News",
+    "NPR",
     "AP News",
-    "CBC News",
-    "NBC News"
+    "CBC News"
    ]
   },
   {
@@ -777,6 +772,17 @@
    "source": "CNN",
    "published": "2026-12-31T05:01:20Z",
    "summary": ""
+  },
+  {
+   "title": "New Year ceasefire between Russia and Ukraine takes effect",
+   "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+   "source": "Sky News",
+   "published": "2026-12-31T02:02:00Z",
+   "summary": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "China Says Climate Adaptation May Cost Over $500 Billion a Year",
@@ -845,13 +851,6 @@
    "summary": ""
   },
   {
-   "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T07:14:26Z",
-   "summary": ""
-  },
-  {
    "title": "AlfieHoldingsLimited Launches Alfie CrossSignal: AI Model Comparison Framework for Financial Market Analysis",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnVlQWszbGFYY1pEdEg3ekZKc2RqbDhPYlJIenE5NEVXSHlwRkd6ckNjYVR2TlRpakh2aWJwQ3FWUGlRQ0hiQ3JZNEYzcXcxM1NJUDltdnkxTzBpT0ZTaUw3LTZfZXV2OEJDWHhXQW1YME10MlU4UEUxUjlyU0RSTTJlazJfU3dadDA3bGd0WE8zSldMUWRvUmxLQXQ",
    "source": "Yahoo Finance",
@@ -863,10 +862,7 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-31T06:13:21Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "summary": ""
   },
   {
    "title": "Asia stocks ease on AI worries, Fed tightening outlook; annual gains intact",
@@ -895,6 +891,13 @@
    "also": [
     "Al Arabiya"
    ]
+  },
+  {
+   "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkZCMFBlRldmUW91bmFMVnNDMUlacm9RMXF2NE1uckdhbnYxaDU4eWViOGQ4YlJwMGhVMWxrNjN4cUwwVUVTQjQ2NkVPMFpZSWlQRHp3bVJJeGtkeU1RU2thNkJJbUlDT1c3WEI4WXFDVXRpRUt4Tm55eHVtSndfa09QSWdrNVpCeGZQVg",
+   "source": "Yahoo",
+   "published": "2026-12-31T01:52:00Z",
+   "summary": ""
   },
   {
    "title": "NSA urges some companies to upgrade encryption due to AI attacks",
@@ -1534,9 +1537,9 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T11:18:00Z",
+ "hazardsAt": "2026-12-31T11:33:46Z",
  "warnings": [],
- "checked": "2026-12-31T11:18:00Z",
+ "checked": "2026-12-31T11:33:46Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
