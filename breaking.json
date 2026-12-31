@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:26:17Z",
+ "updated": "2026-12-31T23:41:54Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -8,6 +8,21 @@
    "published": "2026-12-31T11:52:00Z",
    "summary": "Prime Minister Eisenkot convened the security cabinet as Washington weighs strikes. The Times of Israel cites a report that Israel is putting together a military campaign to support a US blockade on Iran; that report is unconfirmed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753029"
+  },
+  {
+   "title": "Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T23:36:00Z",
+   "summary": "Explosions were also reported in the Isfahan area, but Iranian sources denied that a strike had been carried out there.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177"
+  },
+  {
+   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkNodzRuOXdScEdWbjZoS1JYcl85MEQxN1hYSUtuYjlRX29KVHNMVlRoNFctY25JcnBEUERqV3pMZVozdzlmN2NHaVF5V2pWSlhWem00WVFLSmNMeUVYUUpRU2tUWW01ZUlXVWZGYzluSEZYVEJSWjJvOVFrMGZ1QUdibmd4cjF3dy1DNDBkU0lfSC1QRjZ0WFNHclZJMkZOSlppb3lVWEpyMlB1QWI0N1VrYTZpTHhqUlBYNjBMelU3elZxMUR4TXVYWnNQcWEwUElZSzNkXzVIYlBwVTBFRWdXVkNPR0hy",
+   "source": "Times of Israel",
+   "published": "2026-12-31T23:29:15Z",
+   "summary": ""
   },
   {
    "title": "Ex-Mossad chief: Our plan to topple Iran regime would have worked if implemented as intended",
@@ -69,20 +84,6 @@
    "summary": ""
   },
   {
-   "title": "Top Netanyahu aide claims US leak allowed Hamas leaders to survive 2025 Doha strike",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObE42eUZYb2xJVmtiWFFMUkp4R25SNDBZUUNMS20xN0RnUTNQY0ExcElib2RpdDZIeFhpRmNVZGJsekZ2Uk44T29jdHJNb2toQmI5V0FlX1Y2VkcxdkhaQWxWWVp0YzBia29iTGQwUDd2UWtEX2lPZlJzNWM4eXV3c1pELW1Ob2JpWndlTkU4Q2xxcW5mYXNZYWw4QWxoNkp0U05FTXVhYzRWOFRlSTZQZ2w5dXg",
-   "source": "Times of Israel",
-   "published": "2026-12-31T20:21:34Z",
-   "summary": ""
-  },
-  {
-   "title": "Board of Peace: Gaza must never threaten Israel again, Palestinians must be free from Hamas",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMnlqWnFONlRlMklaQjE4MGpHTXNzUmYzQmxfV3lpZzM1aGpwSHlNOFkxYlJZS2dfcDhFRzEwWmw3djZuVzlTRDBnS29DRWF0eG4zakJ4VUZwNy1jMnV1N1hrY3ZHeGtGNE83S253ODc2ejQ3NDNZQTZMa2liUDhfLWJFMGZZSDFwQUNVbHhENHFkOWRoOWp5SFR2SEk0ZGRBa0ZnZFd1SVpNY19seW52Uy1YMFdmSjc3TG9EUV9LWTNkTHZHZ0gtQmpGOE5aTy1E",
-   "source": "Times of Israel",
-   "published": "2026-12-31T20:16:25Z",
-   "summary": ""
-  },
-  {
    "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
    "url": "https://www.jpost.com/judaism/article-919974",
    "source": "Jerusalem Post",
@@ -96,7 +97,7 @@
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "source": "BBC News",
-   "published": "2026-12-31T23:21:48Z",
+   "published": "2026-12-31T23:26:28Z",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
   },
@@ -192,6 +193,18 @@
  ],
  "trump": [
   {
+   "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
+   "source": "NBC News",
+   "published": "2026-12-31T21:45:44Z",
+   "summary": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media on Thursday.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg",
+   "also": [
+    "CBS News",
+    "Politico"
+   ]
+  },
+  {
    "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
    "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
    "source": "NBC News",
@@ -219,17 +232,6 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
-   "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
-   "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
-   "source": "NBC News",
-   "published": "2026-12-31T21:45:44Z",
-   "summary": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media on Thursday.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg",
-   "also": [
-    "Politico"
-   ]
-  },
-  {
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
    "source": "BBC News",
@@ -254,14 +256,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
   },
   {
-   "title": "Trump bans U.S. money transfers to Somalia with executive order",
-   "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
-   "source": "CBS News",
-   "published": "2026-12-31T18:29:32Z",
-   "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/ee540bde-fd0d-4404-b5e2-f4caea68e1a2/thumbnail/1200x630/82c57abf5276bfb1cec427a8e384781b/gettyimages-2312014003.jpg"
-  },
-  {
    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
    "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
    "source": "CBC News",
@@ -284,6 +278,14 @@
    "published": "2026-12-31T04:41:00Z",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
+  },
+  {
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+   "source": "ABC News",
+   "published": "2026-12-30T06:42:29Z",
+   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
+   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -294,6 +296,14 @@
    "published": "2026-12-31T11:52:00Z",
    "summary": "Iranian Foreign Minister Abbas Araghchi warned the United States against new strikes, saying Iran's forces are ready to respond.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2133,w_3200/753143"
+  },
+  {
+   "title": "Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T23:36:00Z",
+   "summary": "Explosions were also reported in the Isfahan area, but Iranian sources denied that a strike had been carried out there.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177"
   },
   {
    "title": "Ex-Mossad chief: Our plan to topple Iran regime would have worked if implemented as intended",
@@ -333,14 +343,6 @@
    "summary": ""
   },
   {
-   "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait, sources tell 'Post'",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920000",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T18:30:16Z",
-   "summary": "Iran's escalating attacks in the Strait of Hormuz are among the reasons Trump is considering resuming military action against the Islamic Republic.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2492,w_3750/753242"
-  },
-  {
    "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B",
    "source": "NBC News",
@@ -363,6 +365,13 @@
    "also": [
     "Yahoo Finance Australia"
    ]
+  },
+  {
+   "title": "Strait of Hormuz is not just a chokepoint, it is a weapon",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekVBNHZUSU9RSzlKbjBWRk9zZjdQdHRQWHlSMVRtVkF2Y21mZ0dwU3lua1BtSW1YeHBRZGRIM251a3lvVVpTcHhDb3FldFRHNlMxUjJCSGZOaXgzaUVhdFlDdXR4bUp3cWlkZDlNTjBmVXg2QVZpSGQ2WGhFczZWSFBpM2xRQWtnN0E1SzVtb1lMLXVhUW9kNzZTaXA2QQ",
+   "source": "Arab News",
+   "published": "2026-12-31T16:25:23Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -378,7 +387,7 @@
    "title": "Top Netanyahu aide claims US leak allowed Hamas leaders to survive 2025 Doha strike",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObE42eUZYb2xJVmtiWFFMUkp4R25SNDBZUUNMS20xN0RnUTNQY0ExcElib2RpdDZIeFhpRmNVZGJsekZ2Uk44T29jdHJNb2toQmI5V0FlX1Y2VkcxdkhaQWxWWVp0YzBia29iTGQwUDd2UWtEX2lPZlJzNWM4eXV3c1pELW1Ob2JpWndlTkU4Q2xxcW5mYXNZYWw4QWxoNkp0U05FTXVhYzRWOFRlSTZQZ2w5dXg",
    "source": "Times of Israel",
-   "published": "2026-12-31T20:21:34Z",
+   "published": "2026-12-31T20:08:00Z",
    "summary": ""
   },
   {
@@ -386,13 +395,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1U3WWVLSDVvNUcwOTI2bHlTOTBHd1ExN0xfVTZUcWltWUxkZGJVbkJQSEJhN3NHMF9VMTR2T0ZRVHRuR2EyOXZzemV1WEx1RmNfVnF6cVVnOWNUV0YwMUUyM2ttMWhxa3Z4czJPdzBueC10UG1FR0tIMDJGT3hnbHZPWVh2Tm8wQmZmcnZoa0JqYjg0dVg4YUs1WEJOSkprYnc",
    "source": "Arab News",
    "published": "2026-12-31T18:13:32Z",
-   "summary": ""
-  },
-  {
-   "title": "Julian Quiñones to return to Saudi Arabia after wife's death, agent says",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEZKZklSRHgxVUtaTXJnTlliZHJrOF9JTEF3aDJQc0FHMUNCaTRvUEpjZmtRYVdmZ0d6RFhUTDF4bjh1aTg2TU9iblJVSENqaE01RnFEdE9PdVBoTDVjaHdjdVlhcEVTMURrdFFUckpUUTVKeklvMW5Cb1l5MDFwcVZB",
-   "source": "Yahoo",
-   "published": "2026-12-31T16:19:01Z",
    "summary": ""
   },
   {
@@ -423,8 +425,8 @@
   },
   {
    "title": "Saudi Aramco cuts January propane, butane prices after five months of increases",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZTBGQy1ZTEFlbUM0MW82Z0xKTjRlQlBMSG82LWJRSHU5RFBUZWpiY2hLbVNvWkFtMlZ3RVhubHVDaTNwZkRROHhReGdOV3RpUDNVempWcmtvS0I5V2ZoZ2tIVExfLWRYcHpaSnNPdXg2NFFucURIa3Y1NHJ2dGtxZHNLX1R2U0dPZGc",
-   "source": "Yahoo Finance Australia",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEROeXVsWFF6bzBlTm1ZOXg0dEhkYUF4dmlEX3NlUE1USlQ1dGJCeUw0SE9qM3Nnc1hlRm5jeUNVVkVaNnFBR0hGWG94aXdrX2tVYlFQMXVuaVR6M1FSQ3FjZnNQUnZKUnN4WEhjMTN2Y0xJbzhVb2JrdUd0QnY4OS1EODJBd3IyQUE",
+   "source": "Yahoo! Finance Canada",
    "published": "2026-12-31T08:24:12Z",
    "summary": ""
   },
@@ -577,6 +579,13 @@
  ],
  "turkey": [
   {
+   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkNodzRuOXdScEdWbjZoS1JYcl85MEQxN1hYSUtuYjlRX29KVHNMVlRoNFctY25JcnBEUERqV3pMZVozdzlmN2NHaVF5V2pWSlhWem00WVFLSmNMeUVYUUpRU2tUWW01ZUlXVWZGYzluSEZYVEJSWjJvOVFrMGZ1QUdibmd4cjF3dy1DNDBkU0lfSC1QRjZ0WFNHclZJMkZOSlppb3lVWEpyMlB1QWI0N1VrYTZpTHhqUlBYNjBMelU3elZxMUR4TXVYWnNQcWEwUElZSzNkXzVIYlBwVTBFRWdXVkNPR0hy",
+   "source": "Times of Israel",
+   "published": "2026-12-31T23:29:15Z",
+   "summary": ""
+  },
+  {
    "title": "Ex-Mossad director: Syria’s President Sharaa is someone Israel can make a deal with",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVVZJNzdQa0ZJbEM3MXhNSkhZV1N0cUVaYXhweldUTzVncmZlcWluUW1EVEhrRVpEZndRUjZkUEpFSWN5RFU4eTVuS1Fua0hhMHhXM3c5cHk2dVRkYy1uWnBoQ2cyaUczWm9iTlV0ZjMzN0dGejMzdnQyV0ZvcS1BR3owQURrcXRoeUE2Y0VBUEJlLTRhaV8wa2FRbEk5S0U0TUVEbjZwdkh6M0Q3ek1HZXNLcUZUNDFlT3VSUHN0Y20tYktnZEE",
    "source": "Times of Israel",
@@ -590,13 +599,6 @@
    "published": "2026-12-31T20:33:47Z",
    "summary": "The Trump administration wants senior Israeli and Syrian officials in the same room as early as January, with envoy Tom Barrack calling for dialogue without preconditions.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/641213"
-  },
-  {
-   "title": "27 years after Shepherdstown, Eisenkot returns to the Syrian question, this time as prime minister",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGdGNXRXTllhUmhTWWY4R1lveHczMFl6YTVXZXFNYUt3YXZhSGg4MVp4OHU3YkpKQl9Oa2ZtRlRBamhuQmhwcWJrWjVJcnNyYXIyaFVkRkRyTjVyYnVJVkMwYndwSDN6Z29GUmQ5R0xEUzVGNGRlbzBDSFpXc1Z6Vm1WZldVYm1McWh6c2tZcm9fM0pnczFubGxiY1o1b3hBZFU4X2cydzJJa1JyOEFpeXN1Sjcza21PbGU4QmZfYzJENldOMnc",
-   "source": "Times of Israel",
-   "published": "2026-12-31T19:26:11Z",
-   "summary": ""
   },
   {
    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
@@ -704,6 +706,13 @@
    ]
   },
   {
+   "title": "Trump alarms top MAGA ally with jaw-dropping China comment: ‘Serious trouble’",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVUxcl8wU2g2VkFnQ2Y3czQ3ajhWQmwtTmtxbEJHVEdLWjYzRzJtX1JlNHQ3QjdXS1pjeDJZNmdtQXk3NFlTMjktZk16ZW4tVC1XTEJSUnFGbDVpczJ0R2cyalFvaFlHZXFtQjNqSnhwa01sSFlZWC1MMEdFVmZ2T3VvQ0pNV0ZHZ29NT2RUdw",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:30:52Z",
+   "summary": ""
+  },
+  {
    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhyR0treEwwdkNsVkF5eDQzRDNtY2pEa2VTcXZLNUJfSEhwSHcwaUxWWGxfMENHeXZ3OExPaUdSTEhQQkV5clV5RkhNMHFjZDNqNzlvdHN1RWxFb1ZhS3k1UTFtbFBLWUtzZVc1TWNIenVHS05YUFJzemxZc0RGZUFEZUJiMFRiWkduUExwOUctaTQ",
    "source": "Yahoo! Finance Canada",
@@ -722,10 +731,7 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVE1MenZQRF9Ic1pNMi1pMTlkbUZRVHlIV3hUd2ZKZ1F3M1d4N05Hc0lsSDZFNnZfWTBPVzkzbXJ0VE05YWFiMVRuN1JwMThlV1hCcmV2Vlp1ZFdwMnl6V09FV3ROMXRDdHJOVXNoTnJfbGNEdFA3ekhLR1gyZjd4RElxUEJUTUpaMkNZV3FWRHNHT2FTNjFGQkVLOGJINVYxb0d0anlYNWhvcmhf0gGyAUFVX3lxTE1pcHRDdURpNVhVc2VkWklrc2U4T29VM0tpMkxfVmFmV1d1Z3hFRnRReW0xSXNwbU1FTkdzaUowSDVOcjFYRGhOVnhPTGx3cFo3Y2ZyMk16cGx1SlRabTBLeDVwaHVqQjY1Mkx0cXZUcmlfQ2F2bXVCTEdxME53MFo2UE5YTElXa3ROZjRVMnRDcmdWUUpaNTViellYeW80S3JwangtVmFhRkExRmg0d2pRTnc",
    "source": "Al Arabiya",
    "published": "2026-12-31T15:39:39Z",
-   "summary": "",
-   "also": [
-    "Yahoo"
-   ]
+   "summary": ""
   },
   {
    "title": "US welcomes Turkey’s removal of Russian defense system",
@@ -776,13 +782,6 @@
    "source": "Yahoo Finance Australia",
    "published": "2026-12-31T09:30:12Z",
    "summary": ""
-  },
-  {
-   "title": "Yemen urges China to tighten restrictions on arms supplies to Houthis",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2R5SFRqa3BjYUJYRnllUUxFckloMnVLTXlCeFNaNlFVeWE4Qm5iZFh3MUhWTlB6bHNCd2UzOVpDMXJ2VFVxTVl5eWt4dWpidlByc3dBY2VCUW1GcHhWMmVGWEs5YVV3eFFqNW5Pa3dSTzdnLVhNNnNjQUNZZFV6N0tiSWZIVGl3NkJ3bXNKam9HNHQwSmNiRlpkNEhudXg1UnVKVHh4YjhzVm1Gcy1EU2N1ZlU",
-   "source": "Arab News",
-   "published": "2026-12-31T07:50:46Z",
-   "summary": ""
   }
  ],
  "ai": [
@@ -802,10 +801,10 @@
    "summary": ""
   },
   {
-   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2F4bkh4YV84MHF3VlY0NWxOVHN6MGNmVkVEUXlVOW9QclY2M0RUTUlLSnJ4d3hWOTR5THpmcUNXWkZuMFg3OGwwQTlYakhyQmcxTkdZNjRiNXd0Sl85RDM4cHN3TlRDMEVRbWNTb1ZQeFZocTliSkFkQ3BOX3BqcQ",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-31T21:40:12Z",
+   "title": "Major AI companies register with New York under new state law",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjQ5TVNjUGNEQk5VNC1WMGFZNklMZkNQMjZNMFdqVkFHTEZlRnd2UF9uWGo4ZzJKREgtSWVmVHBBeDFWRVZUMHJ0cTZQb25xdTdBV2ZEbURtcnVzNmpXdnVyazhNdUhBLVYyakxsdmxJcjBFWllHWEFvcmtWa2lSZFRSTXFyM3NMbmtsLTI4dGRQbnZKTkd3",
+   "source": "Yahoo",
+   "published": "2026-12-31T22:07:23Z",
    "summary": ""
   },
   {
@@ -1490,10 +1489,12 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2026-12-31T23:26:17Z",
+ "hazardsAt": "2026-12-31T23:41:54Z",
  "warnings": [],
- "checked": "2026-12-31T23:26:17Z",
+ "checked": "2026-12-31T23:41:54Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
