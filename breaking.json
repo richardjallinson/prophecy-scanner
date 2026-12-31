@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:41:04Z",
+ "updated": "2026-12-31T13:56:47Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -72,13 +72,6 @@
    ]
   },
   {
-   "title": "'May her name be erased': Israel Railways employee summoned to hearing over curse against transportation minister",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY2R2Y3M1VUdfcUU3SEN0UC0zRlBiRjZyWE9pZ0JPNVk0V3FGX29zaVVsQjg1ZmFNNTNPNW5mS1Y5NnM1b280TXdGV1ZabG9XWmVHc3I2U2ZLemNTMFdVcnI4Y1o1dkJFMlo4RkZaOEkxbHRJbjJRNUtJaWJnR2dzVXMxWjFZeXdXUXF0U2RTVlFoVzlBbUVZVjkxaE54OE84TUhQRmk0NmZ5VFF6amI0aTVuWUM0MlFDRHVoc3dFZGJuUEJWVl9Sc3doZVF4VXZiWHVxczdfc2ZFeUhMNVJFNXNCb3RmTzdueVFEQg",
-   "source": "Times of Israel",
-   "published": "2026-12-31T12:02:18Z",
-   "summary": ""
-  },
-  {
    "title": "IDF to brief Liberman on operational readiness as Trump weighs renewed military action against Iran",
    "url": "https://www.jpost.com/israel-news/defense-news/article-919941",
    "source": "Jerusalem Post",
@@ -100,6 +93,14 @@
    "published": "2026-12-31T10:26:19Z",
    "summary": "Tingting Liu, fired in 2024 after a federal warning, is suspected of forming sexual ties with US diplomats to seek information for China; her whereabouts remain unknown.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1466,w_2084/753080"
+  },
+  {
+   "title": "'Locked and loaded to confront aggression': Araghchi warns US against striking Iran",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919928",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T09:48:38Z",
+   "summary": "Oil prices jumped over 4% on the report, as Araqchi declared from Minab that Iran's armed forces are \"locked and loaded to confront any new aggression.\"",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2133,w_3200/753143"
   }
  ],
  "world": [
@@ -108,7 +109,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
    "source": "BBC News",
    "published": "2026-12-31T13:29:33Z",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
    "also": [
     "ABC News",
@@ -129,7 +130,10 @@
    "source": "ABC News",
    "published": "2026-12-31T13:06:14Z",
    "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-   "image": "https://s.abcnews.com/images/International/wirestory_283c113ecd4ecff953b44a6fd2d1e8fc_16x9_1600.jpg"
+   "image": "https://s.abcnews.com/images/International/wirestory_283c113ecd4ecff953b44a6fd2d1e8fc_16x9_1600.jpg",
+   "also": [
+    "CNN"
+   ]
   },
   {
    "title": "India's space start-ups struggle to lift off commercially",
@@ -183,13 +187,6 @@
    ]
   },
   {
-   "title": "England batter Asa Tribe could have lost some sight in his right eye without Christmas Eve surgery",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzI3MEU1VjlBcURmRmhuYS15WHI5N2xaTmJVQ3NwVUt0Z0FvLXd3UVRhOEhiZjFzWXA4N21PZHNQUVJ6OGRVREVxX0VMU292alpiYmJxR2NNMTNtN2Zqa1hhWll3d1RFMGRHSXdUT01qLW1BUTByaGttX2J6WWtqbld6THdnTm5qUjlGVnFHQXN6a2haaHhfTQ",
-   "source": "AP News",
-   "published": "2026-12-31T11:51:00Z",
-   "summary": ""
-  },
-  {
    "title": "Bus crash in eastern Turkey kills 23, state media reports",
    "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855",
    "source": "CBC News",
@@ -204,6 +201,14 @@
    "published": "2026-12-31T10:00:41Z",
    "summary": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg"
+  },
+  {
+   "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+   "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081",
+   "source": "DW",
+   "published": "2026-12-31T09:48:00Z",
+   "summary": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.",
+   "image": "https://static.dw.com/image/80322566_6.jpg"
   }
  ],
  "trump": [
@@ -319,6 +324,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3903,w_5854/753183"
   },
   {
+   "title": "Oil surges on Iran worries, stocks struggle at year-end",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1pSZXR0VFRxU1oxS2M3X19YTU42RkRzalBBdmxYX1pxN3VnN2NTclJzSU94MWpsbnJuVDZuWVk2MXFHYS1YaDZKbU9scUFOVGd1cWlzS2pNZWp4MjUweXVtZkRmWlQzNGlUbnhJakljM3M2dmNKN1V6cmhzZGo5RA",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-31T13:37:47Z",
+   "summary": ""
+  },
+  {
    "title": "Trump Reportedly Weighing New Strikes Against Iran",
    "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
    "source": "NBC News",
@@ -392,13 +404,6 @@
    "source": "Al Arabiya",
    "published": "2026-12-31T08:58:00Z",
    "summary": ""
-  },
-  {
-   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFlzQmtPNm1pamswTlZKeGhFbHZqNC1RY0p4R2hYVzBuamcwZ19QWHY5SnpDVkxIOTVIemJlV1R5Y3RaeXlQRGtHTk5OUzE1dlpteC1ZeFNfMHBkMFpHeWNWZV95TFhnNlBhcGtzZUtSaVBoMzNZMkY4SVJ3dFBWcnMwNkF1Zw",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T08:39:21Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -471,19 +476,19 @@
    "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?"
   },
   {
+   "title": "Saudi Arabia to mark 300th anniversary of founding of state throughout 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQllxMHhKUTdsWUluVFdkWWFaMVdJRnk5cTA3TEJaLVl4cUVvaXpLcS1odnp2UTVGQWdWbDdmaGlHampBT3hYckZPR3lMeTYwZ2NlRGphY0NrNlk0NVZiRGxJVElVRjF4NlNqa056OUpBRUl0eWJwcXZaUVZVMXNzRTRtNnk5T0ZmTGRMbW1VSm5sdC1TVHR4RnMzZEx2Yy1Sd0huS0VMdGFfc3VnY1M2LThsbkdQWWdOZWt3U1pR",
+   "source": "Arab News",
+   "published": "2026-12-30T14:36:14Z",
+   "summary": ""
+  },
+  {
    "title": "Lapid orders return of Israel's ambassador to UAE Yossi Shelley over 'serious trust issue'",
    "url": "https://www.jpost.com/israel-news/article-919828",
    "source": "Jerusalem Post",
    "published": "2026-12-30T13:26:54Z",
    "summary": "Sources confirmed to The Jerusalem Post that Shelley was instructed to return to Israel, but did not specify whether this would be temporary or permanent.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1600,w_1066/726836"
-  },
-  {
-   "title": "Saudi entities win digital government awards",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1pqWlRsXzd1QVRQcDRsdGNfZTZJem0tZVkweVd0bU1QRnhGRURRM2RYMmZPcFBlbHBoa2RBYnpRaUNOeEllbGdrMGJmSFBra1VsdW45b2R0UHJJSXJXZ0VfRlA2RmhFMThralJvVmNpdVZGbzNFMld5b3FqM3NmazFfOU9aZ1ZqUlFzMmVHeldUVzRB",
-   "source": "Arab News",
-   "published": "2026-12-30T13:25:58Z",
-   "summary": ""
   }
  ],
  "cuba": [
@@ -548,7 +553,10 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMWFBMld6b3dNdTNJek02Wk1oeWVITVJBQU0tSWVGcllnSldOX1pSMGpscm9ycFZXQXF2MlBWQ1pFalRBSnFWYjgzSEdjLTRGbDkyOUgtUkVQUFI2Vlc3VFlQVHJtRjY2dVdsajJQYWpQakxwaHJBa3dHZ2tsVnFfQS1MQWVYcXBCZFoyQjZWOXY0ck5kUC10NGsxWGNueVJvUl9wTG9JbUlzR3VZLXB1M2RvNjQ4QWZCbFhHSnAwdHRfNnJhckhsZDM5ZTY2ZXRySElsXzZyc2VfMmNrNnZvT25Wd9IB6AFBVV95cUxQc3A4U0ZxVFRqbTAzbmtTeUxiRDBIMEo5Z1ZocHU2X2xBMm1vN0RfaXljY3VoWUJwOXNIZUZoMVIzeDA5blI0c19nNnRrVXZKRXRfUEljb21MQVA2RFZxZ055clltaTZxMk50WmFYWWQ0VVJZV094Vm9xenBmN3VrdWZmczJYY3RxZUJodWxYVkltRDBJR0lkVTA0UFF4dW1xMmlRZWp3Tmh0TGJVWVRlYWNJcE9EV3IyZmdVWk5rdDlndkRKRWlsbzJqY09JaC1BLW5SSVpKOWtEUjk2TDZlNHBKeE14NzA5",
    "source": "Al Arabiya",
    "published": "2026-12-31T07:26:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -572,6 +580,14 @@
    "source": "Yahoo",
    "published": "2026-12-31T01:17:00Z",
    "summary": ""
+  },
+  {
+   "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+   "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332",
+   "source": "CBC News",
+   "published": "2026-12-30T21:30:25Z",
+   "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
+   "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
   }
  ],
  "g7": [
@@ -695,11 +711,10 @@
   },
   {
    "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "source": "ABC News",
-   "published": "2026-12-30T06:52:00Z",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4",
+   "source": "AP News",
+   "published": "2026-12-30T05:00:00Z",
+   "summary": ""
   },
   {
    "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
@@ -750,6 +765,20 @@
    ]
   },
   {
+   "title": "China vows to prioritise jobs, extend social insurance to more gig workers",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnBoTGFZcXpnMDF3WndIc3VyUjVNbGpobVVjX254cW5neGFmcmRXaHJBMHgyZl90QWdnQ2RPOElEZUJCS0cyeGtxcHA1alpMUC1iYkJfU2lfdEgzbDZ2bU1zcC1uTHp2R3AybkZXZkN3blBfaEVYM3RzRjdtNGlGcWt0cm4yMjNTbXpZdjBRZFNzUkxO",
+   "source": "Yahoo",
+   "published": "2026-12-31T12:49:07Z",
+   "summary": ""
+  },
+  {
+   "title": "'Dune: Part Three' premieres in China after advance screenings canceled over Dalai Lama inspiration",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc",
+   "source": "AP News",
+   "published": "2026-12-31T11:28:00Z",
+   "summary": ""
+  },
+  {
    "title": "Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQklCUmZzdXBXcFBlS3pWZ3RwcE1FUVlBdk5lXzBHVjBVM0lwLXA0NURROFJoOXhUM1E5VWhSQTRaUDRacUNBcXNsVDVDLXZhT0lPYnJyRFAzTDBCNDQwWF9OcXQ5bHJ2aUt5ZmVUVnVvNktnX0VuZEVjNThjYlZSbnVjX3QxSDg",
    "source": "Yahoo Finance UK",
@@ -761,13 +790,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazBrZ0JRU0hYRTNMc2pFV3FuVEptelc2SkZTQUk1c2trdVVibkxXNzJwUUFHTi1URG9PcG9JZURBSDhrZW5BZ2RhRV9WNXNRVVlmbTQ1QjUxbnNfbmlydzdCNHVscVJDa054NzVFa2tjeE45TDh2cGw2UmY2clhjc1BFTktvTzlS",
    "source": "Yahoo Finance Australia",
    "published": "2026-12-31T09:30:12Z",
-   "summary": ""
-  },
-  {
-   "title": "'Dune: Part Three' premieres in China after advance screenings canceled over Dalai Lama inspiration",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc",
-   "source": "AP News",
-   "published": "2026-12-31T09:16:00Z",
    "summary": ""
   },
   {
@@ -808,13 +830,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0x5UzVkQVlTZERuNTBMaWx4bUkyemVqdHZrTVFXVVJ6OXBrMTA5MjJSVk1CcEctZ3ktX1RKakpVRUlLcFJRX1NWSGdQUVBBQ0JTd0V2MDBGQV8wQ0lzR0NCQ05ZMDJFNnIzd0Z5b3Q0bFJHeVBTMVdJNl9kRkx4SEVTVVB3blBQZU90UjN2SjlHdw",
    "source": "Yahoo",
    "published": "2026-12-31T02:21:00Z",
-   "summary": ""
-  },
-  {
-   "title": "China factory activity remains in contraction for 3rd straight month in Dec",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2hVNks3THhoeEpZc05Ic1pTZ29TcEE0RXpzc0V1MklzNHgxanZsLUlneEU0Qm5VX1ByQ0xmdXc3VUZleVhVZ0QyWDJVdnBWa0dxTFZ6NTliRnozdDFvQVVUSFhNRDNRS2UwYi10amtTTEF2aXlVVGZ2STJkZFhrdGVaeF9uek9sUjg4cUdKMWJnUWNDZVE",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-31T02:18:00Z",
    "summary": ""
   }
  ],
@@ -886,13 +901,6 @@
    ]
   },
   {
-   "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkZCMFBlRldmUW91bmFMVnNDMUlacm9RMXF2NE1uckdhbnYxaDU4eWViOGQ4YlJwMGhVMWxrNjN4cUwwVUVTQjQ2NkVPMFpZSWlQRHp3bVJJeGtkeU1RU2thNkJJbUlDT1c3WEI4WXFDVXRpRUt4Tm55eHVtSndfa09QSWdrNVpCeGZQVg",
-   "source": "Yahoo",
-   "published": "2026-12-31T01:52:00Z",
-   "summary": ""
-  },
-  {
    "title": "NSA urges some companies to upgrade encryption due to AI attacks",
    "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
    "source": "CBS News",
@@ -902,10 +910,18 @@
   },
   {
    "title": "AI advances could weaken internet encryption, US agencies warn",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn",
-   "source": "CNN",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0VvcUg4Mno3M3NTbGNpOXJtRi1pTkgxNFhXc1QyNkNfOVhKOE9EdXBESmd0bjNjX1B1ODVjZ1FkVmlhLS1COUtGeFp6aGNoYlVZc1QzUVpJc045OWhvOW1ieU9zVGxVWmx0X2F2SVdzWWtnbGlyejFpNmlyTmtrMGNpcFF0QjZKX25FZ0g0aUg",
+   "source": "Yahoo",
    "published": "2026-12-31T00:40:00Z",
    "summary": ""
+  },
+  {
+   "title": "IRGC-linked Tasnim shares AI-generated video of Trump assassination as revenge for Soleimani",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919882",
+   "source": "Jerusalem Post",
+   "published": "2026-12-30T23:14:11Z",
+   "summary": "The video, seen by The Jerusalem Post, showed an AI-generated Trump spotting a figure all in black in various places, on a golf course, outside his bedroom window at night, and in the Oval Office.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753071"
   }
  ],
  "images": {
@@ -1509,12 +1525,10 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T13:41:04Z",
+ "hazardsAt": "2026-12-31T13:56:47Z",
  "warnings": [],
- "checked": "2026-12-31T13:41:04Z",
+ "checked": "2026-12-31T13:56:47Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
