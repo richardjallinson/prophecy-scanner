@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:37:34Z",
+ "updated": "2026-12-31T17:53:20Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -8,6 +8,17 @@
    "published": "2026-12-31T11:52:00Z",
    "summary": "Prime Minister Eisenkot convened the security cabinet as Washington weighs strikes. The Times of Israel cites a report that Israel is putting together a military campaign to support a US blockade on Iran; that report is unconfirmed.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753029"
+  },
+  {
+   "title": "IDF probes commanders over alleged use of Gazans as human shields, soldiers claim scapegoating",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919996",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T17:44:12Z",
+   "summary": "These three officers are part of a larger group of 16 probes into the use of the tactic, 10 times in Gaza, and six times in the West Bank. IDF MAG Maj.-Gen. Itay Offir is managing the probes.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/725404",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "What sets Arrow 4 apart? Ex-IDF air defense chief on interceptor's mid-flight switch - interview",
@@ -88,17 +99,6 @@
    "source": "Times of Israel",
    "published": "2026-12-31T15:36:24Z",
    "summary": ""
-  },
-  {
-   "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
-   "url": "https://www.jpost.com/middle-east/article-919967",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T14:13:18Z",
-   "summary": "The coalition said in a statement that its naval forces had detected and removed 26 mines it said the Houthis had deliberately laid along international shipping routes.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740242",
-   "also": [
-    "Times of Israel"
-   ]
   }
  ],
  "world": [
@@ -110,6 +110,7 @@
    "summary": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdjian reports on the prisoner swaps…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798736880086_now_current_russia_ukraine_cease_acc_261231_S3_1920x1080-i2qouk.jpg",
    "also": [
+    "AP News",
     "CBS News",
     "BBC News",
     "CBC News"
@@ -136,13 +137,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA",
    "source": "AP News",
    "published": "2026-12-31T17:28:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3",
-   "source": "AP News",
-   "published": "2026-12-31T16:54:00Z",
    "summary": ""
   },
   {
@@ -200,6 +194,14 @@
    "published": "2026-12-31T13:02:00Z",
    "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
    "image": "https://static.dw.com/image/78005592_6.jpg"
+  },
+  {
+   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "source": "NPR",
+   "published": "2026-12-31T12:23:21Z",
+   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x2813+0+260/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2F5d%2F1f314797423a922b7dddba82311c%2Fgettyimages-2311259805.jpg"
   }
  ],
  "trump": [
@@ -212,10 +214,10 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
   },
   {
-   "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE",
+   "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA",
    "source": "AP News",
-   "published": "2026-12-31T16:32:00Z",
+   "published": "2026-12-31T17:17:47Z",
    "summary": ""
   },
   {
@@ -715,9 +717,9 @@
    "summary": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdjian reports on the prisoner swaps…",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798736880086_now_current_russia_ukraine_cease_acc_261231_S3_1920x1080-i2qouk.jpg",
    "also": [
+    "AP News",
     "CBS News",
     "BBC News",
-    "AP News",
     "CBC News"
    ]
   },
@@ -829,6 +831,13 @@
    "summary": ""
   },
   {
+   "title": "Hackers are using AI to try and break into hundreds of millions of iPhones, security experts warn",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWVCQWxfTWRwVzNpYXBZNFdZaWtxRDR4WXpYcmpXRHJEM29MVnRKT3hGaVVlcm5JUS04aFY2eG5ORWU5ZzBNOTN5T3VXUjZ1WERtUV9yZXFGVlpiRmhycEk5Q0wxTHZ2RnY4cGUtN094aTZhSy1Fa2d2S1pHQTN0ZQ",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-31T16:40:10Z",
+   "summary": ""
+  },
+  {
    "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVlxeHVrS2J0bG44SnJVaWxZM1IxLWZ1NXlMVlRVSUtaRW9peFlzN1pWTnRUeGlId0FKVUhsZmxvQkRPRkZpRVVVdHg1RFBQdkl2MElCVkhOeTczVjVuRkhFMlRtNTBqdnhoeF93M09Lc2xFQnViQlR4enlfTjBVS2dndk9mU21TalZOMVBWcUtrdTlQb21oMWUwRUNiN3czaThxQXEzcnpPam1VeHJRWEZlaWRqRkFRcVhHRnJma1dpNzZXbG1yV2FZSQ",
    "source": "Yahoo Finance",
@@ -884,13 +893,6 @@
    "also": [
     "Al Arabiya"
    ]
-  },
-  {
-   "title": "AI advances could weaken internet encryption, US agencies warn",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn",
-   "source": "CNN",
-   "published": "2026-12-31T00:40:00Z",
-   "summary": ""
   }
  ],
  "images": {
@@ -1506,9 +1508,9 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T17:37:34Z",
+ "hazardsAt": "2026-12-31T17:53:20Z",
  "warnings": [],
- "checked": "2026-12-31T17:37:34Z",
+ "checked": "2026-12-31T17:53:20Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
