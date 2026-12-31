@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:02:11Z",
+ "updated": "2026-12-31T11:18:00Z",
  "items": [
   {
    "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -8,6 +8,14 @@
    "published": "2026-12-30T16:02:31Z",
    "summary": "Opposition leader Netanyahu accused Prime Minister Eisenkot and Liberman of lying to voters by forming a government that relies on a non-Jewish majority.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3696,w_5541/753026"
+  },
+  {
+   "title": "IDF to brief Liberman on operational readiness as Trump weighs renewed military action against Iran",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919941",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T11:05:15Z",
+   "summary": "The IDF is assessing its readiness and preparing Israel for possible Iranian retaliation as Trump weighs renewed strikes on the Islamic Republic.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753030"
   },
   {
    "title": "'Locked and loaded to confront aggression': Araghchi warns US against striking Iran",
@@ -53,13 +61,6 @@
    ]
   },
   {
-   "title": "Liberman: Over 500 ultra-Orthodox men drafted into IDF in past two days",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUNwTlJvbERNaGJwc29SdzRUVmpPbmxlUGc1Um92dzM3SWVmelRacHppZTRpb05Mb0ExWi11S1B1RUw5dmFveTh5clN3cWZHWGpscDVDTmRhaVd3ang4bzR1ZkFQbHpZSmxqVTFmSkhkaHZpV1pDdHgyTlpKdU9sUDk1enRSaUdpbVQzUTgyRHRWZHBSOU8weDZNZnBiY2dIdTlaNUlVQzB2YlFzRmJFWkJ6aWVvSXc",
-   "source": "Times of Israel",
-   "published": "2026-12-31T09:31:21Z",
-   "summary": ""
-  },
-  {
    "title": "After Ukraine, US exoskeleton start-up Edgerun invited to Israel - exclusive",
    "url": "https://www.jpost.com/defense-and-tech/article-919917",
    "source": "Jerusalem Post",
@@ -103,16 +104,23 @@
  ],
  "world": [
   {
-   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "published": "2026-12-31T10:56:55Z",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "title": "Bus crash in eastern Turkey kills 23, state media reports",
+   "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855",
+   "source": "CBC News",
+   "published": "2026-12-31T11:05:56Z",
+   "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
+   "image": "https://i.cbc.ca/ais/fe6bdf29-82c0-462a-810f-c6a531a2ad04,1798705175265/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C348%2C3712%2C2088%29%3B",
    "also": [
-    "CBC News",
-    "ABC News"
+    "AP News"
    ]
+  },
+  {
+   "title": "Death toll from Serbia's factory blasts climbs to 21",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-factory-blasts-climbs-21-139277507",
+   "source": "ABC News",
+   "published": "2026-12-31T11:02:03Z",
+   "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Serbia’s capital earlier this month has climbed to 21 after a victim died in the hospital",
+   "image": "https://s.abcnews.com/images/International/wirestory_d8fef24f0034c640d9f553c49fd47903_16x9_1600.jpg"
   },
   {
    "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
@@ -121,6 +129,17 @@
    "published": "2026-12-31T10:59:13Z",
    "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
    "image": "https://s.abcnews.com/images/International/wirestory_283c113ecd4ecff953b44a6fd2d1e8fc_16x9_1600.jpg"
+  },
+  {
+   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "published": "2026-12-31T10:56:55Z",
+   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "also": [
+    "CBC News"
+   ]
   },
   {
    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -150,20 +169,19 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg"
   },
   {
-   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-   "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861",
-   "source": "CBC News",
-   "published": "2026-12-31T09:53:14Z",
-   "summary": "Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and unleashed blizzards in the Sierra…",
-   "image": "https://i.cbc.ca/ais/b6c9d296-8d08-4a2d-9023-62bbcfeffe37,1798700686580/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C594%2C334%29%3B"
-  },
-  {
    "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
    "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081",
    "source": "DW",
    "published": "2026-12-31T09:48:00Z",
    "summary": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.",
    "image": "https://static.dw.com/image/80322566_6.jpg"
+  },
+  {
+   "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITmNZUE9ueFMtMGpncjNJXzN1SWNZM3NpOEo5V3lPQmFYdVl1LVFQVldCenVDNEZpTDJDeGRoVF9QQmRDdGk2TllaZHk0aV8yN2ZSTEFtNHZUN2lxX2Iwa3lOYm9KWWd6MUVWNjE5SUNxUQ",
+   "source": "CNN",
+   "published": "2026-12-31T10:06:59Z",
+   "summary": ""
   },
   {
    "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
@@ -188,22 +206,6 @@
    "published": "2026-12-31T04:41:00Z",
    "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
-  },
-  {
-   "title": "Microsoft boss reveals his 15 AI predictions for next year",
-   "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-   "source": "Sky News",
-   "published": "2026-12-31T03:14:00Z",
-   "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
-   "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
-  },
-  {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "source": "NPR",
-   "published": "2026-12-30T17:31:40Z",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg"
   }
  ],
  "trump": [
@@ -317,6 +319,14 @@
    "summary": ""
   },
   {
+   "title": "IDF to brief Liberman on operational readiness as Trump weighs renewed military action against Iran",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-919941",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T11:05:15Z",
+   "summary": "The IDF is assessing its readiness and preparing Israel for possible Iranian retaliation as Trump weighs renewed strikes on the Islamic Republic.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753030"
+  },
+  {
    "title": "'Locked and loaded to confront aggression': Araghchi warns US against striking Iran",
    "url": "https://www.jpost.com/middle-east/iran-news/article-919928",
    "source": "Jerusalem Post",
@@ -344,17 +354,6 @@
    "source": "Times of Israel",
    "published": "2026-12-31T09:06:17Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot to convene cabinet on Iran amid growing US willingness to resume military strikes",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-919912",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T08:18:10Z",
-   "summary": "The security cabinet will meet on Thursday after Trump discussed renewing strikes on Iran and Vance held three hours of talks with Nitzan Alon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1718,w_2577/753029",
-   "also": [
-    "CNN"
-   ]
   },
   {
    "title": "Iran investigating Shamkhani over suspected foreign intelligence links: Report",
@@ -386,19 +385,19 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
   },
   {
+   "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB",
+   "source": "CNN",
+   "published": "2026-12-31T01:34:00Z",
+   "summary": ""
+  },
+  {
    "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
    "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
    "source": "CBS News",
    "published": "2026-12-31T00:23:53Z",
    "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/2524bb49-2c36-4490-8048-8f8025c5d2e1/thumbnail/1200x630/cf932eec41721fd113b0ecebe1945ff5/cbsn-fusion-trump-meets-advisers-war-irans-future-days-after-attacking-cuba-thumbnail.jpg"
-  },
-  {
-   "title": "Trump mulling new attacks on Iran: Axios and NYT",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOG5aR3d2dUZkbHVqbHM0eEdpeHNBVWFFQng5SkNUd3FlTHJXMFRTVVFFWTM5ckJpOTd5QWU0S3FZZEVGQkNIRkZkSjNCWjdXSEJXNF93RnZPRmdDRjY1QVRCdmxmY3VSRHZJV1JHdTlVaDUzY21hOTdOOVV2ZUNoTl9CWV9YbWFGcTY5bmhDSVNxMUZsMFFR",
-   "source": "Arab News",
-   "published": "2026-12-30T22:59:21Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -409,6 +408,13 @@
    "published": "2026-12-30T18:19:01Z",
    "summary": "The attacks, the Houthis claimed, were made against a power station in Riyadh, Jeddah Port, Jizan Economic Port, and Abha International Airport.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_683,w_1024/753028"
+  },
+  {
+   "title": "Saudi Arabia's Patience With Lucid May Be Wearing Thin as EV Maker Battles $1.1 Billion Loss",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnY2MWJSYUxWVEJRVVVXbWlMX2tfb2tZOHFiWmJDMTdqWXZaMTR1SzRaNVhNR2huUVp5TUt5dEZwdFQ3dG55VEZBZlhYNzZieVFIa245aFNwWExac0k5QTE4MWxYek1xa3pIcDBEbnRPa2NuWmplbWI2QVhmUkkxa1hXWnAzY3R5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-31T10:59:32Z",
+   "summary": ""
   },
   {
    "title": "Saudi Aramco cuts January propane, butane prices after five months of increases",
@@ -521,7 +527,10 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMWFBMld6b3dNdTNJek02Wk1oeWVITVJBQU0tSWVGcllnSldOX1pSMGpscm9ycFZXQXF2MlBWQ1pFalRBSnFWYjgzSEdjLTRGbDkyOUgtUkVQUFI2Vlc3VFlQVHJtRjY2dVdsajJQYWpQakxwaHJBa3dHZ2tsVnFfQS1MQWVYcXBCZFoyQjZWOXY0ck5kUC10NGsxWGNueVJvUl9wTG9JbUlzR3VZLXB1M2RvNjQ4QWZCbFhHSnAwdHRfNnJhckhsZDM5ZTY2ZXRySElsXzZyc2VfMmNrNnZvT25Wd9IB6AFBVV95cUxQc3A4U0ZxVFRqbTAzbmtTeUxiRDBIMEo5Z1ZocHU2X2xBMm1vN0RfaXljY3VoWUJwOXNIZUZoMVIzeDA5blI0c19nNnRrVXZKRXRfUEljb21MQVA2RFZxZ055clltaTZxMk50WmFYWWQ0VVJZV094Vm9xenBmN3VrdWZmczJYY3RxZUJodWxYVkltRDBJR0lkVTA0UFF4dW1xMmlRZWp3Tmh0TGJVWVRlYWNJcE9EV3IyZmdVWk5rdDlndkRKRWlsbzJqY09JaC1BLW5SSVpKOWtEUjk2TDZlNHBKeE14NzA5",
    "source": "Al Arabiya",
    "published": "2026-12-31T07:26:00Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -567,11 +576,12 @@
    ]
   },
   {
-   "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkZCMFBlRldmUW91bmFMVnNDMUlacm9RMXF2NE1uckdhbnYxaDU4eWViOGQ4YlJwMGhVMWxrNjN4cUwwVUVTQjQ2NkVPMFpZSWlQRHp3bVJJeGtkeU1RU2thNkJJbUlDT1c3WEI4WXFDVXRpRUt4Tm55eHVtSndfa09QSWdrNVpCeGZQVg",
-   "source": "Yahoo",
-   "published": "2026-12-31T01:52:00Z",
-   "summary": ""
+   "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+   "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332",
+   "source": "CBC News",
+   "published": "2026-12-30T21:30:25Z",
+   "summary": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be…",
+   "image": "https://i.cbc.ca/ais/b3bf3466-836e-402d-8181-df701d93f5aa,1798665878666/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C513%2C5472%2C3078%29%3B"
   }
  ],
  "g7": [
@@ -620,13 +630,14 @@
  ],
  "turkey": [
   {
-   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
-   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-   "source": "ABC News",
-   "published": "2026-12-31T09:30:14Z",
-   "summary": "A bus crash in Turkey has killed 23 people and injured 26",
-   "image": "https://s.abcnews.com/images/International/wirestory_aa53702c518c654ac41fb3e0f4e53b88_16x9_1600.jpg",
+   "title": "Bus crash in eastern Turkey kills 23, state media reports",
+   "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855",
+   "source": "CBC News",
+   "published": "2026-12-31T11:05:56Z",
+   "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
+   "image": "https://i.cbc.ca/ais/fe6bdf29-82c0-462a-810f-c6a531a2ad04,1798705175265/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C348%2C3712%2C2088%29%3B",
    "also": [
+    "ABC News",
     "AP News"
    ]
   },
@@ -649,6 +660,16 @@
    "summary": ""
   },
   {
+   "title": "Turkey says Russian S-400s have left country, speculation points to Ethiopia as buyer",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3RNSnN4YnRPMGNtY3JET2NyUHJKYThOYlI5WGFvN0hBY1g4R1ByOU1LQW93R1lOcDBaaW5tdkkzcmNKeGFuWFNnQVNpWDA2bjBGQm9fRGxWWW50cGJMclQyU05SUDJreVc1RngyeGgwR2lkOFgwdFMyUlJYTF9MSFNWb29VWndHQU1tOXpGRQ",
+   "source": "Yahoo",
+   "published": "2026-12-30T23:06:14Z",
+   "summary": "",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Giant Handala Balloon in Turkey Ahead of Palestine March",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFRKZkhmN2xfZmlkWkc5Z0dBSEtoUmFBUkZ4Q1BWUDMyR1NJTWFzTWVyeG8tZGc4bnZfQXA4V0w0SE92dS1FRHRzdFZkSl9Jb195M2RIUU1jd0NkMVZpb2VQcHZ0Uy1qZ0V5ektDaFhEckgxbHdlU2l5Z25Fa0V2Uk1PLTVCZmpVeEFEOTZhVzltX3dVX3pKTGtBZG5tUWFCRUI0dWRjNWpxbllsZXfSAbMBQVVfeXFMUEhpdjRRZndMd3hwaDczT1VMbVBIVDNXS09Hdnc5bGVaYmtvVjJqLUJxN3BuT0toTTQ4QVc2VzBnVDN6ZTlyUmc5RnV3QmdxMXo0c0tBT21ZSG9BdlhZTjBrQkVzNllLX3FDR3NMdHB2VDdHbXVGYTBCNHNQc19KdnlkaDZVY2FGMm0wSzhIQkotZVJSdkVrOUVlYzV1M2k1UU4wOFpRLXZ1emYxZUZ1NDZfSzg",
    "source": "Al Arabiya",
@@ -660,13 +681,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa18xTVI5WERKdTYtMWlDX21rc3A2cGtNMEgyTnkyelVEMFBtZnlNanM1UFFweWl6ak9VQS1GT1NBeGl0LUxScnRueTNqZDNBeXY3Vzd2SzVaRklaOVRWcEl2NjAxOVBFWEpaZ0RhLVJQbGdtdEN3bkdLczVBXzZhYkVOUGViejZRaTl6QUJZcVZYdDRyV1lZTGN4d3V0XzU3",
    "source": "Arab News",
    "published": "2026-12-30T17:01:48Z",
-   "summary": ""
-  },
-  {
-   "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs",
-   "source": "AP News",
-   "published": "2026-12-30T12:20:00Z",
    "summary": ""
   },
   {
@@ -685,27 +699,19 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974"
   },
   {
-   "title": "Factbox-How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRDZQRWVSTHA0TVdBcnFGeUUyOEk2N3MwQVNkdnZ3dzNaek45WUs4UDBIc1JVNjRsOXVYY21KOVI0ekJOTmpxMllucENJVzNFUF9HcGlGQ09nSy1DdkFfSDVtZnpIOXFSR29LQkc2eThxT1VPbnRLNDVpWDREa3lEZGNvWnF0XzFtWUNzS3lXRmo",
-   "source": "Yahoo",
-   "published": "2026-12-30T11:09:15Z",
-   "summary": ""
-  },
-  {
-   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-   "source": "ABC News",
-   "published": "2026-12-30T06:52:00Z",
-   "summary": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel",
-   "image": "https://s.abcnews.com/images/US/wirestory_d3ade8f379f8c27bacf8ed87565c2b9b_16x9_1600.jpg"
-  },
-  {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "source": "NPR",
    "published": "2026-12-29T20:01:21Z",
    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg"
+  },
+  {
+   "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
+   "source": "CNN",
+   "published": "2026-12-28T05:01:24Z",
+   "summary": ""
   }
  ],
  "temple": [
@@ -762,7 +768,7 @@
    "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHViU2FkdGV0TElBOXczMFp4eEk1b0c4cEN6amJrYk5PRlpTaGFialZZMTVxRzBJcGJmd3pGSzE2Y3VYZ1ROcHJfT19MRGo2SFYwOFRJZ21OblFvMThIV0FIeFJlYzNoWVVjM2VUcFRCZlYzdXIyQ1Y5TFEzUXR0enZtcXNUUFpSdnpMTmRuYjhPdDdp",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-31T05:15:00Z",
+   "published": "2026-12-31T05:16:39Z",
    "summary": ""
   },
   {
@@ -857,7 +863,10 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHBzVzc4VVVxS1BFalJBb0NOZFEweFFpbDNRQy0zODROTUlTaXBuMmJPbml3RlUtTzdwRF9oMUxWLUY0amdza0Q4ekMySVFGY3hYLVpUcVpMOEk5MTNkaG5hN0pORTh2SE5GU09WYkdqMHRrbUhHQ0J0RnVHcWkyWXl4SnFHdHNSTlNRXw",
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-31T06:13:21Z",
-   "summary": ""
+   "summary": "",
+   "also": [
+    "Yahoo"
+   ]
   },
   {
    "title": "Asia stocks ease on AI worries, Fed tightening outlook; annual gains intact",
@@ -888,19 +897,19 @@
    ]
   },
   {
-   "title": "Fact Check: FAKE Images Show Chinese Military Cargo Plane Landing In Cuba In December 2026 -- Likely AI-Generated",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkZCMFBlRldmUW91bmFMVnNDMUlacm9RMXF2NE1uckdhbnYxaDU4eWViOGQ4YlJwMGhVMWxrNjN4cUwwVUVTQjQ2NkVPMFpZSWlQRHp3bVJJeGtkeU1RU2thNkJJbUlDT1c3WEI4WXFDVXRpRUt4Tm55eHVtSndfa09QSWdrNVpCeGZQVg",
-   "source": "Yahoo",
-   "published": "2026-12-31T01:52:00Z",
-   "summary": ""
-  },
-  {
    "title": "NSA urges some companies to upgrade encryption due to AI attacks",
    "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
    "source": "CBS News",
    "published": "2026-12-31T00:00:00Z",
    "summary": "The federal government on Wednesday urged companies that oversee sensitive national security systems to switch to upgraded encryption methods \"on an accelerated timeline.\"",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/7479788f-44d3-476b-a592-21ccb4e7255e/thumbnail/1200x630/84891498ba5fe11c10bdba6e9629f1d1/cbsn-fusion-understanding-the-nsas-quantum-computing-security-warning-thumbnail.jpg"
+  },
+  {
+   "title": "AI advances could weaken internet encryption, US agencies warn",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn",
+   "source": "CNN",
+   "published": "2026-12-31T00:40:00Z",
+   "summary": ""
   },
   {
    "title": "Anthropic scrambles to win back trust after Claude app test",
@@ -1525,14 +1534,10 @@
    "source": "CNN (live)"
   }
  ],
- "hazardsAt": "2026-12-31T11:02:11Z",
+ "hazardsAt": "2026-12-31T11:18:00Z",
  "warnings": [],
- "checked": "2026-12-31T11:02:11Z",
+ "checked": "2026-12-31T11:18:00Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Iran+war+OR+Hormuz+OR+Tehran+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=Russia+Putin+OR+China+Xi+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
