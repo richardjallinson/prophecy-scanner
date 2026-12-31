@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:35:18Z",
+ "updated": "2026-12-31T21:51:02Z",
  "items": [
   {
    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
@@ -132,20 +132,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3",
-   "source": "AP News",
-   "published": "2026-12-31T21:22:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Rose Parade will go ahead Saturday after historic delay, officials say",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTRvTmtZU2dZbVRTV3dwQllDX29yemZwczZYZG5rN2FOZnZVXzdMMWxQcVBEMnBWZDhGY2ZNSGxQTzh3clpRQ2tqaF9XY2lQbDd1TlBvVnBVdGtGRTlGeFJiMlV0UXR3QkMxaGZDVmhveU00U1l1akk5OUdrc25iTlFUTHJ5Q2pKczlEWklfdHhzR215UVFlNF9Oaw",
-   "source": "AP News",
-   "published": "2026-12-31T21:16:00Z",
-   "summary": ""
-  },
-  {
    "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
    "url": "https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524",
    "source": "ABC News",
@@ -192,9 +178,52 @@
    "published": "2026-12-31T17:24:51Z",
    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg"
+  },
+  {
+   "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+   "url": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+   "source": "NBC News",
+   "published": "2026-12-31T17:08:05Z",
+   "summary": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdjian reports on the prisoner swaps…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798736880086_now_current_russia_ukraine_cease_acc_261231_S3_1920x1080-i2qouk.jpg",
+   "also": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+   "url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
+   "source": "NBC News",
+   "published": "2026-12-31T13:19:42Z",
+   "summary": "The world began ringing in the new year Thursday after a 2026 that was dominated by wars and growing concerns about the potential threats posed by AI.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-ai-rs-829e86.jpg"
   }
  ],
  "trump": [
+  {
+   "title": "Incoming House Armed Services chair ‘deeply ambivalent’ about impeaching Trump",
+   "url": "https://www.nbcnews.com/meet-the-press/video/incoming-house-armed-services-chair-deeply-ambivalent-about-impeaching-trump-276155973584",
+   "source": "NBC News",
+   "published": "2026-12-31T21:33:34Z",
+   "summary": "Incoming House Armed Services Committee Chair Rep. Adam Smith (D-Wash.) joins Meet the Press NOW to discuss congressional oversight of President Trump’s military actions in Cuba, the threat of further escalation and the possibility of…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798752807931_now_mtp_full_smith_261231_S3_1920x1080-gofypv.jpg"
+  },
+  {
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "source": "BBC News",
+   "published": "2026-12-31T21:46:27Z",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+  },
+  {
+   "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
+   "source": "NBC News",
+   "published": "2026-12-31T21:45:44Z",
+   "summary": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media Thursday.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
+  },
   {
    "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
    "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
@@ -219,14 +248,6 @@
    "summary": ""
   },
   {
-   "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-   "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
-   "source": "NBC News",
-   "published": "2026-12-31T19:11:43Z",
-   "summary": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-donald-trump-ew-138p-a22879.jpg"
-  },
-  {
    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw",
    "source": "CNN",
@@ -240,14 +261,6 @@
    "published": "2026-12-31T18:29:32Z",
    "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/ee540bde-fd0d-4404-b5e2-f4caea68e1a2/thumbnail/1200x630/82c57abf5276bfb1cec427a8e384781b/gettyimages-2312014003.jpg"
-  },
-  {
-   "title": "Trump Reportedly Weighing New Strikes Against Iran",
-   "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
-   "source": "NBC News",
-   "published": "2026-12-31T12:43:36Z",
-   "summary": "The New York Times reports that top Trump administration met Wednesday at Mar-a-Lago to discuss a range of national security issues and that President Donald Trump is seriously weighing a return to major military strikes in Iran, citing…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798721013044_tdy_news_7a_gutierrez_trump_iran_strikes_261231_S3_1920x1080-7nn3pv.jpg"
   },
   {
    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
@@ -264,14 +277,6 @@
    "published": "2026-12-31T09:00:00Z",
    "summary": "Canada has long been an important player in Cuba, but the relationship has faded over the years, and Prime Minister Mark Carney has been criticized for seeming too cautious in his response to U.S. strikes on the island nation. As…",
    "image": "https://i.cbc.ca/ais/c4f78d93-c9c0-49c8-ab0d-eb20613e42f9,1798675135738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B"
-  },
-  {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "source": "BBC News",
-   "published": "2026-12-31T07:20:23Z",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
   },
   {
    "title": "Iran media broadcasts video that depicts Trump's assassination",
@@ -456,20 +461,20 @@
  ],
  "cuba": [
   {
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "source": "BBC News",
+   "published": "2026-12-31T21:46:27Z",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+  },
+  {
    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "source": "BBC News",
    "published": "2026-12-31T21:12:28Z",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-   "source": "BBC News",
-   "published": "2026-12-31T21:09:02Z",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Trump confirms Israeli intelligence briefing on Cuban drone threat to Mar-a-Lago",
@@ -554,13 +559,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "Republicans rebuke Trump’s Russia overtures at G20",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
-   "source": "Politico",
-   "published": "2026-12-17T08:00:00Z",
-   "summary": ""
   },
   {
    "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
@@ -680,7 +678,7 @@
  ],
  "ruchina": [
   {
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
    "source": "BBC News",
    "published": "2026-12-31T20:15:31Z",
@@ -728,16 +726,8 @@
    "title": "Xi calls on more people in Taiwan to join the ‘reunification’ cause in New Year message",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U0NPaGJLeDNiNzdRdTJQRmZfQUpFdmJ4Nk9LUnFmTFlha29iQkxKaUJ2b09oN2VtUkZUSGRUYk03aDEyQXc3aHJMSEpOY1dkengwSVZOTGJiRWptaWtxenJhUUdPOUFkdnJ4MHJWR1hxSlRIWDA2T3NMVTJPZF9DdXV3",
    "source": "AP News",
-   "published": "2026-12-31T13:35:18Z",
+   "published": "2026-12-31T13:04:00Z",
    "summary": ""
-  },
-  {
-   "title": "Investigation Alleges China Used Lawyer to Target US Diplomats",
-   "url": "https://www.today.com/video/investigation-alleges-china-used-lawyer-to-target-us-diplomats-276135493892",
-   "source": "NBC News",
-   "published": "2026-12-31T12:36:47Z",
-   "summary": "According to a New York Times report citing people familiar with the matter, a woman at prominent American law firm WilmerHale tried to use her job to compromise U.S. diplomats, Department of Justice investigators believe, by…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798720602539_tdy_news_7a_haake_china_lawyer_investigation_261231_S3_1920x1080-9mdbmk.jpg"
   },
   {
    "title": "China to subsidise NEV purchases under 2027 policy",
@@ -754,10 +744,25 @@
    "summary": ""
   },
   {
+   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+   "source": "NBC News",
+   "published": "2026-12-30T10:19:31Z",
+   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-ukraine-miners-rs-8f1761.jpg"
+  },
+  {
    "title": "China passes financial law to boost investor protections, curb illegal activity",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazBrZ0JRU0hYRTNMc2pFV3FuVEptelc2SkZTQUk1c2trdVVibkxXNzJwUUFHTi1URG9PcG9JZURBSDhrZW5BZ2RhRV9WNXNRVVlmbTQ1QjUxbnNfbmlydzdCNHVscVJDa054NzVFa2tjeE45TDh2cGw2UmY2clhjc1BFTktvTzlS",
    "source": "Yahoo Finance Australia",
    "published": "2026-12-31T09:30:12Z",
+   "summary": ""
+  },
+  {
+   "title": "Yemen urges China to tighten restrictions on arms supplies to Houthis",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2R5SFRqa3BjYUJYRnllUUxFckloMnVLTXlCeFNaNlFVeWE4Qm5iZFh3MUhWTlB6bHNCd2UzOVpDMXJ2VFVxTVl5eWt4dWpidlByc3dBY2VCUW1GcHhWMmVGWEs5YVV3eFFqNW5Pa3dSTzdnLVhNNnNjQUNZZFV6N0tiSWZIVGl3NkJ3bXNKam9HNHQwSmNiRlpkNEhudXg1UnVKVHh4YjhzVm1Gcy1EU2N1ZlU",
+   "source": "Arab News",
+   "published": "2026-12-31T07:50:46Z",
    "summary": ""
   },
   {
@@ -1459,10 +1464,12 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2026-12-31T21:35:18Z",
+ "hazardsAt": "2026-12-31T21:51:02Z",
  "warnings": [],
- "checked": "2026-12-31T21:35:18Z",
+ "checked": "2026-12-31T21:51:02Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=+(site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
