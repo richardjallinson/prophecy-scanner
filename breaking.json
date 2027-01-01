@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:38:34Z",
+ "updated": "2027-01-01T04:39:15Z",
  "items": [
   {
    "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
@@ -99,6 +99,17 @@
  ],
  "world": [
   {
+   "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+   "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834",
+   "source": "CBC News",
+   "published": "2027-01-01T03:26:50Z",
+   "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.",
+   "image": "https://i.cbc.ca/ais/561f1753-b880-43c0-b45d-3df207ba0c9e,1798773220053/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5547%2C3120%29%3B",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "source": "BBC News",
@@ -118,14 +129,6 @@
    ]
   },
   {
-   "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-   "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834",
-   "source": "CBC News",
-   "published": "2027-01-01T03:26:50Z",
-   "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.",
-   "image": "https://i.cbc.ca/ais/561f1753-b880-43c0-b45d-3df207ba0c9e,1798773220053/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5547%2C3120%29%3B"
-  },
-  {
    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
    "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
    "source": "NPR",
@@ -140,13 +143,6 @@
    "published": "2027-01-01T02:52:11Z",
    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
-  },
-  {
-   "title": "Trump declines to rule out sending troops into Cuba",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULXJhemc4S2lZenpFRjBNaG84eVF1UTY5LW5DeC05Uld3QzZlLWJvSy0yMzZ4UkIwbTRSdFctaWRhRkJDdTN1SGkyMm9iRnI2Y1owVWhsaTNrbDlwcUZadGNvaUp3TkZwN2FxWFdfSFFiUQ",
-   "source": "CNN",
-   "published": "2027-01-01T02:31:00Z",
-   "summary": ""
   },
   {
    "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
@@ -198,6 +194,14 @@
    "published": "2026-12-31T19:09:08Z",
    "summary": "Prime Minister Péter Magyar says police will investigate potential racist motives behind the fatal shooting of a nine-year-old Roma girl in Hungary",
    "image": "https://s.abcnews.com/images/International/wirestory_7aecb6c186c7f7b4e61e705e4e4ac062_16x9_1600.jpg"
+  },
+  {
+   "title": "India's space start-ups struggle to lift off commercially",
+   "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
+   "source": "DW",
+   "published": "2026-12-31T18:22:00Z",
+   "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market.",
+   "image": "https://static.dw.com/image/78005592_6.jpg"
   }
  ],
  "trump": [
@@ -838,13 +842,6 @@
    "summary": ""
   },
   {
-   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2F4bkh4YV84MHF3VlY0NWxOVHN6MGNmVkVEUXlVOW9QclY2M0RUTUlLSnJ4d3hWOTR5THpmcUNXWkZuMFg3OGwwQTlYakhyQmcxTkdZNjRiNXd0Sl85RDM4cHN3TlRDMEVRbWNTb1ZQeFZocTliSkFkQ3BOX3BqcQ",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-12-31T21:40:12Z",
-   "summary": ""
-  },
-  {
    "title": "FAA strikes deal for ownership stake in air traffic AI company",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ",
    "source": "Politico",
@@ -890,6 +887,13 @@
    "published": "2026-12-31T17:26:18Z",
    "summary": "Anthropic CEO Dario Amodei says security will be the company's top priority in 2027, even if it slows down building new models.",
    "image": "https://i.cbc.ca/ais/0acbc544-7f95-4cbd-bd43-3eeef7dc5a38,1798734736738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C4906%2C2759%29%3B"
+  },
+  {
+   "title": "Anthropic stock is off to the best start of any giant US IPO since 1999",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB",
+   "source": "Yahoo Finance",
+   "published": "2026-12-31T17:08:41Z",
+   "summary": ""
   }
  ],
  "images": {
@@ -1504,9 +1508,9 @@
    "source": "Times of Israel (live)"
   }
  ],
- "hazardsAt": "2027-01-01T04:38:34Z",
+ "hazardsAt": "2027-01-01T04:39:15Z",
  "warnings": [],
- "checked": "2027-01-01T04:38:34Z",
+ "checked": "2027-01-01T04:39:15Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
