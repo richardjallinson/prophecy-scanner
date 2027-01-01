@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:26:22Z",
+ "updated": "2027-01-01T15:51:35Z",
  "items": [
   {
    "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
@@ -100,12 +100,12 @@
  ],
  "world": [
   {
-   "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-   "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
-   "source": "BBC News",
-   "published": "2027-01-01T14:39:55Z",
-   "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+   "source": "CBC News",
+   "published": "2027-01-01T15:45:47Z",
+   "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
+   "image": "https://i.cbc.ca/ais/66e526ac-8d7f-447e-8885-53d11b867473,1798817196828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C265%2C6000%2C3375%29%3B"
   },
   {
    "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
@@ -113,6 +113,25 @@
    "source": "ABC News",
    "published": "2027-01-01T11:53:16Z",
    "summary": ""
+  },
+  {
+   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "source": "BBC News",
+   "published": "2027-01-01T15:39:51Z",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+  },
+  {
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "source": "BBC News",
+   "published": "2027-01-01T15:21:46Z",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
    "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
@@ -123,28 +142,12 @@
    "image": "https://s.abcnews.com/images/International/wirestory_82bd918d4b1ea3d48fbde3b9c8cbe663_16x9_1600.jpg"
   },
   {
-   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-   "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-   "source": "ABC News",
-   "published": "2027-01-01T14:10:26Z",
-   "summary": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
-   "image": "https://s.abcnews.com/images/International/wirestory_ae6b1e88e5ffc929d9d59e80f0c35380_16x9_1600.jpg"
-  },
-  {
    "title": "Pope in New Year's message condemns recent slaughter of Christians",
    "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
    "source": "CBS News",
    "published": "2027-01-01T14:07:12Z",
    "summary": "Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month.",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/655e96c8-4c65-4887-b881-cebe06506da8/thumbnail/1200x630g8/26c69336a9e97fe20a7ba1a15ba6078b/gettyimages-2311848614.jpg"
-  },
-  {
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "source": "BBC News",
-   "published": "2027-01-01T13:10:09Z",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
@@ -208,6 +211,14 @@
    ]
   },
   {
+   "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+   "source": "NBC News",
+   "published": "2027-01-01T15:31:51Z",
+   "summary": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-3-rs-2419d4.jpg"
+  },
+  {
    "title": "Board approves four of Trump's controversial DC renovation projects",
    "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
    "source": "BBC News",
@@ -240,7 +251,7 @@
    "source": "BBC News",
    "published": "2027-01-01T10:41:37Z",
    "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg"
   },
   {
    "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
@@ -267,15 +278,12 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/f2516b24-6407-4bf5-9b89-4134c5e52a61/thumbnail/1200x630/51b87ce75320132be0afd707f2ddecd6/cbsn-fusion-between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges-thumbnail.jpg"
   },
   {
-   "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
-   "url": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
-   "source": "NBC News",
-   "published": "2027-01-01T00:11:45Z",
-   "summary": "President Donald Trump told NBC News Thursday that he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, and said why he still felt comfortable hosting hold the G20 there a few weeks ago. NBC…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg",
-   "also": [
-    "Sky News"
-   ]
+   "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+   "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+   "source": "Sky News",
+   "published": "2026-12-31T21:22:00Z",
+   "summary": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
   },
   {
    "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
@@ -292,14 +300,6 @@
    "published": "2026-12-30T06:42:29Z",
    "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
    "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
-  },
-  {
-   "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-   "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
-   "source": "Politico",
-   "published": "2026-12-29T01:30:00Z",
-   "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
-   "image": "https://static.politico.com/18/16/4609b03a4cb9ba2cb6be2af47245/u-s-congress-71279.jpg"
   }
  ],
  "iran": [
@@ -400,7 +400,15 @@
    "source": "BBC News",
    "published": "2027-01-01T10:41:37Z",
    "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg"
+  },
+  {
+   "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+   "source": "NBC News",
+   "published": "2027-01-01T15:31:51Z",
+   "summary": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-3-rs-2419d4.jpg"
   },
   {
    "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
@@ -439,14 +447,6 @@
    "also": [
     "Sky News"
    ]
-  },
-  {
-   "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
-   "url": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
-   "source": "NBC News",
-   "published": "2026-12-31T23:53:54Z",
-   "summary": "President Trump told NBC News that he was briefed on Israeli intelligence that Cuban drones could potentially target his Mar-a-Lago estate in Florida. Trump’s comments come just days after he launched a “precision strike” against Cuba…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg"
   },
   {
    "title": "Home security footage captures US strike on Cuba",
@@ -490,6 +490,14 @@
    "published": "2026-12-30T12:19:32Z",
    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
+  },
+  {
+   "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+   "url": "https://abcnews.com/International/wireStory/havana-neighborhood-doors-pocked-shrapnel-sleepless-night-after-139244923",
+   "source": "ABC News",
+   "published": "2026-12-30T06:56:35Z",
+   "summary": "Fear grips a former fishing village under the shadow of the Christ of Havana statue",
+   "image": "https://s.abcnews.com/images/US/wirestory_84ef564b61e35b9140d56e1e952a3358_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -635,6 +643,26 @@
    "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg"
   },
   {
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+   "source": "CBC News",
+   "published": "2027-01-01T15:45:47Z",
+   "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
+   "image": "https://i.cbc.ca/ais/66e526ac-8d7f-447e-8885-53d11b867473,1798817196828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C265%2C6000%2C3375%29%3B",
+   "also": [
+    "BBC News",
+    "Sky News"
+   ]
+  },
+  {
+   "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+   "source": "NBC News",
+   "published": "2027-01-01T15:31:51Z",
+   "summary": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-3-rs-2419d4.jpg"
+  },
+  {
    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
    "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
    "source": "BBC News",
@@ -643,12 +671,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
-   "source": "NBC News",
-   "published": "2026-12-30T10:19:31Z",
-   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-ukraine-miners-rs-8f1761.jpg"
+   "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+   "source": "CBS News",
+   "published": "2027-01-01T12:26:21Z",
+   "summary": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/868471cc-f87f-4a2b-a431-fc86f91a7b2d/thumbnail/1200x630/be5e27dff11324c1422077d66c966c23/ukraine-russia-frontline.jpg"
   },
   {
    "title": "Can Japan break China's grip on rare earths?",
@@ -667,25 +695,24 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/58c80fd7-9af1-4cc8-98fb-989ea0a92aa0/thumbnail/1200x630/98cffd802735f7d32fd59bbc71f0d4d2/cbsn-fusion-justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china-thumbnail.jpg"
   },
   {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "source": "BBC News",
-   "published": "2026-12-31T20:15:31Z",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906",
+   "source": "CBC News",
+   "published": "2026-12-31T12:35:42Z",
+   "summary": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago.",
+   "image": "https://i.cbc.ca/ais/1901ac1d-7ff6-47b4-af32-dba457bc30d7,1798719791506/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C5000%2C2812%29%3B",
    "also": [
-    "CBC News",
     "NPR",
-    "Sky News"
+    "NBC News"
    ]
   },
   {
-   "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-   "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
-   "source": "CBC News",
-   "published": "2026-12-30T20:00:58Z",
-   "summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are…",
-   "image": "https://i.cbc.ca/ais/9d2c025f-03a3-4263-92ca-0afc1f2186a5,1798650468155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7683%2C4321%29%3B"
+   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:27Z",
+   "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
+   "image": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_16x9_1600.jpg"
   },
   {
    "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
@@ -694,14 +721,6 @@
    "published": "2026-12-30T07:13:00Z",
    "summary": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-mongolia-a-altannar_7444216.jpg?20261230071932"
-  },
-  {
-   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-   "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
-   "source": "NBC News",
-   "published": "2026-12-29T12:43:36Z",
-   "summary": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-xi-trump-2-rs-becacb.jpg"
   }
  ],
  "ai": [
@@ -804,7 +823,7 @@
  "images": {
   "https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027": "https://groupofnations.com/wp-content/uploads/2026/10/hero-leader-trump-2026-1024x576.jpg",
   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
   "https://www.jpost.com/israel-news/article-920039": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746736",
   "https://www.jpost.com/israel-news/article-920025": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747645",
   "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
@@ -910,6 +929,9 @@
   "title": "This week so far",
   "text": "Meter: 66% → 68% toward 2027\nNo factor changed direction. The US took the G7 chair on Jan 1, meeting a checkpoint (+2).\n\nBiggest stories\n• The US struck naval and military targets in Havana; Trump says the strikes hit Cuba's main drone site. ([CBC News](https://www.cbc.ca/news/world/trump-us-cuba-9.7475509))\n• Trump weighed renewed strikes on Iran and Israel went on high alert, then he said nothing is imminent. ([Times of Israel](https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/))\n• The UN Security Council met in emergency session over the Cuba strikes, with China and Russia leading the criticism. ([BBC News](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo))\n• Syria is said to be seeking direct talks with Israel on a security deal; Eisenkot says it is neither a peace nor a security agreement. ([Jerusalem Post](https://www.jpost.com/israel-news/article-919797))\n• The United States takes the G7 chair for 2027. ([Group of Nations](https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/))\n\nProphetic markers\n• Ten horns (G7): the US now chairs the G7; still seven members. ([Group of Nations](https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/))\n• Third Temple: a red heifer brought from Texas is pregnant in Israel. ([Jerusalem Post](https://www.jpost.com/judaism/article-919974))\n• Image of the beast (AI): the IDF opened a robotics and AI branch aiming at autonomous combat units. ([Times of Israel](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/))\n• King of the north (Russia): Putin hosted Slovakia's Fico in Moscow. ([ABC News](https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887))"
  },
+ "feedErrors": [
+  "gdacs: HTTP Error 400: Bad Request"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1023877",
@@ -1424,23 +1446,8 @@
   }
  ],
  "hazardsAt": "2027-01-01T15:26:22Z",
- "warnings": [
-  {
-   "id": "nws-3ed1e21bee44ee6d694c4016beb0a34dd5.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Los Angeles, CA",
-   "summary": "Tornado Warning issued January 1 at 7:32AM PST until January 1 at 8:15AM PST by NWS Los Angeles/Oxnard CA",
-   "place": "Los Angeles, CA, United States",
-   "lon": -118.162,
-   "lat": 34.115,
-   "at": "2027-01-01T07:32:00-08:00",
-   "until": "2027-01-01T08:15:00-08:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2027-01-01T15:26:22Z",
+ "warnings": [],
+ "checked": "2027-01-01T15:51:35Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
