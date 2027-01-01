@@ -1,13 +1,6 @@
 {
- "updated": "2027-01-01T11:44:32Z",
+ "updated": "2027-01-01T12:00:19Z",
  "items": [
-  {
-   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
-   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria",
-   "source": "Times of Israel",
-   "published": "2026-12-31T23:29:15Z",
-   "summary": "Former prime minister Benjamin Netanyahu said he told Trump his impression of Syrian President Ahmed al-Sharaa was 'completely mistaken' and that he rejected a US call to withdraw from Syria."
-  },
   {
    "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
    "url": "https://www.jpost.com/israel-news/article-920039",
@@ -15,6 +8,14 @@
    "published": "2027-01-01T10:29:21Z",
    "summary": "Finance Minister Liran Avisar Ben-Horin presented the draft Arrangements Law on Friday, outlining extensive economic and government reforms ahead of cabinet approval of the state budget.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746736"
+  },
+  {
+   "title": "The battle for a new Middle East: What 2027 holds for Israel and its neighbors - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919927",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T11:48:26Z",
+   "summary": "With Iran weakened, new leadership in Jerusalem, and Trump pursuing a different regional order, 2027 could determine whether the Middle East moves from conflict to prosperity.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753139"
   },
   {
    "title": "Tens of thousands join rally for Gaza in Istanbul",
@@ -47,6 +48,25 @@
    "summary": ""
   },
   {
+   "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
+   "url": "https://www.jpost.com/judaism/article-919974",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T15:33:27Z",
+   "summary": "Four years after five red heifers were flown from Texas to Israel, organizers at ancient Shiloh are hoping for the birth of an entirely red female calf.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3200,w_2400/753203"
+  },
+  {
+   "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919895",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T06:48:12Z",
+   "summary": "A New York Times investigation documented at least 775 civilian deaths in Iran, with the IDF acknowledging that some casualty estimates were too low.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/719779",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
    "title": "Jewish business owners Josh Kushner, Bob Iger sign purchase agreement for Lakers",
    "url": "https://www.jpost.com/international/article-920033",
    "source": "Jerusalem Post",
@@ -74,39 +94,34 @@
    "source": "Times of Israel",
    "published": "2027-01-01T05:09:39Z",
    "summary": ""
-  },
-  {
-   "title": "IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
-   "url": "https://www.jpost.com/israel-news/article-919993",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T04:00:29Z",
-   "summary": "The IDF has seen rising suspected suicide incidents since the start of the Israel-Hamas war, but has recorded fewer attempted suicides in the same period.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3415,w_5120/660907"
-  },
-  {
-   "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
-   "url": "https://www.jpost.com/judaism/article-919974",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T15:33:27Z",
-   "summary": "Four years after five red heifers were flown from Texas to Israel, organizers at ancient Shiloh are hoping for the birth of an entirely red female calf.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3200,w_2400/753203"
   }
  ],
  "world": [
   {
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-   "source": "BBC News",
-   "published": "2027-01-01T11:03:29Z",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "source": "NPR",
+   "published": "2027-01-01T11:50:49Z",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5107x3405+0+0/resize/5107x3405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
+   "also": [
+    "ABC News"
+   ]
   },
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "source": "BBC News",
-   "published": "2026-12-31T23:53:11Z",
+   "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+   "source": "ABC News",
+   "published": "2027-01-01T11:53:16Z",
    "summary": ""
+  },
+  {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "source": "BBC News",
+   "published": "2027-01-01T11:53:42Z",
+   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Journalist shot dead while eating outside his home with family",
@@ -117,6 +132,14 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/faa31663-67b3-449e-8de2-04e7f8fe260a/thumbnail/1200x630g6/c0b9b5d9e1c2c4f325f2b188292120ae/vega-981871895-1627112716106057-2210537287070731909-n.jpg"
   },
   {
+   "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
+   "url": "https://www.cbc.ca/news/world/kashmir-rescue-efforts-snow-avalanche-9.7478873",
+   "source": "CBC News",
+   "published": "2027-01-01T11:38:36Z",
+   "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote, avalanche-hit village in Indian Kashmir, an army official said on Friday.",
+   "image": "https://i.cbc.ca/ais/d58f9f9f-ef6d-4990-a84b-7b7f89165fd5,1798802890116/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C437%2C8389%2C4718%29%3B"
+  },
+  {
    "title": "Storm Éric slams France, snarling new year travel with wind, rain and snow",
    "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
    "source": "ABC News",
@@ -125,12 +148,12 @@
    "image": "https://s.abcnews.com/images/International/wirestory_82bd918d4b1ea3d48fbde3b9c8cbe663_16x9_1600.jpg"
   },
   {
-   "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-   "source": "ABC News",
-   "published": "2027-01-01T11:14:23Z",
-   "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
-   "image": "https://s.abcnews.com/images/International/wirestory_9bdcf30fff210d6ae6b4afd7a1949c61_16x9_1600.jpg"
+   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "source": "BBC News",
+   "published": "2027-01-01T11:03:29Z",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
   },
   {
    "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
@@ -141,33 +164,17 @@
    "image": "https://i.cbc.ca/ais/9bd9ef7e-12f3-4eeb-9803-962086fb84b1,1798799428754/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C4889%2C2750%29%3B"
   },
   {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "source": "BBC News",
-   "published": "2027-01-01T10:41:37Z",
-   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
-   "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860",
-   "source": "CBC News",
-   "published": "2027-01-01T09:49:22Z",
-   "summary": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.",
-   "image": "https://i.cbc.ca/ais/8a5932f2-47c1-41f9-a093-3d5569b097f6,1798791602527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C4575%2C2573%29%3B"
+   "title": "One Extraordinary Photo: New Year’s Fanfare",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONzYxVTVpWjNGNWRJUDNLbTc3RlFZdU1KRzhlOFRLM0NkdzJWUklTOUR0XzBOT3JuYkxWMVJ5cWx4aVNGMzZfZmdfdDB4bTVTeWlQWGpMNjl0RUVTWkF1OXBKd0owWHRPZ2NuOEJhRlU1MmFBclh1dHpxQ2k5S19GMF8ydC0",
+   "source": "AP News",
+   "published": "2027-01-01T11:03:00Z",
+   "summary": ""
   },
   {
    "title": "If 2026 was a hinge year, 2027 will be a test of endurance",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84em5CcXgtTS1jTDMwXzNpeVhCRXlUUFBLeHBFNlNYTzJ6d25FdzEtcnBGVFBGZkdpX01RSGpIaVc2d2llbHQ3dFdqU3AyR0o2TGdwdVNkU28zdk1VTlppRGxLRFpBOVJ4aUt2QWkta0JScHp4dWpQc3A4MDhlNVU",
    "source": "CNN",
    "published": "2027-01-01T10:00:21Z",
-   "summary": ""
-  },
-  {
-   "title": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85NWpJVFM1SG1zX01XVlhCQ0FiY21vc290Qm9oRTFKblBYQ0VZb1Z5U3BWLWlrRDhsb0RqbzMyM0d4TWU5aUl2VDlfY0VEZkJvcmxQMlJhUExUNzBwRUVwbXU1bFRwZFNJbjl6Z21abFJBZw",
-   "source": "CNN",
-   "published": "2027-01-01T10:00:20Z",
    "summary": ""
   },
   {
@@ -232,17 +239,9 @@
    "summary": "The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overwhelming public comment opposing the…",
    "image": "https://s.abcnews.com/images/US/wirestory_983b58e2c0804322a55a67d811a949cb_16x9_1600.jpg",
    "also": [
-    "AP News",
     "BBC News",
     "NPR"
    ]
-  },
-  {
-   "title": "Is the Lincoln Memorial a building? Trump officials say no in heated NYE meeting",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzZrR0J2T01DTjJJVGpDcVlqX01ndjJ4TzVIODV0eDJyQy16bHFWSnNmLVpYbUtMN2xablVrVzEtOTRnbE1xeHVoYWpPTlc1dEhFdHlQMXZWOVJaallxVkZtOE5BUncwclVfcjZ0X3VZRVZua3hUMDVuVlNFcHlmMTBpUTU0WVMzejdoQWFBdkFPOEpFSnlaTnpIYjY4aUFRSVBfSzctaHg5N1FPYkV4RTQ0Z3RaVmdGSVVrZ1hwcWtHMl96bjFSVnZOQTBuQ1ZXMlMxSXVn",
-   "source": "Politico",
-   "published": "2027-01-01T03:38:00Z",
-   "summary": ""
   },
   {
    "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
@@ -278,16 +277,36 @@
    "published": "2026-12-30T06:42:29Z",
    "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
    "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
+  },
+  {
+   "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+   "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+   "source": "Politico",
+   "published": "2026-12-29T01:30:00Z",
+   "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+   "image": "https://static.politico.com/18/16/4609b03a4cb9ba2cb6be2af47245/u-s-congress-71279.jpg"
+  },
+  {
+   "title": "Trump’s Trumpiest era?",
+   "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+   "source": "Politico",
+   "published": "2026-12-21T10:45:00Z",
+   "summary": "",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/c338d518-161e-4842-b4ae-581c595a02d4/2b9c417a-33bc-46cd-bbd9-471f16d0562f/1280x720/match/image.jpg"
   }
  ],
  "iran": [
   {
-   "title": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T23:36:00Z",
-   "summary": "The denial came after Iranian media reported explosions at several locations in the country and a strike on the air force base in Bandar Abbas.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177"
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+   "source": "BBC News",
+   "published": "2027-01-01T06:13:43Z",
+   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+   "also": [
+    "Yahoo",
+    "NBC News"
+   ]
   },
   {
    "title": "Iran denies US claim it provided military aid to Cuba",
@@ -302,26 +321,6 @@
    "source": "Al Arabiya",
    "published": "2027-01-01T07:15:00Z",
    "summary": ""
-  },
-  {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "source": "BBC News",
-   "published": "2027-01-01T06:13:43Z",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-   "also": [
-    "Yahoo",
-    "NBC News"
-   ]
-  },
-  {
-   "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
-   "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
-   "source": "CBC News",
-   "published": "2026-12-31T11:46:46Z",
-   "summary": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic…",
-   "image": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B"
   },
   {
    "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
@@ -339,11 +338,39 @@
    "summary": ""
   },
   {
+   "title": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T23:36:00Z",
+   "summary": "The denial came after Iranian media reported explosions at several locations in the country and a strike on the air force base in Bandar Abbas.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177"
+  },
+  {
    "title": "Ex-Mossad chief: Our plan to topple Iran regime would have worked if implemented as intended, still could",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcUhfYldwWmF0RFlIZGNJZmZhWHRoaDNNRE9rdWRLeEtlOG9veVZLaGNPWEJidnFJcV85UlJCRThtRlI5VWdOdTdXbk1EU2FaaXJOMlNYTGJzRkp6QVIwMmkzRnZucFRkUE5PU3N4ZTdwRFY3T191X1pSczJNdDk4MG9ldWdtMURGLUxNTF93X2tzMWVZbXdTYWNQSmZSLVdyalJ0NFYwQ25XTXJnRU9kYkxlbkV0YXdjaVFWNzdOU3RDdUJLSUpuLWZMc0VSbFF3RVNR",
    "source": "Times of Israel",
    "published": "2026-12-31T23:41:29Z",
    "summary": ""
+  },
+  {
+   "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+   "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
+   "source": "CBC News",
+   "published": "2026-12-31T11:46:46Z",
+   "summary": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic…",
+   "image": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+   "also": [
+    "Yahoo",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "‘The final war’: Israeli mystic warns Iran is waiting for US to back away from Israel",
+   "url": "https://www.jpost.com/israel-news/article-920006",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T19:09:41Z",
+   "summary": "Rabbi Nir Ben Artzi urged Israel’s political rivals to form a unity government as President Donald Trump weighed renewed military action against Tehran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/710657"
   },
   {
    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
@@ -431,9 +458,9 @@
   },
   {
    "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVRydlgxa0xqRjR0TnZHOWVfX0RaYWRQbEd3b1NUVDhpY2hiLWRQLTl0UHgzN253NV90LVlsdmwyVTJkTllpTnRfZDF1V3NVQlVQeE1kdUdXMUtCaU1LLUppOTFGcUQ1SHVjbm9iN3p2NF9EcnBUMlJTNGc0Y1FEejNXMXI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA",
    "source": "CNN",
-   "published": "2026-12-26T16:48:15Z",
+   "published": "2026-12-26T16:45:53Z",
    "summary": "",
    "also": [
     "AP News"
@@ -441,14 +468,6 @@
   }
  ],
  "cuba": [
-  {
-   "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
-   "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
-   "source": "Sky News",
-   "published": "2026-12-31T21:22:00Z",
-   "summary": "Trump said he was briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago. Netanyahu denied knowing of any Cuban threat or briefing Trump on it, the Times of Israel reports; sources earlier said US intelligence had not cor",
-   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
-  },
   {
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
@@ -458,7 +477,8 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
    "also": [
     "Times of Israel",
-    "Al Arabiya"
+    "Al Arabiya",
+    "Yahoo"
    ]
   },
   {
@@ -546,6 +566,14 @@
  ],
  "g7": [
   {
+   "title": "The United States takes the G7 chair for 2027",
+   "url": "https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/",
+   "source": "Group of Nations",
+   "published": "2027-01-01T11:51:00Z",
+   "summary": "France's G7 presidency ended at midnight; the United States holds the chair for 2027 and will host the 53rd summit.",
+   "image": "https://groupofnations.com/wp-content/uploads/2026/10/hero-leader-trump-2026-1024x576.jpg"
+  },
+  {
    "title": "Republicans rebuke Trump’s Russia overtures at G20",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3BqeC1OY1ZzcXpXZFBRWGNfOE9pLVJHX0tQUC1uV0VhbTBHT0R0NkRLN0QybWZ2eGFYU3FFaEllV2VfdWRONjF3RnNISXl6TDNhMFhkTjhVcG1MOWJ4ajFnV2RQYXFjUVEybjhjakdwamt4MWdzUF9Hd0loTVJZUlF6TTE4Zld2bnkxbFQ3bw",
    "source": "Politico",
@@ -589,6 +617,13 @@
   }
  ],
  "turkey": [
+  {
+   "title": "Tens of thousands join rally for Gaza in Istanbul",
+   "url": "https://www.timesofisrael.com/liveblog_entry/tens-of-thousands-join-rally-for-gaza-in-istanbul/",
+   "source": "Times of Israel",
+   "published": "2027-01-01T10:51:31Z",
+   "summary": "Tens of thousands rallied in Istanbul for Gaza on New Year's Day."
+  },
   {
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
    "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
@@ -719,7 +754,8 @@
    "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
    "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg",
    "also": [
-    "Yahoo"
+    "Yahoo",
+    "AP News"
    ]
   },
   {
@@ -754,19 +790,19 @@
    ]
   },
   {
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
+   "source": "AP News",
+   "published": "2027-01-01T07:03:00Z",
+   "summary": ""
+  },
+  {
    "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
    "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
    "source": "CBC News",
    "published": "2026-12-30T20:00:58Z",
    "summary": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are…",
    "image": "https://i.cbc.ca/ais/9d2c025f-03a3-4263-92ca-0afc1f2186a5,1798650468155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7683%2C4321%29%3B"
-  },
-  {
-   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
-   "source": "AP News",
-   "published": "2027-01-01T07:03:00Z",
-   "summary": ""
   },
   {
    "title": "China Merchants Bank Stock And 2 Chinese Financials Under New Rules",
@@ -815,12 +851,11 @@
  ],
  "ai": [
   {
-   "title": "AI labs agree to hire external safety auditors by 31 December",
-   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
-   "source": "The Next Web",
-   "published": "2026-12-31T23:52:00Z",
-   "summary": "Six frontier AI labs faced a Dec 31 deadline, set by the White House AI task force under the voluntary AI safety accord, to bring in outside safety auditors.",
-   "image": "https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.jpg"
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
+   "source": "AP News",
+   "published": "2027-01-01T07:03:00Z",
+   "summary": ""
   },
   {
    "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
@@ -844,13 +879,6 @@
    "summary": ""
   },
   {
-   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
-   "source": "AP News",
-   "published": "2027-01-01T07:03:00Z",
-   "summary": ""
-  },
-  {
    "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamdDVWM2NllnLTdaMXhST3ZmSGs1b1J0dF9vTDhUNUYtNldXWkdKNDlxRnF1MnQyN251WlRsZjdBTWg1Q3BiejBvdFJjRTdjaUYyaTl4eE1JcVJlWXNhRFBzT2J1Q2lkVWNETW94azhJdnVyZUNXMGp0SU1rTzFRN21iU2lnUVpyM2xnY3BqRzdVTUZSQ3c",
    "source": "Yahoo Finance Australia",
@@ -862,6 +890,13 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeE94Mk9kbk1LVFRQMUZMNEs5dzQ2WTBIZjQ2UXZ1UTNFSmlWYXRubzNUdFl1S2k4elFhMFdhdkR1LW8xazFmTGMyUmx6ak9JTmZOS29iS212Zl9rVTl6cnRCbG1acXJfMHhsa3A4VWlsV0hRNzAyR21oMWxKeHIyeVc3WGtaeVA0Uzk4cUpmeFdsSXJFaTg2MWZ2VjROM1hMTlYzNVdNdTJiS2RmZGd6T1VyRXMzNnMzaGFFM005RmctaU9TemgwMk93UFRwYVpPa3Z5Xy1pNm5YdEdQSENhOXhyVExhamFi",
    "source": "Arab News",
    "published": "2026-12-31T22:34:20Z",
+   "summary": ""
+  },
+  {
+   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2F4bkh4YV84MHF3VlY0NWxOVHN6MGNmVkVEUXlVOW9QclY2M0RUTUlLSnJ4d3hWOTR5THpmcUNXWkZuMFg3OGwwQTlYakhyQmcxTkdZNjRiNXd0Sl85RDM4cHN3TlRDMEVRbWNTb1ZQeFZocTliSkFkQ3BOX3BqcQ",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T21:40:12Z",
    "summary": ""
   },
   {
@@ -889,22 +924,26 @@
    "summary": ""
   },
   {
-   "title": "2026 was the year that AI became impossible to ignore",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "source": "NPR",
-   "published": "2026-12-31T17:31:03Z",
-   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg"
-  },
-  {
    "title": "Saudi businesses face new questions over AI data ownership",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1U3WWVLSDVvNUcwOTI2bHlTOTBHd1ExN0xfVTZUcWltWUxkZGJVbkJQSEJhN3NHMF9VMTR2T0ZRVHRuR2EyOXZzemV1WEx1RmNfVnF6cVVnOWNUV0YwMUUyM2ttMWhxa3Z4czJPdzBueC10UG1FR0tIMDJGT3hnbHZPWVh2Tm8wQmZmcnZoa0JqYjg0dVg4YUs1WEJOSkprYnc",
    "source": "Arab News",
    "published": "2026-12-31T18:13:32Z",
    "summary": ""
+  },
+  {
+   "title": "Analysis-Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZTlzeTROMlVDbDBpUTlIcWJjdU1jTnprNDdjbFNFS2lGWmpxUlZhZWV4b2RNUWw4aFZ3bGtBRGZwQWU5SGsteFFiR1dBTHdUcC05LUJrMC1GUHUzelh4N3ZDaEkydzZuQ0Y0QmVrRTVOUDdBaEdvQWxfc3VmQQ",
+   "source": "Yahoo Finance",
+   "published": "2026-12-31T17:40:31Z",
+   "summary": ""
   }
  ],
  "images": {
+  "https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027": "https://groupofnations.com/wp-content/uploads/2026/10/hero-leader-trump-2026-1024x576.jpg",
+  "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+  "https://www.jpost.com/israel-news/article-920039": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746736",
+  "https://www.jpost.com/israel-news/article-920025": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747645",
   "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
   "https://www.jpost.com/middle-east/article-920014": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/725875",
   "https://www.jpost.com/middle-east/iran-news/article-920017": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177",
@@ -943,66 +982,74 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919675": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752827",
   "https://www.jpost.com/israel-news/article-919668": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3684,w_5527/500385",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_673,w_1200/752012",
-  "https://www.bbc.co.uk/news/articles/cqkggny12j9ro": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
-  "https://abcnews.com/international/wirestory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994": "https://s.abcnews.com/images/US/wirestory_473b93072343e4cb53fab243d1a4800e_16x9_1600.jpg",
-  "https://abcnews.com/international/wirestory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104": "https://s.abcnews.com/images/International/wirestory_0623d819e8b66487020f87b498a89173_16x9_1600.jpg",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3523,w_5285/752799",
-  "https://www.jpost.com/middle-east/article-919652": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/706943",
-  "https://www.jpost.com/defense-and-tech/article-919664": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1400,w_1400/750528",
-  "https://www.jpost.com/middle-east/iran-news/article-919633": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2814,w_5000/752763",
-  "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg"
+  "https://www.bbc.co.uk/news/articles/cqkggny12j9ro": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png"
  },
  "noImage": [
   "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
   "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393"
  ],
  "notes": {
-  "israel": "Netanyahu, now out of office, says he told Trump his read of Sharaa was completely mistaken and refused a US call to leave Syria. Washington wants a deal with Damascus. The new government has not yet said how far it will bend.",
-  "world": "Washington has raised its tariff on Canadian cars to 35%. Canada is among the horns watched in Daniel 7:8, but tariffs are pressure, not subjugation.",
-  "iran": "Explosions were reported near the airport at Bandar Abbas, and Iranian officials deny any attack. The report is unconfirmed. It comes as Washington weighs fresh strikes on Iran.",
-  "cuba": "Trump says he was told Cuban drones could hit his Florida estate. Netanyahu denies knowing of any such threat. Strikes and warnings are not yet one who \"went forth conquering\" (Revelation 6:2).",
-  "temple": "A red heifer brought from Texas is now pregnant in Israel. A calf is not a temple, and nothing here touches the Mount. Revelation 11:1 still needs a temple to measure.",
-  "ai": "Six frontier AI labs faced a year-end deadline to bring in outside safety auditors. The White House accord behind it is voluntary, with no law to enforce it."
+  "israel": "The finance minister has put a two-year economic plan before the cabinet, with the state budget to follow. That budget still has to clear the Knesset. A government that cannot pass one will not last long enough to sign anything.",
+  "world": "Pope Leo opened the year with a call for peace in a world given over to the \"worship of power.\" Daniel 11:38 speaks of one who honours \"the God of forces.\"",
+  "g7": "The United States holds the G7 chair from today. The table still seats seven. Daniel 7:7 counts ten horns, and no member has moved to add three.",
+  "iran": "Trump says nothing is imminent against Iran, though he accuses Tehran of misbehaving. Iran says it is ready for war. No strike has been ordered.",
+  "turkey": "Tens of thousands rallied for Gaza in Istanbul on New Year's Day. Ezekiel 38:6 names Togarmah among those who come against the land. A rally is not an army.",
+  "cuba": "Trump says he expects the Castro family to leave Cuba and that all options remain open. Raúl Castro says the island will overcome. Strikes on Havana have not put US forces in control of Cuban ground.",
+  "ruchina": "Xi says reunification with Taiwan is coming. Lai answers with a call for peace and the status quo. Words at New Year move no armies, but the kings of the east (Revelation 16:12) are still watched.",
+  "ai": "China's draft AI law calls for strict controls to curb \"extreme risks,\" and New York's AI safety law took effect today. Lawmakers on both sides of the Pacific are now worried enough to write it into law."
  },
- "notesAt": "2026-12-31T23:53:11Z",
+ "notesAt": "2027-01-01T11:53:16Z",
  "noteLinks": {
   "israel": {
-   "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria"
+   "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/article-920039"
   },
   "world": {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+   "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+  },
+  "g7": {
+   "title": "The United States takes the G7 chair for 2027",
+   "source": "Group of Nations",
+   "url": "https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/"
   },
   "iran": {
-   "title": "Explosions reported near Bandar Abbas airport in southern Iran, officials deny attack - report",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+  },
+  "turkey": {
+   "title": "Tens of thousands join rally for Gaza in Istanbul",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/tens-of-thousands-join-rally-for-gaza-in-istanbul/"
   },
   "cuba": {
-   "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
-   "source": "Sky News",
-   "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984"
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
   },
-  "temple": {
-   "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/judaism/article-919974"
+  "ruchina": {
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734"
   },
   "ai": {
-   "title": "AI labs agree to hire external safety auditors by 31 December",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ"
   }
  },
  "week": {
-  "at": "2026-12-31T11:52:03Z",
+  "at": "2027-01-01T11:53:16Z",
   "weekOf": "Week of Mon Dec 28, 2026",
   "title": "This week so far",
-  "text": "Meter: 66% toward 2027, unchanged since Monday\nNo factor changed direction; Monday's time drift took it down one point from 67.\n\nBiggest stories\n• Trump is weighing renewed strikes on Iran; Israel is on high alert and Eisenkot convened the security cabinet. ([Times of Israel](https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes))\n• The US struck naval and military targets in Havana; Trump says the strikes hit Cuba's main drone site. ([CBC News](https://www.cbc.ca/news/world/trump-us-cuba-9.7475509))\n• The UN Security Council met in emergency session over the Cuba strikes, with China and Russia leading the criticism. ([BBC News](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo))\n• Netanyahu refused to leave the prime minister's residence, citing security. ([CBS News](https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/))\n• The Houthis claim four attacks on Saudi infrastructure and urged the evacuation of Saudi Red Sea ports. ([Jerusalem Post](https://www.jpost.com/middle-east/article-919848))\n\nProphetic markers\n• King of the north (Russia): a second holiday truce took effect and hundreds more prisoners were swapped. ([BBC News](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo))\n• Kings of the east (China): a bill barring advanced AI chip sales to China is set to become law. ([CBS News](https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/))\n• Image of the beast (AI): the IDF opened a fourth branch for robotics and AI, eyeing autonomous combat units. ([Times of Israel](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/))"
+  "text": "Meter: 66% → 68% toward 2027\nNo factor changed direction. The US took the G7 chair on Jan 1, meeting a checkpoint (+2).\n\nBiggest stories\n• The US struck naval and military targets in Havana; Trump says the strikes hit Cuba's main drone site. ([CBC News](https://www.cbc.ca/news/world/trump-us-cuba-9.7475509))\n• Trump weighed renewed strikes on Iran and Israel went on high alert, then he said nothing is imminent. ([Times of Israel](https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/))\n• The UN Security Council met in emergency session over the Cuba strikes, with China and Russia leading the criticism. ([BBC News](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo))\n• Syria is said to be seeking direct talks with Israel on a security deal; Eisenkot says it is neither a peace nor a security agreement. ([Jerusalem Post](https://www.jpost.com/israel-news/article-919797))\n• The United States takes the G7 chair for 2027. ([Group of Nations](https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/))\n\nProphetic markers\n• Ten horns (G7): the US now chairs the G7; still seven members. ([Group of Nations](https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/))\n• Third Temple: a red heifer brought from Texas is pregnant in Israel. ([Jerusalem Post](https://www.jpost.com/judaism/article-919974))\n• Image of the beast (AI): the IDF opened a robotics and AI branch aiming at autonomous combat units. ([Times of Israel](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/))\n• King of the north (Russia): Putin hosted Slovakia's Fico in Moscow. ([ABC News](https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887))"
  },
+ "feedErrors": [
+  "gdacs: The read operation timed out"
+ ],
  "hazards": [
   {
    "id": "gdacs-DR-1023877",
@@ -1506,22 +1553,23 @@
  "hazardsAt": "2027-01-01T11:44:32Z",
  "warnings": [
   {
-   "id": "nws-6d28761e478cc7d37e60f00cfc2bfd587a.001.1",
+   "id": "nws-8f300d45288601309ee5787f22850b67f4.001.1",
    "category": "Weather",
    "warning": true,
    "headline": "Tornado Warning · Santa Barbara, CA",
-   "summary": "Tornado Warning issued January 1 at 3:32AM PST until January 1 at 3:45AM PST by NWS Los Angeles/Oxnard CA",
+   "summary": "Tornado Warning issued January 1 at 3:20AM PST until January 1 at 4:15AM PST by NWS Los Angeles/Oxnard CA",
    "place": "Santa Barbara, CA, United States",
-   "lon": -120.35,
-   "lat": 34.591,
-   "at": "2027-01-01T03:32:00-08:00",
-   "until": "2027-01-01T03:45:00-08:00",
+   "lon": -120.308,
+   "lat": 34.895,
+   "at": "2027-01-01T03:20:00-08:00",
+   "until": "2027-01-01T04:15:00-08:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2027-01-01T11:44:32Z",
+ "checked": "2027-01-01T12:00:19Z",
  "feedsFailed": [
+  "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: no items",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
