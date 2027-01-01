@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:55:48Z",
+ "updated": "2027-01-01T18:20:22Z",
  "items": [
   {
    "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
@@ -10,7 +10,7 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746736"
   },
   {
-   "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran - report",
+   "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
    "url": "https://www.jpost.com/israel-news/article-920059",
    "source": "Jerusalem Post",
    "published": "2027-01-01T17:42:22Z",
@@ -100,12 +100,12 @@
  ],
  "world": [
   {
-   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-   "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
-   "source": "CBC News",
-   "published": "2027-01-01T15:45:47Z",
-   "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
-   "image": "https://i.cbc.ca/ais/66e526ac-8d7f-447e-8885-53d11b867473,1798817196828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C265%2C6000%2C3375%29%3B"
+   "title": "Cuba says drones at military site bombed by U.S. were defensive",
+   "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+   "source": "CBS News",
+   "published": "2027-01-01T18:11:32Z",
+   "summary": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S.",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/66d17c78-38f0-4c92-8104-469ab050fec4/thumbnail/1200x630/723b4b290e327119b664bbe816d135f8/ap27001625440029.jpg"
   },
   {
    "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
@@ -147,14 +147,6 @@
    "image": "https://s.abcnews.com/images/International/wirestory_766f31300412492db0a08f86a6ef49f4_16x9_1600.jpg"
   },
   {
-   "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-   "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-   "source": "CBS News",
-   "published": "2027-01-01T16:45:03Z",
-   "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/1c9a92eb-7c6a-41f8-a631-32de240edde9/thumbnail/1200x630/d877b2af2eee5d221837e3a03d1dc429/india-kashmir-avalanche-2026.jpg"
-  },
-  {
    "title": "Powerful storm threatens second tornado near Los Angeles",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
    "source": "BBC News",
@@ -177,6 +169,14 @@
    "published": "2027-01-01T16:14:00Z",
    "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
    "image": "https://static.dw.com/image/79757080_6.jpg"
+  },
+  {
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+   "source": "CBC News",
+   "published": "2027-01-01T15:45:47Z",
+   "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
+   "image": "https://i.cbc.ca/ais/66e526ac-8d7f-447e-8885-53d11b867473,1798817196828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C265%2C6000%2C3375%29%3B"
   },
   {
    "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
@@ -309,7 +309,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran - report",
+   "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
    "url": "https://www.jpost.com/israel-news/article-920059",
    "source": "Jerusalem Post",
    "published": "2027-01-01T17:42:22Z",
@@ -408,17 +408,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg"
   },
   {
-   "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
-   "url": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
-   "source": "NBC News",
-   "published": "2027-01-01T17:14:04Z",
-   "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg",
-   "also": [
-    "CBS News"
-   ]
-  },
-  {
    "title": "US intelligence chiefs warn of growing drone threat to American homeland after Cuba strikes",
    "url": "https://www.jpost.com/international/article-920053",
    "source": "Jerusalem Post",
@@ -431,12 +420,15 @@
    ]
   },
   {
-   "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
-   "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
-   "source": "CBS News",
-   "published": "2027-01-01T12:30:23Z",
-   "summary": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\"",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg"
+   "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+   "url": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
+   "source": "NBC News",
+   "published": "2027-01-01T17:14:04Z",
+   "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg",
+   "also": [
+    "CBS News"
+   ]
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
@@ -485,14 +477,6 @@
    "published": "2026-12-30T12:19:32Z",
    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
-  },
-  {
-   "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
-   "url": "https://abcnews.com/International/wireStory/havana-neighborhood-doors-pocked-shrapnel-sleepless-night-after-139244923",
-   "source": "ABC News",
-   "published": "2026-12-30T06:56:35Z",
-   "summary": "Fear grips a former fishing village under the shadow of the Christ of Havana statue",
-   "image": "https://s.abcnews.com/images/US/wirestory_84ef564b61e35b9140d56e1e952a3358_16x9_1600.jpg"
   }
  ],
  "g7": [
@@ -710,14 +694,6 @@
    "also": [
     "NPR"
    ]
-  },
-  {
-   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
-   "source": "ABC News",
-   "published": "2026-12-30T13:30:27Z",
-   "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
-   "image": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_16x9_1600.jpg"
   }
  ],
  "ai": [
@@ -1439,24 +1415,24 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2027-01-01T17:55:48Z",
+ "hazardsAt": "2027-01-01T18:20:22Z",
  "warnings": [
   {
-   "id": "nws-555db0fc3ba6a847af52a49212ed30ddbb.001.1",
+   "id": "nws-5584f13136d8d1563193be9d17ee1e8676.001.1",
    "category": "Weather",
    "warning": true,
    "headline": "Tornado Warning · Orange, CA",
-   "summary": "Tornado Warning issued January 1 at 9:50AM PST until January 1 at 10:15AM PST by NWS San Diego CA",
+   "summary": "Tornado Warning issued January 1 at 10:10AM PST until January 1 at 10:45AM PST by NWS San Diego CA",
    "place": "Orange, CA, United States",
-   "lon": -117.676,
-   "lat": 33.846,
-   "at": "2027-01-01T09:50:00-08:00",
-   "until": "2027-01-01T10:15:00-08:00",
+   "lon": -117.578,
+   "lat": 33.706,
+   "at": "2027-01-01T10:10:00-08:00",
+   "until": "2027-01-01T10:45:00-08:00",
    "url": "https://alerts.weather.gov/",
    "source": "US National Weather Service (live)"
   }
  ],
- "checked": "2027-01-01T17:55:48Z",
+ "checked": "2027-01-01T18:20:22Z",
  "feedsFailed": [
   "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
@@ -1471,7 +1447,7 @@
   "https://news.google.com/rss/search?q=Saudi+Arabia+Israel+OR+%22Abraham+Accords%22+OR+Riyadh+OR+UAE+OR+Qatar+OR+Bahrain+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=Trump+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=Trump+OR+Israel+OR+Iran+OR+Cuba+OR+Saudi+OR+Russia+OR+China+OR+Syria+OR+Turkey+site:yahoo.com/news+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
-  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=Turkey+Erdogan+OR+Syria+Damascus+OR+Sharaa+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=site:timesofisrael.com+-site:blogs.timesofisrael.com+-inurl:blogs+-site:fr.timesofisrael.com+when:1d&hl=en-US&gl=US&ceid=US:en | Times of Israel: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=world+(site:apnews.com+OR+site:cnn.com+OR+site:politico.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
