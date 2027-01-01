@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:53:27Z",
+ "updated": "2027-01-01T10:09:08Z",
  "items": [
   {
    "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
@@ -7,6 +7,14 @@
    "source": "Times of Israel",
    "published": "2026-12-31T23:29:15Z",
    "summary": "Former prime minister Benjamin Netanyahu said he told Trump his impression of Syrian President Ahmed al-Sharaa was 'completely mistaken' and that he rejected a US call to withdraw from Syria."
+  },
+  {
+   "title": "A year of paradoxes: Four lessons from 2026 that will shape Israel in 2027",
+   "url": "https://www.jpost.com/israel-news/article-919994",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T10:03:57Z",
+   "summary": "NATIONAL AFFAIRS: Israel emerged from 2026 militarily and economically resilient, but deeply divided at home and facing growing uncertainty over its ties with Washington.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5408,w_8108/753231"
   },
   {
    "title": "Barnea: More hostages could have returned alive, Netanyahu ordered Qatar funds to continue",
@@ -81,14 +89,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747505"
   },
   {
-   "title": "UK mosques accused of extremism granted licenses to bring preachers on visas - report",
-   "url": "https://www.jpost.com/international/article-920023",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T02:46:25Z",
-   "summary": "Twenty-eight of some 240 Muslim organizations licensed to sponsor visas have faced allegations of extremism or misogyny, according to an analysis for a Conservative shadow minister.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753256"
-  },
-  {
    "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
    "url": "https://www.jpost.com/judaism/article-919974",
    "source": "Jerusalem Post",
@@ -99,14 +99,14 @@
  ],
  "world": [
   {
-   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-   "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-   "source": "ABC News",
-   "published": "2027-01-01T09:22:12Z",
-   "summary": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
-   "image": "https://s.abcnews.com/images/International/wirestory_4dffa53f2bcd791d1f7f85084d7679c2_16x9_1600.jpg",
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "source": "BBC News",
+   "published": "2027-01-01T10:06:43Z",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
    "also": [
-    "BBC News"
+    "ABC News"
    ]
   },
   {
@@ -117,20 +117,23 @@
    "summary": ""
   },
   {
-   "title": "Author discusses what's next for Taiwan",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
-   "source": "NPR",
-   "published": "2027-01-01T09:15:16Z",
-   "summary": "President Trump has suggested Taiwan is a part of China. Does this signal a shift in U.S. policy? NPR's A Martinez asks Syaru Shirley Lin, author of \"Taiwan's China Dilemma.\"",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "source": "BBC News",
+   "published": "2027-01-01T10:08:20Z",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
   },
   {
-   "title": "Taiwan pushes back against Trump's comments",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
-   "source": "NPR",
-   "published": "2027-01-01T09:14:39Z",
-   "summary": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
+   "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860",
+   "source": "CBC News",
+   "published": "2027-01-01T09:49:22Z",
+   "summary": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.",
+   "image": "https://i.cbc.ca/ais/8a5932f2-47c1-41f9-a093-3d5569b097f6,1798791602527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C4575%2C2573%29%3B",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
@@ -149,44 +152,18 @@
    "image": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B"
   },
   {
-   "title": "There’s growing anger after a year of climate setbacks. That could be a good thing for 2027",
-   "url": "https://www.cbc.ca/news/science/climate-law-negotiations-fossil-fuels-9.7477423",
-   "source": "CBC News",
-   "published": "2027-01-01T09:00:00Z",
-   "summary": "From the courts to international summits, the fight over climate action got more pronounced in 2026. Here are two of the key venues that will try to harness this anger to drive climate advocacy over the next year.",
-   "image": "https://i.cbc.ca/ais/f9a35533-5e60-40b0-8dae-cd837063b393,1798660732036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C276%2C5298%2C2980%29%3B"
+   "title": "The year ahead: What the world can expect in 2027",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "source": "NPR",
+   "published": "2027-01-01T05:00:00Z",
+   "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the…",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg"
   },
   {
-   "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-   "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
-   "source": "NBC News",
-   "published": "2027-01-01T00:42:49Z",
-   "summary": "From Dubai to London to Times Square, crowds cheered as fireworks burst across the night sky, lighting up the world in a shared celebration to welcome 2027.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Thumb_NYE-sgwxqp.jpg",
-   "also": [
-    "CBS News"
-   ]
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "source": "BBC News",
-   "published": "2027-01-01T07:43:07Z",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
-  },
-  {
-   "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ",
+   "title": "Global markets are closed, set to reopen next week for the new year",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ",
    "source": "AP News",
-   "published": "2027-01-01T08:01:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ",
-   "source": "AP News",
-   "published": "2027-01-01T07:13:00Z",
+   "published": "2027-01-01T08:11:00Z",
    "summary": ""
   },
   {
@@ -196,6 +173,33 @@
    "published": "2027-01-01T06:00:00Z",
    "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
    "image": "https://static.dw.com/image/69449797_6.jpg"
+  },
+  {
+   "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+   "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
+   "source": "NBC News",
+   "published": "2027-01-01T00:42:49Z",
+   "summary": "From Dubai to London to Times Square, crowds cheered as fireworks burst across the night sky, lighting up the world in a shared celebration to welcome 2027.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Thumb_NYE-sgwxqp.jpg"
+  },
+  {
+   "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+   "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
+   "source": "CBS News",
+   "published": "2027-01-01T00:35:10Z",
+   "summary": "For Cuba's ruling elite, Dec. 31 is a night to celebrate the revolution that ended 68 years ago. But for the large majority of the island, there are more meager and humble observances for surviving another year under a communist…",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/5ef2024e-c7ae-4895-a79d-241f9f2d62a3/thumbnail/1200x630/1ddb561d529c6201f1cdc2a1c0842688/cbsn-fusion-days-after-us-strikes-havana-cubans-enter-2027-trepidation-thumbnail.jpg"
+  },
+  {
+   "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+   "url": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+   "source": "NBC News",
+   "published": "2027-01-01T00:11:45Z",
+   "summary": "President Donald Trump told NBC News Thursday that he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, and said why he still felt comfortable hosting hold the G20 there a few weeks ago. NBC…",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg",
+   "also": [
+    "Sky News"
+   ]
   }
  ],
  "trump": [
@@ -213,14 +217,19 @@
    ]
   },
   {
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "source": "BBC News",
+   "published": "2027-01-01T10:08:20Z",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+  },
+  {
    "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
    "source": "NPR",
    "published": "2027-01-01T09:16:06Z",
    "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
-   "also": [
-    "AP News"
-   ],
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
@@ -232,12 +241,11 @@
    "image": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B"
   },
   {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "source": "BBC News",
-   "published": "2027-01-01T07:43:07Z",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+   "title": "Is the Lincoln Memorial a building? Trump officials say no in heated NYE meeting",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzZrR0J2T01DTjJJVGpDcVlqX01ndjJ4TzVIODV0eDJyQy16bHFWSnNmLVpYbUtMN2xablVrVzEtOTRnbE1xeHVoYWpPTlc1dEhFdHlQMXZWOVJaallxVkZtOE5BUncwclVfcjZ0X3VZRVZua3hUMDVuVlNFcHlmMTBpUTU0WVMzejdoQWFBdkFPOEpFSnlaTnpIYjY4aUFRSVBfSzctaHg5N1FPYkV4RTQ0Z3RaVmdGSVVrZ1hwcWtHMl96bjFSVnZOQTBuQ1ZXMlMxSXVn",
+   "source": "Politico",
+   "published": "2027-01-01T03:38:00Z",
+   "summary": ""
   },
   {
    "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
@@ -304,29 +312,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/726177"
   },
   {
-   "title": "Analyst discusses the way forward on Iran",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
-   "source": "NPR",
-   "published": "2027-01-01T09:05:40Z",
-   "summary": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Trump's Iran plans",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
-   "source": "NPR",
-   "published": "2027-01-01T09:04:59Z",
-   "summary": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Iran secretly investigating whether Ali Shamkhani worked for foreign spy agency",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGVoUFZIMUM1MU5melJkc0xUbThESGN4ZTR2cXFpRlBJMUhXMFk1Szl6b21PNEpabVZ3bFUtX09wUHFnTlNOU0hmbGd1OEs0d3djRGFqalF5MW96UXFlbW4wZ3hNVy0yZ0k4WlZsYy1YMHpZS0UtQXdvSHVQMzhBZ2xPc2Q1STFfd2VQdmhPaTRFeU1JdEQ3ajNtV0VEX3dzcWpGSExoQno3c3FHOUNSMDNQdzNLbVV6TDEwM2hJczlnUQ",
-   "source": "Arab News",
-   "published": "2027-01-01T09:46:13Z",
-   "summary": ""
-  },
-  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
    "source": "BBC News",
@@ -382,6 +367,20 @@
     "Yahoo",
     "Yahoo Finance"
    ]
+  },
+  {
+   "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw",
+   "source": "CNN",
+   "published": "2026-12-31T19:21:37Z",
+   "summary": ""
+  },
+  {
+   "title": "White House fires ally of former Trump official who criticized Iran war",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3NwUElWMVNOZFp1c05ZRllsRDhVQktrZXc3aUY4RkJiNVBJcTZYUHR4Tm5xaS0waHF4bk9YMEV4V0tzNHUzWXctVS1VZnBqMlh0TlFSRFRLLVg2a0FreE4xTXFGalF3aWo4ODY0dHp5aVRsMWdKcVprTE96eWh4UU5fRWdGdkFf",
+   "source": "Politico",
+   "published": "2026-12-31T17:40:00Z",
+   "summary": ""
   }
  ],
  "saudi": [
@@ -398,13 +397,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1diMEN2c3B4WndJWlBRN0p2bkVVVVV0d0REYU44bTFBX0NlZHlOWVlhVnlncldZTHB0MWdhWXRBYzFha0VrMS1LM28wRXZBeWVWZkFXci1qWEN5OVMxel90b0ZQRC1DbFBheTFWZk10MXEyd3ZvdDdhVk10ZjhVa045WjM1VzN4S1lBbC1KU1c3NXgzclM3b2Jybkx1R25fYk5vNUwtamdxNmhsdi1vWlFna054dw",
    "source": "Times of Israel",
    "published": "2027-01-01T09:12:52Z",
-   "summary": ""
-  },
-  {
-   "title": "Saudi FM holds calls with Qatari, Jordanian and Egyptian counterparts",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXBZUnZQTFNxVVlCdzZ2MWxkQUNTWlRqcU5laGEtSHF5NWFCdVpCWjFfNjItNldTSE12V1J6cnh4N1BDdlQ5UzBuNV9IZVlMNVB3U1VGc3NFM0JQbjlZdEVXRlprajZINlRMakloTnd0bW8yM2d6T25nRjVLMTJFUnM5eE1OMXVBM2FMS1BxTWNZZU00TVVaZGlJR19xLXJUY2pCbEJPem5GbnR4Vm1Wd0xpLTk",
-   "source": "Arab News",
-   "published": "2026-12-31T22:07:08Z",
    "summary": ""
   },
   {
@@ -430,6 +422,13 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEZKZklSRHgxVUtaTXJnTlliZHJrOF9JTEF3aDJQc0FHMUNCaTRvUEpjZmtRYVdmZ0d6RFhUTDF4bjh1aTg2TU9iblJVSENqaE01RnFEdE9PdVBoTDVjaHdjdVlhcEVTMURrdFFUckpUUTVKeklvMW5Cb1l5MDFwcVZB",
    "source": "Yahoo",
    "published": "2026-12-31T16:19:01Z",
+   "summary": ""
+  },
+  {
+   "title": "Taking Saudi business stories to the world’s classrooms",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkZKSE1ES1diME4wUDU1R21ISTMtLVlkTjMyU2FNVFlqM2k4Zkt5dFdPWHRmWWhRMl9NSzNUNFpWSWVCLW9kZzMxM1dDUVpVZktnb0pJTHFuU2hLVTV4WTBjX1p6eWpBZHlnU2Y5VEk2X2tKUHlkZ3FDT2M3SzhXSnBGTVRLY2ZoVzRqT1BYX1NWU1ZNNHh0SFQ0bw",
+   "source": "Arab News",
+   "published": "2026-12-31T13:53:07Z",
    "summary": ""
   },
   {
@@ -481,20 +480,20 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
   },
   {
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "source": "BBC News",
+   "published": "2027-01-01T10:08:20Z",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+  },
+  {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
    "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921",
    "source": "CBC News",
    "published": "2027-01-01T09:00:00Z",
    "summary": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in Venezuela, some experts warn.",
    "image": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B"
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "source": "BBC News",
-   "published": "2027-01-01T07:43:07Z",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
   },
   {
    "title": "Trump turns to Cold War-era law to pursue supporters of Cuba’s government",
@@ -683,12 +682,12 @@
    ]
   },
   {
-   "title": "Golan announces crime cabinet, accuses Ben-Gvir of abandoning Arab society amid rising crime rates",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919892",
+   "title": "Post-Assad Syria weakened Hezbollah offer Israel historic opportunity - analysis",
+   "url": "https://www.jpost.com/middle-east/article-919795",
    "source": "Jerusalem Post",
-   "published": "2026-12-31T06:11:38Z",
-   "summary": "Prime Minister Gadi Eisenkot will chair the cabinet as Yair Golan pledges to target criminal organizations' finances, weapons, and protection rackets.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3514,w_5271/751340"
+   "published": "2026-12-30T10:26:42Z",
+   "summary": "With Assad gone and Hezbollah weakened, Israel faces a rare window to secure border deals with Syria and Lebanon.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974"
   },
   {
    "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
@@ -736,26 +735,10 @@
  ],
  "ruchina": [
   {
-   "title": "Author discusses what's next for Taiwan",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
-   "source": "NPR",
-   "published": "2027-01-01T09:15:16Z",
-   "summary": "President Trump has suggested Taiwan is a part of China. Does this signal a shift in U.S. policy? NPR's A Martinez asks Syaru Shirley Lin, author of \"Taiwan's China Dilemma.\"",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
-   "title": "Taiwan pushes back against Trump's comments",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
-   "source": "NPR",
-   "published": "2027-01-01T09:14:39Z",
-   "summary": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
-  },
-  {
    "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
    "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
    "source": "ABC News",
-   "published": "2027-01-01T08:27:36Z",
+   "published": "2027-01-01T08:58:20Z",
    "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
    "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg"
   },
@@ -787,7 +770,7 @@
     "Al Arabiya",
     "CBS News",
     "CBC News",
-    "Sky News"
+    "NPR"
    ]
   },
   {
@@ -833,6 +816,20 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVUxcl8wU2g2VkFnQ2Y3czQ3ajhWQmwtTmtxbEJHVEdLWjYzRzJtX1JlNHQ3QjdXS1pjeDJZNmdtQXk3NFlTMjktZk16ZW4tVC1XTEJSUnFGbDVpczJ0R2cyalFvaFlHZXFtQjNqSnhwa01sSFlZWC1MMEdFVmZ2T3VvQ0pNV0ZHZ29NT2RUdw",
    "source": "Yahoo",
    "published": "2026-12-31T21:30:52Z",
+   "summary": ""
+  },
+  {
+   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhyR0treEwwdkNsVkF5eDQzRDNtY2pEa2VTcXZLNUJfSEhwSHcwaUxWWGxfMENHeXZ3OExPaUdSTEhQQkV5clV5RkhNMHFjZDNqNzlvdHN1RWxFb1ZhS3k1UTFtbFBLWUtzZVc1TWNIenVHS05YUFJzemxZc0RGZUFEZUJiMFRiWkduUExwOUctaTQ",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-31T21:19:08Z",
+   "summary": ""
+  },
+  {
+   "title": "Russia Is Restoring World War II-Era Airfields Near NATO's Border, Estonia Warns",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTW1TYmg0WVY1WjQ4eEtNNDFPbzFIOFJlTG5kTU5UVnYzNVhTcE9oQWxycEMwOUZydmcwVjlLRm10cElla0tpVlNyNF9ScWkxbklmeTdERFBFT1RSV3FIOE9pbEd1TWZ1MmlqTTFxZ3NlZEotbFVzNFBGOEowd3JWVUtta2FRSWNsNWtjVHB3WQ",
+   "source": "Yahoo",
+   "published": "2026-12-31T18:52:15Z",
    "summary": ""
   }
  ],
@@ -888,6 +885,13 @@
    "summary": ""
   },
   {
+   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2F4bkh4YV84MHF3VlY0NWxOVHN6MGNmVkVEUXlVOW9QclY2M0RUTUlLSnJ4d3hWOTR5THpmcUNXWkZuMFg3OGwwQTlYakhyQmcxTkdZNjRiNXd0Sl85RDM4cHN3TlRDMEVRbWNTb1ZQeFZocTliSkFkQ3BOX3BqcQ",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-12-31T21:40:12Z",
+   "summary": ""
+  },
+  {
    "title": "FAA strikes deal for ownership stake in air traffic AI company",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ",
    "source": "Politico",
@@ -910,14 +914,6 @@
    "source": "Yahoo Finance Singapore",
    "published": "2026-12-31T19:03:00Z",
    "summary": ""
-  },
-  {
-   "title": "2026 was the year that AI became impossible to ignore",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "source": "NPR",
-   "published": "2026-12-31T17:31:03Z",
-   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg"
   },
   {
    "title": "Saudi businesses face new questions over AI data ownership",
@@ -1526,9 +1522,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-01T09:53:27Z",
+ "hazardsAt": "2027-01-01T10:09:08Z",
  "warnings": [],
- "checked": "2027-01-01T09:53:27Z",
+ "checked": "2027-01-01T10:09:08Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
