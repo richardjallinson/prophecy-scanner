@@ -1,13 +1,29 @@
 {
- "updated": "2027-01-01T19:35:45Z",
+ "updated": "2027-01-01T20:00:52Z",
  "items": [
   {
    "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
    "url": "https://www.jpost.com/israel-news/article-920039",
    "source": "Jerusalem Post",
    "published": "2027-01-01T10:29:21Z",
-   "summary": "Finance Minister Liran Avisar Ben-Horin presented the draft Arrangements Law on Friday, outlining extensive economic and government reforms ahead of cabinet approval of the state budget.",
+   "summary": "Finance Minister Liran Avisar Ben-Horin presented the draft Arrangements Law, outlining economic and government reforms ahead of cabinet approval of the state budget.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/746736"
+  },
+  {
+   "title": "At least 23 killed as New Year’s tour bus headed to Tbilisi plunges into ravine in Turkey",
+   "url": "https://www.jpost.com/middle-east/article-920062",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T19:50:19Z",
+   "summary": "Erzurum Governor Aydın Barus said the crash occurred at approximately 2:24 a.m. local time on the Erzurum–Tortum highway in the mountainous Tortum district. The bus was carrying 45 passengers.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753302"
+  },
+  {
+   "title": "'Tension in the room': IAF officers discuss mission to assassinate Hezbollah chief of staff",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-920057",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T19:37:32Z",
+   "summary": "Maj. \"A,\" the mission's lead pilot, described the challenges he and his team faced during the strike, emphasizing the preparation involved.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1332,w_2000/753291"
   },
   {
    "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'",
@@ -80,22 +96,6 @@
    "published": "2027-01-01T12:52:54Z",
    "summary": "Protesters blocked major roads in and around the capital, including the road to Beirut's airport, with burning tires. Soldiers and security personnel came under attack with military weapons.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753206"
-  },
-  {
-   "title": "Evangelical leaders pledge continued support to Israel 'no matter who is in charge'",
-   "url": "https://www.jpost.com/christianworld/article-920042",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T12:09:12Z",
-   "summary": "Several evangelical figures who spoke to the JTA said that the change in Israel’s premier won’t affect their support for the Jewish state, and they see Eisenkot’s election as legitimate.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753278"
-  },
-  {
-   "title": "The battle for a new Middle East: What 2027 holds for Israel and its neighbors - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919927",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T11:48:26Z",
-   "summary": "With Iran weakened, new leadership in Jerusalem, and Trump pursuing a different regional order, 2027 could determine whether the Middle East moves from conflict to prosperity.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753139"
   }
  ],
  "world": [
@@ -208,6 +208,14 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg"
   },
   {
+   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+   "url": "https://abcnews.com/Politics/wireStory/mike-waltz-white-house-press-secretary-trump-weighs-139300177",
+   "source": "ABC News",
+   "published": "2027-01-01T19:54:46Z",
+   "summary": "Mike Waltz formally takes over as White House press secretary on Friday, but he was thrust into the spotlight early by Trump’s military strike in Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_bb419277ce0d0f672a066bcf955e087f_16x9_1600.jpg"
+  },
+  {
    "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
    "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
    "source": "NBC News",
@@ -216,7 +224,7 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-3-rs-2419d4.jpg"
   },
   {
-   "title": "Board approves four of Trump's controversial DC renovation projects",
+   "title": "Board advances four of Trump's controversial DC renovation projects",
    "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
    "source": "BBC News",
    "published": "2027-01-01T15:02:17Z",
@@ -292,14 +300,6 @@
    "published": "2026-12-31T11:46:46Z",
    "summary": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic…",
    "image": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B"
-  },
-  {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-   "source": "ABC News",
-   "published": "2026-12-30T06:42:29Z",
-   "summary": "President Donald Trump has taken an aggressive approach in a bid to reshape the Western Hemisphere",
-   "image": "https://s.abcnews.com/images/US/wirestory_decd95d5fc1fbd1d67454fe20456cf6b_16x9_1600.jpg"
   }
  ],
  "iran": [
@@ -309,6 +309,14 @@
    "source": "BBC News",
    "published": "2027-01-01T11:53:16Z",
    "summary": ""
+  },
+  {
+   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+   "url": "https://abcnews.com/Politics/wireStory/mike-waltz-white-house-press-secretary-trump-weighs-139300177",
+   "source": "ABC News",
+   "published": "2027-01-01T19:54:46Z",
+   "summary": "Mike Waltz formally takes over as White House press secretary on Friday, but he was thrust into the spotlight early by Trump’s military strike in Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_bb419277ce0d0f672a066bcf955e087f_16x9_1600.jpg"
   },
   {
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -424,6 +432,14 @@
    "published": "2027-01-01T10:41:37Z",
    "summary": "Trump says he expects the Castro family 'would be leaving' Cuba and that 'all options' remain on the table; Raúl Castro says Cuba will overcome.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg"
+  },
+  {
+   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+   "url": "https://abcnews.com/Politics/wireStory/mike-waltz-white-house-press-secretary-trump-weighs-139300177",
+   "source": "ABC News",
+   "published": "2027-01-01T19:54:46Z",
+   "summary": "Mike Waltz formally takes over as White House press secretary on Friday, but he was thrust into the spotlight early by Trump’s military strike in Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_bb419277ce0d0f672a066bcf955e087f_16x9_1600.jpg"
   },
   {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -566,6 +582,17 @@
    "summary": "Tens of thousands rallied in Istanbul for Gaza on New Year's Day."
   },
   {
+   "title": "At least 23 killed as New Year’s tour bus headed to Tbilisi plunges into ravine in Turkey",
+   "url": "https://www.jpost.com/middle-east/article-920062",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T19:50:19Z",
+   "summary": "Erzurum Governor Aydın Barus said the crash occurred at approximately 2:24 a.m. local time on the Erzurum–Tortum highway in the mountainous Tortum district. The bus was carrying 45 passengers.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753302",
+   "also": [
+    "BBC News"
+   ]
+  },
+  {
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
    "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
    "source": "DW",
@@ -591,22 +618,6 @@
    "also": [
     "CBC News"
    ]
-  },
-  {
-   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
-   "source": "BBC News",
-   "published": "2026-12-31T11:08:35Z",
-   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "Post-Assad Syria weakened Hezbollah offer Israel historic opportunity - analysis",
-   "url": "https://www.jpost.com/middle-east/article-919795",
-   "source": "Jerusalem Post",
-   "published": "2026-12-30T10:26:42Z",
-   "summary": "With Assad gone and Hezbollah weakened, Israel faces a rare window to secure border deals with Syria and Lebanon.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3000,w_4500/752974"
   }
  ],
  "temple": [
@@ -720,6 +731,14 @@
    "also": [
     "NPR"
    ]
+  },
+  {
+   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+   "source": "ABC News",
+   "published": "2026-12-30T13:30:27Z",
+   "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
+   "image": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_16x9_1600.jpg"
   }
  ],
  "ai": [
@@ -1441,26 +1460,11 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2027-01-01T19:35:45Z",
- "warnings": [
-  {
-   "id": "nws-565c25ca21db7beb6305c43d6f8bb710b5.001.1",
-   "category": "Weather",
-   "warning": true,
-   "headline": "Tornado Warning · Riverside, CA",
-   "summary": "Tornado Warning issued January 1 at 11:27AM PST until January 1 at 12:00PM PST by NWS San Diego CA",
-   "place": "Riverside, CA, United States",
-   "lon": -117.07,
-   "lat": 33.863,
-   "at": "2027-01-01T11:27:00-08:00",
-   "until": "2027-01-01T12:00:00-08:00",
-   "url": "https://alerts.weather.gov/",
-   "source": "US National Weather Service (live)"
-  }
- ],
- "checked": "2027-01-01T19:35:45Z",
+ "hazardsAt": "2027-01-01T20:00:52Z",
+ "warnings": [],
+ "checked": "2027-01-01T20:00:52Z",
  "feedsFailed": [
-  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=%22Temple+Mount%22+OR+%22Al-Aqsa%22+OR+%22Temple+Institute%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:7d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22AI+safety%22+OR+%22AI+regulation%22+OR+OpenAI+OR+%22AI+agents%22+(site:apnews.com+OR+site:cnn.com+OR+site:cbc.ca+OR+site:politico.com+OR+site:cbsnews.com+OR+site:nbcnews.com+OR+site:abcnews.go.com+OR+site:news.sky.com+OR+site:ctvnews.ca+OR+site:npr.org+OR+site:bbc.com+OR+site:bbc.co.uk+OR+site:axios.com+OR+site:timesofisrael.com+OR+site:jpost.com+OR+site:ynetnews.com+OR+site:i24news.tv+OR+site:france24.com+OR+site:dw.com+OR+site:arabnews.com+OR+site:english.alarabiya.net+OR+site:israelhayom.com+OR+site:yahoo.com)+when:1d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+%22Temple+Mount%22+OR+%22Abraham+Accords%22+site:yahoo.com/news+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
   "https://news.google.com/rss/search?q=+(site:arabnews.com)+when:2d&hl=en-US&gl=US&ceid=US:en | Google News: HTTP Error 503: Service Unavailable",
