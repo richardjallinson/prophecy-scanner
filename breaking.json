@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:37:45Z",
+ "updated": "2027-01-01T09:53:27Z",
  "items": [
   {
    "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
@@ -99,12 +99,15 @@
  ],
  "world": [
   {
-   "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
-   "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
+   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+   "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
    "source": "ABC News",
-   "published": "2027-01-01T08:32:30Z",
-   "summary": "Disaster officials say flash floods triggered by heavy rains have killed at least four people and left 13 others missing on Indonesia’s Sulawesi island",
-   "image": "https://s.abcnews.com/images/International/wirestory_1b059f41a51a43dfba6a0a8c3578513e_16x9_1600.jpg"
+   "published": "2027-01-01T09:22:12Z",
+   "summary": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
+   "image": "https://s.abcnews.com/images/International/wirestory_4dffa53f2bcd791d1f7f85084d7679c2_16x9_1600.jpg",
+   "also": [
+    "BBC News"
+   ]
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -130,6 +133,14 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+   "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
+   "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
+   "source": "ABC News",
+   "published": "2027-01-01T09:14:19Z",
+   "summary": "Disaster officials say flash floods triggered by heavy rains have killed at least four people and left 13 others missing on Indonesia’s Sulawesi island",
+   "image": "https://s.abcnews.com/images/International/wirestory_1b059f41a51a43dfba6a0a8c3578513e_16x9_1600.jpg"
+  },
+  {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
    "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921",
    "source": "CBC News",
@@ -146,14 +157,6 @@
    "image": "https://i.cbc.ca/ais/f9a35533-5e60-40b0-8dae-cd837063b393,1798660732036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C276%2C5298%2C2980%29%3B"
   },
   {
-   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-   "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-   "source": "ABC News",
-   "published": "2027-01-01T08:29:07Z",
-   "summary": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
-   "image": "https://s.abcnews.com/images/International/wirestory_ae6b1e88e5ffc929d9d59e80f0c35380_16x9_1600.jpg"
-  },
-  {
    "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
    "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
    "source": "NBC News",
@@ -163,14 +166,6 @@
    "also": [
     "CBS News"
    ]
-  },
-  {
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "source": "BBC News",
-   "published": "2027-01-01T07:50:49Z",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
   },
   {
    "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -193,6 +188,14 @@
    "source": "AP News",
    "published": "2027-01-01T07:13:00Z",
    "summary": ""
+  },
+  {
+   "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+   "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
+   "source": "DW",
+   "published": "2027-01-01T06:00:00Z",
+   "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
+   "image": "https://static.dw.com/image/69449797_6.jpg"
   }
  ],
  "trump": [
@@ -317,6 +320,13 @@
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
+   "title": "Iran secretly investigating whether Ali Shamkhani worked for foreign spy agency",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGVoUFZIMUM1MU5melJkc0xUbThESGN4ZTR2cXFpRlBJMUhXMFk1Szl6b21PNEpabVZ3bFUtX09wUHFnTlNOU0hmbGd1OEs0d3djRGFqalF5MW96UXFlbW4wZ3hNVy0yZ0k4WlZsYy1YMHpZS0UtQXdvSHVQMzhBZ2xPc2Q1STFfd2VQdmhPaTRFeU1JdEQ3ajNtV0VEX3dzcWpGSExoQno3c3FHOUNSMDNQdzNLbVV6TDEwM2hJczlnUQ",
+   "source": "Arab News",
+   "published": "2027-01-01T09:46:13Z",
+   "summary": ""
+  },
+  {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
    "source": "BBC News",
@@ -372,13 +382,6 @@
     "Yahoo",
     "Yahoo Finance"
    ]
-  },
-  {
-   "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw",
-   "source": "CNN",
-   "published": "2026-12-31T19:21:37Z",
-   "summary": ""
   }
  ],
  "saudi": [
@@ -843,6 +846,13 @@
    "image": "https://media.thenextweb.com/2026/10/jay-clayton-official-portrait-odni-seal-us-flag.jpg"
   },
   {
+   "title": "AI Labs Now Decide What Their Customers Are Allowed To Build",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdE9BemhQSTNpNEhWTUtFblZpU2diWmVVb2l1MmwwTlFQbUZYN042cUFCdmhqZUVGNV8zOW9xNVEwNGtObmlfWkl3S2lnMjh5Y0JFX2hUUkE2M3NrRDhTNkE3TXQzVTVTbXdZR0wwaEllVjY5ZWRHZ2w1RWlvNjNkSFBYZw",
+   "source": "Yahoo! Finance Canada",
+   "published": "2027-01-01T07:56:57Z",
+   "summary": ""
+  },
+  {
    "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
    "source": "AP News",
@@ -915,14 +925,6 @@
    "source": "Arab News",
    "published": "2026-12-31T18:13:32Z",
    "summary": ""
-  },
-  {
-   "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
-   "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194",
-   "source": "CBC News",
-   "published": "2026-12-31T17:26:18Z",
-   "summary": "Anthropic CEO Dario Amodei says security will be the company's top priority in 2027, even if it slows down building new models.",
-   "image": "https://i.cbc.ca/ais/0acbc544-7f95-4cbd-bd43-3eeef7dc5a38,1798734736738/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C4906%2C2759%29%3B"
   }
  ],
  "images": {
@@ -1524,9 +1526,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-01T09:37:45Z",
+ "hazardsAt": "2027-01-01T09:53:27Z",
  "warnings": [],
- "checked": "2027-01-01T09:37:45Z",
+ "checked": "2027-01-01T09:53:27Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
