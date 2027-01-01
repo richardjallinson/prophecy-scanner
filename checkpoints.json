@@ -15,8 +15,9 @@
       "due": "2027-01-01",
       "label": "US takes the G7 presidency",
       "points": 2,
-      "status": "upcoming",
-      "met_if": "The United States formally holds the 2027 G7 presidency by this date."
+      "status": "met",
+      "met_if": "The United States formally holds the 2027 G7 presidency by this date.",
+      "met_on": "2027-01-01"
     },
     {
       "id": "israel-budget",
