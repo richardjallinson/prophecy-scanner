@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:03:21Z",
+ "updated": "2027-01-01T13:19:06Z",
  "items": [
   {
    "title": "Israel unveils sweeping 2027-2028 economic plan to cut reserve duty, lower cost of living",
@@ -15,7 +15,10 @@
    "source": "Jerusalem Post",
    "published": "2027-01-01T12:52:54Z",
    "summary": "Protesters blocked major roads in and around the capital, including the road to Beirut's airport, with burning tires. Soldiers and security personnel came under attack with military weapons.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753206"
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753206",
+   "also": [
+    "Times of Israel"
+   ]
   },
   {
    "title": "Florida court orders Rabbi Shmuley Boteach to pay Miami hotel $160,000 in legal fees",
@@ -114,12 +117,28 @@
    "summary": ""
   },
   {
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "source": "BBC News",
+   "published": "2027-01-01T13:10:09Z",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
    "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
    "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
    "source": "ABC News",
    "published": "2027-01-01T12:53:58Z",
    "summary": "Storm Éric has swept into France, disrupting New Year’s Day travel with strong winds, heavy rain, and snow",
    "image": "https://s.abcnews.com/images/International/wirestory_82bd918d4b1ea3d48fbde3b9c8cbe663_16x9_1600.jpg"
+  },
+  {
+   "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+   "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+   "source": "NBC News",
+   "published": "2027-01-01T12:52:29Z",
+   "summary": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-smoking-rs-f2ddbb.jpg"
   },
   {
    "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
@@ -162,14 +181,6 @@
    "image": "https://static.dw.com/image/73142834_6.jpg"
   },
   {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "source": "BBC News",
-   "published": "2027-01-01T11:53:42Z",
-   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
    "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
    "url": "https://www.cbc.ca/news/world/kashmir-rescue-efforts-snow-avalanche-9.7478873",
    "source": "CBC News",
@@ -182,13 +193,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE",
    "source": "AP News",
    "published": "2027-01-01T12:16:00Z",
-   "summary": ""
-  },
-  {
-   "title": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK",
-   "source": "AP News",
-   "published": "2027-01-01T11:50:36Z",
    "summary": ""
   }
  ],
@@ -679,13 +683,6 @@
    "source": "AP News",
    "published": "2026-12-30T05:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Two years after Assad’s fall, Syrians’ optimism is fading",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2",
-   "source": "CNN",
-   "published": "2026-12-28T05:01:24Z",
-   "summary": ""
   }
  ],
  "temple": [
@@ -724,10 +721,7 @@
    "source": "ABC News",
    "published": "2027-01-01T08:58:20Z",
    "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
-   "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg",
-   "also": [
-    "AP News"
-   ]
+   "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg"
   },
   {
    "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
@@ -1534,9 +1528,9 @@
    "source": "Jerusalem Post (live)"
   }
  ],
- "hazardsAt": "2027-01-01T13:03:21Z",
+ "hazardsAt": "2027-01-01T13:19:06Z",
  "warnings": [],
- "checked": "2027-01-01T13:03:21Z",
+ "checked": "2027-01-01T13:19:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
