@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:41:32Z",
+ "updated": "2027-01-01T10:57:17Z",
  "items": [
   {
    "title": "Netanyahu: I told Trump his impression of Sharaa 'completely mistaken,' rejected US call to withdraw from Syria",
@@ -15,6 +15,13 @@
    "published": "2027-01-01T10:29:21Z",
    "summary": "Finance Minister Liran Avisar Ben-Horin presented the draft Arrangements Law on Friday, outlining extensive economic and government reforms ahead of cabinet approval of the state budget.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_539,w_960/752705"
+  },
+  {
+   "title": "Tens of thousands join rally for Gaza in Istanbul",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUxlVEo4WHBqbDB6NjJhMmpSMnhTQkY0TzlkSkl3NDhzVm9pRFFUalBSUFhELXQ3ZWdSYko5TkxUVXk1SWFiNWRySHdack1sVWtrOHhUZGJGazFLVWZINEFhWF80MWU4WVVTOG9BblRPMU9oS3dvZDM4ZzVrNURhRG1HRmRkZzRXVnZmZjNMLUFJd1VoYVVWbnJWQQ",
+   "source": "Times of Israel",
+   "published": "2027-01-01T10:51:31Z",
+   "summary": ""
   },
   {
    "title": "A year of paradoxes: Four lessons from 2026 that will shape Israel in 2027",
@@ -77,14 +84,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3415,w_5120/660907"
   },
   {
-   "title": "From Oct. 7 survivors to a record number of women: Seven ways Knesset members stand out",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T03:33:52Z",
-   "summary": "Here are seven things that stand out about Israel’s new Knesset and three about the government it brought to power.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/745586"
-  },
-  {
    "title": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
    "url": "https://www.jpost.com/judaism/article-919974",
    "source": "Jerusalem Post",
@@ -95,15 +94,12 @@
  ],
  "world": [
   {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "source": "BBC News",
-   "published": "2027-01-01T10:06:43Z",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-   "also": [
-    "ABC News"
-   ]
+   "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+   "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+   "source": "Sky News",
+   "published": "2027-01-01T07:28:00Z",
+   "summary": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+   "image": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535"
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -113,12 +109,36 @@
    "summary": ""
   },
   {
-   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+   "source": "ABC News",
+   "published": "2027-01-01T10:44:07Z",
+   "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
+   "image": "https://s.abcnews.com/images/International/wirestory_9bdcf30fff210d6ae6b4afd7a1949c61_16x9_1600.jpg"
+  },
+  {
+   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+   "source": "ABC News",
+   "published": "2027-01-01T10:42:20Z",
+   "summary": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
+   "image": "https://s.abcnews.com/images/International/wirestory_ae6b1e88e5ffc929d9d59e80f0c35380_16x9_1600.jpg"
+  },
+  {
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
    "source": "BBC News",
-   "published": "2027-01-01T10:08:20Z",
-   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "published": "2027-01-01T10:41:37Z",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "source": "BBC News",
+   "published": "2027-01-01T10:06:43Z",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
@@ -129,26 +149,11 @@
    "image": "https://i.cbc.ca/ais/8a5932f2-47c1-41f9-a093-3d5569b097f6,1798791602527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C4575%2C2573%29%3B"
   },
   {
-   "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA",
-   "source": "AP News",
-   "published": "2027-01-01T10:10:48Z",
-   "summary": ""
-  },
-  {
    "title": "The nation’s cartoonists on the week in politics",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkQ3T1dyNjJOQ2NEODBDOFhMeGIzN0FneVBtb0ZTUzJYSXpXS1R3emV2dDRkT1Iwd05NWURYRExVSmZqSm1BSlZOZVNnZE1xMVE3YndfZXQxYmYyUmVZSmFzU3dKWllCZmZTd0g0aElGNUp2VEV5WHF0ZGVOWFFNRTU2ZExONHVIWWdQaDRuVmZJTjdQUFpibVc4bnhzSGh2ZWc",
    "source": "Politico",
    "published": "2027-01-01T10:00:00Z",
    "summary": ""
-  },
-  {
-   "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
-   "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
-   "source": "ABC News",
-   "published": "2027-01-01T09:14:19Z",
-   "summary": "Disaster officials say flash floods triggered by heavy rains have killed at least four people and left 13 others missing on Indonesia’s Sulawesi island",
-   "image": "https://s.abcnews.com/images/International/wirestory_1b059f41a51a43dfba6a0a8c3578513e_16x9_1600.jpg"
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
@@ -159,6 +164,13 @@
    "image": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B"
   },
   {
+   "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA",
+   "source": "AP News",
+   "published": "2027-01-01T09:14:00Z",
+   "summary": ""
+  },
+  {
    "title": "The year ahead: What the world can expect in 2027",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
    "source": "NPR",
@@ -167,28 +179,12 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg"
   },
   {
-   "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-   "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-   "source": "Sky News",
-   "published": "2027-01-01T07:28:00Z",
-   "summary": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
-   "image": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535"
-  },
-  {
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
    "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
    "source": "DW",
    "published": "2027-01-01T06:00:00Z",
    "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
    "image": "https://static.dw.com/image/69449797_6.jpg"
-  },
-  {
-   "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-   "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
-   "source": "NBC News",
-   "published": "2027-01-01T00:42:49Z",
-   "summary": "From Dubai to London to Times Square, crowds cheered as fireworks burst across the night sky, lighting up the world in a shared celebration to welcome 2027.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Thumb_NYE-sgwxqp.jpg"
   }
  ],
  "trump": [
@@ -205,11 +201,11 @@
    ]
   },
   {
-   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
    "source": "BBC News",
-   "published": "2027-01-01T10:08:20Z",
-   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "published": "2027-01-01T10:41:37Z",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
@@ -455,12 +451,16 @@
    "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
   },
   {
-   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
    "source": "BBC News",
-   "published": "2027-01-01T10:08:20Z",
-   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+   "published": "2027-01-01T10:41:37Z",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "also": [
+    "Times of Israel",
+    "Al Arabiya"
+   ]
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
@@ -481,6 +481,13 @@
     "Politico",
     "Yahoo"
    ]
+  },
+  {
+   "title": "Trump declines to rule out sending troops into Cuba",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULXJhemc4S2lZenpFRjBNaG84eVF1UTY5LW5DeC05Uld3QzZlLWJvSy0yMzZ4UkIwbTRSdFctaWRhRkJDdTN1SGkyMm9iRnI2Y1owVWhsaTNrbDlwcUZadGNvaUp3TkZwN2FxWFdfSFFiUQ",
+   "source": "CNN",
+   "published": "2027-01-01T02:31:00Z",
+   "summary": ""
   },
   {
    "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
@@ -532,20 +539,19 @@
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg"
   },
   {
+   "title": "Trump’s shock and awe strategy in Cuba unravels in less than a week",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFBuX3JGcjVKZHFneXBXWlZQMFNlR0RTUS1WLTFVR0JCT3RYT0JXOEVwekVQT1VzNk9obGpHM2xydllRTTJ1S1hlSEpxZ0NEOGlzQnlyY09xNldtUEpTZlRxZGV0SGtiZFRLVzIyMUJGMmQ2TjZ6VU4yR2NnckYyM3BHSEdyNUVQU1NEa1RXU0h6Y1U",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:30:23Z",
+   "summary": ""
+  },
+  {
    "title": "Home security footage captures US strike on Cuba",
    "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
    "source": "ABC News",
    "published": "2026-12-31T18:46:23Z",
    "summary": "Security cameras at a gym captured the explosions in Havana Bay",
    "image": "https://s.abcnews.com/images/US/wirestory_59aaebb9d685e8430e868fcea552f87e_16x9_1600.jpg"
-  },
-  {
-   "title": "After US airstrikes, an uneasy calm in Havana",
-   "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
-   "source": "DW",
-   "published": "2026-12-31T15:46:00Z",
-   "summary": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-   "image": "https://static.dw.com/image/80324414_6.jpg"
   }
  ],
  "g7": [
@@ -769,7 +775,7 @@
    "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
    "source": "AP News",
-   "published": "2027-01-01T07:12:45Z",
+   "published": "2027-01-01T07:03:00Z",
    "summary": ""
   },
   {
@@ -837,7 +843,7 @@
    "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
    "source": "AP News",
-   "published": "2027-01-01T07:12:45Z",
+   "published": "2027-01-01T07:03:00Z",
    "summary": ""
   },
   {
@@ -1506,9 +1512,24 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-01T10:41:32Z",
- "warnings": [],
- "checked": "2027-01-01T10:41:32Z",
+ "hazardsAt": "2027-01-01T10:57:17Z",
+ "warnings": [
+  {
+   "id": "nws-13d6135c437144d37aa2deadf23814cf81.001.1",
+   "category": "Weather",
+   "warning": true,
+   "headline": "Tornado Warning · Santa Barbara, CA",
+   "summary": "Tornado Warning issued January 1 at 2:51AM PST until January 1 at 3:45AM PST by NWS Los Angeles/Oxnard CA",
+   "place": "Santa Barbara, CA, United States",
+   "lon": -120.453,
+   "lat": 34.451,
+   "at": "2027-01-01T02:51:00-08:00",
+   "until": "2027-01-01T03:45:00-08:00",
+   "url": "https://alerts.weather.gov/",
+   "source": "US National Weather Service (live)"
+  }
+ ],
+ "checked": "2027-01-01T10:57:17Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
