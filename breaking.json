@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-02T00:38:21Z",
+ "updated": "2027-01-02T00:53:51Z",
  "items": [
   {
    "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
    "url": "https://www.jpost.com/middle-east/iran-news/article-920069",
    "source": "Jerusalem Post",
    "published": "2027-01-01T23:39:41Z",
-   "summary": "The campaign is focused on Iran’s nuclear and unconventional weapons capabilities, amid Israeli assessments that the regime has accelerated development in both areas in recent months.",
+   "summary": "Unnamed sources say the joint campaign was planned when Eisenkot met Trump in Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917"
+  },
+  {
+   "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U",
+   "source": "Times of Israel",
+   "published": "2027-01-02T00:51:39Z",
+   "summary": ""
+  },
+  {
+   "title": "'Tension in the room': IAF officers discuss mission to assassinate Hezbollah chief of staff",
+   "url": "https://www.jpost.com/israel-news/defense-news/article-920057",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T19:37:32Z",
+   "summary": "Maj. \"A,\" the mission's lead pilot, described the challenges he and his team faced during the strike, emphasizing the preparation involved.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1332,w_2000/753291",
+   "also": [
+    "Times of Israel"
+   ]
+  },
+  {
+   "title": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920075",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T00:41:37Z",
+   "summary": "Sources told Tasnim that US and Israeli strikes also targeted Kataib Hezbollah headquarters in Iraq. Iran placed hospitals nationwide on high alert, Mehr reported.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753308"
   },
   {
    "title": "US B-1 bombers flew more than 15 hours in secret to join Iran strikes, official says",
@@ -73,20 +99,6 @@
    "source": "Times of Israel",
    "published": "2027-01-01T23:41:39Z",
    "summary": ""
-  },
-  {
-   "title": "Trump says US had ‘absolute duty to act’ against Iran, threatens its energy infrastructure",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVZYeFctTnpnRDRSVHpCZFI3UGJoZ05tUUFCVktOblN3WjI4ZTR4aUpzMDEyeFFOajNBV0liR2pxcTNfY2FGWkpTdVJCSnFRQnhoalUyMjhmdUFtMlg1by04MUx0T0ZseXNIT09BeEo1RXB2cU1uRzdwdzI0UlVRUnVhckFiWXhPZE15UXU1WlRjckIyZkd1ak0yaEt3VUZoRlE3Z1dFanZub21BYW1YOGMxV0FfXzM5dWtUMFF6ckpwQjVDQjFucEhheVcxUQ",
-   "source": "Times of Israel",
-   "published": "2027-01-01T23:36:39Z",
-   "summary": ""
-  },
-  {
-   "title": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnMtbFRhb0JEV1JwS0NYcW9qMnFRSHl2d3ZlSHNpQkx1Z2oySk8ybjdzMWFqNUFZOW9zUklxTlRFR1Zhd2NSZ2FxeUtPMkE3TkJxM1laX0cxeHhsamZiN2NpQXJ6MVVESHZRdm1zNVBrV2lfRTZJcHZqcWZ4NGV5akpabW9aZTJObTJGbWQ5LXVYZ3BESEExbHc5Mm5XY3pubnQwTGQxbjdLa05IYWpHcmRjY3ZRY1ZPUThTQ2ZRbkJjLTdEWXE3eEFlckFYbDFxTjFj",
-   "source": "Times of Israel",
-   "published": "2027-01-01T23:26:39Z",
-   "summary": ""
   }
  ],
  "world": [
@@ -105,9 +117,28 @@
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T00:33:36Z",
+   "published": "2027-01-02T00:51:09Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
+  },
+  {
+   "title": "Here's where things stand as US-Iran tensions rise again",
+   "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+   "source": "ABC News",
+   "published": "2027-01-01T20:51:20Z",
+   "summary": "Concerns about a return to all-out war between the U.S. and Iran are rising again, with both sides making threats and negotiations stalled",
+   "image": "https://s.abcnews.com/images/US/wirestory_3a8d6e7932bd765ac519cd7775c17223_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
+   "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+   "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+   "source": "NBC News",
+   "published": "2027-01-02T00:36:35Z",
+   "summary": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798850190211_now_hallie_mbr_israel_strikes_270101_S3_1920x1080-aockir.jpg"
   },
   {
    "title": "U.S. and Israel launch major new attacks on Iran",
@@ -124,13 +155,6 @@
    "published": "2027-01-02T00:08:13Z",
    "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
    "image": "https://s.abcnews.com/images/US/wirestory_3bc20ac4ffa4604c708d16c3c0dfce1a_16x9_1600.jpg"
-  },
-  {
-   "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ",
-   "source": "AP News",
-   "published": "2027-01-02T00:31:00Z",
-   "summary": ""
   },
   {
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -171,14 +195,6 @@
    "published": "2027-01-01T21:35:00Z",
    "summary": "House and Senate majorities plan to repeal duties on furniture, dairy and other goods next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach.",
    "image": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B"
-  },
-  {
-   "title": "Here's where things stand as US-Iran tensions rise again",
-   "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
-   "source": "ABC News",
-   "published": "2027-01-01T20:51:20Z",
-   "summary": "Concerns about a return to all-out war between the U.S. and Iran are rising again, with both sides making threats and negotiations stalled",
-   "image": "https://s.abcnews.com/images/US/wirestory_3a8d6e7932bd765ac519cd7775c17223_16x9_1600.jpg"
   },
   {
    "title": "Murder of 9-year-old Roma girl shocks Hungary",
@@ -302,9 +318,69 @@
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T00:33:36Z",
+   "published": "2027-01-02T00:51:09Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
+  },
+  {
+   "title": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920075",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T00:41:37Z",
+   "summary": "Sources told Tasnim that US and Israeli strikes also targeted Kataib Hezbollah headquarters in Iraq. Iran placed hospitals nationwide on high alert, Mehr reported.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753308",
+   "also": [
+    "CTV News"
+   ]
+  },
+  {
+   "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U",
+   "source": "Times of Israel",
+   "published": "2027-01-02T00:51:39Z",
+   "summary": ""
+  },
+  {
+   "title": "White House chief of staff: ‘Iran has launched a vast effort to assassinate US public officials’",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0U0Qjh1Y2xIWEN5MndzVGV1V1cwX0VQNndjRXF3SEpCak1lUEdfTV9XRHBsaVFWb1AyQmxwZ2RjRVYxOGJ3WU9ZUExTQlVXTnR0RkFIdXU4bDB5bG95WXFyQ3A5enRObjdrTXpOcWNUN0dXMWpVbXI2WEhXdHRfdUNxZTc2YWZRQkw0WlRHU19MbExKdGMyX3ZpaHJ5c3FZRkRZTUNGcXRpc1cteHUxQV9SZnFjTUNIeGtWdGxkNkNmMXpYZVZJRkJCTmVWR3MzMmw2M0RB",
+   "source": "Times of Israel",
+   "published": "2027-01-02T00:51:39Z",
+   "summary": "",
+   "also": [
+    "Politico"
+   ]
+  },
+  {
+   "title": "Here's where things stand as US-Iran tensions rise again",
+   "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+   "source": "ABC News",
+   "published": "2027-01-01T20:51:20Z",
+   "summary": "Concerns about a return to all-out war between the U.S. and Iran are rising again, with both sides making threats and negotiations stalled",
+   "image": "https://s.abcnews.com/images/US/wirestory_3a8d6e7932bd765ac519cd7775c17223_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
+  },
+  {
+   "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict",
+   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
+   "source": "CBC News",
+   "published": "2027-01-02T00:25:55Z",
+   "summary": "",
+   "image": "https://i.cbc.ca/ais/a6c41789-7414-4518-abbb-c4326e600f98,1798848547910/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C566%2C5728%2C3222%29%3B",
+   "also": [
+    "AP News",
+    "CNN",
+    "CTV News"
+   ]
+  },
+  {
+   "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+   "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+   "source": "NBC News",
+   "published": "2027-01-02T00:36:35Z",
+   "summary": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798850190211_now_hallie_mbr_israel_strikes_270101_S3_1920x1080-aockir.jpg"
   },
   {
    "title": "US B-1 bombers flew more than 15 hours in secret to join Iran strikes, official says",
@@ -315,17 +391,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/712181"
   },
   {
-   "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict",
-   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
-   "source": "CBC News",
-   "published": "2027-01-02T00:25:55Z",
-   "summary": "",
-   "image": "https://i.cbc.ca/ais/a6c41789-7414-4518-abbb-c4326e600f98,1798848547910/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C566%2C5728%2C3222%29%3B",
-   "also": [
-    "AP News"
-   ]
-  },
-  {
    "title": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-calls-for-end-of-escalation-as-us-israel-launch-large-scale-attack-on-iran-3018533",
    "source": "Arab News",
@@ -334,57 +399,17 @@
    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794529739054-526938305179d30a.jpg"
   },
   {
-   "title": "U.S. and Israel launch major new attacks on Iran",
-   "url": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
-   "source": "NBC News",
-   "published": "2027-01-02T00:14:51Z",
-   "summary": "President Trump says the United States launched a major new attack on Iran. Israel’s military says it joined the U.S. in conducting the strikes, as sirens were heard throughout that country. NBC News’ Gabe Gutierrez & Matt Bradley report.",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798848885055_nn_ggu_us_israel_launch_major_new_attacks_on_iran_270101_S3_1920x1080-8u808o.jpg"
-  },
-  {
-   "title": "President Trump says US and Israel have launched joint campaign against Iran",
-   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
-   "source": "ABC News",
-   "published": "2027-01-02T00:08:13Z",
-   "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
-   "image": "https://s.abcnews.com/images/US/wirestory_3bc20ac4ffa4604c708d16c3c0dfce1a_16x9_1600.jpg"
-  },
-  {
-   "title": "‘Imperialist madness’: Israeli far-Left party condemns Trump’s Iran offensive",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920073",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T00:05:06Z",
-   "summary": "The Arab-Jewish movement belongs to a parliamentary bloc whose abstention helped Israeli Prime Minister Gadi Eisenkot take office three weeks ago.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2707,w_4061/751268"
-  },
-  {
-   "title": "House Democrats will advance legislation to end war in Iran early next week, incoming speaker says",
-   "url": "https://www.arabnews.com/world/house-democrats-will-advance-legislation-to-end-war-in-iran-early-next-week-incoming-speaker-says-3018532",
-   "source": "Arab News",
-   "published": "2027-01-01T23:56:30Z",
-   "summary": "WASHINGTON: Democrats in the US House of Representatives will ‌advance ‌binding legislation ‌to end the war in Iran early next week, incoming House ‌Speaker ‌Hakeem Jeffries said in ‌a ‌post on X on ‌Friday, after President Donald…",
-   "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798847754707-8c7402804213f1af.JPG"
-  },
-  {
-   "title": "Israel anticipating a retaliatory attack from Iran after new U.S. strikes",
-   "url": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
-   "source": "NBC News",
-   "published": "2027-01-01T23:49:16Z",
-   "summary": "Israel is anticipating a retaliatory attack from Iran after the U.S. launched strikes alongside the IDF, though there is currently no indication of an attack. NBC News' Matt Bradley has more on what the scene is like after the strikes…",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798847352574_nbc_spec_brk_israel_strikes_bradley_260101_S3_1920x1080-ip0gfp.jpg"
-  },
-  {
-   "title": "Israeli military publishes footage of Air Force fighter jets taking off for tonight’s strikes in Iran",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemMyUlU3eGV5T0pDeDJQWFR0UzZpOVdfMHEzMmJ2SmpESDNTREJYd1VqbVR5SVFuRmt5RDVqdjM4alJXZjhnTk5OaVdIeTVhanNMR0VETlZMRUpXUnZ3Y3YwMjhLQ2xad1ZLT3ZCSjRsdkdhYmtjbXdvS3Vwakw3dWpHR09PU3N6SFR3MExrTWFCQjRvNjRMYklSajNDd0w2S3FTZWZtSVFUSjhQQTRUV0VwWEpFb05qSFRKZ1QwZDc1NmtBQ0hJeGpOVHFaN1NvUDdPbGpEN1dzNmZyVlFB",
-   "source": "Times of Israel",
-   "published": "2027-01-02T00:16:39Z",
+   "title": "U.S., Israel announce fresh wave of attacks on Iran",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV09hemZKRnhKdXJNbDU3ZERaUDRoZktnNmp2Mk5ZQTBmVUp2d1dQREtzcVVUTUhBeFJIWWZrU0RFR29vNkZxWklVYTBWMDNZdm4tbkdWa3hranhYQjl0NzlCamx2WXFlc3FmcnF1MG8zVlJuTEszazg0LTBOWU9fVXZ4OWJqQQ",
+   "source": "CBC News",
+   "published": "2027-01-02T00:33:45Z",
    "summary": ""
   },
   {
-   "title": "israeli sources: Joint attack on Iran was agreed on by Trump and Eisenkot at Mar-a-Lago; Iran was advancing nuclear and other weapons programs",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYlpDSVBhM25uNERPNkZxNUZlOG80dDZMODRMSTJDV2hHdk9ocnNQMG5oWmRETnRwcmRxSXZtdU1yWnJEUDJSU0d5WlJfZk1Wc2RGLUE0ZEdPSEI2UE53alR3RTF5T2IxRGQ5bWxLUHloeE84NlhvbWwtQ0s1LVVkUDJPUkNFaXp3dHVkaG54TjVDV3l2U0thVmNKSVBSTlZOaDBOR3hOek1wYkRMQ2psd25lTWw2Y3ZDWm50Mk9JMlhwSmdWeVU1eEhxWUstQnhFc2owc0p4WEVZZzZHeXpOQzdWeVlGWkE4NFdrY0tMMGtxcS1IRHVsVEJxU2tkRFg2QktYeVQ0LW1oT3JXMDdXYkwxNUs",
-   "source": "Times of Israel",
-   "published": "2027-01-02T00:07:33Z",
+   "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B",
+   "source": "NBC News",
+   "published": "2027-01-02T00:28:00Z",
    "summary": ""
   }
  ],
@@ -469,12 +494,20 @@
  ],
  "cuba": [
   {
-   "title": "Home security footage captures US strike on Cuba",
-   "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
-   "source": "ABC News",
-   "published": "2026-12-31T18:46:23Z",
-   "summary": "Security cameras at a gym captured the explosions in Havana Bay",
-   "image": "https://s.abcnews.com/images/US/wirestory_59aaebb9d685e8430e868fcea552f87e_16x9_1600.jpg"
+   "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-919951",
+   "source": "Jerusalem Post",
+   "published": "2026-12-31T12:04:23Z",
+   "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+  },
+  {
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
+   "source": "CBC News",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife…",
+   "image": "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3B"
   },
   {
    "title": "Nigeria recalls UN envoy over Cuba remarks",
@@ -485,12 +518,12 @@
    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798841828644-acd9385548a0a242.jpg"
   },
   {
-   "title": "Trump's strikes on Cuba may shape the next phase of America's military campaign in Iran - analysis",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-919951",
-   "source": "Jerusalem Post",
-   "published": "2026-12-31T12:04:23Z",
-   "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1016,w_1470/753062"
+   "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+   "source": "NPR",
+   "published": "2027-01-01T21:33:54Z",
+   "summary": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
   },
   {
    "title": "Americans seek opportunities in a free Cuba after US attack",
@@ -521,10 +554,11 @@
   },
   {
    "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ",
-   "source": "AP News",
-   "published": "2027-01-01T18:49:00Z",
-   "summary": ""
+   "url": "https://abcnews.com/Politics/wireStory/mike-waltz-white-house-press-secretary-trump-weighs-139300177",
+   "source": "ABC News",
+   "published": "2027-01-01T20:02:18Z",
+   "summary": "Mike Waltz formally takes over as White House press secretary on Friday, but he was thrust into the spotlight early by Trump’s military strike in Cuba",
+   "image": "https://s.abcnews.com/images/US/wirestory_bb419277ce0d0f672a066bcf955e087f_16x9_1600.jpg"
   },
   {
    "title": "U.S. intel officials reveal details about Cuba drone program",
@@ -533,8 +567,7 @@
    "published": "2027-01-01T17:47:27Z",
    "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
    "also": [
-    "CNN",
-    "NBC News"
+    "CNN"
    ],
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg"
   },
@@ -555,17 +588,10 @@
    "image": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B"
   },
   {
-   "title": "Trump declines to rule out sending troops into Cuba",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULXJhemc4S2lZenpFRjBNaG84eVF1UTY5LW5DeC05Uld3QzZlLWJvSy0yMzZ4UkIwbTRSdFctaWRhRkJDdTN1SGkyMm9iRnI2Y1owVWhsaTNrbDlwcUZadGNvaUp3TkZwN2FxWFdfSFFiUQ",
-   "source": "CNN",
-   "published": "2027-01-01T02:31:00Z",
-   "summary": ""
-  },
-  {
-   "title": "White House looks at using Cold War-era law to punish allies of Cuban government",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTNNV1l2dzNfMXotMXpzcjFHZjQwSjhZTkUyc3U5ZUZMTjdxQnNod0VlckxVTm1MUWtCZm5nSmlWRmVUeWMzWWxDaXhtYW1mSGM3UUY2NnpQM3VCbW9IZTBuVE15TEtId0tfS3Y2R05jS0pUZ2xzajVCU2tJQ3h6bC1IN2FaOE1uRVpwXzVMa2NZbHlSM2ZHLXRPUl91RTdlTmpGdF9tS1FnbHdWOFFhQmJqcnBUMllTaUdkVGQ1Y0p1cGRHcGlSMGxB",
-   "source": "Politico",
-   "published": "2027-01-01T00:14:00Z",
+   "title": "Trump says Iran ‘misbehaving’, comments on Cuba and Canada tariffs",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn",
+   "source": "AP News",
+   "published": "2027-01-01T05:29:00Z",
    "summary": ""
   }
  ],
@@ -821,17 +847,17 @@
    "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261116/271719b30e86-2026-11-16T162019Z_1046109367_RC22POAHVYG9_RTRMADP_3_USA-TRUMP.JPG"
   },
   {
+   "title": "New artificial intelligence laws go into effect",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1lWYy1qZHZzRVVxS3FDbUY0X0tvNHFVdkNqNmV4VDA3LTlRX3BaQU9TS0VlU0ZCNEFfcGhuZ0pWV1hYcGEzZE1Ldnhma0pkYzBLb1QwVjdfTXZFeWQwTFhBY2tVdVBaTWhlUGJ3bmNSeThNWktxQnBmOHRXbXFfbE5ONGNPeWZQU0k0Tg",
+   "source": "Yahoo",
+   "published": "2027-01-02T00:29:00Z",
+   "summary": ""
+  },
+  {
    "title": "Jeffries Calls for Pause on Advanced AI Models",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkl1YXJYMVk0UUNUR2RFWkNzUFNqVG1ka1VCdUpweFFOQnY5ajdmcllnbll6MkZpR3NjTk9CQkdIOVZxVGpaNFJDcmZnUGpsS0NNZk1sZGYyZnRHNDZRRkQxWkVXVDhvT0laV2MxZi1IOEVraXRHTGpCc1JRTkN1S1JBbW0weHJvejVvSklIZXIyZzFwSUQ0",
    "source": "Yahoo",
    "published": "2027-01-01T22:55:20Z",
-   "summary": ""
-  },
-  {
-   "title": "A look back at how AI shaped 2026",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uSF8tV08yVjVWSC1HY2FZUE93MkIwUG9IRy1fSlRoTDNQM3FUbHRaZDRqSEdPeHVZNUFycVZxalhJbXVzTUszMEMwRVdGeGk2ZFNUa0Zrdm9CYnFaOEpEN2Y5NG16VV9Qam5VQjFDaWtvR0pIeVczMEtzMnBrdw",
-   "source": "Yahoo",
-   "published": "2027-01-01T22:08:13Z",
    "summary": ""
   },
   {
@@ -1483,9 +1509,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-02T00:38:21Z",
+ "hazardsAt": "2027-01-02T00:53:51Z",
  "warnings": [],
- "checked": "2027-01-02T00:38:21Z",
+ "checked": "2027-01-02T00:53:51Z",
  "feedsFailed": [
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/liveblog/feed/ | Times of Israel: HTTP Error 403: Forbidden"
