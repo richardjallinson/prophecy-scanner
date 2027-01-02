@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:41:30Z",
+ "updated": "2027-01-02T07:57:14Z",
  "items": [
   {
    "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
@@ -8,6 +8,14 @@
    "published": "2027-01-01T23:39:41Z",
    "summary": "Unnamed sources say the joint campaign was planned when Eisenkot met Trump in Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917"
+  },
+  {
+   "title": "IRGC expands assassination plots against US officials, Trump family, White House claims",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920093",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T07:46:34Z",
+   "summary": "The IRGC has been pursuing a \"range of lethal plots against the US President, his family, and prominent US officials,\" the White House said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075"
   },
   {
    "title": "Iran's ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes - Iranian media",
@@ -29,6 +37,13 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5226,w_7838/753343"
   },
   {
+   "title": "IDF says dozens of fighter jets struck Iranian missile launch sites, air defenses",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0FaTngxUUU3cS1DaFFIdndQR0pTM090MVlXNW43VU4yWDhkLVpGcl81SU9wWF94UDFHbFZlal9feFB0c1puM1pUdUlMblRES1YyUnZmcEx2S196ZUwxcC16ajVOSWtVLWhnT1pGYVkwV1hBR19RRjc3UnI3Z2M3MUM5eGRzTTRtYWtfSEVSWkhHQWVkaWZnNzBCYU51OFlqcUN5Xy12RGFLQ2d0eUJ4TkYtVDMzOFo1UEZfelM4c3VZel9Q",
+   "source": "Times of Israel",
+   "published": "2027-01-02T07:41:15Z",
+   "summary": ""
+  },
+  {
    "title": "Why did US-Israeli strikes target Iran's Ghalibaf and Mohseni-Ejei? - explainer",
    "url": "https://www.jpost.com/middle-east/iran-news/article-920090",
    "source": "Jerusalem Post",
@@ -43,6 +58,14 @@
    "published": "2027-01-02T06:44:39Z",
    "summary": "Israel has suspended passenger flights nationwide, leaving travelers facing cancellations, delays, and uncertainty over refunds and alternative routes.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4920,w_7376/730544"
+  },
+  {
+   "title": "IDF targets Iran’s chemical weapons program, weighs strikes on energy sites",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920070",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T23:49:47Z",
+   "summary": "Military chiefs spoke several times a week as Israel and the US prepared for the operation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1334,w_2000/753295"
   },
   {
    "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
@@ -80,33 +103,6 @@
    "published": "2027-01-02T05:38:41Z",
    "summary": "Iranian security services continue to plot against Jewish and Israeli targets, Iranian dissidents, and critics of the regime around the world.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5222,w_7832/752709"
-  },
-  {
-   "title": "Trump, Hegseth claim Iran planned chemical attacks on US, sources point to weaponized fentanyl",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920087",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T05:24:11Z",
-   "summary": "Trump cited recently declassified intelligence indicating that Tehran had accelerated its chemical weapons program, including plans to use fentanyl as a weapon against civilian populations.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2915,w_4372/745159"
-  },
-  {
-   "title": "IDF targets Iran’s chemical weapons program, weighs strikes on energy sites",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920070",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T23:49:47Z",
-   "summary": "Military chiefs spoke several times a week as Israel and the US prepared for the operation.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1334,w_2000/753295",
-   "also": [
-    "Times of Israel"
-   ]
-  },
-  {
-   "title": "Explosions rock Iran as US, Israel launch joint strikes, target Mojtaba Khamenei",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920067",
-   "source": "Jerusalem Post",
-   "published": "2027-01-01T22:28:39Z",
-   "summary": "Israeli sources say Supreme Leader Mojtaba Khamenei was targeted in strikes on Mashhad • Explosions rock Tehran, as well as Ahvaz in the southwest, Karaj and Qom in the north, and Hamadan in the west",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2333,w_3500/753332"
   }
  ],
  "world": [
@@ -114,7 +110,7 @@
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T07:31:50Z",
+   "published": "2027-01-02T07:51:56Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
   },
@@ -122,7 +118,7 @@
    "title": "What we know about US and Israel's latest strikes on Iran",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
    "source": "BBC News",
-   "published": "2027-01-02T07:20:17Z",
+   "published": "2027-01-02T07:48:16Z",
    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
   },
@@ -314,7 +310,7 @@
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T07:31:50Z",
+   "published": "2027-01-02T07:51:56Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
   },
@@ -322,9 +318,17 @@
    "title": "What we know about US and Israel's latest strikes on Iran",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
    "source": "BBC News",
-   "published": "2027-01-02T07:20:17Z",
+   "published": "2027-01-02T07:48:16Z",
    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "IRGC expands assassination plots against US officials, Trump family, White House claims",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920093",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T07:46:34Z",
+   "summary": "The IRGC has been pursuing a \"range of lethal plots against the US President, his family, and prominent US officials,\" the White House said.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1997,w_2831/753075"
   },
   {
    "title": "Iran's ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes - Iranian media",
@@ -332,18 +336,14 @@
    "source": "Jerusalem Post",
    "published": "2027-01-02T07:05:53Z",
    "summary": "The IRGC-affiliated Tasnim News Agency, citing sources close to Jalili, reported that his son, Sajjad, was also killed in the attack. Conflicting reports emerged regarding the fate of his wife.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/753345",
-   "also": [
-    "Arab News"
-   ]
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4480,w_6720/753345"
   },
   {
-   "title": "Free metro rides, hotel rooms and psychological help for children: How Tehran is bracing for war",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920091",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T07:02:42Z",
-   "summary": "Tehran says it has prepared accommodation for families affected by airstrikes, while the Iranian Red Crescent has reactivated a counseling hotline to help parents cope with their children’s anxiety.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5226,w_7838/753343"
+   "title": "IDF says dozens of fighter jets struck Iranian missile launch sites, air defenses",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0FaTngxUUU3cS1DaFFIdndQR0pTM090MVlXNW43VU4yWDhkLVpGcl81SU9wWF94UDFHbFZlal9feFB0c1puM1pUdUlMblRES1YyUnZmcEx2S196ZUwxcC16ajVOSWtVLWhnT1pGYVkwV1hBR19RRjc3UnI3Z2M3MUM5eGRzTTRtYWtfSEVSWkhHQWVkaWZnNzBCYU51OFlqcUN5Xy12RGFLQ2d0eUJ4TkYtVDMzOFo1UEZfelM4c3VZel9Q",
+   "source": "Times of Israel",
+   "published": "2027-01-02T07:41:15Z",
+   "summary": ""
   },
   {
    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
@@ -374,6 +374,13 @@
    ]
   },
   {
+   "title": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkxPdl9HdzBVaG1YUUlHOFpfVXdOZ0VTdzBDREhLcWVzaS1zc3ZBM01obElxalhJdlZiX1RuV0FYVHRjNHRsODR1OXVld0RZOFlaRjJyYjZ2RDJoNkdIcDZrcnItMzFjUndKazNVVGRRZ2psYXM3OWhKSTVLalVyUzdMUEJuQTVRYmxnVDM5NktjX1RYcU5JYVNuNnNhWVgxejlQWG82RlItTHB4NHktOGNINW9wbTNjcWlvd19TZ2Z1X1FhdmVBdWk4bWhidw",
+   "source": "Arab News",
+   "published": "2027-01-02T06:55:04Z",
+   "summary": ""
+  },
+  {
    "title": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUVUQ2pWcHJyWk9yZzVfcUZXOXhzelJ0TU1IWmhsa1Y2R0dyQ1I5NnhoYlpKZE55ekFUU1ZqZjNVUDdpNm5zZFFHdFpmejZnZXRNQWhRVlRoc3RDaEdWX290VHBjbFI5RzI4c3ZoVTkwMzNxa2J1ZUZRVW9IRFFTd1RvYUtRSXdLOVZGNHVYYUdMYU1zOW5QaGtUTFFzWVpDR2kyb3pQQkc4UU9wQlVYZ1V6WlYwVTctZTBZ",
    "source": "Times of Israel",
@@ -386,24 +393,16 @@
    "source": "CNN",
    "published": "2027-01-02T06:40:00Z",
    "summary": ""
-  },
-  {
-   "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
-   "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
-   "source": "CBS News",
-   "published": "2027-01-02T05:52:24Z",
-   "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the…",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
-  },
-  {
-   "title": "UN watchdog IAEA seeks nuclear safety information from Iran",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGptenhJcFlKay1MRVhtbzFhWndmQ2ktWTl3ZU1vU0FyanhYaXJLXzJXQXoyel8yZ0xTenNqLU4yWktJNDdoTmd0NGJQa2lxVHFYaGp3clBYdW5SYzRvR2ZfSl9QeGc4UW5uVEVmbHhHSEFicDBlSUdraWt5MFVtMGFTdw",
-   "source": "Yahoo",
-   "published": "2027-01-02T06:16:00Z",
-   "summary": ""
   }
  ],
  "saudi": [
+  {
+   "title": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkxPdl9HdzBVaG1YUUlHOFpfVXdOZ0VTdzBDREhLcWVzaS1zc3ZBM01obElxalhJdlZiX1RuV0FYVHRjNHRsODR1OXVld0RZOFlaRjJyYjZ2RDJoNkdIcDZrcnItMzFjUndKazNVVGRRZ2psYXM3OWhKSTVLalVyUzdMUEJuQTVRYmxnVDM5NktjX1RYcU5JYVNuNnNhWVgxejlQWG82RlItTHB4NHktOGNINW9wbTNjcWlvd19TZ2Z1X1FhdmVBdWk4bWhidw",
+   "source": "Arab News",
+   "published": "2027-01-02T06:55:04Z",
+   "summary": ""
+  },
   {
    "title": "Abu Dhabi reports one person hurt by falling debris on building",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU5JX091SzM3X3hXQmFQcW9aNFVHQXhaSjVUTDZMV1pVZkhXT081TjF2SS02S0hKR3RnYW5LYkwzV0Y3MmJkcFFvYW5ES1JpOHBYdV9yVlRSUXRCLXYwSTJIbTl6WFpCUHJyLTlKM1ltSkFlcHE4aG8xekFkNWUxX3gwNEFHb1ZmazBOWW9naV9SYXVkWVRwVm4wSGxwV1FJYm5tZ2xyRy1BVmpuQ1E",
@@ -416,13 +415,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXRZQmpKVFZGRkpEbG5MWUt4VVR1bU1DZTRGSEF6T09kOHZRZkJya1VoeU1aLWtHZFdIR1MtaWFXeUtzYTNjZWgtN2hjbXhkVmJNZHhVQ3ZrOGVIeXRyUHRweGs4ZWtET0lzUTFkNVZlOW00MmJjb1lIazlQVV9NUlhBc3FyUWJLZW1qRTJpWklvc0JuaFE0aXpZNTJCbm56eDdZR19ibU5KMTc4QjUwVA",
    "source": "Times of Israel",
    "published": "2027-01-02T06:26:39Z",
-   "summary": ""
-  },
-  {
-   "title": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkxPdl9HdzBVaG1YUUlHOFpfVXdOZ0VTdzBDREhLcWVzaS1zc3ZBM01obElxalhJdlZiX1RuV0FYVHRjNHRsODR1OXVld0RZOFlaRjJyYjZ2RDJoNkdIcDZrcnItMzFjUndKazNVVGRRZ2psYXM3OWhKSTVLalVyUzdMUEJuQTVRYmxnVDM5NktjX1RYcU5JYVNuNnNhWVgxejlQWG82RlItTHB4NHktOGNINW9wbTNjcWlvd19TZ2Z1X1FhdmVBdWk4bWhidw",
-   "source": "Arab News",
-   "published": "2027-01-02T02:34:38Z",
    "summary": ""
   },
   {
@@ -507,7 +499,7 @@
    "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw",
    "source": "AP News",
-   "published": "2027-01-02T02:27:00Z",
+   "published": "2027-01-02T02:31:08Z",
    "summary": ""
   },
   {
@@ -753,7 +745,7 @@
    "title": "US restricts China's access to AI chips following Nvidia scandal",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xMFJlYnZKX05nVnNTUTZZT1AyeVVDZ2xQcW1YLXNaQkpGMGF5bFk5cjdEb19kOEdrcXhSejZ5dFRjc0oxdTdyUVBxUXg4V01pY3VwQ25CNVpvS3l6MEYzU3l6a0VkcTVaX3JoNzA3OVd5UGlOTzZCOQ",
    "source": "Yahoo Finance",
-   "published": "2027-01-02T05:26:15Z",
+   "published": "2027-01-02T05:36:35Z",
    "summary": ""
   },
   {
@@ -838,7 +830,7 @@
    "title": "US restricts China's access to AI chips following Nvidia scandal",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xMFJlYnZKX05nVnNTUTZZT1AyeVVDZ2xQcW1YLXNaQkpGMGF5bFk5cjdEb19kOEdrcXhSejZ5dFRjc0oxdTdyUVBxUXg4V01pY3VwQ25CNVpvS3l6MEYzU3l6a0VkcTVaX3JoNzA3OVd5UGlOTzZCOQ",
    "source": "Yahoo Finance",
-   "published": "2027-01-02T05:26:15Z",
+   "published": "2027-01-02T05:36:35Z",
    "summary": ""
   },
   {
@@ -1497,9 +1489,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-02T07:41:30Z",
+ "hazardsAt": "2027-01-02T07:57:14Z",
  "warnings": [],
- "checked": "2027-01-02T07:41:30Z",
+ "checked": "2027-01-02T07:57:14Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
