@@ -1,35 +1,43 @@
 {
- "at": "2027-01-01T23:55:40Z",
+ "at": "2027-01-02T11:55:10Z",
  "tabs": {
-  "israel": "Sources say the strikes were planned when Eisenkot met Trump at Mar-a-Lago. That is unconfirmed. A new government's first great decision is war beside Washington.",
+  "israel": "Eisenkot warned Hezbollah, Hamas and the Houthis: \"do not underestimate us.\" He said the time has come to create a new reality in the Middle East. His government is now at war beside Washington.",
   "world": "",
-  "trump": "Trump called it an attack \"the likes of which has rarely been seen in the Modern Day Military Era.\" Compare Daniel 8:24: \"he shall destroy wonderfully.\"",
-  "iran": "Reports say the Mashhad strike was aimed at Iran's supreme leader. Nothing has confirmed it. Jeremiah 49:35 speaks of breaking \"the bow of Elam, the chief of their might.\"",
-  "saudi": "",
+  "trump": "Trump puts the odds at \"50-50, maybe 70-30\" that Iran's supreme leader is dead, and says he wants victory, not a deal. Compare Daniel 8:25: \"he shall magnify himself in his heart.\"",
+  "iran": "Israel is striking Natanz again, Iran's largest enrichment site. The ram of Daniel 8:20 is \"the kings of Media and Persia.\"",
+  "saudi": "A fire broke out at the US Embassy in Riyadh after an apparent Iranian strike. No casualties were reported, and the report is still unconfirmed. Isaiah 21:13: \"The burden upon Arabia.\"",
   "temple": "",
   "ruchina": "",
-  "ai": "Iranian state television aired an AI-made video of Trump being killed. A made-up image that moves and speaks is now a weapon in a war. Revelation 13:15 tells of an image given life to speak."
+  "ai": "At least 18 European banks have restricted online services after a wave of attacks. An Italian bank IT chief blamed AI; that is his claim, not a finding. Revelation 13:17 speaks of a time when \"no man might buy or sell.\"",
+  "cuba": "",
+  "g7": "",
+  "turkey": ""
  },
  "links": {
   "israel": {
-   "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
-   "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920069"
+   "title": "Eisenkot on Iran offensive: 'Time to create a new reality in the Middle East'",
+   "source": "Ynet",
+   "url": "https://www.ynetnews.com/article/r1el8arfxe"
   },
   "trump": {
-   "title": "President Trump says US, Israel have launched joint campaign against Iran",
-   "source": "ABC7 New York (AP)",
-   "url": "https://abc7ny.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/"
+   "title": "Trump: '50-50, maybe 70-30' chance Khamenei and IRGC chief killed in strike; says he wants 'victory,' not a deal",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-50-50-maybe-70-30-chance-khamenei-and-irgc-chief-killed-in-strike/"
   },
   "iran": {
-   "title": "Mojtaba Khamenei targeted in Mashhad as US, Israeli joint strikes rock Iran",
+   "title": "IDF targets Iran’s Natanz uranium enrichment facility in renewed military offensive",
    "source": "Jerusalem Post",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920067"
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920108"
+  },
+  "saudi": {
+   "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-920103"
   },
   "ai": {
-   "title": "Iranian media airs AI-generated video depicting assassination of Donald Trump",
-   "source": "Arab News",
-   "url": "https://www.arabnews.com/media/iranian-media-airs-ai-generated-video-depicting-assassination-of-donald-trump-3018510"
+   "title": "European banks shut off online services as cyberattacks surge",
+   "source": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
   }
  }
 }
