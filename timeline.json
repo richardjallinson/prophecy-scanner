@@ -1,0 +1,733 @@
+{
+ "about": "A dated record of the major events the Prophecy Scanner follows, oldest first. Plain facts with a source for each. It never moves a meter.",
+ "from": "2026-01-01",
+ "updated": "2027-01-02T12:00:00Z",
+ "topics": [
+  "AI",
+  "Canada / Greenland",
+  "Cuba",
+  "G7",
+  "Gaza / Board of Peace",
+  "Iran",
+  "Israel",
+  "Lebanon / Syria",
+  "Musk / Project Meridian",
+  "Russia / China",
+  "Saudi / Gulf",
+  "Temple Mount",
+  "Trump / U.S.A.",
+  "Venezuela"
+ ],
+ "items": [
+  {
+   "id": "2026-01-03-1",
+   "date": "2026-01-03",
+   "topic": "Venezuela",
+   "text": "US airstrikes hit Caracas and American forces capture President Nicolás Maduro.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-05-1",
+   "date": "2026-01-05",
+   "topic": "Lebanon / Syria",
+   "text": "Israel and Syria hold US-mediated talks.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-12-1",
+   "date": "2026-01-12",
+   "topic": "AI",
+   "text": "The Pentagon says the Grok AI model will be built into its networks.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-14-1",
+   "date": "2026-01-14",
+   "topic": "Gaza / Board of Peace",
+   "text": "The United States announces the start of phase two of the Gaza peace plan.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-17-1",
+   "date": "2026-01-17",
+   "topic": "Canada / Greenland",
+   "text": "Trump threatens 25% tariffs on eight European countries unless Greenland is sold. At Davos on Jan 21 he rules out taking it by force.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-20-1",
+   "date": "2026-01-20",
+   "topic": "Gaza / Board of Peace",
+   "text": "Trump says the Board of Peace \"might\" replace the United Nations.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-22-1",
+   "date": "2026-01-22",
+   "topic": "Gaza / Board of Peace",
+   "text": "The Board of Peace charter is signed at Davos, with Trump as chairman for life. Nineteen countries attend besides the United States.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-01-26-1",
+   "date": "2026-01-26",
+   "topic": "Gaza / Board of Peace",
+   "text": "Israel recovers the body of the last hostage held in Gaza.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-02-06-1",
+   "date": "2026-02-06",
+   "topic": "Iran",
+   "text": "US and Iranian delegations hold talks in Geneva.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-02-19-1",
+   "date": "2026-02-19",
+   "topic": "Gaza / Board of Peace",
+   "text": "The Board of Peace meets in Washington. Billions are pledged for Gaza, and five countries pledge troops for a 20,000-strong stabilization force.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-02-22-1",
+   "date": "2026-02-22",
+   "topic": "Trump / U.S.A.",
+   "text": "An armed man is shot dead by the Secret Service after driving into the Mar-a-Lago perimeter.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-02-28-1",
+   "date": "2026-02-28",
+   "topic": "Iran",
+   "text": "The United States and Israel launch joint strikes on Iran. Supreme Leader Ali Khamenei is killed.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-03-02-1",
+   "date": "2026-03-02",
+   "topic": "Iran",
+   "text": "The Strait of Hormuz is closed and oil prices surge.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-03-02-2",
+   "date": "2026-03-02",
+   "topic": "Lebanon / Syria",
+   "text": "Hezbollah attacks Israel, and Israel begins a ground offensive in Lebanon.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-03-08-1",
+   "date": "2026-03-08",
+   "topic": "Iran",
+   "text": "Iran's Assembly of Experts names Mojtaba Khamenei supreme leader in place of his father.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-03-26-1",
+   "date": "2026-03-26",
+   "topic": "Trump / U.S.A.",
+   "text": "The US Treasury says Trump's signature will appear on American currency.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-04-08-1",
+   "date": "2026-04-08",
+   "topic": "Iran",
+   "text": "A two-week ceasefire between the United States and Iran begins, mediated by Pakistan.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-04-12-1",
+   "date": "2026-04-12",
+   "topic": "Iran",
+   "text": "Talks in Islamabad end without a deal, and Trump announces a naval blockade of Iranian ports.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-04-14-1",
+   "date": "2026-04-14",
+   "topic": "Lebanon / Syria",
+   "text": "Israel and Lebanon hold their first direct talks since 1993, in Washington.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-04-25-1",
+   "date": "2026-04-25",
+   "topic": "Trump / U.S.A.",
+   "text": "Trump is evacuated from the White House Correspondents' Dinner after a reported shooting.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-05-13-1",
+   "date": "2026-05-13",
+   "topic": "Russia / China",
+   "text": "Trump begins a state visit to China and meets Xi Jinping the next day.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-05-15-1",
+   "date": "2026-05-15",
+   "topic": "Gaza / Board of Peace",
+   "text": "The Board of Peace's first progress report to the Security Council blames Hamas's unwillingness to disarm.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-05-18-1",
+   "date": "2026-05-18",
+   "topic": "Iran",
+   "text": "Trump calls off planned strikes on Iran at the request of Gulf leaders, including the Saudi crown prince.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-05-20-1",
+   "date": "2026-05-20",
+   "topic": "Israel",
+   "text": "The Knesset passes a first vote to dissolve itself, opening the way to elections.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-05-20-2",
+   "date": "2026-05-20",
+   "topic": "Cuba",
+   "text": "The United States indicts former Cuban president Raúl Castro over the 1996 downing of two planes.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-06-15-1",
+   "date": "2026-06-15",
+   "topic": "AI",
+   "text": "A Pentagon official says in a sworn court filing that Grok helped US forces strike 2,000 targets in 96 hours during the Iran war.",
+   "status": "confirmed",
+   "source": "US Department of Justice (court filing)",
+   "url": "https://justice.gov/opa/media/1446141/dl?inline=",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-06-15-2",
+   "date": "2026-06-15",
+   "topic": "G7",
+   "text": "The G7 summit opens in Évian-les-Bains, France. At its close on Jun 17, France hands the 2027 presidency on to the United States.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-06-17-1",
+   "date": "2026-06-17",
+   "topic": "Iran",
+   "text": "The US and Iranian presidents sign the Islamabad Memorandum, giving 60 days to agree final terms. It later expires without a final deal.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-06-19-1",
+   "date": "2026-06-19",
+   "topic": "Lebanon / Syria",
+   "text": "The United States announces a ceasefire between Israel and Hezbollah. Hezbollah later rejects the framework deal that follows.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-07-08-1",
+   "date": "2026-07-08",
+   "topic": "Iran",
+   "text": "The ceasefire with Iran collapses after attacks by both sides. Trump says it is \"over.\"",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-07-13-1",
+   "date": "2026-07-13",
+   "topic": "Iran",
+   "text": "Trump announces a 20% fee on cargo through the Strait of Hormuz and restarts the blockade of Iranian ports.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-07-20-1",
+   "date": "2026-07-20",
+   "topic": "Canada / Greenland",
+   "text": "Trump imposes 50% tariffs on most Canadian goods. Canada suspends trade talks on Aug 21.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-07-22-1",
+   "date": "2026-07-22",
+   "topic": "Saudi / Gulf",
+   "text": "Washington signs a nuclear deal with Saudi Arabia. The next day Trump makes it depend on the kingdom joining the Abraham Accords.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-08-16-1",
+   "date": "2026-08-16",
+   "topic": "Temple Mount",
+   "text": "Jewish prayer books are permitted on the Temple Mount for the first time.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-08-16-2",
+   "date": "2026-08-16",
+   "topic": "Gaza / Board of Peace",
+   "text": "Jared Kushner and Board of Peace members meet Hamas's chief in Egypt to press for disarmament.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-08-17-1",
+   "date": "2026-08-17",
+   "topic": "Gaza / Board of Peace",
+   "text": "Israel rejects the US-backed Gaza ceasefire plan, agreeing only to working groups on demilitarization and aid.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-02-1",
+   "date": "2026-09-02",
+   "topic": "Trump / U.S.A.",
+   "text": "The US Mint says gold-coloured $1 coins bearing Trump's image are in circulation.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-18-1",
+   "date": "2026-09-18",
+   "topic": "Canada / Greenland",
+   "text": "Trump announces a security deal with Denmark and Greenland.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-23-1",
+   "date": "2026-09-23",
+   "topic": "Russia / China",
+   "text": "Xi Jinping begins a three-day state visit to the United States.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-24-1",
+   "date": "2026-09-24",
+   "topic": "Gaza / Board of Peace",
+   "text": "The Board of Peace announces a $2.45 billion Gaza recovery plan in New York.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-25-1",
+   "date": "2026-09-25",
+   "topic": "Iran",
+   "text": "Trump rejects an Iranian ceasefire proposal.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-09-30-1",
+   "date": "2026-09-30",
+   "topic": "Musk / Project Meridian",
+   "text": "The Pentagon commissions Project Meridian, a 120-day study of future warfare led by Elon Musk, Palmer Luckey and Newt Gingrich, with findings due Jan 28, 2027. An Autonomous Warfare Command is announced the same day.",
+   "status": "confirmed",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/pentagon-project-meridian-musk-luckey-gingrich",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-10-27-1",
+   "date": "2026-10-27",
+   "topic": "Israel",
+   "text": "Israel votes. Netanyahu's bloc wins 53 of 120 seats and loses its majority.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-02-1",
+   "date": "2026-11-02",
+   "topic": "Iran",
+   "text": "The United States strikes Iran's Qeshm Island.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-03-1",
+   "date": "2026-11-03",
+   "topic": "Trump / U.S.A.",
+   "text": "US midterm elections: Democrats win control of both the House and the Senate.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-03-2",
+   "date": "2026-11-03",
+   "topic": "Israel",
+   "text": "Trump says the United States will end about $4 billion a year in military aid to Israel.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-06-1",
+   "date": "2026-11-06",
+   "topic": "Trump / U.S.A.",
+   "text": "Trump replaces White House chief of staff Susie Wiles with Stephen Miller.",
+   "status": "confirmed",
+   "source": "Washington Post",
+   "url": "https://www.washingtonpost.com/politics/2026/11/06/trump-names-stephen-miller-new-white-house-chief-staff/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-08-1",
+   "date": "2026-11-08",
+   "topic": "Israel",
+   "text": "President Herzog gives Gadi Eisenkot the mandate to form a government, after 67 Knesset members recommend him.",
+   "status": "confirmed",
+   "source": "Saudi Gazette",
+   "url": "https://saudigazette.com.sa/article/666075/world/israeli-president-tasks-netanyahu-rival-eisenkot-with-forming-new-government",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-18-1",
+   "date": "2026-11-18",
+   "topic": "Russia / China",
+   "text": "Trump meets Xi Jinping in Shenzhen, then holds a three-way meeting with Xi and Putin the next day.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-23-1",
+   "date": "2026-11-23",
+   "topic": "Musk / Project Meridian",
+   "text": "A federal judge orders Project Meridian's records preserved and calls its work \"entirely opaque and closed to the public.\" She declines to halt it.",
+   "status": "confirmed",
+   "source": "Citizens for Responsibility and Ethics in Washington (court order)",
+   "url": "https://www.citizensforethics.org/wp-content/uploads/2026/11/Project-Meridian-Preservation-Order.pdf",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-11-29-1",
+   "date": "2026-11-29",
+   "topic": "Gaza / Board of Peace",
+   "text": "Israel's security cabinet approves the first deployment of the International Stabilization Force in Gaza.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-10-1",
+   "date": "2026-12-10",
+   "topic": "Israel",
+   "text": "Gadi Eisenkot's government wins its Knesset vote and is sworn in. Benjamin Netanyahu leaves office.",
+   "status": "confirmed",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-14-1",
+   "date": "2026-12-14",
+   "topic": "Saudi / Gulf",
+   "text": "Morocco appoints its first ambassador to Israel.",
+   "status": "confirmed",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-14-2",
+   "date": "2026-12-14",
+   "topic": "G7",
+   "text": "Trump hosts the G20 leaders in Florida. European leaders confront Putin over Ukraine.",
+   "status": "confirmed",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-15-1",
+   "date": "2026-12-15",
+   "topic": "Gaza / Board of Peace",
+   "text": "Hamas is said to be resisting the Board of Peace plan to destroy the weapons it hands over.",
+   "status": "unconfirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-16-1",
+   "date": "2026-12-16",
+   "topic": "Lebanon / Syria",
+   "text": "A stray Israeli shell kills four UN peacekeepers in southern Syria.",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/initial-idf-probe-of-syria-strike-finds-shell-deviated-almost-a-mile-from-target-reason-unclear/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-17-1",
+   "date": "2026-12-17",
+   "topic": "Gaza / Board of Peace",
+   "text": "The Board of Peace signs a deal with Egypt to train a new Palestinian police force for Gaza.",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-17-2",
+   "date": "2026-12-17",
+   "topic": "Trump / U.S.A.",
+   "text": "Congress overrides Trump's veto of the Epstein files bill, making it law.",
+   "status": "confirmed",
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-20-1",
+   "date": "2026-12-20",
+   "topic": "Gaza / Board of Peace",
+   "text": "Israel's defense minister tells the Board of Peace that if Hamas is not disarmed within three months, Israel will do it \"by all means.\"",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/liberman-to-board-of-peace-if-hamas-not-disarmed-in-3-months-israel-will-do-so-by-all-means",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-22-1",
+   "date": "2026-12-22",
+   "topic": "Israel",
+   "text": "Trump and Eisenkot meet for the first time, at Mar-a-Lago. No agreement is announced.",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-greets-eisenkot-tells-reporters-he-seems-like-a-nice-man-to-me",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-23-1",
+   "date": "2026-12-23",
+   "topic": "Saudi / Gulf",
+   "text": "Trump says the Saudis are \"very close\" to normalizing ties with Israel. Nothing is signed.",
+   "status": "claim",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-24-1",
+   "date": "2026-12-24",
+   "topic": "Russia / China",
+   "text": "A US-brokered holiday truce between Russia and Ukraine begins. Russian strikes resume when it ends.",
+   "status": "confirmed",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-27-1",
+   "date": "2026-12-27",
+   "topic": "Lebanon / Syria",
+   "text": "Hezbollah confirms its military chief was killed in an Israeli strike near Beirut. Israel then strikes eastern Lebanon.",
+   "status": "confirmed",
+   "source": "DW",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-28-1",
+   "date": "2026-12-28",
+   "topic": "Cuba",
+   "text": "The United States strikes military and naval targets in Havana. Trump says the aim was Cuba's drone and missile program.",
+   "status": "confirmed",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-28-2",
+   "date": "2026-12-28",
+   "topic": "Lebanon / Syria",
+   "text": "Syria's foreign minister says Damascus is \"nowhere near\" discussing joining the Abraham Accords.",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/syrian-fm-says-damascus-nowhere-near-discussing-joining-abraham-accords",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-29-1",
+   "date": "2026-12-29",
+   "topic": "Cuba",
+   "text": "The UN Security Council meets in emergency session over the US strikes on Cuba.",
+   "status": "confirmed",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-31-1",
+   "date": "2026-12-31",
+   "topic": "Temple Mount",
+   "text": "One of the five red heifers brought from Texas in 2022 is reported pregnant at ancient Shiloh.",
+   "status": "confirmed",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/judaism/article-919974",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-12-31-2",
+   "date": "2026-12-31",
+   "topic": "Canada / Greenland",
+   "text": "Trump sets a 35% tariff on Canadian cars and auto parts.",
+   "status": "confirmed",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+   "added": "backfill"
+  },
+  {
+   "id": "2027-01-01-1",
+   "date": "2027-01-01",
+   "topic": "G7",
+   "text": "The United States takes the G7 presidency for 2027.",
+   "status": "confirmed",
+   "source": "Group of Nations",
+   "url": "https://groupofnations.com/g7/the-united-states-takes-the-g7-chair-for-2027/",
+   "added": "backfill"
+  },
+  {
+   "id": "2027-01-01-2",
+   "date": "2027-01-01",
+   "topic": "Iran",
+   "text": "The United States and Israel open a new joint campaign of strikes on Iran. Iran fires ballistic missiles at Israel.",
+   "status": "confirmed",
+   "source": "ABC7 New York (AP)",
+   "url": "https://abc7ny.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+   "added": "backfill"
+  },
+  {
+   "id": "2027-01-02-1",
+   "date": "2027-01-02",
+   "topic": "Iran",
+   "text": "Israel's military says it struck Supreme Leader Mojtaba Khamenei in Mashhad. Israeli sources say he was killed; Iran has not confirmed it.",
+   "status": "unconfirmed",
+   "source": "Times of Israel",
+   "url": "https://timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear",
+   "added": "backfill"
+  }
+ ]
+}
