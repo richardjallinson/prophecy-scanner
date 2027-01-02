@@ -25,8 +25,8 @@
    "topic": "Venezuela",
    "text": "US airstrikes hit Caracas and American forces capture President Nicolás Maduro.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/us-strikes-venezuela-and-says-its-leader-maduro-has-been-captured-and-flown-out-of-the-country",
    "added": "backfill"
   },
   {
@@ -80,13 +80,23 @@
    "added": "backfill"
   },
   {
+   "id": "2026-01-21-1",
+   "date": "2026-01-21",
+   "topic": "Temple Mount",
+   "text": "Police let Jewish visitors take printed prayer sheets onto the Temple Mount for the first time.",
+   "status": "confirmed",
+   "source": "Times of Israel",
+   "url": "https://timesofisrael.com/in-first-police-let-jewish-visitors-take-printed-prayers-into-temple-mount/",
+   "added": "backfill"
+  },
+  {
    "id": "2026-01-22-1",
    "date": "2026-01-22",
    "topic": "Gaza / Board of Peace",
    "text": "The Board of Peace charter is signed at Davos, with Trump as chairman for life. Nineteen countries attend besides the United States.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/01/22/g-s1-106799/board-of-peace-gaza-trump",
    "added": "backfill"
   },
   {
@@ -95,8 +105,8 @@
    "topic": "Gaza / Board of Peace",
    "text": "Israel recovers the body of the last hostage held in Gaza.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/01/26/g-s1-107340/israel-gaza-hostage-remains-hamas",
    "added": "backfill"
   },
   {
@@ -115,8 +125,8 @@
    "topic": "Gaza / Board of Peace",
    "text": "The Board of Peace meets in Washington. Billions are pledged for Gaza, and five countries pledge troops for a 20,000-strong stabilization force.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Board_of_Peace",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/watch-live-trump-hosts-first-board-of-peace-meeting-as-some-u-s-allies-remain-skeptical",
    "added": "backfill"
   },
   {
@@ -135,8 +145,8 @@
    "topic": "Iran",
    "text": "The United States and Israel launch joint strikes on Iran. Supreme Leader Ali Khamenei is killed.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/irans-ayatollah-ali-khamenei-killed-202919229.html",
    "added": "backfill"
   },
   {
@@ -145,8 +155,8 @@
    "topic": "Iran",
    "text": "The Strait of Hormuz is closed and oil prices surge.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
+   "source": "gCaptain (Reuters)",
+   "url": "https://gcaptain.com/iran-conflict-hormuz-oil-shipping-disruption/",
    "added": "backfill"
   },
   {
@@ -165,8 +175,8 @@
    "topic": "Iran",
    "text": "Iran's Assembly of Experts names Mojtaba Khamenei supreme leader in place of his father.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei",
+   "source": "Radio Free Europe",
+   "url": "https://www.rferl.org/a/iran-names-khamenei-supreme-leader-us-israel/33698945.html",
    "added": "backfill"
   },
   {
@@ -185,8 +195,8 @@
    "topic": "Iran",
    "text": "A two-week ceasefire between the United States and Iran begins, mediated by Pakistan.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "source": "Military.com (AP)",
+   "url": "https://www.military.com/daily-news/2026/04/08/us-israel-and-iran-agree-2-week-ceasefire-details-remain-unclear.html",
    "added": "backfill"
   },
   {
@@ -195,18 +205,18 @@
    "topic": "Iran",
    "text": "Talks in Islamabad end without a deal, and Trump announces a naval blockade of Iranian ports.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/trump-says-u-s-navy-will-blockade-strait-of-hormuz-after-ceasefire-talks-end-without-agreement",
    "added": "backfill"
   },
   {
    "id": "2026-04-14-1",
    "date": "2026-04-14",
    "topic": "Lebanon / Syria",
-   "text": "Israel and Lebanon hold their first direct talks since 1993, in Washington.",
+   "text": "Israel and Lebanon hold their first direct talks in decades, in Washington.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/world/mideast-conflict/article/lebanon-and-israel-to-hold-first-direct-diplomatic-talks-in-decades-in-washington/",
    "added": "backfill"
   },
   {
@@ -215,8 +225,8 @@
    "topic": "Trump / U.S.A.",
    "text": "Trump is evacuated from the White House Correspondents' Dinner after a reported shooting.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/politics/trump-evacuated-after-security-incident-at-white-house-correspondents-dinner-no-sign-of-injuries",
    "added": "backfill"
   },
   {
@@ -295,8 +305,8 @@
    "topic": "Iran",
    "text": "The US and Iranian presidents sign the Islamabad Memorandum, giving 60 days to agree final terms. It later expires without a final deal.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "source": "Radio Free Europe",
+   "url": "https://www.rferl.org/a/uran-us-sign-deal-trump-pezeshkian-hormuz-nuclear/33783570.html",
    "added": "backfill"
   },
   {
@@ -315,8 +325,8 @@
    "topic": "Iran",
    "text": "The ceasefire with Iran collapses after attacks by both sides. Trump says it is \"over.\"",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/07/08/trump-iran-ceasefire-over-rhetoric-attacks",
    "added": "backfill"
   },
   {
@@ -345,8 +355,18 @@
    "topic": "Saudi / Gulf",
    "text": "Washington signs a nuclear deal with Saudi Arabia. The next day Trump makes it depend on the kingdom joining the Abraham Accords.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/07/23/nx-s1-5904327/us-saudi-arabia-iran",
+   "added": "backfill"
+  },
+  {
+   "id": "2026-08-09-1",
+   "date": "2026-08-09",
+   "topic": "Gaza / Board of Peace",
+   "text": "Prime Minister Netanyahu rejects the US-backed road map for Gaza, calling it \"unacceptable.\"",
+   "status": "confirmed",
+   "source": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/world/middle-east/417665/arab-countries-indonesia-and-turkiye-condemn",
    "added": "backfill"
   },
   {
@@ -355,28 +375,18 @@
    "topic": "Temple Mount",
    "text": "Jewish prayer books are permitted on the Temple Mount for the first time.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/jewish-prayer-books-reportedly-allowed-onto-temple-mount-for-first-time/",
    "added": "backfill"
   },
   {
    "id": "2026-08-16-2",
    "date": "2026-08-16",
    "topic": "Gaza / Board of Peace",
-   "text": "Jared Kushner and Board of Peace members meet Hamas's chief in Egypt to press for disarmament.",
+   "text": "Jared Kushner meets Hamas's leader in Egypt, then Israel's prime minister the next day. The talks end without a breakthrough.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
-   "added": "backfill"
-  },
-  {
-   "id": "2026-08-17-1",
-   "date": "2026-08-17",
-   "topic": "Gaza / Board of Peace",
-   "text": "Israel rejects the US-backed Gaza ceasefire plan, agreeing only to working groups on demilitarization and aid.",
-   "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://pbs.org/newshour/world/kushner-meets-with-netanyahu-on-gaza-a-day-after-talking-with-hamas",
    "added": "backfill"
   },
   {
@@ -445,8 +455,8 @@
    "topic": "Israel",
    "text": "Israel votes. Netanyahu's bloc wins 53 of 120 seats and loses its majority.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "All India Radio News",
+   "url": "https://newsonair.gov.in/israeli-president-tasks-yashar-party-leader-with-forming-israels-next-government/",
    "added": "backfill"
   },
   {
@@ -465,8 +475,8 @@
    "topic": "Trump / U.S.A.",
    "text": "US midterm elections: Democrats win control of both the House and the Senate.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "source": "NPR (KUOW)",
+   "url": "https://www.kuow.org/npr-news/2026-11-03/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government",
    "added": "backfill"
   },
   {
@@ -505,8 +515,8 @@
    "topic": "Russia / China",
    "text": "Trump meets Xi Jinping in Shenzhen, then holds a three-way meeting with Xi and Putin the next day.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)",
+   "source": "NPR (KPBS)",
+   "url": "https://www.kpbs.org/news/international/2026/11/19/trump-xi-and-putin-meet-as-global-alliances-hang-in-the-balance",
    "added": "backfill"
   },
   {
@@ -525,18 +535,18 @@
    "topic": "Gaza / Board of Peace",
    "text": "Israel's security cabinet approves the first deployment of the International Stabilization Force in Gaza.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "Ynet",
+   "url": "https://www.ynetnews.com/article/s1mhrgcjxe",
    "added": "backfill"
   },
   {
    "id": "2026-12-10-1",
    "date": "2026-12-10",
    "topic": "Israel",
-   "text": "Gadi Eisenkot's government wins its Knesset vote and is sworn in. Benjamin Netanyahu leaves office.",
+   "text": "Gadi Eisenkot's government wins its Knesset vote 58 to 50 and is sworn in. Benjamin Netanyahu leaves office.",
    "status": "confirmed",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Israel",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
    "added": "backfill"
   },
   {

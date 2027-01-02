@@ -562,6 +562,17 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
 .cm-totop.on{opacity:1;pointer-events:auto}
 .cm-utabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--ln);margin:4px 0 12px;padding:0 2px}.cm-utabs.cm-more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent)}.cm-utabs.cm-less{-webkit-mask-image:linear-gradient(to right,transparent,#000 36px);mask-image:linear-gradient(to right,transparent,#000 36px)}.cm-utabs.cm-more.cm-less{-webkit-mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 48px),transparent)}
 .cm-utabs::-webkit-scrollbar{display:none}
+.cm-hsw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid var(--ln);border-radius:24px;margin:0 0 16px}
+.cm-hsw button{font:inherit;font-size:15px;min-height:44px;border:0;border-radius:20px;background:transparent;color:var(--color-fg);cursor:pointer}
+.cm-hsw button[aria-pressed=true]{background:#dfa03f;color:#1b1204;font-weight:700}
+#hist-read{display:flex;flex-direction:column;gap:16px}#hist-read[hidden],#hist-tl[hidden]{display:none}
+.tl-mo{font-size:17px;font-weight:700;margin:20px 0 10px}
+.tl-ev{display:block;position:relative;border-left:2px solid var(--ln);margin-left:6px;padding:0 0 18px 18px;color:inherit;text-decoration:none}
+.tl-ev:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--c)}
+.tl-ev .m{font-size:14px;color:var(--color-muted,inherit)}.tl-ev .m b{color:var(--color-fg)}
+.tl-ev .x{font-size:16px;line-height:1.5;margin:2px 0;color:var(--color-fg)}
+.tl-ev:hover .x,.tl-ev:focus-visible .x{text-decoration:underline}
+.tl-un{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:9px;background:#5a420f;color:#ffe0a0;font-size:12.5px}
 .cm-utab{flex:none;background:none;border:0;border-bottom:3px solid transparent;border-radius:10px 10px 0 0;color:var(--tx);font:inherit;font-size:15px;font-weight:500;padding:11px 12px 7px;cursor:pointer;white-space:nowrap}
 .cm-utab[aria-pressed=true]{color:var(--cream);font-weight:800;border-bottom-color:var(--tc);background:color-mix(in srgb,var(--tc) 22%,transparent)}
 .cm-tsel{position:relative;display:flex;align-items:center;gap:10px;border:1px solid var(--cb);background:var(--inset);border-radius:999px;padding:0 14px;min-height:44px;margin:0 0 12px}
@@ -755,6 +766,17 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
   </section>
 
   <section class="cm-sec" id="history" data-panel="history" hidden>
+    <div class="cm-hsw" role="group" aria-label="History view"><button type="button" id="hv-read" aria-pressed="true">Meter readings</button><button type="button" id="hv-tl" aria-pressed="false">Timeline</button></div>
+    <div id="hist-tl" hidden>
+      <div class="cm-card">
+        <h2>Timeline</h2>
+        <p class="cm-muted">The major events since January 1, 2026, newest first. Tap one to open its source. The timeline is a record only; it never moves a meter.</p>
+        <div class="cm-utabs" id="tl-chips"></div>
+        <p class="cm-muted" id="tl-count" aria-live="polite"></p>
+        <div id="tl-list"></div>
+      </div>
+    </div>
+    <div id="hist-read">
     <div class="cm-card">
       <h2>Reading over time</h2>
       <p class="cm-muted">% toward 2027. Above 50 leans 2027, below 50 leans 2028. Scans that simply held are left out unless you choose “Show all” below.</p>
@@ -770,6 +792,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
           <tbody data-draw="hist"></tbody>
         </table>
       </div>
+    </div>
     </div>
   </section>
 
@@ -984,7 +1007,7 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
     if (refreshing) return; refreshing = true;
     const btn = document.getElementById('btn-refresh'); if (!quiet) btn.classList.add('spin');
     const before = window.__updated;
-    const jobs = [dash.reload(), loadStatus(), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; COV = j.covenant || null; GATH = j.gathering || null; try { drawCov(); } catch (e) {} dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {})];
+    const jobs = [dash.reload(), loadStatus(), ...(TL || tlFailed ? [loadEvents()] : []), fetch('checkpoints.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items)) { CKP = j.items; COV = j.covenant || null; GATH = j.gathering || null; try { drawCov(); } catch (e) {} dash.draw('timeline'); dash.draw('outlook'); } }).catch(() => {})];
     try { loadBrk(); } catch {}
     Promise.all(jobs).then(([ok]) => {
       refreshing = false; btn.classList.remove('spin');
@@ -2194,6 +2217,47 @@ button.cm-tag.tp:hover,button.cm-tag.tp[aria-pressed=true]{background:color-mix(
       box.append(body);
     }
   });
+
+  /* ---------- history: the timeline of major events (timeline.json, kept by the scans) ---------- */
+  const TL_C = {'Iran': '#ff5c5c', 'Israel': '#4c9bff', 'Gaza / Board of Peace': '#2fb4ff', 'Temple Mount': '#f5c542', 'G7': '#9ad36a', 'AI': '#3ee0e0', 'Saudi / Gulf': '#2fd4b0', 'Cuba': '#ff6b81', 'Russia / China': '#a9b8ff', 'Lebanon / Syria': '#ff9f43', 'Trump / U.S.A.': '#9b7bff', 'Musk / Project Meridian': '#ff8a5c', 'Canada / Greenland': '#59c9a5', 'Venezuela': '#d98cff'};
+  let TL = null, tlTopic = 'All', tlFailed = false;
+  const tlDraw = () => {
+    const box = document.getElementById('tl-list'), chips = document.getElementById('tl-chips'), cnt = document.getElementById('tl-count');
+    if (!box) return; box.replaceChildren();
+    if (!TL) { cnt.textContent = tlFailed ? 'The timeline didn’t load. Try the refresh button.' : 'Loading…'; return; }
+    const have = TL.map(e => e.topic), topics = ['All', ...Object.keys(TL_C).filter(t => have.includes(t)), ...[...new Set(have)].filter(t => !TL_C[t])];
+    if (!topics.includes(tlTopic)) tlTopic = 'All';
+    if (chips.dataset.k !== topics.join('|')) {
+      chips.dataset.k = topics.join('|'); chips.replaceChildren();
+      topics.forEach(t => { const b = el('button', 'cm-utab', t); b.type = 'button'; b.style.setProperty('--tc', TL_C[t] || '#dfa03f'); b.onclick = () => { tlTopic = t; tlDraw(); b.scrollIntoView({block: 'nearest', inline: 'center'}); }; chips.append(b); });
+    }
+    [...chips.children].forEach(b => { const on = b.textContent === tlTopic; b.setAttribute('aria-pressed', on); });
+    const edges = () => { chips.classList.toggle('cm-less', chips.scrollLeft > 6); chips.classList.toggle('cm-more', chips.scrollLeft + chips.clientWidth < chips.scrollWidth - 6); };
+    edges(); if (!chips.dataset.fade) { chips.dataset.fade = '1'; chips.addEventListener('scroll', edges, {passive: true}); window.addEventListener('resize', edges); }
+    const list = TL.filter(e => tlTopic === 'All' || e.topic === tlTopic).slice().reverse();
+    cnt.textContent = list.length + (list.length === 1 ? ' event' : ' events');
+    let mo = '';
+    list.forEach(e => {
+      const d = new Date(e.date + 'T12:00:00Z'), f = o => d.toLocaleDateString('en-US', {timeZone: 'UTC', ...o}), m = f({month: 'long', year: 'numeric'});
+      if (m !== mo) { mo = m; box.append(el('h3', 'tl-mo', m)); }
+      const ok = /^https:\/\//.test(e.url || ''), a = el(ok ? 'a' : 'div', 'tl-ev');
+      if (ok) { a.href = e.url; a.target = '_blank'; a.rel = 'noopener'; }
+      a.style.setProperty('--c', TL_C[e.topic] || '#dfa03f');
+      const top = el('div', 'm', f({weekday: 'short', month: 'short', day: 'numeric'}) + ' · '); top.append(el('b', '', e.topic));
+      const src = el('div', 'm', e.source || '');
+      if (e.status === 'unconfirmed') src.append(el('span', 'tl-un', 'Not confirmed'));
+      if (e.status === 'claim') src.append(el('span', 'tl-un', 'Claim'));
+      if (e.status === 'withdrawn') src.append(el('span', 'tl-un', 'Proved false'));
+      a.append(top, el('div', 'x', e.text), src); box.append(a);
+    });
+  };
+  const loadEvents = () => fetch('timeline.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject()).then(j => { TL = (j.items || []).filter(e => e && /^\d{4}-\d\d-\d\d$/.test(e.date) && e.text).sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0); tlDraw(); }).catch(() => { if (!TL) { tlFailed = true; tlDraw(); } });
+  const histView = tl => {
+    document.getElementById('hist-tl').hidden = !tl; document.getElementById('hist-read').hidden = tl;
+    document.getElementById('hv-tl').setAttribute('aria-pressed', tl); document.getElementById('hv-read').setAttribute('aria-pressed', !tl);
+    if (tl) { tlDraw(); loadEvents(); } else dash.draw('trend');
+  };
+  document.getElementById('hv-tl').onclick = () => histView(true); document.getElementById('hv-read').onclick = () => histView(false);
 
   /* ---------- history ---------- */
   // "Key" readings: the first, the latest, and any where the reading or a factor changed.
