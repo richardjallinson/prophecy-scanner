@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:12:27Z",
+ "updated": "2027-01-02T13:13:18Z",
  "items": [
   {
    "title": "Eisenkot on Iran offensive: 'Time to create a new reality in the Middle East'",
@@ -136,19 +136,19 @@
    "summary": ""
   },
   {
-   "title": "Politics: Latest and breaking political news today",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BS2lMcWVoRUFmbUg3clFmemhrdDFidF84ZVJ3dnVQWko3LVpwR0p5N2ZnSXJtN2trMk1ILXlkUXJBbjlqcTF2eA",
-   "source": "Politico",
-   "published": "2027-01-02T11:45:32Z",
-   "summary": ""
-  },
-  {
    "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
    "url": "https://abcnews.com/International/wireStory/venezuelans-torn-hope-frustration-year-after-maduros-capture-139310406",
    "source": "ABC News",
    "published": "2027-01-02T10:54:39Z",
    "summary": "A year after a U.S. military operation ousted Nicolás Maduro, many Venezuelans are still waiting for the changes they hoped for",
    "image": "https://s.abcnews.com/images/US/wirestory_1869a5e35b145a72b416499a35e44225_16x9_1600.jpg"
+  },
+  {
+   "title": "Nearly 100 people killed in US and Israeli strikes on Iran Saturday, health ministry says",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c",
+   "source": "AP News",
+   "published": "2027-01-02T11:31:00Z",
+   "summary": ""
   },
   {
    "title": "Kashmir avalanches death toll rises to 72, several still missing",
@@ -193,12 +193,12 @@
  ],
  "trump": [
   {
-   "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
-   "url": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "title": "Trump to hold news conference on renewed attacks on Iran",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
    "source": "NPR",
-   "published": "2027-01-02T12:40:27Z",
-   "summary": "We'll take a look at how the incoming Democratic-dominated Congress will tackle President Trump's attack on Iran, his tariffs, and the affordability crisis facing millions of American families.",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+   "published": "2027-01-02T13:06:16Z",
+   "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg"
   },
   {
    "title": "Trump: '50-50, maybe 70-30' chance Khamenei and IRGC chief killed in strike; says he wants 'victory,' not a deal",
@@ -1470,9 +1470,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-02T13:12:27Z",
+ "hazardsAt": "2027-01-02T13:13:18Z",
  "warnings": [],
- "checked": "2027-01-02T13:12:27Z",
+ "checked": "2027-01-02T13:13:18Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
