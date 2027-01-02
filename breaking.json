@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:48:53Z",
+ "updated": "2027-01-02T05:04:35Z",
  "items": [
   {
    "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
@@ -8,6 +8,14 @@
    "published": "2027-01-01T23:39:41Z",
    "summary": "Unnamed sources say the joint campaign was planned when Eisenkot met Trump in Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917"
+  },
+  {
+   "title": "What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis",
+   "url": "https://www.jpost.com/middle-east/article-920083",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T02:41:01Z",
+   "summary": "Iran is concentrating its fire on Israel this time. It remains to be seen whether Iran will expand those attacks to the Gulf or other countries, and how it will try to drag in Iraq, Lebanon or Yemen.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753328"
   },
   {
    "title": "Islamic Republic threatens Iranians supporting US-Israel hours after attacks begin",
@@ -70,14 +78,6 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4998,w_7497/753334"
   },
   {
-   "title": "Iran's internet goes dark as regime silences population amid renewed conflict",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920084",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T02:49:07Z",
-   "summary": "The shutdown echoes blackouts during the January 2026 protests, February 2026 hostilities, and the June 2025 12-Day War, leaving families unable to verify relatives' safety.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5461,w_8192/753329"
-  },
-  {
    "title": "Trump: US had duty to hit Iran over assassination plots, chemical weapons, nuke threat",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2U0RzQ5dzVJMjF2bkVlTEktekdWY09lTTBRM1VaNlg5SHFxODgwX2xycWU0bE5Fd2o2SjZSUEdfZDU5ODlUc2lqMkpPUmlON2FNTm12M0NNWXVsZktxbTB3elRGazRMbGVScmR1d0liNElyZEdzYWx5bERMLVRLOXRRVVpUYTlITFVWY2FMak9UWldWSkFtNm9CaEx5Q01tRktubk41MzdlX0VKbW8taVpNMzc",
    "source": "Times of Israel",
@@ -87,18 +87,21 @@
  ],
  "world": [
   {
-   "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
-   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
-   "source": "CBC News",
-   "published": "2027-01-02T00:25:55Z",
-   "summary": "",
-   "image": "https://i.cbc.ca/ais/ce2b66e9-8bf3-4b8b-9d9e-5e785bfad3f3,1798850746547/full/max/0/default.jpg?im=Crop%2Crect%3D%28648%2C442%2C4333%2C2437%29%3B"
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+   "source": "ABC News",
+   "published": "2027-01-02T00:08:13Z",
+   "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+   "image": "https://s.abcnews.com/images/US/wirestory_3bc20ac4ffa4604c708d16c3c0dfce1a_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T04:48:08Z",
+   "published": "2027-01-02T05:02:22Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
   },
@@ -106,9 +109,17 @@
    "title": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
    "source": "CBS News",
-   "published": "2027-01-02T04:47:00Z",
+   "published": "2027-01-02T04:56:00Z",
    "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the…",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
+  },
+  {
+   "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
+   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
+   "source": "CBC News",
+   "published": "2027-01-02T00:25:55Z",
+   "summary": "",
+   "image": "https://i.cbc.ca/ais/ce2b66e9-8bf3-4b8b-9d9e-5e785bfad3f3,1798850746547/full/max/0/default.jpg?im=Crop%2Crect%3D%28648%2C442%2C4333%2C2437%29%3B"
   },
   {
    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
@@ -119,27 +130,12 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F20%2F3b24f63d4e6aa1627e3fee0d1ac8%2Fdsc8786-copy.jpg"
   },
   {
-   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3",
-   "source": "AP News",
-   "published": "2027-01-02T04:11:25Z",
-   "summary": ""
-  },
-  {
    "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
    "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
    "source": "NBC News",
    "published": "2027-01-02T00:36:35Z",
    "summary": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798850190211_now_hallie_mbr_israel_strikes_270101_S3_1920x1080-aockir.jpg"
-  },
-  {
-   "title": "President Trump says US and Israel have launched joint campaign against Iran",
-   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
-   "source": "ABC News",
-   "published": "2027-01-02T00:08:13Z",
-   "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
-   "image": "https://s.abcnews.com/images/US/wirestory_3bc20ac4ffa4604c708d16c3c0dfce1a_16x9_1600.jpg"
   },
   {
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -180,6 +176,14 @@
    "published": "2027-01-01T20:03:00Z",
    "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
    "image": "https://static.dw.com/image/80331679_6.jpg"
+  },
+  {
+   "title": "Europe's crucial elections: What to expect in 2027",
+   "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488",
+   "source": "DW",
+   "published": "2027-01-01T16:14:00Z",
+   "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
+   "image": "https://static.dw.com/image/79757080_6.jpg"
   }
  ],
  "trump": [
@@ -203,7 +207,7 @@
    "title": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
    "source": "CBS News",
-   "published": "2027-01-02T04:47:00Z",
+   "published": "2027-01-02T04:56:00Z",
    "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the…",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
   },
@@ -291,7 +295,7 @@
    "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "published": "2027-01-02T04:48:08Z",
+   "published": "2027-01-02T05:02:22Z",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
   },
@@ -299,9 +303,27 @@
    "title": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
    "source": "CBS News",
-   "published": "2027-01-02T04:47:00Z",
+   "published": "2027-01-02T04:56:00Z",
    "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the…",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
+  },
+  {
+   "title": "IDF posts footage showing initial strikes on Iran, says ‘hundreds of military targets’ hit",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU2NQNEtEeG5OUzdJVUdQUVR4QU1OYl83RmZfeXRRejlxWm45M1RORFZuQy13ODRVQmwtTlJGdmJYVDBFbW5iZFp2QmpjQ0lrRi03TVBBTURHNXA4ckwtWGtSSUxPaHFiOGdOUFljVGdvYlA4LTh2WFphWk9zVWs3YjJvRlplcjZHbl9GUk9lR1UtQjQ5clNxSkViZ0ZkbGxQbkE3S01nM3hfdDZvNnBNMlFCdEdsSC1ZZmxnaUNLWUJCdWhRalFoZDllb0QyUQ",
+   "source": "Times of Israel",
+   "published": "2027-01-02T04:56:39Z",
+   "summary": ""
+  },
+  {
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+   "source": "ABC News",
+   "published": "2027-01-02T00:08:13Z",
+   "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+   "image": "https://s.abcnews.com/images/US/wirestory_3bc20ac4ffa4604c708d16c3c0dfce1a_16x9_1600.jpg",
+   "also": [
+    "AP News"
+   ]
   },
   {
    "title": "Islamic Republic threatens Iranians supporting US-Israel hours after attacks begin",
@@ -331,21 +353,18 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5133,w_7700/746331"
   },
   {
-   "title": "Iran launches another salvo of missiles at Israel.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUItSXJXTldKNm8waWdTSTh4aWE0WWNEdlluX0hwN2QtMkFBNFFUTE9KbC1OSURjRU0xNlVfT1VJeVk5N0t5OEFSYzlHbmhyTGMwZ214SWNJTGZYRWFfMzNIRlJpY09oUXZMOGFqUzcyZTlkN3BCdGlxT0k4TXB3Z2l5ZjItQk5SWWZnaXNTLUs1NzlrUTBReUFnRQ",
-   "source": "Times of Israel",
-   "published": "2027-01-02T04:26:39Z",
+   "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n",
+   "source": "CNN",
+   "published": "2027-01-02T03:30:00Z",
    "summary": ""
   },
   {
-   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3",
-   "source": "AP News",
-   "published": "2027-01-02T04:11:25Z",
-   "summary": "",
-   "also": [
-    "CNN"
-   ]
+   "title": "Trump to NY Times: Iran Strikes Have 'No Time Limit,' No More Negotiations",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0F5cnpjVXlMQUIxX0J3Rlk4QzZmU3dDYkxFdGZSTjBBODVnWWZxbFA4dVpjYkpVdFlyVmw4ZHlHcGZxeXFVLVZ2a29GT2h3RF9mcTdjMWlzVUZXQ28yQldUQnBxNTlJYjhMcXNYb1UycXlxaG9mQXdidGRQZnAydnRMaXhfbldGNVVOZk85Yng",
+   "source": "Yahoo",
+   "published": "2027-01-02T03:16:00Z",
+   "summary": ""
   },
   {
    "title": "Eisenkot says strikes alongside U.S. are focused on Iran's nuclear and military capabilities",
@@ -359,24 +378,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQktKWmRrRDRMUlFyekpQWWhYcmZhbEY4Zk1XVkZPcEZMM2lrYWlqUUJsMHYzcWdSZmNTQUJwTWQxNXRhelVlZl9LZ0pLNmVpRjYwMVZRWmlxOThQeWo5dU1ubkNCb0ZEa1MtVzNYb2J5d2Y0T2hubk9lemVNS0Z2YjFLZFJFQ0Q5RGZjWkpQSGJMRXhRbnJTQmVreTU0OTJXRVcyU3JYLTh6QmhLZENJWHV0clVRLWo5MmVIYkFJWnBRZw",
    "source": "Arab News",
    "published": "2027-01-02T02:45:00Z",
-   "summary": ""
-  },
-  {
-   "title": "US using ‘mother of all bombs’ against Iran: US media",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1h3Ylc5QXFEd01kSWYybFdJanFSZGpjMmNoeWphVXNla0pVbGNzLWNESHNWZTljZFhWeU1WMWNpZ1BSUVVSWWRtVTNtY2tnc1dJNkg1VEtEb1Z2NmdKYkU5enV0dnlhMF9TSFZDZ3lEWmdFRFJpNmw2T0IzTlp1UzJSUGh4eW9YclAwOWQzRnJJcVlPUWhYdklXWQ",
-   "source": "Arab News",
-   "published": "2027-01-02T02:37:16Z",
-   "summary": "",
-   "also": [
-    "Sky News",
-    "CTV News"
-   ]
-  },
-  {
-   "title": "Trump alleges that Iran was trying to develop chemical weapons",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEwzSmdhc0ppdjNaVERSTWRBcU9wTEFsT3pVOHpCNzJDc01sWWJzckEtcGNqa1Z3MWtYNTV0Wl9WVzg0TDhTR0pfdzhwcHVTRHhwelBtSTlYZDc3WTJsbm9rX3FaZ2dudEZtbUZkby1ENXBmMVVhT18yS0lrQ0VmU1FFZFZheURHYnVESkY5TFE5cnZiclVrUkZhd1VZV3RGdGpXV0k3UWktTFhCanc",
-   "source": "NBC News",
-   "published": "2027-01-02T02:33:51Z",
    "summary": ""
   }
  ],
@@ -482,13 +483,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw",
    "source": "AP News",
    "published": "2027-01-02T02:31:08Z",
-   "summary": ""
-  },
-  {
-   "title": "Democrats plan swift action to force Trump to end conflicts in Iran, Cuba",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1NvMmdyQ3JDRVJnbGJzT3p1RVl0WlJzRllyOU54X3ItQklCNnNzMGFzTGNKbFc5WjFFYVNSaEg4R3ZSQkVvLU96SjlWWkhURjFOMDBhdHlwYVZGOThlSWZRMlQtcm1qSHlnaUpCejRmYkVlMGF1Wktxb2ltMk9SOFFCSTgyMjg",
-   "source": "Politico",
-   "published": "2027-01-02T02:08:00Z",
    "summary": ""
   },
   {
@@ -631,6 +625,13 @@
    ]
   },
   {
+   "title": "Syria's Al-Sharaa Watches Fireworks Welcoming 2027",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcElHN3JGX0diQzNBUU9vSEtqLTFDSU5yaFVqc054dnc5YVZ6elhSQnBjOENtMGFyY20tS0JteUVRdVp6cllVMjBQbF9LQTExU21yUG5wOUl3bUdRUW45VnVzRllSTkdrcXdES25oa0paazhuSGZPb0UtSVMxTkpxQ282OGY3S2ZLZjZuSFVrWnBLMWFOSEtmdFVLUFV3dERWMmRJ0gGoAUFVX3lxTE9Va19UaGNUSTdrbjFKM2xuU3dJbWpQSmpiZGp4aTU2S3FOTWRELVNVVXNBUDRfN1R4T180TEZMT0hmejFOSUpEeGl3MDRPRGVDNWZ5SEtoQ1AxSDBoQjljWWtPbmxLa1pmaGV0Z3N3anhGbC1GVVpVQldRWkJ2MEFfd1lPdzFmVUNMemEweUd1QXBzTmxiLXBCNFc5M3N2dnp6TURnMXRIcA",
+   "source": "Al Arabiya",
+   "published": "2027-01-01T10:40:58Z",
+   "summary": ""
+  },
+  {
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
    "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
    "source": "DW",
@@ -659,10 +660,7 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlFRYlFKV0dibVAyVWxGTVpvTXBkV1ZhczFlb0hUeFBZUk01bl9IWC1fRTBYd0h5UXRJOGY0Mkl5ejU2X0ltTTNBMk53S2FkTmVBT01Sa3VVY3NGR1dtdnRpa0lqVEZIR2FDZndiWHlnSWMtdXdiUWtBcnlsVG9oMkhzZ0NZUFRZekd6SDk3WjZrOUFvV1VDWEdVRkljS0w2dFRF",
    "source": "Arab News",
    "published": "2026-12-31T12:25:23Z",
-   "summary": "",
-   "also": [
-    "Al Arabiya"
-   ]
+   "summary": ""
   },
   {
    "title": "Turkiye wants US to end sanctions ‘as soon as possible’",
@@ -731,6 +729,20 @@
    "summary": ""
   },
   {
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+   "source": "ABC News",
+   "published": "2027-01-01T08:58:20Z",
+   "summary": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war",
+   "image": "https://s.abcnews.com/images/International/wirestory_bd174b4676c52a669054ea42af13f14a_16x9_1600.jpg",
+   "also": [
+    "AP News",
+    "BBC News",
+    "CBC News",
+    "NBC News"
+   ]
+  },
+  {
    "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
    "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
    "source": "CBS News",
@@ -749,7 +761,7 @@
     "CNN",
     "AP News",
     "Al Arabiya",
-    "BBC News"
+    "Sky News"
    ]
   },
   {
@@ -790,14 +802,6 @@
    "published": "2027-01-01T12:00:00Z",
    "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
    "image": "https://static.dw.com/image/73142834_6.jpg"
-  },
-  {
-   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-   "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
-   "source": "ABC News",
-   "published": "2027-01-01T08:58:20Z",
-   "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
-   "image": "https://s.abcnews.com/images/International/wirestory_fa20009cd3acf4046fdb10996effae67_16x9_1600.jpg"
   }
  ],
  "ai": [
@@ -862,7 +866,7 @@
    "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ",
    "source": "AP News",
-   "published": "2027-01-01T07:03:00Z",
+   "published": "2027-01-01T07:12:45Z",
    "summary": ""
   },
   {
@@ -1472,9 +1476,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-02T04:48:53Z",
+ "hazardsAt": "2027-01-02T05:04:35Z",
  "warnings": [],
- "checked": "2027-01-02T04:48:53Z",
+ "checked": "2027-01-02T05:04:35Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
