@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:35:23Z",
+ "updated": "2027-01-02T10:51:06Z",
  "items": [
   {
    "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
@@ -8,6 +8,29 @@
    "published": "2027-01-01T23:39:41Z",
    "summary": "Unnamed sources say the joint campaign was planned when Eisenkot met Trump in Florida.",
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917"
+  },
+  {
+   "title": "IDF targets Iran’s chemical weapons program, weighs strikes on energy sites",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920070",
+   "source": "Jerusalem Post",
+   "published": "2027-01-01T23:49:47Z",
+   "summary": "Military chiefs spoke several times a week as Israel and the US prepared for the operation.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1334,w_2000/753295"
+  },
+  {
+   "title": "Iran revises military target list, warns neighbors, says Iranian senior official",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920105",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T10:35:24Z",
+   "summary": "Iran has decided to target port infrastructure, oil terminals, undersea internet infrastructure, and other regional facilities and to intensify attacks on vessels if attacks on Iran continue.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753328"
+  },
+  {
+   "title": "EU asks ‘all parties to exercise maximum restraint, break spiral of violence’",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGd2azg0YWhKdGJNVzJYaHRmeVJWOVR5eVNDQWJTQjM3am5IXzI2bmVBTXBNVWg1NS1tdlJzeTlmTlk4QXlna0gyVWV0S2w1UnZIVmVuNS1lVE1hVmxvLTJDaUhyd1FQWWJKSG5ES0NNeFFOTzZGV2EyekxoUW9KZEVSZDN2VzhwNG1oRG9CZ3NQd01UeURNSU5yYWNkUkZkUTV3T0xIWnNabkxDUFM0WWZKbWszRXR4eXlXMA",
+   "source": "Times of Israel",
+   "published": "2027-01-02T10:36:22Z",
+   "summary": ""
   },
   {
    "title": "Trump posts graphic of reported explosions and strikes, spanning 159 locations across Iran",
@@ -72,22 +95,6 @@
    "source": "Times of Israel",
    "published": "2027-01-02T08:31:39Z",
    "summary": ""
-  },
-  {
-   "title": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-920076",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T00:56:54Z",
-   "summary": "Eisenkot said the operation, dubbed Operation True Alliance, came after he and US President Donald Trump concluded that diplomatic efforts to reach peace with Tehran had been “fully exhausted.”",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2984,w_4476/751532"
-  },
-  {
-   "title": "Over 100 lightly injured as Israelis run to shelters, two wounded from missile debris, MDA says",
-   "url": "https://www.jpost.com/israel-news/article-920098",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T08:09:04Z",
-   "summary": "A 64-year-old man was seriously wounded, and a man aged about 30 was lightly wounded on Saturday morning after interception debris fell in the Jerusalem area.",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1200,w_1600/753347"
   }
  ],
  "world": [
@@ -98,6 +105,22 @@
    "published": "2027-01-02T10:33:13Z",
    "summary": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
+  },
+  {
+   "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
+   "url": "https://abcnews.com/International/wireStory/venezuelans-torn-hope-frustration-year-after-maduros-capture-139310406",
+   "source": "ABC News",
+   "published": "2027-01-02T10:39:33Z",
+   "summary": "A year after a U.S. military operation ousted Nicolás Maduro, many Venezuelans are still waiting for the changes they hoped for",
+   "image": "https://s.abcnews.com/images/US/wirestory_1869a5e35b145a72b416499a35e44225_16x9_1600.jpg"
+  },
+  {
+   "title": "Kashmir avalanches death toll rises to 72, several still missing",
+   "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+   "source": "ABC News",
+   "published": "2027-01-02T10:36:42Z",
+   "summary": "Police, army personnel and Indian Air Force teams are searching for survivors after avalanches killed at least 72 people in several villages in Indian-controlled Kashmir",
+   "image": "https://s.abcnews.com/images/International/wirestory_72623eba223384c77d8a69b67cb09cea_16x9_1600.jpg"
   },
   {
    "title": "What we know about US and Israel's latest strikes on Iran",
@@ -138,14 +161,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png"
   },
   {
-   "title": "Japan's emperor prays for peace and happiness in New Year greetings",
-   "url": "https://abcnews.com/International/wireStory/japans-emperor-prays-peace-happiness-new-year-139309876",
-   "source": "ABC News",
-   "published": "2027-01-02T08:37:30Z",
-   "summary": "Japanese Emperor Naruhito has prayed for peace and happiness for people in and outside Japan in his New Year address",
-   "image": "https://s.abcnews.com/images/International/wirestory_ea63548d03ff4bf1e7faef0018b6e686_16x9_1600.jpg"
-  },
-  {
    "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
    "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
    "source": "CBS News",
@@ -176,14 +191,6 @@
    "published": "2027-01-02T00:36:35Z",
    "summary": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798850190211_now_hallie_mbr_israel_strikes_270101_S3_1920x1080-aockir.jpg"
-  },
-  {
-   "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
-   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
-   "source": "CBC News",
-   "published": "2027-01-02T00:25:55Z",
-   "summary": "",
-   "image": "https://i.cbc.ca/ais/ae781d40-6e30-470e-a7f2-392cd90a6fae,1798875146482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
   }
  ],
  "trump": [
@@ -292,6 +299,14 @@
    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2333,w_3500/753332"
   },
   {
+   "title": "Iran revises military target list, warns neighbors, says Iranian senior official",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920105",
+   "source": "Jerusalem Post",
+   "published": "2027-01-02T10:35:24Z",
+   "summary": "Iran has decided to target port infrastructure, oil terminals, undersea internet infrastructure, and other regional facilities and to intensify attacks on vessels if attacks on Iran continue.",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/753328"
+  },
+  {
    "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
@@ -300,19 +315,33 @@
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg"
   },
   {
+   "title": "Israel Says Iran's Supreme Leader Was Targeted",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUm01bFJYZkpmRzA1UGZEalB2aVlPYzlaZkhnOFdBRnZZTmxKZ0l6QVo2M0pKdlVBTmprSzQ2VC1vbkpjenRGc2NlX0FMenpKTFJ1SVdUemVlSlQwRjVOZ2l5YUdVbzBhMDk3RUI0SHZUa3drUjROR0lObXFWbGwxOFUyQW5PZlpPX1hMeGJoSlg2MlR4a2txbEtfX0tnaGvSAaQBQVVfeXFMTmJ3Qm9YZ1NoTncxejFvU0dDNDFMU3paWldLcUwtYXdma3lKcVNFV04wZWQzNFkyWGdpdmlmaW9OV1lEbXJUVTF5T09uSllZekR0bE5xOGxoaHB4QmljLXVWbEk5VEtzLTNCaTJkeXo0eFp1cTVPd003aEJDcmNIZzlDYUZBdDdGOGZSWV9mUzFiLXpNOTdPcmZDU05hZHBKTEJ4T1A",
+   "source": "Al Arabiya",
+   "published": "2027-01-02T10:41:55Z",
+   "summary": ""
+  },
+  {
+   "title": "WATCH: IDF releases footage of strike on ballistic missile-launching cell in western Iran",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3A0aEh0dzdNM2RYYmZNaTVHZlZWMUZUeVVUQ3FrV2dpUlpyalJKdW5zR0g2azdYMk9CeTBkT3BVRmRRMUpjdzRpUTItNzhqZUFCSkJwcEFMektIMEVvTTB1dnpWMDF2dUkxZ19XaGNyQzd0ZFA0d2F0SUpVY0sydVJnUFRoUWd1dWMtdFpKWnpUd2J2Yk1vOEhhbnpZcmZTMk9uamRRcHFFdGNYYmJJOTdvb08yMXhJejFvSjNVZnJXMjhvV3paZWlDekFWVnM",
+   "source": "Times of Israel",
+   "published": "2027-01-02T10:40:22Z",
+   "summary": ""
+  },
+  {
+   "title": "Iranian Missile Hits Jerusalem",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0tsVjZGODFta0pvY2dwNlljeHdKSkdocFF2Nmw0T19mX1JkVFhuWWxpUG81M01fejdqVC1TaDBtdjJmZEt1dVpIY1lDOFR6U09BTUVkVE8tTEhOWGpnLWhEUkRFckVwdEdsTmo2OC1qdkxGQnZyRmU2STBudnd5WVhRdU50R094NVVZ0gGQAUFVX3lxTE1oVzUwZGRpcUtFTFJsUzViN1pKb1VwRk9HQzFVOXJCOFkzUUJRdGpab2tPeGhmN25oU0hGaTdMVTk4eElYSEtlRXBsYnppcnlNYTBFVVRYcXRDNXdXSUVSSjc0NVB0eVA5dUdXV0FlYW9hNVpsNmVKTUdRMjNjQllzcWFUOTNyWUpnd1plc3REVg",
+   "source": "Al Arabiya",
+   "published": "2027-01-02T10:31:00Z",
+   "summary": ""
+  },
+  {
    "title": "What we know about US and Israel's latest strikes on Iran",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
    "source": "BBC News",
    "published": "2027-01-02T09:33:32Z",
    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-  },
-  {
-   "title": "Iran accelerating chemical weapons development: US intelligence chiefs",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT282cHE1Z2xmeXFSaVZhOVYyWk0zZ0h0UGdwandVQWRIZkpYNnpLZDQ4NURBTUhuTEZKV2VxZ212YXR0WmxnUk5zanVtcjh1UkpIREhYamRpNVFpNzFnZTQ0R0J6amRvSng3MFRnNHJwZzJDRTNYbzNmdW53SUFBT3g5MTNfNzJnS0dYUFBOaF83TU51OWp6X2JFVktyNDJkNGpEZkFPQ1huX1dDVHR4dEhwQThiSGdfbFltdmluQ3lESS1QY0HSAcsBQVVfeXFMUE1hWDJZSUpkMGc0SlZESk1DNnVuQ2FlWE9VNFVFenQtdlppYjAyVEtDUWswQWtqVElxZkRJaHFyekRSNnNlUW41S2l4Q0t5a2haR3R3Wk5vWmVFSTgxTnFPd0tncjBWVDdTN0FyWldlV1lRN1hSeDlycU0wQUF0VS1nLUNoaW5abmhJdFZtZ01NMjctcHh6UW9vckpocGZNQ1d0a0lGOUpDTERhcWJRekVEaGlnbzhCSkxlYzBnLWp6d2xWWmJCS1UxRGM",
-   "source": "Al Arabiya",
-   "published": "2027-01-02T10:03:00Z",
-   "summary": ""
   },
   {
    "title": "Iran missile fire forces Tel Aviv residents underground",
@@ -343,20 +372,6 @@
    "summary": ""
   },
   {
-   "title": "International reactions to renewed Israeli-US strikes on Iran",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDRlam12cGg0ZFlLLW41U3BvaEZTazdxR1hSeXpWYlRQRXJuMWtwaDE3U2Ixd1ZicVJOVXhJZ2x5aFM5NjNNWG5SRUFJTy04TmtXRlBRZW16NDZmQ2lhTEJrcWRQdFlubk1BbFc1c2tZWklCbVFjdFI2SEpDQk4tVEdJbEM2Z1pnZFBKamsxRk90NDVXNUhYQW40UnhGVUlLV2hzMGJMdmhTSUhjb0E0NjZYQzczNVU1Rk90NUtabGzSAcYBQVVfeXFMUE9zdmdTZFUydFhUenRSQnpCMmR2TWMyMEIwZmI1V3V1bUxhUm1DdjFhRnA2Qjdob0hLb2MxeXNUOTN0M2xvN0FSLU4xY3E5eEVrdmJBd2ZYbEtUNUlyY19EaGZwLTRpdW5KYUNxR0hWdGpZbThQYWV2MUI2bHNRVk9tRV93QUVzZGhkSkl6SkNHQmNyaldXTU1XSHVSOVJIQlNHaEdoaVlXMU8zN1RDM09YSTEyYTI1bXlkNG5XU1N1SUsyRVN3",
-   "source": "Al Arabiya",
-   "published": "2027-01-02T09:33:00Z",
-   "summary": ""
-  },
-  {
-   "title": "IDF detects fresh Iranian missile attack targeting central Israel",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWRpeENIcTBibEZJQ1BlblZYSGoxSkYxRGxKdk5HZzFVeEdFMUZBS212akpEWGQ4dlJubmJ2OG05QUZldGs0dXdxcjYxRFVlTzZtZW02SVdpV0k3TTV0WHpwQ2F4angyX2pkM19aRXBCWEdSeEFnTzljZ3BhVnlIOTlNekgzRm5pczd4eFZ3eVp5cE8xOU9LWkhJRnhsZmNCSk5nbF9jM0dNbnc5eXdkQQ",
-   "source": "Times of Israel",
-   "published": "2027-01-02T09:31:39Z",
-   "summary": ""
-  },
-  {
    "title": "Here's where things stand as US-Iran tensions rise again",
    "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
    "source": "ABC News",
@@ -366,14 +381,6 @@
    "also": [
     "AP News"
    ]
-  },
-  {
-   "title": "Trump posts graphic of reported explosions and strikes, spanning 159 locations across Iran",
-   "url": "https://www.jpost.com/middle-east/iran-news/article-920102",
-   "source": "Jerusalem Post",
-   "published": "2027-01-02T09:11:23Z",
-   "summary": "The locations span 27 provinces and are separated into those confirmed by \"State / major media,\" \"Several reports,\" and \"Single report, not checked.\"",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753348"
   }
  ],
  "saudi": [
@@ -428,6 +435,13 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGRMeU9yUm1ncnpIZG5fck04MHZKX3U2YzBteGlpQmF4YXlYM1o2ZjRtMWxBcTBaWXNyYTBMNUdKb3ZkNlEwUjE5NkVzYVJaTERBaUlpRHNVdzNfQWJVR2FHOWhEYWtpQy1zWWRob3UzT1pEcDVDMkJ2SVNuUkU2eUxIeGdMMEVkZWdBcU4tSE8",
    "source": "Yahoo",
    "published": "2027-01-02T01:06:00Z",
+   "summary": ""
+  },
+  {
+   "title": "Explosions heard in UAE, Iraq, after US-Israeli strikes on Iran",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E",
+   "source": "Times of Israel",
+   "published": "2027-01-02T01:01:39Z",
    "summary": ""
   },
   {
@@ -495,14 +509,12 @@
    ]
   },
   {
-   "title": "Trump White House names Democrats it says are defending communist Cuba",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXZaVTdTRDc2LWo5bWRHa2NDQ29maV9nWW1xOTI2NTlHMXFIcmJhT1ZEVm4wZV9xQjZFVGhRdWNLZDJNMzhrZkd2U3A0Qm15U0NIbjNoQWk0LThWQ3lSdXJHWlVjUE9NS3k4REs3R1JYMVgwOEI4Sk5za09LaUdJUkgyaHNFNkNaS283dw",
-   "source": "Yahoo",
-   "published": "2027-01-01T22:43:39Z",
-   "summary": "",
-   "also": [
-    "AP News"
-   ]
+   "title": "Home security footage captures US strike on Cuba",
+   "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
+   "source": "ABC News",
+   "published": "2026-12-31T18:46:23Z",
+   "summary": "Security cameras at a gym captured the explosions in Havana Bay",
+   "image": "https://s.abcnews.com/images/US/wirestory_59aaebb9d685e8430e868fcea552f87e_16x9_1600.jpg"
   },
   {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -523,27 +535,23 @@
    "summary": ""
   },
   {
+   "title": "U.S. intel officials reveal details about Cuba drone program",
+   "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+   "source": "CBS News",
+   "published": "2027-01-01T17:47:27Z",
+   "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
+   "also": [
+    "AP News"
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg"
+  },
+  {
    "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
    "url": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
    "source": "ABC News",
    "published": "2027-01-01T20:50:55Z",
    "summary": "Four warehouses were destroyed in Havana in U.S. strikes earlier this week",
    "image": "https://s.abcnews.com/images/US/wirestory_c92542bfcca78420620fc92a6e3bb33a_16x9_1600.jpg"
-  },
-  {
-   "title": "U.S. intel officials reveal details about Cuba drone program",
-   "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
-   "source": "CBS News",
-   "published": "2027-01-01T17:47:27Z",
-   "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg"
-  },
-  {
-   "title": "Iran says it is ready for war, Cuba denies US talks: What is Trump’s next move?",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkhUZGlNMWJTTXZTME9fak4zSzljLUI4X0gtSFozWjd0Vkc3bTR5N1ZHUXhYRzBaRk1mNGRXNktma0lUSkxBNWZfLVpuUWt1UE5UVy1mUEZWci0zVU4zM1pwWjdWLUdiQTh5WXVrZlJkODgxOG9qS3QzZ0hLQy11Rzlvam45ajlDTHVlNlFwZHdSUDVoX2VFaGZKOHNUTzc5LTYxVUFUby1aY0JyMWxkZHRfSzZ3bUp6a0NENG1IaGpSTnQ0Rkd4UnNpUHl5dmZxakJ4Y0lR0gHbAUFVX3lxTFAwVUZYNXlGckJoS1pUd0dfeEpQSERQdTk3WGZObmdfTDA5ZXRzU0ViRFJ5bFhNOS1vWmtnNE52eF95bXI2VjlTOGpjYWdySjJPS2o5azFnLWR6dWFVSmRuUFhzMkZuRjIwLUNqY21CTGFsSW5OR3haUWNxSXA3YW0xN3l3bEJoMlRFZm1kRUJLQ2xtSjgyMTBndkxpUDVfeTJYWTVmZmZLbzZMY2piSmVaa19fcWttSTFVdlBDS2RUQVJQLVRnUE1rVFFTbFdqOHBSSldOOXcyLVVJZw",
-   "source": "Al Arabiya",
-   "published": "2027-01-01T13:57:00Z",
-   "summary": ""
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
@@ -559,6 +567,14 @@
    "source": "Politico",
    "published": "2027-01-01T00:14:00Z",
    "summary": ""
+  },
+  {
+   "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+   "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+   "source": "Sky News",
+   "published": "2026-12-31T21:22:00Z",
+   "summary": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders.",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
   }
  ],
  "g7": [
@@ -1464,9 +1480,9 @@
    ]
   }
  ],
- "hazardsAt": "2027-01-02T10:35:23Z",
+ "hazardsAt": "2027-01-02T10:51:06Z",
  "warnings": [],
- "checked": "2027-01-02T10:35:23Z",
+ "checked": "2027-01-02T10:51:06Z",
  "feedsFailed": [
   "https://www.arabnews.com/rss.xml | Arab News: HTTP Error 403: Forbidden",
   "https://www.timesofisrael.com/feed/ | Times of Israel: HTTP Error 403: Forbidden",
